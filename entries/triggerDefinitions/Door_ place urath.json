@@ -4,9 +4,10 @@
     "recurring": true,
     "conditions": [
       {
-        "type": "game-tick",
+        "type": "read-number",
+        "key": "cDay",
         "operator": "greaterThanOrEqual",
-        "value": 1
+        "value": 3
       },
       {
         "type": "party-location",

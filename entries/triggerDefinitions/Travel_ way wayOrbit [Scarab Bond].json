@@ -1,0 +1,21 @@
+{
+  "Travel: way wayOrbit [Scarab Bond]": {
+    "name": "Travel: way wayOrbit [Scarab Bond]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Scarab Bond"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayOrbit",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

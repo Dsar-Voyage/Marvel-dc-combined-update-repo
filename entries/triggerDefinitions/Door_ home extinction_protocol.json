@@ -4,9 +4,9 @@
     "recurring": true,
     "conditions": [
       {
-        "type": "party-region",
+        "type": "party-realm",
         "operator": "equals",
-        "value": "New York Metropolitan Hero Corridor"
+        "value": "Greater New York"
       },
       {
         "type": "read-string",
@@ -21,9 +21,10 @@
         "value": true
       },
       {
-        "type": "day",
+        "type": "read-number",
+        "key": "cDay",
         "operator": "lessThanOrEqual",
-        "value": 361
+        "value": 409
       }
     ],
     "effects": [

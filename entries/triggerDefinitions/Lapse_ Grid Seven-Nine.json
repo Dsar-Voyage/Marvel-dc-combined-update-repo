@@ -1,0 +1,30 @@
+{
+  "Lapse: Grid Seven-Nine": {
+    "name": "Lapse: Grid Seven-Nine",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "darkseidArcStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Grid Seven-Nine",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Grid Seven-Nine\" is over: the Darkseid Invasion ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "Grid Seven-Nine"
+      }
+    ]
+  }
+}

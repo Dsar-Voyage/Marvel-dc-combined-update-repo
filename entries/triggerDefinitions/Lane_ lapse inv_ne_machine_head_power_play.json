@@ -10,12 +10,17 @@
         "value": "inv_ne_machine_head_power_play"
       },
       {
-        "type": "day",
+        "type": "read-number",
+        "key": "cDay",
         "operator": "greaterThanOrEqual",
         "value": 28
       }
     ],
     "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: Machine Head's takeover went through. The last signature is on file, and the people moved out are looking for help."
+      },
       {
         "type": "write-string",
         "key": "laneWin",

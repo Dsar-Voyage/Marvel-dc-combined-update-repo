@@ -4,51 +4,11 @@
     "y": -12,
     "name": "Project Wideawake",
     "areas": {
-      "Command Hub": {
-        "paths": [
-          "Security Gate",
-          "Sentinel Assembly",
-          "Containment Cells"
-        ],
-        "description": "A tactical nerve center of surveillance feeds, target analysis, classified planning and operational oversight. Operators sit in rows below a curved wall of camera feeds, heat maps and unit status, all in cold blue. Alert tones chirp as new detections arrive. A single board tracks each unit by number.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/85050bde-ae74-46dd-a2df-25815b9ebefb.png"
-          }
-        }
-      },
-      "Transit Yard": {
-        "paths": [
-          "Assembly Hangar",
-          "Sentinel Assembly",
-          "Containment Cells"
-        ],
-        "description": "A freight and launch zone of armored carriers, logistics routes and outward movement toward operations no one plans to explain publicly. Tracked carriers and flatbeds idle on scored concrete under sodium floodlights. Loaders work fast to a backup alarm that never seems to stop. Routes are painted on the ground and drivers do not deviate.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/118f0164-2489-43b0-91ed-9b22e74ce23d.png"
-          }
-        }
-      },
       "Security Gate": {
         "paths": [
           "Command Hub",
           "Assembly Hangar",
-          "Containment Cells"
+          "Wideawake Containment Cells"
         ],
         "description": "A rigid entrance zone of barriers, scanner towers, armed patrols and the immediate message that this facility expects resistance. Drop barriers, tire spikes and a double fence ring the approach while grey scanner towers sweep each car in red light. Patrols walk the wire with dogs. Guards check faces against a screen before they check papers.",
         "images": {
@@ -60,7 +20,47 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/712066f1-128d-4a97-b023-919ca7114830.png"
+            "imageUrl": "legacy/area_images/712066f1-128d-4a97-b023-919ca7114830.png"
+          }
+        }
+      },
+      "Command Hub": {
+        "paths": [
+          "Security Gate",
+          "Sentinel Assembly",
+          "Wideawake Containment Cells"
+        ],
+        "description": "A tactical nerve center of surveillance feeds, target analysis, classified planning and operational oversight. Operators sit in rows below a curved wall of camera feeds, heat maps and unit status, all in cold blue. Alert tones chirp as new detections arrive. A single board tracks each unit by number.",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/area_images/85050bde-ae74-46dd-a2df-25815b9ebefb.png"
+          }
+        }
+      },
+      "Wideawake Transit Yard": {
+        "paths": [
+          "Assembly Hangar",
+          "Sentinel Assembly",
+          "Wideawake Containment Cells"
+        ],
+        "description": "A freight and launch zone of armored carriers, logistics routes and outward movement toward operations no one plans to explain publicly. Tracked carriers and flatbeds idle on scored concrete under sodium floodlights. Loaders work fast to a backup alarm that never seems to stop. Routes are painted on the ground and drivers do not deviate.",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/area_images/118f0164-2489-43b0-91ed-9b22e74ce23d.png"
           }
         }
       },
@@ -68,7 +68,7 @@
         "paths": [
           "Security Gate",
           "Sentinel Assembly",
-          "Transit Yard"
+          "Wideawake Transit Yard"
         ],
         "description": "A vast industrial bay of cranes, armored chassis, fabrication lines and machine infrastructure built for deployment at scale. Gantry cranes run over rows of armored frames in purple primer. Welding arcs flash white along the lines, and rivet guns rattle from every bay. Deployment lanes painted on the floor lead straight to the doors.",
         "images": {
@@ -80,15 +80,15 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/08ff951f-4eb1-4aca-b091-a45249e1a199.png"
+            "imageUrl": "legacy/area_images/08ff951f-4eb1-4aca-b091-a45249e1a199.png"
           }
         }
       },
-      "Containment Cells": {
+      "Wideawake Containment Cells": {
         "paths": [
           "Security Gate",
           "Command Hub",
-          "Transit Yard"
+          "Wideawake Transit Yard"
         ],
         "description": "A reinforced detention block of suppression systems, interrogation access and cold bureaucratic violence. Cells of bare white composite line a narrow corridor, each with a restraint rig. The lights never fully dim, and the dampeners whine at the edge of hearing. Every cell has a camera, a log and a number, and none has a name on the door.",
         "images": {
@@ -100,7 +100,7 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/daaab764-4a4f-42a9-9f9c-bf7e39769c36.png"
+            "imageUrl": "legacy/area_images/daaab764-4a4f-42a9-9f9c-bf7e39769c36.png"
           }
         }
       },
@@ -108,7 +108,7 @@
         "paths": [
           "Command Hub",
           "Assembly Hangar",
-          "Transit Yard"
+          "Wideawake Transit Yard"
         ],
         "description": "A heavily restricted production floor where anti-mutant machines are tested, calibrated and prepared for field action. Towering Sentinel frames stand in cradles under work lights, eye lenses glowing red during tests. Engineers on lifts call out readings over the whine of servos. The staff say the units are maintained, never stored.",
         "images": {
@@ -120,7 +120,7 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/55eff78a-d832-49fb-8a85-e76260af53e2.png"
+            "imageUrl": "legacy/area_images/55eff78a-d832-49fb-8a85-e76260af53e2.png"
           }
         }
       }
@@ -133,7 +133,7 @@
     ],
     "basicInfo": "A secretive anti-mutant response facility built around surveillance, robotics integration, rapid containment, and the assumption that mutation should be managed as a military problem. Wideawake is less a normal base than a standing doctrine made physical, where fear is organized into infrastructure.\n\n## LAYOUT\nA response facility built around detection and rapid deployment — surveillance floors, robotics integration bays, and launch capacity. The architecture prioritizes getting units out fast. Everything is instrumented.\n\n## WHO IS HERE\nTechnicians, surveillance analysts, robotics engineers, and command staff. Personnel are screened for sympathies. Sentinel units are maintained here rather than stored, which is a distinction the staff make carefully.\n\n## ACCESS\nHigh clearance, screened personnel, and no visitors. The facility's existence is acknowledged and its capacity is not.\n\n## WHAT YOU CAN DO HERE\nFind the authorization chain for an activation. Sabotage or disable a deployment. Recover targeting data. Discover the surveillance list and who is on it. Confront the fact that the people here believe they are preventing a catastrophe.",
     "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nWideawake's violence is procedural: it turns ideology into workflow and fear into procurement. Orchis contractors run the Sentinel Assembly and the Command Hub; Purifier donors fund staff bonuses.\n\n## SECRET\nThe Command Hub's target list includes mutants who have never been charged with anything, matched from school and hospital records. The clue: a teenager's dental record in a Sentinel targeting file.\n\n## HOOKS\n- A robotics engineer in the Assembly Hangar realizes a test target is her neighbor's child.\n- A Sentinel unit leaves the Transit Yard without an authorization signature.\n\n## REGIONAL MAP PLACEMENT\nOn the Washington and Mid-Atlantic Federal Corridor page, this distinct playable site has its own panel.",
+    "hiddenInfo": "## SITUATION\nWideawake's violence is procedural: it turns ideology into workflow and fear into procurement. Orchis contractors run the Sentinel Assembly and the Command Hub; Purifier donors fund staff bonuses.\n\n## SECRET\nThe Command Hub's target list includes mutants who have never been charged with anything, matched from school and hospital records. The clue: a teenager's dental record in a Sentinel targeting file.\n\n## HOOKS\n- A robotics engineer in the Assembly Hangar realizes a test target is her neighbor's child.\n- A Sentinel unit leaves the Wideawake Transit Yard without an authorization signature.\n\n## REGIONAL MAP PLACEMENT\nProject Wideawake lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth.",
     "visualTags": [
       "anti-mutant facility",
       "assembly hangar",
@@ -158,7 +158,7 @@
           },
           "zoom": 100
         },
-        "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/b0764db6-0ced-4533-8c2d-24bcdd55b9b2.png"
+        "imageUrl": "legacy/location_images/b0764db6-0ced-4533-8c2d-24bcdd55b9b2.png"
       }
     },
     "initialKnown": true

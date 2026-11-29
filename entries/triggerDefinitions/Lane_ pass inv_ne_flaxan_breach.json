@@ -10,7 +10,8 @@
         "value": ""
       },
       {
-        "type": "day",
+        "type": "read-number",
+        "key": "cDay",
         "operator": "greaterThanOrEqual",
         "value": 11
       },
@@ -22,6 +23,10 @@
       }
     ],
     "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Flaxan breach was closed by others. The wave was held at the evacuation line, and both sides are counting their dead."
+      },
       {
         "type": "write-string",
         "key": "laneWin",

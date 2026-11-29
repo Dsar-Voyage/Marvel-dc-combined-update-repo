@@ -1,6 +1,4 @@
 {
-  "minCombatXP": 10,
-  "baseCombatXP": 100,
   "abilityCooldown": 10,
   "abilityBonus": 8,
   "npcDailyHealingAmount": 100,
@@ -107,5 +105,32 @@
     "nullification": {
       "emoji": "🚫⚡"
     }
-  }
+  },
+  "tierXPRewards": {
+    "trivial": 10,
+    "weak": 50,
+    "average": 100,
+    "strong": 150,
+    "elite": 200,
+    "boss": 400,
+    "mythic": 1000
+  },
+  "abilityTiers": [
+    {
+      "id": "technique",
+      "name": "Technique",
+      "bonus": 8,
+      "cooldown": 10,
+      "guidance": "Every learned ability is a Technique: a new use of the character's own power, training or gear that plainly worked in play, at Power 8 and a cooldown of 10 turns. Useful, flavorful and limited: it helps in scenes without defeating major factions, cosmic threats or famous icons outright, and it stays below the abilities a character starts with or unlocks through authored paths."
+    },
+    {
+      "id": "signature",
+      "name": "Signature Technique ★",
+      "bonus": 12,
+      "cooldown": 15,
+      "guidance": "ALWAYS the tier of a move discovered through Technique Training (its first fully successful use, named \"Power Technique: <name>\" or \"Technique: <name>\"), and of any learned move that states an exact impact. Power 12, cooldown 15. Still the character's own power, training or gear at its current scale: never a canon character's signature move."
+    }
+  ],
+  "defaultTierId": "technique",
+  "abilityLearningInterval": 10
 }

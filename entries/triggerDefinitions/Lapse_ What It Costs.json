@@ -1,0 +1,30 @@
+{
+  "Lapse: What It Costs": {
+    "name": "Lapse: What It Costs",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "civilWarStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "What It Costs",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"What It Costs\" is over: the Civil War ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "What It Costs"
+      }
+    ]
+  }
+}

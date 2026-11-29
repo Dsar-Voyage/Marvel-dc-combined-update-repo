@@ -1,0 +1,33 @@
+{
+  "Outcome: The Guardians Are Dead [Red Rush]": {
+    "name": "Outcome: The Guardians Are Dead [Red Rush]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "guardiansMassacre",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-boolean",
+        "key": "gdnOutcomeDone",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "npc-in-party",
+        "npc": "Red Rush",
+        "operator": "equals",
+        "value": false
+      }
+    ],
+    "effects": [
+      {
+        "type": "npc-placement",
+        "npc": "Red Rush",
+        "operation": "moveAway"
+      }
+    ]
+  }
+}

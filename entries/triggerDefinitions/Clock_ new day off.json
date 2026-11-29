@@ -1,0 +1,23 @@
+{
+  "Clock: new day off": {
+    "name": "Clock: new day off",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "dayNew",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "dayNew",
+        "operator": "set",
+        "value": false
+      }
+    ],
+    "phase": "planning"
+  }
+}

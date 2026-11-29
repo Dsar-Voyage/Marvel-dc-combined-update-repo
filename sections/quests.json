@@ -3359,6 +3359,124 @@
     "activeObjectiveId": "strike",
     "status": "hidden"
   },
+  "The Reign of Doom": {
+    "name": "The Reign of Doom",
+    "conclusive": false,
+    "detailType": "detailed",
+    "questSource": "Doctor Doom built an engine under Doomstadt that can remake the world to his design, and he means to use it.",
+    "mainObjective": "Learn what Doom built under Doomstadt, and decide what the world is worth when he offers to perfect it",
+    "questLocation": "Latveria",
+    "questStatement": "Follow the Reign of Doom from the missing workers of Doomstadt to the engine at Castle Doom. After every invasion this Earth has barely survived, Doom offers a world that can never be threatened again, and that is the danger.",
+    "questDesignBrief": "Campaign tracker for the Reign of Doom arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the arc's aftermath scene.",
+    "completionCondition": {
+      "type": "narrative-event-completed",
+      "eventId": "rod_ne_aftermath"
+    },
+    "objectives": {
+      "vaults": {
+        "id": "vaults",
+        "text": "Find out what the missing workers are building under Doomstadt",
+        "status": "active"
+      },
+      "remade": {
+        "id": "remade",
+        "text": "Stop the remaking spreading from Vlatava",
+        "status": "hidden"
+      },
+      "terms": {
+        "id": "terms",
+        "text": "Answer Doom's terms at Castle Doom",
+        "status": "hidden"
+      },
+      "engine": {
+        "id": "engine",
+        "text": "Be at Castle Doom when the engine goes live",
+        "status": "hidden"
+      },
+      "after": {
+        "id": "after",
+        "text": "Decide what the world keeps of Doom's reign",
+        "status": "hidden"
+      }
+    },
+    "activeObjectiveId": "vaults",
+    "status": "hidden"
+  },
+  "Under Doomstadt": {
+    "name": "Under Doomstadt",
+    "conclusive": false,
+    "detailType": "detailed",
+    "questSource": "A Latverian family whose son's name vanished from an Industrial Ward roster asks, carefully, where he went.",
+    "mainObjective": "Get into the Catacomb Vaults under Doomstadt Center, find the missing workers and learn what they are building",
+    "questLocation": "Latveria",
+    "questStatement": "Workers vanish from Latveria's rosters, and supply wagons enter the Catacomb Vaults at night with machine parts and no food. Find the workers and the machine they are building for Doctor Doom.",
+    "questDesignBrief": "First act of the Reign of Doom. The vaults hold the missing workers, alive, fed and sworn to silence, finishing a machine with no public budget line: an engine of science and sorcery that rewrites matter and law across a whole region, tuned to one power on Earth, the Molecule Man's. Doom is courteous until a guest is caught where guests may not go; then the Doombots come, and his law, not his temper, decides what happens to the intruder. The workers can be freed, found or accounted for; the evidence can leave Latveria or stay. Doom himself never explains the machine in this act.",
+    "completionCondition": {
+      "type": "story",
+      "query": "The player has been inside the Catacomb Vaults under Doomstadt Center and has seen Doom's machine there with the missing workers at it. Not when the player has only heard rumors about the vaults, is still getting in, or has not yet seen the machine with their own eyes."
+    },
+    "status": "hidden"
+  },
+  "The Remade City": {
+    "name": "The Remade City",
+    "conclusive": false,
+    "detailType": "detailed",
+    "questSource": "Mr. Fantastic, reading the readings from Vlatava, where a city was rebuilt overnight and nobody asked for it.",
+    "mainObjective": "Stop the remaking spreading from Vlatava before it reaches the next country, and choose how",
+    "questLocation": "Vlatava",
+    "questStatement": "Doom's engine ran once. Vlatava's capital woke up remade to his design: clean, ordered, rebuilt, and still spreading street by street from a field anchored on Embassy Rise.",
+    "questDesignBrief": "Second act. The remade streets are better in ways people can see (no slums, working hospitals, a quiet river) and wrong in ways they feel (doors that open only one way, a square that was a market now a parade ground, Doom's portrait in every window). People are unharmed and remember everything. The real answers are all costly: break the field anchor and lose what was rebuilt along with what was taken, bargain with Doom to halt it and owe him, or let it finish this one city. Whatever the player chooses must stand and be remembered in later acts.",
+    "completionCondition": {
+      "type": "story",
+      "query": "The remaking in Vlatava has stopped spreading: its field anchor is broken, Doom has halted it by a bargain, or it has finished the city and gone no further, and the player had a hand in how. Not while the remade streets are still spreading, and not when the player only watched it on the news."
+    },
+    "status": "hidden"
+  },
+  "Doom's Engine": {
+    "name": "Doom's Engine",
+    "conclusive": false,
+    "detailType": "detailed",
+    "questSource": "Doom's engine waits at full power in the War Lab Tower of Castle Doom, ready to remake the world.",
+    "mainObjective": "Be at Castle Doom when the engine goes live, and decide whether it runs, breaks or runs in other hands",
+    "questLocation": "Castle Doom",
+    "questStatement": "The engine goes live and the remaking spreads from Latveria toward every border. Stop it, take it, or stand beside Doom while it runs.",
+    "questDesignBrief": "Climax. Every side the player chose so far is here: heroes who refused Doom come over the walls, those who accepted hold the line for him, and Mr. Fantastic is finishing a counter-signal in the last minutes. Doom fights as a king and a sorcerer, never as a brute, and keeps his word to the letter. The outcome must leave Earth's governments standing afterward: if the engine runs under Doom, it remakes Latveria and its neighbors before it is stopped or spent, half the world calls him a visionary, and his throne is still Latveria's.",
+    "completionCondition": {
+      "type": "story",
+      "query": "At Castle Doom, Doom's engine has run its course, has been broken, or has been taken out of his hands, and the player's part in it is done. Not while the engine is still charging, the battle is still going, or Doom's offer is still being argued over."
+    },
+    "status": "hidden"
+  },
+  "The Man in the Sweater": {
+    "name": "The Man in the Sweater",
+    "conclusive": false,
+    "detailType": "detailed",
+    "questSource": "Owen Reece, the Molecule Man, has stopped answering his door in Greenwich Village, and a Latverian embassy car has been parked on his street for two days.",
+    "mainObjective": "Reach Owen Reece before Doom's people do, and keep him calm",
+    "questLocation": "New York City",
+    "questStatement": "Doom has used the Molecule Man once before. His engine is tuned to Owen Reece's power, and with Owen beside it, it could remake the whole world. Owen is terrified.",
+    "questDesignBrief": "Side quest of the remaking act. Owen Reece is a frightened, kind man who could unmake the block in a panic; force makes him dangerous, kindness makes him safe. Doom's envoys are polite and patient, and they offer Owen what he wants most: to be left alone afterward. Whether Owen stays, goes with them by choice, or is taken changes the climax: with him, Doom's engine has the power it needs.",
+    "completionCondition": {
+      "type": "story",
+      "query": "Owen Reece, the Molecule Man, is safe from Doom's people, has gone with them by his own choice, or has been taken, and the player was there for it. Not while he is still behind his door or the Latverians are still only watching his street."
+    },
+    "status": "hidden"
+  },
+  "Markovia Says No": {
+    "name": "Markovia Says No",
+    "conclusive": false,
+    "detailType": "detailed",
+    "questSource": "Geo-Force refused Doom's terms on live television, and by morning Doombots stood at the Markovian border.",
+    "mainObjective": "Keep Geo-Force alive and Markovia free long enough for its no to matter",
+    "questLocation": "Markovia",
+    "questStatement": "Markovia is the one neighbor that refused Doom. Doombots wait at the Border Barracks, a Markovian minister has a Symkarian mercenary company under contract, and Geo-Force will not run.",
+    "questDesignBrief": "Side quest of the terms act. Doom does not invade: he waits for Markovia to break from inside. The minister who hired the Symkarians wants Geo-Force removed before the engine goes live, and Looker (Emily Briggs) trusts no one at court. The player can expose the minister, stop the contract, guard Geo-Force, or broker a deal with Latveria that keeps the border quiet; each has a price that Markovia pays later.",
+    "completionCondition": {
+      "type": "story",
+      "query": "In Markovia, the plot against Geo-Force has been stopped, exposed or has succeeded, and the player was part of it. Not while the Symkarian contract is still only a rumor or the player is still only asking about it."
+    },
+    "status": "hidden"
+  },
   "The First Thread": {
     "name": "The First Thread",
     "conclusive": false,
@@ -3863,7 +3981,7 @@
     "questSource": "The Avengers Tower operations floor",
     "mainObjective": "Find what is wrong on the Avengers Tower operations floor before the shift ends",
     "questStatement": "Something is wrong on the Avengers Tower operations floor, and the player is the closest capable person to it. Find it and deal with it before the shift ends.",
-    "questDesignBrief": "Stark Employee opener. The problem is staff-level before it is hero-level: a prototype in the Armory Vault, a false transponder in the Hangar, a comms cascade. Tony Stark is present or inbound and three solutions deep.",
+    "questDesignBrief": "Stark Employee opener. The problem is staff-level before it is hero-level: a prototype in the Avengers Tower Armory Vault, a false transponder in the Hangar, a comms cascade. Tony Stark is present or inbound and three solutions deep.",
     "completionCondition": {
       "type": "story",
       "query": "At Avengers Tower, the player has found what was wrong in the building and it is contained, fixed or handed to someone who can fix it, before the shift ends. Not when the problem is only identified."

@@ -1,4 +1,4 @@
-# triggerDefinitions: 811 entries (11.16)
+# triggerDefinitions: 954 entries (11.28)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -22,6 +22,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Arc: hub invincible_war [Five Breaches] | `Arc: hub invincible_war [Five Breaches]` | [Arc_ hub invincible_war [Five Breaches].json](<Arc_ hub invincible_war [Five Breaches].json>) |
 | Arc: hub krakoan_schism | `Arc: hub krakoan_schism` | [Arc_ hub krakoan_schism.json](<Arc_ hub krakoan_schism.json>) |
 | Arc: hub krakoan_schism [Gate Politics] | `Arc: hub krakoan_schism [Gate Politics]` | [Arc_ hub krakoan_schism [Gate Politics].json](<Arc_ hub krakoan_schism [Gate Politics].json>) |
+| Arc: hub reign_of_doom | `Arc: hub reign_of_doom` | [Arc_ hub reign_of_doom.json](<Arc_ hub reign_of_doom.json>) |
+| Arc: hub reign_of_doom [Under Doomstadt] | `Arc: hub reign_of_doom [Under Doomstadt]` | [Arc_ hub reign_of_doom [Under Doomstadt].json](<Arc_ hub reign_of_doom [Under Doomstadt].json>) |
 | Arc: hub two_empires | `Arc: hub two_empires` | [Arc_ hub two_empires.json](<Arc_ hub two_empires.json>) |
 | Arc: hub two_empires [Survive the First Strike] | `Arc: hub two_empires [Survive the First Strike]` | [Arc_ hub two_empires [Survive the First Strike].json](<Arc_ hub two_empires [Survive the First Strike].json>) |
 | Arc: hub viltrumite_war | `Arc: hub viltrumite_war` | [Arc_ hub viltrumite_war.json](<Arc_ hub viltrumite_war.json>) |
@@ -39,18 +41,36 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Arc: open infinity_war | `Arc: open infinity_war` | [Arc_ open infinity_war.json](<Arc_ open infinity_war.json>) |
 | Arc: open invincible_war | `Arc: open invincible_war` | [Arc_ open invincible_war.json](<Arc_ open invincible_war.json>) |
 | Arc: open krakoan_schism | `Arc: open krakoan_schism` | [Arc_ open krakoan_schism.json](<Arc_ open krakoan_schism.json>) |
+| Arc: open reign_of_doom | `Arc: open reign_of_doom` | [Arc_ open reign_of_doom.json](<Arc_ open reign_of_doom.json>) |
 | Arc: open two_empires | `Arc: open two_empires` | [Arc_ open two_empires.json](<Arc_ open two_empires.json>) |
 | Arc: open urath | `Arc: open urath` | [Arc_ open urath.json](<Arc_ open urath.json>) |
 | Arc: open viltrumite_war | `Arc: open viltrumite_war` | [Arc_ open viltrumite_war.json](<Arc_ open viltrumite_war.json>) |
+| Arc: texts | `Arc: texts` | [Arc_ texts.json](<Arc_ texts.json>) |
+| Bonds: a close friend comes by | `Bonds: a close friend comes by` | [Bonds_ a close friend comes by.json](<Bonds_ a close friend comes by.json>) |
+| Bonds: friend visit new day | `Bonds: friend visit new day` | [Bonds_ friend visit new day.json](<Bonds_ friend visit new day.json>) |
+| Clock: Advance Band | `Clock: Advance Band` | [Clock_ Advance Band.json](<Clock_ Advance Band.json>) |
+| Clock: Date Sync | `Clock: Date Sync` | [Clock_ Date Sync.json](<Clock_ Date Sync.json>) |
+| Clock: day numbers | `Clock: day numbers` | [Clock_ day numbers.json](<Clock_ day numbers.json>) |
 | Clock: day off | `Clock: day off` | [Clock_ day off.json](<Clock_ day off.json>) |
-| Clock: probe +1 | `Clock: probe +1` | [Clock_ probe +1.json](<Clock_ probe +1.json>) |
-| Clock: probe +16 | `Clock: probe +16` | [Clock_ probe +16.json](<Clock_ probe +16.json>) |
-| Clock: probe +2 | `Clock: probe +2` | [Clock_ probe +2.json](<Clock_ probe +2.json>) |
-| Clock: probe +32 | `Clock: probe +32` | [Clock_ probe +32.json](<Clock_ probe +32.json>) |
-| Clock: probe +4 | `Clock: probe +4` | [Clock_ probe +4.json](<Clock_ probe +4.json>) |
-| Clock: probe +64 | `Clock: probe +64` | [Clock_ probe +64.json](<Clock_ probe +64.json>) |
-| Clock: probe +8 | `Clock: probe +8` | [Clock_ probe +8.json](<Clock_ probe +8.json>) |
-| Clock: roll | `Clock: roll` | [Clock_ roll.json](<Clock_ roll.json>) |
+| Clock: native follow | `Clock: native follow` | [Clock_ native follow.json](<Clock_ native follow.json>) |
+| Clock: native sync | `Clock: native sync` | [Clock_ native sync.json](<Clock_ native sync.json>) |
+| Clock: new day off | `Clock: new day off` | [Clock_ new day off.json](<Clock_ new day off.json>) |
+| Clock: Night Catch-up | `Clock: Night Catch-up` | [Clock_ Night Catch-up.json](<Clock_ Night Catch-up.json>) |
+| Clock: Skip | `Clock: Skip` | [Clock_ Skip.json](<Clock_ Skip.json>) |
+| Clock: Skip held | `Clock: Skip held` | [Clock_ Skip held.json](<Clock_ Skip held.json>) |
+| Clock: Skip held [combat] | `Clock: Skip held [combat]` | [Clock_ Skip held [combat].json](<Clock_ Skip held [combat].json>) |
+| Clock: Sleep | `Clock: Sleep` | [Clock_ Sleep.json](<Clock_ Sleep.json>) |
+| Clock: Sleep [asked] | `Clock: Sleep [asked]` | [Clock_ Sleep [asked].json](<Clock_ Sleep [asked].json>) |
+| Clock: Sleep held | `Clock: Sleep held` | [Clock_ Sleep held.json](<Clock_ Sleep held.json>) |
+| Clock: Time Cue | `Clock: Time Cue` | [Clock_ Time Cue.json](<Clock_ Time Cue.json>) |
+| Clock: Time Line | `Clock: Time Line` | [Clock_ Time Line.json](<Clock_ Time Line.json>) |
+| Clock: Time Line Note | `Clock: Time Line Note` | [Clock_ Time Line Note.json](<Clock_ Time Line Note.json>) |
+| Combat: animals stay dead | `Combat: animals stay dead` | [Combat_ animals stay dead.json](<Combat_ animals stay dead.json>) |
+| Combat: Breaking Point aftermath | `Combat: Breaking Point aftermath` | [Combat_ Breaking Point aftermath.json](<Combat_ Breaking Point aftermath.json>) |
+| Combat: Breaking Point surge | `Combat: Breaking Point surge` | [Combat_ Breaking Point surge.json](<Combat_ Breaking Point surge.json>) |
+| Combat: fight director | `Combat: fight director` | [Combat_ fight director.json](<Combat_ fight director.json>) |
+| Combat: the downed stay down | `Combat: the downed stay down` | [Combat_ the downed stay down.json](<Combat_ the downed stay down.json>) |
+| Combat: turning points | `Combat: turning points` | [Combat_ turning points.json](<Combat_ turning points.json>) |
 | Credits: low | `Credits: low` | [Credits_ low.json](<Credits_ low.json>) |
 | Credits: mid | `Credits: mid` | [Credits_ mid.json](<Credits_ mid.json>) |
 | Credits: none | `Credits: none` | [Credits_ none.json](<Credits_ none.json>) |
@@ -68,6 +88,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Door: engage infinity_war | `Door: engage infinity_war` | [Door_ engage infinity_war.json](<Door_ engage infinity_war.json>) |
 | Door: engage invincible_war | `Door: engage invincible_war` | [Door_ engage invincible_war.json](<Door_ engage invincible_war.json>) |
 | Door: engage krakoan_schism | `Door: engage krakoan_schism` | [Door_ engage krakoan_schism.json](<Door_ engage krakoan_schism.json>) |
+| Door: engage reign_of_doom | `Door: engage reign_of_doom` | [Door_ engage reign_of_doom.json](<Door_ engage reign_of_doom.json>) |
 | Door: engage viltrumite_war | `Door: engage viltrumite_war` | [Door_ engage viltrumite_war.json](<Door_ engage viltrumite_war.json>) |
 | Door: flx_ne_incursion | `Door: flx_ne_incursion` | [Door_ flx_ne_incursion.json](<Door_ flx_ne_incursion.json>) |
 | Door: home brainiac_collection | `Door: home brainiac_collection` | [Door_ home brainiac_collection.json](<Door_ home brainiac_collection.json>) |
@@ -78,6 +99,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Door: home infinity_war | `Door: home infinity_war` | [Door_ home infinity_war.json](<Door_ home infinity_war.json>) |
 | Door: home invincible_war | `Door: home invincible_war` | [Door_ home invincible_war.json](<Door_ home invincible_war.json>) |
 | Door: home krakoan_schism | `Door: home krakoan_schism` | [Door_ home krakoan_schism.json](<Door_ home krakoan_schism.json>) |
+| Door: home reign_of_doom | `Door: home reign_of_doom` | [Door_ home reign_of_doom.json](<Door_ home reign_of_doom.json>) |
 | Door: home viltrumite_war | `Door: home viltrumite_war` | [Door_ home viltrumite_war.json](<Door_ home viltrumite_war.json>) |
 | Door: knock brainiac_collection | `Door: knock brainiac_collection` | [Door_ knock brainiac_collection.json](<Door_ knock brainiac_collection.json>) |
 | Door: knock civil_war | `Door: knock civil_war` | [Door_ knock civil_war.json](<Door_ knock civil_war.json>) |
@@ -87,6 +109,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Door: knock infinity_war | `Door: knock infinity_war` | [Door_ knock infinity_war.json](<Door_ knock infinity_war.json>) |
 | Door: knock invincible_war | `Door: knock invincible_war` | [Door_ knock invincible_war.json](<Door_ knock invincible_war.json>) |
 | Door: knock krakoan_schism | `Door: knock krakoan_schism` | [Door_ knock krakoan_schism.json](<Door_ knock krakoan_schism.json>) |
+| Door: knock reign_of_doom | `Door: knock reign_of_doom` | [Door_ knock reign_of_doom.json](<Door_ knock reign_of_doom.json>) |
 | Door: knock viltrumite_war | `Door: knock viltrumite_war` | [Door_ knock viltrumite_war.json](<Door_ knock viltrumite_war.json>) |
 | Door: place two_empires | `Door: place two_empires` | [Door_ place two_empires.json](<Door_ place two_empires.json>) |
 | Door: place urath | `Door: place urath` | [Door_ place urath.json](<Door_ place urath.json>) |
@@ -100,6 +123,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Event: slot 5 | `Event: slot 5` | [Event_ slot 5.json](<Event_ slot 5.json>) |
 | Event: slot 6 | `Event: slot 6` | [Event_ slot 6.json](<Event_ slot 6.json>) |
 | Event: slot busy | `Event: slot busy` | [Event_ slot busy.json](<Event_ slot busy.json>) |
+| Event: twins [10] | `Event: twins [10]` | [Event_ twins [10].json](<Event_ twins [10].json>) |
 | Event: twins [1] | `Event: twins [1]` | [Event_ twins [1].json](<Event_ twins [1].json>) |
 | Event: twins [2] | `Event: twins [2]` | [Event_ twins [2].json](<Event_ twins [2].json>) |
 | Event: twins [3] | `Event: twins [3]` | [Event_ twins [3].json](<Event_ twins [3].json>) |
@@ -132,12 +156,17 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Hide: hero lofts | `Hide: hero lofts` | [Hide_ hero lofts.json](<Hide_ hero lofts.json>) |
 | Hide: villain dens | `Hide: villain dens` | [Hide_ villain dens.json](<Hide_ villain dens.json>) |
 | Item: downed companion guard | `Item: downed companion guard` | [Item_ downed companion guard.json](<Item_ downed companion guard.json>) |
+| Item: one Godkiller | `Item: one Godkiller` | [Item_ one Godkiller.json](<Item_ one Godkiller.json>) |
+| Item: one Helm of Nabu | `Item: one Helm of Nabu` | [Item_ one Helm of Nabu.json](<Item_ one Helm of Nabu.json>) |
+| Item: one Lasso of Truth | `Item: one Lasso of Truth` | [Item_ one Lasso of Truth.json](<Item_ one Lasso of Truth.json>) |
 | Item: one Mind Stone | `Item: one Mind Stone` | [Item_ one Mind Stone.json](<Item_ one Mind Stone.json>) |
+| Item: one Mjolnir | `Item: one Mjolnir` | [Item_ one Mjolnir.json](<Item_ one Mjolnir.json>) |
 | Item: one Power Stone | `Item: one Power Stone` | [Item_ one Power Stone.json](<Item_ one Power Stone.json>) |
 | Item: one Reality Stone | `Item: one Reality Stone` | [Item_ one Reality Stone.json](<Item_ one Reality Stone.json>) |
 | Item: one Soul Stone | `Item: one Soul Stone` | [Item_ one Soul Stone.json](<Item_ one Soul Stone.json>) |
 | Item: one Space Stone | `Item: one Space Stone` | [Item_ one Space Stone.json](<Item_ one Space Stone.json>) |
 | Item: one Time Stone | `Item: one Time Stone` | [Item_ one Time Stone.json](<Item_ one Time Stone.json>) |
+| Item: one Vibranium Shield | `Item: one Vibranium Shield` | [Item_ one Vibranium Shield.json](<Item_ one Vibranium Shield.json>) |
 | Lane: inv_ne_coalition_first_contact home | `Lane: inv_ne_coalition_first_contact home` | [Lane_ inv_ne_coalition_first_contact home.json](<Lane_ inv_ne_coalition_first_contact home.json>) |
 | Lane: inv_ne_coalition_first_contact knock | `Lane: inv_ne_coalition_first_contact knock` | [Lane_ inv_ne_coalition_first_contact knock.json](<Lane_ inv_ne_coalition_first_contact knock.json>) |
 | Lane: inv_ne_flaxan_breach home | `Lane: inv_ne_flaxan_breach home` | [Lane_ inv_ne_flaxan_breach home.json](<Lane_ inv_ne_flaxan_breach home.json>) |
@@ -191,9 +220,68 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Lane: pass inv_ne_titan_territory | `Lane: pass inv_ne_titan_territory` | [Lane_ pass inv_ne_titan_territory.json](<Lane_ pass inv_ne_titan_territory.json>) |
 | Lane: pass inv_ne_viltrumite_flyover | `Lane: pass inv_ne_viltrumite_flyover` | [Lane_ pass inv_ne_viltrumite_flyover.json](<Lane_ pass inv_ne_viltrumite_flyover.json>) |
 | Lane: void inv_ne_coalition_first_contact | `Lane: void inv_ne_coalition_first_contact` | [Lane_ void inv_ne_coalition_first_contact.json](<Lane_ void inv_ne_coalition_first_contact.json>) |
-| Lane: void inv_ne_guardian_memorial | `Lane: void inv_ne_guardian_memorial` | [Lane_ void inv_ne_guardian_memorial.json](<Lane_ void inv_ne_guardian_memorial.json>) |
-| Lane: void inv_ne_omni_man_revelation | `Lane: void inv_ne_omni_man_revelation` | [Lane_ void inv_ne_omni_man_revelation.json](<Lane_ void inv_ne_omni_man_revelation.json>) |
-| Lane: void inv_ne_viltrumite_flyover | `Lane: void inv_ne_viltrumite_flyover` | [Lane_ void inv_ne_viltrumite_flyover.json](<Lane_ void inv_ne_viltrumite_flyover.json>) |
+| Lapse: After the Protocol | `Lapse: After the Protocol` | [Lapse_ After the Protocol.json](<Lapse_ After the Protocol.json>) |
+| Lapse: Alliance | `Lapse: Alliance` | [Lapse_ Alliance.json](<Lapse_ Alliance.json>) |
+| Lapse: Anti-Life Source | `Lapse: Anti-Life Source` | [Lapse_ Anti-Life Source.json](<Lapse_ Anti-Life Source.json>) |
+| Lapse: Black Order Contact | `Lapse: Black Order Contact` | [Lapse_ Black Order Contact.json](<Lapse_ Black Order Contact.json>) |
+| Lapse: Boom Tube Event | `Lapse: Boom Tube Event` | [Lapse_ Boom Tube Event.json](<Lapse_ Boom Tube Event.json>) |
+| Lapse: Brotherhood Overture | `Lapse: Brotherhood Overture` | [Lapse_ Brotherhood Overture.json](<Lapse_ Brotherhood Overture.json>) |
+| Lapse: Coalition Intelligence Run | `Lapse: Coalition Intelligence Run` | [Lapse_ Coalition Intelligence Run.json](<Lapse_ Coalition Intelligence Run.json>) |
+| Lapse: Council Break | `Lapse: Council Break` | [Lapse_ Council Break.json](<Lapse_ Council Break.json>) |
+| Lapse: Cult Cells | `Lapse: Cult Cells` | [Lapse_ Cult Cells.json](<Lapse_ Cult Cells.json>) |
+| Lapse: Drone Pattern | `Lapse: Drone Pattern` | [Lapse_ Drone Pattern.json](<Lapse_ Drone Pattern.json>) |
+| Lapse: Emma's Warning | `Lapse: Emma's Warning` | [Lapse_ Emma's Warning.json](<Lapse_ Emma's Warning.json>) |
+| Lapse: Final Approach | `Lapse: Final Approach` | [Lapse_ Final Approach.json](<Lapse_ Final Approach.json>) |
+| Lapse: First Contact | `Lapse: First Contact` | [Lapse_ First Contact.json](<Lapse_ First Contact.json>) |
+| Lapse: Five Breaches | `Lapse: Five Breaches` | [Lapse_ Five Breaches.json](<Lapse_ Five Breaches.json>) |
+| Lapse: Gate Politics | `Lapse: Gate Politics` | [Lapse_ Gate Politics.json](<Lapse_ Gate Politics.json>) |
+| Lapse: Genosha Protocol | `Lapse: Genosha Protocol` | [Lapse_ Genosha Protocol.json](<Lapse_ Genosha Protocol.json>) |
+| Lapse: Grid Seven-Nine | `Lapse: Grid Seven-Nine` | [Lapse_ Grid Seven-Nine.json](<Lapse_ Grid Seven-Nine.json>) |
+| Lapse: He Will Return | `Lapse: He Will Return` | [Lapse_ He Will Return.json](<Lapse_ He Will Return.json>) |
+| Lapse: Kryptonian Problem | `Lapse: Kryptonian Problem` | [Lapse_ Kryptonian Problem.json](<Lapse_ Kryptonian Problem.json>) |
+| Lapse: Last Stand on the Island | `Lapse: Last Stand on the Island` | [Lapse_ Last Stand on the Island.json](<Lapse_ Last Stand on the Island.json>) |
+| Lapse: Markovia Says No | `Lapse: Markovia Says No` | [Lapse_ Markovia Says No.json](<Lapse_ Markovia Says No.json>) |
+| Lapse: Night Harvest | `Lapse: Night Harvest` | [Lapse_ Night Harvest.json](<Lapse_ Night Harvest.json>) |
+| Lapse: No Signal | `Lapse: No Signal` | [Lapse_ No Signal.json](<Lapse_ No Signal.json>) |
+| Lapse: Push Apokolips Back | `Lapse: Push Apokolips Back` | [Lapse_ Push Apokolips Back.json](<Lapse_ Push Apokolips Back.json>) |
+| Lapse: Recovery Run | `Lapse: Recovery Run` | [Lapse_ Recovery Run.json](<Lapse_ Recovery Run.json>) |
+| Lapse: Sentinel Network Node | `Lapse: Sentinel Network Node` | [Lapse_ Sentinel Network Node.json](<Lapse_ Sentinel Network Node.json>) |
+| Lapse: Shielded Minds | `Lapse: Shielded Minds` | [Lapse_ Shielded Minds.json](<Lapse_ Shielded Minds.json>) |
+| Lapse: Shut Down the Network | `Lapse: Shut Down the Network` | [Lapse_ Shut Down the Network.json](<Lapse_ Shut Down the Network.json>) |
+| Lapse: Signal Lost | `Lapse: Signal Lost` | [Lapse_ Signal Lost.json](<Lapse_ Signal Lost.json>) |
+| Lapse: Stone Keeper | `Lapse: Stone Keeper` | [Lapse_ Stone Keeper.json](<Lapse_ Stone Keeper.json>) |
+| Lapse: Survive the First Strike | `Lapse: Survive the First Strike` | [Lapse_ Survive the First Strike.json](<Lapse_ Survive the First Strike.json>) |
+| Lapse: The Brainiac Collection | `Lapse: The Brainiac Collection` | [Lapse_ The Brainiac Collection.json](<Lapse_ The Brainiac Collection.json>) |
+| Lapse: The Civil War | `Lapse: The Civil War` | [Lapse_ The Civil War.json](<Lapse_ The Civil War.json>) |
+| Lapse: The Coordinating Intelligence | `Lapse: The Coordinating Intelligence` | [Lapse_ The Coordinating Intelligence.json](<Lapse_ The Coordinating Intelligence.json>) |
+| Lapse: The Cost of Sovereignty | `Lapse: The Cost of Sovereignty` | [Lapse_ The Cost of Sovereignty.json](<Lapse_ The Cost of Sovereignty.json>) |
+| Lapse: The Darkseid Invasion | `Lapse: The Darkseid Invasion` | [Lapse_ The Darkseid Invasion.json](<Lapse_ The Darkseid Invasion.json>) |
+| Lapse: The Dinosaurus Crisis | `Lapse: The Dinosaurus Crisis` | [Lapse_ The Dinosaurus Crisis.json](<Lapse_ The Dinosaurus Crisis.json>) |
+| Lapse: The Extinction Protocol | `Lapse: The Extinction Protocol` | [Lapse_ The Extinction Protocol.json](<Lapse_ The Extinction Protocol.json>) |
+| Lapse: The Impossible Solution | `Lapse: The Impossible Solution` | [Lapse_ The Impossible Solution.json](<Lapse_ The Impossible Solution.json>) |
+| Lapse: The Infinity War | `Lapse: The Infinity War` | [Lapse_ The Infinity War.json](<Lapse_ The Infinity War.json>) |
+| Lapse: The Invincible War | `Lapse: The Invincible War` | [Lapse_ The Invincible War.json](<Lapse_ The Invincible War.json>) |
+| Lapse: The Krakoan Schism | `Lapse: The Krakoan Schism` | [Lapse_ The Krakoan Schism.json](<Lapse_ The Krakoan Schism.json>) |
+| Lapse: The Last Argument | `Lapse: The Last Argument` | [Lapse_ The Last Argument.json](<Lapse_ The Last Argument.json>) |
+| Lapse: The Man in the Sweater | `Lapse: The Man in the Sweater` | [Lapse_ The Man in the Sweater.json](<Lapse_ The Man in the Sweater.json>) |
+| Lapse: The Price of Compliance | `Lapse: The Price of Compliance` | [Lapse_ The Price of Compliance.json](<Lapse_ The Price of Compliance.json>) |
+| Lapse: The Reign of Doom | `Lapse: The Reign of Doom` | [Lapse_ The Reign of Doom.json](<Lapse_ The Reign of Doom.json>) |
+| Lapse: The Resurrections We Don't Talk About | `Lapse: The Resurrections We Don't Talk About` | [Lapse_ The Resurrections We Don't Talk About.json](<Lapse_ The Resurrections We Don't Talk About.json>) |
+| Lapse: The Spider Problem | `Lapse: The Spider Problem` | [Lapse_ The Spider Problem.json](<Lapse_ The Spider Problem.json>) |
+| Lapse: The Splinter Speaks | `Lapse: The Splinter Speaks` | [Lapse_ The Splinter Speaks.json](<Lapse_ The Splinter Speaks.json>) |
+| Lapse: The Splinter War | `Lapse: The Splinter War` | [Lapse_ The Splinter War.json](<Lapse_ The Splinter War.json>) |
+| Lapse: The Trask Legacy | `Lapse: The Trask Legacy` | [Lapse_ The Trask Legacy.json](<Lapse_ The Trask Legacy.json>) |
+| Lapse: The Viltrumite War | `Lapse: The Viltrumite War` | [Lapse_ The Viltrumite War.json](<Lapse_ The Viltrumite War.json>) |
+| Lapse: The Vote | `Lapse: The Vote` | [Lapse_ The Vote.json](<Lapse_ The Vote.json>) |
+| Lapse: Three Signals | `Lapse: Three Signals` | [Lapse_ Three Signals.json](<Lapse_ Three Signals.json>) |
+| Lapse: Under Doomstadt | `Lapse: Under Doomstadt` | [Lapse_ Under Doomstadt.json](<Lapse_ Under Doomstadt.json>) |
+| Lapse: Under the Beam | `Lapse: Under the Beam` | [Lapse_ Under the Beam.json](<Lapse_ Under the Beam.json>) |
+| Lapse: Underground Signal | `Lapse: Underground Signal` | [Lapse_ Underground Signal.json](<Lapse_ Underground Signal.json>) |
+| Lapse: Unmasked | `Lapse: Unmasked` | [Lapse_ Unmasked.json](<Lapse_ Unmasked.json>) |
+| Lapse: War of the Two Empires | `Lapse: War of the Two Empires` | [Lapse_ War of the Two Empires.json](<Lapse_ War of the Two Empires.json>) |
+| Lapse: Weapon X Protocol One | `Lapse: Weapon X Protocol One` | [Lapse_ Weapon X Protocol One.json](<Lapse_ Weapon X Protocol One.json>) |
+| Lapse: What It Costs | `Lapse: What It Costs` | [Lapse_ What It Costs.json](<Lapse_ What It Costs.json>) |
+| Lapse: Wrong Place Right Time | `Lapse: Wrong Place Right Time` | [Lapse_ Wrong Place Right Time.json](<Lapse_ Wrong Place Right Time.json>) |
 | Level: Amazon | `Level: Amazon` | [Level_ Amazon.json](<Level_ Amazon.json>) |
 | Level: Asgardian | `Level: Asgardian` | [Level_ Asgardian.json](<Level_ Asgardian.json>) |
 | Level: Asgardian-Blooded | `Level: Asgardian-Blooded` | [Level_ Asgardian-Blooded.json](<Level_ Asgardian-Blooded.json>) |
@@ -298,6 +386,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Meter: Symbiote white | `Meter: Symbiote white` | [Meter_ Symbiote white.json](<Meter_ Symbiote white.json>) |
 | MP: sides may split [Civil War] | `MP: sides may split [Civil War]` | [MP_ sides may split [Civil War].json](<MP_ sides may split [Civil War].json>) |
 | MP: sides may split [Schism] | `MP: sides may split [Schism]` | [MP_ sides may split [Schism].json](<MP_ sides may split [Schism].json>) |
+| Night: can't sleep | `Night: can't sleep` | [Night_ can't sleep.json](<Night_ can't sleep.json>) |
 | Note: after A Pact with the Trickster | `Note: after A Pact with the Trickster` | [Note_ after A Pact with the Trickster.json](<Note_ after A Pact with the Trickster.json>) |
 | Note: after Aftermath of Xandar | `Note: after Aftermath of Xandar` | [Note_ after Aftermath of Xandar.json](<Note_ after Aftermath of Xandar.json>) |
 | Note: after Beat the Morning Edition | `Note: after Beat the Morning Edition` | [Note_ after Beat the Morning Edition.json](<Note_ after Beat the Morning Edition.json>) |
@@ -329,6 +418,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Offer note: Contain the Wrong Thing | `Offer note: Contain the Wrong Thing` | [Offer note_ Contain the Wrong Thing.json](<Offer note_ Contain the Wrong Thing.json>) |
 | Offer note: Crimson Cathedral | `Offer note: Crimson Cathedral` | [Offer note_ Crimson Cathedral.json](<Offer note_ Crimson Cathedral.json>) |
 | Offer note: Doom Strikes | `Offer note: Doom Strikes` | [Offer note_ Doom Strikes.json](<Offer note_ Doom Strikes.json>) |
+| Offer note: Doom's Engine | `Offer note: Doom's Engine` | [Offer note_ Doom's Engine.json](<Offer note_ Doom's Engine.json>) |
 | Offer note: Earn the Yellow Ring | `Offer note: Earn the Yellow Ring` | [Offer note_ Earn the Yellow Ring.json](<Offer note_ Earn the Yellow Ring.json>) |
 | Offer note: Echoes Through Time | `Offer note: Echoes Through Time` | [Offer note_ Echoes Through Time.json](<Offer note_ Echoes Through Time.json>) |
 | Offer note: Establish Cover Identity | `Offer note: Establish Cover Identity` | [Offer note_ Establish Cover Identity.json](<Offer note_ Establish Cover Identity.json>) |
@@ -366,6 +456,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Offer note: The Orb's Vault | `Offer note: The Orb's Vault` | [Offer note_ The Orb's Vault.json](<Offer note_ The Orb's Vault.json>) |
 | Offer note: The Other Vultures | `Offer note: The Other Vultures` | [Offer note_ The Other Vultures.json](<Offer note_ The Other Vultures.json>) |
 | Offer note: The Pilgrimage | `Offer note: The Pilgrimage` | [Offer note_ The Pilgrimage.json](<Offer note_ The Pilgrimage.json>) |
+| Offer note: The Remade City | `Offer note: The Remade City` | [Offer note_ The Remade City.json](<Offer note_ The Remade City.json>) |
 | Offer note: The Sorcerer's Question | `Offer note: The Sorcerer's Question` | [Offer note_ The Sorcerer's Question.json](<Offer note_ The Sorcerer's Question.json>) |
 | Offer note: The Stand or the Snap | `Offer note: The Stand or the Snap` | [Offer note_ The Stand or the Snap.json](<Offer note_ The Stand or the Snap.json>) |
 | Offer note: The Trickster's Trail | `Offer note: The Trickster's Trail` | [Offer note_ The Trickster's Trail.json](<Offer note_ The Trickster's Trail.json>) |
@@ -443,6 +534,14 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Offer: Wakandan Prototype Drift | `Offer: Wakandan Prototype Drift` | [Offer_ Wakandan Prototype Drift.json](<Offer_ Wakandan Prototype Drift.json>) |
 | Offer: Walls Have Politics | `Offer: Walls Have Politics` | [Offer_ Walls Have Politics.json](<Offer_ Walls Have Politics.json>) |
 | Offer: Watchtower Quiet Flag | `Offer: Watchtower Quiet Flag` | [Offer_ Watchtower Quiet Flag.json](<Offer_ Watchtower Quiet Flag.json>) |
+| Outcome: The Guardians Are Dead [Aquarus] | `Outcome: The Guardians Are Dead [Aquarus]` | [Outcome_ The Guardians Are Dead [Aquarus].json](<Outcome_ The Guardians Are Dead [Aquarus].json>) |
+| Outcome: The Guardians Are Dead [Darkwing] | `Outcome: The Guardians Are Dead [Darkwing]` | [Outcome_ The Guardians Are Dead [Darkwing].json](<Outcome_ The Guardians Are Dead [Darkwing].json>) |
+| Outcome: The Guardians Are Dead [Green Ghost] | `Outcome: The Guardians Are Dead [Green Ghost]` | [Outcome_ The Guardians Are Dead [Green Ghost].json](<Outcome_ The Guardians Are Dead [Green Ghost].json>) |
+| Outcome: The Guardians Are Dead [Martian Man] | `Outcome: The Guardians Are Dead [Martian Man]` | [Outcome_ The Guardians Are Dead [Martian Man].json](<Outcome_ The Guardians Are Dead [Martian Man].json>) |
+| Outcome: The Guardians Are Dead [Red Rush] | `Outcome: The Guardians Are Dead [Red Rush]` | [Outcome_ The Guardians Are Dead [Red Rush].json](<Outcome_ The Guardians Are Dead [Red Rush].json>) |
+| Outcome: The Guardians Are Dead [The Immortal] | `Outcome: The Guardians Are Dead [The Immortal]` | [Outcome_ The Guardians Are Dead [The Immortal].json](<Outcome_ The Guardians Are Dead [The Immortal].json>) |
+| Outcome: The Guardians Are Dead [War Woman] | `Outcome: The Guardians Are Dead [War Woman]` | [Outcome_ The Guardians Are Dead [War Woman].json](<Outcome_ The Guardians Are Dead [War Woman].json>) |
+| Outcome: The Guardians Are Dead done | `Outcome: The Guardians Are Dead done` | [Outcome_ The Guardians Are Dead done.json](<Outcome_ The Guardians Are Dead done.json>) |
 | Pace: derive action | `Pace: derive action` | [Pace_ derive action.json](<Pace_ derive action.json>) |
 | Pace: derive crisis | `Pace: derive crisis` | [Pace_ derive crisis.json](<Pace_ derive crisis.json>) |
 | Pace: derive invincible lane | `Pace: derive invincible lane` | [Pace_ derive invincible lane.json](<Pace_ derive invincible lane.json>) |
@@ -531,6 +630,11 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Resume: iw_ne_thanos_close | `Resume: iw_ne_thanos_close` | [Resume_ iw_ne_thanos_close.json](<Resume_ iw_ne_thanos_close.json>) |
 | Resume: iw_ne_the_snap | `Resume: iw_ne_the_snap` | [Resume_ iw_ne_the_snap.json](<Resume_ iw_ne_the_snap.json>) |
 | Resume: iw_ne_watcher_appears | `Resume: iw_ne_watcher_appears` | [Resume_ iw_ne_watcher_appears.json](<Resume_ iw_ne_watcher_appears.json>) |
+| Resume: rod_ne_aftermath | `Resume: rod_ne_aftermath` | [Resume_ rod_ne_aftermath.json](<Resume_ rod_ne_aftermath.json>) |
+| Resume: rod_ne_engine | `Resume: rod_ne_engine` | [Resume_ rod_ne_engine.json](<Resume_ rod_ne_engine.json>) |
+| Resume: rod_ne_remade | `Resume: rod_ne_remade` | [Resume_ rod_ne_remade.json](<Resume_ rod_ne_remade.json>) |
+| Resume: rod_ne_roster | `Resume: rod_ne_roster` | [Resume_ rod_ne_roster.json](<Resume_ rod_ne_roster.json>) |
+| Resume: rod_ne_terms | `Resume: rod_ne_terms` | [Resume_ rod_ne_terms.json](<Resume_ rod_ne_terms.json>) |
 | Resume: schism_ne_commit_council | `Resume: schism_ne_commit_council` | [Resume_ schism_ne_commit_council.json](<Resume_ schism_ne_commit_council.json>) |
 | Resume: schism_ne_commit_splinter | `Resume: schism_ne_commit_splinter` | [Resume_ schism_ne_commit_splinter.json](<Resume_ schism_ne_commit_splinter.json>) |
 | Resume: schism_ne_cost_counted | `Resume: schism_ne_cost_counted` | [Resume_ schism_ne_cost_counted.json](<Resume_ schism_ne_cost_counted.json>) |
@@ -560,7 +664,6 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Role: new day | `Role: new day` | [Role_ new day.json](<Role_ new day.json>) |
 | Setup: cleanup | `Setup: cleanup` | [Setup_ cleanup.json](<Setup_ cleanup.json>) |
 | Setup: clock start | `Setup: clock start` | [Setup_ clock start.json](<Setup_ clock start.json>) |
-| Setup: date note | `Setup: date note` | [Setup_ date note.json](<Setup_ date note.json>) |
 | Setup: gear Armor-Piercing Rifle | `Setup: gear Armor-Piercing Rifle` | [Setup_ gear Armor-Piercing Rifle.json](<Setup_ gear Armor-Piercing Rifle.json>) |
 | Setup: gear Ballistic Vest | `Setup: gear Ballistic Vest` | [Setup_ gear Ballistic Vest.json](<Setup_ gear Ballistic Vest.json>) |
 | Setup: gear Godkiller | `Setup: gear Godkiller` | [Setup_ gear Godkiller.json](<Setup_ gear Godkiller.json>) |
@@ -623,6 +726,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Setup: start Gotham Probation Night | `Setup: start Gotham Probation Night` | [Setup_ start Gotham Probation Night.json](<Setup_ start Gotham Probation Night.json>) |
 | Setup: start Green Lantern Sector Assignment | `Setup: start Green Lantern Sector Assignment` | [Setup_ start Green Lantern Sector Assignment.json](<Setup_ start Green Lantern Sector Assignment.json>) |
 | Setup: start Guardians of the Globe Tryouts | `Setup: start Guardians of the Globe Tryouts` | [Setup_ start Guardians of the Globe Tryouts.json](<Setup_ start Guardians of the Globe Tryouts.json>) |
+| Setup: start Guest of Latveria | `Setup: start Guest of Latveria` | [Setup_ start Guest of Latveria.json](<Setup_ start Guest of Latveria.json>) |
 | Setup: start Guest of the Golden Hall | `Setup: start Guest of the Golden Hall` | [Setup_ start Guest of the Golden Hall.json](<Setup_ start Guest of the Golden Hall.json>) |
 | Setup: start H.I.V.E. Academy Intake | `Setup: start H.I.V.E. Academy Intake` | [Setup_ start H.I.V.E. Academy Intake.json](<Setup_ start H.I.V.E. Academy Intake.json>) |
 | Setup: start Hall of Justice Open House | `Setup: start Hall of Justice Open House` | [Setup_ start Hall of Justice Open House.json](<Setup_ start Hall of Justice Open House.json>) |
@@ -711,6 +815,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Stage quests: krakoan_schism council_break | `Stage quests: krakoan_schism council_break` | [Stage quests_ krakoan_schism council_break.json](<Stage quests_ krakoan_schism council_break.json>) |
 | Stage quests: krakoan_schism fracture | `Stage quests: krakoan_schism fracture` | [Stage quests_ krakoan_schism fracture.json](<Stage quests_ krakoan_schism fracture.json>) |
 | Stage quests: krakoan_schism resolution | `Stage quests: krakoan_schism resolution` | [Stage quests_ krakoan_schism resolution.json](<Stage quests_ krakoan_schism resolution.json>) |
+| Stage quests: reign_of_doom remade | `Stage quests: reign_of_doom remade` | [Stage quests_ reign_of_doom remade.json](<Stage quests_ reign_of_doom remade.json>) |
+| Stage quests: reign_of_doom terms | `Stage quests: reign_of_doom terms` | [Stage quests_ reign_of_doom terms.json](<Stage quests_ reign_of_doom terms.json>) |
 | Stage quests: snapState snapped | `Stage quests: snapState snapped` | [Stage quests_ snapState snapped.json](<Stage quests_ snapState snapped.json>) |
 | Stage quests: snapState survived | `Stage quests: snapState survived` | [Stage quests_ snapState survived.json](<Stage quests_ snapState survived.json>) |
 | Stage: bi_ne_start_kryptonian_problem | `Stage: bi_ne_start_kryptonian_problem` | [Stage_ bi_ne_start_kryptonian_problem.json](<Stage_ bi_ne_start_kryptonian_problem.json>) |
@@ -730,6 +836,10 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Stage: din_advance_catastrophe | `Stage: din_advance_catastrophe` | [Stage_ din_advance_catastrophe.json](<Stage_ din_advance_catastrophe.json>) |
 | Stage: din_advance_judgment | `Stage: din_advance_judgment` | [Stage_ din_advance_judgment.json](<Stage_ din_advance_judgment.json>) |
 | Stage: din_arc_resolve | `Stage: din_arc_resolve` | [Stage_ din_arc_resolve.json](<Stage_ din_arc_resolve.json>) |
+| Stage: doom engine | `Stage: doom engine` | [Stage_ doom engine.json](<Stage_ doom engine.json>) |
+| Stage: doom remade | `Stage: doom remade` | [Stage_ doom remade.json](<Stage_ doom remade.json>) |
+| Stage: doom resolve | `Stage: doom resolve` | [Stage_ doom resolve.json](<Stage_ doom resolve.json>) |
+| Stage: doom terms | `Stage: doom terms` | [Stage_ doom terms.json](<Stage_ doom terms.json>) |
 | Stage: ds_ne_start_antilife_broadcast | `Stage: ds_ne_start_antilife_broadcast` | [Stage_ ds_ne_start_antilife_broadcast.json](<Stage_ ds_ne_start_antilife_broadcast.json>) |
 | Stage: extinction activation | `Stage: extinction activation` | [Stage_ extinction activation.json](<Stage_ extinction activation.json>) |
 | Stage: extinction endgame | `Stage: extinction endgame` | [Stage_ extinction endgame.json](<Stage_ extinction endgame.json>) |
@@ -769,7 +879,38 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Stage: zv resolved | `Stage: zv resolved` | [Stage_ zv resolved.json](<Stage_ zv resolved.json>) |
 | Stage: zv submission | `Stage: zv submission` | [Stage_ zv submission.json](<Stage_ zv submission.json>) |
 | Stage: zv war | `Stage: zv war` | [Stage_ zv war.json](<Stage_ zv war.json>) |
+| Training: progress shows | `Training: progress shows` | [Training_ progress shows.json](<Training_ progress shows.json>) |
+| Travel: gateway Chicago City Limits | `Travel: gateway Chicago City Limits` | [Travel_ gateway Chicago City Limits.json](<Travel_ gateway Chicago City Limits.json>) |
+| Travel: gateway Gotham City Limits | `Travel: gateway Gotham City Limits` | [Travel_ gateway Gotham City Limits.json](<Travel_ gateway Gotham City Limits.json>) |
+| Travel: gateway Metropolis City Limits | `Travel: gateway Metropolis City Limits` | [Travel_ gateway Metropolis City Limits.json](<Travel_ gateway Metropolis City Limits.json>) |
+| Travel: gateway New York City Limits | `Travel: gateway New York City Limits` | [Travel_ gateway New York City Limits.json](<Travel_ gateway New York City Limits.json>) |
+| Travel: go home | `Travel: go home` | [Travel_ go home.json](<Travel_ go home.json>) |
+| Travel: go home [Chicago] | `Travel: go home [Chicago]` | [Travel_ go home [Chicago].json](<Travel_ go home [Chicago].json>) |
+| Travel: go home [Metropolis] | `Travel: go home [Metropolis]` | [Travel_ go home [Metropolis].json](<Travel_ go home [Metropolis].json>) |
 | Travel: resolver | `Travel: resolver` | [Travel_ resolver.json](<Travel_ resolver.json>) |
+| Travel: resolver [layers] | `Travel: resolver [layers]` | [Travel_ resolver [layers].json](<Travel_ resolver [layers].json>) |
+| Travel: table | `Travel: table` | [Travel_ table.json](<Travel_ table.json>) |
+| Travel: table [earth] | `Travel: table [earth]` | [Travel_ table [earth].json](<Travel_ table [earth].json>) |
+| Travel: way wayOrbit [Arcane Sorcery] | `Travel: way wayOrbit [Arcane Sorcery]` | [Travel_ way wayOrbit [Arcane Sorcery].json](<Travel_ way wayOrbit [Arcane Sorcery].json>) |
+| Travel: way wayOrbit [Chaos Hexcraft] | `Travel: way wayOrbit [Chaos Hexcraft]` | [Travel_ way wayOrbit [Chaos Hexcraft].json](<Travel_ way wayOrbit [Chaos Hexcraft].json>) |
+| Travel: way wayOrbit [Cosmic Channel] | `Travel: way wayOrbit [Cosmic Channel]` | [Travel_ way wayOrbit [Cosmic Channel].json](<Travel_ way wayOrbit [Cosmic Channel].json>) |
+| Travel: way wayOrbit [Custom Powerset] | `Travel: way wayOrbit [Custom Powerset]` | [Travel_ way wayOrbit [Custom Powerset].json](<Travel_ way wayOrbit [Custom Powerset].json>) |
+| Travel: way wayOrbit [Demonic Sorcery] | `Travel: way wayOrbit [Demonic Sorcery]` | [Travel_ way wayOrbit [Demonic Sorcery].json](<Travel_ way wayOrbit [Demonic Sorcery].json>) |
+| Travel: way wayOrbit [Divine Lightning Channeling] | `Travel: way wayOrbit [Divine Lightning Channeling]` | [Travel_ way wayOrbit [Divine Lightning Channeling].json](<Travel_ way wayOrbit [Divine Lightning Channeling].json>) |
+| Travel: way wayOrbit [Gravity Control] | `Travel: way wayOrbit [Gravity Control]` | [Travel_ way wayOrbit [Gravity Control].json](<Travel_ way wayOrbit [Gravity Control].json>) |
+| Travel: way wayOrbit [Magnetic Control] | `Travel: way wayOrbit [Magnetic Control]` | [Travel_ way wayOrbit [Magnetic Control].json](<Travel_ way wayOrbit [Magnetic Control].json>) |
+| Travel: way wayOrbit [Molecular Transmutation] | `Travel: way wayOrbit [Molecular Transmutation]` | [Travel_ way wayOrbit [Molecular Transmutation].json](<Travel_ way wayOrbit [Molecular Transmutation].json>) |
+| Travel: way wayOrbit [Phoenix Force] | `Travel: way wayOrbit [Phoenix Force]` | [Travel_ way wayOrbit [Phoenix Force].json](<Travel_ way wayOrbit [Phoenix Force].json>) |
+| Travel: way wayOrbit [Portal Walking] | `Travel: way wayOrbit [Portal Walking]` | [Travel_ way wayOrbit [Portal Walking].json](<Travel_ way wayOrbit [Portal Walking].json>) |
+| Travel: way wayOrbit [Psionics] | `Travel: way wayOrbit [Psionics]` | [Travel_ way wayOrbit [Psionics].json](<Travel_ way wayOrbit [Psionics].json>) |
+| Travel: way wayOrbit [Scarab Bond] | `Travel: way wayOrbit [Scarab Bond]` | [Travel_ way wayOrbit [Scarab Bond].json](<Travel_ way wayOrbit [Scarab Bond].json>) |
+| Travel: way wayOrbit [Smart Atom Affinity] | `Travel: way wayOrbit [Smart Atom Affinity]` | [Travel_ way wayOrbit [Smart Atom Affinity].json](<Travel_ way wayOrbit [Smart Atom Affinity].json>) |
+| Travel: way wayOrbit [Spectre Host] | `Travel: way wayOrbit [Spectre Host]` | [Travel_ way wayOrbit [Spectre Host].json](<Travel_ way wayOrbit [Spectre Host].json>) |
+| Travel: way wayOrbit [Synthetic Body Network] | `Travel: way wayOrbit [Synthetic Body Network]` | [Travel_ way wayOrbit [Synthetic Body Network].json](<Travel_ way wayOrbit [Synthetic Body Network].json>) |
+| Travel: way wayOrbit [Tech Jacket Bond] | `Travel: way wayOrbit [Tech Jacket Bond]` | [Travel_ way wayOrbit [Tech Jacket Bond].json](<Travel_ way wayOrbit [Tech Jacket Bond].json>) |
+| Travel: way wayOrbit [Telekinesis] | `Travel: way wayOrbit [Telekinesis]` | [Travel_ way wayOrbit [Telekinesis].json](<Travel_ way wayOrbit [Telekinesis].json>) |
+| Travel: way wayOrbit [Teleportation] | `Travel: way wayOrbit [Teleportation]` | [Travel_ way wayOrbit [Teleportation].json](<Travel_ way wayOrbit [Teleportation].json>) |
+| Travel: way wayOrbit [Viltrumite Recovery] | `Travel: way wayOrbit [Viltrumite Recovery]` | [Travel_ way wayOrbit [Viltrumite Recovery].json](<Travel_ way wayOrbit [Viltrumite Recovery].json>) |
 | Travel: way wayRealms [Arcane Sorcery] | `Travel: way wayRealms [Arcane Sorcery]` | [Travel_ way wayRealms [Arcane Sorcery].json](<Travel_ way wayRealms [Arcane Sorcery].json>) |
 | Travel: way wayRealms [Cosmic Cube] | `Travel: way wayRealms [Cosmic Cube]` | [Travel_ way wayRealms [Cosmic Cube].json](<Travel_ way wayRealms [Cosmic Cube].json>) |
 | Travel: way wayRealms [Mjolnir] | `Travel: way wayRealms [Mjolnir]` | [Travel_ way wayRealms [Mjolnir].json](<Travel_ way wayRealms [Mjolnir].json>) |
@@ -815,3 +956,5 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Travel: way wayStars [Yellow Power Ring] | `Travel: way wayStars [Yellow Power Ring]` | [Travel_ way wayStars [Yellow Power Ring].json](<Travel_ way wayStars [Yellow Power Ring].json>) |
 | Travel: way wayStars [Yellow Ring Bearer] | `Travel: way wayStars [Yellow Ring Bearer]` | [Travel_ way wayStars [Yellow Ring Bearer].json](<Travel_ way wayStars [Yellow Ring Bearer].json>) |
 | Travel: wilderness | `Travel: wilderness` | [Travel_ wilderness.json](<Travel_ wilderness.json>) |
+| Turn: watch | `Turn: watch` | [Turn_ watch.json](<Turn_ watch.json>) |
+| Version check: build 2026-11-16.ee7757 | `Version check: build 2026-11-16.ee7757` | [Version check_ build 2026-11-16.ee7757.json](<Version check_ build 2026-11-16.ee7757.json>) |

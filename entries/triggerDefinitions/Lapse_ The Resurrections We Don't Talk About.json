@@ -1,0 +1,30 @@
+{
+  "Lapse: The Resurrections We Don't Talk About": {
+    "name": "Lapse: The Resurrections We Don't Talk About",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "schismStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Resurrections We Don't Talk About",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"The Resurrections We Don't Talk About\" is over: the Krakoan Schism ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "The Resurrections We Don't Talk About"
+      }
+    ]
+  }
+}

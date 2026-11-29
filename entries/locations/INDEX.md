@@ -1,4 +1,4 @@
-# locations: 254 entries (11.16)
+# locations: 274 entries (11.28)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -10,6 +10,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Annihilus Negative Zone Throne | `Annihilus Negative Zone Throne` | [Annihilus Negative Zone Throne.json](<Annihilus Negative Zone Throne.json>) |
 | Anti-Matter Citadel | `Anti-Matter Citadel` | [Anti-Matter Citadel.json](<Anti-Matter Citadel.json>) |
 | Apocalypse's Celestial Fortress | `Apocalypse's Celestial Fortress` | [Apocalypse's Celestial Fortress.json](<Apocalypse's Celestial Fortress.json>) |
+| Apokolips Orbit | `Apokolips Orbit` | [Apokolips Orbit.json](<Apokolips Orbit.json>) |
 | Arbitration Vault | `Arbitration Vault` | [Arbitration Vault.json](<Arbitration Vault.json>) |
 | Arkham Asylum | `Arkham Asylum` | [Arkham Asylum.json](<Arkham Asylum.json>) |
 | Armagetto | `Armagetto` | [Armagetto.json](<Armagetto.json>) |
@@ -41,8 +42,10 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Central City | `Central City` | [Central City.json](<Central City.json>) |
 | Central Power Battery | `Central Power Battery` | [Central Power Battery.json](<Central Power Battery.json>) |
 | Chandilar | `Chandilar` | [Chandilar.json](<Chandilar.json>) |
+| Chandilar Orbit | `Chandilar Orbit` | [Chandilar Orbit.json](<Chandilar Orbit.json>) |
 | Checkmate Bastion | `Checkmate Bastion` | [Checkmate Bastion.json](<Checkmate Bastion.json>) |
 | Chicago | `Chicago` | [Chicago.json](<Chicago.json>) |
+| Chicago City Limits | `Chicago City Limits` | [Chicago City Limits.json](<Chicago City Limits.json>) |
 | Chicago Underbridge Chop Shop | `Chicago Underbridge Chop Shop` | [Chicago Underbridge Chop Shop.json](<Chicago Underbridge Chop Shop.json>) |
 | Choir Docks | `Choir Docks` | [Choir Docks.json](<Choir Docks.json>) |
 | Chronopolis | `Chronopolis` | [Chronopolis.json](<Chronopolis.json>) |
@@ -51,6 +54,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Clark and Lois Residence | `Clark and Lois Residence` | [Clark and Lois Residence.json](<Clark and Lois Residence.json>) |
 | Coalition Command Station | `Coalition Command Station` | [Coalition Command Station.json](<Coalition Command Station.json>) |
 | Coast City | `Coast City` | [Coast City.json](<Coast City.json>) |
+| Colu Orbit | `Colu Orbit` | [Colu Orbit.json](<Colu Orbit.json>) |
 | Colu Prime | `Colu Prime` | [Colu Prime.json](<Colu Prime.json>) |
 | Concord Hall | `Concord Hall` | [Concord Hall.json](<Concord Hall.json>) |
 | Conversion Fields | `Conversion Fields` | [Conversion Fields.json](<Conversion Fields.json>) |
@@ -67,6 +71,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Dominion Command World | `Dominion Command World` | [Dominion Command World.json](<Dominion Command World.json>) |
 | Doom Manor | `Doom Manor` | [Doom Manor.json](<Doom Manor.json>) |
 | Dread Citadel | `Dread Citadel` | [Dread Citadel.json](<Dread Citadel.json>) |
+| Earth Orbit | `Earth Orbit` | [Earth Orbit.json](<Earth Orbit.json>) |
 | Echo Bastion | `Echo Bastion` | [Echo Bastion.json](<Echo Bastion.json>) |
 | Embassy Halo | `Embassy Halo` | [Embassy Halo.json](<Embassy Halo.json>) |
 | Empire State University | `Empire State University` | [Empire State University.json](<Empire State University.json>) |
@@ -85,6 +90,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Genosha | `Genosha` | [Genosha.json](<Genosha.json>) |
 | Gorilla City | `Gorilla City` | [Gorilla City.json](<Gorilla City.json>) |
 | Gotham City | `Gotham City` | [Gotham City.json](<Gotham City.json>) |
+| Gotham City Limits | `Gotham City Limits` | [Gotham City Limits.json](<Gotham City Limits.json>) |
 | Gotham Narrows Backroom Den | `Gotham Narrows Backroom Den` | [Gotham Narrows Backroom Den.json](<Gotham Narrows Backroom Den.json>) |
 | Grand Foundry | `Grand Foundry` | [Grand Foundry.json](<Grand Foundry.json>) |
 | Grayson Family Residence | `Grayson Family Residence` | [Grayson Family Residence.json](<Grayson Family Residence.json>) |
@@ -93,6 +99,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Guardians of the Globe Headquarters | `Guardians of the Globe Headquarters` | [Guardians of the Globe Headquarters.json](<Guardians of the Globe Headquarters.json>) |
 | Guardians' Citadel | `Guardians' Citadel` | [Guardians' Citadel.json](<Guardians' Citadel.json>) |
 | H.I.V.E. Academy | `H.I.V.E. Academy` | [H.I.V.E. Academy.json](<H.I.V.E. Academy.json>) |
+| Hala Orbit | `Hala Orbit` | [Hala Orbit.json](<Hala Orbit.json>) |
 | Hala Prime | `Hala Prime` | [Hala Prime.json](<Hala Prime.json>) |
 | Hall of Accusers | `Hall of Accusers` | [Hall of Accusers.json](<Hall of Accusers.json>) |
 | Hall of Doom | `Hall of Doom` | [Hall of Doom.json](<Hall of Doom.json>) |
@@ -130,10 +137,12 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Machine Head Tower | `Machine Head Tower` | [Machine Head Tower.json](<Machine Head Tower.json>) |
 | Madripoor | `Madripoor` | [Madripoor.json](<Madripoor.json>) |
 | Markovia | `Markovia` | [Markovia.json](<Markovia.json>) |
+| Mars Orbit | `Mars Orbit` | [Mars Orbit.json](<Mars Orbit.json>) |
 | Martian Underground City | `Martian Underground City` | [Martian Underground City.json](<Martian Underground City.json>) |
 | Massachusetts Academy | `Massachusetts Academy` | [Massachusetts Academy.json](<Massachusetts Academy.json>) |
 | Metropolis | `Metropolis` | [Metropolis.json](<Metropolis.json>) |
 | Metropolis Beacon Loft | `Metropolis Beacon Loft` | [Metropolis Beacon Loft.json](<Metropolis Beacon Loft.json>) |
+| Metropolis City Limits | `Metropolis City Limits` | [Metropolis City Limits.json](<Metropolis City Limits.json>) |
 | Midway City | `Midway City` | [Midway City.json](<Midway City.json>) |
 | Mirror Wastes | `Mirror Wastes` | [Mirror Wastes.json](<Mirror Wastes.json>) |
 | Monster Isle | `Monster Isle` | [Monster Isle.json](<Monster Isle.json>) |
@@ -144,14 +153,17 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Nanda Parbat | `Nanda Parbat` | [Nanda Parbat.json](<Nanda Parbat.json>) |
 | National City | `National City` | [National City.json](<National City.json>) |
 | New Carthage, New York | `New Carthage, New York` | [New Carthage, New York.json](<New Carthage, New York.json>) |
+| New Genesis Orbit | `New Genesis Orbit` | [New Genesis Orbit.json](<New Genesis Orbit.json>) |
 | New Orleans | `New Orleans` | [New Orleans.json](<New Orleans.json>) |
 | New Venice | `New Venice` | [New Venice.json](<New Venice.json>) |
 | New York City | `New York City` | [New York City.json](<New York City.json>) |
+| New York City Limits | `New York City Limits` | [New York City Limits.json](<New York City Limits.json>) |
 | New York Riverside Garage | `New York Riverside Garage` | [New York Riverside Garage.json](<New York Riverside Garage.json>) |
 | Noonan's Bar | `Noonan's Bar` | [Noonan's Bar.json](<Noonan's Bar.json>) |
 | Nova Command | `Nova Command` | [Nova Command.json](<Nova Command.json>) |
 | Nth Metal Foundries | `Nth Metal Foundries` | [Nth Metal Foundries.json](<Nth Metal Foundries.json>) |
 | Null Expanse | `Null Expanse` | [Null Expanse.json](<Null Expanse.json>) |
+| Oa Orbit | `Oa Orbit` | [Oa Orbit.json](<Oa Orbit.json>) |
 | Oblivion Bar | `Oblivion Bar` | [Oblivion Bar.json](<Oblivion Bar.json>) |
 | Occupation Spire | `Occupation Spire` | [Occupation Spire.json](<Occupation Spire.json>) |
 | Olympus | `Olympus` | [Olympus.json](<Olympus.json>) |
@@ -199,6 +211,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Smallville | `Smallville` | [Smallville.json](<Smallville.json>) |
 | Soul Forge | `Soul Forge` | [Soul Forge.json](<Soul Forge.json>) |
 | Soul World | `Soul World` | [Soul World.json](<Soul World.json>) |
+| Spartax Orbit | `Spartax Orbit` | [Spartax Orbit.json](<Spartax Orbit.json>) |
 | St. Roch | `St. Roch` | [St. Roch.json](<St. Roch.json>) |
 | Star City | `Star City` | [Star City.json](<Star City.json>) |
 | Star Harbor of Tamaran | `Star Harbor of Tamaran` | [Star Harbor of Tamaran.json](<Star Harbor of Tamaran.json>) |
@@ -211,10 +224,14 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Symkaria | `Symkaria` | [Symkaria.json](<Symkaria.json>) |
 | Tailor Shoppe | `Tailor Shoppe` | [Tailor Shoppe.json](<Tailor Shoppe.json>) |
 | Talescria | `Talescria` | [Talescria.json](<Talescria.json>) |
+| Talescria Orbit | `Talescria Orbit` | [Talescria Orbit.json](<Talescria Orbit.json>) |
+| Tamaran Orbit | `Tamaran Orbit` | [Tamaran Orbit.json](<Tamaran Orbit.json>) |
 | Tamaranean Palace | `Tamaranean Palace` | [Tamaranean Palace.json](<Tamaranean Palace.json>) |
+| Tarnax Orbit | `Tarnax Orbit` | [Tarnax Orbit.json](<Tarnax Orbit.json>) |
 | Teen Team Base | `Teen Team Base` | [Teen Team Base.json](<Teen Team Base.json>) |
 | Temple of Khonshu | `Temple of Khonshu` | [Temple of Khonshu.json](<Temple of Khonshu.json>) |
 | Test | `Test` | [Test.json](<Test.json>) |
+| Thanagar Orbit | `Thanagar Orbit` | [Thanagar Orbit.json](<Thanagar Orbit.json>) |
 | Thanagar Prime | `Thanagar Prime` | [Thanagar Prime.json](<Thanagar Prime.json>) |
 | The Block | `The Block` | [The Block.json](<The Block.json>) |
 | The Moon | `The Moon` | [The Moon.json](<The Moon.json>) |
@@ -239,6 +256,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Vaults of the Norns | `Vaults of the Norns` | [Vaults of the Norns.json](<Vaults of the Norns.json>) |
 | Veil Fleet Docks | `Veil Fleet Docks` | [Veil Fleet Docks.json](<Veil Fleet Docks.json>) |
 | Viltrum | `Viltrum` | [Viltrum.json](<Viltrum.json>) |
+| Viltrum Orbit | `Viltrum Orbit` | [Viltrum Orbit.json](<Viltrum Orbit.json>) |
 | Viltrumite Warship Dominion | `Viltrumite Warship Dominion` | [Viltrumite Warship Dominion.json](<Viltrumite Warship Dominion.json>) |
 | Vlatava | `Vlatava` | [Vlatava.json](<Vlatava.json>) |
 | Vormir | `Vormir` | [Vormir.json](<Vormir.json>) |
@@ -252,9 +270,11 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Weapon X Facility — Alberta | `Weapon X Facility — Alberta` | [Weapon X Facility — Alberta.json](<Weapon X Facility — Alberta.json>) |
 | Worldmind Vault | `Worldmind Vault` | [Worldmind Vault.json](<Worldmind Vault.json>) |
 | Wyoming Missile Base | `Wyoming Missile Base` | [Wyoming Missile Base.json](<Wyoming Missile Base.json>) |
+| Xandar Orbit | `Xandar Orbit` | [Xandar Orbit.json](<Xandar Orbit.json>) |
 | Xandar Prime | `Xandar Prime` | [Xandar Prime.json](<Xandar Prime.json>) |
 | Xavier Institute | `Xavier Institute` | [Xavier Institute.json](<Xavier Institute.json>) |
 | Xebel | `Xebel` | [Xebel.json](<Xebel.json>) |
+| Ysmault Orbit | `Ysmault Orbit` | [Ysmault Orbit.json](<Ysmault Orbit.json>) |
 | Zambesi | `Zambesi` | [Zambesi.json](<Zambesi.json>) |
 | Zandia | `Zandia` | [Zandia.json](<Zandia.json>) |
 | Zone Shard Keep | `Zone Shard Keep` | [Zone Shard Keep.json](<Zone Shard Keep.json>) |

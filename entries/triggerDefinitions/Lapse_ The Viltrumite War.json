@@ -1,0 +1,30 @@
+{
+  "Lapse: The Viltrumite War": {
+    "name": "Lapse: The Viltrumite War",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "viltrumiteWarStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Viltrumite War",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"The Viltrumite War\" is over: the Viltrumite War ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "The Viltrumite War"
+      }
+    ]
+  }
+}

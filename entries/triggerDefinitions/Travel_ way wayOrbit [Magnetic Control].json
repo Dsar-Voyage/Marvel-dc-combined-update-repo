@@ -1,0 +1,21 @@
+{
+  "Travel: way wayOrbit [Magnetic Control]": {
+    "name": "Travel: way wayOrbit [Magnetic Control]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Magnetic Control"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayOrbit",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "Lapse: Drone Pattern": {
+    "name": "Lapse: Drone Pattern",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "brainiacArcStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Drone Pattern",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Drone Pattern\" is over: the Brainiac Collection ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "Drone Pattern"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "Lapse: Weapon X Protocol One": {
+    "name": "Lapse: Weapon X Protocol One",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "extinctionStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Weapon X Protocol One",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Weapon X Protocol One\" is over: the Extinction Protocol ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "Weapon X Protocol One"
+      }
+    ]
+  }
+}

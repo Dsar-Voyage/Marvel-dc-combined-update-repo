@@ -1,0 +1,30 @@
+{
+  "Lapse: Genosha Protocol": {
+    "name": "Lapse: Genosha Protocol",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "extinctionStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Genosha Protocol",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Genosha Protocol\" is over: the Extinction Protocol ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "Genosha Protocol"
+      }
+    ]
+  }
+}

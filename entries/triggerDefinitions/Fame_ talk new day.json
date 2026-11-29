@@ -4,9 +4,10 @@
     "recurring": true,
     "conditions": [
       {
-        "type": "day",
-        "operator": "greaterThanOrEqual",
-        "value": 2
+        "type": "read-boolean",
+        "key": "dayNew",
+        "operator": "equals",
+        "value": true
       },
       {
         "type": "read-boolean",
@@ -15,15 +16,9 @@
         "value": true
       },
       {
-        "type": "read-boolean",
-        "key": "dp1",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
         "type": "action-text",
         "operator": "regex",
-        "value": "^(?!.*\\b([Ii]nterview|[Pp]ress conf|[Ss]peech to|[Aa]nnounc|[Ll]ivestr|[Aa]utograph|[Ss]elfie))"
+        "value": "^(?!.*\\b([Ii]nterview|[Pp]ress conf|[Ss]peech to|[Aa]nnounc|[Ll]ivestr|[Aa]utogr|[Ss]elfie))"
       }
     ],
     "effects": [

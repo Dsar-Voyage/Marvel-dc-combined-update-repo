@@ -1,0 +1,30 @@
+{
+  "Lapse: Emma's Warning": {
+    "name": "Lapse: Emma's Warning",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "schismStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Emma's Warning",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Emma's Warning\" is over: the Krakoan Schism ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "Emma's Warning"
+      }
+    ]
+  }
+}

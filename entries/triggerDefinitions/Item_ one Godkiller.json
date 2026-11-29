@@ -1,0 +1,22 @@
+{
+  "Item: one Godkiller": {
+    "name": "Item: one Godkiller",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Godkiller",
+        "operator": "greaterThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-remove",
+        "item": "Godkiller",
+        "quantity": 1
+      }
+    ],
+    "scope": "player"
+  }
+}

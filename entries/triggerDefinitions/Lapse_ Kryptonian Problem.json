@@ -1,0 +1,30 @@
+{
+  "Lapse: Kryptonian Problem": {
+    "name": "Lapse: Kryptonian Problem",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "brainiacArcStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Kryptonian Problem",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Kryptonian Problem\" is over: the Brainiac Collection ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "Kryptonian Problem"
+      }
+    ]
+  }
+}

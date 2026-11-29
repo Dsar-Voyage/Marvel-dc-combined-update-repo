@@ -1,4 +1,4 @@
-# characterArchetypes: 58 entries (11.16)
+# characterArchetypes: 58 entries (11.28)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 

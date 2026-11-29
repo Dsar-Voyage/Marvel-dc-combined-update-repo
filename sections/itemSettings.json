@@ -48,12 +48,10 @@
     "Weapon",
     "Tool",
     "Accessory",
-    "Consumable"
+    "Consumable",
+    "Material"
   ],
   "startingItems": [],
-  "itemValueVariation": 0.1,
-  "lootValueMultiplier": 1,
-  "lootValueVariability": 0.2,
   "tiers": {
     "common": {
       "displayName": "Common",
@@ -66,7 +64,574 @@
         "max": 150
       },
       "bonusPolicy": {
-        "initialMaximumPicks": 1
+        "initialMaximumPicks": 1,
+        "refinedMaximumPicks": 2,
+        "allowedBonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "type": "stat",
+            "variable": "armor",
+            "min": 5,
+            "max": 20
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "resource",
+            "variable": "focus",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "resource",
+            "variable": "energy",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "resource",
+            "variable": "stamina",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "melee",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "brawling",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "martial_arts",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "firearms",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "gunnery",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "thrown_weapons",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "flexible_weapons",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "shield_combat",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "hurling",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "durability",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "hardiness",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "toxin_resistance",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "stamina",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "acrobatics",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "athletics",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "climbing",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "swinging",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "swimming",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "skydiving",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "zero_g_operations",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "stealth",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "camouflage",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "disguise",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "perception",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "tracking",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "surveillance",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "survival",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "navigation",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "power_control",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "psionics",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "sorcery",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "occult",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "enchanting",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "warding",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "alchemy",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "divination",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "exorcism",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "curse_breaking",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "meditation",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "resolve",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "composure",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "engineering",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "gadgeteering",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "electronics",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "hacking",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "programming",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "robotics",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "cybernetics",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "nanotechnology",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "mechanics",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "materials_science",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "alien_technology",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "power_systems",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "security_systems",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "drone_operation",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "electronic_warfare",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "explosives",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "breaching",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "sabotage",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "gunsmithing",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "smithing",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "tailoring",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "first_aid",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "medicine",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "surgery",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "science",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "chemistry",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "physics",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "forensics",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "investigation",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "research",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "cryptography",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "piloting",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "driving",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "starship_operations",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "astrogation",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "intimidation",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "persuasion",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "deception",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "leadership",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "larceny",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "escape_artistry",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "cosmic_lore",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "superhuman_lore",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "scavenging",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "hazmat",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "skill",
+            "variable": "search_and_rescue",
+            "min": 1,
+            "max": 3
+          }
+        ]
       }
     },
     "uncommon": {
@@ -80,7 +645,574 @@
         "max": 1000
       },
       "bonusPolicy": {
-        "initialMaximumPicks": 2
+        "initialMaximumPicks": 2,
+        "refinedMaximumPicks": 3,
+        "allowedBonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "type": "stat",
+            "variable": "armor",
+            "min": 5,
+            "max": 50
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "min": 1,
+            "max": 15
+          },
+          {
+            "type": "resource",
+            "variable": "focus",
+            "min": 1,
+            "max": 15
+          },
+          {
+            "type": "resource",
+            "variable": "energy",
+            "min": 1,
+            "max": 15
+          },
+          {
+            "type": "resource",
+            "variable": "stamina",
+            "min": 1,
+            "max": 15
+          },
+          {
+            "type": "skill",
+            "variable": "melee",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "brawling",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "martial_arts",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "firearms",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "gunnery",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "thrown_weapons",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "flexible_weapons",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "shield_combat",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "hurling",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "durability",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "hardiness",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "toxin_resistance",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "stamina",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "acrobatics",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "athletics",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "climbing",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "swinging",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "swimming",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "skydiving",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "zero_g_operations",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "stealth",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "camouflage",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "disguise",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "perception",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "tracking",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "surveillance",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "survival",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "navigation",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "power_control",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "psionics",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "sorcery",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "occult",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "enchanting",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "warding",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "alchemy",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "divination",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "exorcism",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "curse_breaking",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "meditation",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "resolve",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "composure",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "engineering",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "gadgeteering",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "electronics",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "hacking",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "programming",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "robotics",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "cybernetics",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "nanotechnology",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "mechanics",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "materials_science",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "alien_technology",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "power_systems",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "security_systems",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "drone_operation",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "electronic_warfare",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "explosives",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "breaching",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "sabotage",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "gunsmithing",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "smithing",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "tailoring",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "first_aid",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "medicine",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "surgery",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "science",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "chemistry",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "physics",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "forensics",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "investigation",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "research",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "cryptography",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "piloting",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "driving",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "starship_operations",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "astrogation",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "intimidation",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "persuasion",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "deception",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "leadership",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "larceny",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "escape_artistry",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "cosmic_lore",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "superhuman_lore",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "scavenging",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "hazmat",
+            "min": 1,
+            "max": 5
+          },
+          {
+            "type": "skill",
+            "variable": "search_and_rescue",
+            "min": 1,
+            "max": 5
+          }
+        ]
       }
     },
     "rare": {
@@ -94,7 +1226,610 @@
         "max": 8000
       },
       "bonusPolicy": {
-        "initialMaximumPicks": 2
+        "initialMaximumPicks": 2,
+        "refinedMaximumPicks": 3,
+        "allowedBonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "min": 1,
+            "max": 3
+          },
+          {
+            "type": "stat",
+            "variable": "armor",
+            "min": 5,
+            "max": 100
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "min": 1,
+            "max": 20
+          },
+          {
+            "type": "resource",
+            "variable": "focus",
+            "min": 1,
+            "max": 20
+          },
+          {
+            "type": "resource",
+            "variable": "energy",
+            "min": 1,
+            "max": 20
+          },
+          {
+            "type": "resource",
+            "variable": "stamina",
+            "min": 1,
+            "max": 20
+          },
+          {
+            "type": "attribute",
+            "variable": "strength",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "type": "attribute",
+            "variable": "agility",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "type": "attribute",
+            "variable": "endurance",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "type": "attribute",
+            "variable": "intellect",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "type": "attribute",
+            "variable": "willpower",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "type": "attribute",
+            "variable": "presence",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "type": "skill",
+            "variable": "melee",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "brawling",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "martial_arts",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "firearms",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "gunnery",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "thrown_weapons",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "flexible_weapons",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "shield_combat",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "hurling",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "durability",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "hardiness",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "toxin_resistance",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "stamina",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "acrobatics",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "athletics",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "climbing",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "swinging",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "swimming",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "skydiving",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "zero_g_operations",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "stealth",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "camouflage",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "disguise",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "perception",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "tracking",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "surveillance",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "survival",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "navigation",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "power_control",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "psionics",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "sorcery",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "occult",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "enchanting",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "warding",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "alchemy",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "divination",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "exorcism",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "curse_breaking",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "meditation",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "resolve",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "composure",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "engineering",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "gadgeteering",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "electronics",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "hacking",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "programming",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "robotics",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "cybernetics",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "nanotechnology",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "mechanics",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "materials_science",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "alien_technology",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "power_systems",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "security_systems",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "drone_operation",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "electronic_warfare",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "explosives",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "breaching",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "sabotage",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "gunsmithing",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "smithing",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "tailoring",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "first_aid",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "medicine",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "surgery",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "science",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "chemistry",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "physics",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "forensics",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "investigation",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "research",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "cryptography",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "piloting",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "driving",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "starship_operations",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "astrogation",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "intimidation",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "persuasion",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "deception",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "leadership",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "larceny",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "escape_artistry",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "cosmic_lore",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "superhuman_lore",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "scavenging",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "hazmat",
+            "min": 1,
+            "max": 8
+          },
+          {
+            "type": "skill",
+            "variable": "search_and_rescue",
+            "min": 1,
+            "max": 8
+          }
+        ]
       }
     },
     "epic": {
@@ -108,7 +1843,610 @@
         "max": 50000
       },
       "bonusPolicy": {
-        "initialMaximumPicks": 3
+        "initialMaximumPicks": 3,
+        "refinedMaximumPicks": 4,
+        "allowedBonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "min": 1,
+            "max": 4
+          },
+          {
+            "type": "stat",
+            "variable": "armor",
+            "min": 5,
+            "max": 150
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "min": 1,
+            "max": 30
+          },
+          {
+            "type": "resource",
+            "variable": "focus",
+            "min": 1,
+            "max": 30
+          },
+          {
+            "type": "resource",
+            "variable": "energy",
+            "min": 1,
+            "max": 30
+          },
+          {
+            "type": "resource",
+            "variable": "stamina",
+            "min": 1,
+            "max": 30
+          },
+          {
+            "type": "attribute",
+            "variable": "strength",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "type": "attribute",
+            "variable": "agility",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "type": "attribute",
+            "variable": "endurance",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "type": "attribute",
+            "variable": "intellect",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "type": "attribute",
+            "variable": "willpower",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "type": "attribute",
+            "variable": "presence",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "type": "skill",
+            "variable": "melee",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "brawling",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "martial_arts",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "firearms",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "gunnery",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "thrown_weapons",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "flexible_weapons",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "shield_combat",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "hurling",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "durability",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "hardiness",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "toxin_resistance",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "stamina",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "acrobatics",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "athletics",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "climbing",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "swinging",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "swimming",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "skydiving",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "zero_g_operations",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "stealth",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "camouflage",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "disguise",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "perception",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "tracking",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "surveillance",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "survival",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "navigation",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "power_control",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "psionics",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "sorcery",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "occult",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "enchanting",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "warding",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "alchemy",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "divination",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "exorcism",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "curse_breaking",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "meditation",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "resolve",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "composure",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "engineering",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "gadgeteering",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "electronics",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "hacking",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "programming",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "robotics",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "cybernetics",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "nanotechnology",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "mechanics",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "materials_science",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "alien_technology",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "power_systems",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "security_systems",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "drone_operation",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "electronic_warfare",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "explosives",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "breaching",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "sabotage",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "gunsmithing",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "smithing",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "tailoring",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "first_aid",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "medicine",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "surgery",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "science",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "chemistry",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "physics",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "forensics",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "investigation",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "research",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "cryptography",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "piloting",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "driving",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "starship_operations",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "astrogation",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "intimidation",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "persuasion",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "deception",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "leadership",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "larceny",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "escape_artistry",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "cosmic_lore",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "superhuman_lore",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "scavenging",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "hazmat",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "type": "skill",
+            "variable": "search_and_rescue",
+            "min": 1,
+            "max": 10
+          }
+        ]
       }
     },
     "legendary": {
@@ -122,7 +2460,610 @@
         "max": 400000
       },
       "bonusPolicy": {
-        "initialMaximumPicks": 3
+        "initialMaximumPicks": 3,
+        "refinedMaximumPicks": 4,
+        "allowedBonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "min": 1,
+            "max": 6
+          },
+          {
+            "type": "stat",
+            "variable": "armor",
+            "min": 5,
+            "max": 200
+          },
+          {
+            "type": "resource",
+            "variable": "health",
+            "min": 1,
+            "max": 40
+          },
+          {
+            "type": "resource",
+            "variable": "focus",
+            "min": 1,
+            "max": 40
+          },
+          {
+            "type": "resource",
+            "variable": "energy",
+            "min": 1,
+            "max": 40
+          },
+          {
+            "type": "resource",
+            "variable": "stamina",
+            "min": 1,
+            "max": 40
+          },
+          {
+            "type": "attribute",
+            "variable": "strength",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "type": "attribute",
+            "variable": "agility",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "type": "attribute",
+            "variable": "endurance",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "type": "attribute",
+            "variable": "intellect",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "type": "attribute",
+            "variable": "willpower",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "type": "attribute",
+            "variable": "presence",
+            "min": 1,
+            "max": 2
+          },
+          {
+            "type": "skill",
+            "variable": "melee",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "brawling",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "martial_arts",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "firearms",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "gunnery",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "heavy_weapons",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "thrown_weapons",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "flexible_weapons",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "shield_combat",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "hurling",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "durability",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "hardiness",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "toxin_resistance",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "stamina",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "acrobatics",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "athletics",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "climbing",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "swinging",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "swimming",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "skydiving",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "zero_g_operations",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "stealth",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "camouflage",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "disguise",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "perception",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "tracking",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "surveillance",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "survival",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "navigation",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "power_control",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "psionics",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "sorcery",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "occult",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "enchanting",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "warding",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "alchemy",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "divination",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "exorcism",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "curse_breaking",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "meditation",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "resolve",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "composure",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "engineering",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "gadgeteering",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "electronics",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "hacking",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "programming",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "robotics",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "cybernetics",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "nanotechnology",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "mechanics",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "materials_science",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "alien_technology",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "power_systems",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "security_systems",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "drone_operation",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "electronic_warfare",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "explosives",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "breaching",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "sabotage",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "gunsmithing",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "smithing",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "tailoring",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "first_aid",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "medicine",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "surgery",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "science",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "chemistry",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "physics",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "forensics",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "investigation",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "research",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "cryptography",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "piloting",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "driving",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "starship_operations",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "astrogation",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "intimidation",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "persuasion",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "deception",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "leadership",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "larceny",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "escape_artistry",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "cosmic_lore",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "superhuman_lore",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "scavenging",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "hazmat",
+            "min": 1,
+            "max": 12
+          },
+          {
+            "type": "skill",
+            "variable": "search_and_rescue",
+            "min": 1,
+            "max": 12
+          }
+        ]
       }
     },
     "mythical": {
@@ -140,6 +3081,6 @@
       }
     }
   },
-  "tierGenerationEnabled": true,
-  "imageGenerationEnabled": true
+  "imageGenerationEnabled": true,
+  "tierGenerationEnabled": true
 }

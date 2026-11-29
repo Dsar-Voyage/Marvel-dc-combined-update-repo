@@ -1,9 +1,15 @@
-# questTriggers: 87 entries (11.16)
+# questTriggers: 96 entries (11.28)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
 | Entry | Key | File |
 |---|---|---|
+| __generated_quest_progress__/Doom's Engine | `__generated_quest_progress__/Doom's Engine` | [__generated_quest_progress___Doom's Engine.json](<__generated_quest_progress___Doom's Engine.json>) |
+| __generated_quest_progress__/Markovia Says No | `__generated_quest_progress__/Markovia Says No` | [__generated_quest_progress___Markovia Says No.json](<__generated_quest_progress___Markovia Says No.json>) |
+| __generated_quest_progress__/Something in the Building | `__generated_quest_progress__/Something in the Building` | [__generated_quest_progress___Something in the Building.json](<__generated_quest_progress___Something in the Building.json>) |
+| __generated_quest_progress__/The Man in the Sweater | `__generated_quest_progress__/The Man in the Sweater` | [__generated_quest_progress___The Man in the Sweater.json](<__generated_quest_progress___The Man in the Sweater.json>) |
+| __generated_quest_progress__/The Remade City | `__generated_quest_progress__/The Remade City` | [__generated_quest_progress___The Remade City.json](<__generated_quest_progress___The Remade City.json>) |
+| __generated_quest_progress__/Under Doomstadt | `__generated_quest_progress__/Under Doomstadt` | [__generated_quest_progress___Under Doomstadt.json](<__generated_quest_progress___Under Doomstadt.json>) |
 | chain/A Pact with the Trickster/Severed Head of a God | `chain/A Pact with the Trickster/Severed Head of a God` | [chain_A Pact with the Trickster_Severed Head of a God.json](<chain_A Pact with the Trickster_Severed Head of a God.json>) |
 | chain/A Soul for a Soul/Thanos Has Five | `chain/A Soul for a Soul/Thanos Has Five` | [chain_A Soul for a Soul_Thanos Has Five.json](<chain_A Soul for a Soul_Thanos Has Five.json>) |
 | chain/Acquire the Serum/Clean the Data Core | `chain/Acquire the Serum/Clean the Data Core` | [chain_Acquire the Serum_Clean the Data Core.json](<chain_Acquire the Serum_Clean the Data Core.json>) |
@@ -83,6 +89,9 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | hub/The Invincible War/Five Breaches | `hub/The Invincible War/Five Breaches` | [hub_The Invincible War_Five Breaches.json](<hub_The Invincible War_Five Breaches.json>) |
 | hub/The Invincible War/Variant Hunt | `hub/The Invincible War/Variant Hunt` | [hub_The Invincible War_Variant Hunt.json](<hub_The Invincible War_Variant Hunt.json>) |
 | hub/The Invincible War/Wasteland Convergence | `hub/The Invincible War/Wasteland Convergence` | [hub_The Invincible War_Wasteland Convergence.json](<hub_The Invincible War_Wasteland Convergence.json>) |
+| hub/The Reign of Doom/Doom's Engine | `hub/The Reign of Doom/Doom's Engine` | [hub_The Reign of Doom_Doom's Engine.json](<hub_The Reign of Doom_Doom's Engine.json>) |
+| hub/The Reign of Doom/The Remade City | `hub/The Reign of Doom/The Remade City` | [hub_The Reign of Doom_The Remade City.json](<hub_The Reign of Doom_The Remade City.json>) |
+| hub/The Reign of Doom/Under Doomstadt | `hub/The Reign of Doom/Under Doomstadt` | [hub_The Reign of Doom_Under Doomstadt.json](<hub_The Reign of Doom_Under Doomstadt.json>) |
 | hub/The Viltrumite War/Battle for Viltrum | `hub/The Viltrumite War/Battle for Viltrum` | [hub_The Viltrumite War_Battle for Viltrum.json](<hub_The Viltrumite War_Battle for Viltrum.json>) |
 | hub/The Viltrumite War/Break the Supply Line | `hub/The Viltrumite War/Break the Supply Line` | [hub_The Viltrumite War_Break the Supply Line.json](<hub_The Viltrumite War_Break the Supply Line.json>) |
 | hub/The Viltrumite War/Coalition Intelligence Run | `hub/The Viltrumite War/Coalition Intelligence Run` | [hub_The Viltrumite War_Coalition Intelligence Run.json](<hub_The Viltrumite War_Coalition Intelligence Run.json>) |

@@ -10,12 +10,17 @@
         "value": "inv_ne_sequid_outbreak"
       },
       {
-        "type": "day",
+        "type": "read-number",
+        "key": "cDay",
         "operator": "greaterThanOrEqual",
         "value": 36
       }
     ],
     "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the GDA held the Sequid perimeter and treated everyone near it as hostile until cleared. The outbreak is contained, with casualties."
+      },
       {
         "type": "write-string",
         "key": "laneWin",

@@ -1,0 +1,22 @@
+{
+  "Item: one Mjolnir": {
+    "name": "Item: one Mjolnir",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Mjolnir",
+        "operator": "greaterThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-remove",
+        "item": "Mjolnir",
+        "quantity": 1
+      }
+    ],
+    "scope": "player"
+  }
+}

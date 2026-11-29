@@ -1,0 +1,35 @@
+{
+  "Travel: gateway Gotham City Limits": {
+    "name": "Travel: gateway Gotham City Limits",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Gotham City Limits"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the party crosses the city limits into Gotham and is now at Gotham City; name it, and the city's own districts are a short walk or ride away."
+      },
+      {
+        "type": "party-realm",
+        "operator": "set",
+        "value": "Greater Gotham"
+      },
+      {
+        "type": "party-location",
+        "operator": "set",
+        "value": "Gotham City"
+      },
+      {
+        "type": "known-entity",
+        "entity": "Gotham City",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

@@ -10,12 +10,23 @@
         "value": "-inv_ne_guardians_massacre"
       },
       {
-        "type": "day",
+        "type": "read-number",
+        "key": "cDay",
         "operator": "greaterThanOrEqual",
         "value": 16
       }
     ],
     "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Guardians memorial was held. The speeches ran, the dais held, and the reception closed."
+      },
+      {
+        "key": "inv_ne_guardian_memorialDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
       {
         "type": "write-string",
         "key": "laneWin",

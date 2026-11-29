@@ -1,0 +1,21 @@
+{
+  "Travel: way wayOrbit [Custom Powerset]": {
+    "name": "Travel: way wayOrbit [Custom Powerset]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Custom Powerset"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayOrbit",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

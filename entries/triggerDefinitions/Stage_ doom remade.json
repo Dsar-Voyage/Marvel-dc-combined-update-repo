@@ -1,0 +1,64 @@
+{
+  "Stage: doom remade": {
+    "name": "Stage: doom remade",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "doomReignActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "doomReignStage",
+        "operator": "equals",
+        "value": "vaults"
+      },
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Under Doomstadt"
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "4"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: Doom's engine has run once. Vlatava's capital woke up remade to his design, and the remaking is still spreading."
+      },
+      {
+        "type": "write-string",
+        "key": "doomReignStage",
+        "operator": "set",
+        "value": "remade"
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "rod_ne_remade"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "rod_ne_remade"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Stop the remaking spreading from Vlatava, or decide it may stand.",
+        "source": "objective"
+      }
+    ]
+  }
+}

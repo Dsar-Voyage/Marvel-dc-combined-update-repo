@@ -4,20 +4,15 @@
     "recurring": true,
     "conditions": [
       {
-        "type": "day",
-        "operator": "greaterThanOrEqual",
-        "value": 2
-      },
-      {
         "type": "read-boolean",
-        "key": "trkSpeedDk",
+        "key": "dayNew",
         "operator": "equals",
         "value": true
       },
       {
         "type": "read-boolean",
-        "key": "dp1",
-        "operator": "notEquals",
+        "key": "trkSpeedDk",
+        "operator": "equals",
         "value": true
       }
     ],

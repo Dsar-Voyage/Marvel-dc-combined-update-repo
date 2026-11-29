@@ -10,12 +10,17 @@
         "value": "-inv_ne_reaniman_incident"
       },
       {
-        "type": "day",
+        "type": "read-number",
+        "key": "cDay",
         "operator": "greaterThanOrEqual",
         "value": 23
       }
     ],
     "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the meeting closed in Titan's favor. His territory is quieter and safer, and his people know who did not go along."
+      },
       {
         "type": "write-string",
         "key": "laneWin",

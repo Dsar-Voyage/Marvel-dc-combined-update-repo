@@ -1,0 +1,30 @@
+{
+  "Lapse: The Invincible War": {
+    "name": "Lapse: The Invincible War",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "invincibleWarStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Invincible War",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"The Invincible War\" is over: the Invincible War ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "The Invincible War"
+      }
+    ]
+  }
+}

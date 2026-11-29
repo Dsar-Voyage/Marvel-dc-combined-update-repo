@@ -1,7 +1,6 @@
 {
   "Race": {
     "name": "Race",
-    "custom": "Required identity and anatomy source. Route selected race/species to Background paragraph 4 and Appearance CHARACTER. Preserve its exact body plan and permanent structures; never humanize a nonhuman selection.",
     "traits": [
       "Human",
       "Mutant",
@@ -61,12 +60,6 @@
       "Sequid Host"
     ],
     "maxSelections": 1,
-    "generationScope": [
-      "background",
-      "appearance",
-      "combat"
-    ],
-    "appearanceParagraph": "P2_BODY_FOUNDATION",
     "subcategories": [
       {
         "name": "Human and Earthborn Altered",
@@ -183,7 +176,6 @@
   },
   "Age": {
     "name": "Age",
-    "custom": "Required life-stage selection. Age is a character choice, not a portrait-only one: it shapes how institutions, allies, enemies, and the public read the character, and it persists into play. Route the selected age to Background paragraph 1 and to Appearance CHARACTER as visible body foundation alongside Race and Build.\n\nAge sets apparent life stage and social standing. Its one mechanical effect is the starting Power Proficiency gate: Teenager up to Novice, Young Adult up to Practiced, Adult up to Capable, Elder up to Masterful. It does not grant or remove powers, training, competence, or authority on its own, and it never overrides a Race whose species ages differently. Where a selected age and a written background disagree, the written background wins.",
     "traits": [
       "Teenager",
       "Young Adult",
@@ -191,10 +183,6 @@
       "Elder"
     ],
     "maxSelections": 1,
-    "generationScope": [
-      "background",
-      "appearance"
-    ],
     "description": "⏳ The life stage your character is in. Pick one. Age changes how people treat you — who underestimates you, who defers to you, who wants to protect you — and how your face reads in your portrait. It also sets the highest Power Proficiency you can start with."
   },
   "World Pressure": {
@@ -223,7 +211,6 @@
   },
   "Powersets": {
     "name": "Powersets",
-    "custom": "Backstory and combat source only. Each selected powerset grants its listed starter abilities; additional abilities whose requirements match the selected powerset are intended for ability-point progression. Abilities requiring two powersets are deliberate joint techniques and require the same character to own both traits. Do not lend a party member's powerset or joint ability to another member. Do not add powers, aura, glow, energy, portals, magic circles, constructs, weapons, symbols, or active effects to Appearance unless a selected visual trait explicitly requests the display or defines permanent visible biology.",
     "traits": [
       "Gadgeteer",
       "Technopathy",
@@ -304,13 +291,10 @@
       "Telekinesis",
       "Necromancy",
       "Super Intellect",
-      "Sanguine Sovereignty"
+      "Sanguine Sovereignty",
+      "Custom Powerset"
     ],
     "maxSelections": 2,
-    "generationScope": [
-      "background",
-      "combat"
-    ],
     "subcategories": [
       {
         "name": "Technology and Powered Systems",
@@ -451,13 +435,19 @@
           "Nova Force"
         ],
         "description": "💍 Cosmic power with a price: Lantern rings of every colour, the Phoenix, the Spectre and the Nova Force."
+      },
+      {
+        "name": "Custom Powerset",
+        "description": "✍️ Design your own power (single player only). Two steps: describe it in your background, then once the game starts ask the in-game Studio to build its abilities; it starts with none.",
+        "traits": [
+          "Custom Powerset"
+        ]
       }
     ],
     "description": "⚡ What makes your character extraordinary. Pick up to two. Everything here has limits, costs and counters. No powers? Training and Expertise covers people who got here on skill, grit and gear. No attribute can start above 17, so points stacked past that are lost. Against a body that shrugs off fists, blades and bullets, a fighter needs force, energy, magic or a counter (kryptonite, a weakness, a plan). Lantern rings show here once you pick a light in the Lantern Ring tab."
   },
   "Power Proficiency": {
     "name": "Power Proficiency",
-    "custom": "Choose one starting mastery level for power_control. It governs activation, precision, restraint, sustained use, multitasking, collateral management, and stability—not raw power ceiling. The tiers give power_control 3, 6, 10, 15, 20, 25 and 32; each powerset adds 3 more. Technique gates: combination and first techniques need power_control 20, advanced techniques 25. The selected trait records the starting baseline; during play, the character’s current power_control value and its mastery band are authoritative as the skill improves.",
     "traits": [
       "Power Proficiency — Just Awakened",
       "Power Proficiency — Emerging",
@@ -468,15 +458,10 @@
       "Power Proficiency — Masterful"
     ],
     "maxSelections": 1,
-    "generationScope": [
-      "background",
-      "combat"
-    ],
     "description": "🎚️ How much control you have over your powers right now, from Just Awakened to Masterful. Pick one. Your Age sets the highest tier you can take: Teenager up to Novice, Young Adult up to Practiced, Adult up to Capable, Elder up to Masterful. It sets your starting power_control and which techniques you can learn from day one."
   },
   "Role": {
     "name": "Role",
-    "custom": "Route role and profession to Backstory. Do not automatically turn them into clothing, uniforms, props, posture, authority, mood, or expression in Appearance.",
     "traits": [
       "Hero",
       "Anti-Hero",
@@ -486,10 +471,6 @@
       "Anomaly"
     ],
     "maxSelections": 1,
-    "generationScope": [
-      "background",
-      "combat"
-    ],
     "description": "🎭 Where your character stands when the city is watching: Hero, Anti-Hero, Criminal, Super-Villain, Civilian or Anomaly. Pick one. It frames how heroes, villains and institutions read you from the first scene."
   },
   "Personality": {
@@ -534,7 +515,6 @@
   },
   "Combat Discipline": {
     "name": "Combat Discipline",
-    "custom": "Route combat discipline to Backstory and combat only. Do not add a stance, weapon, armor, uniform, readiness, faction membership, rank, authority, or visible effect to Appearance unless an explicit selected visual trait supports it. Each selected discipline grants its listed starter technique. Other single-discipline techniques are learned with ability points through credible training or field development. Joint techniques require the discipline and named Powerset on the same character; they never borrow another party member’s trait or grant the whole Powerset.",
     "traits": [
       "The Composite Method",
       "Assassin's Doctrine",
@@ -581,10 +561,6 @@
       "Latverian Iron Doctrine"
     ],
     "maxSelections": 2,
-    "generationScope": [
-      "background",
-      "combat"
-    ],
     "subcategories": [
       {
         "name": "Foundational Combat",
@@ -682,7 +658,6 @@
   },
   "Lifestyle": {
     "name": "Lifestyle",
-    "custom": "Route lifestyle to Backstory only. Do not infer clothing, wealth, setting, props, or expression in Appearance unless selected visual traits establish them.",
     "traits": [
       "Average Civilian",
       "Athletic Routine",
@@ -756,9 +731,6 @@
       "Henchman Career"
     ],
     "maxSelections": 2,
-    "generationScope": [
-      "background"
-    ],
     "subcategories": [
       {
         "name": "Everyday Life",
@@ -907,7 +879,6 @@
   },
   "Bad Habits": {
     "name": "Bad Habits",
-    "custom": "Route habits to Backstory only. Bad Habits are narrative complication traits: use temptations, routines, social friction, expenses, missed opportunities, and proportionate consequences. They grant no permanent skill, attribute, resource, ability, resistance, vulnerability, or immunity modifiers. Do not add drinks, cigarettes, phones, stains, injuries, drugs, smoke, props, aura, or effects to Appearance unless a selected visual trait explicitly requests them.",
     "traits": [
       "Smoker",
       "Heavy Drinker",
@@ -958,9 +929,6 @@
       "Sigma Grindset"
     ],
     "maxSelections": 2,
-    "generationScope": [
-      "background"
-    ],
     "subcategories": [
       {
         "name": "Substance and Physical Health",
@@ -1056,7 +1024,6 @@
   },
   "Appearance Builder": {
     "name": "Appearance Builder",
-    "custom": "Unified portrait-selection container. Race and Age are separate creator categories and are not resolved here; Race controls permanent species anatomy and body plan, Age controls apparent life stage. All traits in this category are visual-only and must not grant attributes, skills, resources, abilities, items, resistances, immunities, or vulnerabilities.\n\nThis category is entirely optional. Selecting nothing is valid and produces a complete portrait from the world default styling, framing, and scene. Each subcategory header states a recommended selection quantity: most are a single choice, while colour accents and detail groups accept a few. The recommendation guides players and does not cap selection.\n\nResolve each selected trait by the Appearance Builder subcategory containing it, matching the header name before its recommended-quantity note. Preserve every selected visual trait in the generated Appearance. Image Style controls rendering and finish only. Portrait Framing controls crop, camera distance, visible body range, scale, angle, edge spacing, ground contact, and composition. Build and Skin Colour control visible body foundation. Hair, facial hair, piercings, tattoos, eye traits, and Outfit control their exact visible regions. Pose and Facial Expression control body language and facial geometry. Scene Background controls only the physical setting.\n\nPortrait selections do not create powers, training, biography, faction membership, inventory, weapons, aura, companions, or story events. They remain visual unless a permanent visible fact naturally needs brief biographical acknowledgment.",
     "traits": [
       "Portrait Style - Dsar's Original Modern Anime",
       "Portrait Style - DC Animated",
@@ -2189,12 +2156,6 @@
       "Expression - Blank Stare"
     ],
     "maxSelections": 25,
-    "generationScope": [
-      "background",
-      "appearance",
-      "portrait_technical"
-    ],
-    "appearanceParagraph": "TRAIT_ROUTED",
     "subcategories": [
       {
         "name": "Image Style — recommended: 1",

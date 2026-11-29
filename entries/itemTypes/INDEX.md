@@ -1,16 +1,19 @@
-# itemTypes: 267 entries (11.16)
+# itemTypes: 302 entries (11.28)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
 | Entry | Key | File |
 |---|---|---|
 | Acrid Body Spray | `Acrid Body Spray` | [Acrid Body Spray.json](<Acrid Body Spray.json>) |
+| Adamantium Scrap | `Adamantium Scrap` | [Adamantium Scrap.json](<Adamantium Scrap.json>) |
 | Agency Suit Outfit | `Agency Suit Outfit` | [Agency Suit Outfit.json](<Agency Suit Outfit.json>) |
 | Alien Diplomat Outfit | `Alien Diplomat Outfit` | [Alien Diplomat Outfit.json](<Alien Diplomat Outfit.json>) |
 | Alien Reconstruction Workwear | `Alien Reconstruction Workwear` | [Alien Reconstruction Workwear.json](<Alien Reconstruction Workwear.json>) |
 | Amazon Ceremonial Outfit | `Amazon Ceremonial Outfit` | [Amazon Ceremonial Outfit.json](<Amazon Ceremonial Outfit.json>) |
 | Amazon Training Outfit | `Amazon Training Outfit` | [Amazon Training Outfit.json](<Amazon Training Outfit.json>) |
 | Anti-Viltrumite Frequency Device | `Anti-Viltrumite Frequency Device` | [Anti-Viltrumite Frequency Device.json](<Anti-Viltrumite Frequency Device.json>) |
+| Antidote Injector | `Antidote Injector` | [Antidote Injector.json](<Antidote Injector.json>) |
+| Arc Reactor Core | `Arc Reactor Core` | [Arc Reactor Core.json](<Arc Reactor Core.json>) |
 | Armor Cuirass | `Armor Cuirass` | [Armor Cuirass.json](<Armor Cuirass.json>) |
 | Armor Gauntlets | `Armor Gauntlets` | [Armor Gauntlets.json](<Armor Gauntlets.json>) |
 | Armor Greaves | `Armor Greaves` | [Armor Greaves.json](<Armor Greaves.json>) |
@@ -38,6 +41,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Business Slacks | `Business Slacks` | [Business Slacks.json](<Business Slacks.json>) |
 | Business Top | `Business Top` | [Business Top.json](<Business Top.json>) |
 | Canvas Backpack | `Canvas Backpack` | [Canvas Backpack.json](<Canvas Backpack.json>) |
+| Carbonadium Ingot | `Carbonadium Ingot` | [Carbonadium Ingot.json](<Carbonadium Ingot.json>) |
 | Case File Dossier | `Case File Dossier` | [Case File Dossier.json](<Case File Dossier.json>) |
 | Casket of Ancient Winters | `Casket of Ancient Winters` | [Casket of Ancient Winters.json](<Casket of Ancient Winters.json>) |
 | Casual Gloves | `Casual Gloves` | [Casual Gloves.json](<Casual Gloves.json>) |
@@ -46,6 +50,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Casual Shirt | `Casual Shirt` | [Casual Shirt.json](<Casual Shirt.json>) |
 | Casual Sneakers | `Casual Sneakers` | [Casual Sneakers.json](<Casual Sneakers.json>) |
 | Ceremonial Pouch | `Ceremonial Pouch` | [Ceremonial Pouch.json](<Ceremonial Pouch.json>) |
+| Chitauri Salvage | `Chitauri Salvage` | [Chitauri Salvage.json](<Chitauri Salvage.json>) |
 | Cigarette Pack | `Cigarette Pack` | [Cigarette Pack.json](<Cigarette Pack.json>) |
 | Civilian Hoodie Outfit | `Civilian Hoodie Outfit` | [Civilian Hoodie Outfit.json](<Civilian Hoodie Outfit.json>) |
 | Coalition Beacon | `Coalition Beacon` | [Coalition Beacon.json](<Coalition Beacon.json>) |
@@ -53,6 +58,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Coalition Field Uniform | `Coalition Field Uniform` | [Coalition Field Uniform.json](<Coalition Field Uniform.json>) |
 | Colony Utility Pack | `Colony Utility Pack` | [Colony Utility Pack.json](<Colony Utility Pack.json>) |
 | Combat Harness | `Combat Harness` | [Combat Harness.json](<Combat Harness.json>) |
+| Combat Stim | `Combat Stim` | [Combat Stim.json](<Combat Stim.json>) |
 | Comm Unit | `Comm Unit` | [Comm Unit.json](<Comm Unit.json>) |
 | Command Brooch | `Command Brooch` | [Command Brooch.json](<Command Brooch.json>) |
 | Comms Earpiece | `Comms Earpiece` | [Comms Earpiece.json](<Comms Earpiece.json>) |
@@ -67,13 +73,17 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Custom Calling Cards | `Custom Calling Cards` | [Custom Calling Cards.json](<Custom Calling Cards.json>) |
 | Daily Planner | `Daily Planner` | [Daily Planner.json](<Daily Planner.json>) |
 | Data Pad | `Data Pad` | [Data Pad.json](<Data Pad.json>) |
-| Datapad | `Datapad` | [Datapad.json](<Datapad.json>) |
 | Detective Trench Outfit | `Detective Trench Outfit` | [Detective Trench Outfit.json](<Detective Trench Outfit.json>) |
 | Dimensional Anchor Wristband | `Dimensional Anchor Wristband` | [Dimensional Anchor Wristband.json](<Dimensional Anchor Wristband.json>) |
 | Dress Watch | `Dress Watch` | [Dress Watch.json](<Dress Watch.json>) |
+| Dwarf Star Alloy | `Dwarf Star Alloy` | [Dwarf Star Alloy.json](<Dwarf Star Alloy.json>) |
+| Electronic Components | `Electronic Components` | [Electronic Components.json](<Electronic Components.json>) |
 | Emergency Go-Bag | `Emergency Go-Bag` | [Emergency Go-Bag.json](<Emergency Go-Bag.json>) |
+| EMP Charge | `EMP Charge` | [EMP Charge.json](<EMP Charge.json>) |
 | Empath Lens | `Empath Lens` | [Empath Lens.json](<Empath Lens.json>) |
 | Enchanted Blade | `Enchanted Blade` | [Enchanted Blade.json](<Enchanted Blade.json>) |
+| Enchanted Silver | `Enchanted Silver` | [Enchanted Silver.json](<Enchanted Silver.json>) |
+| Energy Cell | `Energy Cell` | [Energy Cell.json](<Energy Cell.json>) |
 | Everyday Backpack | `Everyday Backpack` | [Everyday Backpack.json](<Everyday Backpack.json>) |
 | Fake ID Packet | `Fake ID Packet` | [Fake ID Packet.json](<Fake ID Packet.json>) |
 | Fantasy Boots | `Fantasy Boots` | [Fantasy Boots.json](<Fantasy Boots.json>) |
@@ -81,10 +91,12 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Fantasy Trousers | `Fantasy Trousers` | [Fantasy Trousers.json](<Fantasy Trousers.json>) |
 | Fantasy Tunic | `Fantasy Tunic` | [Fantasy Tunic.json](<Fantasy Tunic.json>) |
 | Fear Audit Dossier | `Fear Audit Dossier` | [Fear Audit Dossier.json](<Fear Audit Dossier.json>) |
+| Field Engineering Kit | `Field Engineering Kit` | [Field Engineering Kit.json](<Field Engineering Kit.json>) |
 | Field Flashlight | `Field Flashlight` | [Field Flashlight.json](<Field Flashlight.json>) |
 | Field Manual | `Field Manual` | [Field Manual.json](<Field Manual.json>) |
 | Field Medkit | `Field Medkit` | [Field Medkit.json](<Field Medkit.json>) |
 | Field Rations | `Field Rations` | [Field Rations.json](<Field Rations.json>) |
+| Flash-Bang Grenade | `Flash-Bang Grenade` | [Flash-Bang Grenade.json](<Flash-Bang Grenade.json>) |
 | Flashlight | `Flashlight` | [Flashlight.json](<Flashlight.json>) |
 | Flaxan Occupation Armor | `Flaxan Occupation Armor` | [Flaxan Occupation Armor.json](<Flaxan Occupation Armor.json>) |
 | Flaxan Officer Armor | `Flaxan Officer Armor` | [Flaxan Officer Armor.json](<Flaxan Officer Armor.json>) |
@@ -97,6 +109,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Formal Top | `Formal Top` | [Formal Top.json](<Formal Top.json>) |
 | Formal Trousers | `Formal Trousers` | [Formal Trousers.json](<Formal Trousers.json>) |
 | Freelancer Press Badge | `Freelancer Press Badge` | [Freelancer Press Badge.json](<Freelancer Press Badge.json>) |
+| Gadgeteer's Workshop Kit | `Gadgeteer's Workshop Kit` | [Gadgeteer's Workshop Kit.json](<Gadgeteer's Workshop Kit.json>) |
+| Gamma Isotope Canister | `Gamma Isotope Canister` | [Gamma Isotope Canister.json](<Gamma Isotope Canister.json>) |
 | GDA Communicator | `GDA Communicator` | [GDA Communicator.json](<GDA Communicator.json>) |
 | GDA Containment Collar | `GDA Containment Collar` | [GDA Containment Collar.json](<GDA Containment Collar.json>) |
 | GDA Field Armor | `GDA Field Armor` | [GDA Field Armor.json](<GDA Field Armor.json>) |
@@ -114,6 +128,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Grip Tape Gloves | `Grip Tape Gloves` | [Grip Tape Gloves.json](<Grip Tape Gloves.json>) |
 | Guardians Team Uniform | `Guardians Team Uniform` | [Guardians Team Uniform.json](<Guardians Team Uniform.json>) |
 | Handheld Console | `Handheld Console` | [Handheld Console.json](<Handheld Console.json>) |
+| Healing Salve | `Healing Salve` | [Healing Salve.json](<Healing Salve.json>) |
 | Helm of Nabu | `Helm of Nabu` | [Helm of Nabu.json](<Helm of Nabu.json>) |
 | Hip Flask | `Hip Flask` | [Hip Flask.json](<Hip Flask.json>) |
 | Holo-Mirror Charm | `Holo-Mirror Charm` | [Holo-Mirror Charm.json](<Holo-Mirror Charm.json>) |
@@ -121,7 +136,10 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | ID Badge | `ID Badge` | [ID Badge.json](<ID Badge.json>) |
 | Indigo Tribe Staff | `Indigo Tribe Staff` | [Indigo Tribe Staff.json](<Indigo Tribe Staff.json>) |
 | Industrial Coffee Thermos | `Industrial Coffee Thermos` | [Industrial Coffee Thermos.json](<Industrial Coffee Thermos.json>) |
+| Inertron Bar | `Inertron Bar` | [Inertron Bar.json](<Inertron Bar.json>) |
 | Interstellar Refugee Clothing | `Interstellar Refugee Clothing` | [Interstellar Refugee Clothing.json](<Interstellar Refugee Clothing.json>) |
+| Kree Alloy Plating | `Kree Alloy Plating` | [Kree Alloy Plating.json](<Kree Alloy Plating.json>) |
+| Kryptonian Crystal Seed | `Kryptonian Crystal Seed` | [Kryptonian Crystal Seed.json](<Kryptonian Crystal Seed.json>) |
 | Kryptonian Sunstone | `Kryptonian Sunstone` | [Kryptonian Sunstone.json](<Kryptonian Sunstone.json>) |
 | Kryptonite Shard Knife | `Kryptonite Shard Knife` | [Kryptonite Shard Knife.json](<Kryptonite Shard Knife.json>) |
 | Lab Coat Outfit | `Lab Coat Outfit` | [Lab Coat Outfit.json](<Lab Coat Outfit.json>) |
@@ -137,6 +155,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Meal Prep Satchel | `Meal Prep Satchel` | [Meal Prep Satchel.json](<Meal Prep Satchel.json>) |
 | Mechanic Coveralls Outfit | `Mechanic Coveralls Outfit` | [Mechanic Coveralls Outfit.json](<Mechanic Coveralls Outfit.json>) |
 | Medical Scrubs Outfit | `Medical Scrubs Outfit` | [Medical Scrubs Outfit.json](<Medical Scrubs Outfit.json>) |
+| Medkit | `Medkit` | [Medkit.json](<Medkit.json>) |
 | Mind Stone | `Mind Stone` | [Mind Stone.json](<Mind Stone.json>) |
 | Miracle Machine | `Miracle Machine` | [Miracle Machine.json](<Miracle Machine.json>) |
 | Mjolnir | `Mjolnir` | [Mjolnir.json](<Mjolnir.json>) |
@@ -146,9 +165,11 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Multi Tool | `Multi Tool` | [Multi Tool.json](<Multi Tool.json>) |
 | Muramasa Blade | `Muramasa Blade` | [Muramasa Blade.json](<Muramasa Blade.json>) |
 | Mutant Academy Uniform | `Mutant Academy Uniform` | [Mutant Academy Uniform.json](<Mutant Academy Uniform.json>) |
+| Mystic Reagents | `Mystic Reagents` | [Mystic Reagents.json](<Mystic Reagents.json>) |
 | Nega-Bands | `Nega-Bands` | [Nega-Bands.json](<Nega-Bands.json>) |
 | Noise-Canceling Earbuds | `Noise-Canceling Earbuds` | [Noise-Canceling Earbuds.json](<Noise-Canceling Earbuds.json>) |
 | Nokia 3310 | `Nokia 3310` | [Nokia 3310.json](<Nokia 3310.json>) |
+| Nth Metal Fragment | `Nth Metal Fragment` | [Nth Metal Fragment.json](<Nth Metal Fragment.json>) |
 | Nth Metal Weapon | `Nth Metal Weapon` | [Nth Metal Weapon.json](<Nth Metal Weapon.json>) |
 | Nullifier Manacles | `Nullifier Manacles` | [Nullifier Manacles.json](<Nullifier Manacles.json>) |
 | Occult Apprentice Outfit | `Occult Apprentice Outfit` | [Occult Apprentice Outfit.json](<Occult Apprentice Outfit.json>) |
@@ -165,6 +186,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Pocket Wi-Fi Router | `Pocket Wi-Fi Router` | [Pocket Wi-Fi Router.json](<Pocket Wi-Fi Router.json>) |
 | Portable Scanner | `Portable Scanner` | [Portable Scanner.json](<Portable Scanner.json>) |
 | Power Bank | `Power Bank` | [Power Bank.json](<Power Bank.json>) |
+| Power Cell | `Power Cell` | [Power Cell.json](<Power Cell.json>) |
 | Power Cell Pack | `Power Cell Pack` | [Power Cell Pack.json](<Power Cell Pack.json>) |
 | Power Stone | `Power Stone` | [Power Stone.json](<Power Stone.json>) |
 | Powered Armor Suit | `Powered Armor Suit` | [Powered Armor Suit.json](<Powered Armor Suit.json>) |
@@ -172,10 +194,14 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Prayer Beads | `Prayer Beads` | [Prayer Beads.json](<Prayer Beads.json>) |
 | Press Camera Rig | `Press Camera Rig` | [Press Camera Rig.json](<Press Camera Rig.json>) |
 | Press Credentials | `Press Credentials` | [Press Credentials.json](<Press Credentials.json>) |
+| Promethium Sample | `Promethium Sample` | [Promethium Sample.json](<Promethium Sample.json>) |
 | Prompt Notebook | `Prompt Notebook` | [Prompt Notebook.json](<Prompt Notebook.json>) |
 | Psi Amplifier Headset | `Psi Amplifier Headset` | [Psi Amplifier Headset.json](<Psi Amplifier Headset.json>) |
 | Punk Street Outfit | `Punk Street Outfit` | [Punk Street Outfit.json](<Punk Street Outfit.json>) |
+| Pym Disc | `Pym Disc` | [Pym Disc.json](<Pym Disc.json>) |
+| Pym Particle Vial | `Pym Particle Vial` | [Pym Particle Vial.json](<Pym Particle Vial.json>) |
 | Quantum Bands | `Quantum Bands` | [Quantum Bands.json](<Quantum Bands.json>) |
+| Ration Pack | `Ration Pack` | [Ration Pack.json](<Ration Pack.json>) |
 | Reality Stone | `Reality Stone` | [Reality Stone.json](<Reality Stone.json>) |
 | Reaniman Control Chip | `Reaniman Control Chip` | [Reaniman Control Chip.json](<Reaniman Control Chip.json>) |
 | Reanimen Combat Harness | `Reanimen Combat Harness` | [Reanimen Combat Harness.json](<Reanimen Combat Harness.json>) |
@@ -188,6 +214,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Reporter Field Outfit | `Reporter Field Outfit` | [Reporter Field Outfit.json](<Reporter Field Outfit.json>) |
 | RF Detector | `RF Detector` | [RF Detector.json](<RF Detector.json>) |
 | Riot Gear Outfit | `Riot Gear Outfit` | [Riot Gear Outfit.json](<Riot Gear Outfit.json>) |
+| Ritual Components Pouch | `Ritual Components Pouch` | [Ritual Components Pouch.json](<Ritual Components Pouch.json>) |
 | Rooftop Vigilante Outfit | `Rooftop Vigilante Outfit` | [Rooftop Vigilante Outfit.json](<Rooftop Vigilante Outfit.json>) |
 | Scarab Carapace | `Scarab Carapace` | [Scarab Carapace.json](<Scarab Carapace.json>) |
 | Scarlet Patrol Suit | `Scarlet Patrol Suit` | [Scarlet Patrol Suit.json](<Scarlet Patrol Suit.json>) |
@@ -196,12 +223,15 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Sci-Fi Gloves | `Sci-Fi Gloves` | [Sci-Fi Gloves.json](<Sci-Fi Gloves.json>) |
 | Sci-Fi Leggings | `Sci-Fi Leggings` | [Sci-Fi Leggings.json](<Sci-Fi Leggings.json>) |
 | Sci-Fi Tunic | `Sci-Fi Tunic` | [Sci-Fi Tunic.json](<Sci-Fi Tunic.json>) |
+| Secondary Adamantium Plate | `Secondary Adamantium Plate` | [Secondary Adamantium Plate.json](<Secondary Adamantium Plate.json>) |
 | Sector Assignment Orders | `Sector Assignment Orders` | [Sector Assignment Orders.json](<Sector Assignment Orders.json>) |
 | Sequid Containment Suit | `Sequid Containment Suit` | [Sequid Containment Suit.json](<Sequid Containment Suit.json>) |
 | Serpent Crown | `Serpent Crown` | [Serpent Crown.json](<Serpent Crown.json>) |
+| Shi'ar Alloy Plating | `Shi'ar Alloy Plating` | [Shi'ar Alloy Plating.json](<Shi'ar Alloy Plating.json>) |
 | Shock Baton | `Shock Baton` | [Shock Baton.json](<Shock Baton.json>) |
 | Slim Business Card Holder | `Slim Business Card Holder` | [Slim Business Card Holder.json](<Slim Business Card Holder.json>) |
 | Smartphone | `Smartphone` | [Smartphone.json](<Smartphone.json>) |
+| Smoke Pellet | `Smoke Pellet` | [Smoke Pellet.json](<Smoke Pellet.json>) |
 | Smoke Pellet Bandolier | `Smoke Pellet Bandolier` | [Smoke Pellet Bandolier.json](<Smoke Pellet Bandolier.json>) |
 | Snack Stash | `Snack Stash` | [Snack Stash.json](<Snack Stash.json>) |
 | Sonic Disruptor | `Sonic Disruptor` | [Sonic Disruptor.json](<Sonic Disruptor.json>) |
@@ -218,6 +248,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Split Timer Watch | `Split Timer Watch` | [Split Timer Watch.json](<Split Timer Watch.json>) |
 | Sports Armband | `Sports Armband` | [Sports Armband.json](<Sports Armband.json>) |
 | Stabilizer Injector | `Stabilizer Injector` | [Stabilizer Injector.json](<Stabilizer Injector.json>) |
+| Starktech Circuit Board | `Starktech Circuit Board` | [Starktech Circuit Board.json](<Starktech Circuit Board.json>) |
 | Steak Knife | `Steak Knife` | [Steak Knife.json](<Steak Knife.json>) |
 | Stealth Bodysuit Outfit | `Stealth Bodysuit Outfit` | [Stealth Bodysuit Outfit.json](<Stealth Bodysuit Outfit.json>) |
 | Stormbreaker | `Stormbreaker` | [Stormbreaker.json](<Stormbreaker.json>) |
@@ -242,6 +273,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Traditional Top | `Traditional Top` | [Traditional Top.json](<Traditional Top.json>) |
 | Training Wraps | `Training Wraps` | [Training Wraps.json](<Training Wraps.json>) |
 | Transit Pass | `Transit Pass` | [Transit Pass.json](<Transit Pass.json>) |
+| Trauma Kit | `Trauma Kit` | [Trauma Kit.json](<Trauma Kit.json>) |
 | Traveler's Canteen | `Traveler's Canteen` | [Traveler's Canteen.json](<Traveler's Canteen.json>) |
 | Traveling Provisions | `Traveling Provisions` | [Traveling Provisions.json](<Traveling Provisions.json>) |
 | Ultimate Nullifier | `Ultimate Nullifier` | [Ultimate Nullifier.json](<Ultimate Nullifier.json>) |
@@ -252,8 +284,11 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Uniform Shoes | `Uniform Shoes` | [Uniform Shoes.json](<Uniform Shoes.json>) |
 | Uniform Top | `Uniform Top` | [Uniform Top.json](<Uniform Top.json>) |
 | Unopan Flight Suit | `Unopan Flight Suit` | [Unopan Flight Suit.json](<Unopan Flight Suit.json>) |
+| Unstable Molecule Fabric | `Unstable Molecule Fabric` | [Unstable Molecule Fabric.json](<Unstable Molecule Fabric.json>) |
+| Uru Shard | `Uru Shard` | [Uru Shard.json](<Uru Shard.json>) |
 | Utility Knife | `Utility Knife` | [Utility Knife.json](<Utility Knife.json>) |
 | Utility Pouch | `Utility Pouch` | [Utility Pouch.json](<Utility Pouch.json>) |
+| Vibranium Ingot | `Vibranium Ingot` | [Vibranium Ingot.json](<Vibranium Ingot.json>) |
 | Vibranium Shield | `Vibranium Shield` | [Vibranium Shield.json](<Vibranium Shield.json>) |
 | Vibranium Weave Suit | `Vibranium Weave Suit` | [Vibranium Weave Suit.json](<Vibranium Weave Suit.json>) |
 | Viltrumite Imperial Uniform | `Viltrumite Imperial Uniform` | [Viltrumite Imperial Uniform.json](<Viltrumite Imperial Uniform.json>) |

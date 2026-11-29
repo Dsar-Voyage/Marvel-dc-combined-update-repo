@@ -1,0 +1,30 @@
+{
+  "Lapse: The Splinter Speaks": {
+    "name": "Lapse: The Splinter Speaks",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "schismStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Splinter Speaks",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"The Splinter Speaks\" is over: the Krakoan Schism ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "The Splinter Speaks"
+      }
+    ]
+  }
+}

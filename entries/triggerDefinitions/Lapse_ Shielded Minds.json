@@ -1,0 +1,30 @@
+{
+  "Lapse: Shielded Minds": {
+    "name": "Lapse: Shielded Minds",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "darkseidArcStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Shielded Minds",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Shielded Minds\" is over: the Darkseid Invasion ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "Shielded Minds"
+      }
+    ]
+  }
+}

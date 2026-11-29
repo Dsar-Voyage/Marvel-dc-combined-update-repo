@@ -1,0 +1,30 @@
+{
+  "Lapse: Under Doomstadt": {
+    "name": "Lapse: Under Doomstadt",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "doomReignStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Under Doomstadt",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Under Doomstadt\" is over: the Reign of Doom ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "Under Doomstadt"
+      }
+    ]
+  }
+}

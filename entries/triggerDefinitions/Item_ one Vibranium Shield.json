@@ -1,0 +1,22 @@
+{
+  "Item: one Vibranium Shield": {
+    "name": "Item: one Vibranium Shield",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Vibranium Shield",
+        "operator": "greaterThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-remove",
+        "item": "Vibranium Shield",
+        "quantity": 1
+      }
+    ],
+    "scope": "player"
+  }
+}

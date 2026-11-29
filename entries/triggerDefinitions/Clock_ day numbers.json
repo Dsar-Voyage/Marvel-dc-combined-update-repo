@@ -1,0 +1,19 @@
+{
+  "Clock: day numbers": {
+    "name": "Clock: day numbers",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "\\b[Dd]ay ?[0-9]"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Day N\" in the player's words is the day count in the header: Day 1 is Monday, November 17, 2025, Day 2 is Tuesday, November 18, Day 8 is Monday, November 24, and so on. It never means the Nth of a month; name the weekday and date that match, and keep them the same in every line of the turn."
+      }
+    ]
+  }
+}

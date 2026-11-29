@@ -1772,6 +1772,90 @@
       }
     ]
   },
+  "hub/The Reign of Doom/Under Doomstadt": {
+    "name": "hub/The Reign of Doom/Under Doomstadt",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Under Doomstadt"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Reign of Doom",
+        "objectiveId": "vaults"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Reign of Doom",
+        "objectiveId": "vaults"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Reign of Doom",
+        "objectiveId": "remade"
+      }
+    ]
+  },
+  "hub/The Reign of Doom/The Remade City": {
+    "name": "hub/The Reign of Doom/The Remade City",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Remade City"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Reign of Doom",
+        "objectiveId": "remade"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Reign of Doom",
+        "objectiveId": "remade"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Reign of Doom",
+        "objectiveId": "terms"
+      }
+    ]
+  },
+  "hub/The Reign of Doom/Doom's Engine": {
+    "name": "hub/The Reign of Doom/Doom's Engine",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Doom's Engine"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Reign of Doom",
+        "objectiveId": "engine"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Reign of Doom",
+        "objectiveId": "engine"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Reign of Doom",
+        "objectiveId": "after"
+      }
+    ]
+  },
   "hub/The Darkseid Invasion/escape": {
     "name": "hub/The Darkseid Invasion/escape",
     "recurring": false,
@@ -1797,6 +1881,102 @@
         "type": "quest-objective-complete",
         "questId": "The Darkseid Invasion",
         "objectiveId": "escape"
+      }
+    ]
+  },
+  "__generated_quest_progress__/Something in the Building": {
+    "name": "__generated_quest_progress__/Something in the Building",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story",
+        "query": "At Avengers Tower, the player has found what was wrong in the building and it is contained, fixed or handed to someone who can fix it, before the shift ends. Not when the problem is only identified."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "Something in the Building"
+      }
+    ]
+  },
+  "__generated_quest_progress__/Under Doomstadt": {
+    "name": "__generated_quest_progress__/Under Doomstadt",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story",
+        "query": "The player has been inside the Catacomb Vaults under Doomstadt Center and has seen Doom's machine there with the missing workers at it. Not when the player has only heard rumors about the vaults, is still getting in, or has not yet seen the machine with their own eyes."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "Under Doomstadt"
+      }
+    ]
+  },
+  "__generated_quest_progress__/The Remade City": {
+    "name": "__generated_quest_progress__/The Remade City",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story",
+        "query": "The remaking in Vlatava has stopped spreading: its field anchor is broken, Doom has halted it by a bargain, or it has finished the city and gone no further, and the player had a hand in how. Not while the remade streets are still spreading, and not when the player only watched it on the news."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "The Remade City"
+      }
+    ]
+  },
+  "__generated_quest_progress__/Doom's Engine": {
+    "name": "__generated_quest_progress__/Doom's Engine",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story",
+        "query": "At Castle Doom, Doom's engine has run its course, has been broken, or has been taken out of his hands, and the player's part in it is done. Not while the engine is still charging, the battle is still going, or Doom's offer is still being argued over."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "Doom's Engine"
+      }
+    ]
+  },
+  "__generated_quest_progress__/The Man in the Sweater": {
+    "name": "__generated_quest_progress__/The Man in the Sweater",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story",
+        "query": "Owen Reece, the Molecule Man, is safe from Doom's people, has gone with them by his own choice, or has been taken, and the player was there for it. Not while he is still behind his door or the Latverians are still only watching his street."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "The Man in the Sweater"
+      }
+    ]
+  },
+  "__generated_quest_progress__/Markovia Says No": {
+    "name": "__generated_quest_progress__/Markovia Says No",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story",
+        "query": "In Markovia, the plot against Geo-Force has been stopped, exposed or has succeeded, and the player was part of it. Not while the Symkarian contract is still only a rumor or the player is still only asking about it."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "Markovia Says No"
       }
     ]
   }

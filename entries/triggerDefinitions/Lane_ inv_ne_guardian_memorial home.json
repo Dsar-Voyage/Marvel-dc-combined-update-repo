@@ -10,9 +10,9 @@
         "value": "inv_ne_guardian_memorial"
       },
       {
-        "type": "party-region",
+        "type": "party-realm",
         "operator": "equals",
-        "value": "Chicago and Invincible Metropolitan Zone"
+        "value": "Greater Chicago"
       },
       {
         "type": "read-boolean",
@@ -21,16 +21,16 @@
         "value": true
       },
       {
-        "type": "narrative-event-status",
-        "eventId": "inv_ne_guardians_massacre",
+        "type": "read-string",
+        "key": "activeArc",
         "operator": "regex",
-        "value": "^(completed|stopped)$"
+        "value": "^(none|due:.*)?$"
       },
       {
         "type": "read-string",
         "key": "evSlot",
         "operator": "equals",
-        "value": "3"
+        "value": "1"
       }
     ],
     "effects": [

@@ -1,0 +1,30 @@
+{
+  "Lapse: The Cost of Sovereignty": {
+    "name": "Lapse: The Cost of Sovereignty",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "schismStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Cost of Sovereignty",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"The Cost of Sovereignty\" is over: the Krakoan Schism ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "The Cost of Sovereignty"
+      }
+    ]
+  }
+}

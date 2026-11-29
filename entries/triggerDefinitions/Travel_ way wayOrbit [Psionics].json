@@ -1,0 +1,21 @@
+{
+  "Travel: way wayOrbit [Psionics]": {
+    "name": "Travel: way wayOrbit [Psionics]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Psionics"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayOrbit",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

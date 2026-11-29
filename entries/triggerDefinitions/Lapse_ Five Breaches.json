@@ -1,0 +1,30 @@
+{
+  "Lapse: Five Breaches": {
+    "name": "Lapse: Five Breaches",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "invincibleWarStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Five Breaches",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Five Breaches\" is over: the Invincible War ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "Five Breaches"
+      }
+    ]
+  }
+}

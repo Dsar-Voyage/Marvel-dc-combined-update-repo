@@ -1,0 +1,30 @@
+{
+  "Lapse: The Coordinating Intelligence": {
+    "name": "Lapse: The Coordinating Intelligence",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "extinctionStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Coordinating Intelligence",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"The Coordinating Intelligence\" is over: the Extinction Protocol ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "The Coordinating Intelligence"
+      }
+    ]
+  }
+}

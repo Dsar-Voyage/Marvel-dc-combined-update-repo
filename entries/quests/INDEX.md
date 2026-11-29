@@ -1,4 +1,4 @@
-# quests: 248 entries (11.16)
+# quests: 254 entries (11.28)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -63,6 +63,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Damage Claim That Walks | `Damage Claim That Walks` | [Damage Claim That Walks.json](<Damage Claim That Walks.json>) |
 | Dinner at Seven | `Dinner at Seven` | [Dinner at Seven.json](<Dinner at Seven.json>) |
 | Doom Strikes | `Doom Strikes` | [Doom Strikes.json](<Doom Strikes.json>) |
+| Doom's Engine | `Doom's Engine` | [Doom's Engine.json](<Doom's Engine.json>) |
 | Drone Pattern | `Drone Pattern` | [Drone Pattern.json](<Drone Pattern.json>) |
 | Earn the Yellow Ring | `Earn the Yellow Ring` | [Earn the Yellow Ring.json](<Earn the Yellow Ring.json>) |
 | Echoes Through Time | `Echoes Through Time` | [Echoes Through Time.json](<Echoes Through Time.json>) |
@@ -112,6 +113,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Machine Head's Auction | `Machine Head's Auction` | [Machine Head's Auction.json](<Machine Head's Auction.json>) |
 | Madripoor Black Market Score | `Madripoor Black Market Score` | [Madripoor Black Market Score.json](<Madripoor Black Market Score.json>) |
 | Madripoor Harbor Ledger | `Madripoor Harbor Ledger` | [Madripoor Harbor Ledger.json](<Madripoor Harbor Ledger.json>) |
+| Markovia Says No | `Markovia Says No` | [Markovia Says No.json](<Markovia Says No.json>) |
 | Metropolis Source Burn | `Metropolis Source Burn` | [Metropolis Source Burn.json](<Metropolis Source Burn.json>) |
 | Mordo's Reckoning | `Mordo's Reckoning` | [Mordo's Reckoning.json](<Mordo's Reckoning.json>) |
 | Move the Hot Prototype | `Move the Hot Prototype` | [Move the Hot Prototype.json](<Move the Hot Prototype.json>) |
@@ -206,6 +208,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | The Last Argument | `The Last Argument` | [The Last Argument.json](<The Last Argument.json>) |
 | The Long Road | `The Long Road` | [The Long Road.json](<The Long Road.json>) |
 | The Long Tunnel | `The Long Tunnel` | [The Long Tunnel.json](<The Long Tunnel.json>) |
+| The Man in the Sweater | `The Man in the Sweater` | [The Man in the Sweater.json](<The Man in the Sweater.json>) |
 | The Mauler Problem | `The Mauler Problem` | [The Mauler Problem.json](<The Mauler Problem.json>) |
 | The Mutant Leverage | `The Mutant Leverage` | [The Mutant Leverage.json](<The Mutant Leverage.json>) |
 | The Orb's Vault | `The Orb's Vault` | [The Orb's Vault.json](<The Orb's Vault.json>) |
@@ -213,6 +216,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | The Pilgrimage | `The Pilgrimage` | [The Pilgrimage.json](<The Pilgrimage.json>) |
 | The Price of Compliance | `The Price of Compliance` | [The Price of Compliance.json](<The Price of Compliance.json>) |
 | The Procurement | `The Procurement` | [The Procurement.json](<The Procurement.json>) |
+| The Reign of Doom | `The Reign of Doom` | [The Reign of Doom.json](<The Reign of Doom.json>) |
+| The Remade City | `The Remade City` | [The Remade City.json](<The Remade City.json>) |
 | The Resurrections We Don't Talk About | `The Resurrections We Don't Talk About` | [The Resurrections We Don't Talk About.json](<The Resurrections We Don't Talk About.json>) |
 | The Sealed Archive | `The Sealed Archive` | [The Sealed Archive.json](<The Sealed Archive.json>) |
 | The Sorcerer's Question | `The Sorcerer's Question` | [The Sorcerer's Question.json](<The Sorcerer's Question.json>) |
@@ -232,6 +237,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Trace the H.I.V.E. Paymaster | `Trace the H.I.V.E. Paymaster` | [Trace the H.I.V.E. Paymaster.json](<Trace the H.I.V.E. Paymaster.json>) |
 | Trace the Silk Signal | `Trace the Silk Signal` | [Trace the Silk Signal.json](<Trace the Silk Signal.json>) |
 | Track the Handler | `Track the Handler` | [Track the Handler.json](<Track the Handler.json>) |
+| Under Doomstadt | `Under Doomstadt` | [Under Doomstadt.json](<Under Doomstadt.json>) |
 | Under the Beam | `Under the Beam` | [Under the Beam.json](<Under the Beam.json>) |
 | Underground Signal | `Underground Signal` | [Underground Signal.json](<Underground Signal.json>) |
 | Unmasked | `Unmasked` | [Unmasked.json](<Unmasked.json>) |

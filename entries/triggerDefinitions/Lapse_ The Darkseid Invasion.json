@@ -1,0 +1,30 @@
+{
+  "Lapse: The Darkseid Invasion": {
+    "name": "Lapse: The Darkseid Invasion",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "darkseidArcStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Darkseid Invasion",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"The Darkseid Invasion\" is over: the Darkseid Invasion ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "The Darkseid Invasion"
+      }
+    ]
+  }
+}

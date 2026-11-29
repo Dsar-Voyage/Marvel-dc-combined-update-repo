@@ -1,0 +1,30 @@
+{
+  "Lapse: The Dinosaurus Crisis": {
+    "name": "Lapse: The Dinosaurus Crisis",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "dinosaurusArcStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Dinosaurus Crisis",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"The Dinosaurus Crisis\" is over: the Dinosaurus: Necessary Catastrophe ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "The Dinosaurus Crisis"
+      }
+    ]
+  }
+}

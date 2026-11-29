@@ -1,0 +1,21 @@
+{
+  "Travel: way wayOrbit [Telekinesis]": {
+    "name": "Travel: way wayOrbit [Telekinesis]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Telekinesis"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayOrbit",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

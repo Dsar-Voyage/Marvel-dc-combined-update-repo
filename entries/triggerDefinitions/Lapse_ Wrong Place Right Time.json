@@ -1,0 +1,30 @@
+{
+  "Lapse: Wrong Place Right Time": {
+    "name": "Lapse: Wrong Place Right Time",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "thanosArcStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Wrong Place Right Time",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Wrong Place Right Time\" is over: the Infinity War ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "Wrong Place Right Time"
+      }
+    ]
+  }
+}

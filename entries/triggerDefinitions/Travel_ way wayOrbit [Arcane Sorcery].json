@@ -1,0 +1,21 @@
+{
+  "Travel: way wayOrbit [Arcane Sorcery]": {
+    "name": "Travel: way wayOrbit [Arcane Sorcery]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Arcane Sorcery"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayOrbit",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

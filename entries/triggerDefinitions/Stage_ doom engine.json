@@ -1,0 +1,65 @@
+{
+  "Stage: doom engine": {
+    "name": "Stage: doom engine",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "doomReignActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "doomReignStage",
+        "operator": "equals",
+        "value": "terms"
+      },
+      {
+        "type": "read-boolean",
+        "key": "rod_ne_termsDone",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "4"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: Doom's engine at Castle Doom is at full power, and it goes live."
+      },
+      {
+        "type": "write-string",
+        "key": "doomReignStage",
+        "operator": "set",
+        "value": "engine"
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "rod_ne_engine"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "rod_ne_engine"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Be at Castle Doom when the engine goes live.",
+        "source": "objective"
+      }
+    ]
+  }
+}

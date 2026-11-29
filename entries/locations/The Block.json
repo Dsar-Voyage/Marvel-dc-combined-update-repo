@@ -1,9 +1,30 @@
 {
   "The Block": {
-    "x": -20,
-    "y": -2,
+    "x": -31,
+    "y": 3.6,
     "name": "The Block",
     "areas": {
+      "Outer Security Ring": {
+        "paths": [
+          "Descent Elevator",
+          "Main Containment Cage",
+          "Observation Deck",
+          "Power Core"
+        ],
+        "description": "Blast doors, guard stations, sensor arches and remote weapon systems line a circular corridor around the central prison. The white-lit floor curves out of sight in both directions, numbered by section along the walls. Turrets track movement with a soft electric whir. Every guard station has a chair, and none of the chairs is worn.",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/area_images/ac261041-fadd-4ef6-b768-ea8cf1e6acce.png"
+          }
+        }
+      },
       "Power Core": {
         "paths": [
           "Outer Security Ring",
@@ -19,7 +40,7 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/158e52f7-b258-4746-b563-27c6132d9555.png"
+            "imageUrl": "legacy/area_images/158e52f7-b258-4746-b563-27c6132d9555.png"
           }
         }
       },
@@ -38,7 +59,7 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/cc1faecc-708d-436d-a3b0-2c0271ba2727.png"
+            "imageUrl": "legacy/area_images/cc1faecc-708d-436d-a3b0-2c0271ba2727.png"
           }
         }
       },
@@ -56,7 +77,7 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/e2632ff6-c5b4-4ed4-a266-e45189ec3618.png"
+            "imageUrl": "legacy/area_images/e2632ff6-c5b4-4ed4-a266-e45189ec3618.png"
           }
         }
       },
@@ -74,28 +95,7 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/38f10cca-852c-4090-9f2c-ac9bdd8c84d2.png"
-          }
-        }
-      },
-      "Outer Security Ring": {
-        "paths": [
-          "Descent Elevator",
-          "Main Containment Cage",
-          "Observation Deck",
-          "Power Core"
-        ],
-        "description": "Blast doors, guard stations, sensor arches and remote weapon systems line a circular corridor around the central prison. The white-lit floor curves out of sight in both directions, numbered by section along the walls. Turrets track movement with a soft electric whir. Every guard station has a chair, and none of the chairs is worn.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/ac261041-fadd-4ef6-b768-ea8cf1e6acce.png"
+            "imageUrl": "legacy/area_images/38f10cca-852c-4090-9f2c-ac9bdd8c84d2.png"
           }
         }
       },
@@ -114,7 +114,7 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/7c49b715-0332-42e1-8782-05ba06976f06.png"
+            "imageUrl": "legacy/area_images/7c49b715-0332-42e1-8782-05ba06976f06.png"
           }
         }
       },
@@ -133,7 +133,7 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/b958473f-b168-4bb3-9e33-45406ce1984e.png"
+            "imageUrl": "legacy/area_images/b958473f-b168-4bb3-9e33-45406ce1984e.png"
           }
         }
       }
@@ -145,7 +145,7 @@
     ],
     "basicInfo": "A classified GDA containment complex buried miles beneath the Mojave Desert, reached through disguised service infrastructure and a hardened vertical descent. Sun-bleached rock and empty military roads conceal a colossal underground prison of steel, concrete, magnetic locks, observation galleries, independent power systems, and a central containment cage engineered for beings capable of surviving ordinary superhuman prisons.\n\n## LAYOUT\nA classified containment complex miles beneath the Mojave, reached through disguised surface access. Descent levels, containment spine, service core, and medical. Everything is buried, redundant, and designed on the assumption that depth is the primary defense.\n\n## WHO IS HERE\nGDA containment staff on long rotations, medical personnel, and detainees held under authority that is administrative rather than judicial. Staff are compartmentalized and most do not know the full roster.\n\n## ACCESS\nGDA clearance and escorted descent. The surface access is disguised and monitored. There is no route out that does not pass the full descent.\n\n## WHAT YOU CAN DO HERE\nInterview or extract a detainee. Access records of who was placed here and by what process. Discover someone held without charge. Be inside during a containment failure at the bottom of a very long shaft.",
     "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Block holds detainees the GDA judges too strong for any ordinary superhuman prison. Its depth and mass make rescue almost impossible, and they also turn a power failure, sabotage or a structural breach into a disaster with no ordinary evacuation route: the Descent Elevator is the only way up, and the Desert Access Shaft is sealed from the Outer Security Ring.\n\n## SECRET\nThe Main Containment Cage is kept powered and empty, rated for a Viltrumite. Cecil Stedman built it expecting one to need holding, not hoping. The clue is a Power Core maintenance schedule booked years ahead.\n\n## CUSTODY\nDetainees are held by administrative order, not sentence; there is no yard and no trial date. Guards on long rotations are mostly straight, a few are afraid, and none know the full roster. Ways out: escape means beating the cage and the climb with help inside (fugitive for good); legal release needs a lawyer who can learn the detainee exists (rare and slow); a GDA contract trades freedom for service with a handler; an outside break means someone powerful spent a great deal, and will collect.\n\n## HOOKS\n- The Observation Deck crew notices a detainee has stopped breathing on schedule.\n\n## REGIONAL MAP PLACEMENT\nOn the Southern California Superhuman Coast page, this distinct playable site has its own panel.",
+    "hiddenInfo": "## SITUATION\nThe Block holds detainees the GDA judges too strong for any ordinary superhuman prison. Its depth and mass make rescue almost impossible, and they also turn a power failure, sabotage or a structural breach into a disaster with no ordinary evacuation route: the Descent Elevator is the only way up, and the Desert Access Shaft is sealed from the Outer Security Ring.\n\n## SECRET\nThe Main Containment Cage is kept powered and empty, rated for a Viltrumite. Cecil Stedman built it expecting one to need holding, not hoping. The clue is a Power Core maintenance schedule booked years ahead.\n\n## CUSTODY\nDetainees are held by administrative order, not sentence; there is no yard and no trial date. Guards on long rotations are mostly straight, a few are afraid, and none know the full roster. Ways out: escape means beating the cage and the climb with help inside (fugitive for good); legal release needs a lawyer who can learn the detainee exists (rare and slow); a GDA contract trades freedom for service with a handler; an outside break means someone powerful spent a great deal, and will collect.\n\n## HOOKS\n- The Observation Deck crew notices a detainee has stopped breathing on schedule.\n\n## REGIONAL MAP PLACEMENT\nThe Block lies in Southern California Superhuman Coast, on the world map of Earth.",
     "visualTags": [
       "Mojave Desert surface",
       "disguised military access",
@@ -170,7 +170,7 @@
           },
           "zoom": 100
         },
-        "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/86596f0e-0b34-432a-963f-7855f330bd63.png"
+        "imageUrl": "legacy/location_images/86596f0e-0b34-432a-963f-7855f330bd63.png"
       }
     },
     "initialKnown": true

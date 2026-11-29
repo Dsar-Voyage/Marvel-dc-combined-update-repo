@@ -1,12 +1,31 @@
 {
   "Tailor Shoppe": {
-    "x": -33,
-    "y": -17,
+    "x": -26,
+    "y": -20,
     "name": "Tailor Shoppe",
     "areas": {
+      "Tailor Shoppe Street Entrance": {
+        "paths": [
+          "Fitting Room",
+          "Back Office"
+        ],
+        "description": "A modest glass storefront opens from a Chicago sidewalk into warm amber light, tasteful formalwear displays and a brass service bell. Two mannequins in dark suits stand behind gold-leaf lettering touched up many times, and the door chimes as it opens. Customers wait on a leather bench by the counter, and regulars are greeted by name.",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/area_images/fd5c4407-2299-4923-9b11-de31c1f10d67.png"
+          }
+        }
+      },
       "Back Office": {
         "paths": [
-          "Street Entrance",
+          "Tailor Shoppe Street Entrance",
           "Reinforced Workshop"
         ],
         "description": "A small private office contains client files, an old desk, family photographs, secure storage and a secondary exit into the alley. A green banker's lamp lights the oak desk, the files sit in a fireproof cabinet, and a wall clock ticks loudly in the quiet. The alley door has three locks and hinges oiled to open without a sound.",
@@ -19,13 +38,13 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/ea76f60f-e1fa-485c-848e-4b966e30e8ea.png"
+            "imageUrl": "legacy/area_images/ea76f60f-e1fa-485c-848e-4b966e30e8ea.png"
           }
         }
       },
       "Fitting Room": {
         "paths": [
-          "Street Entrance",
+          "Tailor Shoppe Street Entrance",
           "Design Studio"
         ],
         "description": "Full-length mirrors, a raised platform, pinned fabric, measuring tools and soft neutral lighting create a private professional fitting space. A velvet curtain closes it off from the shop floor, leaving only the snip of shears and a radio playing low out front. Measurements go into a ledger in the tailor's own shorthand.",
@@ -38,7 +57,7 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/ec4f3b71-93a5-450e-a57b-75177dcfb45a.png"
+            "imageUrl": "legacy/area_images/ec4f3b71-93a5-450e-a57b-75177dcfb45a.png"
           }
         }
       },
@@ -58,7 +77,7 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/67809808-8e9b-4976-9568-2fca511a07a2.png"
+            "imageUrl": "legacy/area_images/67809808-8e9b-4976-9568-2fca511a07a2.png"
           }
         }
       },
@@ -76,26 +95,7 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/7bc715d2-f4af-4194-8a52-81640bef0a89.png"
-          }
-        }
-      },
-      "Street Entrance": {
-        "paths": [
-          "Fitting Room",
-          "Back Office"
-        ],
-        "description": "A modest glass storefront opens from a Chicago sidewalk into warm amber light, tasteful formalwear displays and a brass service bell. Two mannequins in dark suits stand behind gold-leaf lettering touched up many times, and the door chimes as it opens. Customers wait on a leather bench by the counter, and regulars are greeted by name.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/fd5c4407-2299-4923-9b11-de31c1f10d67.png"
+            "imageUrl": "legacy/area_images/7bc715d2-f4af-4194-8a52-81640bef0a89.png"
           }
         }
       },
@@ -114,17 +114,17 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/55a60c7c-ed5f-4791-8035-c8ed91b74d4d.png"
+            "imageUrl": "legacy/area_images/55a60c7c-ed5f-4791-8035-c8ed91b74d4d.png"
           }
         }
       }
     },
     "radius": 2,
-    "region": "Chicago and Invincible Metropolitan Zone",
+    "region": "Southwest Residential Neighborhoods",
     "factions": [],
     "basicInfo": "An unassuming Chicago tailor shop with a narrow storefront, warm display windows, dark wood counters, fabric rolls, mirrors, fitting platforms, and the careful quiet of a long-established neighborhood business. Behind ordinary alterations and formalwear, reinforced workrooms contain specialized materials, hidden armor panels, discreet measurements, and the tools Art Rosenbaum uses to build costumes for people who cannot buy clothing off a rack.\n\n## LAYOUT\nA narrow storefront with warm display windows, dark wood counters, and rolls of fabric — and a workroom behind it that does considerably more than alterations. The front is genuine and the tailoring is good.\n\n## WHO IS HERE\nThe tailor, who is discreet, skilled, and knows exactly who his clientele are. Ordinary customers collecting ordinary suits. Occasionally someone with a costume that needs work and a reason not to explain it.\n\n## ACCESS\nWalk in during business hours. The back room is by relationship only, and the relationship is built by being sent by someone the tailor trusts.\n\n## WHAT YOU CAN DO HERE\nHave a costume made, repaired, or reinforced without questions. Pass a message. Meet someone in a place nobody watches. Discover the tailor keeps records, which is either reassuring or catastrophic depending on who is asking.",
     "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nArt Rosenbaum protects more secret identities than most intelligence services. The Reinforced Workshop and Fabric Archive hold designs adapted to speed, heat, impact, flight and unusual anatomy, and he has made suits for the Guardians of the Globe and Invincible (Mark Grayson).\n\n## SECRET\nThe Fabric Archive holds a measurement card for every hero Art Rosenbaum has fitted, with civilian names. The clue: the cards are filed by birthday, not by codename.\n\n## HOOKS\n- A stranger asks Art Rosenbaum for a copy of an existing hero's suit.\n- A customer leaves a damaged costume with blood that is not human.\n\n## REGIONAL MAP PLACEMENT\nOn the Chicago and Invincible Metropolitan Zone page, this neighborhood-scale or concealed local site has its own panel.",
+    "hiddenInfo": "## SITUATION\nArt Rosenbaum protects more secret identities than most intelligence services. The Reinforced Workshop and Fabric Archive hold designs adapted to speed, heat, impact, flight and unusual anatomy, and he has made suits for the Guardians of the Globe and Invincible (Mark Grayson).\n\n## SECRET\nThe Fabric Archive holds a measurement card for every hero Art Rosenbaum has fitted, with civilian names. The clue: the cards are filed by birthday, not by codename.\n\n## HOOKS\n- A stranger asks Art Rosenbaum for a copy of an existing hero's suit.\n- A customer leaves a damaged costume with blood that is not human.\n\n## REGIONAL MAP PLACEMENT\nTailor Shoppe lies in Southwest Residential Neighborhoods, on the map of Greater Chicago.",
     "visualTags": [
       "Chicago neighborhood storefront",
       "warm display windows",
@@ -149,7 +149,7 @@
           },
           "zoom": 100
         },
-        "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/da3b241e-1a96-4aef-9c86-966452d3ae8a.png"
+        "imageUrl": "legacy/location_images/da3b241e-1a96-4aef-9c86-966452d3ae8a.png"
       }
     },
     "initialKnown": true

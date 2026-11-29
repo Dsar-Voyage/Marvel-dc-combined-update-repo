@@ -1,0 +1,21 @@
+{
+  "Travel: way wayOrbit [Demonic Sorcery]": {
+    "name": "Travel: way wayOrbit [Demonic Sorcery]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Demonic Sorcery"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayOrbit",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

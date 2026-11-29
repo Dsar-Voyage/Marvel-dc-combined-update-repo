@@ -10,12 +10,17 @@
         "value": "inv_ne_omni_man_revelation"
       },
       {
-        "type": "day",
+        "type": "read-number",
+        "key": "cDay",
         "operator": "greaterThanOrEqual",
         "value": 48
       }
     ],
     "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the truth about Omni-Man spread faster than anyone could manage it. Nolan Grayson has left Earth, and the GDA is setting the terms of what follows."
+      },
       {
         "type": "write-string",
         "key": "laneWin",

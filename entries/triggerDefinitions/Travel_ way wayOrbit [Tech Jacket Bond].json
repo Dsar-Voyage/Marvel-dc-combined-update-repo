@@ -1,0 +1,21 @@
+{
+  "Travel: way wayOrbit [Tech Jacket Bond]": {
+    "name": "Travel: way wayOrbit [Tech Jacket Bond]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Tech Jacket Bond"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayOrbit",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

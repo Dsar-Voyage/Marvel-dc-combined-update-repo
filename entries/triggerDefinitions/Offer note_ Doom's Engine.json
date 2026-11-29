@@ -1,0 +1,25 @@
+{
+  "Offer note: Doom's Engine": {
+    "name": "Offer note: Doom's Engine",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Doom's Engine",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: word reaches the party that Doom's engine is at full power in the War Lab Tower of Castle Doom and goes live within the day; those who refused him are gathering, and those who accepted are taking their posts. The work is at Castle Doom. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "Version check: build 2026-11-16.ee7757": {
+    "name": "Version check: build 2026-11-16.ee7757",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "buildV",
+        "operator": "notEquals",
+        "value": "2026-11-16.ee7757"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "buildV",
+        "operator": "set",
+        "value": "2026-11-16.ee7757"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "Lapse: Unmasked": {
+    "name": "Lapse: Unmasked",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "civilWarStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Unmasked",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Unmasked\" is over: the Civil War ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "Unmasked"
+      }
+    ]
+  }
+}

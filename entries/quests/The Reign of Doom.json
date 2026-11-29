@@ -1,0 +1,45 @@
+{
+  "The Reign of Doom": {
+    "name": "The Reign of Doom",
+    "conclusive": false,
+    "detailType": "detailed",
+    "questSource": "Doctor Doom built an engine under Doomstadt that can remake the world to his design, and he means to use it.",
+    "mainObjective": "Learn what Doom built under Doomstadt, and decide what the world is worth when he offers to perfect it",
+    "questLocation": "Latveria",
+    "questStatement": "Follow the Reign of Doom from the missing workers of Doomstadt to the engine at Castle Doom. After every invasion this Earth has barely survived, Doom offers a world that can never be threatened again, and that is the danger.",
+    "questDesignBrief": "Campaign tracker for the Reign of Doom arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the arc's aftermath scene.",
+    "completionCondition": {
+      "type": "narrative-event-completed",
+      "eventId": "rod_ne_aftermath"
+    },
+    "objectives": {
+      "vaults": {
+        "id": "vaults",
+        "text": "Find out what the missing workers are building under Doomstadt",
+        "status": "active"
+      },
+      "remade": {
+        "id": "remade",
+        "text": "Stop the remaking spreading from Vlatava",
+        "status": "hidden"
+      },
+      "terms": {
+        "id": "terms",
+        "text": "Answer Doom's terms at Castle Doom",
+        "status": "hidden"
+      },
+      "engine": {
+        "id": "engine",
+        "text": "Be at Castle Doom when the engine goes live",
+        "status": "hidden"
+      },
+      "after": {
+        "id": "after",
+        "text": "Decide what the world keeps of Doom's reign",
+        "status": "hidden"
+      }
+    },
+    "activeObjectiveId": "vaults",
+    "status": "hidden"
+  }
+}

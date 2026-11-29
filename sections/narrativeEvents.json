@@ -12,7 +12,7 @@
     ]
   },
   "urt_ne_test": {
-    "beats": "On Urath, at the Orbital Beacon above the Evaluation Grounds, Allen arrives through Urath's regulated orbital lane, checks the coordinates repeatedly against the Coalition's registration, apologises to a bureaucrat, apologises again, and announces he is finally here for the registered champion evaluation, an event Urath has been quietly holding open for a Coalition rep for two cycles. The default course, as pressure anyone present can change: the Urathi move him straight down to the Champion Arena, and the public test runs now as a real evaluation in four parts: combat (controlled, judged, non-lethal), rescue judgment (a staged scenario with specific people to prioritise), endurance (a route through Urath's climate that the champion picks) and communication (a translation task Urath treats seriously because they have opinions about being addressed correctly). The platform's safety rigging is one bolt short of adequate. Allen is enjoying himself and asking too many questions. Keep it warm, funny, legitimate and never lethal.\n\nAnyone on Urath when the lane opens is swept through the Visitor Concourse crowd into the arena. A hero or team party can slot in as champion, substitute or visiting hero. A cosmic or Coalition-linked party can serve as judge, judge's assistant or observer. A civilian party can mediate, and anyone can be the one who notices the missing bolt. A party elsewhere on Urath hears the Civic Ring's announcement and may come; Allen insists on meeting everyone who does before the first test.\n\nThe event is complete when participation in the evaluation has been chosen and its first test has begun in front of an Urathi audience that is not hiding its reactions.",
+    "beats": "On Urath, at the Orbital Beacon above the Evaluation Grounds, Allen arrives through Urath's regulated orbital lane, checks the coordinates repeatedly against the Coalition's registration, apologises to a bureaucrat, apologises again, and announces he is finally here for the registered champion evaluation, an event Urath has been quietly holding open for a Coalition rep for two cycles. The default course, as pressure anyone present can change: the Urathi move him straight down to the Champion Arena, and the public test runs now as a real evaluation in four parts: combat (controlled, judged, non-lethal), rescue judgment (a staged scenario with specific people to prioritise), endurance (a route through Urath's climate that the champion picks) and communication (a translation task Urath treats seriously because they have opinions about being addressed correctly). The platform's safety rigging is one bolt short of adequate. Allen is enjoying himself and asking too many questions. Keep it warm, funny, legitimate and never lethal.\n\nAnyone on Urath when the lane opens is swept through the Visitor Concourse crowd into the arena. A hero or team party can slot in as champion, substitute or visiting hero. A cosmic or Coalition-linked party can serve as judge, judge's assistant or observer. A civilian party can mediate, and anyone can be the one who notices the missing bolt. A party elsewhere on Urath hears the Urath Civic Ring's announcement and may come; Allen insists on meeting everyone who does before the first test.\n\nThe event is complete when participation in the evaluation has been chosen and its first test has begun in front of an Urathi audience that is not hiding its reactions.",
     "title": "Champion Evaluation: Urath",
     "targetTurns": 24,
     "onCompleteEffects": [
@@ -1549,6 +1549,97 @@
         "type": "write-number",
         "value": 0,
         "operator": "set"
+      }
+    ]
+  },
+  "rod_ne_roster": {
+    "beats": "Doctor Doom's Latveria shows its clean face now, in Doomstadt unless the party has gone somewhere else in the region: foreign delegations at Castle Heights, Doombots on every corner, streets swept before dawn, his portrait in every classroom. Under it, something is wrong in a way citizens will not say out loud. Names are vanishing from factory rosters in the Industrial Ward, supply wagons enter the Catacomb Vaults under Doomstadt Center at night with machine parts and no food, and next door in Vlatava the capital went dark for ten minutes on a schedule Latverian engineers wrote. Doctor Doom, or a Doombot no one can tell from him, is courteous to every visitor and watches every one. In the Old Quarter café, one family asks the party, carefully, where their son went. Unless someone changes it, the roster gap closes over, the family stops asking, and the vaults stay shut.\n\nWhoever is here gets one concrete way in that only they have. A hero or team party came with a delegation and holds a pass with limits. An agency or government party reads the Vlatava blackout and the Latverian loans from the embassy side. A civilian or street-level party knows a worker, a guard or a supply driver. A villain or mercenary party has been offered a position in the Scientific Annex. A cosmic or mystic party feels the ground under the city humming like a held breath. A party that is not in Latveria meets it as news: a worker's sister asking strangers online where he went.\n\nThe event is complete when the party has learned that the missing workers are building something in the Catacomb Vaults under Doomstadt Center, or has chosen to leave Latveria with what they know.",
+    "title": "The Missing Roster",
+    "targetTurns": 24,
+    "onCompleteEffects": [
+      {
+        "type": "quest-init",
+        "value": "Under Doomstadt",
+        "operator": "set"
+      }
+    ]
+  },
+  "rod_ne_remade": {
+    "beats": "Vlatava's capital wakes up remade now. Overnight the Lower Town Blocks became clean terraces, the river runs straight, the Old Palace Ward's crooked lanes are a grand avenue, and Doom's portrait hangs in every window. Nobody was hurt and everybody remembers the old city, which is what frightens them. From the Embassy Rise the remaking is still spreading, a few streets an hour, toward the border. Within the hour Mr. Fantastic confirms it from the Baxter Building: matter and law rewritten across a whole city by one machine, tuned to a power only the Molecule Man has. Then Doctor Doom speaks to the world: every invasion this Earth has barely survived proves it cannot protect itself, and he can make a world that never has to. Vlatava is his proof. Heroes split at once between breaking the machine, bargaining with Doom and saving the people inside. Unless someone changes it, the remaking crosses the next border while everyone argues.\n\nWhoever is present gets one clear thing to do. A hero or team party is called to Vlatava or to the Baxter Building. An agency or government party has a government asking whether Doom's order is an attack or an offer. A civilian or street-level party has family inside the remade streets. A cosmic or mystic party can feel where the field is anchored. A party far away sees the remade city on every feed, side by side with photographs of how it looked yesterday.\n\nThe event is complete when the party has committed to how the remaking in Vlatava is stopped or let stand, and to who carries it out.",
+    "title": "The Remade City",
+    "targetTurns": 24,
+    "onCompleteEffects": [
+      {
+        "type": "quest-init",
+        "value": "The Remade City",
+        "operator": "set"
+      }
+    ]
+  },
+  "rod_ne_terms": {
+    "beats": "Doctor Doom makes his offer public now. His engine can remake the whole world: no more famine, no more borders worth dying for, no more Thanos or Darkseid finding it unready, a world built to his design and kept by him. He invites heroes, heads of state and anyone who matters to Castle Doom under safe conduct he will honor to the letter, and speaks from the Throne Wing: accept his order freely, and it will be gentle; refuse, and the world will be remade anyway, with no say in the design. Namor already stands at his side, for reasons of his own. Mr. Fantastic says the engine works and that is exactly the problem. Whether Doom would also rewrite whatever holds his mother's soul, he never says. Some heroes will take the deal; others are already planning how to stop the engine. Unless someone changes it, governments accept one by one, and the names of those who refused are read out.\n\nEach party gets a seat that matters. A hero or team party is asked, in front of everyone, whether it will kneel. An agency or government party carries its government's answer and its fear. A civilian or street-level party came as a worker's family, a translator or a guard, and hears what the powerful say when they think no one is listening. A villain or mercenary party is offered a title in the world to come. A cosmic or mystic party sees what the engine will cost the people it remakes. A party that did not come watches the broadcast, and Doom addresses the cameras as if he were speaking to it.\n\nThe event is complete when the party has answered Doom's terms, by accepting, refusing or bargaining, and Doom has heard the answer.",
+    "title": "Doom Offers Terms",
+    "targetTurns": 24,
+    "onCompleteEffects": [
+      {
+        "type": "quest-init",
+        "value": "Doom's Engine",
+        "operator": "set"
+      },
+      {
+        "key": "rod_ne_termsDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Reign of Doom",
+        "objectiveId": "terms"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Reign of Doom",
+        "objectiveId": "terms"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Reign of Doom",
+        "objectiveId": "engine"
+      }
+    ]
+  },
+  "rod_ne_engine": {
+    "beats": "Doom's engine goes live now in the War Lab Tower of Castle Doom, and the remaking begins to spread from Latveria toward every border: stone straightening, roads redrawing themselves, the sky over the valley turning a perfect, even blue. Doombots hold the Iron Gate Court; the heroes who refused are coming over the walls, and the ones who accepted hold the line for him. In the Throne Wing, Doctor Doom waits in his mask, certain he is the only one who can keep this world safe. If Owen Reece is with him, the engine has the power to reach the whole world; if not, it burns Latveria's grid and pushes its workers to make up the difference. Mr. Fantastic is finishing a counter-signal in the last minutes. Unless someone changes it, the engine runs and Doom decides what the world becomes.\n\nEach party has one place where it can change the ending. A hero or team party holds a wall, a gate or a door the others need. An agency or government party moves the people in the valley below out of the way. A civilian or street-level party is with the workers at the engine, who know where it is weakest. A villain or mercenary party holds a key Doom gave it and decides whether to turn it. A cosmic or mystic party stands between the engine and the world it is rewriting. A party far from Latveria watches the remaking cross borders on every feed and has its own people to keep calm.\n\nThe event is complete when the engine has run its course, been broken, or been taken out of Doom's hands, and the fight at Castle Doom is over.",
+    "title": "The Engine Goes Live",
+    "targetTurns": 24,
+    "onCompleteEffects": []
+  },
+  "rod_ne_aftermath": {
+    "beats": "The engine is silent, and the world counts what it kept. Latveria still stands, its streets swept, its workers home or mourned, and Doctor Doom has not taken off the mask. Show what the ending left behind: if the engine ran under Doom, remade streets still stand in Latveria and its neighbors, half the world calls him a visionary, and the governments that refused him keep their seats and their fear; if it broke, the remaking stopped where it stood, some of it undone at a price someone paid, and Doom blames Reed Richards for every life his order would have saved; if it ran in other hands, those hands are already being asked what else it can do. In Vlatava, people live in streets they did not choose and argue about whether to tear them down. Unless someone takes it on, those questions are answered in Castle Doom and in the world's capitals without the party.\n\nOne concrete choice belongs only to those who were there at the end: a remade street to keep or tear down, a piece of the engine to keep or destroy, testimony at a hearing about what Doom did and what he offered, or a private word with Doom himself. A hero or team party is asked to stand for one of those choices in public. An agency or government party holds a signature. A civilian or street-level party carries the testimony. A party elsewhere hears of it and can come to the hearing.\n\nThe event is complete when the party has taken on one lasting consequence of the Reign of Doom, in a form the world will keep referring back to.",
+    "title": "What Doom Leaves",
+    "targetTurns": 20,
+    "onCompleteEffects": [
+      {
+        "key": "rod_ne_aftermathDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "The Reign of Doom is over. Follow up on the people and the places it changed.",
+        "source": "objective"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Reign of Doom",
+        "objectiveId": "after"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Reign of Doom",
+        "objectiveId": "after"
       }
     ]
   }

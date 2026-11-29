@@ -1,0 +1,17 @@
+{
+  "Combat: fight director": {
+    "name": "Combat: fight director",
+    "recurring": true,
+    "phase": "planning",
+    "conditions": [
+      {
+        "type": "npc-in-combat",
+        "npc": "anySceneNPC",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [],
+    "script": "(function(){const S=[\"Hold the panel on the foe this turn: face, stance or power as they decide.\", \"Open on a wide shot: the skyline, the street or the hangar, and what the fight is doing to it.\", \"Frame a tight close-up on the player character: hands, breath, the power or gear coming alive.\", \"Cut once to someone already at risk (a civilian, a hostage, a fallen ally), then snap back.\", \"Lead with sound: the power's own noise, a siren, a crowd going silent.\", \"Put the setting in play: something already there shapes this exchange (cover, footing, something hurled or smashed).\", \"Slow one instant down: the splash-panel beat right before impact.\", \"Show the cost already paid: energy or strain in the player character's body, or damage they caused.\"];const tk=check({type:'game-tick'})||0;const i=tk%S.length,side=tk%3!==0?'No optional ally or bystander dialogue and no reaction cutaways this turn.':'At most one brief ally or bystander line this turn, only if it adds something new.';effects.push({type:'story',instruction:'FIGHT DIRECTION (narrator only, while an exchange is underway): '+side+' Rescues, defense and answers the player asked for still happen. The prose ends on the unresolved exchange, not a comment or a filming image; the closing time line still follows it. Camera: '+S[i]+' Invent no danger, damage or cost for the shot. A Resisted result glances off or barely bites, and a hit that shows 0 was dodged or blocked clean, whatever the roll is called. Never reuse an image, taunt, shout or beat from the last turn; a running joke lands at most once per fight. A lasting look or stance (glowing eyes, a raised shield, a wound, dust) is named once, then only when it changes. A foe says at most one short line per exchange.'});log('director '+i+(tk%3!==0?' quiet':''));})();"
+  }
+}

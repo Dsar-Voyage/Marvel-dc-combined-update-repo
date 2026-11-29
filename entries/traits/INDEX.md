@@ -1,4 +1,4 @@
-# traits: 1566 entries (11.16)
+# traits: 1656 entries (11.28)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -305,6 +305,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Braided Ponytail | `Braided Ponytail` | [Braided Ponytail.json](<Braided Ponytail.json>) |
 | Brass Hair | `Brass Hair` | [Brass Hair.json](<Brass Hair.json>) |
 | Brass Metallic Skin | `Brass Metallic Skin` | [Brass Metallic Skin.json](<Brass Metallic Skin.json>) |
+| Breaking Point: Spent | `Breaking Point: Spent` | [Breaking Point_ Spent.json](<Breaking Point_ Spent.json>) |
+| Breaking Point: Surge | `Breaking Point: Surge` | [Breaking Point_ Surge.json](<Breaking Point_ Surge.json>) |
 | Bright Teal Eyes | `Bright Teal Eyes` | [Bright Teal Eyes.json](<Bright Teal Eyes.json>) |
 | Broad Build | `Broad Build` | [Broad Build.json](<Broad Build.json>) |
 | Bronze Eyes | `Bronze Eyes` | [Bronze Eyes.json](<Bronze Eyes.json>) |
@@ -421,6 +423,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Curly Hair | `Curly Hair` | [Curly Hair.json](<Curly Hair.json>) |
 | Curtain Hair | `Curtain Hair` | [Curtain Hair.json](<Curtain Hair.json>) |
 | Curvy Build | `Curvy Build` | [Curvy Build.json](<Curvy Build.json>) |
+| Custom Powerset | `Custom Powerset` | [Custom Powerset.json](<Custom Powerset.json>) |
 | Cyan Eyes | `Cyan Eyes` | [Cyan Eyes.json](<Cyan Eyes.json>) |
 | Cyan Hair | `Cyan Hair` | [Cyan Hair.json](<Cyan Hair.json>) |
 | Cyan Skin | `Cyan Skin` | [Cyan Skin.json](<Cyan Skin.json>) |
@@ -1211,6 +1214,93 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Powerful Build | `Powerful Build` | [Powerful Build.json](<Powerful Build.json>) |
 | Precision Targeting | `Precision Targeting` | [Precision Targeting.json](<Precision Targeting.json>) |
 | Predator-Bonded | `Predator-Bonded` | [Predator-Bonded.json](<Predator-Bonded.json>) |
+| Premade: Abomination | `Premade: Abomination` | [Premade_ Abomination.json](<Premade_ Abomination.json>) |
+| Premade: Animal Man | `Premade: Animal Man` | [Premade_ Animal Man.json](<Premade_ Animal Man.json>) |
+| Premade: Aqualad | `Premade: Aqualad` | [Premade_ Aqualad.json](<Premade_ Aqualad.json>) |
+| Premade: Arsenal | `Premade: Arsenal` | [Premade_ Arsenal.json](<Premade_ Arsenal.json>) |
+| Premade: Bane | `Premade: Bane` | [Premade_ Bane.json](<Premade_ Bane.json>) |
+| Premade: Baron Mordo | `Premade: Baron Mordo` | [Premade_ Baron Mordo.json](<Premade_ Baron Mordo.json>) |
+| Premade: Baron Strucker | `Premade: Baron Strucker` | [Premade_ Baron Strucker.json](<Premade_ Baron Strucker.json>) |
+| Premade: Batgirl | `Premade: Batgirl` | [Premade_ Batgirl.json](<Premade_ Batgirl.json>) |
+| Premade: Batman | `Premade: Batman` | [Premade_ Batman.json](<Premade_ Batman.json>) |
+| Premade: Batwoman | `Premade: Batwoman` | [Premade_ Batwoman.json](<Premade_ Batwoman.json>) |
+| Premade: Beast | `Premade: Beast` | [Premade_ Beast.json](<Premade_ Beast.json>) |
+| Premade: Black Canary | `Premade: Black Canary` | [Premade_ Black Canary.json](<Premade_ Black Canary.json>) |
+| Premade: Black Cat | `Premade: Black Cat` | [Premade_ Black Cat.json](<Premade_ Black Cat.json>) |
+| Premade: Black Panther | `Premade: Black Panther` | [Premade_ Black Panther.json](<Premade_ Black Panther.json>) |
+| Premade: Black Widow | `Premade: Black Widow` | [Premade_ Black Widow.json](<Premade_ Black Widow.json>) |
+| Premade: Blade | `Premade: Blade` | [Premade_ Blade.json](<Premade_ Blade.json>) |
+| Premade: Captain America | `Premade: Captain America` | [Premade_ Captain America.json](<Premade_ Captain America.json>) |
+| Premade: Captain Marvel | `Premade: Captain Marvel` | [Premade_ Captain Marvel.json](<Premade_ Captain Marvel.json>) |
+| Premade: Carnage | `Premade: Carnage` | [Premade_ Carnage.json](<Premade_ Carnage.json>) |
+| Premade: Catwoman | `Premade: Catwoman` | [Premade_ Catwoman.json](<Premade_ Catwoman.json>) |
+| Premade: Clayface | `Premade: Clayface` | [Premade_ Clayface.json](<Premade_ Clayface.json>) |
+| Premade: Cyclops | `Premade: Cyclops` | [Premade_ Cyclops.json](<Premade_ Cyclops.json>) |
+| Premade: Damian Wayne | `Premade: Damian Wayne` | [Premade_ Damian Wayne.json](<Premade_ Damian Wayne.json>) |
+| Premade: Daredevil | `Premade: Daredevil` | [Premade_ Daredevil.json](<Premade_ Daredevil.json>) |
+| Premade: Darkseid | `Premade: Darkseid` | [Premade_ Darkseid.json](<Premade_ Darkseid.json>) |
+| Premade: Deadpool | `Premade: Deadpool` | [Premade_ Deadpool.json](<Premade_ Deadpool.json>) |
+| Premade: Deathstroke | `Premade: Deathstroke` | [Premade_ Deathstroke.json](<Premade_ Deathstroke.json>) |
+| Premade: Doctor Doom | `Premade: Doctor Doom` | [Premade_ Doctor Doom.json](<Premade_ Doctor Doom.json>) |
+| Premade: Doctor Fate | `Premade: Doctor Fate` | [Premade_ Doctor Fate.json](<Premade_ Doctor Fate.json>) |
+| Premade: Doctor Octopus | `Premade: Doctor Octopus` | [Premade_ Doctor Octopus.json](<Premade_ Doctor Octopus.json>) |
+| Premade: Doctor Strange | `Premade: Doctor Strange` | [Premade_ Doctor Strange.json](<Premade_ Doctor Strange.json>) |
+| Premade: Dormammu | `Premade: Dormammu` | [Premade_ Dormammu.json](<Premade_ Dormammu.json>) |
+| Premade: Elektra | `Premade: Elektra` | [Premade_ Elektra.json](<Premade_ Elektra.json>) |
+| Premade: Emma Frost | `Premade: Emma Frost` | [Premade_ Emma Frost.json](<Premade_ Emma Frost.json>) |
+| Premade: Enchantress | `Premade: Enchantress` | [Premade_ Enchantress.json](<Premade_ Enchantress.json>) |
+| Premade: General Zod | `Premade: General Zod` | [Premade_ General Zod.json](<Premade_ General Zod.json>) |
+| Premade: Green Arrow | `Premade: Green Arrow` | [Premade_ Green Arrow.json](<Premade_ Green Arrow.json>) |
+| Premade: Harley Quinn | `Premade: Harley Quinn` | [Premade_ Harley Quinn.json](<Premade_ Harley Quinn.json>) |
+| Premade: Hawkeye | `Premade: Hawkeye` | [Premade_ Hawkeye.json](<Premade_ Hawkeye.json>) |
+| Premade: Hawkgirl | `Premade: Hawkgirl` | [Premade_ Hawkgirl.json](<Premade_ Hawkgirl.json>) |
+| Premade: Hulk | `Premade: Hulk` | [Premade_ Hulk.json](<Premade_ Hulk.json>) |
+| Premade: Invisible Woman | `Premade: Invisible Woman` | [Premade_ Invisible Woman.json](<Premade_ Invisible Woman.json>) |
+| Premade: Iron Man | `Premade: Iron Man` | [Premade_ Iron Man.json](<Premade_ Iron Man.json>) |
+| Premade: Jean Grey | `Premade: Jean Grey` | [Premade_ Jean Grey.json](<Premade_ Jean Grey.json>) |
+| Premade: Jessica Jones | `Premade: Jessica Jones` | [Premade_ Jessica Jones.json](<Premade_ Jessica Jones.json>) |
+| Premade: John Constantine | `Premade: John Constantine` | [Premade_ John Constantine.json](<Premade_ John Constantine.json>) |
+| Premade: Joker | `Premade: Joker` | [Premade_ Joker.json](<Premade_ Joker.json>) |
+| Premade: Juggernaut | `Premade: Juggernaut` | [Premade_ Juggernaut.json](<Premade_ Juggernaut.json>) |
+| Premade: Killer Croc | `Premade: Killer Croc` | [Premade_ Killer Croc.json](<Premade_ Killer Croc.json>) |
+| Premade: Killer Frost | `Premade: Killer Frost` | [Premade_ Killer Frost.json](<Premade_ Killer Frost.json>) |
+| Premade: Kingpin | `Premade: Kingpin` | [Premade_ Kingpin.json](<Premade_ Kingpin.json>) |
+| Premade: Lex Luthor | `Premade: Lex Luthor` | [Premade_ Lex Luthor.json](<Premade_ Lex Luthor.json>) |
+| Premade: Loki | `Premade: Loki` | [Premade_ Loki.json](<Premade_ Loki.json>) |
+| Premade: Luke Cage | `Premade: Luke Cage` | [Premade_ Luke Cage.json](<Premade_ Luke Cage.json>) |
+| Premade: Lumina Major | `Premade: Lumina Major` | [Premade_ Lumina Major.json](<Premade_ Lumina Major.json>) |
+| Premade: Magneto | `Premade: Magneto` | [Premade_ Magneto.json](<Premade_ Magneto.json>) |
+| Premade: Mary Jane Watson | `Premade: Mary Jane Watson` | [Premade_ Mary Jane Watson.json](<Premade_ Mary Jane Watson.json>) |
+| Premade: Moon Knight | `Premade: Moon Knight` | [Premade_ Moon Knight.json](<Premade_ Moon Knight.json>) |
+| Premade: Mystique | `Premade: Mystique` | [Premade_ Mystique.json](<Premade_ Mystique.json>) |
+| Premade: Nick Fury | `Premade: Nick Fury` | [Premade_ Nick Fury.json](<Premade_ Nick Fury.json>) |
+| Premade: Nightwing | `Premade: Nightwing` | [Premade_ Nightwing.json](<Premade_ Nightwing.json>) |
+| Premade: Norman Osborn | `Premade: Norman Osborn` | [Premade_ Norman Osborn.json](<Premade_ Norman Osborn.json>) |
+| Premade: Poison Ivy | `Premade: Poison Ivy` | [Premade_ Poison Ivy.json](<Premade_ Poison Ivy.json>) |
+| Premade: Professor X | `Premade: Professor X` | [Premade_ Professor X.json](<Premade_ Professor X.json>) |
+| Premade: Punisher | `Premade: Punisher` | [Premade_ Punisher.json](<Premade_ Punisher.json>) |
+| Premade: Ra's al Ghul | `Premade: Ra's al Ghul` | [Premade_ Ra's al Ghul.json](<Premade_ Ra's al Ghul.json>) |
+| Premade: Raven | `Premade: Raven` | [Premade_ Raven.json](<Premade_ Raven.json>) |
+| Premade: Reverse-Flash | `Premade: Reverse-Flash` | [Premade_ Reverse-Flash.json](<Premade_ Reverse-Flash.json>) |
+| Premade: Robin | `Premade: Robin` | [Premade_ Robin.json](<Premade_ Robin.json>) |
+| Premade: Sabretooth | `Premade: Sabretooth` | [Premade_ Sabretooth.json](<Premade_ Sabretooth.json>) |
+| Premade: Scarecrow | `Premade: Scarecrow` | [Premade_ Scarecrow.json](<Premade_ Scarecrow.json>) |
+| Premade: Scarlet Witch | `Premade: Scarlet Witch` | [Premade_ Scarlet Witch.json](<Premade_ Scarlet Witch.json>) |
+| Premade: Shazam | `Premade: Shazam` | [Premade_ Shazam.json](<Premade_ Shazam.json>) |
+| Premade: Spider-Man | `Premade: Spider-Man` | [Premade_ Spider-Man.json](<Premade_ Spider-Man.json>) |
+| Premade: Star-Lord | `Premade: Star-Lord` | [Premade_ Star-Lord.json](<Premade_ Star-Lord.json>) |
+| Premade: Storm | `Premade: Storm` | [Premade_ Storm.json](<Premade_ Storm.json>) |
+| Premade: Supergirl | `Premade: Supergirl` | [Premade_ Supergirl.json](<Premade_ Supergirl.json>) |
+| Premade: Superman | `Premade: Superman` | [Premade_ Superman.json](<Premade_ Superman.json>) |
+| Premade: Talia al Ghul | `Premade: Talia al Ghul` | [Premade_ Talia al Ghul.json](<Premade_ Talia al Ghul.json>) |
+| Premade: Thanos | `Premade: Thanos` | [Premade_ Thanos.json](<Premade_ Thanos.json>) |
+| Premade: The Flash | `Premade: The Flash` | [Premade_ The Flash.json](<Premade_ The Flash.json>) |
+| Premade: Thor | `Premade: Thor` | [Premade_ Thor.json](<Premade_ Thor.json>) |
+| Premade: Ultron | `Premade: Ultron` | [Premade_ Ultron.json](<Premade_ Ultron.json>) |
+| Premade: Venom | `Premade: Venom` | [Premade_ Venom.json](<Premade_ Venom.json>) |
+| Premade: Vulture | `Premade: Vulture` | [Premade_ Vulture.json](<Premade_ Vulture.json>) |
+| Premade: Wolverine | `Premade: Wolverine` | [Premade_ Wolverine.json](<Premade_ Wolverine.json>) |
+| Premade: Wonder Woman | `Premade: Wonder Woman` | [Premade_ Wonder Woman.json](<Premade_ Wonder Woman.json>) |
 | Privileged Comfort | `Privileged Comfort` | [Privileged Comfort.json](<Privileged Comfort.json>) |
 | Probability Weaving | `Probability Weaving` | [Probability Weaving.json](<Probability Weaving.json>) |
 | Prominent | `Prominent` | [Prominent.json](<Prominent.json>) |

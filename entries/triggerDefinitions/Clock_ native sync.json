@@ -1,0 +1,17 @@
+{
+  "Clock: native sync": {
+    "name": "Clock: native sync",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "cDay",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function(){var D0=Date.UTC(2025,10,16);var WD='Sunday Monday Tuesday Wednesday Thursday Friday Saturday'.split(' ');var MO='January February March April May June July August September October November December'.split(' ');var BN='Early Morning|Mid Morning|Late Morning|Early Afternoon|Mid Afternoon|Late Afternoon|Early Evening|Late Evening|Night|Late Night'.split('|');var TOD='morning|morning|morning|noon|afternoon|afternoon|evening|evening|night|midnight'.split('|');var at=function(d){return new Date(D0+d*864e5);};var dateOf=function(d){var t=at(Math.max(1,d));return WD[t.getUTCDay()]+', '+MO[t.getUTCMonth()]+' '+t.getUTCDate()+', '+t.getUTCFullYear();};var d=check({type:'read-number',key:'cDay'})||1;var b=Math.max(0,Math.min(9,check({type:'read-number',key:'cBand'})||0));effects.push({type:'day',operator:'set',value:d},{type:'time-of-day',operator:'set',value:TOD[b]});var A=check({type:'action-text'})||[];var ax=String(Array.isArray(A)?(A[A.length-1]||''):A);if(/kip/.test(ax))return;effects.unshift({type:'story',instruction:'Narrator only: Current time: '+dateOf(d)+', '+BN[b]+'. '+\"Day N in the header counts days from Day 1, Monday, November 17, 2025; the date is this line. Keep it until the party sleeps through a night, the player skips, or a journey really takes days. A talk, a meal, a short walk or a heal takes minutes: no hours later and no wrap-up of the day unless the player sleeps, skips, travels far or names a later time.\"});})();",
+    "phase": "planning"
+  }
+}

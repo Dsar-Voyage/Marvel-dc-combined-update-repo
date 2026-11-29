@@ -10,12 +10,23 @@
         "value": "-inv_ne_omni_man_revelation"
       },
       {
-        "type": "day",
+        "type": "read-number",
+        "key": "cDay",
         "operator": "greaterThanOrEqual",
         "value": 56
       }
     ],
     "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Viltrumite crossed the skyline unchallenged and left. The rumors have outrun the facts."
+      },
+      {
+        "key": "inv_ne_viltrumite_flyoverDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
       {
         "type": "write-string",
         "key": "laneWin",

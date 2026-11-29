@@ -1,4 +1,4 @@
-# narrativeEvents: 69 entries (11.16)
+# narrativeEvents: 74 entries (11.28)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -15,6 +15,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Coalition First Contact | `inv_ne_coalition_first_contact` | [inv_ne_coalition_first_contact.json](<inv_ne_coalition_first_contact.json>) |
 | Coalition War Council | `vin_ne_war_council` | [vin_ne_war_council.json](<vin_ne_war_council.json>) |
 | Doom Arrives | `iw_ne_doom_arrives` | [iw_ne_doom_arrives.json](<iw_ne_doom_arrives.json>) |
+| Doom Offers Terms | `rod_ne_terms` | [rod_ne_terms.json](<rod_ne_terms.json>) |
 | Five Breaches | `ivw_ne_breaches` | [ivw_ne_breaches.json](<ivw_ne_breaches.json>) |
 | Flaxan Dimensional Incursion | `inv_ne_flaxan_breach` | [inv_ne_flaxan_breach.json](<inv_ne_flaxan_breach.json>) |
 | Flaxan Incursion | `flx_ne_incursion` | [flx_ne_incursion.json](<flx_ne_incursion.json>) |
@@ -42,6 +43,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | The Broadcast | `ds_ne_antilife_broadcast` | [ds_ne_antilife_broadcast.json](<ds_ne_antilife_broadcast.json>) |
 | The Cost | `cw_ne_aftermath_scene` | [cw_ne_aftermath_scene.json](<cw_ne_aftermath_scene.json>) |
 | The Count | `schism_ne_cost_counted` | [schism_ne_cost_counted.json](<schism_ne_cost_counted.json>) |
+| The Engine Goes Live | `rod_ne_engine` | [rod_ne_engine.json](<rod_ne_engine.json>) |
 | The Face the World Remembers | `ivw_ne_aftermath` | [ivw_ne_aftermath.json](<ivw_ne_aftermath.json>) |
 | The First Enforcement | `cw_ne_first_enforcement` | [cw_ne_first_enforcement.json](<cw_ne_first_enforcement.json>) |
 | The First Stone Move | `iw_ne_sanctum_siege` | [iw_ne_sanctum_siege.json](<iw_ne_sanctum_siege.json>) |
@@ -49,10 +51,12 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | The Guardians Are Dead | `inv_ne_guardians_massacre` | [inv_ne_guardians_massacre.json](<inv_ne_guardians_massacre.json>) |
 | The Island Falls | `extinction_ne_krakoa_siege` | [extinction_ne_krakoa_siege.json](<extinction_ne_krakoa_siege.json>) |
 | The Last Push | `iw_final_battle_survived` | [iw_final_battle_survived.json](<iw_final_battle_survived.json>) |
+| The Missing Roster | `rod_ne_roster` | [rod_ne_roster.json](<rod_ne_roster.json>) |
 | The Necessary Catastrophe | `din_ne_catastrophe` | [din_ne_catastrophe.json](<din_ne_catastrophe.json>) |
 | The Numbers | `extinction_ne_the_numbers` | [extinction_ne_the_numbers.json](<extinction_ne_the_numbers.json>) |
 | The Omni-Man Revelation | `inv_ne_omni_man_revelation` | [inv_ne_omni_man_revelation.json](<inv_ne_omni_man_revelation.json>) |
 | The Pattern | `bi_ne_blackout_pattern` | [bi_ne_blackout_pattern.json](<bi_ne_blackout_pattern.json>) |
+| The Remade City | `rod_ne_remade` | [rod_ne_remade.json](<rod_ne_remade.json>) |
 | The Return | `iw_final_battle_snapped` | [iw_final_battle_snapped.json](<iw_final_battle_snapped.json>) |
 | The Ship Leaves | `bi_ne_ship_departs` | [bi_ne_ship_departs.json](<bi_ne_ship_departs.json>) |
 | The Snap | `iw_ne_the_snap` | [iw_ne_the_snap.json](<iw_ne_the_snap.json>) |
@@ -71,5 +75,6 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Warning Signs | `din_ne_warning` | [din_ne_warning.json](<din_ne_warning.json>) |
 | Wasteland Convergence | `ivw_ne_wasteland` | [ivw_ne_wasteland.json](<ivw_ne_wasteland.json>) |
 | Watchtower Alert | `ds_ne_first_signal` | [ds_ne_first_signal.json](<ds_ne_first_signal.json>) |
+| What Doom Leaves | `rod_ne_aftermath` | [rod_ne_aftermath.json](<rod_ne_aftermath.json>) |
 | What the Catastrophe Changed | `din_ne_aftermath` | [din_ne_aftermath.json](<din_ne_aftermath.json>) |
 | Zod Invades Viltrum | `zv_ne_first_strike` | [zv_ne_first_strike.json](<zv_ne_first_strike.json>) |

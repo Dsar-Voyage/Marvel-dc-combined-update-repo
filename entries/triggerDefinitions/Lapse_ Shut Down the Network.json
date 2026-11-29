@@ -1,0 +1,30 @@
+{
+  "Lapse: Shut Down the Network": {
+    "name": "Lapse: Shut Down the Network",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "extinctionStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Shut Down the Network",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Shut Down the Network\" is over: the Extinction Protocol ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "Shut Down the Network"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "hub/The Reign of Doom/The Remade City": {
+    "name": "hub/The Reign of Doom/The Remade City",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Remade City"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Reign of Doom",
+        "objectiveId": "remade"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Reign of Doom",
+        "objectiveId": "remade"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Reign of Doom",
+        "objectiveId": "terms"
+      }
+    ]
+  }
+}

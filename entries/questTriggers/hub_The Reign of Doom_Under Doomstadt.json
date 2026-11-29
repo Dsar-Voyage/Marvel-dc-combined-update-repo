@@ -1,0 +1,30 @@
+{
+  "hub/The Reign of Doom/Under Doomstadt": {
+    "name": "hub/The Reign of Doom/Under Doomstadt",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Under Doomstadt"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Reign of Doom",
+        "objectiveId": "vaults"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Reign of Doom",
+        "objectiveId": "vaults"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Reign of Doom",
+        "objectiveId": "remade"
+      }
+    ]
+  }
+}

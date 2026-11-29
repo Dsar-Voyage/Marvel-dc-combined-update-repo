@@ -12,10 +12,20 @@
     ],
     "effects": [
       {
+        "type": "story",
+        "instruction": "Narrator only: a companion went down this turn. They are alive and knocked out, breathing and out of the fight: they stay down, take no action and leave the party for now, until someone treats them or the scene ends and they come around. Foes turn to the fighters still standing."
+      },
+      {
         "type": "npc-health",
         "npc": "satisfyingNPCs",
         "operator": "set",
         "value": 1
+      },
+      {
+        "type": "npc-in-party",
+        "npc": "satisfyingNPCs",
+        "operator": "set",
+        "value": false
       }
     ],
     "phase": "planning"

@@ -10,12 +10,23 @@
         "value": "inv_ne_invincible_fight"
       },
       {
-        "type": "day",
+        "type": "read-number",
+        "key": "cDay",
         "operator": "greaterThanOrEqual",
         "value": 32
       }
     ],
     "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the fight overhead moved away and ended. A corner of the city is cordoned off, and the windows are being swept up."
+      },
+      {
+        "key": "inv_ne_invincible_fightDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
       {
         "type": "write-string",
         "key": "laneWin",

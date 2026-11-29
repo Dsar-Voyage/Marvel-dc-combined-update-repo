@@ -10,12 +10,29 @@
         "value": "-inv_ne_flaxan_breach"
       },
       {
-        "type": "day",
+        "type": "read-number",
+        "key": "cDay",
         "operator": "greaterThanOrEqual",
         "value": 14
       }
     ],
     "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Guardians of the Globe are dead, and the GDA's official account is on record: an unknown assailant killed the team and nearly killed Omni-Man."
+      },
+      {
+        "key": "guardiansMassacre",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "key": "guardiansMassacreTick",
+        "type": "write-number",
+        "value": 0,
+        "operator": "set"
+      },
       {
         "type": "write-string",
         "key": "laneWin",

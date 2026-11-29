@@ -1,0 +1,30 @@
+{
+  "Lapse: Survive the First Strike": {
+    "name": "Lapse: Survive the First Strike",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "zodViltrumWarStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Survive the First Strike",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Survive the First Strike\" is over: the War of the Two Empires ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "Survive the First Strike"
+      }
+    ]
+  }
+}

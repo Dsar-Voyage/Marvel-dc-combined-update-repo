@@ -4,11 +4,31 @@
     "y": 9,
     "name": "Project P.E.G.A.S.U.S. — Adirondack Facility",
     "areas": {
+      "Outer Checkpoint": {
+        "paths": [
+          "Pegasus Containment Ring",
+          "Energy Lab Block",
+          "Pegasus Transit Yard"
+        ],
+        "description": "A rigid entry corridor of barriers, scanners, armed security and the visible message that access here is tightly controlled. The road leaves the forest at a floodlit gatehouse that looks like a utility site until the guards step out. Pop-up barriers rise with a pneumatic hiss, and visitors wait under the scanner arch with engines off and hands visible.",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/area_images/6221e1a2-4674-4c24-bd23-9bfc3ec6eab0.png"
+          }
+        }
+      },
       "Deep Vault": {
         "paths": [
-          "Containment Ring",
+          "Pegasus Containment Ring",
           "Command Core",
-          "Transit Yard"
+          "Pegasus Transit Yard"
         ],
         "description": "Buried beneath the facility, this storage and isolation zone holds its most dangerous objects, fuels and mistakes. A freight elevator drops through bedrock to a tunnel of numbered vault doors on hydraulic hinges. Amber beacons turn and seals hiss whenever one cycles. Two-person rules apply, and staff address each other by role, never by name.",
         "images": {
@@ -20,14 +40,14 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/7bcfec9f-b7c1-4edf-afa2-62af3c2964ec.png"
+            "imageUrl": "legacy/area_images/7bcfec9f-b7c1-4edf-afa2-62af3c2964ec.png"
           }
         }
       },
       "Command Core": {
         "paths": [
           "Energy Lab Block",
-          "Transit Yard",
+          "Pegasus Transit Yard",
           "Deep Vault"
         ],
         "description": "A secure administrative and tactical center of oversight, data routing, emergency authority and containment decision-making. Tiered desks face status boards tracking every chamber's power draw, below the duty director's glass office. The room is kept cool, dim and quiet but for alert tones. Its phones have no keypads, and the red one is tested every shift.",
@@ -40,11 +60,11 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/25537091-a1de-440d-8be8-e9193b41fbef.png"
+            "imageUrl": "legacy/area_images/25537091-a1de-440d-8be8-e9193b41fbef.png"
           }
         }
       },
-      "Transit Yard": {
+      "Pegasus Transit Yard": {
         "paths": [
           "Outer Checkpoint",
           "Command Core",
@@ -60,11 +80,11 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/9c0cb92c-9f96-4f87-a2ff-dfdbcfc49c50.png"
+            "imageUrl": "legacy/area_images/9c0cb92c-9f96-4f87-a2ff-dfdbcfc49c50.png"
           }
         }
       },
-      "Containment Ring": {
+      "Pegasus Containment Ring": {
         "paths": [
           "Outer Checkpoint",
           "Energy Lab Block",
@@ -80,14 +100,14 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/deca2bc9-b690-408e-99c5-dea9a2326836.png"
+            "imageUrl": "legacy/area_images/deca2bc9-b690-408e-99c5-dea9a2326836.png"
           }
         }
       },
       "Energy Lab Block": {
         "paths": [
           "Outer Checkpoint",
-          "Containment Ring",
+          "Pegasus Containment Ring",
           "Command Core"
         ],
         "description": "A dense research sector of reactors, test chambers, diagnostic arrays and teams trying to understand forces they may not deserve to touch. Shielded bays glow behind lead glass off a hall of yellow-striped floors. The reactors pulse deep enough to feel through boot soles. Every power spike is logged, since power draw is the one thing here that cannot be hidden.",
@@ -100,27 +120,7 @@
               },
               "zoom": 100
             },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/838ec19e-d906-4be6-9167-78f1259f711a.png"
-          }
-        }
-      },
-      "Outer Checkpoint": {
-        "paths": [
-          "Containment Ring",
-          "Energy Lab Block",
-          "Transit Yard"
-        ],
-        "description": "A rigid entry corridor of barriers, scanners, armed security and the visible message that access here is tightly controlled. The road leaves the forest at a floodlit gatehouse that looks like a utility site until the guards step out. Pop-up barriers rise with a pneumatic hiss, and visitors wait under the scanner arch with engines off and hands visible.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/6221e1a2-4674-4c24-bd23-9bfc3ec6eab0.png"
+            "imageUrl": "legacy/area_images/838ec19e-d906-4be6-9167-78f1259f711a.png"
           }
         }
       }
@@ -133,7 +133,7 @@
     ],
     "basicInfo": "A heavily secured federal-energy research and containment installation built to study, isolate, and exploit dangerous power sources, alien artifacts, and unstable technologies. P.E.G.A.S.U.S. is less a normal laboratory than a national risk-management engine, where scientific ambition and strategic fear are fused into one permanent emergency. P.E.G.A.S.U.S. is defined by its federal containment facility, reactor chambers, reinforced vaults, and armored checkpoints, giving the place a contained silhouette that stands out immediately against its surroundings.\n\n## LAYOUT\nA federal energy research and containment installation set deep in forest — research levels, containment chambers rated for exotic phenomena, and a surface presence that looks like a utility site. Power draw is the facility's least concealable feature.\n\n## WHO IS HERE\nFederal researchers, containment engineers, security cleared for the specific subjects held, and administrators managing an installation whose contents outrank its oversight.\n\n## ACCESS\nHigh clearance and escort. Nothing here is publicly acknowledged in detail. The forest is the outer perimeter and is monitored.\n\n## WHAT YOU CAN DO HERE\nAccess research on energy phenomena nobody else studies. Find something contained that should have been destroyed or released. Recover a subject. Trigger a containment event and discover the facility's protocols are genuinely good and insufficient.",
     "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nP.E.G.A.S.U.S. exists because powerful institutions dislike unknown energy sources outside a filing system, and its history shows filing is not control. S.H.I.E.L.D. holds security; a federal arms-research board, A.R.M.O.R., holds the research budget; the two disagree about what may be tested.\n\n## SECRET\nThe Deep Vault holds a Cosmic Cube fragment logged as inert, and it is warming. An A.I.M. sleeper on the Energy Lab Block has been feeding it power in small, scheduled draws. The clue is a power draw on the facility meter that rises every Tuesday night by the same amount.\n\n## PEOPLE\nFederal researchers in the Energy Lab Block, containment engineers on the Containment Ring, Outer Checkpoint guards who watch the forest, and administrators in the Command Core.\n\n## HOOKS\n- A Transit Yard delivery driver notices a crate going in that is heavier than its manifest.\n\n## REGIONAL MAP PLACEMENT\nOn the New England and Northeastern Academies page, this major institutional or operational site has its own panel.",
+    "hiddenInfo": "## SITUATION\nP.E.G.A.S.U.S. exists because powerful institutions dislike unknown energy sources outside a filing system, and its history shows filing is not control. S.H.I.E.L.D. holds security; a federal arms-research board, A.R.M.O.R., holds the research budget; the two disagree about what may be tested.\n\n## SECRET\nThe Deep Vault holds a Cosmic Cube fragment logged as inert, and it is warming. An A.I.M. sleeper on the Energy Lab Block has been feeding it power in small, scheduled draws. The clue is a power draw on the facility meter that rises every Tuesday night by the same amount.\n\n## PEOPLE\nFederal researchers in the Energy Lab Block, containment engineers on the Pegasus Containment Ring, Outer Checkpoint guards who watch the forest, and administrators in the Command Core.\n\n## HOOKS\n- A Pegasus Transit Yard delivery driver notices a crate going in that is heavier than its manifest.\n\n## REGIONAL MAP PLACEMENT\nProject P.E.G.A.S.U.S. — Adirondack Facility lies in New England and Northeastern Academies, on the world map of Earth.",
     "visualTags": [
       "federal containment facility",
       "reactor chambers",
@@ -158,7 +158,7 @@
           },
           "zoom": 100
         },
-        "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/25b12666-234c-4dd5-b52d-4964e1955292.png"
+        "imageUrl": "legacy/location_images/25b12666-234c-4dd5-b52d-4964e1955292.png"
       }
     },
     "initialKnown": true

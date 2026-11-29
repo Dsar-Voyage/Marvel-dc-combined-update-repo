@@ -1,0 +1,21 @@
+{
+  "Travel: way wayOrbit [Synthetic Body Network]": {
+    "name": "Travel: way wayOrbit [Synthetic Body Network]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Synthetic Body Network"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayOrbit",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

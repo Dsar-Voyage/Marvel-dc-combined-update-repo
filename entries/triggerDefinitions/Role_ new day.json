@@ -4,20 +4,15 @@
     "recurring": true,
     "conditions": [
       {
-        "type": "day",
-        "operator": "greaterThanOrEqual",
-        "value": 2
-      },
-      {
         "type": "read-boolean",
-        "key": "roleLock",
+        "key": "dayNew",
         "operator": "equals",
         "value": true
       },
       {
         "type": "read-boolean",
-        "key": "dp1",
-        "operator": "notEquals",
+        "key": "roleLock",
+        "operator": "equals",
         "value": true
       }
     ],

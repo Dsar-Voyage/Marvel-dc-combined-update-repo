@@ -1,0 +1,54 @@
+{
+  "Resume: rod_ne_remade": {
+    "name": "Resume: rod_ne_remade",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "rod_ne_remade",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": "rod_ne_remade"
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "ne_rs_rod_ne_remade",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"The Remade City\" resumes now, in this scene."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "rod_ne_remade"
+      },
+      {
+        "type": "write-boolean",
+        "key": "ne_rs_rod_ne_remade",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

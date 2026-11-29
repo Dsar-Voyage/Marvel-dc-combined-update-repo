@@ -1,4 +1,4 @@
-# worldLore: 460 entries (11.16)
+# worldLore: 460 entries (11.28)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -34,7 +34,6 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Atlantis and the Undersea World | `Atlantis and the Undersea World` | [Atlantis and the Undersea World.json](<Atlantis and the Undersea World.json>) |
 | Avengers | `Avengers` | [Avengers.json](<Avengers.json>) |
 | Avengers Operating Culture | `Avengers Operating Culture` | [Avengers Operating Culture.json](<Avengers Operating Culture.json>) |
-| Badoon | `Badoon` | [Badoon.json](<Badoon.json>) |
 | Batman Operating Philosophy and Limits | `Batman Operating Philosophy and Limits` | [Batman Operating Philosophy and Limits.json](<Batman Operating Philosophy and Limits.json>) |
 | Battlefield Etiquette and Collateral Choices | `Battlefield Etiquette and Collateral Choices` | [Battlefield Etiquette and Collateral Choices.json](<Battlefield Etiquette and Collateral Choices.json>) |
 | Bialyan State | `Bialyan State` | [Bialyan State.json](<Bialyan State.json>) |
@@ -384,6 +383,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | The Aftermath Economy | `The Aftermath Economy` | [The Aftermath Economy.json](<The Aftermath Economy.json>) |
 | The Age of Heroes | `The Age of Heroes` | [The Age of Heroes.json](<The Age of Heroes.json>) |
 | The Arch-Nemesis Bond | `The Arch-Nemesis Bond` | [The Arch-Nemesis Bond.json](<The Arch-Nemesis Bond.json>) |
+| The Badoon | `The Badoon` | [The Badoon.json](<The Badoon.json>) |
 | The Cabal | `The Cabal` | [The Cabal.json](<The Cabal.json>) |
 | The Chaste | `The Chaste` | [The Chaste.json](<The Chaste.json>) |
 | The Collector and Tivan Enterprise | `The Collector and Tivan Enterprise` | [The Collector and Tivan Enterprise.json](<The Collector and Tivan Enterprise.json>) |

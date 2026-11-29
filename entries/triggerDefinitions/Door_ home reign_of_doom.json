@@ -1,0 +1,39 @@
+{
+  "Door: home reign_of_doom": {
+    "name": "Door: home reign_of_doom",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-region",
+        "operator": "equals",
+        "value": "Central European Sovereign Belt"
+      },
+      {
+        "type": "read-string",
+        "key": "activeArc",
+        "operator": "regex",
+        "value": "^(due|knock):reign_of_doom$"
+      },
+      {
+        "type": "read-boolean",
+        "key": "crisisOK",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-number",
+        "key": "cDay",
+        "operator": "lessThanOrEqual",
+        "value": 184
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "activeArc",
+        "operator": "set",
+        "value": "go:reign_of_doom"
+      }
+    ]
+  }
+}

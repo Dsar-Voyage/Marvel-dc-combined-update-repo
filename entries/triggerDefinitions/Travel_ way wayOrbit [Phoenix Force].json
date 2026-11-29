@@ -1,0 +1,21 @@
+{
+  "Travel: way wayOrbit [Phoenix Force]": {
+    "name": "Travel: way wayOrbit [Phoenix Force]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Phoenix Force"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayOrbit",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

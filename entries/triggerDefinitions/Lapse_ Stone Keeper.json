@@ -1,0 +1,30 @@
+{
+  "Lapse: Stone Keeper": {
+    "name": "Lapse: Stone Keeper",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "thanosArcStage",
+        "operator": "equals",
+        "value": "lapsed"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Stone Keeper",
+        "operator": "equals",
+        "value": "accepted"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Stone Keeper\" is over: the Infinity War ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+      },
+      {
+        "type": "quest-complete",
+        "questId": "Stone Keeper"
+      }
+    ]
+  }
+}

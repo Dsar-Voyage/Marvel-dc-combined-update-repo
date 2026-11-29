@@ -4,9 +4,9 @@
     "recurring": true,
     "conditions": [
       {
-        "type": "party-region",
+        "type": "party-realm",
         "operator": "equals",
-        "value": "Talescria System"
+        "value": "Talescria"
       },
       {
         "type": "read-string",
@@ -21,9 +21,10 @@
         "value": true
       },
       {
-        "type": "day",
+        "type": "read-number",
+        "key": "cDay",
         "operator": "lessThanOrEqual",
-        "value": 419
+        "value": 467
       }
     ],
     "effects": [

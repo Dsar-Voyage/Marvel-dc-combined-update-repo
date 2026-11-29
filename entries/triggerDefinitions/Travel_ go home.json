@@ -1,0 +1,19 @@
+{
+  "Travel: go home": {
+    "name": "Travel: go home",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "\\b(go(es)?|heads?|walks?|rides?|gets?|returns?|fl(y|ies)|drives?)( \\w+){0,3} home\\b"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: home is where the player character lives now, in the city of the region the party is in, unless their background puts it somewhere else; going home never leaves this region or country, never means another family's house, and the trip takes minutes to an hour by ordinary means."
+      }
+    ]
+  }
+}

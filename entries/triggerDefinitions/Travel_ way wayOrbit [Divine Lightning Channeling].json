@@ -1,0 +1,21 @@
+{
+  "Travel: way wayOrbit [Divine Lightning Channeling]": {
+    "name": "Travel: way wayOrbit [Divine Lightning Channeling]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Divine Lightning Channeling"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayOrbit",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

@@ -1,4 +1,4 @@
-# storyStarts: 85 entries (11.16)
+# storyStarts: 86 entries (11.28)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -26,6 +26,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Gotham Probation Night | `Gotham Probation Night` | [Gotham Probation Night.json](<Gotham Probation Night.json>) |
 | Green Lantern Sector Assignment | `Green Lantern Sector Assignment` | [Green Lantern Sector Assignment.json](<Green Lantern Sector Assignment.json>) |
 | Guardians of the Globe Tryouts | `Guardians of the Globe Tryouts` | [Guardians of the Globe Tryouts.json](<Guardians of the Globe Tryouts.json>) |
+| Guest of Latveria | `Guest of Latveria` | [Guest of Latveria.json](<Guest of Latveria.json>) |
 | Guest of the Golden Hall | `Guest of the Golden Hall` | [Guest of the Golden Hall.json](<Guest of the Golden Hall.json>) |
 | H.I.V.E. Academy Intake | `H.I.V.E. Academy Intake` | [H.I.V.E. Academy Intake.json](<H.I.V.E. Academy Intake.json>) |
 | Hall of Justice Open House | `Hall of Justice Open House` | [Hall of Justice Open House.json](<Hall of Justice Open House.json>) |
