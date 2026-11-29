@@ -7,14 +7,14 @@ Each published update lists the sections and entries it changed, so you can copy
 
 ## 11.28 — Realms, Reign of Doom, world clock, combat and crafting (2026-11-28)
 
-The big one. Everything built since 11.16 ships together: Earth and the cosmos rebuilt as 34 layered realms, a new
+The big one. Everything built since 11.16 ships together: Earth and the cosmos rebuilt as 33 layered realms, a new
 arc, a real calendar clock, the combat and item overhaul, and fixes from live testing.
 Machine list: [`releases/11.28.changes.md`](releases/11.28.changes.md).
 
 **What changed and why**
-- **Realms and maps** (`realms`, `regions`, `locations`): 2 realms became 34. Earth is a 24x12 world map; The Cosmos
+- **Realms and maps** (`realms`, `regions`, `locations`): 2 realms became 33 (plus a testing zone). Earth is a 24x12 world map; The Cosmos
   is a star map with an orbit point for every planet; 15 planet realms (Apokolips, Oa, Viltrum, Hala ...), 12
-  dimensions (Dark Dimension, Phantom Zone, Negative Zone ...), Crab Land, and four city realms with district maps:
+  dimensions (Dark Dimension, Phantom Zone, Negative Zone ...), and four city realms with district maps:
   Greater New York, Greater Gotham, Greater Metropolis, Greater Chicago. 76 regions became 604, 603 with painted map
   art. Each city has a "City Limits" pin on the Earth map that leads into it.
 - **Travel** (`triggerDefinitions`: `Travel:` and `Clock: native follow`): trips land where you name, with the right
