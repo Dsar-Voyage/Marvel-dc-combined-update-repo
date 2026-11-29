@@ -1,0 +1,46 @@
+{
+  "Stage quests: darkseid_invasion antilife": {
+    "name": "Stage quests: darkseid_invasion antilife",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "darkseidArcStage",
+        "operator": "equals",
+        "value": "antilife"
+      },
+      {
+        "type": "read-boolean",
+        "key": "darkseidInvasionActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "quest-status",
+        "questId": "Anti-Life Source",
+        "operator": "equals",
+        "value": "hidden"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A communications engineer brings the party a trace showing the Anti-Life Equation broadcasting from a node in the city through compromised infrastructure, and asks them to find the source and shut it down. The affected radius widens on the engineer's screen. The work is in Metropolis. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: A shaken psychic finds the party and explains that a few people resist the Anti-Life broadcast, and asks them to find those people and organize them before the compelled make any response impossible. The psychic names a shelter where two of them are hiding. The work is in Metropolis. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Anti-Life Source"
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Shielded Minds"
+      }
+    ]
+  }
+}

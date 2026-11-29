@@ -1,0 +1,30 @@
+{
+  "hub/The Infinity War/Thanos at the Door": {
+    "name": "hub/The Infinity War/Thanos at the Door",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Thanos at the Door"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "reality"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Infinity War",
+        "objectiveId": "reality"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "power"
+      }
+    ]
+  }
+}

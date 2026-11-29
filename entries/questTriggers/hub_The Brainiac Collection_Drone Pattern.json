@@ -1,0 +1,20 @@
+{
+  "hub/The Brainiac Collection/Drone Pattern": {
+    "name": "hub/The Brainiac Collection/Drone Pattern",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Drone Pattern"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Brainiac Collection",
+        "objectiveId": "kara"
+      }
+    ]
+  }
+}

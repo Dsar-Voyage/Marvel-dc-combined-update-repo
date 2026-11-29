@@ -1,0 +1,32 @@
+{
+  "Fame: public damage": {
+    "name": "Fame: public damage",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "\\b([Ss]mash|[Ww]reck|[Dd]estroy|[Ee]xplod|[Bb]last|[Cc]ollaps|[Dd]emolish|[Tt]opple)\\w*"
+      },
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "\\b([Cc]ameras?|[Cc]rowd|[Ff]ilming|[Rr]eporter|[Nn]ews (crew|van)|[Vv]iral|[Bb]ystander)"
+      },
+      {
+        "type": "read-number",
+        "key": "controversy",
+        "operator": "lessThan",
+        "value": 100
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "controversy",
+        "operator": "add",
+        "value": 3
+      }
+    ]
+  }
+}

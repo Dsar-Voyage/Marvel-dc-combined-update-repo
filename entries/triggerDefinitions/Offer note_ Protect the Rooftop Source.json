@@ -1,0 +1,25 @@
+{
+  "Offer note: Protect the Rooftop Source": {
+    "name": "Offer note: Protect the Rooftop Source",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Protect the Rooftop Source",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: The party's frightened source brings them a plea now, in this scene: a shaky call says rivals know who helped with the Spider-Man story and are leaning hard. The ask is to keep the source safe, verify what they know and keep the story from collapsing. The work is in New York City. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "Power: Solar depletion recovery": {
+    "name": "Power: Solar depletion recovery",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "weakSolar",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "The solar-depleted player character has spent real time in yellow sunlight or has otherwise recharged."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: sunlight has recharged the character; their powers return to full."
+      },
+      {
+        "type": "write-boolean",
+        "key": "weakSolar",
+        "operator": "set",
+        "value": false
+      }
+    ],
+    "scope": "player"
+  }
+}

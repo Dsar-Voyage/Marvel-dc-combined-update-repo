@@ -1,0 +1,48 @@
+{
+  "Offer: The Procurement": {
+    "name": "Offer: The Procurement",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Oblivion Bar"
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Procurement",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(0|1|2|3|4|5|6|7)$"
+      },
+      {
+        "type": "read-string",
+        "key": "lanes",
+        "operator": "regex",
+        "value": "\\|(mystic)\\|"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A go-between tells the party that a patron at the Oblivion Bar holds the ritual component they need, unaware of what it is, will trade for it, and will not give it up for nothing; the go-between asks if they want to make the deal. The message comes on a bar coaster. The work is at the Oblivion Bar. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Procurement"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

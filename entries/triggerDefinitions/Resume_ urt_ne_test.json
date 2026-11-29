@@ -1,0 +1,54 @@
+{
+  "Resume: urt_ne_test": {
+    "name": "Resume: urt_ne_test",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "urt_ne_test",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": "urt_ne_test"
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "ne_rs_urt_ne_test",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Champion Evaluation: Urath\" resumes now, in this scene."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "urt_ne_test"
+      },
+      {
+        "type": "write-boolean",
+        "key": "ne_rs_urt_ne_test",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

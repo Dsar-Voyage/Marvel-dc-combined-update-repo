@@ -1,0 +1,28 @@
+{
+  "Lane: void inv_ne_omni_man_revelation": {
+    "name": "Lane: void inv_ne_omni_man_revelation",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "laneWin",
+        "operator": "equals",
+        "value": "inv_ne_omni_man_revelation"
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "inv_ne_guardians_massacre",
+        "operator": "equals",
+        "value": "inactive"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "laneWin",
+        "operator": "set",
+        "value": "-inv_ne_omni_man_revelation"
+      }
+    ]
+  }
+}

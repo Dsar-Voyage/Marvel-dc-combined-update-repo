@@ -1,0 +1,38 @@
+{
+  "Setup: start Geldarian Bond Candidate": {
+    "name": "Setup: start Geldarian Bond Candidate",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story-start",
+        "operator": "equals",
+        "value": "Geldarian Bond Candidate"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "pace",
+        "operator": "set",
+        "value": "living"
+      },
+      {
+        "type": "write-string",
+        "key": "lanes",
+        "operator": "set",
+        "value": "|cosmic|"
+      },
+      {
+        "type": "time-of-day",
+        "operator": "set",
+        "value": "morning"
+      },
+      {
+        "type": "write-string",
+        "key": "openAsk",
+        "operator": "set",
+        "value": "Stabilize the compatibility event"
+      }
+    ]
+  }
+}

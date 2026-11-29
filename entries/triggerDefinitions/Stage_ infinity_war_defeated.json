@@ -1,0 +1,50 @@
+{
+  "Stage: infinity_war_defeated": {
+    "name": "Stage: infinity_war_defeated",
+    "recurring": false,
+    "conditions": [
+      {
+        "key": "infinityWarActive",
+        "type": "read-boolean",
+        "value": true,
+        "operator": "equals"
+      },
+      {
+        "key": "thanosArcStage",
+        "type": "read-string",
+        "value": "defeated",
+        "operator": "equals"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Thanos is stopped. The Infinity Stones are distributed, secured, or destroyed depending on what the arc produced. The world enters a recovery phase. The cost was real: relationships, lives, infrastructure, and the psychological weight of what happened do not vanish because the threat ended. Darkseid observed the entire conflict and learned from it. The New Gods are assessing what cosmic power unchecked looks like. Let the world breathe before the next threat surfaces."
+      },
+      {
+        "key": "infinityWarActive",
+        "type": "write-boolean",
+        "value": false,
+        "operator": "set"
+      },
+      {
+        "key": "crisesResolved",
+        "type": "write-number",
+        "value": 1,
+        "operator": "add"
+      },
+      {
+        "key": "lastArcResolved",
+        "type": "write-string",
+        "value": "Infinity War",
+        "operator": "set"
+      },
+      {
+        "key": "activeArc",
+        "type": "write-string",
+        "value": "none",
+        "operator": "set"
+      }
+    ]
+  }
+}

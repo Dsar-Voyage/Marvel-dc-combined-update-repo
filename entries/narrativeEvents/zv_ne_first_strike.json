@@ -1,0 +1,30 @@
+{
+  "zv_ne_first_strike": {
+    "beats": "General Zod's invasion of Viltrum begins now, with outsiders on hand who belong to neither side. Phantom Zone apertures open beyond the Orbital Defense Ring, and charged Kryptonian troops and House of Zod warcraft strike sensors, command relays, defense platforms and leadership routes before Viltrum can fully mobilize. The opening result is decisive: individual Kryptonians overpower individual Viltrumites in direct exchanges, Zod's forces seize the orbital initiative and the first defense formations break, though none of his soldiers outclasses Zod himself. Do not reverse the setting's power hierarchy: Viltrumite danger comes from experience, acceleration, recovery, brutal teamwork, numbers, and attempts to destroy the artificial yellow-sun and Phantom Zone support network. The default course, as pressure that can be changed: the strike rolls over the outsiders one immediate problem at a time — decompression, a crippled transport, drifting workers, a damaged relay, a blocked route, a Kryptonian demand for identification, a Viltrumite accusation of sabotage. Viltrum loses the opening, not the war, and Thragg begins withdrawing elite survivors from wasteful clashes to prepare a response instead of surrendering.\n\nAny party here can rescue, escape, record, communicate, hide, negotiate or sabotage at the scale its build supports. A hero or cosmic party can pull workers out of decompression or hold a route open. A civilian or lower-power party has leverage in records, routes and hiding places, and the identification demand lands on them first. A villain party may see opportunity in the chaos and be accused of sabotage for it. A party that has slipped off the surface is still inside the strike, because the orbital approach is where the fighting is.\n\nThe event is complete when the immediate first strike has been survived and Zod's forces visibly control the orbital approach to Viltrum.",
+    "title": "Zod Invades Viltrum",
+    "targetTurns": 28,
+    "onCompleteEffects": [
+      {
+        "key": "zodViltrumWarStage",
+        "type": "write-string",
+        "value": "first-strike-survived",
+        "operator": "set"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "War of the Two Empires",
+        "objectiveId": "strike"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "War of the Two Empires",
+        "objectiveId": "strike"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "War of the Two Empires",
+        "objectiveId": "terms"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "Arc: hub krakoan_schism": {
+    "name": "Arc: hub krakoan_schism",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "krakoanSchismActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Krakoan Schism",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A Krakoan contact brings the party news of a breach now, in this scene: something came through a Krakoan gate that should not have, and the Quiet Council is already splitting over it. The ask is to follow the Schism, standing with the Council, the Splinter or neither. The work is on Krakoa. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Krakoan Schism"
+      }
+    ]
+  }
+}

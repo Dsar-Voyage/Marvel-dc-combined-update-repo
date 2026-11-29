@@ -1,0 +1,49 @@
+{
+  "Stage: extinction_ne_start_krakoa_siege": {
+    "name": "Stage: extinction_ne_start_krakoa_siege",
+    "recurring": false,
+    "conditions": [
+      {
+        "key": "extinctionProtocolActive",
+        "type": "read-boolean",
+        "value": true,
+        "operator": "equals"
+      },
+      {
+        "key": "extinctionStage",
+        "type": "read-string",
+        "value": "endgame",
+        "operator": "equals"
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "5"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "extinction_ne_krakoa_siege"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "extinction_ne_krakoa_siege"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Defend Krakoa's gates as the island falls under attack.",
+        "source": "objective"
+      }
+    ]
+  }
+}

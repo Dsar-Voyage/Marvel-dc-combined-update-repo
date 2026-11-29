@@ -1,0 +1,61 @@
+{
+  "Stage: extinction resolution": {
+    "name": "Stage: extinction resolution",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "extinctionProtocolActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "extinctionStage",
+        "operator": "equals",
+        "value": "endgame"
+      },
+      {
+        "type": "read-boolean",
+        "key": "extinction_ne_krakoa_siegeDone",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "1"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "extinctionStage",
+        "operator": "set",
+        "value": "resolution"
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "extinction_ne_the_numbers"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "extinction_ne_the_numbers"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Sit with the count and decide what comes next for Krakoa.",
+        "source": "objective"
+      }
+    ]
+  }
+}

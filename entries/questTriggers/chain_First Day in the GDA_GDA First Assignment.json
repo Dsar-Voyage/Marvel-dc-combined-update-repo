@@ -1,0 +1,20 @@
+{
+  "chain/First Day in the GDA/GDA First Assignment": {
+    "name": "chain/First Day in the GDA/GDA First Assignment",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "First Day in the GDA"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "GDA First Assignment"
+      }
+    ]
+  }
+}

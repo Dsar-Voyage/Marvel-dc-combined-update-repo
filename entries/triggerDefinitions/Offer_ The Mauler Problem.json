@@ -1,0 +1,53 @@
+{
+  "Offer: The Mauler Problem": {
+    "name": "Offer: The Mauler Problem",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "GDA Headquarters — Pentagon Complex"
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Mauler Problem",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(0|1|2|3|4|5|6|7)$"
+      },
+      {
+        "type": "read-boolean",
+        "key": "invOK",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "day",
+        "operator": "greaterThanOrEqual",
+        "value": 17
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A GDA briefer reaches the party: the Mauler Twins have resurfaced with a project several agencies call extinction-level, and the briefer asks them to find out what the twins are building and stop it. The briefing packet is thin. The work starts at GDA Headquarters — Pentagon Complex, outside Washington, D.C. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Mauler Problem"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

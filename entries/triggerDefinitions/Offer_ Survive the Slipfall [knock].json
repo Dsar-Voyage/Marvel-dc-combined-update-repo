@@ -1,0 +1,54 @@
+{
+  "Offer: Survive the Slipfall [knock]": {
+    "name": "Offer: Survive the Slipfall [knock]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "knockOK",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "day",
+        "operator": "greaterThanOrEqual",
+        "value": 5
+      },
+      {
+        "type": "quest-status",
+        "questId": "Survive the Slipfall",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": ""
+      },
+      {
+        "type": "read-string",
+        "key": "activeArc",
+        "operator": "regex",
+        "value": "^(none|due:.*)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: a breach tears open in this scene now and pulls the party through into Slipfall Terminal in the Web of Life Nexus. The arrival is dangerous but survivable; let the player act at once."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Survive the Slipfall"
+      },
+      {
+        "type": "known-entity",
+        "entity": "Spider Society",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

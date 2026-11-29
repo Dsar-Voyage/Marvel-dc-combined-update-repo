@@ -1,0 +1,40 @@
+{
+  "Detect: extinction_brotherhood_alliance": {
+    "name": "Detect: extinction_brotherhood_alliance",
+    "recurring": false,
+    "conditions": [
+      {
+        "key": "extinctionProtocolActive",
+        "type": "read-boolean",
+        "value": true,
+        "operator": "equals"
+      },
+      {
+        "type": "story",
+        "query": "The player accepts the Brotherhood's operational alliance offer against the Extinction Protocol. Not when the player is only hearing, negotiating or considering the offer, or stalling for time."
+      },
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "Brotherhood|Magneto"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "The Brotherhood alliance is active. Magneto's faction and the X-Men are working together on operational objectives. This is a temporary arrangement and both sides know it. Brotherhood NPCs are present in planning and field operations. The alliance gives the player access to Brotherhood resources but also draws Brotherhood attention to player decisions. Mutant-human hero relationships are watching this alliance with varying degrees of concern."
+      },
+      {
+        "key": "brotherhoodAllied",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "The Brotherhood alliance is active. Coordinate the first joint operation with Magneto's people and hold the line the X-Men cannot cover alone.",
+        "source": "objective"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "Offer note: The Watcher Vision": {
+    "name": "Offer note: The Watcher Vision",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "The Watcher Vision",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A contact following the HYDRA trail brings the party a location for Vision and Wanda that nobody else has, and asks them to reach the pair before the wrong faction does. The contact taps the address on a cracked phone screen. The work is at Avengers Tower, New York City. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

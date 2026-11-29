@@ -1,0 +1,23 @@
+{
+  "Offer: turn 5": {
+    "name": "Offer: turn 5",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "equals",
+        "value": "5"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": "6"
+      }
+    ],
+    "phase": "planning"
+  }
+}

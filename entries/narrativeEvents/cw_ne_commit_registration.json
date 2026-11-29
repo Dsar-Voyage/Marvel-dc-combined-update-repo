@@ -1,0 +1,40 @@
+{
+  "cw_ne_commit_registration": {
+    "beats": "The pro-registration side has just been chosen, and in this scene the commitment stops being private. Right where it was made, it becomes public now: a signature witnessed, an operation joined in view of press or heroes, a public statement, or standing beside Tony Stark (Iron Man) when it counts. Someone from the pro-registration side formally acknowledges the new recruit, Tony Stark if the context supports it and a SHIELD liaison otherwise, and the acknowledgment carries both welcome and expectation. The default course, as pressure the player characters can change: critically, someone from the resistance side sees it happen or learns of it during the scene, and a former ally goes quiet, leaves the room, or gives a look that says the relationship just changed. Nothing here is a rehearsal, a promise to sign later or a meeting set for another day; it happens in this scene.\n\nA hero or team party signs where cameras and colleagues can see it. An agency or government party is welcomed onto a roster it used to watch from outside. A civilian or street-level party registers at a desk or in a line where the neighbours know its face, and the acknowledgment comes from the liaison at that desk if no hero is near. A villain party that takes the government's side is welcomed with expectation and watched closely. If the choice was made far from any witness, the witnesses come to it: a liaison at the door, a name read out on a screen while a former ally is in the room.\n\nThe event is complete when the registration has been made public, witnessed by both the pro-registration side and the resistance, and a former ally has shown that the relationship has changed.",
+    "title": "Signing On",
+    "targetTurns": 8,
+    "onCompleteEffects": [
+      {
+        "key": "cw_ne_commit_registrationDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "You're registered and it's public. Take your first sanctioned operation.",
+        "source": "objective"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Civil War",
+        "objectiveId": "side"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Civil War",
+        "objectiveId": "side"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Civil War",
+        "objectiveId": "registration"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Civil War",
+        "objectiveId": "registration"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "chain/Fund the Crew/Hijack the Intergang Prototype": {
+    "name": "chain/Fund the Crew/Hijack the Intergang Prototype",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Fund the Crew"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Hijack the Intergang Prototype"
+      }
+    ]
+  }
+}

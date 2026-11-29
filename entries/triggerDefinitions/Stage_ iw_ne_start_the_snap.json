@@ -1,0 +1,54 @@
+{
+  "Stage: iw_ne_start_the_snap": {
+    "name": "Stage: iw_ne_start_the_snap",
+    "recurring": false,
+    "conditions": [
+      {
+        "key": "thanosArcStage",
+        "type": "read-string",
+        "value": "confrontation",
+        "operator": "equals"
+      },
+      {
+        "type": "quests-completed",
+        "value": "Final Approach",
+        "operator": "contains"
+      },
+      {
+        "key": "snapState",
+        "type": "read-string",
+        "value": "none",
+        "operator": "equals"
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "4"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "iw_ne_the_snap"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "iw_ne_the_snap"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Make your last move before Thanos completes the Gauntlet.",
+        "source": "objective"
+      }
+    ]
+  }
+}

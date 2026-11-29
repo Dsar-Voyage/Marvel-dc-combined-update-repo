@@ -1,0 +1,24 @@
+{
+  "The Burner Call_objective": {
+    "name": "The Burner Call_objective",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "The Burner Call",
+        "operator": "equals",
+        "value": "accepted"
+      },
+      {
+        "type": "story",
+        "query": "The thing named in the burner message has been secured, taken, sold, exposed, destroyed or deliberately let go by the people who got the call. Not when the room is still discussing it."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "The Burner Call"
+      }
+    ]
+  }
+}

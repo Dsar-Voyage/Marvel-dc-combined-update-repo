@@ -1,0 +1,47 @@
+{
+  "Side: civilwar resistance": {
+    "name": "Side: civilwar resistance",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "civilWarActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "civilWarSide",
+        "operator": "notEquals",
+        "value": "resistance"
+      },
+      {
+        "type": "read-string",
+        "key": "civilWarStage",
+        "operator": "regex",
+        "value": "^(active|escalation)$"
+      },
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "[Rr]esist|[Rr]efus|underground|safehouse|[Hh]id(e|ing)"
+      },
+      {
+        "type": "story",
+        "query": "The player takes a clear action opposing registration: helping a hero avoid it, sheltering a resistance contact, or defying S.H.I.E.L.D. Not when the player only discusses or considers it."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the player now stands with the resistance. Batman makes contact through an intermediary, not directly, and resistance safehouses open to them. If they stood with registration before, their old allies read this as a betrayal."
+      },
+      {
+        "type": "write-string",
+        "key": "civilWarSide",
+        "operator": "set",
+        "value": "resistance"
+      }
+    ]
+  }
+}

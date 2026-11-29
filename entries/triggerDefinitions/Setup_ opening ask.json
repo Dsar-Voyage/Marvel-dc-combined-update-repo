@@ -1,0 +1,15 @@
+{
+  "Setup: opening ask": {
+    "name": "Setup: opening ask",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "equals",
+        "value": 1
+      }
+    ],
+    "effects": [],
+    "script": "(function () {\nvar a = String(storage.openAsk || '');\nif (!a) { skip = true; return; }\neffects.push({type: 'story', instruction: 'Narrator only: in this scene now, someone present brings the player this, in their own spoken words, as a request for help or a task put in front of them: ' + a + '. Make it clear enough to accept or refuse; nobody treats it as already handled, and nobody calls it a quest.'});\nstorage.openAsk = '';\neffects.push({type: 'write-string', key: 'openAsk', operator: 'set', value: ''});\n})();"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "Offer note: Vault of the Allfather": {
+    "name": "Offer note: Vault of the Allfather",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Vault of the Allfather",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: An Asgardian vault warden brings the party a quiet request now, in this scene: the warden says the Tesseract in the vault has not looked right lately and asks for someone to look closely. The ask is to examine the vault, confirm what is there and trace any change to its origin. The work is at Valaskjalf, Asgard. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

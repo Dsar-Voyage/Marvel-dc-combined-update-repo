@@ -1,0 +1,30 @@
+{
+  "hub/The Infinity War/The Long Road": {
+    "name": "hub/The Infinity War/The Long Road",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Long Road"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "long_road"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Infinity War",
+        "objectiveId": "long_road"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "final"
+      }
+    ]
+  }
+}

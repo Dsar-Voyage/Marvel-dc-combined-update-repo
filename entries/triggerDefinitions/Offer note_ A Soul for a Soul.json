@@ -1,0 +1,25 @@
+{
+  "Offer note: A Soul for a Soul": {
+    "name": "Offer note: A Soul for a Soul",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "A Soul for a Soul",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: The bonding ritual opens a way into Soul World before the party, and a quiet voice from the light asks them to enter, face the Magus mirror and choose whether to bond with the Soul Stone. A meadow glows at the edge of sight. The work is in Soul World. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

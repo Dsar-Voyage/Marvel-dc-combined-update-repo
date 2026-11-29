@@ -1,0 +1,25 @@
+{
+  "Offer note: The Other Vultures": {
+    "name": "Offer note: The Other Vultures",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "The Other Vultures",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: An alliance contact warns the party that Doom is striking at a Stone path no one saw coming while Lex's synthetic-stone project nears success or public failure, and asks them to contain or exploit both moves before the main battle. Satellite images come attached. The work is in Latveria. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

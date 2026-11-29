@@ -1,0 +1,20 @@
+{
+  "chain/The Sorcerer's Question/Quiet Council": {
+    "name": "chain/The Sorcerer's Question/Quiet Council",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Sorcerer's Question"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Quiet Council"
+      }
+    ]
+  }
+}

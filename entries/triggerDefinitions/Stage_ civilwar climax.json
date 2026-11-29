@@ -1,0 +1,43 @@
+{
+  "Stage: civilwar climax": {
+    "name": "Stage: civilwar climax",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "civilWarActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "civilWarStage",
+        "operator": "equals",
+        "value": "escalation"
+      },
+      {
+        "type": "read-boolean",
+        "key": "cw_ne_first_enforcementDone",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Civil War reaches its climax. Friends now stand on opposite sides, and the last confrontation is being set; it should feel like a tragedy whichever side wins."
+      },
+      {
+        "type": "write-string",
+        "key": "civilWarStage",
+        "operator": "set",
+        "value": "climax"
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Face the old friend on the other side before the last fight.",
+        "source": "objective"
+      }
+    ]
+  }
+}

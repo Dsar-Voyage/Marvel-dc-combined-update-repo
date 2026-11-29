@@ -1,0 +1,35 @@
+{
+  "Event: slot 0": {
+    "name": "Event: slot 0",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": ""
+      },
+      {
+        "type": "read-string",
+        "key": "evTok",
+        "operator": "regex",
+        "value": "^(0)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "evSlot",
+        "operator": "set",
+        "value": "0"
+      },
+      {
+        "type": "write-string",
+        "key": "evTok",
+        "operator": "set",
+        "value": "1"
+      }
+    ],
+    "phase": "planning"
+  }
+}

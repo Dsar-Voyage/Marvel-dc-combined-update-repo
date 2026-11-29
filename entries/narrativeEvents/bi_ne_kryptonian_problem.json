@@ -1,0 +1,25 @@
+{
+  "bi_ne_kryptonian_problem": {
+    "beats": "The Drone Pattern work has surfaced enough evidence that the pattern is Brainiac's cataloguing algorithm. Kara Zor-El (Supergirl) has been quiet for the last hour, and now, in this scene, she asks to speak privately. She tells what happened to Krypton: not the general story but the specific detail of what a bottled Kryptonian city looks like from the inside, and how long the inhabitants last before the environment becomes uninhabitable. She is not recounting history. She is saying what is going to happen to the locations on Brainiac's collection list unless they are removed from it, and she knows because she was there when it happened to her world. The default course, as pressure the player characters can change: Superman joins before it is over and does not say much, and Kara ends by asking which of the listed places they go for first.\n\nA hero or team party that decoded the pattern is taken aside by Kara, away from the rest of the room. An agency or government party hears her out beside the analysts who hold the list. A civilian or street-level party that pieced the pattern together is found by her, because whoever cracked it should hear what it means. A villain party that decoded it is the last company she would choose, and she speaks to it anyway because the list matters more. Wherever the player characters are when the pattern is confirmed, Kara comes to them: a roof, a doorway, the street outside.\n\nThe event is complete when Kara and Superman have both said what they needed to say about what a bottled city does to its people, and what to do with the places on Brainiac's list has been decided.",
+    "title": "Kara Knows",
+    "targetTurns": 12,
+    "onCompleteEffects": [
+      {
+        "key": "bi_ne_kryptonian_problemDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Brainiac Collection",
+        "objectiveId": "kara"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Brainiac Collection",
+        "objectiveId": "kara"
+      }
+    ]
+  }
+}

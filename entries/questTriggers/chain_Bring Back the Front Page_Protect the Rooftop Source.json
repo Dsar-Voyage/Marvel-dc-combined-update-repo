@@ -1,0 +1,20 @@
+{
+  "chain/Bring Back the Front Page/Protect the Rooftop Source": {
+    "name": "chain/Bring Back the Front Page/Protect the Rooftop Source",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Bring Back the Front Page"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Protect the Rooftop Source"
+      }
+    ]
+  }
+}

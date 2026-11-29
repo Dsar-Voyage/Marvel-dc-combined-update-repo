@@ -1,0 +1,22 @@
+{
+  "Travel: way wayStars [Scarab Carapace]": {
+    "name": "Travel: way wayStars [Scarab Carapace]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Scarab Carapace",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayStars",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

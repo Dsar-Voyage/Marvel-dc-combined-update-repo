@@ -1,0 +1,41 @@
+{
+  "Power: adaptive evolution": {
+    "name": "Power: adaptive evolution",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Adaptive Evolution"
+      },
+      {
+        "type": "read-number",
+        "key": "adaptTick",
+        "operator": "lessThan",
+        "value": 1
+      },
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "[Ss]urviv|[Rr]ecover|[Hh]eal|[Aa]dapt"
+      },
+      {
+        "type": "story",
+        "query": "The adaptive player character has survived severe harm and has now recovered from it. Not during the fight itself, and not when they only hope to adapt."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the adaptive character earns one bounded adaptation from what they survived: a partial, broad improvement against that kind of harm, never instant immunity and never a perfect counter to one person."
+      },
+      {
+        "type": "write-number",
+        "key": "adaptTick",
+        "operator": "set",
+        "value": 1
+      }
+    ],
+    "scope": "player"
+  }
+}

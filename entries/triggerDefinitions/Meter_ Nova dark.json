@@ -1,0 +1,53 @@
+{
+  "Meter: Nova dark": {
+    "name": "Meter: Nova dark",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Nova Force"
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "ull power|vercharg|verdr|ush (past|beyond)|edline|ax(imum)? (output|power)|nleash|etonat"
+      },
+      {
+        "type": "read-boolean",
+        "key": "trkNovaDk",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-number",
+        "key": "trkNova",
+        "operator": "lessThanOrEqual",
+        "value": 80
+      },
+      {
+        "type": "action",
+        "query": "The Nova Force host, by their own choice, overdraws the Force: overcharging, venting cosmic output recklessly, pushing past the Worldmind's safe limits, or ignoring its warnings. Not when they use strong but sustainable output, follow the Worldmind's counsel, or only talk about power."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Nova Force runs hotter in its host with this choice. Show it at the edges (heat-blur, the Worldmind's warnings, the air bending), never as a number."
+      },
+      {
+        "type": "write-number",
+        "key": "trkNova",
+        "operator": "add",
+        "value": 20
+      },
+      {
+        "type": "write-boolean",
+        "key": "trkNovaDk",
+        "operator": "set",
+        "value": true
+      }
+    ],
+    "scope": "player"
+  }
+}

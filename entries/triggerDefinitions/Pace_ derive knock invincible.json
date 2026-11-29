@@ -1,0 +1,34 @@
+{
+  "Pace: derive knock invincible": {
+    "name": "Pace: derive knock invincible",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "paceReady",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "equals",
+        "value": "action"
+      },
+      {
+        "type": "read-string",
+        "key": "lanes",
+        "operator": "contains",
+        "value": "|invincible|"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "knockInv",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

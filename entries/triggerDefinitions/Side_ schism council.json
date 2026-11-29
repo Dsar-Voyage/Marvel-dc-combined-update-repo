@@ -1,0 +1,41 @@
+{
+  "Side: schism council": {
+    "name": "Side: schism council",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "krakoanSchismActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "playerKrakoanAlignment",
+        "operator": "notEquals",
+        "value": "council"
+      },
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "Council|Emma|report"
+      },
+      {
+        "type": "story",
+        "query": "The player takes an action that clearly defends the Quiet Council's authority: helping Emma Frost, opposing a Splinter operation, or reporting Splinter activity. Not when the player only discusses it."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the player now stands with the Quiet Council. Council members receive them with more trust; Exodus and the Splinter treat them as an obstacle."
+      },
+      {
+        "type": "write-string",
+        "key": "playerKrakoanAlignment",
+        "operator": "set",
+        "value": "council"
+      }
+    ]
+  }
+}

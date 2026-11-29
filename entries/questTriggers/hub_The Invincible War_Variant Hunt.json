@@ -1,0 +1,30 @@
+{
+  "hub/The Invincible War/Variant Hunt": {
+    "name": "hub/The Invincible War/Variant Hunt",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Variant Hunt"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Invincible War",
+        "objectiveId": "hunt"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Invincible War",
+        "objectiveId": "hunt"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Invincible War",
+        "objectiveId": "wasteland"
+      }
+    ]
+  }
+}

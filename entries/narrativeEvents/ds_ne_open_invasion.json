@@ -1,0 +1,30 @@
+{
+  "ds_ne_open_invasion": {
+    "beats": "Tonight the Apokolips approach becomes a visible invasion. Boom Tubes tear open above populated infrastructure, bridges, airports, hospital wings, government blocks, and Parademons and war machines strike multiple fronts on a schedule faster than emergency services can rebuild coverage around. Some of the assault is not aimed at people at all: relays, broadcast towers and emergency networks are hit with a precision that suggests the invasion is preparing the ground for something else. In this scene the player characters hold one specific defence, rescue, sabotage or evacuation objective sized to their role: a Boom Tube whose emitter is reachable, a shelter whose only route out is a bridge under Parademon fire, a Watchtower relay that must stay online, a civilian broadcast being weaponised. Mister Miracle and Big Barda may be visible in the sky and the streets, as effective as they usually are and still not enough, because the invasion is a system, not a battle; the player characters must never become their observers. The default course, as pressure the player characters can change: the objective in front of them falls within the hour, and the front around it falls with it.\n\nA hero or team party is handed the nearest front or the emitter nobody else can reach. An agency or government party runs the evacuation, the shelter or the relay that must stay online. A civilian or street-level party is in the shelter, on the bridge, or at the broadcast desk being turned. A villain party's own turf is under the same fire, and it can fight, bargain or take what the chaos leaves open. A cosmic or alien party that has met Parademons before recognises the attack pattern and what the relays are being cleared for. A party away from the fronts sees the invasion on every screen and chooses which front to reach; that front is this scene.\n\nThe event is complete when the first local front has been stabilised or lost, and the defenders know whether tonight's plan can hold.",
+    "title": "Boom Tubes Over Earth",
+    "targetTurns": 28,
+    "onCompleteEffects": [
+      {
+        "key": "darkseidInvasionBegan",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Darkseid Invasion",
+        "objectiveId": "front"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Darkseid Invasion",
+        "objectiveId": "front"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Darkseid Invasion",
+        "objectiveId": "broadcast"
+      }
+    ]
+  }
+}

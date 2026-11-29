@@ -1,0 +1,20 @@
+{
+  "chain/The Watcher Vision/Crimson Cathedral": {
+    "name": "chain/The Watcher Vision/Crimson Cathedral",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Watcher Vision"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Crimson Cathedral"
+      }
+    ]
+  }
+}

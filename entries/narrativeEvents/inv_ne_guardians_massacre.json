@@ -1,0 +1,21 @@
+{
+  "inv_ne_guardians_massacre": {
+    "title": "The Guardians Are Dead",
+    "targetTurns": 24,
+    "beats": "The original Guardians of the Globe are killed at their own headquarters, the Guardians of the Globe Headquarters, by Omni-Man. That is the storyteller's knowledge only: do not reveal Omni-Man as the killer here unless the run has already exposed him. Do not narrate this as a fight the Guardians could have won; it was an execution by someone they trusted, conducted at close range, and the room shows that afterward. The scene is the discovery, now: establish through evidence rather than exposition who found them, what the scene physically looks like, which bodies are where, and what is conspicuously absent. The Immortal's remains are recovered rather than confirmed destroyed; treat that distinction as deliberate and do not resolve whether he stays dead within this event. Nolan Grayson's account is that an unknown assailant killed the team and nearly killed him. That account is the public record until something contradicts it, and characters who doubt it have suspicion rather than proof. Unless someone changes it, Cecil Stedman's priority is containment before it is grief, and the official account goes on record before anyone has finished looking.\n\nThe GDA, the press and the surviving hero community all respond on different timelines and for different reasons. An agency or government party arrives with Cecil's containment and is told what not to say. A hero or team party is called to the headquarters as the nearest surviving heroes, or finds the bodies first. A civilian or street-level party hears it break on a screen. Mark Grayson learns the way a teenager learns something like this, from a screen or from his father, not from an investigation. A party elsewhere gets the GDA's call or the first broadcast and, if it chooses to go, reaches the headquarters while the bodies are still where they fell.\n\nThe event is complete when the deaths are established as fact, the official account is on record, and at least one character close to those in the scene has reacted to it.",
+    "onCompleteEffects": [
+      {
+        "key": "guardiansMassacre",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "key": "guardiansMassacreTick",
+        "type": "write-number",
+        "value": 0,
+        "operator": "set"
+      }
+    ]
+  }
+}

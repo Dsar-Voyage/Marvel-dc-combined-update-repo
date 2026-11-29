@@ -1,0 +1,46 @@
+{
+  "Stage quests: darkseid_invasion repelled": {
+    "name": "Stage quests: darkseid_invasion repelled",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "darkseidArcStage",
+        "operator": "equals",
+        "value": "repelled"
+      },
+      {
+        "type": "read-boolean",
+        "key": "darkseidInvasionActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "quest-status",
+        "questId": "Push Apokolips Back",
+        "operator": "equals",
+        "value": "hidden"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A field commander signals the party that the Anti-Life broadcast is silenced and the invasion is cracking, and asks them to push the remaining Apokolips forces back through the Boom Tubes before Darkseid can regroup. Parademons are already falling back across the skyline. The work is in Metropolis. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: Mister Miracle and Big Barda call the party and ask them to hear an assessment the victory briefings left out: Apokolips pulled back on a timeline that points to data collection, and they want to lay out what Darkseid learned. A transport window opens within the hour. The work is at the Watchtower, in orbit above Earth. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Push Apokolips Back"
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "He Will Return"
+      }
+    ]
+  }
+}

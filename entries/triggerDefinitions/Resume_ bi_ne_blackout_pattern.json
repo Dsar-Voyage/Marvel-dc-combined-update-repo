@@ -1,0 +1,54 @@
+{
+  "Resume: bi_ne_blackout_pattern": {
+    "name": "Resume: bi_ne_blackout_pattern",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "bi_ne_blackout_pattern",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": "bi_ne_blackout_pattern"
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "ne_rs_bi_ne_blackout_pattern",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"The Pattern\" resumes now, in this scene."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "bi_ne_blackout_pattern"
+      },
+      {
+        "type": "write-boolean",
+        "key": "ne_rs_bi_ne_blackout_pattern",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

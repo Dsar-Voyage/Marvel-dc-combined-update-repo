@@ -1,0 +1,20 @@
+{
+  "chain/Break the Midtown Tail/Choose the Handoff": {
+    "name": "chain/Break the Midtown Tail/Choose the Handoff",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Break the Midtown Tail"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Choose the Handoff"
+      }
+    ]
+  }
+}

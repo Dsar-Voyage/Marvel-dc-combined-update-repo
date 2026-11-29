@@ -1,0 +1,20 @@
+{
+  "chain/The Trickster's Trail/A Pact with the Trickster": {
+    "name": "chain/The Trickster's Trail/A Pact with the Trickster",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Trickster's Trail"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "A Pact with the Trickster"
+      }
+    ]
+  }
+}

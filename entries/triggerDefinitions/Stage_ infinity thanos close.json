@@ -1,0 +1,48 @@
+{
+  "Stage: infinity thanos close": {
+    "name": "Stage: infinity thanos close",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "infinityWarActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Collector's Price"
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "5"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "iw_ne_thanos_close"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "iw_ne_thanos_close"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Prepare for Thanos, who is no longer far away.",
+        "source": "objective"
+      }
+    ]
+  }
+}

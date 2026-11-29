@@ -1,0 +1,31 @@
+{
+  "Level: Invincible-Setting Martian": {
+    "name": "Level: Invincible-Setting Martian",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Invincible-Setting Martian"
+      },
+      {
+        "type": "player-level",
+        "operator": "lessThan",
+        "value": 5
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Seasoned Start — Level 10"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-level",
+        "operator": "set",
+        "value": 5
+      }
+    ],
+    "scope": "player"
+  }
+}

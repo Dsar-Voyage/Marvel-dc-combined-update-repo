@@ -1,0 +1,48 @@
+{
+  "Offer: The Mutant Leverage": {
+    "name": "Offer: The Mutant Leverage",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Genosha"
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Mutant Leverage",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(0|1|2|3|4|5|6|7)$"
+      },
+      {
+        "type": "read-string",
+        "key": "lanes",
+        "operator": "regex",
+        "value": "\\|(mutant|villain)\\|"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A broker of secrets tells the party that Genosha's political infrastructure is briefly open and holds intelligence that heroes, villains and mutant blocs all want, and asks them to pull it out before access closes. The broker passes over a short-lived access code. The work is in Genosha. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Mutant Leverage"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "Offer: Eye of the Storm": {
+    "name": "Offer: Eye of the Storm",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "New York City"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Eye of the Storm",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(2)$"
+      },
+      {
+        "type": "read-boolean",
+        "key": "crisisOK",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "day",
+        "operator": "greaterThanOrEqual",
+        "value": 3
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: An overwhelmed first responder spots the party and asks them to step into the gap the official response cannot reach in the crisis spreading through the city. Radios crackle with calls no one is answering. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Eye of the Storm"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

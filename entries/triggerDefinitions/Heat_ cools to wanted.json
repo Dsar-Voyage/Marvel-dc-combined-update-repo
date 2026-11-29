@@ -1,0 +1,32 @@
+{
+  "Heat: cools to wanted": {
+    "name": "Heat: cools to wanted",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "heat",
+        "operator": "lessThan",
+        "value": 65
+      },
+      {
+        "type": "read-number",
+        "key": "heatTier",
+        "operator": "greaterThanOrEqual",
+        "value": 3
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the hunt for the player has eased a step; they are still wanted, but no longer the first name on every list."
+      },
+      {
+        "type": "write-number",
+        "key": "heatTier",
+        "operator": "set",
+        "value": 2
+      }
+    ]
+  }
+}

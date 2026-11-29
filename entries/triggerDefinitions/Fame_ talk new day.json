@@ -1,0 +1,39 @@
+{
+  "Fame: talk new day": {
+    "name": "Fame: talk new day",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "day",
+        "operator": "greaterThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "fameTalk",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-boolean",
+        "key": "dp1",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "^(?!.*\\b([Ii]nterview|[Pp]ress conf|[Ss]peech to|[Aa]nnounc|[Ll]ivestr|[Aa]utograph|[Ss]elfie))"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "fameTalk",
+        "operator": "set",
+        "value": false
+      }
+    ],
+    "phase": "planning"
+  }
+}

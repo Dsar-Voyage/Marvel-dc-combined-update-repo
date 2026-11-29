@@ -1,0 +1,22 @@
+{
+  "Travel: way wayRealms [Mjolnir]": {
+    "name": "Travel: way wayRealms [Mjolnir]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Mjolnir",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayRealms",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

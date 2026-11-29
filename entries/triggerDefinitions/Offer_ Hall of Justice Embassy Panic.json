@@ -1,0 +1,42 @@
+{
+  "Offer: Hall of Justice Embassy Panic": {
+    "name": "Offer: Hall of Justice Embassy Panic",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Hall of Justice"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Hall of Justice Embassy Panic",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(0|1|2|3|4|5|6|7)$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A Hall of Justice staffer brings the party an urgent request now, in this scene: the staffer's call says a visiting delegation is packing to leave after a security incident that looks staged. The ask is to calm the crisis before a preventable panic becomes policy. The work is at the Hall of Justice, Washington, D.C. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Hall of Justice Embassy Panic"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

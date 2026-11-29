@@ -1,0 +1,40 @@
+{
+  "War of the Two Empires": {
+    "name": "War of the Two Empires",
+    "conclusive": false,
+    "detailType": "detailed",
+    "questSource": "General Zod has invaded Viltrum, and anyone standing on the planet is caught between two empires.",
+    "mainObjective": "Survive the war of the two empires and decide what you carry out of it",
+    "questLocation": "Viltrum",
+    "questStatement": "Follow Zod's invasion of Viltrum from the first strike to what the two empires leave behind. Neither side is the player's by default.",
+    "questDesignBrief": "Campaign tracker for the War of the Two Empires arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the arc's aftermath scene.",
+    "completionCondition": {
+      "type": "narrative-event-completed",
+      "eventId": "zv_ne_aftermath"
+    },
+    "objectives": {
+      "strike": {
+        "id": "strike",
+        "text": "Survive Zod's first strike on Viltrum",
+        "status": "active"
+      },
+      "terms": {
+        "id": "terms",
+        "text": "Answer Zod's submission terms",
+        "status": "hidden"
+      },
+      "war": {
+        "id": "war",
+        "text": "Find your role in the war of the two empires",
+        "status": "hidden"
+      },
+      "after": {
+        "id": "after",
+        "text": "Find your footing in what the war left behind",
+        "status": "hidden"
+      }
+    },
+    "activeObjectiveId": "strike",
+    "status": "hidden"
+  }
+}

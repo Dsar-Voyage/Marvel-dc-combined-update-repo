@@ -1,0 +1,30 @@
+{
+  "Detect: darkseid_player_escaped": {
+    "name": "Detect: darkseid_player_escaped",
+    "recurring": false,
+    "conditions": [
+      {
+        "key": "darkseidCaptured",
+        "type": "read-boolean",
+        "value": true,
+        "operator": "equals"
+      },
+      {
+        "type": "story",
+        "query": "The player has escaped Apokolips holding, broken out of Parademon containment, been freed by resistance forces, or has otherwise regained freedom of movement after being captured during the Darkseid invasion."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "The player is free. The escape has consequences: pursuit, depleted resources, intel about Apokolips internals that nobody else has, and a contact list of fellow prisoners or resistance allies. Mister Miracle would respect the work. Do not undo the wear of captivity in the next scene."
+      },
+      {
+        "key": "darkseidCaptured",
+        "type": "write-boolean",
+        "value": false,
+        "operator": "set"
+      }
+    ]
+  }
+}

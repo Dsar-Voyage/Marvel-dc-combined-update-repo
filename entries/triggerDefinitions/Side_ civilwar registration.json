@@ -1,0 +1,47 @@
+{
+  "Side: civilwar registration": {
+    "name": "Side: civilwar registration",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "civilWarActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "civilWarSide",
+        "operator": "notEquals",
+        "value": "registration"
+      },
+      {
+        "type": "read-string",
+        "key": "civilWarStage",
+        "operator": "regex",
+        "value": "^(active|escalation)$"
+      },
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "[Rr]egist|S\\.H\\.I\\.E\\.L\\.D|Iron Man|[Ss]ign(s|ed)? "
+      },
+      {
+        "type": "story",
+        "query": "The player takes a clear action supporting superhuman registration: endorsing the Act publicly, registering, or helping S.H.I.E.L.D. with a registration operation. Not when the player only discusses or considers it."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the player now stands with registration. Iron Man acknowledges them and S.H.I.E.L.D. access improves. If they stood with the resistance before, their old allies read this as a betrayal."
+      },
+      {
+        "type": "write-string",
+        "key": "civilWarSide",
+        "operator": "set",
+        "value": "registration"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "Offer: Cadmus Sample Audit": {
+    "name": "Offer: Cadmus Sample Audit",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Project Cadmus"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Cadmus Sample Audit",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(0|1|2|3|4|5|6|7)$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A Project Cadmus records clerk brings the party an inventory mismatch: a restricted biological sample left containment on an authorization that should not exist, and the clerk asks them to track it before it vanishes into another program. The work is at Project Cadmus, near Washington, D.C. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Cadmus Sample Audit"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

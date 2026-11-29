@@ -1,0 +1,19 @@
+{
+  "Setup: date note": {
+    "name": "Setup: date note",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "equals",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: today is Monday, November 17, 2025. Any date shown on a screen, a paper or a calendar today reads that way; the time of day stays what the opening set."
+      }
+    ]
+  }
+}

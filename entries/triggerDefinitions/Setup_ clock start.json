@@ -1,0 +1,26 @@
+{
+  "Setup: clock start": {
+    "name": "Setup: clock start",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "operator": "equals",
+        "value": 0
+      }
+    ],
+    "effects": [
+      {
+        "type": "day",
+        "operator": "set",
+        "value": 1
+      },
+      {
+        "type": "write-number",
+        "key": "cDay",
+        "operator": "set",
+        "value": 1
+      }
+    ]
+  }
+}

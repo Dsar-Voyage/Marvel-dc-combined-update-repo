@@ -1,0 +1,32 @@
+{
+  "Heat: tier wanted": {
+    "name": "Heat: tier wanted",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "heat",
+        "operator": "greaterThanOrEqual",
+        "value": 50
+      },
+      {
+        "type": "read-number",
+        "key": "heatTier",
+        "operator": "lessThan",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the player is now wanted. Police and agencies act on sight, informants sell what they know, and safe places get fewer."
+      },
+      {
+        "type": "write-number",
+        "key": "heatTier",
+        "operator": "set",
+        "value": 2
+      }
+    ]
+  }
+}

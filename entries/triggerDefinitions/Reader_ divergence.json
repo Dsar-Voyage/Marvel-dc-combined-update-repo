@@ -1,0 +1,41 @@
+{
+  "Reader: divergence": {
+    "name": "Reader: divergence",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Displaced Reader"
+      },
+      {
+        "type": "read-boolean",
+        "key": "displacedReaderActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-number",
+        "key": "displacedReaderDivergence",
+        "operator": "lessThan",
+        "value": 10
+      },
+      {
+        "type": "story",
+        "query": "The player acts on knowledge they could not have obtained in this world: naming a secret identity, predicting an event before it happens, or steering events with information no one in the scene gave them. Not when someone in the scene told them."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Displaced Reader's memory of this world is drifting from what is true. Let this prediction land only partly: the people are right, a detail or the circumstances are not, and the cost is dignity before blood. Never name the mechanic, and never have an NPC explain it."
+      },
+      {
+        "type": "write-number",
+        "key": "displacedReaderDivergence",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

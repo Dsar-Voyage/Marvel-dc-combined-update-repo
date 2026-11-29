@@ -1,0 +1,24 @@
+{
+  "The First Thread_objective": {
+    "name": "The First Thread_objective",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "The First Thread",
+        "operator": "equals",
+        "value": "accepted"
+      },
+      {
+        "type": "story",
+        "query": "The first concrete lead the opening set up has reached a clear outcome on screen: the person found or answered, the problem solved or refused, the place reached, or the object dealt with. Not when the lead is only discussed, planned or postponed."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "The First Thread"
+      }
+    ]
+  }
+}

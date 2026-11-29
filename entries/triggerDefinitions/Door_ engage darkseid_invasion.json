@@ -1,0 +1,36 @@
+{
+  "Door: engage darkseid_invasion": {
+    "name": "Door: engage darkseid_invasion",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "Darkseid|Apokolips|Parademon|Boom Tube|Detroit|scorch|Grid Seven"
+      },
+      {
+        "type": "read-string",
+        "key": "activeArc",
+        "operator": "regex",
+        "value": "^(due|knock):darkseid_invasion$"
+      },
+      {
+        "type": "day",
+        "operator": "lessThanOrEqual",
+        "value": 183
+      },
+      {
+        "type": "action",
+        "query": "The player chooses, in this action, to investigate the Detroit signal or fight the Apokolips forces now. Not when the player only hears about it on the news, as a rumor, or plans to act later."
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "activeArc",
+        "operator": "set",
+        "value": "go:darkseid_invasion"
+      }
+    ]
+  }
+}

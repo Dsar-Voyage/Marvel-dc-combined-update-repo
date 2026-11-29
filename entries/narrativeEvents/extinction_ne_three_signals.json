@@ -1,0 +1,29 @@
+{
+  "extinction_ne_three_signals": {
+    "beats": "The Extinction Protocol arc begins now. Three separate activation signals register at the same moment: geographically unconnected, using different systems, with no shared infrastructure. The only thing they have in common is timing. Whoever reads them first understands what simultaneous activation means: this was not improvised. It was prepared in advance and held until a trigger condition was met. On Krakoa the island's protocols know the word Extinction, but the Quiet Council does not say it yet. Beast is running projections that he does not share immediately. Cyclops is already mobilising strike teams at the Training Wilds. The default course, as pressure any party present can change: Cyclops commits teams to the loudest signal, Beast holds back what his numbers say, and nobody yet knows which of the three are real and whether any of them are decoys.\n\nA mutant hero or X-Men party is with Beast and Cyclops as the signals come in and must choose which to answer first. A civilian or street party in New York City is near one of the three when it fires and sees it begin before anyone explains it. An agency or government party catches one of the signals in its own traffic and is pulled in by the X-Men or by the fact that it cannot be explained away. A party anywhere else is reached by the signal nearest to it.\n\nThe event is complete when a response vector has been chosen among the three signals and the first team is moving on it, with the question of decoys still open.",
+    "title": "Simultaneous",
+    "targetTurns": 24,
+    "onCompleteEffects": [
+      {
+        "type": "quest-init",
+        "value": "Three Signals",
+        "operator": "set"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Extinction Protocol",
+        "objectiveId": "signals"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Extinction Protocol",
+        "objectiveId": "signals"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Extinction Protocol",
+        "objectiveId": "activation"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "hub/The Extinction Protocol/The Coordinating Intelligence": {
+    "name": "hub/The Extinction Protocol/The Coordinating Intelligence",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Coordinating Intelligence"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Extinction Protocol",
+        "objectiveId": "mastermind"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Extinction Protocol",
+        "objectiveId": "mastermind"
+      }
+    ]
+  }
+}

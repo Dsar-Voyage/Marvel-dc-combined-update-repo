@@ -1,0 +1,40 @@
+{
+  "The Dinosaurus Crisis": {
+    "name": "The Dinosaurus Crisis",
+    "conclusive": false,
+    "detailType": "detailed",
+    "questSource": "Dinosaurus has run the numbers on the planet's collapse, and his answer is a catastrophe he calls necessary.",
+    "mainObjective": "Find what Dinosaurus's numbers leave out, and decide what his systems become",
+    "questLocation": "Chicago",
+    "questStatement": "Follow the Dinosaurus crisis from his warning to what outlives it. Stopping him and proving him wrong are not always the same thing.",
+    "questDesignBrief": "Campaign tracker for the Dinosaurus arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the arc's aftermath scene.",
+    "completionCondition": {
+      "type": "narrative-event-completed",
+      "eventId": "din_ne_aftermath"
+    },
+    "objectives": {
+      "warning": {
+        "id": "warning",
+        "text": "Weigh Dinosaurus's warning and find what his numbers leave out",
+        "status": "active"
+      },
+      "catastrophe": {
+        "id": "catastrophe",
+        "text": "Stop the system Dinosaurus switched on near you",
+        "status": "hidden"
+      },
+      "judgment": {
+        "id": "judgment",
+        "text": "Decide what happens to Dinosaurus himself",
+        "status": "hidden"
+      },
+      "after": {
+        "id": "after",
+        "text": "Decide which of his systems outlive the crisis",
+        "status": "hidden"
+      }
+    },
+    "activeObjectiveId": "warning",
+    "status": "hidden"
+  }
+}

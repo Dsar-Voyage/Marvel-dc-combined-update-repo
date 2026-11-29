@@ -1,0 +1,30 @@
+{
+  "bi_ne_first_bottling": {
+    "beats": "Brainiac's collection beam fires on a populated district for the first time, in front of the player characters. The beam is precise, architectural and silent. A section of the city, buildings, streets and people mid-motion, compresses into a contained sphere and vanishes upward. The surrounding area is untouched: no explosion, no debris, no warning. People on the perimeter are standing at the edge of where the street used to be, and some of them are trying to call the people who were just inside. A first responder, a hero or a bystander beside the player characters is trying to take in what they just saw. The default course, as pressure the player characters can change: the perimeter fills with people pushing toward the cut edge, the calls into the taken district go unanswered, and the sphere's track upward fades unless someone follows it now.\n\nA hero or team party is close enough to try to follow the sphere or to hold the cut edge. A first-responder, agency or government party is the one securing the perimeter and counting what is gone. A civilian or street-level party stands at the edge with a phone ringing into the space where a block was. A villain party has lost turf, a stash or people to the beam and can bargain, help or exploit the confusion. A party away from the district sees the column of light over the skyline and chooses whether to go toward the edge with the crowd.\n\nThe event is complete when the scope of what the beam took has been assessed and a response is under way, whether pursuit of the sphere, a secured perimeter or a coordinated next move.",
+    "title": "Bottle One",
+    "targetTurns": 12,
+    "onCompleteEffects": [
+      {
+        "key": "brainiacFirstBottling",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Brainiac Collection",
+        "objectiveId": "bottling"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Brainiac Collection",
+        "objectiveId": "bottling"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Brainiac Collection",
+        "objectiveId": "ship"
+      }
+    ]
+  }
+}

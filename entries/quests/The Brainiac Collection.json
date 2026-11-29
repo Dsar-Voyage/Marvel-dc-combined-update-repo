@@ -1,0 +1,45 @@
+{
+  "The Brainiac Collection": {
+    "name": "The Brainiac Collection",
+    "conclusive": false,
+    "detailType": "detailed",
+    "questSource": "A place went silent in a way that is absence rather than damage. Brainiac is collecting again.",
+    "mainObjective": "Stop the collection, and decide what to do about what he took",
+    "questLocation": "Metropolis",
+    "questStatement": "Follow Brainiac's collection from the first silence to his ship leaving orbit. Some of what he takes may not come back.",
+    "questDesignBrief": "Campaign tracker for the Brainiac Collection arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the scene of his ship leaving.",
+    "completionCondition": {
+      "type": "narrative-event-completed",
+      "eventId": "bi_ne_ship_departs"
+    },
+    "objectives": {
+      "pattern": {
+        "id": "pattern",
+        "text": "Find out what went dark, and why it is gone rather than broken",
+        "status": "active"
+      },
+      "kara": {
+        "id": "kara",
+        "text": "Hear Kara out about the technology she recognises",
+        "status": "hidden"
+      },
+      "bottling": {
+        "id": "bottling",
+        "text": "Respond to the first bottling and find where the beam came from",
+        "status": "hidden"
+      },
+      "escape": {
+        "id": "escape",
+        "text": "Find a way out of Brainiac's collection",
+        "status": "hidden"
+      },
+      "ship": {
+        "id": "ship",
+        "text": "Decide what to do about the cities Brainiac took with him",
+        "status": "hidden"
+      }
+    },
+    "activeObjectiveId": "pattern",
+    "status": "hidden"
+  }
+}

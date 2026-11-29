@@ -1,0 +1,54 @@
+{
+  "Resume: vin_ne_war_council": {
+    "name": "Resume: vin_ne_war_council",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "vin_ne_war_council",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": "vin_ne_war_council"
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "ne_rs_vin_ne_war_council",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Coalition War Council\" resumes now, in this scene."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "vin_ne_war_council"
+      },
+      {
+        "type": "write-boolean",
+        "key": "ne_rs_vin_ne_war_council",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

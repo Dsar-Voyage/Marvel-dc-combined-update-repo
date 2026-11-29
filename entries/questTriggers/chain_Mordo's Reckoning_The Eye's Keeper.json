@@ -1,0 +1,20 @@
+{
+  "chain/Mordo's Reckoning/The Eye's Keeper": {
+    "name": "chain/Mordo's Reckoning/The Eye's Keeper",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Mordo's Reckoning"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Eye's Keeper"
+      }
+    ]
+  }
+}

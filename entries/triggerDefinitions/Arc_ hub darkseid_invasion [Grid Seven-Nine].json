@@ -1,0 +1,36 @@
+{
+  "Arc: hub darkseid_invasion [Grid Seven-Nine]": {
+    "name": "Arc: hub darkseid_invasion [Grid Seven-Nine]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "darkseidInvasionActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "quest-status",
+        "questId": "Grid Seven-Nine",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A Watchtower alert reaches the party: Parademon biometric signatures have flagged three times in six days at grid reference Seven-Nine, an industrial zone in Detroit, and the duty monitor asks them to find out what Apokolips is scouting. The work is in Detroit. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Grid Seven-Nine"
+      }
+    ]
+  }
+}

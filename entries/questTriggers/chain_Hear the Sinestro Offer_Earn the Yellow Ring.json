@@ -1,0 +1,20 @@
+{
+  "chain/Hear the Sinestro Offer/Earn the Yellow Ring": {
+    "name": "chain/Hear the Sinestro Offer/Earn the Yellow Ring",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Hear the Sinestro Offer"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Earn the Yellow Ring"
+      }
+    ]
+  }
+}

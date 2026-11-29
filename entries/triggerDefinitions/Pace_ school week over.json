@@ -1,0 +1,27 @@
+{
+  "Pace: school week over": {
+    "name": "Pace: school week over",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "schoolWeek",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "day",
+        "operator": "greaterThanOrEqual",
+        "value": 8
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "paceReady",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

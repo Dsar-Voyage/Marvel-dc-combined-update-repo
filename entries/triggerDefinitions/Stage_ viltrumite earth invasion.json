@@ -1,0 +1,73 @@
+{
+  "Stage: viltrumite earth invasion": {
+    "name": "Stage: viltrumite earth invasion",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "viltrumiteWarActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-boolean",
+        "key": "viltrumiteEarthInvasionActive",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "vin_ne_frontline",
+        "operator": "regex",
+        "value": "^(completed|stopped)$"
+      },
+      {
+        "type": "read-string",
+        "key": "viltrumiteWarStage",
+        "operator": "equals",
+        "value": "frontline"
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "1"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "viltrumiteWarStage",
+        "operator": "set",
+        "value": "earth-invasion"
+      },
+      {
+        "type": "write-boolean",
+        "key": "viltrumiteEarthInvasionActive",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "vin_ne_earth_invasion"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "vin_ne_earth_invasion"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Hold Earth against the Viltrumite strike.",
+        "source": "objective"
+      }
+    ]
+  }
+}

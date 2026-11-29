@@ -1,0 +1,48 @@
+{
+  "Offer: The First Assignment": {
+    "name": "Offer: The First Assignment",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Hall of Doom"
+      },
+      {
+        "type": "quest-status",
+        "questId": "The First Assignment",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(0|1|2|3|4|5|6|7)$"
+      },
+      {
+        "type": "read-string",
+        "key": "lanes",
+        "operator": "regex",
+        "value": "\\|(villain)\\|"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A Legion of Doom message brings the party their first assignment now, in this scene: it arrives on a secure channel under the Legion's mark with one plain task inside, to be done on the Legion's terms as a test of what kind of villain they are. The work begins at the Hall of Doom, in the Caribbean Villain Archipelago. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The First Assignment"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Offer: Trace the Silk Signal [engage]": {
+    "name": "Offer: Trace the Silk Signal [engage]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[Ww]eb|[Ss]pider|[Ss]ilk|portal|[Ss]lip"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Trace the Silk Signal",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "action",
+        "query": "The player chooses, in this action, to follow impossible web residue, a spider-symbol anomaly or a silk signal now. Not when the player only mentions Spider-Man or the news."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A repeating silk-pattern signal brings the party a summons now, in this scene: the same woven shape threads across a nearby surface again, pointing somewhere hidden. The ask is to follow it into the hidden nexus and find out who is sending it. The work is at the Great Loom, in the Web of Life Nexus. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Trace the Silk Signal"
+      },
+      {
+        "type": "known-entity",
+        "entity": "Spider Society",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

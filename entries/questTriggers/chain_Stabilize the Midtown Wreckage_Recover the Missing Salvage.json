@@ -1,0 +1,20 @@
+{
+  "chain/Stabilize the Midtown Wreckage/Recover the Missing Salvage": {
+    "name": "chain/Stabilize the Midtown Wreckage/Recover the Missing Salvage",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Stabilize the Midtown Wreckage"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Recover the Missing Salvage"
+      }
+    ]
+  }
+}

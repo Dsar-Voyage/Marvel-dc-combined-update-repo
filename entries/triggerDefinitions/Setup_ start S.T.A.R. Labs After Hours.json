@@ -1,0 +1,38 @@
+{
+  "Setup: start S.T.A.R. Labs After Hours": {
+    "name": "Setup: start S.T.A.R. Labs After Hours",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story-start",
+        "operator": "equals",
+        "value": "S.T.A.R. Labs After Hours"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "pace",
+        "operator": "set",
+        "value": "living"
+      },
+      {
+        "type": "write-string",
+        "key": "lanes",
+        "operator": "set",
+        "value": "|science|"
+      },
+      {
+        "type": "time-of-day",
+        "operator": "set",
+        "value": "night"
+      },
+      {
+        "type": "write-string",
+        "key": "openAsk",
+        "operator": "set",
+        "value": "Finish the containment run on the unknown sample and get the dock shipment signed in at S.T.A.R."
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "Resume: din_ne_catastrophe": {
+    "name": "Resume: din_ne_catastrophe",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "din_ne_catastrophe",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": "din_ne_catastrophe"
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "ne_rs_din_ne_catastrophe",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"The Necessary Catastrophe\" resumes now, in this scene."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "din_ne_catastrophe"
+      },
+      {
+        "type": "write-boolean",
+        "key": "ne_rs_din_ne_catastrophe",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

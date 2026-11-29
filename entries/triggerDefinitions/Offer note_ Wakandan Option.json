@@ -1,0 +1,25 @@
+{
+  "Offer note: Wakandan Option": {
+    "name": "Offer note: Wakandan Option",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Wakandan Option",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: Vision asks the party to travel with him to Wakanda, where Shuri has offered tech that could separate the Stone from him and leave him alive; he is willing, Wanda is not, and he wants someone in the room when it is decided. Vision waits for their answer. The work is in Wakanda. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

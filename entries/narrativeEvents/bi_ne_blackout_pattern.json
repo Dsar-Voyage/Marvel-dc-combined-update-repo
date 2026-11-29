@@ -1,0 +1,29 @@
+{
+  "bi_ne_blackout_pattern": {
+    "beats": "The Brainiac arc is active, and at this stage nobody in the scene says his name. The monitoring station at Midvale has gone completely dark, not a signal disruption but a clean absence where signal existed one minute ago, and the scene meets it through whatever connects the player characters to it: the silence of a place they were already trying to reach, a technician who cannot explain a flat line, a news desk calling it an outage, a route that now ends. Whoever they check with gives the same answer: nothing, not even interference. The default course, as pressure the player characters can change: the outage story hardens within the scene, and one detail that does not fit an accident is there to be found before it is filed away: the perimeter is too clean, its edges are geometric, the last readings describe something being measured. The same absence has taken other silent places, and nobody has put them on one page yet. If the scene moves in heroic or institutional circles, Kara Zor-El (Supergirl) may appear and ask a single question about the size and shape of the blackout zone, and her face at the answer shows she recognises it, but she does not name it and does not explain it yet.\n\nIn Metropolis, a hero or team party hears of it through readings at the S.T.A.R. Labs Campus or a desk that cannot raise the station. A civilian or street-level party meets it as procedure: a call that rings into silence, a returned letter, a highway exit whose road now goes somewhere else. An agency or government party has a station that stopped reporting and a superior who wants it called a malfunction. A villain party finds a shipment, a contact or a hideout gone from the map and wants to know who took it. A party elsewhere meets the absence as a small fact, a call to Midvale that does not connect or a route that ends, and follows it by choice.\n\nThe event is complete when Midvale has been shown to belong to the same clean absence as the other silent places, and someone who understands that absence has shown that they are afraid of it.",
+    "title": "The Pattern",
+    "targetTurns": 24,
+    "onCompleteEffects": [
+      {
+        "type": "quest-init",
+        "value": "No Signal",
+        "operator": "set"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Brainiac Collection",
+        "objectiveId": "pattern"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Brainiac Collection",
+        "objectiveId": "pattern"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Brainiac Collection",
+        "objectiveId": "bottling"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "Offer note: Judgment of Dinosaurus": {
+    "name": "Offer note: Judgment of Dinosaurus",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Judgment of Dinosaurus",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A GDA liaison brings the party the last decision now, in this scene: a secure call lays out what remains of Dinosaurus's systems, some still doing real good. The ask is to decide what happens to Dinosaurus and the useful parts of his work. The work is at GDA Headquarters — Pentagon Complex, Washington, D.C. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

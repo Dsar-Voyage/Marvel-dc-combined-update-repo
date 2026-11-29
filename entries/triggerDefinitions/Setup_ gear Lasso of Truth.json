@@ -1,0 +1,41 @@
+{
+  "Setup: gear Lasso of Truth": {
+    "name": "Setup: gear Lasso of Truth",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Signature Gear — Lasso of Truth"
+      },
+      {
+        "type": "player-item",
+        "item": "Lasso of Truth",
+        "operator": "lessThan",
+        "value": 1
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "game-tick",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Lasso of Truth is with the character from the start; it is theirs."
+      },
+      {
+        "type": "item-add",
+        "item": "Lasso of Truth",
+        "quantity": 1
+      }
+    ],
+    "scope": "player"
+  }
+}

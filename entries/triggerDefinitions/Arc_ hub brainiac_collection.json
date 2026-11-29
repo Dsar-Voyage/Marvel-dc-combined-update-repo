@@ -1,0 +1,36 @@
+{
+  "Arc: hub brainiac_collection": {
+    "name": "Arc: hub brainiac_collection",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "brainiacInvasionActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Brainiac Collection",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A Metropolis news bulletin brings the party a strange report now, in this scene: a place has gone silent, emptied rather than damaged, and the signature points to Brainiac collecting again. The ask is to stop the collection and decide what to do about what he took. The work is in Metropolis. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Brainiac Collection"
+      }
+    ]
+  }
+}

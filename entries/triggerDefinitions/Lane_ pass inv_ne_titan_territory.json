@@ -1,0 +1,27 @@
+{
+  "Lane: pass inv_ne_titan_territory": {
+    "name": "Lane: pass inv_ne_titan_territory",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "laneWin",
+        "operator": "equals",
+        "value": "-inv_ne_reaniman_incident"
+      },
+      {
+        "type": "day",
+        "operator": "greaterThanOrEqual",
+        "value": 23
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "laneWin",
+        "operator": "set",
+        "value": "-inv_ne_titan_territory"
+      }
+    ]
+  }
+}

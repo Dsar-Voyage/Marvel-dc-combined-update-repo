@@ -1,0 +1,43 @@
+{
+  "Meter: Lantern ascend [Green Lantern Bearer]": {
+    "name": "Meter: Lantern ascend [Green Lantern Bearer]",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "trkLantern",
+        "operator": "greaterThanOrEqual",
+        "value": 60
+      },
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Green Lantern Bearer"
+      },
+      {
+        "type": "read-boolean",
+        "key": "trkLanternUp",
+        "operator": "notEquals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the entity behind this ring is steering its bearer now. The bearer has gained the Ion-Bonded state: play it by its trait text from this scene on, with its danger visible, and show in this scene one concrete way back the player could take (restraint, grounding, someone they trust)."
+      },
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Ion-Bonded"
+      },
+      {
+        "type": "write-boolean",
+        "key": "trkLanternUp",
+        "operator": "set",
+        "value": true
+      }
+    ],
+    "scope": "player"
+  }
+}

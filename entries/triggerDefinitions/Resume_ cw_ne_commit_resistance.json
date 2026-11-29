@@ -1,0 +1,54 @@
+{
+  "Resume: cw_ne_commit_resistance": {
+    "name": "Resume: cw_ne_commit_resistance",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "cw_ne_commit_resistance",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": "cw_ne_commit_resistance"
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "ne_rs_cw_ne_commit_resistance",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Going Underground\" resumes now, in this scene."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "cw_ne_commit_resistance"
+      },
+      {
+        "type": "write-boolean",
+        "key": "ne_rs_cw_ne_commit_resistance",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

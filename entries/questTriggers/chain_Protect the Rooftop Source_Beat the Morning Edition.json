@@ -1,0 +1,20 @@
+{
+  "chain/Protect the Rooftop Source/Beat the Morning Edition": {
+    "name": "chain/Protect the Rooftop Source/Beat the Morning Edition",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Protect the Rooftop Source"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Beat the Morning Edition"
+      }
+    ]
+  }
+}

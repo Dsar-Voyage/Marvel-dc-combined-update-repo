@@ -1,0 +1,25 @@
+{
+  "Offer note: Urath Champion Evaluation": {
+    "name": "Offer note: Urath Champion Evaluation",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Urath Champion Evaluation",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: Allen brings the party an invitation now, in this scene: he arrives grinning that he has finally reached the right planet, and asks them to join, watch or mediate Urath's registered champion evaluation. The ask is to bring the test to a legitimate conclusion. The work is on Urath. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

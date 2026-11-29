@@ -1,0 +1,54 @@
+{
+  "Resume: inv_ne_viltrumite_flyover": {
+    "name": "Resume: inv_ne_viltrumite_flyover",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "inv_ne_viltrumite_flyover",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": "inv_ne_viltrumite_flyover"
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "ne_rs_inv_ne_viltrumite_flyover",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Viltrumite Flyover\" resumes now, in this scene."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "inv_ne_viltrumite_flyover"
+      },
+      {
+        "type": "write-boolean",
+        "key": "ne_rs_inv_ne_viltrumite_flyover",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

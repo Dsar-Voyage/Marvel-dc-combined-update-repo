@@ -1,0 +1,28 @@
+{
+  "Pace: derive lane home living": {
+    "name": "Pace: derive lane home living",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "paceReady",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "laneHome",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

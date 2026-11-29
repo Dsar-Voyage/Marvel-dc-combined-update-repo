@@ -1,0 +1,54 @@
+{
+  "Resume: schism_ne_commit_council": {
+    "name": "Resume: schism_ne_commit_council",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "schism_ne_commit_council",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": "schism_ne_commit_council"
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "ne_rs_schism_ne_commit_council",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Standing With the Council\" resumes now, in this scene."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "schism_ne_commit_council"
+      },
+      {
+        "type": "write-boolean",
+        "key": "ne_rs_schism_ne_commit_council",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

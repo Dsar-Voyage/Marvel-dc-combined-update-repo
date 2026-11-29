@@ -1,0 +1,25 @@
+{
+  "Offer note: Choose What Leaves Viltrum": {
+    "name": "Offer note: Choose What Leaves Viltrum",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Choose What Leaves Viltrum",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: An ally from the first strike brings the party a hard choice now, in this scene: Zod holds the orbital initiative, Thragg has refused to submit, and what the party carries could shift the next phase. The ask is to secure one strategic result and decide who receives it. The work is on Viltrum. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

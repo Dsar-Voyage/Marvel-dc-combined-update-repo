@@ -1,0 +1,25 @@
+{
+  "Offer note: Seal the Spot Breach": {
+    "name": "Offer note: Seal the Spot Breach",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Seal the Spot Breach",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: Madame Web tells the party the instability is being widened by Spot residue, and asks them to return to Slipfall Terminal and shut the active breach before the Nexus loses a whole strand. A strand of the web trembles beside her. The work is at Slipfall Terminal. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

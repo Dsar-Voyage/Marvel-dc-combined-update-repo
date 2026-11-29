@@ -1,0 +1,16 @@
+{
+  "Watchtower Quiet Flag": {
+    "name": "Watchtower Quiet Flag",
+    "conclusive": false,
+    "detailType": "detailed",
+    "questSource": "A quiet systems flag on the Watchtower was manually cleared without incident notes, which means either nothing happened or the wrong person saw everything.",
+    "mainObjective": "Investigate the Watchtower systems flag",
+    "questLocation": "Watchtower",
+    "questStatement": "Audit the cleared Watchtower flag before the record is scrubbed for good.",
+    "completionCondition": {
+      "type": "story",
+      "query": "The Watchtower systems flag is explained: what tripped it, who cleared it, and why are established."
+    },
+    "status": "hidden"
+  }
+}

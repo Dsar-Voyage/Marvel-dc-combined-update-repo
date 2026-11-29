@@ -1,0 +1,22 @@
+{
+  "Item: one Time Stone": {
+    "name": "Item: one Time Stone",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Time Stone",
+        "operator": "greaterThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-remove",
+        "item": "Time Stone",
+        "quantity": 1
+      }
+    ],
+    "scope": "player"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schism_ne_commit_council": {
+    "beats": "An alignment with the Quiet Council has been made, and this scene formalises it on Krakoan terms, now. A Council member, Emma Frost if the context supports it, receives the newcomer somewhere that signals inclusion: a space on the island most residents never see. The reception is genuine but transactional beneath the surface; the Council does not thank people, it invests in them, and the difference is visible. Council members extend trust, access and resources, and make plain that they expect something in return. The default course, as pressure any party present can change: on the way in or out, the radical faction registers the alignment. Exodus or one of his people crosses paths with the newly aligned and says something brief that is not a threat but will be remembered as one later. From here the Splinter treats them as an obstacle to be overcome or converted.\n\nA mutant hero or X-Men party is received as an asset the Council means to use. A villain or reformed party is received as an investment the Council has decided to risk. A civilian, human envoy or agency party is received under escort, as a sponsor's guest rather than a citizen. A party away from Krakoa is met at the nearest gate by a Council escort and brought straight to the reception.\n\nThe event is complete when the Council has formally received its new ally and both the Council and the Splinter now consider that ally accounted for.",
+    "title": "Standing With the Council",
+    "targetTurns": 8,
+    "onCompleteEffects": [
+      {
+        "key": "schism_ne_commit_councilDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "You stand with the Council. Take up its next task.",
+        "source": "objective"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Krakoan Schism",
+        "objectiveId": "stand"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Krakoan Schism",
+        "objectiveId": "stand"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Krakoan Schism",
+        "objectiveId": "council"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Krakoan Schism",
+        "objectiveId": "council"
+      }
+    ]
+  }
+}

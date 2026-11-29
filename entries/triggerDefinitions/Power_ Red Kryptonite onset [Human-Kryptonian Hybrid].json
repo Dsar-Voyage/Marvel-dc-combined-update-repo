@@ -1,0 +1,41 @@
+{
+  "Power: Red Kryptonite onset [Human-Kryptonian Hybrid]": {
+    "name": "Power: Red Kryptonite onset [Human-Kryptonian Hybrid]",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Human-Kryptonian Hybrid"
+      },
+      {
+        "type": "read-boolean",
+        "key": "weakRedK",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "[Rr]ed [Kk]ryptonite|[Bb]lack [Kk]ryptonite"
+      },
+      {
+        "type": "story",
+        "query": "Red or black Kryptonite is physically affecting a Kryptonian player character now. Not when it is only mentioned or rumored."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: red or black Kryptonite is acting on the Kryptonian character now: their powers or their judgment behave unpredictably for a while. Keep the player in control of choices; show the strangeness in the body and the impulses."
+      },
+      {
+        "type": "write-boolean",
+        "key": "weakRedK",
+        "operator": "set",
+        "value": true
+      }
+    ],
+    "scope": "player"
+  }
+}

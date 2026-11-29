@@ -1,0 +1,54 @@
+{
+  "Resume: iw_ne_thanos_close": {
+    "name": "Resume: iw_ne_thanos_close",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "iw_ne_thanos_close",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": "iw_ne_thanos_close"
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "ne_rs_iw_ne_thanos_close",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"No Longer Distant\" resumes now, in this scene."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "iw_ne_thanos_close"
+      },
+      {
+        "type": "write-boolean",
+        "key": "ne_rs_iw_ne_thanos_close",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

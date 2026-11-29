@@ -1,0 +1,36 @@
+{
+  "Setup: Handoff: Viltrumite centuries": {
+    "name": "Setup: Handoff: Viltrumite centuries",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Viltrumite"
+      },
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Elder"
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Viltrumite Centuries"
+      },
+      {
+        "type": "game-tick",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Viltrumite Centuries"
+      }
+    ],
+    "scope": "player"
+  }
+}

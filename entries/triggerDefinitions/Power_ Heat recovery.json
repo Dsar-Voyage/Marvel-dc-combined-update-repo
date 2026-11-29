@@ -1,0 +1,31 @@
+{
+  "Power: Heat recovery": {
+    "name": "Power: Heat recovery",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "weakHeat",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "The heat affecting the Frost Giant player character has ended, or they have reached cold."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Frost Giant character is out of the heat and recovering."
+      },
+      {
+        "type": "write-boolean",
+        "key": "weakHeat",
+        "operator": "set",
+        "value": false
+      }
+    ],
+    "scope": "player"
+  }
+}

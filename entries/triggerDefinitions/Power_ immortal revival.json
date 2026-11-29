@@ -1,0 +1,33 @@
+{
+  "Power: immortal revival": {
+    "name": "Power: immortal revival",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Immortal Physiology"
+      },
+      {
+        "type": "player-resource",
+        "resource": "health",
+        "operator": "lessThanOrEqual",
+        "value": 0
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the immortal character is down, not dead. Their body is already beginning to knit; they come back to the fight only after a real stretch of recovery, and the people who saw them fall will remember it."
+      },
+      {
+        "type": "player-resource",
+        "resource": "health",
+        "operator": "set",
+        "value": 1
+      }
+    ],
+    "scope": "player",
+    "phase": "planning"
+  }
+}

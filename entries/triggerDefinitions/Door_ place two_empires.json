@@ -1,0 +1,45 @@
+{
+  "Door: place two_empires": {
+    "name": "Door: place two_empires",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-region",
+        "operator": "equals",
+        "value": "Viltrum System"
+      },
+      {
+        "type": "read-string",
+        "key": "zodViltrumWarStage",
+        "operator": "equals",
+        "value": ""
+      },
+      {
+        "type": "read-string",
+        "key": "activeArc",
+        "operator": "regex",
+        "value": "^(none)?$"
+      },
+      {
+        "type": "read-boolean",
+        "key": "crisisOK",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-boolean",
+        "key": "dayTurn",
+        "operator": "notEquals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "activeArc",
+        "operator": "set",
+        "value": "go:two_empires"
+      }
+    ]
+  }
+}

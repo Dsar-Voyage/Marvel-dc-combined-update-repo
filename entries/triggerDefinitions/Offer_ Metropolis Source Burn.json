@@ -1,0 +1,54 @@
+{
+  "Offer: Metropolis Source Burn": {
+    "name": "Offer: Metropolis Source Burn",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Metropolis"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Metropolis Source Burn",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(2|5)$"
+      },
+      {
+        "type": "read-boolean",
+        "key": "crisisOK",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "lanes",
+        "operator": "regex",
+        "value": "\\|(civilian|street)\\|"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A message from a frightened Metropolis source brings the party a request now, in this scene: the source writes that their last leak burned the wrong people and they are about to vanish. The ask is to find them and decide whether to protect them, expose them or use what they know. The work is in Metropolis. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Metropolis Source Burn"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

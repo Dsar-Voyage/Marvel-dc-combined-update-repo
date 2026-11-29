@@ -1,0 +1,88 @@
+{
+  "Arc: open darkseid_invasion": {
+    "name": "Arc: open darkseid_invasion",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "activeArc",
+        "operator": "equals",
+        "value": "go:darkseid_invasion"
+      },
+      {
+        "type": "read-string",
+        "key": "darkseidArcStage",
+        "operator": "regex",
+        "value": "^(due)?$"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-boolean",
+        "key": "dayTurn",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "1"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: something opened briefly over a Detroit neighborhood and left a scorch pattern on the road, and the party is there now, in this scene, while the people who saw it argue about what it was. Let the player choose who to ask first."
+      },
+      {
+        "key": "darkseidInvasionActive",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "key": "darkseidArcStage",
+        "type": "write-string",
+        "value": "approach",
+        "operator": "set"
+      },
+      {
+        "key": "darkseidCaptured",
+        "type": "write-boolean",
+        "value": false,
+        "operator": "set"
+      },
+      {
+        "type": "write-string",
+        "key": "activeArc",
+        "operator": "set",
+        "value": "Darkseid Invasion"
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "ds_ne_first_signal"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "ds_ne_first_signal"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Find out what opened over Detroit and who else is looking into it.",
+        "source": "objective"
+      }
+    ]
+  }
+}

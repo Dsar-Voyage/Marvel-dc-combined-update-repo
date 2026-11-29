@@ -1,0 +1,30 @@
+{
+  "Offer: The Informant Problem [after Rooftop Witness Run]": {
+    "name": "Offer: The Informant Problem [after Rooftop Witness Run]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Rooftop Witness Run"
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Informant Problem",
+        "operator": "equals",
+        "value": "hidden"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A trusted lieutenant in the party's operation brings them a problem now, in this scene: a copy of a GCPD report shows a detail only someone inside could know. The ask is to find the informant before they talk to the police again. The work is in Gotham City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Informant Problem"
+      }
+    ]
+  }
+}

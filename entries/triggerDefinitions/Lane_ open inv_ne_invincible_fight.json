@@ -1,0 +1,38 @@
+{
+  "Lane: open inv_ne_invincible_fight": {
+    "name": "Lane: open inv_ne_invincible_fight",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "laneWin",
+        "operator": "equals",
+        "value": "-inv_ne_machine_head_power_play"
+      },
+      {
+        "type": "day",
+        "operator": "greaterThanOrEqual",
+        "value": 24
+      },
+      {
+        "type": "day",
+        "operator": "lessThanOrEqual",
+        "value": 31
+      },
+      {
+        "type": "read-boolean",
+        "key": "dayTurn",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "laneWin",
+        "operator": "set",
+        "value": "inv_ne_invincible_fight"
+      }
+    ]
+  }
+}

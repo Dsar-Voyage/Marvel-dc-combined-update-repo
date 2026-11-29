@@ -1,0 +1,34 @@
+{
+  "Meter: Lantern new day": {
+    "name": "Meter: Lantern new day",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "day",
+        "operator": "greaterThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "trkLanternDk",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-boolean",
+        "key": "dp1",
+        "operator": "notEquals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "trkLanternDk",
+        "operator": "set",
+        "value": false
+      }
+    ],
+    "phase": "planning"
+  }
+}

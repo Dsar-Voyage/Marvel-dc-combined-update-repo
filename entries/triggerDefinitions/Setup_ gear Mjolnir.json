@@ -1,0 +1,41 @@
+{
+  "Setup: gear Mjolnir": {
+    "name": "Setup: gear Mjolnir",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Signature Gear — Mjolnir"
+      },
+      {
+        "type": "player-item",
+        "item": "Mjolnir",
+        "operator": "lessThan",
+        "value": 1
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "game-tick",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Mjolnir is with the character from the start; it is theirs."
+      },
+      {
+        "type": "item-add",
+        "item": "Mjolnir",
+        "quantity": 1
+      }
+    ],
+    "scope": "player"
+  }
+}

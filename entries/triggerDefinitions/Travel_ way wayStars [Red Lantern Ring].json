@@ -1,0 +1,22 @@
+{
+  "Travel: way wayStars [Red Lantern Ring]": {
+    "name": "Travel: way wayStars [Red Lantern Ring]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Red Lantern Ring",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayStars",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

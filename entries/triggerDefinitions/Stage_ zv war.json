@@ -1,0 +1,55 @@
+{
+  "Stage: zv war": {
+    "name": "Stage: zv war",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "zodViltrumWarActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "zodViltrumWarStage",
+        "operator": "equals",
+        "value": "resistance"
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "1"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "zodViltrumWarStage",
+        "operator": "set",
+        "value": "war"
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "zv_ne_war_of_two_empires"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "zv_ne_war_of_two_empires"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Find your role in the war of the two empires.",
+        "source": "objective"
+      }
+    ]
+  }
+}

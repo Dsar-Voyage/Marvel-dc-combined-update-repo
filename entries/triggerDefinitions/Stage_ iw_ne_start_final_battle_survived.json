@@ -1,0 +1,48 @@
+{
+  "Stage: iw_ne_start_final_battle_survived": {
+    "name": "Stage: iw_ne_start_final_battle_survived",
+    "recurring": false,
+    "conditions": [
+      {
+        "key": "snapState",
+        "type": "read-string",
+        "value": "survived",
+        "operator": "equals"
+      },
+      {
+        "type": "quests-completed",
+        "value": "The Long Road",
+        "operator": "contains"
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "4"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "iw_final_battle_survived"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "iw_final_battle_survived"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Make the last push while the returned flood back.",
+        "source": "objective"
+      }
+    ]
+  }
+}

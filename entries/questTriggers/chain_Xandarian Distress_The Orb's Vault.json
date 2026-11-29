@@ -1,0 +1,20 @@
+{
+  "chain/Xandarian Distress/The Orb's Vault": {
+    "name": "chain/Xandarian Distress/The Orb's Vault",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Xandarian Distress"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Orb's Vault"
+      }
+    ]
+  }
+}

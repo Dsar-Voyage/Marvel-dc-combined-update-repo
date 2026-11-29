@@ -1,0 +1,43 @@
+{
+  "Meter: Speed ascend": {
+    "name": "Meter: Speed ascend",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "trkSpeed",
+        "operator": "greaterThanOrEqual",
+        "value": 60
+      },
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Speed Force"
+      },
+      {
+        "type": "read-boolean",
+        "key": "trkSpeedUp",
+        "operator": "notEquals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Speed Force starts taking its runner back now. The host is Drawn Into the Speed Force: play the state by its trait text from this scene on, with its danger visible, and show in this scene one concrete way back the player could take (restraint, grounding, someone they trust)."
+      },
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Drawn Into the Speed Force"
+      },
+      {
+        "type": "write-boolean",
+        "key": "trkSpeedUp",
+        "operator": "set",
+        "value": true
+      }
+    ],
+    "scope": "player"
+  }
+}

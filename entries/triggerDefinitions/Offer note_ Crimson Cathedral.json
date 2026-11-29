@@ -1,0 +1,25 @@
+{
+  "Offer note: Crimson Cathedral": {
+    "name": "Offer note: Crimson Cathedral",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Crimson Cathedral",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A shaken informant reaches the party: a HYDRA cell has finished a Mind Stone resonance rig that will burn out everyone within a mile, Vision included, and asks them to assault the stronghold and stop it before it activates. The stronghold's location arrives by text. The work is in New York City. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

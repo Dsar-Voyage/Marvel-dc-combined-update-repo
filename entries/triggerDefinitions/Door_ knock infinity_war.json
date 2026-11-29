@@ -1,0 +1,39 @@
+{
+  "Door: knock infinity_war": {
+    "name": "Door: knock infinity_war",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "knockOK",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "activeArc",
+        "operator": "equals",
+        "value": "knock:infinity_war"
+      },
+      {
+        "type": "day",
+        "operator": "lessThanOrEqual",
+        "value": 136
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "activeArc",
+        "operator": "set",
+        "value": "go:infinity_war"
+      },
+      {
+        "type": "write-boolean",
+        "key": "arcKnock",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

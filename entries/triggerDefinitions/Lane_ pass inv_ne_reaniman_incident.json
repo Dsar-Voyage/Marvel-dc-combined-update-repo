@@ -1,0 +1,27 @@
+{
+  "Lane: pass inv_ne_reaniman_incident": {
+    "name": "Lane: pass inv_ne_reaniman_incident",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "laneWin",
+        "operator": "equals",
+        "value": "-inv_ne_guardian_memorial"
+      },
+      {
+        "type": "day",
+        "operator": "greaterThanOrEqual",
+        "value": 20
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "laneWin",
+        "operator": "set",
+        "value": "-inv_ne_reaniman_incident"
+      }
+    ]
+  }
+}

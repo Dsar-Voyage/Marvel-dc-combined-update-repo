@@ -1,0 +1,35 @@
+{
+  "cw_ne_final_confrontation": {
+    "beats": "The Civil War has reached its climax, and wherever the two sides are massing the final confrontation is setting up now: heroes who were colleagues and friends are about to fight each other in earnest, not the running skirmishes of the last month but the confrontation that decides where the lines are. One person the player characters have worked with stands on the opposing side, close enough to talk, and both know they cannot go back from what comes next. No grand speeches. No plea sessions that stop the plot. The weight is in what does not get said: the sentence one of them almost starts, the shared reference nobody makes, the specific favour hanging in the air that neither will ask for now, because the ask itself would be an admission. Whatever the arc has built (alliances brokered, betrayals witnessed or committed, who switched sides in the last month, who is under sealed indictment, who is on the wrong list) is present as unspoken pressure rather than exposition. The default course, as pressure the player characters can change: the old friend turns back to their own line and the order to move comes before anything is settled.\n\nA hero or team party stands on its side's line and meets the friend across it. An agency or government party is running the operation and finds the friend on the target list. A civilian or street-level party is caught between the lines and recognises someone on the far side. A villain party with a foot in either camp meets someone it has worked with across the line. If the player characters are away from the field, the old friend comes to find them before the lines close, at a door, on a rooftop, in the street outside.\n\nThe event is complete when the final confrontation can no longer be avoided and the player characters have committed to their side's final action against an old friend.",
+    "title": "Old Friends",
+    "targetTurns": 12,
+    "onCompleteEffects": [
+      {
+        "key": "cw_ne_final_confrontationDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "The last fight is set. Decide how far you go against an old friend.",
+        "source": "objective"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Civil War",
+        "objectiveId": "climax"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Civil War",
+        "objectiveId": "climax"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Civil War",
+        "objectiveId": "cost"
+      }
+    ]
+  }
+}

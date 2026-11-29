@@ -1,0 +1,20 @@
+{
+  "flx_ne_incursion": {
+    "beats": "A gate cycle spins up on the Flaxan Staging World, in the Flaxan Dimension, where time does not match time on Earth. The scene takes one focus: a strike force mustering at the Muster Fields, a returning unit unloading salvage and rapid-aged casualties, a Temporal Gate Array being recalibrated, a warlord's launch briefing in the Command Spire, an Observation Post tracking a specific Earth target, or a Chronal Infirmary overwhelmed by returnees. Show purple-blue distortion, accelerated equipment wear, disciplined troops and an unstable return window. Flaxans speak only Flaxan, so intent is read from procedure, formation and body language. The default course, as pressure anyone present can change: the cycle does not wait, it builds through the scene and launches. Keep the scene on the staging world; do not narrate the Earth-side invasion it launches. Leave one consequence that follows the visitors home: technology, intelligence, a prisoner, temporal residue, or Flaxan attention.\n\nAnyone on the staging world is already inside the cycle's reach. A hero or team party may observe, infiltrate, sabotage or steal. An agency or cosmic party can read the Observation Post's Earth target as intelligence before it launches. A captive or stranded party sees the muster from inside, among the returnees in the Chronal Infirmary. Withdrawal is possible, but the cycle reaches its launch before anyone is clear of the field, so even a retreat plays out under it.\n\nThe event is complete when the Flaxan gate cycle has launched, been delayed or been disrupted.",
+    "title": "Flaxan Incursion",
+    "targetTurns": 24,
+    "onCompleteEffects": [
+      {
+        "key": "flaxanIncursionActive",
+        "type": "write-boolean",
+        "value": false,
+        "operator": "set"
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "The Flaxan incursion is resolved. Return to what your original visit to the Staging World was about, and check what the open gate cycle changed while it was running.",
+        "source": "objective"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "iw_final_battle_snapped": {
+    "beats": "The Wakanda battlefield, the moment the reversal executes. Those brought back early, back only a short while and still five years behind everyone else, watch the rest of the returned appear around them in cascading bursts of light: heroes, warriors and civilians arriving mid-battle without context, already reaching for the fight. Thanos has come back in force to stop the reversal, and his full army is already hitting the field from above. DC heroes who held Earth during the five-year gap are fighting here alongside the returned Marvel forces: Wonder Woman driving through the center of the line, Superman in the air absorbing the heaviest aerial assault, Batman running a defensive corridor on the eastern approach. The default course, as pressure that can be changed: the returned are disoriented and scattered among the army's landings, and unless someone orients fast, links up with whoever is nearest and pushes through Thanos's forces toward the confrontation point, the army keeps Thanos out of reach while he fights the reversal.\n\nA hero or team party lands beside whichever of the three lines is nearest and joins that push. A mystic or cosmic party meets the aerial assault and the army's landing points. An agency or government party picks up Batman's corridor on the eastern approach and holds a sector of it. A civilian party is among the returned civilians who appeared mid-battle and has to get them out of the line of fire. A villain party brought back early with the rest decides in the first minute whose side it fights on. If the scene resumes elsewhere, it resumes as the call to the battlefield, and those who answer it land with the army's next wave.\n\nThe event is complete when those brought back early have engaged meaningfully in the battle and are closing in on Thanos directly.",
+    "title": "The Return",
+    "targetTurns": 24,
+    "onCompleteEffects": [
+      {
+        "type": "quest-init",
+        "value": "The Stand or the Snap",
+        "operator": "set"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "final"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Infinity War",
+        "objectiveId": "final"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "accounting"
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "The Krakoan Schism": {
+    "name": "The Krakoan Schism",
+    "conclusive": false,
+    "detailType": "detailed",
+    "questSource": "Something came through a Krakoan gate that should not have, and the Quiet Council's unity is the first casualty.",
+    "mainObjective": "See the Krakoan Schism through to whatever Krakoa becomes",
+    "questLocation": "Krakoa",
+    "questStatement": "Follow the Schism from the gate incident to the count afterwards. Whether the player stands with the Quiet Council, the Splinter or neither is their call.",
+    "questDesignBrief": "Campaign tracker for the Krakoan Schism arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the arc's final count.",
+    "completionCondition": {
+      "type": "narrative-event-completed",
+      "eventId": "schism_ne_cost_counted"
+    },
+    "objectives": {
+      "gate": {
+        "id": "gate",
+        "text": "Find out what came through the Krakoan gate",
+        "status": "active"
+      },
+      "fracture": {
+        "id": "fracture",
+        "text": "Watch the Quiet Council's argument become a faction",
+        "status": "hidden"
+      },
+      "stand": {
+        "id": "stand",
+        "text": "Decide whether you stand with the Council or the Splinter",
+        "status": "hidden"
+      },
+      "council": {
+        "id": "council",
+        "text": "Take your place with the Quiet Council",
+        "status": "hidden"
+      },
+      "splinter": {
+        "id": "splinter",
+        "text": "Stand with Exodus and the Splinter",
+        "status": "hidden"
+      },
+      "break": {
+        "id": "break",
+        "text": "Hold your ground as the Council's authority breaks",
+        "status": "hidden"
+      },
+      "two": {
+        "id": "two",
+        "text": "Navigate two Krakoas sharing one island",
+        "status": "hidden"
+      },
+      "count": {
+        "id": "count",
+        "text": "Help Krakoa decide what the count means",
+        "status": "hidden"
+      }
+    },
+    "activeObjectiveId": "gate",
+    "status": "hidden"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "Stage quests: krakoan_schism civil_war": {
+    "name": "Stage quests: krakoan_schism civil_war",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "schismStage",
+        "operator": "equals",
+        "value": "civil_war"
+      },
+      {
+        "type": "read-boolean",
+        "key": "krakoanSchismActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Splinter War",
+        "operator": "equals",
+        "value": "hidden"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: An X-Men coordinator reaches the party as the splinter faction makes its full-force move on a government target, and asks them to engage the operation and decide how it ends. News feeds already show the target under attack. The response is staged from Krakoa. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Splinter War"
+      }
+    ]
+  }
+}

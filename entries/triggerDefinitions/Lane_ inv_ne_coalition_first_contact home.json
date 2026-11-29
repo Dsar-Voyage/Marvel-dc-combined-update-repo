@@ -1,0 +1,70 @@
+{
+  "Lane: inv_ne_coalition_first_contact home": {
+    "name": "Lane: inv_ne_coalition_first_contact home",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "laneWin",
+        "operator": "equals",
+        "value": "-inv_ne_viltrumite_flyover"
+      },
+      {
+        "type": "party-region",
+        "operator": "equals",
+        "value": "Chicago and Invincible Metropolitan Zone"
+      },
+      {
+        "type": "read-boolean",
+        "key": "laneHome",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "activeArc",
+        "operator": "regex",
+        "value": "^(due|knock):viltrumite_war$"
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "3"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: Coalition First Contact begins now, in this scene, where the party is."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "inv_ne_coalition_first_contact"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "inv_ne_coalition_first_contact"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Be part of Earth's first contact with the Coalition.",
+        "source": "objective"
+      },
+      {
+        "type": "write-string",
+        "key": "laneWin",
+        "operator": "set",
+        "value": "-inv_ne_coalition_first_contact"
+      }
+    ]
+  }
+}

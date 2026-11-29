@@ -1,0 +1,36 @@
+{
+  "Door: engage civil_war": {
+    "name": "Door: engage civil_war",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[Rr]egist(er|ration)|Civil War|the Act\\b|[Ss]ign(ing)? up|unmask"
+      },
+      {
+        "type": "read-string",
+        "key": "activeArc",
+        "operator": "regex",
+        "value": "^(due|knock):civil_war$"
+      },
+      {
+        "type": "day",
+        "operator": "lessThanOrEqual",
+        "value": 37
+      },
+      {
+        "type": "action",
+        "query": "The player chooses, in this action, to get involved in the Superhuman Registration Act fight now: going to it, joining a side, or acting on it. Not when the player only reads, watches or talks about the news, a rumor or a plan."
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "activeArc",
+        "operator": "set",
+        "value": "go:civil_war"
+      }
+    ]
+  }
+}

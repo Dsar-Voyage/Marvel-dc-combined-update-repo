@@ -1,0 +1,34 @@
+{
+  "Meter: Symbiote new day": {
+    "name": "Meter: Symbiote new day",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "day",
+        "operator": "greaterThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "trkSymbioteDk",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-boolean",
+        "key": "dp1",
+        "operator": "notEquals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "trkSymbioteDk",
+        "operator": "set",
+        "value": false
+      }
+    ],
+    "phase": "planning"
+  }
+}

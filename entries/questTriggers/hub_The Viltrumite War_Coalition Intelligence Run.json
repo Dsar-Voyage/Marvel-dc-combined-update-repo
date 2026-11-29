@@ -1,0 +1,30 @@
+{
+  "hub/The Viltrumite War/Coalition Intelligence Run": {
+    "name": "hub/The Viltrumite War/Coalition Intelligence Run",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Coalition Intelligence Run"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Viltrumite War",
+        "objectiveId": "council"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Viltrumite War",
+        "objectiveId": "council"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Viltrumite War",
+        "objectiveId": "front"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "extinction_ne_three_front": {
+    "beats": "All three Extinction Protocol systems are active at once: Weapon X strike teams in the field, Sentinel formations in the sky, and Celestial-derived targeting driving both. The scale of the coordination is fully visible. On Krakoa the X-Men are counting what they can cover, and they cannot cover every target; pretending otherwise gets people killed. The Brotherhood makes its offer in this scene: an alliance with real conditions, such as a specific fugitive under their protection, a Council seat, or a promise to disband something the X-Men care about, and both sides know the offer is calibrated to be almost acceptable. Evidence of a coordinating intelligence (a name recurring in intercepted comms, a signature in the Sentinel authorisation chain, a timing pattern only a person could impose) is converging in hand; the coordinator is named only when that evidence proves it. The default course, as pressure any party present can change: the choice is forced between people (a specific rescue), infrastructure (a specific pipeline strike) and information (identifying the coordinator), with none of the three obviously correct. Someone dies whichever is picked, and the ones who die are named.\n\nA mutant hero or X-Men party sits with the X-Men as they divide what is left. A villain or Brotherhood-leaning party carries the offer, or is the price of it. An agency or government party holds part of the evidence trail and must decide whom to hand it to. A party away from Krakoa hears the three fronts named on the Krakoan channels and chooses which to reach; the choice is made there.\n\nThe event is complete when a front and an ally set have been chosen and committed to, and the Protocol has begun to reshape around that choice.",
+    "title": "Three Fronts",
+    "targetTurns": 28,
+    "onCompleteEffects": [
+      {
+        "key": "extinction_ne_three_frontDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Extinction Protocol",
+        "objectiveId": "fronts"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Extinction Protocol",
+        "objectiveId": "fronts"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Extinction Protocol",
+        "objectiveId": "siege"
+      }
+    ]
+  }
+}

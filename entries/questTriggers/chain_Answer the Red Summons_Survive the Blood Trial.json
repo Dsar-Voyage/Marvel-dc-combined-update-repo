@@ -1,0 +1,20 @@
+{
+  "chain/Answer the Red Summons/Survive the Blood Trial": {
+    "name": "chain/Answer the Red Summons/Survive the Blood Trial",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Answer the Red Summons"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Survive the Blood Trial"
+      }
+    ]
+  }
+}

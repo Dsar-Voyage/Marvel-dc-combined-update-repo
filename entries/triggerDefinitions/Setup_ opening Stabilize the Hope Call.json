@@ -1,0 +1,47 @@
+{
+  "Setup: opening Stabilize the Hope Call": {
+    "name": "Setup: opening Stabilize the Hope Call",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Blue Lantern Bearer"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "game-tick",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "quest-status",
+        "questId": "Stabilize the Hope Call",
+        "operator": "equals",
+        "value": "hidden"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: The blue ring brings its bearer a hope-call now, in this scene: it flares beside someone close to giving up, and the Blue Lantern Corps answers through it. The ask is to steady the crisis, protect that person and make contact with the Corps. The work is at the Hope Monastery, Odym. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Stabilize the Hope Call"
+      },
+      {
+        "type": "known-entity",
+        "entity": "Blue Lantern Corps",
+        "operator": "set",
+        "value": true
+      }
+    ],
+    "scope": "player"
+  }
+}

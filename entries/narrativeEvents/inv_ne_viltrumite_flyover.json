@@ -1,0 +1,20 @@
+{
+  "inv_ne_viltrumite_flyover": {
+    "beats": "A Viltrumite flies over a major city at low altitude, slow enough to be seen, casting a shadow across whole blocks: someone new, a stranger no one on Earth has seen before, in the grey-and-white imperial uniform with the circular three-bar insignia and no cape. They do not attack. They do not land. They do not answer hails. They just let themselves be witnessed for the seven minutes it takes to cross the skyline. The message is intentional: we are here and we are not hiding, and the timing of when we choose to be seen is our decision. Nothing in the scene ties the stranger to any hero Earth knows. Below, the public reaction is immediate: panic on some streets, phone footage on all of them, a hospital wing losing bandwidth as a live-stream saturates the network. The GDA goes to high alert on a schedule that suggests it has rehearsed for this exact contingency. The Guardians scramble and then hold. Every faction with an opinion about Viltrumites has a louder one now. Unless someone changes it, the crossing ends unchallenged and the panic outruns the facts.\n\nWherever a party is in the city, the shadow crosses its own skyline. A hero or team party scrambles with the Guardians and is asked to hold. An agency or government party is inside the GDA's rehearsed alert. A civilian or street-level party is on a panicking street or in that hospital wing. A cosmic party knows the uniform. Someone visible asks each of them specifically what they think the flyover means.\n\nThe event is complete when the Viltrumite has crossed the skyline and gone, the situation on the ground has been answered, and whoever was asked what it means has given an answer.",
+    "title": "Viltrumite Flyover",
+    "targetTurns": 20,
+    "onCompleteEffects": [
+      {
+        "key": "inv_ne_viltrumite_flyoverDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "The Viltrumite let itself be seen. Find out what the message was for.",
+        "source": "objective"
+      }
+    ]
+  }
+}

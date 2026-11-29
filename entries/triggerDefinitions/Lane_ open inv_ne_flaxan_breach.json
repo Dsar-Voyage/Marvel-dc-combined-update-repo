@@ -1,0 +1,38 @@
+{
+  "Lane: open inv_ne_flaxan_breach": {
+    "name": "Lane: open inv_ne_flaxan_breach",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "laneWin",
+        "operator": "equals",
+        "value": ""
+      },
+      {
+        "type": "day",
+        "operator": "greaterThanOrEqual",
+        "value": 3
+      },
+      {
+        "type": "day",
+        "operator": "lessThanOrEqual",
+        "value": 10
+      },
+      {
+        "type": "read-boolean",
+        "key": "crisisOK",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "laneWin",
+        "operator": "set",
+        "value": "inv_ne_flaxan_breach"
+      }
+    ]
+  }
+}

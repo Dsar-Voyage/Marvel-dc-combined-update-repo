@@ -1,0 +1,55 @@
+{
+  "Stage quests: extinction_protocol three_front": {
+    "name": "Stage quests: extinction_protocol three_front",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "extinctionStage",
+        "operator": "equals",
+        "value": "three_front"
+      },
+      {
+        "type": "read-boolean",
+        "key": "extinctionProtocolActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "quest-status",
+        "questId": "Brotherhood Overture",
+        "operator": "equals",
+        "value": "hidden"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: Mystique contacts the party on Magneto's behalf with the Brotherhood's offer of a temporary alliance against the Extinction Protocol, and asks them to meet and give an answer. She arrives wearing a face they trust, then lets it slip. The work is in Genosha. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: A mutant intelligence contact brings the party a file tying Orchis, Weapon Plus, the Purifiers and political actors into one system, and asks them to confirm the intelligence behind the Protocol and decide how to break the network. The file is marked for their eyes only. The work is in Washington, D.C. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: An analyst on the Protocol investigation brings the party a name that keeps surfacing and matches no known anti-mutant organization, and asks them to trace the coordination back to its source. The analyst's notes circle the funding trail. The work is in Washington, D.C. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Brotherhood Overture"
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Coordinating Intelligence"
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Trask Legacy"
+      }
+    ]
+  }
+}

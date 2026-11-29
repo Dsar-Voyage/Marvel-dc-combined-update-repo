@@ -1,0 +1,30 @@
+{
+  "ds_ne_withdrawal_scene": {
+    "beats": "Darkseid's forces have been driven back, and the player characters are present for the moment it becomes clear the assault is ending: not because Darkseid was beaten, but because he chose to stop. There is a final moment of communication, now, in this scene: a transmitted image, a Parademon that delivers a message and then goes still, or simply a sensation among those sensitive enough to feel it. Darkseid is not retreating. He is updating his model. What just ended was a data-gathering exercise, and the next attempt will account for everything the defenders did right. The default course, as pressure the player characters can change: the defenders around them start to celebrate a victory, and the message lands in the middle of it.\n\nA hero or team party is on the line it held when the last Parademon delivers its message. An agency or government party sees the transmitted image on every screen in the operations room. A civilian or street-level party has the stilled Parademon in its own street. A mystic or psionic party feels the sensation before anyone else and has to say what it means. A villain party that fought for itself, or for him, learns what its effort was worth to him. Wherever they are when the last front goes quiet, the message finds them.\n\nThe event is complete when Darkseid's final message has been received and the player characters and their allies have named the withdrawal for what it is: a calculated data-gathering exercise, not a defeat.",
+    "title": "He Calculates",
+    "targetTurns": 8,
+    "onCompleteEffects": [
+      {
+        "key": "ds_ne_withdrawal_sceneDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Darkseid withdrew on his terms. Prepare for what he calculated.",
+        "source": "objective"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Darkseid Invasion",
+        "objectiveId": "withdrawal"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Darkseid Invasion",
+        "objectiveId": "withdrawal"
+      }
+    ]
+  }
+}

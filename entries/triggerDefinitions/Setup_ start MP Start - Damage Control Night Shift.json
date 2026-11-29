@@ -1,0 +1,38 @@
+{
+  "Setup: start MP Start - Damage Control Night Shift": {
+    "name": "Setup: start MP Start - Damage Control Night Shift",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story-start",
+        "operator": "equals",
+        "value": "MP Start - Damage Control Night Shift"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "pace",
+        "operator": "set",
+        "value": "calm"
+      },
+      {
+        "type": "write-string",
+        "key": "lanes",
+        "operator": "set",
+        "value": "|mp|street|"
+      },
+      {
+        "type": "time-of-day",
+        "operator": "set",
+        "value": "night"
+      },
+      {
+        "type": "write-string",
+        "key": "openAsk",
+        "operator": "set",
+        "value": "Stabilize the active wreckage site in New York City"
+      }
+    ]
+  }
+}

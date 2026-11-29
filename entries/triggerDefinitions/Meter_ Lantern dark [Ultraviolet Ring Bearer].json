@@ -1,0 +1,53 @@
+{
+  "Meter: Lantern dark [Ultraviolet Ring Bearer]": {
+    "name": "Meter: Lantern dark [Ultraviolet Ring Bearer]",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Ultraviolet Ring Bearer"
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "ecret|[Hh]id(e|ing)|[Ll]ie|[Ss]pite|esent|xpos|umiliat|lackmail|evenge|[Ss]hame|[Aa]lone"
+      },
+      {
+        "type": "read-boolean",
+        "key": "trkLanternDk",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-number",
+        "key": "trkLantern",
+        "operator": "lessThanOrEqual",
+        "value": 80
+      },
+      {
+        "type": "action",
+        "query": "The Ultraviolet ring bearer, by their own choice, feeds the hidden self: lying to keep a secret, acting out of spite or buried resentment, humiliating or blackmailing someone with what they hide, or shutting everyone out. Not when they keep an ordinary privacy, use the light in proportion, or only talk about shame."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the emotional entity behind this ring pulls harder on its bearer with this choice. Show it at the edges (the light running brighter than the bearer meant, the emotion arriving before the thought), never as a number."
+      },
+      {
+        "type": "write-number",
+        "key": "trkLantern",
+        "operator": "add",
+        "value": 20
+      },
+      {
+        "type": "write-boolean",
+        "key": "trkLanternDk",
+        "operator": "set",
+        "value": true
+      }
+    ],
+    "scope": "player"
+  }
+}

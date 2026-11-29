@@ -1,0 +1,61 @@
+{
+  "Stage: infinity aftermath": {
+    "name": "Stage: infinity aftermath",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "lastArcResolved",
+        "operator": "equals",
+        "value": "Infinity War"
+      },
+      {
+        "type": "read-boolean",
+        "key": "infinityWarAftermathAcknowledged",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "read-string",
+        "key": "thanosArcStage",
+        "operator": "equals",
+        "value": "defeated"
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "2"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "infinityWarAftermathAcknowledged",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "iw_ne_after_the_war"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "iw_ne_after_the_war"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Be present for the accounting after the Infinity War.",
+        "source": "objective"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "Offer: Belle Reve Transfer Problem": {
+    "name": "Offer: Belle Reve Transfer Problem",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Belle Reve Penitentiary"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Belle Reve Transfer Problem",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(3|7)$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A Belle Reve guard captain brings the party a request now, in this scene: two signed transfer orders that contradict each other, and a clock running down to the transfer window. The ask is to secure the transfer and learn who wanted the chaos. The work is at Belle Reve Penitentiary, Louisiana. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Belle Reve Transfer Problem"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

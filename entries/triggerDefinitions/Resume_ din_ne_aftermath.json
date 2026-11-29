@@ -1,0 +1,54 @@
+{
+  "Resume: din_ne_aftermath": {
+    "name": "Resume: din_ne_aftermath",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "din_ne_aftermath",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": "din_ne_aftermath"
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "ne_rs_din_ne_aftermath",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"What the Catastrophe Changed\" resumes now, in this scene."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "din_ne_aftermath"
+      },
+      {
+        "type": "write-boolean",
+        "key": "ne_rs_din_ne_aftermath",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "Meter: Nova reclaim": {
+    "name": "Meter: Nova reclaim",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "trkNova",
+        "operator": "lessThan",
+        "value": 30
+      },
+      {
+        "type": "read-boolean",
+        "key": "trkNovaUp",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the host bleeds the surge off now. Going Nova ends: the glow settles, the conduit aches, and the Worldmind logs everything."
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Going Nova"
+      },
+      {
+        "type": "write-boolean",
+        "key": "trkNovaUp",
+        "operator": "set",
+        "value": false
+      }
+    ],
+    "scope": "player"
+  }
+}

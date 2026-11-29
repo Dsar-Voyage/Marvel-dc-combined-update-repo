@@ -1,0 +1,20 @@
+{
+  "chain/Whispers of the Soul/The Pilgrimage": {
+    "name": "chain/Whispers of the Soul/The Pilgrimage",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Whispers of the Soul"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Pilgrimage"
+      }
+    ]
+  }
+}

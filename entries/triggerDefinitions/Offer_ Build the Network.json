@@ -1,0 +1,48 @@
+{
+  "Offer: Build the Network": {
+    "name": "Offer: Build the Network",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "New York City"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Build the Network",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(3)$"
+      },
+      {
+        "type": "read-string",
+        "key": "lanes",
+        "operator": "regex",
+        "value": "\\|(agency|villain|intrigue|street)\\|"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A broker of favors tells the party the right person exists inside a law enforcement or hero-adjacent organization, and asks if they want help approaching that person and turning them into an intelligence asset. The broker slides over a single dossier photo. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Build the Network"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

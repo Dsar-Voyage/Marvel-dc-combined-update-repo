@@ -1,0 +1,54 @@
+{
+  "Resume: extinction_ne_activation": {
+    "name": "Resume: extinction_ne_activation",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "extinction_ne_activation",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": "extinction_ne_activation"
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "ne_rs_extinction_ne_activation",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Protocol Active\" resumes now, in this scene."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "extinction_ne_activation"
+      },
+      {
+        "type": "write-boolean",
+        "key": "ne_rs_extinction_ne_activation",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

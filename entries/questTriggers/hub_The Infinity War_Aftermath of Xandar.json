@@ -1,0 +1,30 @@
+{
+  "hub/The Infinity War/Aftermath of Xandar": {
+    "name": "hub/The Infinity War/Aftermath of Xandar",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Aftermath of Xandar"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "power"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Infinity War",
+        "objectiveId": "power"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "soul"
+      }
+    ]
+  }
+}

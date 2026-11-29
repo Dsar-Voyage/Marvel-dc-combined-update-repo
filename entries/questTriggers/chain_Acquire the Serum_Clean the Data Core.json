@@ -1,0 +1,20 @@
+{
+  "chain/Acquire the Serum/Clean the Data Core": {
+    "name": "chain/Acquire the Serum/Clean the Data Core",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Acquire the Serum"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Clean the Data Core"
+      }
+    ]
+  }
+}

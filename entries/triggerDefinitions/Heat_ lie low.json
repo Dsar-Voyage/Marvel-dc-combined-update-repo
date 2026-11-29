@@ -1,0 +1,27 @@
+{
+  "Heat: lie low": {
+    "name": "Heat: lie low",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[Ll](ay|ie) low|[Hh]ide out|[Dd]isguis|[Cc]hange (my|our) look|\\b([Ss]leep|[Rr]est)\\b"
+      },
+      {
+        "type": "read-number",
+        "key": "heat",
+        "operator": "greaterThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "heat",
+        "operator": "subtract",
+        "value": 2
+      }
+    ]
+  }
+}

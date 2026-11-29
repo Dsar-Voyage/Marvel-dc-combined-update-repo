@@ -1,0 +1,22 @@
+{
+  "Item: one Mind Stone": {
+    "name": "Item: one Mind Stone",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Mind Stone",
+        "operator": "greaterThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-remove",
+        "item": "Mind Stone",
+        "quantity": 1
+      }
+    ],
+    "scope": "player"
+  }
+}

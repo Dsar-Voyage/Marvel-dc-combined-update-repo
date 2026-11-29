@@ -1,0 +1,88 @@
+{
+  "Arc: open civil_war": {
+    "name": "Arc: open civil_war",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "activeArc",
+        "operator": "equals",
+        "value": "go:civil_war"
+      },
+      {
+        "type": "read-string",
+        "key": "civilWarStage",
+        "operator": "regex",
+        "value": "^(due)?$"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-boolean",
+        "key": "dayTurn",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "1"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Superhuman Registration Act has passed and its first hours reach the party now, in this scene: someone they can see is pressed to register or refuses. Let the player choose who they talk to first."
+      },
+      {
+        "key": "civilWarActive",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "key": "civilWarSide",
+        "type": "write-string",
+        "value": "undecided",
+        "operator": "set"
+      },
+      {
+        "key": "civilWarStage",
+        "type": "write-string",
+        "value": "active",
+        "operator": "set"
+      },
+      {
+        "type": "write-string",
+        "key": "activeArc",
+        "operator": "set",
+        "value": "Civil War"
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "cw_ne_act_passes"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "cw_ne_act_passes"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Take a first position on the Registration Act in Washington, D.C.",
+        "source": "objective"
+      }
+    ]
+  }
+}

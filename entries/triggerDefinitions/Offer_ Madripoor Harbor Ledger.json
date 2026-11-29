@@ -1,0 +1,42 @@
+{
+  "Offer: Madripoor Harbor Ledger": {
+    "name": "Offer: Madripoor Harbor Ledger",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Madripoor"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Madripoor Harbor Ledger",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(2|5)$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A message from a Madripoor fixer brings the party a job now, in this scene: it says a harbor accountant kept two ledgers and vanished with one, and the buyers hunting it are tidying up witnesses. The ask is to recover the missing ledger before they do. The work is in Madripoor. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Madripoor Harbor Ledger"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

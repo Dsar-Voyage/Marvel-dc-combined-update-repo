@@ -1,0 +1,24 @@
+{
+  "First Week with Powers_objective": {
+    "name": "First Week with Powers_objective",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "First Week with Powers",
+        "operator": "equals",
+        "value": "accepted"
+      },
+      {
+        "type": "story",
+        "query": "Several days have passed since the awakening and the player has a first working control of the power: they can stop or hold it on purpose, the people closest to them are safe from it, and its exposure is the player's choice. Not when control is only hoped for, or on the first day of the awakening."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "First Week with Powers"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "Offer note: Survive the Young Justice Sweep": {
+    "name": "Offer note: Survive the Young Justice Sweep",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Survive the Young Justice Sweep",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A lookout on the crew's payroll brings the party a warning now, in this scene: a call says Young Justice is moving into Happy Harbor to take the crew down. The choice is how to handle the sweep and keep the score and the crew intact. The work is in Happy Harbor, Rhode Island. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

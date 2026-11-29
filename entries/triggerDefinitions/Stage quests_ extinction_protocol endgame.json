@@ -1,0 +1,55 @@
+{
+  "Stage quests: extinction_protocol endgame": {
+    "name": "Stage quests: extinction_protocol endgame",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "extinctionStage",
+        "operator": "equals",
+        "value": "endgame"
+      },
+      {
+        "type": "read-boolean",
+        "key": "extinctionProtocolActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "quest-status",
+        "questId": "Genosha Protocol",
+        "operator": "equals",
+        "value": "hidden"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: An X-Men alert reaches the party: the intelligence behind the Protocol has begun coordinated strikes on Krakoa's gate network worldwide, and the alert asks every available ally to defend the gates before the island is cut off. Gate sites flash red on the alert map. The work is on Krakoa. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: An ally from the Extinction Protocol front brings the party a call to arms now, in this scene: a Krakoan gate opens with the alarm already sounding and the island under coordinated assault. The ask is to defend Krakoa, evacuate essential people, or make the call to scatter. The work is on Krakoa. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: The Extinction Protocol strike coordinator brings the party the final plan now, in this scene: a display shows three Sentinel nodes on three continents and three strike windows that must close together. The ask is to coordinate the simultaneous shutdown. The work is run from New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Genosha Protocol"
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Last Stand on the Island"
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Shut Down the Network"
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "Stage: extinction resolved": {
+    "name": "Stage: extinction resolved",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "extinctionProtocolActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "extinctionStage",
+        "operator": "equals",
+        "value": "resolution"
+      },
+      {
+        "type": "read-boolean",
+        "key": "extinction_ne_the_numbersDone",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Extinction Protocol has ended. Show its outcome, defeat, partial success or survival at a cost, in Krakoa's defenses and in who is missing."
+      },
+      {
+        "type": "write-string",
+        "key": "extinctionStage",
+        "operator": "set",
+        "value": "resolved"
+      },
+      {
+        "type": "write-boolean",
+        "key": "extinctionProtocolActive",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-string",
+        "key": "activeArc",
+        "operator": "set",
+        "value": "none"
+      },
+      {
+        "type": "write-string",
+        "key": "lastArcResolved",
+        "operator": "set",
+        "value": "Extinction Protocol"
+      },
+      {
+        "type": "write-number",
+        "key": "crisesResolved",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

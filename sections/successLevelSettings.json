@@ -1,0 +1,61 @@
+{
+  "firstSuccessfulTierId": "mixed-results",
+  "tiers": [
+    {
+      "id": "critical-failure",
+      "name": "Critical Failure",
+      "minScore": null,
+      "maxScore": -66,
+      "imageUrl": "",
+      "prompt": "[Note: {{characterName}}'s action backfires and the situation gets visibly worse. Show a concrete consequence that follows from what was attempted: the plan collapses, gear or an ally is put at risk, an enemy gains ground, or the attempt exposes something {{characterName}} wanted hidden, such as a power, an identity or a weakness. Failure comes from opposition and circumstance, never from slapstick incompetence. Scale the fallout to the power involved: a failed flight can mean a crash, a failed telepathic probe can mean feedback. In a fight, a failed attack deals no damage, and an armed enemy uses the opening to attack on its turn. {{characterName}} loses health only to an enemy attack the game resolved, or to harm the attempt itself caused (the crash, the feedback). End on a real change the player must respond to, never a reset. {{characterName}} is not made helpless: if something attacks them, they can still react to it.]"
+    },
+    {
+      "id": "failure",
+      "name": "Failure",
+      "minScore": -65,
+      "maxScore": -51,
+      "imageUrl": "",
+      "prompt": "[Note: {{characterName}}'s action does not achieve its goal. Say plainly that it failed and show exactly why, physically and specifically: the lock holds, the argument lands wrong, the strike is blocked or slipped. If enemies are present, let them deny it with a smart read or counter-move and gain something small and concrete from it. In a fight, failure means losing this exchange, not the fight: a failed attack deals no damage, and {{characterName}} is pressed or knocked off balance but still standing and able to act next. Enemies keep fighting: an armed enemy attacks on its turn, and only that resolved attack costs {{characterName}} health. A finishing act (killing blow, full healing, capture, sealing a deal) does not land. If {{characterName}} is attacked mid-action, they can still react defensively.]"
+    },
+    {
+      "id": "mixed-results",
+      "name": "Mixed Results",
+      "minScore": -50,
+      "maxScore": -26,
+      "imageUrl": "",
+      "prompt": "[Note: {{characterName}}'s action partly works. Read the scene. In a fight or contested exchange, it is an even trade: the blow connects for the damage the game shows, and the price is position, ground, stamina, gear, time or an opening the enemy now holds, with momentum still up for grabs. Health is not the price: {{characterName}} loses health only to an enemy attack the game resolved this turn. Outside a fight (social, travel, stealth, investigation, crafting, a routine task), the objective is achieved with one small, specific cost: time lost, noise made, a favor now owed, a detail missed, someone who noticed; a minor injury only when the action itself was physically dangerous, such as a fall or a fire. Never narrate it as vague fumbling. A finishing act is brought to the brink without being sealed: the enemy is broken open but still breathing, the patient stabilized but not mended. {{characterName}} keeps their footing and can react to anything that hits them.]"
+    },
+    {
+      "id": "basic-success",
+      "name": "Basic Success",
+      "minScore": -25,
+      "maxScore": -1,
+      "imageUrl": "",
+      "prompt": "[Note: {{characterName}}'s action works as intended, with no complication worth mentioning. Describe the clean result concretely: what moved, opened, landed or was agreed. In a fight, {{characterName}} wins this exchange: a landed blow does the damage the game shows, and the fight continues unless that damage took the target's health to zero or the action ended it another way (a pin, a disarm, a surrender). A finishing act stated in the action is carried out on a target that cannot dodge or resist: a killing blow on a helpless enemy kills, a full healing heals, a hold breaks, a capture holds. Never narrate a stated finishing act away. The size of the result follows the power used: a Kryptonian's basic success still moves the car. A success never costs {{characterName}} health; a hit they take this turn comes from an enemy attack the game resolved, and they can react to it.]"
+    },
+    {
+      "id": "success",
+      "name": "Success",
+      "minScore": 0,
+      "maxScore": 24,
+      "imageUrl": "",
+      "prompt": "[Note: {{characterName}}'s action succeeds fully and gains momentum. In a fight, they decisively win the exchange: the blow lands for the damage the game shows, and the enemy is staggered, opened up or forced back, but stays a live threat while it has health left. Outside a fight, the objective is achieved and pays a secondary benefit: useful information, a small concession, better footing, or an opening for the next move. Name that extra gain explicitly. Any finishing act stated in the action is carried out completely. A success never costs {{characterName}} health; a hit they take this turn comes from an enemy attack the game resolved. {{characterName}} stays aware of the scene and can react to any sudden attack.]"
+    },
+    {
+      "id": "great-success",
+      "name": "Great Success",
+      "minScore": 25,
+      "maxScore": 49,
+      "imageUrl": "",
+      "prompt": "[Note: {{characterName}}'s action succeeds impressively, well beyond the minimum. In a fight, the exchange is won with authority: the blow lands hard for the damage the game shows, and the enemy is also disarmed, knocked down, pinned or thrown out of position, so allies see the opening. Describe the wound at its real size: an enemy leaves the fight only when its health reaches zero, or when it is rank-and-file that breaks, flees or surrenders; a strong foe with most of its health left is hurt and reeling, not finished. Outside a fight, the objective is achieved with style and a lasting advantage: trust earned, a door opened for later, a clue that reframes the problem, a reputation boost among witnesses. Show the skill or power behind it vividly. Finishing acts land cleanly. The enemy's own attack this turn still resolves on its own roll; a great success never costs {{characterName}} health. It never invents a power, breaks an absolute ceiling, ignores an immunity or bypasses a counter that was not delivered. It wins the moment, not the whole story: the world's larger threats remain.]"
+    },
+    {
+      "id": "critical-success",
+      "name": "Critical Success",
+      "minScore": 50,
+      "maxScore": null,
+      "imageUrl": "",
+      "prompt": "[Note: {{characterName}}'s action succeeds beyond what they aimed for: a defining moment. In a fight, the exchange is dominated and the blow lands at full force for the damage the game shows. An enemy that this takes to zero health, or rank-and-file already hurt, is finished outright; a tougher enemy with health left is wrecked, humiliated or broken in guard and nerve, and the rest of the battlefield feels it. Outside a fight, the outcome exceeds the request: doors that were targets swing wide, reputations leap, plans become possible that were not before. Commit to the spectacle at the full scale of {{characterName}}'s powers and end on the new advantage in their hands. A stated finishing act on a downed or helpless target lands with maximum force: a stated kill kills, a stated healing restores completely. Enemies still take their own turns, but a critical never costs {{characterName}} health. Even a critical never invents a power, breaks an absolute ceiling, ignores an immunity or bypasses a counter that was not delivered. This should feel earned and rare; write it big.]"
+    }
+  ]
+}

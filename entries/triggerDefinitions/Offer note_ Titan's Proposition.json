@@ -1,0 +1,25 @@
+{
+  "Offer note: Titan's Proposition": {
+    "name": "Offer note: Titan's Proposition",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Titan's Proposition",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: Titan reaches out to the party with an offer to work together on something that benefits both sides, and asks for a meeting to lay it out. His message comes through a runner who waits for an answer. The work is in New York City. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

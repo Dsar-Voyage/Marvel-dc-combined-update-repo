@@ -1,0 +1,36 @@
+{
+  "Door: engage infinity_war": {
+    "name": "Door: engage infinity_war",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "Thanos|Infinity|Sanctum|Bleecker|Wong|Black Order|Gauntlet"
+      },
+      {
+        "type": "read-string",
+        "key": "activeArc",
+        "operator": "regex",
+        "value": "^(due|knock):infinity_war$"
+      },
+      {
+        "type": "day",
+        "operator": "lessThanOrEqual",
+        "value": 136
+      },
+      {
+        "type": "action",
+        "query": "The player chooses, in this action, to go to the Sanctum Sanctorum or act against Thanos and the Black Order now. Not when the player only hears about it on the news, as a rumor, or plans to act later."
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "activeArc",
+        "operator": "set",
+        "value": "go:infinity_war"
+      }
+    ]
+  }
+}

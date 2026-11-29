@@ -1,0 +1,65 @@
+{
+  "Stage: extinction three fronts": {
+    "name": "Stage: extinction three fronts",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "extinctionProtocolActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "extinctionStage",
+        "operator": "equals",
+        "value": "activation"
+      },
+      {
+        "type": "read-boolean",
+        "key": "extinctionProtocolBegan",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "1"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: all three fronts of the Protocol are active at once, Weapon X, the Sentinel network and the Celestial-tech targeting, and the scale of the coordination is plain."
+      },
+      {
+        "type": "write-string",
+        "key": "extinctionStage",
+        "operator": "set",
+        "value": "three_front"
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "extinction_ne_three_front"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "extinction_ne_three_front"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Pick a front and weigh the Brotherhood's offer.",
+        "source": "objective"
+      }
+    ]
+  }
+}

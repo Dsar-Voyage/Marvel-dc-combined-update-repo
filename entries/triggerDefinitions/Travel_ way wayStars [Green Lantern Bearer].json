@@ -1,0 +1,21 @@
+{
+  "Travel: way wayStars [Green Lantern Bearer]": {
+    "name": "Travel: way wayStars [Green Lantern Bearer]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Green Lantern Bearer"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayStars",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

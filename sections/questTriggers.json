@@ -1,0 +1,1803 @@
+{
+  "Survive the First Strike_objective": {
+    "name": "Survive the First Strike_objective",
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "Survive the First Strike"
+      },
+      {
+        "type": "quest-init",
+        "value": "Choose What Leaves Viltrum",
+        "operator": "set"
+      }
+    ],
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story",
+        "query": "On Viltrum, the player has survived Zod's opening assault, reached safety, and chosen an immediate response."
+      },
+      {
+        "type": "quest-status",
+        "questId": "Survive the First Strike",
+        "operator": "notEquals",
+        "value": "hidden"
+      }
+    ]
+  },
+  "The First Thread_objective": {
+    "name": "The First Thread_objective",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "The First Thread",
+        "operator": "equals",
+        "value": "accepted"
+      },
+      {
+        "type": "story",
+        "query": "The first concrete lead the opening set up has reached a clear outcome on screen: the person found or answered, the problem solved or refused, the place reached, or the object dealt with. Not when the lead is only discussed, planned or postponed."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "The First Thread"
+      }
+    ]
+  },
+  "First Week with Powers_objective": {
+    "name": "First Week with Powers_objective",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "First Week with Powers",
+        "operator": "equals",
+        "value": "accepted"
+      },
+      {
+        "type": "story",
+        "query": "Several days have passed since the awakening and the player has a first working control of the power: they can stop or hold it on purpose, the people closest to them are safe from it, and its exposure is the player's choice. Not when control is only hoped for, or on the first day of the awakening."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "First Week with Powers"
+      }
+    ]
+  },
+  "The Burner Call_objective": {
+    "name": "The Burner Call_objective",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "The Burner Call",
+        "operator": "equals",
+        "value": "accepted"
+      },
+      {
+        "type": "story",
+        "query": "The thing named in the burner message has been secured, taken, sold, exposed, destroyed or deliberately let go by the people who got the call. Not when the room is still discussing it."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "The Burner Call"
+      }
+    ]
+  },
+  "No Papers, No Way Home_objective": {
+    "name": "No Papers, No Way Home_objective",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "No Papers, No Way Home",
+        "operator": "equals",
+        "value": "accepted"
+      },
+      {
+        "type": "story",
+        "query": "The displaced player has a place to sleep for the coming nights and one person in the city who has agreed to help them. Not when either is only promised."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "No Papers, No Way Home"
+      }
+    ]
+  },
+  "chain/Chase the Midtown Sighting/Beat the Rival Stringers": {
+    "name": "chain/Chase the Midtown Sighting/Beat the Rival Stringers",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Chase the Midtown Sighting"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Beat the Rival Stringers"
+      }
+    ]
+  },
+  "chain/Beat the Rival Stringers/Bring Back the Front Page": {
+    "name": "chain/Beat the Rival Stringers/Bring Back the Front Page",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Beat the Rival Stringers"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Bring Back the Front Page"
+      }
+    ]
+  },
+  "chain/Bring Back the Front Page/Protect the Rooftop Source": {
+    "name": "chain/Bring Back the Front Page/Protect the Rooftop Source",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Bring Back the Front Page"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Protect the Rooftop Source"
+      }
+    ]
+  },
+  "chain/Protect the Rooftop Source/Beat the Morning Edition": {
+    "name": "chain/Protect the Rooftop Source/Beat the Morning Edition",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Protect the Rooftop Source"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Beat the Morning Edition"
+      }
+    ]
+  },
+  "chain/Stabilize the Midtown Wreckage/Recover the Missing Salvage": {
+    "name": "chain/Stabilize the Midtown Wreckage/Recover the Missing Salvage",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Stabilize the Midtown Wreckage"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Recover the Missing Salvage"
+      }
+    ]
+  },
+  "chain/Recover the Missing Salvage/Contain the Wrong Thing": {
+    "name": "chain/Recover the Missing Salvage/Contain the Wrong Thing",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Recover the Missing Salvage"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Contain the Wrong Thing"
+      }
+    ]
+  },
+  "chain/Contain the Wrong Thing/Audit the False Disposal Order": {
+    "name": "chain/Contain the Wrong Thing/Audit the False Disposal Order",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Contain the Wrong Thing"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Audit the False Disposal Order"
+      }
+    ]
+  },
+  "chain/Audit the False Disposal Order/Stop the Salvage Raid": {
+    "name": "chain/Audit the False Disposal Order/Stop the Salvage Raid",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Audit the False Disposal Order"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Stop the Salvage Raid"
+      }
+    ]
+  },
+  "chain/Answer the First Call/Clear the Watchlist Mix-Up": {
+    "name": "chain/Answer the First Call/Clear the Watchlist Mix-Up",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Answer the First Call"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Clear the Watchlist Mix-Up"
+      }
+    ]
+  },
+  "chain/Clear the Watchlist Mix-Up/Break the H.I.V.E. Snatch Run": {
+    "name": "chain/Clear the Watchlist Mix-Up/Break the H.I.V.E. Snatch Run",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Clear the Watchlist Mix-Up"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Break the H.I.V.E. Snatch Run"
+      }
+    ]
+  },
+  "chain/Break the H.I.V.E. Snatch Run/Trace the H.I.V.E. Paymaster": {
+    "name": "chain/Break the H.I.V.E. Snatch Run/Trace the H.I.V.E. Paymaster",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Break the H.I.V.E. Snatch Run"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Trace the H.I.V.E. Paymaster"
+      }
+    ]
+  },
+  "chain/Trace the H.I.V.E. Paymaster/Hold the Coast City Evacuation": {
+    "name": "chain/Trace the H.I.V.E. Paymaster/Hold the Coast City Evacuation",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Trace the H.I.V.E. Paymaster"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Hold the Coast City Evacuation"
+      }
+    ]
+  },
+  "chain/Fund the Crew/Hijack the Intergang Prototype": {
+    "name": "chain/Fund the Crew/Hijack the Intergang Prototype",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Fund the Crew"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Hijack the Intergang Prototype"
+      }
+    ]
+  },
+  "chain/Hijack the Intergang Prototype/Survive the Young Justice Sweep": {
+    "name": "chain/Hijack the Intergang Prototype/Survive the Young Justice Sweep",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Hijack the Intergang Prototype"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Survive the Young Justice Sweep"
+      }
+    ]
+  },
+  "chain/Survive the Young Justice Sweep/Move the Hot Prototype": {
+    "name": "chain/Survive the Young Justice Sweep/Move the Hot Prototype",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Survive the Young Justice Sweep"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Move the Hot Prototype"
+      }
+    ]
+  },
+  "chain/Move the Hot Prototype/Refuse the Syndicate Tax": {
+    "name": "chain/Move the Hot Prototype/Refuse the Syndicate Tax",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Move the Hot Prototype"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Refuse the Syndicate Tax"
+      }
+    ]
+  },
+  "chain/Find a Contact/Secure the Wrong Package": {
+    "name": "chain/Find a Contact/Secure the Wrong Package",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Find a Contact"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Secure the Wrong Package"
+      }
+    ]
+  },
+  "chain/Secure the Wrong Package/Find the Missing Courier": {
+    "name": "chain/Secure the Wrong Package/Find the Missing Courier",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Secure the Wrong Package"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Find the Missing Courier"
+      }
+    ]
+  },
+  "chain/Find the Missing Courier/Break the Midtown Tail": {
+    "name": "chain/Find the Missing Courier/Break the Midtown Tail",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Find the Missing Courier"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Break the Midtown Tail"
+      }
+    ]
+  },
+  "chain/Break the Midtown Tail/Choose the Handoff": {
+    "name": "chain/Break the Midtown Tail/Choose the Handoff",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Break the Midtown Tail"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Choose the Handoff"
+      }
+    ]
+  },
+  "chain/Trace the Silk Signal/Report to Spider-Man 2099": {
+    "name": "chain/Trace the Silk Signal/Report to Spider-Man 2099",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Trace the Silk Signal"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Report to Spider-Man 2099"
+      }
+    ]
+  },
+  "chain/Survive the Slipfall/Report to Spider-Man 2099": {
+    "name": "chain/Survive the Slipfall/Report to Spider-Man 2099",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Survive the Slipfall"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Report to Spider-Man 2099"
+      }
+    ]
+  },
+  "chain/Report to Spider-Man 2099/Recover the Missing Tracers": {
+    "name": "chain/Report to Spider-Man 2099/Recover the Missing Tracers",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Report to Spider-Man 2099"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Recover the Missing Tracers"
+      }
+    ]
+  },
+  "chain/Recover the Missing Tracers/Consult Madame Web": {
+    "name": "chain/Recover the Missing Tracers/Consult Madame Web",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Recover the Missing Tracers"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Consult Madame Web"
+      }
+    ]
+  },
+  "chain/Consult Madame Web/Seal the Spot Breach": {
+    "name": "chain/Consult Madame Web/Seal the Spot Breach",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Consult Madame Web"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Seal the Spot Breach"
+      }
+    ]
+  },
+  "chain/Answer the Red Summons/Survive the Blood Trial": {
+    "name": "chain/Answer the Red Summons/Survive the Blood Trial",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Answer the Red Summons"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Survive the Blood Trial"
+      }
+    ]
+  },
+  "chain/Hear the Sinestro Offer/Earn the Yellow Ring": {
+    "name": "chain/Hear the Sinestro Offer/Earn the Yellow Ring",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Hear the Sinestro Offer"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Earn the Yellow Ring"
+      }
+    ]
+  },
+  "chain/Wrong Place Right Time/The Sorcerer's Question": {
+    "name": "chain/Wrong Place Right Time/The Sorcerer's Question",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Wrong Place Right Time"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Sorcerer's Question"
+      }
+    ]
+  },
+  "chain/The Sorcerer's Question/Quiet Council": {
+    "name": "chain/The Sorcerer's Question/Quiet Council",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Sorcerer's Question"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Quiet Council"
+      }
+    ]
+  },
+  "chain/Quiet Council/Whispers in the Static": {
+    "name": "chain/Quiet Council/Whispers in the Static",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Quiet Council"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Whispers in the Static"
+      }
+    ]
+  },
+  "chain/The Watcher Vision/Crimson Cathedral": {
+    "name": "chain/The Watcher Vision/Crimson Cathedral",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Watcher Vision"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Crimson Cathedral"
+      }
+    ]
+  },
+  "chain/Crimson Cathedral/Wakandan Option": {
+    "name": "chain/Crimson Cathedral/Wakandan Option",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Crimson Cathedral"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Wakandan Option"
+      }
+    ]
+  },
+  "chain/Wakandan Option/Echoes Through Time": {
+    "name": "chain/Wakandan Option/Echoes Through Time",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Wakandan Option"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Echoes Through Time"
+      }
+    ]
+  },
+  "chain/Echoes Through Time/Mordo's Reckoning": {
+    "name": "chain/Echoes Through Time/Mordo's Reckoning",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Echoes Through Time"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Mordo's Reckoning"
+      }
+    ]
+  },
+  "chain/Mordo's Reckoning/The Eye's Keeper": {
+    "name": "chain/Mordo's Reckoning/The Eye's Keeper",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Mordo's Reckoning"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Eye's Keeper"
+      }
+    ]
+  },
+  "chain/The Eye's Keeper/Bifrost Calling": {
+    "name": "chain/The Eye's Keeper/Bifrost Calling",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Eye's Keeper"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Bifrost Calling"
+      }
+    ]
+  },
+  "chain/Bifrost Calling/Vault of the Allfather": {
+    "name": "chain/Bifrost Calling/Vault of the Allfather",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Bifrost Calling"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Vault of the Allfather"
+      }
+    ]
+  },
+  "chain/Vault of the Allfather/The Trickster's Trail": {
+    "name": "chain/Vault of the Allfather/The Trickster's Trail",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Vault of the Allfather"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Trickster's Trail"
+      }
+    ]
+  },
+  "chain/The Trickster's Trail/A Pact with the Trickster": {
+    "name": "chain/The Trickster's Trail/A Pact with the Trickster",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Trickster's Trail"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "A Pact with the Trickster"
+      }
+    ]
+  },
+  "chain/A Pact with the Trickster/Severed Head of a God": {
+    "name": "chain/A Pact with the Trickster/Severed Head of a God",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "A Pact with the Trickster"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Severed Head of a God"
+      }
+    ]
+  },
+  "chain/Severed Head of a God/The Collector's Price": {
+    "name": "chain/Severed Head of a God/The Collector's Price",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Severed Head of a God"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Collector's Price"
+      }
+    ]
+  },
+  "chain/Thanos at the Door/Xandarian Distress": {
+    "name": "chain/Thanos at the Door/Xandarian Distress",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Thanos at the Door"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Xandarian Distress"
+      }
+    ]
+  },
+  "chain/Xandarian Distress/The Orb's Vault": {
+    "name": "chain/Xandarian Distress/The Orb's Vault",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Xandarian Distress"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Orb's Vault"
+      }
+    ]
+  },
+  "chain/Doom Strikes/Aftermath of Xandar": {
+    "name": "chain/Doom Strikes/Aftermath of Xandar",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Doom Strikes"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Aftermath of Xandar"
+      }
+    ]
+  },
+  "chain/Aftermath of Xandar/Whispers of the Soul": {
+    "name": "chain/Aftermath of Xandar/Whispers of the Soul",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Aftermath of Xandar"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Whispers of the Soul"
+      }
+    ]
+  },
+  "chain/Whispers of the Soul/The Pilgrimage": {
+    "name": "chain/Whispers of the Soul/The Pilgrimage",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Whispers of the Soul"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Pilgrimage"
+      }
+    ]
+  },
+  "chain/The Pilgrimage/A Soul for a Soul": {
+    "name": "chain/The Pilgrimage/A Soul for a Soul",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Pilgrimage"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "A Soul for a Soul"
+      }
+    ]
+  },
+  "chain/A Soul for a Soul/Thanos Has Five": {
+    "name": "chain/A Soul for a Soul/Thanos Has Five",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "A Soul for a Soul"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Thanos Has Five"
+      }
+    ]
+  },
+  "chain/Thanos Has Five/The Other Vultures": {
+    "name": "chain/Thanos Has Five/The Other Vultures",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Thanos Has Five"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Other Vultures"
+      }
+    ]
+  },
+  "chain/The Other Vultures/Wakanda Stands": {
+    "name": "chain/The Other Vultures/Wakanda Stands",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Other Vultures"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Wakanda Stands"
+      }
+    ]
+  },
+  "chain/Wakanda Stands/The Stand or the Snap": {
+    "name": "chain/Wakanda Stands/The Stand or the Snap",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Wakanda Stands"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Stand or the Snap"
+      }
+    ]
+  },
+  "chain/First Day in the GDA/GDA First Assignment": {
+    "name": "chain/First Day in the GDA/GDA First Assignment",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "First Day in the GDA"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "GDA First Assignment"
+      }
+    ]
+  },
+  "chain/Old Team New Problem/Teen Team Callout": {
+    "name": "chain/Old Team New Problem/Teen Team Callout",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Old Team New Problem"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Teen Team Callout"
+      }
+    ]
+  },
+  "chain/Guardians Evaluation/Guardian Candidate Assessment": {
+    "name": "chain/Guardians Evaluation/Guardian Candidate Assessment",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Guardians Evaluation"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Guardian Candidate Assessment"
+      }
+    ]
+  },
+  "chain/The Procurement/The Dark Compact": {
+    "name": "chain/The Procurement/The Dark Compact",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Procurement"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Dark Compact"
+      }
+    ]
+  },
+  "chain/Metropolis Source Burn/The Blackmail Package": {
+    "name": "chain/Metropolis Source Burn/The Blackmail Package",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Metropolis Source Burn"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Blackmail Package"
+      }
+    ]
+  },
+  "chain/Rooftop Witness Run/The Informant Problem": {
+    "name": "chain/Rooftop Witness Run/The Informant Problem",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Rooftop Witness Run"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Informant Problem"
+      }
+    ]
+  },
+  "chain/Acquire the Serum/Clean the Data Core": {
+    "name": "chain/Acquire the Serum/Clean the Data Core",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Acquire the Serum"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Clean the Data Core"
+      }
+    ]
+  },
+  "chain/The Integration Directive/Establish Cover Identity": {
+    "name": "chain/The Integration Directive/Establish Cover Identity",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Integration Directive"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Establish Cover Identity"
+      }
+    ]
+  },
+  "hub/The Infinity War/Wakandan Option": {
+    "name": "hub/The Infinity War/Wakandan Option",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Wakandan Option"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "mind"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Infinity War",
+        "objectiveId": "mind"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "time"
+      }
+    ]
+  },
+  "hub/The Infinity War/The Eye's Keeper": {
+    "name": "hub/The Infinity War/The Eye's Keeper",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Eye's Keeper"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "time"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Infinity War",
+        "objectiveId": "time"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "space"
+      }
+    ]
+  },
+  "hub/The Infinity War/A Pact with the Trickster": {
+    "name": "hub/The Infinity War/A Pact with the Trickster",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "A Pact with the Trickster"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "space"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Infinity War",
+        "objectiveId": "space"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "reality"
+      }
+    ]
+  },
+  "hub/The Infinity War/Thanos at the Door": {
+    "name": "hub/The Infinity War/Thanos at the Door",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Thanos at the Door"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "reality"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Infinity War",
+        "objectiveId": "reality"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "power"
+      }
+    ]
+  },
+  "hub/The Infinity War/Aftermath of Xandar": {
+    "name": "hub/The Infinity War/Aftermath of Xandar",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Aftermath of Xandar"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "power"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Infinity War",
+        "objectiveId": "power"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "soul"
+      }
+    ]
+  },
+  "hub/The Infinity War/A Soul for a Soul": {
+    "name": "hub/The Infinity War/A Soul for a Soul",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "A Soul for a Soul"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "soul"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Infinity War",
+        "objectiveId": "soul"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "wakanda"
+      }
+    ]
+  },
+  "hub/The Infinity War/Wakanda Stands": {
+    "name": "hub/The Infinity War/Wakanda Stands",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Wakanda Stands"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "wakanda"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Infinity War",
+        "objectiveId": "wakanda"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "gauntlet"
+      }
+    ]
+  },
+  "hub/The Infinity War/Five Years Gone": {
+    "name": "hub/The Infinity War/Five Years Gone",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Five Years Gone"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "five_years"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Infinity War",
+        "objectiveId": "five_years"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "final"
+      }
+    ]
+  },
+  "hub/The Infinity War/The Long Road": {
+    "name": "hub/The Infinity War/The Long Road",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Long Road"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "long_road"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Infinity War",
+        "objectiveId": "long_road"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "final"
+      }
+    ]
+  },
+  "hub/The Extinction Protocol/The Coordinating Intelligence": {
+    "name": "hub/The Extinction Protocol/The Coordinating Intelligence",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Coordinating Intelligence"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Extinction Protocol",
+        "objectiveId": "mastermind"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Extinction Protocol",
+        "objectiveId": "mastermind"
+      }
+    ]
+  },
+  "hub/The Brainiac Collection/Drone Pattern": {
+    "name": "hub/The Brainiac Collection/Drone Pattern",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Drone Pattern"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Brainiac Collection",
+        "objectiveId": "kara"
+      }
+    ]
+  },
+  "hub/The Viltrumite War/Coalition Intelligence Run": {
+    "name": "hub/The Viltrumite War/Coalition Intelligence Run",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Coalition Intelligence Run"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Viltrumite War",
+        "objectiveId": "council"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Viltrumite War",
+        "objectiveId": "council"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Viltrumite War",
+        "objectiveId": "front"
+      }
+    ]
+  },
+  "hub/The Viltrumite War/Break the Supply Line": {
+    "name": "hub/The Viltrumite War/Break the Supply Line",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Break the Supply Line"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Viltrumite War",
+        "objectiveId": "front"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Viltrumite War",
+        "objectiveId": "front"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Viltrumite War",
+        "objectiveId": "viltrum"
+      }
+    ]
+  },
+  "hub/The Viltrumite War/Hold Earth": {
+    "name": "hub/The Viltrumite War/Hold Earth",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Hold Earth"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Viltrumite War",
+        "objectiveId": "earth"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Viltrumite War",
+        "objectiveId": "earth"
+      }
+    ]
+  },
+  "hub/The Viltrumite War/Battle for Viltrum": {
+    "name": "hub/The Viltrumite War/Battle for Viltrum",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Battle for Viltrum"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Viltrumite War",
+        "objectiveId": "viltrum"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Viltrumite War",
+        "objectiveId": "viltrum"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Viltrumite War",
+        "objectiveId": "settlement"
+      }
+    ]
+  },
+  "hub/The Dinosaurus Crisis/The Impossible Solution": {
+    "name": "hub/The Dinosaurus Crisis/The Impossible Solution",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Impossible Solution"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Dinosaurus Crisis",
+        "objectiveId": "warning"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Dinosaurus Crisis",
+        "objectiveId": "warning"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Dinosaurus Crisis",
+        "objectiveId": "catastrophe"
+      }
+    ]
+  },
+  "hub/The Dinosaurus Crisis/Necessary Catastrophe": {
+    "name": "hub/The Dinosaurus Crisis/Necessary Catastrophe",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Necessary Catastrophe"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Dinosaurus Crisis",
+        "objectiveId": "catastrophe"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Dinosaurus Crisis",
+        "objectiveId": "catastrophe"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Dinosaurus Crisis",
+        "objectiveId": "judgment"
+      }
+    ]
+  },
+  "hub/The Dinosaurus Crisis/Judgment of Dinosaurus": {
+    "name": "hub/The Dinosaurus Crisis/Judgment of Dinosaurus",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Judgment of Dinosaurus"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Dinosaurus Crisis",
+        "objectiveId": "judgment"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Dinosaurus Crisis",
+        "objectiveId": "judgment"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Dinosaurus Crisis",
+        "objectiveId": "after"
+      }
+    ]
+  },
+  "hub/The Invincible War/Five Breaches": {
+    "name": "hub/The Invincible War/Five Breaches",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Five Breaches"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Invincible War",
+        "objectiveId": "breaches"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Invincible War",
+        "objectiveId": "breaches"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Invincible War",
+        "objectiveId": "hunt"
+      }
+    ]
+  },
+  "hub/The Invincible War/Variant Hunt": {
+    "name": "hub/The Invincible War/Variant Hunt",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Variant Hunt"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Invincible War",
+        "objectiveId": "hunt"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Invincible War",
+        "objectiveId": "hunt"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Invincible War",
+        "objectiveId": "wasteland"
+      }
+    ]
+  },
+  "hub/The Invincible War/Wasteland Convergence": {
+    "name": "hub/The Invincible War/Wasteland Convergence",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Wasteland Convergence"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Invincible War",
+        "objectiveId": "wasteland"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Invincible War",
+        "objectiveId": "wasteland"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Invincible War",
+        "objectiveId": "reckoning"
+      }
+    ]
+  },
+  "hub/The Invincible War/Angstrom Reckoning": {
+    "name": "hub/The Invincible War/Angstrom Reckoning",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Angstrom Reckoning"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Invincible War",
+        "objectiveId": "reckoning"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Invincible War",
+        "objectiveId": "reckoning"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Invincible War",
+        "objectiveId": "face"
+      }
+    ]
+  },
+  "hub/The Darkseid Invasion/escape": {
+    "name": "hub/The Darkseid Invasion/escape",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "darkseidInvasionActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "The player, after being taken prisoner during the Darkseid invasion, has escaped Apokolips holding, broken out of Parademon containment, been freed by resistance forces, or otherwise regained freedom of movement. Not when the player was never taken prisoner, only broke free of a grip in a fight, or is still held."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Darkseid Invasion",
+        "objectiveId": "escape"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Darkseid Invasion",
+        "objectiveId": "escape"
+      }
+    ]
+  }
+}

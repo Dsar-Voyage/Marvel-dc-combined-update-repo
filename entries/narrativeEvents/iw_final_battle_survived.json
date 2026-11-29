@@ -1,0 +1,29 @@
+{
+  "iw_final_battle_survived": {
+    "beats": "The Wakanda battlefield, the moment the reversal executes. The returned flood back across it in waves, heroes and half of everything that was lost arriving in real time, while Thanos sends his full army through in direct response. Those who lived through the five years know exactly what it cost to get to this moment. DC heroes who survived the gap are already on the line: Superman holding the sky, Wonder Woman cutting through the infantry center, Batman coordinating intercept on the flanks and relaying positioning to anyone who will listen. The returned Marvel heroes arrive disoriented and get their footing within seconds: the Avengers, the X-Men, every cosmic ally who answered the call, all of it converging at once. It is barely enough. The default course, as pressure that can be changed: the line holds only while someone pushes into the center of the fight and toward Thanos, and unless that push reaches him, his army holds him out of reach while the returned are still finding their feet.\n\nA hero or team party joins one of the three lines, or brings the returned Avengers and X-Men into one. An agency or government party takes Batman's relayed positions and holds a flank. A mystic or cosmic party meets the army where it comes through. A civilian party, five years into the rebuilding, is among those clearing the returned civilians out of the fire. A villain party that lived through the gap picks its side in the first minute. If the scene resumes elsewhere, it resumes as the call back to the battlefield, and those who answer it rejoin the line.\n\nThe event is complete when those who carried the five years have fought through Thanos's army and closed in directly on Thanos.",
+    "title": "The Last Push",
+    "targetTurns": 24,
+    "onCompleteEffects": [
+      {
+        "type": "quest-init",
+        "value": "The Stand or the Snap",
+        "operator": "set"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "final"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Infinity War",
+        "objectiveId": "final"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "accounting"
+      }
+    ]
+  }
+}

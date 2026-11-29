@@ -1,0 +1,25 @@
+{
+  "Offer note: Recover the Missing Tracers": {
+    "name": "Offer note: Recover the Missing Tracers",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Recover the Missing Tracers",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A Canopy Commons patrol spider brings the party a request now, in this scene: an empty tracer case, and a breach spike that came minutes after it went missing. The ask is to find the stolen tracer pack before another anomaly slips past the watch. The work is in Canopy Commons, in the Web of Life Nexus. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

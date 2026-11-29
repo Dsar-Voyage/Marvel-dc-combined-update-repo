@@ -1,0 +1,61 @@
+{
+  "attributeNames": [
+    "strength",
+    "agility",
+    "endurance",
+    "intellect",
+    "willpower",
+    "presence"
+  ],
+  "lowAttributeTraits": {},
+  "maxStartingAttribute": 17,
+  "lowAttributeThreshold": 4,
+  "attributeBonusModifier": 2.5,
+  "attributeStatModifiers": {
+    "strength": [
+      {
+        "amount": 1,
+        "variable": "health"
+      }
+    ],
+    "endurance": [
+      {
+        "amount": 3,
+        "variable": "health"
+      }
+    ],
+    "agility": [
+      {
+        "amount": 1,
+        "variable": "stamina"
+      }
+    ],
+    "intellect": [
+      {
+        "amount": 1,
+        "variable": "focus"
+      }
+    ],
+    "willpower": [
+      {
+        "amount": 1,
+        "variable": "focus"
+      }
+    ],
+    "presence": [
+      {
+        "amount": 1,
+        "variable": "energy"
+      }
+    ]
+  },
+  "attributeDamageModifiers": {
+    "strength": 1.5,
+    "willpower": 0.5
+  },
+  "attributeDamageReductionModifiers": {
+    "endurance": 1.5
+  },
+  "startingAttributeValue": 9,
+  "startingAttributePoints": 20
+}

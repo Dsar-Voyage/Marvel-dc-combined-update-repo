@@ -1,0 +1,34 @@
+{
+  "Role: new day": {
+    "name": "Role: new day",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "day",
+        "operator": "greaterThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "roleLock",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-boolean",
+        "key": "dp1",
+        "operator": "notEquals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "roleLock",
+        "operator": "set",
+        "value": false
+      }
+    ],
+    "phase": "planning"
+  }
+}

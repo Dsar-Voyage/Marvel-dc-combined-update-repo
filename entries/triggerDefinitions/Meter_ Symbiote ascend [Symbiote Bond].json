@@ -1,0 +1,43 @@
+{
+  "Meter: Symbiote ascend [Symbiote Bond]": {
+    "name": "Meter: Symbiote ascend [Symbiote Bond]",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "trkSymbiote",
+        "operator": "greaterThanOrEqual",
+        "value": 60
+      },
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Symbiote Bond"
+      },
+      {
+        "type": "read-boolean",
+        "key": "trkSymbioteUp",
+        "operator": "notEquals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the symbiote is driving now. Its host is Symbiote Unbound: play the state by its trait text from this scene on, with its danger visible, and show in this scene one concrete way back the player could take (restraint, grounding, someone they trust)."
+      },
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Symbiote Unbound"
+      },
+      {
+        "type": "write-boolean",
+        "key": "trkSymbioteUp",
+        "operator": "set",
+        "value": true
+      }
+    ],
+    "scope": "player"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "Setup: start ESU Orientation Week": {
+    "name": "Setup: start ESU Orientation Week",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story-start",
+        "operator": "equals",
+        "value": "ESU Orientation Week"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "pace",
+        "operator": "set",
+        "value": "school"
+      },
+      {
+        "type": "write-string",
+        "key": "lanes",
+        "operator": "set",
+        "value": "|school|"
+      },
+      {
+        "type": "time-of-day",
+        "operator": "set",
+        "value": "morning"
+      },
+      {
+        "type": "write-boolean",
+        "key": "schoolWeek",
+        "operator": "set",
+        "value": true
+      },
+      {
+        "type": "write-string",
+        "key": "openAsk",
+        "operator": "set",
+        "value": "Take the professor's night-hours job and keep up with classes"
+      }
+    ]
+  }
+}

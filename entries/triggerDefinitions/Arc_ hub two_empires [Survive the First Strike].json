@@ -1,0 +1,36 @@
+{
+  "Arc: hub two_empires [Survive the First Strike]": {
+    "name": "Arc: hub two_empires [Survive the First Strike]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "zodViltrumWarActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "quest-status",
+        "questId": "Survive the First Strike",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: General Zod's opening strike brings the party a choice now, in this scene: Kryptonian fire hits the skyline, and a nearby Viltrumite shouts at the outsiders to find cover or an exit fast. The ask is to survive the strike, secure safety or an escape route and choose a first response. The work is on Viltrum. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Survive the First Strike"
+      }
+    ]
+  }
+}

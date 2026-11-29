@@ -1,0 +1,36 @@
+{
+  "Door: engage viltrumite_war": {
+    "name": "Door: engage viltrumite_war",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "Viltrum|Thragg|Coalition|war council|Talescria"
+      },
+      {
+        "type": "read-string",
+        "key": "activeArc",
+        "operator": "regex",
+        "value": "^(due|knock):viltrumite_war$"
+      },
+      {
+        "type": "day",
+        "operator": "lessThanOrEqual",
+        "value": 419
+      },
+      {
+        "type": "action",
+        "query": "The player chooses, in this action, to join the Coalition's war against the Viltrum Empire now. Not when the player only hears about it on the news, as a rumor, or plans to act later."
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "activeArc",
+        "operator": "set",
+        "value": "go:viltrumite_war"
+      }
+    ]
+  }
+}

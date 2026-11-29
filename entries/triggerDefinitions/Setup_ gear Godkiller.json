@@ -1,0 +1,41 @@
+{
+  "Setup: gear Godkiller": {
+    "name": "Setup: gear Godkiller",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Signature Gear — Godkiller"
+      },
+      {
+        "type": "player-item",
+        "item": "Godkiller",
+        "operator": "lessThan",
+        "value": 1
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "game-tick",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Godkiller is with the character from the start; it is theirs."
+      },
+      {
+        "type": "item-add",
+        "item": "Godkiller",
+        "quantity": 1
+      }
+    ],
+    "scope": "player"
+  }
+}

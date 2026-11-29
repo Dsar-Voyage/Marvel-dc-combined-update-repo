@@ -1,0 +1,45 @@
+{
+  "The Darkseid Invasion": {
+    "name": "The Darkseid Invasion",
+    "conclusive": false,
+    "detailType": "detailed",
+    "questSource": "Something opened briefly over a Detroit street and left evidence behind. Apokolips is testing Earth.",
+    "mainObjective": "Hold Earth through the Darkseid invasion",
+    "questLocation": "Detroit",
+    "questStatement": "Follow the Darkseid invasion from the first signal to his withdrawal. He does not lose; he calculates, and the player can learn why he stopped.",
+    "questDesignBrief": "Campaign tracker for the Darkseid Invasion arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the scene of his withdrawal.",
+    "completionCondition": {
+      "type": "narrative-event-completed",
+      "eventId": "ds_ne_withdrawal_scene"
+    },
+    "objectives": {
+      "signal": {
+        "id": "signal",
+        "text": "Find out what opened over the street, and who else is looking into it",
+        "status": "active"
+      },
+      "front": {
+        "id": "front",
+        "text": "Hold a front against the Boom Tube invasion",
+        "status": "hidden"
+      },
+      "broadcast": {
+        "id": "broadcast",
+        "text": "Survive the Anti-Life broadcast and help who you can",
+        "status": "hidden"
+      },
+      "escape": {
+        "id": "escape",
+        "text": "Get free of Apokolips' hold",
+        "status": "hidden"
+      },
+      "withdrawal": {
+        "id": "withdrawal",
+        "text": "Learn why Darkseid chose to stop",
+        "status": "hidden"
+      }
+    },
+    "activeObjectiveId": "signal",
+    "status": "hidden"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "Setup: gear Vibranium Weave Suit": {
+    "name": "Setup: gear Vibranium Weave Suit",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Signature Gear — Vibranium Weave Suit"
+      },
+      {
+        "type": "player-item",
+        "item": "Vibranium Weave Suit",
+        "operator": "lessThan",
+        "value": 1
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "game-tick",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Vibranium Weave Suit is with the character from the start; it is theirs."
+      },
+      {
+        "type": "item-add",
+        "item": "Vibranium Weave Suit",
+        "quantity": 1
+      }
+    ],
+    "scope": "player"
+  }
+}

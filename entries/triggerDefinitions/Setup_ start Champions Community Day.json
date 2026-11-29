@@ -1,0 +1,38 @@
+{
+  "Setup: start Champions Community Day": {
+    "name": "Setup: start Champions Community Day",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story-start",
+        "operator": "equals",
+        "value": "Champions Community Day"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "pace",
+        "operator": "set",
+        "value": "living"
+      },
+      {
+        "type": "write-string",
+        "key": "lanes",
+        "operator": "set",
+        "value": "|young|hero|"
+      },
+      {
+        "type": "time-of-day",
+        "operator": "set",
+        "value": "afternoon"
+      },
+      {
+        "type": "write-string",
+        "key": "openAsk",
+        "operator": "set",
+        "value": "Run the Champions' outreach event and handle the small crisis without making it a spectacle"
+      }
+    ]
+  }
+}

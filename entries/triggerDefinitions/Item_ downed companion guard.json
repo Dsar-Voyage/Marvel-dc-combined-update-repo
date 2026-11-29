@@ -1,0 +1,23 @@
+{
+  "Item: downed companion guard": {
+    "name": "Item: downed companion guard",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "npc-health",
+        "npc": "anyPartyNPC",
+        "operator": "lessThanOrEqual",
+        "value": 0
+      }
+    ],
+    "effects": [
+      {
+        "type": "npc-health",
+        "npc": "satisfyingNPCs",
+        "operator": "set",
+        "value": 1
+      }
+    ],
+    "phase": "planning"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "Resume: flx_ne_incursion": {
+    "name": "Resume: flx_ne_incursion",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "flx_ne_incursion",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": "flx_ne_incursion"
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "ne_rs_flx_ne_incursion",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Flaxan Incursion\" resumes now, in this scene."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "flx_ne_incursion"
+      },
+      {
+        "type": "write-boolean",
+        "key": "ne_rs_flx_ne_incursion",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "Resume: zv_ne_war_of_two_empires": {
+    "name": "Resume: zv_ne_war_of_two_empires",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "zv_ne_war_of_two_empires",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": "zv_ne_war_of_two_empires"
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "ne_rs_zv_ne_war_of_two_empires",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"War of the Two Empires\" resumes now, in this scene."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "zv_ne_war_of_two_empires"
+      },
+      {
+        "type": "write-boolean",
+        "key": "ne_rs_zv_ne_war_of_two_empires",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "Travel: way wayStars [Viltrumite-Thraxan Hybrid]": {
+    "name": "Travel: way wayStars [Viltrumite-Thraxan Hybrid]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Viltrumite-Thraxan Hybrid"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayStars",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

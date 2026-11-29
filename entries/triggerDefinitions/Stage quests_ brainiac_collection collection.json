@@ -1,0 +1,46 @@
+{
+  "Stage quests: brainiac_collection collection": {
+    "name": "Stage quests: brainiac_collection collection",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "brainiacArcStage",
+        "operator": "equals",
+        "value": "collection"
+      },
+      {
+        "type": "read-boolean",
+        "key": "brainiacInvasionActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "quest-status",
+        "questId": "Drone Pattern",
+        "operator": "equals",
+        "value": "hidden"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: One of three scientists who tracked Brainiac's scout drones brings the party a plot showing prioritized targeting, and asks them to decode which locations are selected and how much time remains before collection. The scientist unrolls the printed flight paths. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: A response team member pulls the party aside: Superman and Supergirl have gone quiet since recognizing the intelligence that bottled Krypton, and the team member asks the party to talk with one of them about Brainiac's methods. Both stand apart from the briefing. The work is in Metropolis. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Drone Pattern"
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Kryptonian Problem"
+      }
+    ]
+  }
+}

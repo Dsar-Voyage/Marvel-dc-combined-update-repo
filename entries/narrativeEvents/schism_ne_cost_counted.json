@@ -1,0 +1,30 @@
+{
+  "schism_ne_cost_counted": {
+    "beats": "The Krakoan Schism has resolved, and this is the first quiet hour after the confrontation ends, at Council Clearing. Xavier is somewhere nearby but not visible. Magneto is visible, saying nothing. The mutants who fought each other are standing in the same space for the first time on the other side of it. No one is pretending it ended well. The specific cost (factions, relationships, political standing, whatever the arc produced) is present in who is absent from this scene and who is present but not speaking. Anyone here can be talked to, or the hour can simply be stood in. The resolution is not a reset: it is a new equilibrium with scars, and the cost stays visible in relationships, factional standing and the state of Krakoa from here on. The default course, as pressure any party present can change: someone who was there begins to say aloud what was lost, and the island, slowly, starts to decide what it becomes next.\n\nA party that fought on either side is already standing in it, beside the people it fought. A neutral, civilian or human envoy party is there as the witness nobody asked for and everybody notices. A party that left before the end is brought back through a gate by those who stayed, because the count includes it.\n\nThe event is complete when the specific cost of the Schism has been spoken aloud by those who paid it, and Krakoa has taken its first concrete step toward its next chapter.",
+    "title": "The Count",
+    "targetTurns": 8,
+    "onCompleteEffects": [
+      {
+        "key": "schism_ne_cost_countedDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Krakoa is counting. Help decide what the island becomes.",
+        "source": "objective"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Krakoan Schism",
+        "objectiveId": "count"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Krakoan Schism",
+        "objectiveId": "count"
+      }
+    ]
+  }
+}

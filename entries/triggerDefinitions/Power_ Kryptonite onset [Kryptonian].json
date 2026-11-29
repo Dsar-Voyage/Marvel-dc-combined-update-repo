@@ -1,0 +1,41 @@
+{
+  "Power: Kryptonite onset [Kryptonian]": {
+    "name": "Power: Kryptonite onset [Kryptonian]",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Kryptonian"
+      },
+      {
+        "type": "read-boolean",
+        "key": "weakGreenK",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "[Kk]ryptonite"
+      },
+      {
+        "type": "story",
+        "query": "Green or gold Kryptonite is physically close to a Kryptonian player character now and is hurting them or stripping their powers. Not when Kryptonite is only mentioned, rumored, shielded in lead or far away."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: Kryptonite exposure is weakening the Kryptonian character now: pain, nausea, powers failing, ordinary vulnerability. It lasts while the rock is close and unshielded and eases slowly once it is gone."
+      },
+      {
+        "type": "write-boolean",
+        "key": "weakGreenK",
+        "operator": "set",
+        "value": true
+      }
+    ],
+    "scope": "player"
+  }
+}

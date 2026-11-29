@@ -1,0 +1,22 @@
+{
+  "Item: one Soul Stone": {
+    "name": "Item: one Soul Stone",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Soul Stone",
+        "operator": "greaterThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-remove",
+        "item": "Soul Stone",
+        "quantity": 1
+      }
+    ],
+    "scope": "player"
+  }
+}

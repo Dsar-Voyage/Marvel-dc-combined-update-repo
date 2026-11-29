@@ -1,0 +1,34 @@
+{
+  "Pace: derive lane home action": {
+    "name": "Pace: derive lane home action",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "paceReady",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "equals",
+        "value": "action"
+      },
+      {
+        "type": "read-string",
+        "key": "lanes",
+        "operator": "regex",
+        "value": "^(?!.*\\|invincible\\|)"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "laneHome",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

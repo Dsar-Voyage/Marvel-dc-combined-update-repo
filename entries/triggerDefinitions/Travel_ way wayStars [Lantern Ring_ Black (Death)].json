@@ -1,0 +1,21 @@
+{
+  "Travel: way wayStars [Lantern Ring: Black (Death)]": {
+    "name": "Travel: way wayStars [Lantern Ring: Black (Death)]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Lantern Ring: Black (Death)"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayStars",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

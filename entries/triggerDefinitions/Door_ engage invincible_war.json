@@ -1,0 +1,36 @@
+{
+  "Door: engage invincible_war": {
+    "name": "Door: engage invincible_war",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "Angstrom|Levy|breach|variant|[Ii]nvincible"
+      },
+      {
+        "type": "read-string",
+        "key": "activeArc",
+        "operator": "regex",
+        "value": "^(due|knock):invincible_war$"
+      },
+      {
+        "type": "day",
+        "operator": "lessThanOrEqual",
+        "value": 271
+      },
+      {
+        "type": "action",
+        "query": "The player chooses, in this action, to respond to Angstrom Levy's breaches or fight the hostile variants now. Not when the player only hears about it on the news, as a rumor, or plans to act later."
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "activeArc",
+        "operator": "set",
+        "value": "go:invincible_war"
+      }
+    ]
+  }
+}

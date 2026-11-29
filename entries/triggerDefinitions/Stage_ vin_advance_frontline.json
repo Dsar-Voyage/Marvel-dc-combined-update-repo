@@ -1,0 +1,60 @@
+{
+  "Stage: vin_advance_frontline": {
+    "name": "Stage: vin_advance_frontline",
+    "recurring": false,
+    "conditions": [
+      {
+        "key": "viltrumiteWarActive",
+        "type": "read-boolean",
+        "value": true,
+        "operator": "equals"
+      },
+      {
+        "key": "viltrumiteWarStage",
+        "type": "read-string",
+        "value": "intelligence",
+        "operator": "equals"
+      },
+      {
+        "type": "quests-completed",
+        "value": "Coalition Intelligence Run",
+        "operator": "contains"
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "1"
+      }
+    ],
+    "effects": [
+      {
+        "key": "viltrumiteWarStage",
+        "type": "write-string",
+        "value": "frontline",
+        "operator": "set"
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "vin_ne_frontline"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "vin_ne_frontline"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Hold your piece of the Viltrumite War front.",
+        "source": "objective"
+      }
+    ]
+  }
+}

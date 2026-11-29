@@ -1,0 +1,31 @@
+{
+  "Level: Seasoned Start — Level 10 [Mutant]": {
+    "name": "Level: Seasoned Start — Level 10 [Mutant]",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Seasoned Start — Level 10"
+      },
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Mutant"
+      },
+      {
+        "type": "player-level",
+        "operator": "lessThan",
+        "value": 10
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-level",
+        "operator": "set",
+        "value": 10
+      }
+    ],
+    "scope": "player"
+  }
+}

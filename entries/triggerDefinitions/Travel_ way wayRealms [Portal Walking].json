@@ -1,0 +1,21 @@
+{
+  "Travel: way wayRealms [Portal Walking]": {
+    "name": "Travel: way wayRealms [Portal Walking]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Portal Walking"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayRealms",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

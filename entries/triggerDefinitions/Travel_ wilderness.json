@@ -1,0 +1,20 @@
+{
+  "Travel: wilderness": {
+    "name": "Travel: wilderness",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "regex",
+        "value": "^[Ww]ilderness$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Travel: \"Wilderness\" is the engine's label for the space between the panels of a page, not a place in this world. If the party was on its way somewhere, the trip carries on to that destination, or they are at the nearest named place; keep the scene where the story already is, and never describe open country that is not there."
+      }
+    ],
+    "phase": "planning"
+  }
+}

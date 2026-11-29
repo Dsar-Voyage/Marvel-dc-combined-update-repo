@@ -1,0 +1,26 @@
+{
+  "Level: Eternal": {
+    "name": "Level: Eternal",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Eternal"
+      },
+      {
+        "type": "player-level",
+        "operator": "lessThan",
+        "value": 10
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-level",
+        "operator": "set",
+        "value": 10
+      }
+    ],
+    "scope": "player"
+  }
+}

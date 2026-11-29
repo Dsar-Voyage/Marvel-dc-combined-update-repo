@@ -1,0 +1,38 @@
+{
+  "Door: home krakoan_schism": {
+    "name": "Door: home krakoan_schism",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "party-region",
+        "operator": "equals",
+        "value": "Krakoa — Living Island"
+      },
+      {
+        "type": "read-string",
+        "key": "activeArc",
+        "operator": "regex",
+        "value": "^(due|knock):krakoan_schism$"
+      },
+      {
+        "type": "read-boolean",
+        "key": "crisisOK",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "day",
+        "operator": "lessThanOrEqual",
+        "value": 229
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "activeArc",
+        "operator": "set",
+        "value": "go:krakoan_schism"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "chain/Thanos at the Door/Xandarian Distress": {
+    "name": "chain/Thanos at the Door/Xandarian Distress",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Thanos at the Door"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Xandarian Distress"
+      }
+    ]
+  }
+}

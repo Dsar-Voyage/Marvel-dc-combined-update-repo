@@ -1,0 +1,30 @@
+{
+  "hub/The Invincible War/Wasteland Convergence": {
+    "name": "hub/The Invincible War/Wasteland Convergence",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Wasteland Convergence"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Invincible War",
+        "objectiveId": "wasteland"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Invincible War",
+        "objectiveId": "wasteland"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Invincible War",
+        "objectiveId": "reckoning"
+      }
+    ]
+  }
+}

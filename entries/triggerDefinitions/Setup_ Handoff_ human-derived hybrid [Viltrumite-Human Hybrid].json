@@ -1,0 +1,31 @@
+{
+  "Setup: Handoff: human-derived hybrid [Viltrumite-Human Hybrid]": {
+    "name": "Setup: Handoff: human-derived hybrid [Viltrumite-Human Hybrid]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Viltrumite-Human Hybrid"
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Human-Derived Hybrid"
+      },
+      {
+        "type": "game-tick",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Human-Derived Hybrid"
+      }
+    ],
+    "scope": "player"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "Offer: Sublevel Missing Student": {
+    "name": "Offer: Sublevel Missing Student",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Xavier Institute"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Sublevel Missing Student",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(0|1|2|3|4|5|6|7)$"
+      },
+      {
+        "type": "day",
+        "operator": "greaterThanOrEqual",
+        "value": 8
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A Xavier Institute teacher brings the party a quiet request now, in this scene: a student vanished in a part of the campus that is missing from the tour map. The ask is to find the student before the story turns into a rumor the school cannot afford. The work is at the Xavier Institute, Westchester, New York. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Sublevel Missing Student"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

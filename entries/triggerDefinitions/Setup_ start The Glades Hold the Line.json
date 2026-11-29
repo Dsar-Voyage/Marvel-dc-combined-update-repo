@@ -1,0 +1,38 @@
+{
+  "Setup: start The Glades Hold the Line": {
+    "name": "Setup: start The Glades Hold the Line",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story-start",
+        "operator": "equals",
+        "value": "The Glades Hold the Line"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "pace",
+        "operator": "set",
+        "value": "living"
+      },
+      {
+        "type": "write-string",
+        "key": "lanes",
+        "operator": "set",
+        "value": "|street|"
+      },
+      {
+        "type": "time-of-day",
+        "operator": "set",
+        "value": "evening"
+      },
+      {
+        "type": "write-string",
+        "key": "openAsk",
+        "operator": "set",
+        "value": "Help the Glades holdouts decide how to answer the consortium before the next fire"
+      }
+    ]
+  }
+}

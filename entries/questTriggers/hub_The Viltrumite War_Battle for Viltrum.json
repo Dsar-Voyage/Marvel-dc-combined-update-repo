@@ -1,0 +1,30 @@
+{
+  "hub/The Viltrumite War/Battle for Viltrum": {
+    "name": "hub/The Viltrumite War/Battle for Viltrum",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Battle for Viltrum"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Viltrumite War",
+        "objectiveId": "viltrum"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Viltrumite War",
+        "objectiveId": "viltrum"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Viltrumite War",
+        "objectiveId": "settlement"
+      }
+    ]
+  }
+}

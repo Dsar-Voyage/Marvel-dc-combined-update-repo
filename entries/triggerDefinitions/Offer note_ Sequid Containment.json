@@ -1,0 +1,25 @@
+{
+  "Offer note: Sequid Containment": {
+    "name": "Offer note: Sequid Containment",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Sequid Containment",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A GDA containment alert reaches the party: a Sequid specimen has escaped, able to take a human host within seconds of contact, and the duty officer asks them to track and contain it. Lockdown lights strobe behind the officer. The work is at GDA Headquarters — Pentagon Complex, outside Washington, D.C. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

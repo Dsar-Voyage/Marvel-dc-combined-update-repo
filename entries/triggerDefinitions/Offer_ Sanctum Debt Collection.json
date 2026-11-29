@@ -1,0 +1,54 @@
+{
+  "Offer: Sanctum Debt Collection": {
+    "name": "Offer: Sanctum Debt Collection",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Sanctum Sanctorum"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Sanctum Debt Collection",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(0|1|2|3|4|5|6|7)$"
+      },
+      {
+        "type": "read-boolean",
+        "key": "crisisOK",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "lanes",
+        "operator": "regex",
+        "value": "\\|(mystic)\\|"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: Wong brings the party a problem at the door now, in this scene: an occult claimant waits on the Sanctum steps with witnesses, saying the Sanctum itself owes a favor. The ask is to learn whether the debt is real and what payment would settle it. The work is at the Sanctum Sanctorum, New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Sanctum Debt Collection"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

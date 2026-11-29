@@ -1,0 +1,45 @@
+{
+  "The Invincible War": {
+    "name": "The Invincible War",
+    "conclusive": false,
+    "detailType": "detailed",
+    "questSource": "Angstrom Levy has opened five breaches at once, and every one of them has Mark Grayson's face.",
+    "mainObjective": "End Angstrom Levy's war on Invincible, and help the world reckon with it",
+    "questLocation": "Chicago",
+    "questStatement": "Follow the Invincible War from the five breaches to the reckoning. Some variants may be saved; some will not want to be.",
+    "questDesignBrief": "Campaign tracker for the Invincible War arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the arc's aftermath scene.",
+    "completionCondition": {
+      "type": "narrative-event-completed",
+      "eventId": "ivw_ne_aftermath"
+    },
+    "objectives": {
+      "breaches": {
+        "id": "breaches",
+        "text": "Answer the five breaches and find out what Angstrom wants",
+        "status": "active"
+      },
+      "hunt": {
+        "id": "hunt",
+        "text": "Track the scattered variants before Angstrom discards the survivors",
+        "status": "hidden"
+      },
+      "wasteland": {
+        "id": "wasteland",
+        "text": "Survive the Levy Wasteland and find the stranded variants",
+        "status": "hidden"
+      },
+      "reckoning": {
+        "id": "reckoning",
+        "text": "Confront Angstrom Levy and end his campaign",
+        "status": "hidden"
+      },
+      "face": {
+        "id": "face",
+        "text": "Help the world reckon with the face it remembers",
+        "status": "hidden"
+      }
+    },
+    "activeObjectiveId": "breaches",
+    "status": "hidden"
+  }
+}

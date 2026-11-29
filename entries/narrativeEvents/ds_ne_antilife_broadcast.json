@@ -1,0 +1,30 @@
+{
+  "ds_ne_antilife_broadcast": {
+    "beats": "The Anti-Life Equation is broadcasting, and its first wave hits the populated area where the player characters are, in front of them, not abstracted and not off-screen. People change in front of them. The specific horror is not gore but coherence: the affected are not violent mobs; they are calm, certain, purposeful, and wrong. A few people nearby resist for seconds longer than the others. Someone the player characters know may be in the affected zone. The window to reach anyone in broadcast range is closing fast, and they must act now: protect who they can reach, pull someone out, resist the edge of the effect themselves if they are close enough to feel it. The default course, as pressure the player characters can change: within a few turns everyone in range who is not reached goes calm and certain, and the resisting few go with them.\n\nA hero or team party is in the wave's path with people to shield and teammates who may turn. An agency or government party watches its own responders change mid-order. A civilian or street-level party sees neighbours and family go calm around it and has seconds to get someone clear. A mystic or psionic party feels the edge of it first and fights it on its own ground. A villain party sees its own people turn purposeful and wrong, and has the same seconds as everyone else. A party beyond the broadcast's first reach sees it as news of changed people in other districts and chooses whether to go into it.\n\nThe event is complete when the first wave has passed, the player characters have protected, pulled out or lost the people they could reach, and the immediate situation is stable enough to plan the next move.",
+    "title": "The Broadcast",
+    "targetTurns": 16,
+    "onCompleteEffects": [
+      {
+        "key": "ds_ne_antilife_broadcastDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Darkseid Invasion",
+        "objectiveId": "broadcast"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Darkseid Invasion",
+        "objectiveId": "broadcast"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Darkseid Invasion",
+        "objectiveId": "withdrawal"
+      }
+    ]
+  }
+}

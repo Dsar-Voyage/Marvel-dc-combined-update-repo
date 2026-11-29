@@ -1,0 +1,76 @@
+{
+  "Role: become Civilian": {
+    "name": "Role: become Civilian",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Civilian"
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "([Hh]ang up|[Rr]etir|[Qq]uit|[Gg]ive up|[Ww]alk away).{0,25}(cape|mask|hero|crime|villain|life)"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 5
+      },
+      {
+        "type": "read-boolean",
+        "key": "roleLock",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "action",
+        "query": "In this action the player deliberately and lastingly commits to leaving the costumed life behind, whether hero, villain or criminal, to live as an ordinary person in this world, with no mask and no mission. It is a turning point in who the character is, not a night off. Not when it is a joke, a boast or a threat, a cover story, a disguise or an undercover job, a plan or a wish for later, a single crime or a single good deed, or a label other people put on them."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: this action is a turning point in who the player character is. From now on they live as a civilian, an ordinary person with no costume and no mission. Show the decision in this scene with its weight: what they leave behind, what they take on, and how the people present take it. Do not settle the world's answer now. Over the following days the world catches up in ways that fit the move, through the press, agencies, heroes, the underworld and family, each in its own time. Never mention game mechanics, the character sheet or trait names."
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Hero"
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Anti-Hero"
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Criminal"
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Super-Villain"
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Anomaly"
+      },
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Civilian"
+      },
+      {
+        "type": "write-boolean",
+        "key": "roleLock",
+        "operator": "set",
+        "value": true
+      }
+    ],
+    "scope": "player"
+  }
+}

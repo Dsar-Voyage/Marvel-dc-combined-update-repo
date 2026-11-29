@@ -1,0 +1,38 @@
+{
+  "Setup: start Arkham Night Intake": {
+    "name": "Setup: start Arkham Night Intake",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story-start",
+        "operator": "equals",
+        "value": "Arkham Night Intake"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "pace",
+        "operator": "set",
+        "value": "living"
+      },
+      {
+        "type": "write-string",
+        "key": "lanes",
+        "operator": "set",
+        "value": "|street|"
+      },
+      {
+        "type": "time-of-day",
+        "operator": "set",
+        "value": "night"
+      },
+      {
+        "type": "write-string",
+        "key": "openAsk",
+        "operator": "set",
+        "value": "Get through the night shift and find out who is using the camera gaps"
+      }
+    ]
+  }
+}

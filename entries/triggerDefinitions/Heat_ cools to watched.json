@@ -1,0 +1,38 @@
+{
+  "Heat: cools to watched": {
+    "name": "Heat: cools to watched",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "heat",
+        "operator": "lessThan",
+        "value": 40
+      },
+      {
+        "type": "read-number",
+        "key": "heatTier",
+        "operator": "greaterThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-number",
+        "key": "heatTier",
+        "operator": "lessThan",
+        "value": 3
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: active pursuit of the player has stopped; they are watched, not hunted."
+      },
+      {
+        "type": "write-number",
+        "key": "heatTier",
+        "operator": "set",
+        "value": 1
+      }
+    ]
+  }
+}

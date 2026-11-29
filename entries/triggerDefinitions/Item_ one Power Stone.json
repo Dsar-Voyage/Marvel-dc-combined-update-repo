@@ -1,0 +1,22 @@
+{
+  "Item: one Power Stone": {
+    "name": "Item: one Power Stone",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Power Stone",
+        "operator": "greaterThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-remove",
+        "item": "Power Stone",
+        "quantity": 1
+      }
+    ],
+    "scope": "player"
+  }
+}

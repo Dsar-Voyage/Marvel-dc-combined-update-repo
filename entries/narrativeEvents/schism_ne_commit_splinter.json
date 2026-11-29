@@ -1,0 +1,40 @@
+{
+  "schism_ne_commit_splinter": {
+    "beats": "An alignment with the radical faction has been made, and Exodus makes it real in this scene, now. The setting is somewhere the splinter faction controls or gathers, in the Wild Verge or wherever it has taken ground, and the faces are present: this is not an abstraction, it is people who have decided the Council's caution is a slower form of extinction. Exodus speaks to the newly aligned directly. It is not recruitment, because that is already done, but recognition. He talks about the mutant cause the way believers talk about faith, treats them as a proven ally, and makes them feel the weight of being counted among the committed; the faction will ask more of them. The default course, as pressure any party present can change: the Council side registers the choice during the scene. An X-Man they respect sees them there, or word visibly reaches a Council member, and the response is not anger but a specific kind of disappointment that lands harder. Most Quiet Council members turn to suspicion or open hostility.\n\nA mutant hero or X-Men party is recognised as a defector the cause has won. A villain or Brotherhood party is recognised as one of the faithful at last. A civilian party with mutant blood is recognised as one of the people the Council's caution failed. A party away from the gathering is brought to it through a gate the Splinter controls, by an operative sent to fetch it.\n\nThe event is complete when Exodus has recognised the new ally before the faction's gathered faces, and the Council side's disappointment at that choice has been shown to them in person.",
+    "title": "Standing With the Splinter",
+    "targetTurns": 8,
+    "onCompleteEffects": [
+      {
+        "key": "schism_ne_commit_splinterDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "You stand with the Splinter. Take up Exodus's first task.",
+        "source": "objective"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Krakoan Schism",
+        "objectiveId": "stand"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Krakoan Schism",
+        "objectiveId": "stand"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Krakoan Schism",
+        "objectiveId": "splinter"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Krakoan Schism",
+        "objectiveId": "splinter"
+      }
+    ]
+  }
+}

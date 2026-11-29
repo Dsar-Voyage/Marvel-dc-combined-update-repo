@@ -1,0 +1,46 @@
+{
+  "Stage quests: darkseid_invasion invasion": {
+    "name": "Stage quests: darkseid_invasion invasion",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "darkseidArcStage",
+        "operator": "equals",
+        "value": "invasion"
+      },
+      {
+        "type": "read-boolean",
+        "key": "darkseidInvasionActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "quest-status",
+        "questId": "Cult Cells",
+        "operator": "equals",
+        "value": "hidden"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A street informant pulls the party aside with proof that Anti-Life cult cells are sheltering Parademon units and feeding them city layouts, and asks them to find the cells and shut them down. The informant presses a list of meeting addresses into their hand. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: A police dispatch broadcast cuts in: a Boom Tube has opened in a populated district, Parademons are pouring through, and the dispatcher asks every capable responder to drive them back and collapse the opening before it stabilizes. Sirens rise across the skyline. The work is in Metropolis. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Cult Cells"
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Boom Tube Event"
+      }
+    ]
+  }
+}

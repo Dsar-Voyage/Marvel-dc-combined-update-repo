@@ -1,0 +1,44 @@
+{
+  "Setup: start Wrong Place, Two Empires": {
+    "name": "Setup: start Wrong Place, Two Empires",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story-start",
+        "operator": "equals",
+        "value": "Wrong Place, Two Empires"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "pace",
+        "operator": "set",
+        "value": "action"
+      },
+      {
+        "type": "write-string",
+        "key": "lanes",
+        "operator": "set",
+        "value": "|cosmic|"
+      },
+      {
+        "type": "time-of-day",
+        "operator": "set",
+        "value": "morning"
+      },
+      {
+        "type": "write-string",
+        "key": "activeArc",
+        "operator": "set",
+        "value": "go:two_empires"
+      },
+      {
+        "type": "write-string",
+        "key": "openAsk",
+        "operator": "set",
+        "value": "Survive the opening assault and make a first choice"
+      }
+    ]
+  }
+}

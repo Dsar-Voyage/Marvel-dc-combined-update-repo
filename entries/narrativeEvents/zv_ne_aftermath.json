@@ -1,0 +1,37 @@
+{
+  "zv_ne_aftermath": {
+    "beats": "On Viltrum, at the Memorial Grounds, the war of the two empires settles into whatever the active story actually established. Zod may hold Viltrum under an unstable occupation, Thragg may have forced a costly Kryptonian withdrawal, the war may have become a divided stalemate, or a third path may have preserved Viltrumite independence without restoring the old status quo. Preserve the power hierarchy and the cost: a Viltrumite success comes from strategy, counters, sacrifice, outside intervention or denial of Zod's objectives, not from ordinary Viltrumites becoming stronger than Kryptonians; a Zod victory creates resistance, occupation pressure, defections and consequences rather than an empire made peacefully obedient overnight. The default course, as pressure that can be changed: the outsiders' lasting contribution is reckoned here — who survived, what evidence escaped, which asset was destroyed or protected, who now trusts or hunts them — and the obligation that follows is put to them. The world moves forward; no new unrelated crisis is introduced.\n\nA hero or cosmic party is asked to answer for what it saved or broke. An agency or Coalition-aligned party is asked what it will do with the evidence that escaped. A villain party is weighed by whichever side now hunts it. A party already gone from Viltrum is found by the obligation itself: a survivor, a defector or a hunter from the war reaches it, and the reckoning opens there.\n\nThe event is complete when the war's outcome stands as the story established it and the obligation that follows from the outsiders' part in it has been accepted or refused.",
+    "title": "After the Two Empires",
+    "targetTurns": 16,
+    "onCompleteEffects": [
+      {
+        "key": "zodViltrumWarStage",
+        "type": "write-string",
+        "value": "resolved",
+        "operator": "set"
+      },
+      {
+        "key": "zodViltrumWarActive",
+        "type": "write-boolean",
+        "value": false,
+        "operator": "set"
+      },
+      {
+        "key": "activeArc",
+        "type": "write-string",
+        "value": "none",
+        "operator": "set"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "War of the Two Empires",
+        "objectiveId": "after"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "War of the Two Empires",
+        "objectiveId": "after"
+      }
+    ]
+  }
+}

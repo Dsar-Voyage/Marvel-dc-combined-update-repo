@@ -1,0 +1,32 @@
+{
+  "Fame: public deed": {
+    "name": "Fame: public deed",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "\\b([Ss]av|[Rr]escu|protec|evacu|[Ss]top(?! by| at| in)|defea|pull|carr|shiel|catch(?! up)|lift)"
+      },
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "\\b([Cc]ameras?|[Cc]rowd|[Ff]ilming|[Rr]eporter|[Nn]ews (crew|van)|[Vv]iral|[Bb]ystander)"
+      },
+      {
+        "type": "read-number",
+        "key": "fame",
+        "operator": "lessThan",
+        "value": 100
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "fame",
+        "operator": "add",
+        "value": 3
+      }
+    ]
+  }
+}

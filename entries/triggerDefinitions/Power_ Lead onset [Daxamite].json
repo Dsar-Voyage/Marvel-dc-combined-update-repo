@@ -1,0 +1,41 @@
+{
+  "Power: Lead onset [Daxamite]": {
+    "name": "Power: Lead onset [Daxamite]",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Daxamite"
+      },
+      {
+        "type": "read-boolean",
+        "key": "weakLead",
+        "operator": "equals",
+        "value": false
+      },
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "[Ll]ead"
+      },
+      {
+        "type": "story",
+        "query": "Lead is poisoning a Daxamite player character now: lead in the air, in a wound, in the room. Not when lead is only mentioned."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: lead poisoning is weakening the Daxamite character now. It gets worse while the exposure lasts and needs treatment or distance to stop."
+      },
+      {
+        "type": "write-boolean",
+        "key": "weakLead",
+        "operator": "set",
+        "value": true
+      }
+    ],
+    "scope": "player"
+  }
+}

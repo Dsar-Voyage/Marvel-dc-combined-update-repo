@@ -1,0 +1,48 @@
+{
+  "Offer: Kitchen Protection Gap": {
+    "name": "Offer: Kitchen Protection Gap",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "New York City"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Kitchen Protection Gap",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(5)$"
+      },
+      {
+        "type": "read-string",
+        "key": "lanes",
+        "operator": "regex",
+        "value": "\\|(street|civilian)\\|"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A Hell's Kitchen shopkeeper brings the party a worry now, in this scene: the shopkeeper slides a new, harsher collection note across the counter and says the old crew vanished overnight. The ask is to find who is filling the protection gap and decide what to do about it. The work is in Hell's Kitchen, New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Kitchen Protection Gap"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

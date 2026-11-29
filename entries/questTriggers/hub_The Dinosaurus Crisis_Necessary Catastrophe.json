@@ -1,0 +1,30 @@
+{
+  "hub/The Dinosaurus Crisis/Necessary Catastrophe": {
+    "name": "hub/The Dinosaurus Crisis/Necessary Catastrophe",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Necessary Catastrophe"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Dinosaurus Crisis",
+        "objectiveId": "catastrophe"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Dinosaurus Crisis",
+        "objectiveId": "catastrophe"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Dinosaurus Crisis",
+        "objectiveId": "judgment"
+      }
+    ]
+  }
+}

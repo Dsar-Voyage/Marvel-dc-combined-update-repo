@@ -1,0 +1,20 @@
+{
+  "chain/Rooftop Witness Run/The Informant Problem": {
+    "name": "chain/Rooftop Witness Run/The Informant Problem",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Rooftop Witness Run"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Informant Problem"
+      }
+    ]
+  }
+}

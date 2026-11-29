@@ -1,0 +1,145 @@
+{
+  "currencyName": "Credits",
+  "itemSlots": [
+    {
+      "slot": "head",
+      "category": "Armor",
+      "quantity": 1
+    },
+    {
+      "slot": "body",
+      "category": "Armor",
+      "quantity": 1
+    },
+    {
+      "slot": "legs",
+      "category": "Armor",
+      "quantity": 1
+    },
+    {
+      "slot": "feet",
+      "category": "Armor",
+      "quantity": 1
+    },
+    {
+      "slot": "hands",
+      "category": "Armor",
+      "quantity": 1
+    },
+    {
+      "slot": "Weapon",
+      "category": "Weapon",
+      "quantity": 2
+    },
+    {
+      "slot": "Tool",
+      "category": "Tool",
+      "quantity": 2
+    },
+    {
+      "slot": "Accessory",
+      "category": "Accessory",
+      "quantity": 3
+    }
+  ],
+  "itemCategories": [
+    "Currency",
+    "Armor",
+    "Weapon",
+    "Tool",
+    "Accessory",
+    "Consumable"
+  ],
+  "startingItems": [],
+  "itemValueVariation": 0.1,
+  "lootValueMultiplier": 1,
+  "lootValueVariability": 0.2,
+  "tiers": {
+    "common": {
+      "displayName": "Common",
+      "color": "#bcbcbc",
+      "description": "Civilian tools, basic weapons, first aid, street gear and clothing. Bonus caps: skill +3, max resource +10, damage +1, armor 20 for a body piece (head, hands, legs and feet take half). One bonus at most; ordinary items carry none.",
+      "rarityGuidance": "Everyday goods sold in shops and carried by street foes, civilians and rookies anywhere on Earth.",
+      "generationAllowed": true,
+      "valueRange": {
+        "min": 1,
+        "max": 150
+      },
+      "bonusPolicy": {
+        "initialMaximumPicks": 1
+      }
+    },
+    "uncommon": {
+      "displayName": "Uncommon",
+      "color": "#3fbf5f",
+      "description": "Faction gear, scanners, charms, alien components and police armor. Bonus caps: skill +5, max resource +15, damage +2, armor 50 for a body piece. Up to two bonuses.",
+      "rarityGuidance": "Issued by agencies, teams and gangs, or bought through specialists; dropped by named enemies and ordinary foes with real backing.",
+      "generationAllowed": true,
+      "valueRange": {
+        "min": 100,
+        "max": 1000
+      },
+      "bonusPolicy": {
+        "initialMaximumPicks": 2
+      }
+    },
+    "rare": {
+      "displayName": "Rare",
+      "color": "#2f8fff",
+      "description": "Working alien weapons, spell foci, vibranium-linked tools, advanced armor and restricted agency devices. Bonus caps: skill +8, max resource +20, attribute +1, damage +3, armor 100 for a body piece. Up to two bonuses. Crafting with a rare material (vibranium, uru, Nth metal, adamantium, promethium, Kree or Shi'ar alloys) makes Rare work on a success.",
+      "rarityGuidance": "Restricted or hard to source: named enemies and elites carry it, and it is crafted from rare materials on a success.",
+      "generationAllowed": true,
+      "valueRange": {
+        "min": 800,
+        "max": 8000
+      },
+      "bonusPolicy": {
+        "initialMaximumPicks": 2
+      }
+    },
+    "epic": {
+      "displayName": "Epic",
+      "color": "#a35cff",
+      "description": "Nth metal, power armor and named makers' enchanted weapons. Bonus caps: skill +10, max resource +30, attribute +1, damage +4, armor 150 for a body piece. Up to three bonuses. Rare materials make Epic work on a great or critical crafting success.",
+      "rarityGuidance": "One worthwhile piece from an elite or boss fight, or a great crafting result with rare materials.",
+      "generationAllowed": true,
+      "valueRange": {
+        "min": 5000,
+        "max": 50000
+      },
+      "bonusPolicy": {
+        "initialMaximumPicks": 3
+      }
+    },
+    "legendary": {
+      "displayName": "Legendary",
+      "color": "#ff9a2f",
+      "description": "Story-gated named gear and relics. Bonus caps: skill +12, max resource +40, attribute +2, damage +6, armor 200 for a body piece. Up to three bonuses. Only through a major story gate, a master's forge or a named maker; never ordinary loot or shop stock.",
+      "rarityGuidance": "Very rare: a major story gate, a master's forge or a named maker, never random loot.",
+      "generationAllowed": true,
+      "valueRange": {
+        "min": 40000,
+        "max": 400000
+      },
+      "bonusPolicy": {
+        "initialMaximumPicks": 3
+      }
+    },
+    "mythical": {
+      "displayName": "Mythical",
+      "color": "#ff4a4a",
+      "description": "World-scale artifacts under the Artifact and Relic Limits, such as Infinity Stones and Mjolnir. Bonus caps: skill +15, max resource +50, attribute +3, damage +8, armor 300 for a body piece. Up to three bonuses. Never loot, never crafted, never sold.",
+      "rarityGuidance": "Unique artifacts the world places deliberately; the narrator never generates a new one.",
+      "generationAllowed": false,
+      "valueRange": {
+        "min": 1000000,
+        "max": 10000000
+      },
+      "bonusPolicy": {
+        "initialMaximumPicks": 3
+      }
+    }
+  },
+  "tierGenerationEnabled": true,
+  "imageGenerationEnabled": true
+}

@@ -1,0 +1,30 @@
+{
+  "hub/The Invincible War/Five Breaches": {
+    "name": "hub/The Invincible War/Five Breaches",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Five Breaches"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Invincible War",
+        "objectiveId": "breaches"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Invincible War",
+        "objectiveId": "breaches"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Invincible War",
+        "objectiveId": "hunt"
+      }
+    ]
+  }
+}

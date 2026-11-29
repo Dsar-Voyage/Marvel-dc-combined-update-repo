@@ -1,0 +1,44 @@
+{
+  "Fame: word spreads": {
+    "name": "Fame: word spreads",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "\\b([Cc]heer(s|ed|ing)?\\b|[Aa]pplau|[Tt]rending|[Vv]iral|[Cc]hant|[Ss]elfie|[Aa]utograph)"
+      },
+      {
+        "type": "read-number",
+        "key": "fame",
+        "operator": "lessThan",
+        "value": 100
+      },
+      {
+        "type": "read-boolean",
+        "key": "fameTalk",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "fame",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "write-boolean",
+        "key": "fameTalk",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

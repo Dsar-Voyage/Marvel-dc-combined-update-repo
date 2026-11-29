@@ -1,0 +1,20 @@
+{
+  "chain/Break the H.I.V.E. Snatch Run/Trace the H.I.V.E. Paymaster": {
+    "name": "chain/Break the H.I.V.E. Snatch Run/Trace the H.I.V.E. Paymaster",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Break the H.I.V.E. Snatch Run"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Trace the H.I.V.E. Paymaster"
+      }
+    ]
+  }
+}

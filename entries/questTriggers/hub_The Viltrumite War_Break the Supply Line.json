@@ -1,0 +1,30 @@
+{
+  "hub/The Viltrumite War/Break the Supply Line": {
+    "name": "hub/The Viltrumite War/Break the Supply Line",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Break the Supply Line"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Viltrumite War",
+        "objectiveId": "front"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Viltrumite War",
+        "objectiveId": "front"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Viltrumite War",
+        "objectiveId": "viltrum"
+      }
+    ]
+  }
+}

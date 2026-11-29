@@ -1,0 +1,34 @@
+{
+  "Meter: Spectre new day": {
+    "name": "Meter: Spectre new day",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "day",
+        "operator": "greaterThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "trkSpectreDk",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-boolean",
+        "key": "dp1",
+        "operator": "notEquals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "trkSpectreDk",
+        "operator": "set",
+        "value": false
+      }
+    ],
+    "phase": "planning"
+  }
+}

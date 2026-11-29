@@ -1,0 +1,38 @@
+{
+  "Setup: start GDA Black-Site Escape": {
+    "name": "Setup: start GDA Black-Site Escape",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story-start",
+        "operator": "equals",
+        "value": "GDA Black-Site Escape"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "pace",
+        "operator": "set",
+        "value": "action"
+      },
+      {
+        "type": "write-string",
+        "key": "lanes",
+        "operator": "set",
+        "value": "|invincible|prison|"
+      },
+      {
+        "type": "time-of-day",
+        "operator": "set",
+        "value": "night"
+      },
+      {
+        "type": "write-string",
+        "key": "openAsk",
+        "operator": "set",
+        "value": "Resolve the black-site breach"
+      }
+    ]
+  }
+}

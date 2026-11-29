@@ -1,0 +1,20 @@
+{
+  "chain/Severed Head of a God/The Collector's Price": {
+    "name": "chain/Severed Head of a God/The Collector's Price",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Severed Head of a God"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Collector's Price"
+      }
+    ]
+  }
+}

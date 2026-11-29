@@ -1,0 +1,35 @@
+{
+  "Fame: tier Prominent": {
+    "name": "Fame: tier Prominent",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "fame",
+        "operator": "greaterThanOrEqual",
+        "value": 75
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Prominent"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the player is now one of the famous names. Their arrival changes a room, institutions court or watch them, and privacy takes work."
+      },
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Prominent"
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Notable"
+      }
+    ]
+  }
+}

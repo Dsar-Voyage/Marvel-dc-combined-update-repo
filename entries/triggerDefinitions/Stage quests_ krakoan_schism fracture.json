@@ -1,0 +1,55 @@
+{
+  "Stage quests: krakoan_schism fracture": {
+    "name": "Stage quests: krakoan_schism fracture",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "schismStage",
+        "operator": "equals",
+        "value": "fracture"
+      },
+      {
+        "type": "read-boolean",
+        "key": "krakoanSchismActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Resurrections We Don't Talk About",
+        "operator": "equals",
+        "value": "hidden"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A mutant on Krakoa brings the party a quiet concern now, in this scene: notes on several recent resurrections that came back identical in every measure yet act differently in ways hard to prove. The ask is to document the anomalies before the Quiet Council decides whether to acknowledge them. The work is on Krakoa. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: A messenger from the radical faction finds the party and invites them to a direct meeting, because the faction wants to make its case to someone who has not already decided. The messenger names a place on the island. The work is on Krakoa. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "story",
+        "instruction": "Narrator only: Emma Frost reaches the party privately, mind to mind: she knows how this ends if the Council does not move first, and she asks them to meet and hear a proposal the Council will not sanction. Her voice names a time and a quiet place on the island. The work is on Krakoa. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Resurrections We Don't Talk About"
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Splinter Speaks"
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Emma's Warning"
+      }
+    ]
+  }
+}

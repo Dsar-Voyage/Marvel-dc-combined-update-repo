@@ -1,0 +1,22 @@
+{
+  "Clock: day off": {
+    "name": "Clock: day off",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "dayTurn",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "dayTurn",
+        "operator": "set",
+        "value": false
+      }
+    ]
+  }
+}

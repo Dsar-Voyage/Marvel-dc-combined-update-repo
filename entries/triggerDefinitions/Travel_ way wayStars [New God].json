@@ -1,0 +1,21 @@
+{
+  "Travel: way wayStars [New God]": {
+    "name": "Travel: way wayStars [New God]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "New God"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayStars",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

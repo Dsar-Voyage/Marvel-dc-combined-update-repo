@@ -1,0 +1,21 @@
+{
+  "Travel: way wayStars [Human-Kryptonian Hybrid]": {
+    "name": "Travel: way wayStars [Human-Kryptonian Hybrid]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Human-Kryptonian Hybrid"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayStars",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

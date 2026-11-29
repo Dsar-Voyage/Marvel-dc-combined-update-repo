@@ -1,0 +1,20 @@
+{
+  "iw_ne_gathering_pivot": {
+    "beats": "The Infinity War has stopped being theoretical, and the mobilization becomes visible now, in this scene, wherever those caught up in it stand. The response arrives in person: a briefing escalates mid-sentence when new intel lands, an alliance request that would have been unthinkable last week arrives in writing and wants its answer on the spot, or Doctor Strange and Wong appear somewhere they would only appear if the situation were real. At least one concrete piece of intelligence lands in this scene: a Stone has moved, a Black Order signature has been confirmed, or a deep-space asset has gone silent in a pattern. Heroes from both communities are visibly taking positions, some mobilizing, some hedging, some going quiet. The default course, as pressure that can be changed: before the scene ends, someone with a stake in the response asks or expects those present to commit to a part of it, and what they ask for, bargain over or refuse shapes the role they end up holding.\n\nA hero or team party is pulled into the response directly, by Strange and Wong arriving where it stands or by the briefing it is already in. An agency or government party finds the alliance request on its own desk. A mystic party hears it first from the Sanctum. A cosmic party carries the deep-space silence in with it. A villain party is approached because the alliance needs what it has, or sees the mobilization as cover. A civilian or street-level party is in the room or on the street when the heroes start taking positions and is asked to help.\n\nThe event is complete when those at the centre of the scene have engaged with the mobilization and taken on a role in the response to Thanos.",
+    "title": "The Gathering",
+    "targetTurns": 12,
+    "onCompleteEffects": [
+      {
+        "key": "iw_ne_gathering_pivotDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "The alliance is forming. Take your role in it.",
+        "source": "objective"
+      }
+    ]
+  }
+}

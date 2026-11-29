@@ -1,0 +1,32 @@
+{
+  "Credits: mid": {
+    "name": "Credits: mid",
+    "scope": "player",
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "If this action spends money: the acting character holds fewer than 1,000 Credits. They can cover an ordinary purchase up to that amount; anything pricier is refused unless someone else pays. Only Credits the character holds, or money someone in the scene hands over, cover the difference."
+      }
+    ],
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "value": "\\b([Bb]uy|[Pp]ay|[Pp]urchas|[Bb]rib|[Rr]ent|[Hh]ir)(e|es|s|ing)?\\b(?! (attention|time|a visit))",
+        "operator": "regex"
+      },
+      {
+        "item": "Credits",
+        "type": "player-item",
+        "value": 100,
+        "operator": "greaterThanOrEqual"
+      },
+      {
+        "item": "Credits",
+        "type": "player-item",
+        "value": 1000,
+        "operator": "lessThan"
+      }
+    ]
+  }
+}

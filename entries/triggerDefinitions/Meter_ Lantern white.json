@@ -1,0 +1,32 @@
+{
+  "Meter: Lantern white": {
+    "name": "Meter: Lantern white",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "old(ing)? back|estrain|[Rr]est|[Cc]alm|onest|onfess|orgiv|echarg|[Oo]ath|ourage|et (him|her) go"
+      },
+      {
+        "type": "read-number",
+        "key": "trkLantern",
+        "operator": "greaterThanOrEqual",
+        "value": 10
+      },
+      {
+        "type": "action",
+        "query": "A Lantern ring bearer deliberately masters the emotion their ring channels instead of being mastered by it: holding back, calm, rest, honesty or confession, facing a fear, forgiving, letting someone go, warmth with the living, or recharging and saying their oath. Not when it is a pause before acting on the emotion, or they only say they are in control."
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "trkLantern",
+        "operator": "subtract",
+        "value": 10
+      }
+    ],
+    "scope": "player"
+  }
+}

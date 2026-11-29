@@ -1,0 +1,30 @@
+{
+  "hub/The Infinity War/The Eye's Keeper": {
+    "name": "hub/The Infinity War/The Eye's Keeper",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Eye's Keeper"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "time"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Infinity War",
+        "objectiveId": "time"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "space"
+      }
+    ]
+  }
+}

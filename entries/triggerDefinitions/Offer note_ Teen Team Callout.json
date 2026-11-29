@@ -1,0 +1,25 @@
+{
+  "Offer note: Teen Team Callout": {
+    "name": "Offer note: Teen Team Callout",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Teen Team Callout",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: Robot pings the party with a Teen Team alert about unusual activity and asks them to respond and handle it. The alert comes with a terse data packet and a rendezvous time. The work is at Guardians of the Globe Headquarters. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

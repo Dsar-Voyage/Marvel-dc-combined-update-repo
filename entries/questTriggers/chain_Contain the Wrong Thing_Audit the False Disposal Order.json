@@ -1,0 +1,20 @@
+{
+  "chain/Contain the Wrong Thing/Audit the False Disposal Order": {
+    "name": "chain/Contain the Wrong Thing/Audit the False Disposal Order",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Contain the Wrong Thing"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Audit the False Disposal Order"
+      }
+    ]
+  }
+}

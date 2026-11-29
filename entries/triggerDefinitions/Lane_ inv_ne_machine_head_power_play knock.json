@@ -1,0 +1,65 @@
+{
+  "Lane: inv_ne_machine_head_power_play knock": {
+    "name": "Lane: inv_ne_machine_head_power_play knock",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "laneWin",
+        "operator": "equals",
+        "value": "inv_ne_machine_head_power_play"
+      },
+      {
+        "type": "read-boolean",
+        "key": "knockInv",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "activeArc",
+        "operator": "regex",
+        "value": "^(none|due:.*)?$"
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "3"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: Machine Head's Power Play begins now, in this scene, where the party is."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "inv_ne_machine_head_power_play"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "inv_ne_machine_head_power_play"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Counter Machine Head's move on the city.",
+        "source": "objective"
+      },
+      {
+        "type": "write-string",
+        "key": "laneWin",
+        "operator": "set",
+        "value": "-inv_ne_machine_head_power_play"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schism_ne_fracture_declared": {
+    "beats": "Krakoa's internal dispute crosses, here and now, from private pressure into an organised fracture. At Council Clearing, with residents crowding the edge of the grass, Exodus or another radical voice presents specific failures: a name that was not resurrected, a gate that closed on the wrong side of a decision, a diplomatic bargain that traded a mutant life for outside stability. The case is not fabricated. The radical faction now operates openly inside Council spaces and frames its position as a mandate for mutant survival. The Quiet Council answers with a mix of authority and fear, and each member does it differently: one appeals to the amnesty, one to necessity, one refuses to speak. Both sides are still talking, and the talking is getting harder. Across the Habitat Ring ordinary residents begin deciding whom they trust and do it visibly, in where they eat, which gate they use and whose voice they answer. The default course, as pressure any party present can change: the argument does not stay a speech. It lands as a concrete gate, resurrection, security or diplomatic consequence on whoever stands nearest: a queue that used to be automatic and now cannot be skipped, a friend whose priority just shifted, a Splinter operative asking for an assist, a Council member requesting a witness. Each side makes its first demand.\n\nA mutant hero or X-Men party is in the crowd or is asked by a Council member to stand witness. A villain or Brotherhood-leaning party is the one the Splinter operative turns to for the assist. A civilian or human envoy party feels it through the queue, the gate or the friend. A party off the island is pulled back by the consequence itself: the gate it uses demands a new permission, or the name on the resurrection list is someone it knows.\n\nThe event is complete when one side's first demand has been helped, challenged, investigated or refused in this scene, and the fracture has filed that response under the name of whoever gave it.",
+    "title": "The Argument Becomes a Faction",
+    "targetTurns": 24,
+    "onCompleteEffects": [
+      {
+        "key": "schismDeclared",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Krakoan Schism",
+        "objectiveId": "fracture"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Krakoan Schism",
+        "objectiveId": "fracture"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Krakoan Schism",
+        "objectiveId": "stand"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Krakoan Schism",
+        "objectiveId": "break"
+      }
+    ]
+  }
+}

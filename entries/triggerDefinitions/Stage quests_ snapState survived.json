@@ -1,0 +1,31 @@
+{
+  "Stage quests: snapState survived": {
+    "name": "Stage quests: snapState survived",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "snapState",
+        "operator": "equals",
+        "value": "survived"
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Long Road",
+        "operator": "equals",
+        "value": "hidden"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A fellow survivor asks the party to help those who remained after the snap build a working life together and keep the push to bring the vanished back alive. The ask comes over coffee in a half-empty diner. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Long Road"
+      }
+    ]
+  }
+}

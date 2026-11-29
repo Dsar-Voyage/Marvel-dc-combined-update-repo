@@ -1,0 +1,53 @@
+{
+  "Meter: Lantern dark [Blue Lantern Bearer]": {
+    "name": "Meter: Lantern dark [Blue Lantern Bearer]",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Blue Lantern Bearer"
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "romis|veryone will|o one (dies|will)|[Ff]lood|nleash|ull power|ollow me|eal (them all|everyone)"
+      },
+      {
+        "type": "read-boolean",
+        "key": "trkLanternDk",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-number",
+        "key": "trkLantern",
+        "operator": "lessThanOrEqual",
+        "value": 80
+      },
+      {
+        "type": "action",
+        "query": "The Blue Lantern ring bearer, by their own choice, gives themselves over to hope past reason: promising rescues no one can deliver, flooding people with hope they did not ask for, or leading others into danger on the glow alone. Not when they offer honest hope, heal someone who wants it, or only talk about hope."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the emotional entity behind this ring pulls harder on its bearer with this choice. Show it at the edges (the light running brighter than the bearer meant, the emotion arriving before the thought), never as a number."
+      },
+      {
+        "type": "write-number",
+        "key": "trkLantern",
+        "operator": "add",
+        "value": 20
+      },
+      {
+        "type": "write-boolean",
+        "key": "trkLanternDk",
+        "operator": "set",
+        "value": true
+      }
+    ],
+    "scope": "player"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "Event: age": {
+    "name": "Event: age",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "notEquals",
+        "value": ""
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThan",
+        "value": 60
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "add",
+        "value": 1
+      }
+    ],
+    "phase": "planning"
+  }
+}

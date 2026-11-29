@@ -1,0 +1,37 @@
+{
+  "Meter: Speed white": {
+    "name": "Meter: Speed white",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Speed Force"
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[Ss]low|[Rr]est|[Ss]top| eat|Eat|[Mm]eal|[Ss]leep|reath|[Gg]round|[Ww]alk|old (his|her) hand"
+      },
+      {
+        "type": "read-number",
+        "key": "trkSpeed",
+        "operator": "greaterThanOrEqual",
+        "value": 10
+      },
+      {
+        "type": "action",
+        "query": "The speedster deliberately slows down or anchors themselves: rest, food, sleep, walking at normal speed, time with someone at their tempo, or accepting a limit. Not when it is a pause before a burst, or they only say they will slow down."
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "trkSpeed",
+        "operator": "subtract",
+        "value": 10
+      }
+    ],
+    "scope": "player"
+  }
+}

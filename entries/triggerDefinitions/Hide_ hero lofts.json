@@ -1,0 +1,39 @@
+{
+  "Hide: hero lofts": {
+    "name": "Hide: hero lofts",
+    "effects": [
+      {
+        "type": "location-hidden",
+        "value": true,
+        "location": "Happy Harbor Bunker",
+        "operator": "set"
+      },
+      {
+        "type": "location-hidden",
+        "value": true,
+        "location": "Metropolis Beacon Loft",
+        "operator": "set"
+      },
+      {
+        "type": "location-hidden",
+        "value": true,
+        "location": "New York Riverside Garage",
+        "operator": "set"
+      },
+      {
+        "type": "location-hidden",
+        "value": true,
+        "location": "San Francisco Workshop Loft",
+        "operator": "set"
+      }
+    ],
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story-start",
+        "value": "MP Start - New Hero Group",
+        "operator": "notEquals"
+      }
+    ]
+  }
+}

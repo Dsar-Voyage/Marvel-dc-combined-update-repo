@@ -1,0 +1,26 @@
+{
+  "Level: Human-Kryptonian Hybrid": {
+    "name": "Level: Human-Kryptonian Hybrid",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Human-Kryptonian Hybrid"
+      },
+      {
+        "type": "player-level",
+        "operator": "lessThan",
+        "value": 10
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-level",
+        "operator": "set",
+        "value": 10
+      }
+    ],
+    "scope": "player"
+  }
+}

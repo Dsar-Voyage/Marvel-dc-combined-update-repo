@@ -1,0 +1,20 @@
+{
+  "chain/Echoes Through Time/Mordo's Reckoning": {
+    "name": "chain/Echoes Through Time/Mordo's Reckoning",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Echoes Through Time"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Mordo's Reckoning"
+      }
+    ]
+  }
+}

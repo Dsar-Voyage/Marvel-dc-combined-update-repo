@@ -1,0 +1,48 @@
+{
+  "Stage: infinity doom": {
+    "name": "Stage: infinity doom",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "infinityWarActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Orb's Vault"
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "1"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "iw_ne_doom_arrives"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "iw_ne_doom_arrives"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Find out what Doom wants with the Stones.",
+        "source": "objective"
+      }
+    ]
+  }
+}

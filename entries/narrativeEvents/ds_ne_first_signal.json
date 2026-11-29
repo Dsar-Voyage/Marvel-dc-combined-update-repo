@@ -1,0 +1,29 @@
+{
+  "ds_ne_first_signal": {
+    "beats": "The Darkseid arc is active, and the first sign shows at ground level, on a street in Detroit such as the North Blocks. Far above, on the Watchtower, a coordinated pattern of suppressed signals has registered from three sectors at once, something preventing communication from those places rather than disrupting it, and Batman, who has been quietly tracking Apokolips scouting traces for weeks, is at the display without looking surprised. The player characters are almost certainly not in that room. They meet the pattern from its edge: physical evidence on their own street that matches a signature nobody official will name, a contact who works a relay and has stopped answering, a League responder canvassing the block with questions that are too specific, or a news item being corrected in real time. If they do hold a seat on the Watchtower, the scene runs there instead. The default course, as pressure the player characters can change: the official story settles on something ordinary, the canvasser moves on, and the evidence is cleared away unless someone puts one piece of the pattern together with their own hands before anyone confirms it.\n\nA civilian or street-level party has the scorch on its own road and neighbours arguing about what it was. A hero or team party is asked one too-specific question by the canvasser and notices what it implies. An agency or government party sees a report it filed come back corrected. A villain party finds its own channels gone dead in the same sectors and wants to know who cut them. A Watchtower party is at the display with Batman and the three silent sectors. A party away from Detroit meets the pattern as news, a dead relay or a corrected headline, and enters this scene when it chooses to follow it.\n\nThe event is complete when the player characters have connected what they saw to the larger suppressed-signal pattern and committed to a response: reporting it, chasing it, protecting someone, or keeping it to themselves.",
+    "title": "Watchtower Alert",
+    "targetTurns": 24,
+    "onCompleteEffects": [
+      {
+        "type": "quest-init",
+        "value": "Grid Seven-Nine",
+        "operator": "set"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Darkseid Invasion",
+        "objectiveId": "signal"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Darkseid Invasion",
+        "objectiveId": "signal"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Darkseid Invasion",
+        "objectiveId": "front"
+      }
+    ]
+  }
+}

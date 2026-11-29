@@ -1,0 +1,48 @@
+{
+  "Offer: Fund the Crew": {
+    "name": "Offer: Fund the Crew",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Gotham City"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Fund the Crew",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(5)$"
+      },
+      {
+        "type": "read-string",
+        "key": "lanes",
+        "operator": "regex",
+        "value": "\\|(villain|mp)\\|"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A fence the crew has used before slides the party a tip on a Gotham score that could cover operating cash, and asks if they want it for a cut; the tip hints someone else expected to profit from the same job. The address is written on a matchbook. The work is in Gotham City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Fund the Crew"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

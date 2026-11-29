@@ -1,0 +1,36 @@
+{
+  "Setup: Handoff: hybrid maturation [Viltrumite-Human Hybrid]": {
+    "name": "Setup: Handoff: hybrid maturation [Viltrumite-Human Hybrid]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Viltrumite-Human Hybrid"
+      },
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Adult"
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Hybrid Maturation"
+      },
+      {
+        "type": "game-tick",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Hybrid Maturation"
+      }
+    ],
+    "scope": "player"
+  }
+}

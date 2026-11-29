@@ -1,0 +1,20 @@
+{
+  "chain/Doom Strikes/Aftermath of Xandar": {
+    "name": "chain/Doom Strikes/Aftermath of Xandar",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Doom Strikes"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Aftermath of Xandar"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "MP: sides may split [Civil War]": {
+    "name": "MP: sides may split [Civil War]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "lanes",
+        "operator": "contains",
+        "value": "|mp|"
+      },
+      {
+        "type": "read-boolean",
+        "key": "civilWarActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: in this party each player may choose a different side of the Registration Act. The arc accepts any outcome; let each player's choice stand for their own character."
+      }
+    ]
+  }
+}

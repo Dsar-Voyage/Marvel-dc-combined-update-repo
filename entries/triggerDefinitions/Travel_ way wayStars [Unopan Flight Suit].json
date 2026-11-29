@@ -1,0 +1,22 @@
+{
+  "Travel: way wayStars [Unopan Flight Suit]": {
+    "name": "Travel: way wayStars [Unopan Flight Suit]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Unopan Flight Suit",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayStars",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

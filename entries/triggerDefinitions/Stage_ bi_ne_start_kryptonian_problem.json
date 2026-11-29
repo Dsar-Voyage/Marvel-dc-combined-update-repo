@@ -1,0 +1,48 @@
+{
+  "Stage: bi_ne_start_kryptonian_problem": {
+    "name": "Stage: bi_ne_start_kryptonian_problem",
+    "recurring": false,
+    "conditions": [
+      {
+        "key": "brainiacInvasionActive",
+        "type": "read-boolean",
+        "value": true,
+        "operator": "equals"
+      },
+      {
+        "type": "quests-completed",
+        "value": "Drone Pattern",
+        "operator": "contains"
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "5"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "bi_ne_kryptonian_problem"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "bi_ne_kryptonian_problem"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Hear Kara out and decide what to do with what she knows.",
+        "source": "objective"
+      }
+    ]
+  }
+}

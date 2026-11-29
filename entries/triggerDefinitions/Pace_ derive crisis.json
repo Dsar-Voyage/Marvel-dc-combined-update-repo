@@ -1,0 +1,28 @@
+{
+  "Pace: derive crisis": {
+    "name": "Pace: derive crisis",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "paceReady",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "crisisOK",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

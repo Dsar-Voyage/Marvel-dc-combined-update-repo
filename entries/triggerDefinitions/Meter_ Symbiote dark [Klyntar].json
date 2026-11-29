@@ -1,0 +1,53 @@
+{
+  "Meter: Symbiote dark [Klyntar]": {
+    "name": "Meter: Symbiote dark [Klyntar]",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Klyntar"
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[Ff]eed|evour|[Ee]at (him|her)|[Bb]ite|[Tt]ear|[Kk]ill|[Mm]aim|unger|et (it|the) |[Ww]e (are|want)"
+      },
+      {
+        "type": "read-boolean",
+        "key": "trkSymbioteDk",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-number",
+        "key": "trkSymbiote",
+        "operator": "lessThanOrEqual",
+        "value": 80
+      },
+      {
+        "type": "action",
+        "query": "The symbiote's host, or the Klyntar itself, by their own choice gives in to the hunger: feeding on or devouring someone, killing or maiming for its own sake, escalating violence past need, or letting the other take over. Not when they fight hard but in proportion, protect someone, restrain an enemy, or only talk about the hunger."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the symbiote's hunger grows with this choice. Show it at the edges (the mass moving a beat early, a \"we\" that slips out, an appetite the people nearby notice), never as a number."
+      },
+      {
+        "type": "write-number",
+        "key": "trkSymbiote",
+        "operator": "add",
+        "value": 20
+      },
+      {
+        "type": "write-boolean",
+        "key": "trkSymbioteDk",
+        "operator": "set",
+        "value": true
+      }
+    ],
+    "scope": "player"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "Detect: brainiac_player_escaped": {
+    "name": "Detect: brainiac_player_escaped",
+    "recurring": false,
+    "conditions": [
+      {
+        "key": "brainiacCaptured",
+        "type": "read-boolean",
+        "value": true,
+        "operator": "equals"
+      },
+      {
+        "type": "story",
+        "query": "The player has escaped a Brainiac bottle, broken out of the specimen archive, been recovered from the ship, or has otherwise regained freedom of movement after being collected."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "The player is free of Brainiac's collection. They carry rare intel — internal layouts, the names of other specimens, the specific blind spot they exploited. The escape itself is data Brainiac did not have, and that has its own value to anyone fighting him next."
+      },
+      {
+        "key": "brainiacCaptured",
+        "type": "write-boolean",
+        "value": false,
+        "operator": "set"
+      }
+    ]
+  }
+}

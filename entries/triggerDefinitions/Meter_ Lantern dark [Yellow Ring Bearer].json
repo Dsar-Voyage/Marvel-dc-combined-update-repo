@@ -1,0 +1,53 @@
+{
+  "Meter: Lantern dark [Yellow Ring Bearer]": {
+    "name": "Meter: Lantern dark [Yellow Ring Bearer]",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Yellow Ring Bearer"
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "errif|[Ss]car(e|ing)|[Ff]ear|hreat|ntimidat|ortur|[Cc]age|[Cc]rush|unish|anic|[Kk]neel"
+      },
+      {
+        "type": "read-boolean",
+        "key": "trkLanternDk",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-number",
+        "key": "trkLantern",
+        "operator": "lessThanOrEqual",
+        "value": 80
+      },
+      {
+        "type": "action",
+        "query": "The Yellow ring bearer, by their own choice, rules through terror: terrifying, torturing or threatening people past need, caging them in their worst fears, or treating anyone who flinches as a threat. Not when they use fear constructs in proportion in a fair fight, protect someone, or only talk about fear."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the emotional entity behind this ring pulls harder on its bearer with this choice. Show it at the edges (the light running brighter than the bearer meant, the emotion arriving before the thought), never as a number."
+      },
+      {
+        "type": "write-number",
+        "key": "trkLantern",
+        "operator": "add",
+        "value": 20
+      },
+      {
+        "type": "write-boolean",
+        "key": "trkLanternDk",
+        "operator": "set",
+        "value": true
+      }
+    ],
+    "scope": "player"
+  }
+}

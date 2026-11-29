@@ -1,0 +1,42 @@
+{
+  "Offer: Krakoan Gate Denial": {
+    "name": "Offer: Krakoan Gate Denial",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Krakoa"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Krakoan Gate Denial",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(0|1|2|3|4|5|6|7)$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A mutant family turned away at a Krakoan gate asks the party to help learn why they were denied sanctuary, since no one on either side will explain. The children sit on their luggage beside the gate. The work is on Krakoa. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Krakoan Gate Denial"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

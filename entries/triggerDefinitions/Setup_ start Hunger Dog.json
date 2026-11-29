@@ -1,0 +1,38 @@
+{
+  "Setup: start Hunger Dog": {
+    "name": "Setup: start Hunger Dog",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story-start",
+        "operator": "equals",
+        "value": "Hunger Dog"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "pace",
+        "operator": "set",
+        "value": "calm"
+      },
+      {
+        "type": "write-string",
+        "key": "lanes",
+        "operator": "set",
+        "value": "|cosmic|civilian|"
+      },
+      {
+        "type": "time-of-day",
+        "operator": "set",
+        "value": "morning"
+      },
+      {
+        "type": "write-string",
+        "key": "openAsk",
+        "operator": "set",
+        "value": "Keep your bunk and ration card through the week without a Parademon noticing you"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "Setup: Handoff: Viltrumite lineage [Viltrumite Hybrid]": {
+    "name": "Setup: Handoff: Viltrumite lineage [Viltrumite Hybrid]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Viltrumite Hybrid"
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Viltrumite Lineage"
+      },
+      {
+        "type": "game-tick",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Viltrumite Lineage"
+      }
+    ],
+    "scope": "player"
+  }
+}

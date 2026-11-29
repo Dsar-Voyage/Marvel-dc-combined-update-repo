@@ -1,0 +1,25 @@
+{
+  "Offer note: The Orb's Vault": {
+    "name": "Offer note: The Orb's Vault",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "The Orb's Vault",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A Nova Corps officer's call reaches the party as the Black Order breaches the vault holding the Orb, asking them to help hold it alongside the Corps. Alarms pulse red along the vault corridor behind the officer. The work is at Xandar Prime. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

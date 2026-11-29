@@ -1,0 +1,25 @@
+{
+  "Offer note: Break the Supply Line": {
+    "name": "Offer note: Break the Supply Line",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Break the Supply Line",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A Coalition field commander brings the party a strike request now, in this scene: an encrypted burst arrives with charts of a Viltrumite supply corridor its commanders think is untouchable. The ask is to break one strategic supply or reinforcement line. The work is in the Viltrumite Warship Dominion, near Earth orbit. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "chain/Clear the Watchlist Mix-Up/Break the H.I.V.E. Snatch Run": {
+    "name": "chain/Clear the Watchlist Mix-Up/Break the H.I.V.E. Snatch Run",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Clear the Watchlist Mix-Up"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Break the H.I.V.E. Snatch Run"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "Power: Red Kryptonite recovery": {
+    "name": "Power: Red Kryptonite recovery",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "weakRedK",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "story",
+        "query": "The red or black Kryptonite's effect on the Kryptonian player character has ended or been removed."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the red or black Kryptonite effect has worn off. The Kryptonian character is themselves again, with whatever it cost them."
+      },
+      {
+        "type": "write-boolean",
+        "key": "weakRedK",
+        "operator": "set",
+        "value": false
+      }
+    ],
+    "scope": "player"
+  }
+}

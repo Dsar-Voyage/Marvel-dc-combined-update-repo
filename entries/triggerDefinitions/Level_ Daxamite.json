@@ -1,0 +1,26 @@
+{
+  "Level: Daxamite": {
+    "name": "Level: Daxamite",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Daxamite"
+      },
+      {
+        "type": "player-level",
+        "operator": "lessThan",
+        "value": 10
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-level",
+        "operator": "set",
+        "value": 10
+      }
+    ],
+    "scope": "player"
+  }
+}

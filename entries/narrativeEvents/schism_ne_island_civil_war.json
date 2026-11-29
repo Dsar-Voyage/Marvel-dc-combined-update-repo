@@ -1,0 +1,30 @@
+{
+  "schism_ne_island_civil_war": {
+    "beats": "Krakoa now operates as two competing power structures sharing one living island, and the race is on in this scene. This is not a generic battlefield and not the Council's war against the Splinter: both factions are racing to control the systems that make Krakoa livable. The contested surfaces are the gates at Gateway Grove (which faction's coordinates get honoured today), the medical bays of the Healing Bloom (who is triaged first when both factions are wounded from the same incident), food and housing logistics in the Habitat Ring, the resurrection queue, intelligence access, and the personal relationships that used to be neutral and are not now. Everyone on the island acts from a clear factional alignment. The island itself is unhappy and expresses it. The default course, as pressure any party present can change: each side takes one system by morning and dares the other to take it back, and anyone who has not committed is squeezed from both directions.\n\nPrior alignment changes who opens doors and who assumes betrayal: a Council-aligned party finds splinter routes closed and learns what the Council actually asks in return; a splinter-aligned party finds the reverse; a neutral party can stay neutral, and that becomes expensive fast. A civilian or human envoy party lives the race through food, housing and triage. A party away from the island hears that the gates are being seized and comes back by choosing to, through whichever side holds the gate it uses.\n\nThe event is complete when a decisive operation has been committed to, for one faction, against both, or along an earned third path, and the island has responded to that commitment.",
+    "title": "Two Krakoas",
+    "targetTurns": 28,
+    "onCompleteEffects": [
+      {
+        "key": "schism_ne_island_civil_warDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Krakoan Schism",
+        "objectiveId": "two"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Krakoan Schism",
+        "objectiveId": "two"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Krakoan Schism",
+        "objectiveId": "count"
+      }
+    ]
+  }
+}

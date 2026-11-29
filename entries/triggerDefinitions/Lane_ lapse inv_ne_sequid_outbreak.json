@@ -1,0 +1,27 @@
+{
+  "Lane: lapse inv_ne_sequid_outbreak": {
+    "name": "Lane: lapse inv_ne_sequid_outbreak",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "laneWin",
+        "operator": "equals",
+        "value": "inv_ne_sequid_outbreak"
+      },
+      {
+        "type": "day",
+        "operator": "greaterThanOrEqual",
+        "value": 36
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "laneWin",
+        "operator": "set",
+        "value": "-inv_ne_sequid_outbreak"
+      }
+    ]
+  }
+}

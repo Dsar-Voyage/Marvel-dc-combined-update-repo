@@ -1,0 +1,76 @@
+{
+  "Role: become Criminal": {
+    "name": "Role: become Criminal",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Criminal"
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "([Bb]ecom|[Vv]ow|[Ss]wear|[Cc]hoos|[Ee]mbrac|[Tt]urn)\\w*\\b.{0,30}(crim(e|inal)|outlaw)"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 5
+      },
+      {
+        "type": "read-boolean",
+        "key": "roleLock",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "action",
+        "query": "In this action the player deliberately and lastingly commits to a criminal life in this world: working outside the law for gain or survival, with crews, fences and jobs, and accepting that police files and heroes will follow. It is a turning point in who the character is. Not when it is a joke, a boast or a threat, a cover story, a disguise or an undercover job, a plan or a wish for later, a single crime or a single good deed, or a label other people put on them."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: this action is a turning point in who the player character is. From now on they live as a criminal, someone who makes their living outside the law. Show the decision in this scene with its weight: what they leave behind, what they take on, and how the people present take it. Do not settle the world's answer now. Over the following days the world catches up in ways that fit the move, through the press, agencies, heroes, the underworld and family, each in its own time. Never mention game mechanics, the character sheet or trait names."
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Hero"
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Anti-Hero"
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Super-Villain"
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Civilian"
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Anomaly"
+      },
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Criminal"
+      },
+      {
+        "type": "write-boolean",
+        "key": "roleLock",
+        "operator": "set",
+        "value": true
+      }
+    ],
+    "scope": "player"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "Detect: darkseid_player_captured": {
+    "name": "Detect: darkseid_player_captured",
+    "recurring": false,
+    "conditions": [
+      {
+        "key": "darkseidInvasionActive",
+        "type": "read-boolean",
+        "value": true,
+        "operator": "equals"
+      },
+      {
+        "type": "story",
+        "query": "The player is taken prisoner by Apokolips forces or Darkseid-aligned agents during the invasion: carried off or locked up, not merely beaten. Not when the player is only knocked down or unconscious where they fell, nearly taken, or still fighting free, or when someone else is taken."
+      },
+      {
+        "key": "darkseidCaptured",
+        "type": "read-boolean",
+        "value": false,
+        "operator": "equals"
+      },
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "[Pp]risoner|[Cc]aptur|[Hh]olding (block|cell)|carried off|locked"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "The player has been captured. They wake in an Apokolips holding block or a converted Earth facility under Parademon control. The invasion is ongoing — they can hear it. They have freedom of movement within their containment. Rebellion cells are operating nearby. Escape, contact with resistance, or cooperation with other prisoners are the available paths. Mister Miracle broke out of Apokolips itself. The player has better odds than they think."
+      },
+      {
+        "key": "darkseidCaptured",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "Stage: brainiac_repelled": {
+    "name": "Stage: brainiac_repelled",
+    "recurring": false,
+    "conditions": [
+      {
+        "key": "brainiacInvasionActive",
+        "type": "read-boolean",
+        "value": true,
+        "operator": "equals"
+      },
+      {
+        "key": "brainiacArcStage",
+        "type": "read-string",
+        "value": "repelled",
+        "operator": "equals"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Brainiac's ship is driven off or destroyed. Bottled cities that were recovered are restored. Cities that were not recovered remain missing — their recovery is a persistent arc hook available for future play. Earth is physically intact but the data Brainiac collected exists somewhere in the universe. Kryptonian characters feel this personally: Brainiac has done this before, to Krypton, and now to Earth. That does not end with the ship leaving."
+      },
+      {
+        "key": "brainiacInvasionActive",
+        "type": "write-boolean",
+        "value": false,
+        "operator": "set"
+      },
+      {
+        "key": "crisesResolved",
+        "type": "write-number",
+        "value": 1,
+        "operator": "add"
+      },
+      {
+        "key": "lastArcResolved",
+        "type": "write-string",
+        "value": "Brainiac Collection",
+        "operator": "set"
+      },
+      {
+        "key": "activeArc",
+        "type": "write-string",
+        "value": "none",
+        "operator": "set"
+      }
+    ]
+  }
+}

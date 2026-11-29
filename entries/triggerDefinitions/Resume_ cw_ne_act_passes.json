@@ -1,0 +1,54 @@
+{
+  "Resume: cw_ne_act_passes": {
+    "name": "Resume: cw_ne_act_passes",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "cw_ne_act_passes",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": "cw_ne_act_passes"
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "ne_rs_cw_ne_act_passes",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"The Act Passes\" resumes now, in this scene."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "cw_ne_act_passes"
+      },
+      {
+        "type": "write-boolean",
+        "key": "ne_rs_cw_ne_act_passes",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

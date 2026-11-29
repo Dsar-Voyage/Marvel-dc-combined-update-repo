@@ -1,0 +1,20 @@
+{
+  "chain/Beat the Rival Stringers/Bring Back the Front Page": {
+    "name": "chain/Beat the Rival Stringers/Bring Back the Front Page",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Beat the Rival Stringers"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Bring Back the Front Page"
+      }
+    ]
+  }
+}

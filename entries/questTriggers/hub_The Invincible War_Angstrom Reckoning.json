@@ -1,0 +1,30 @@
+{
+  "hub/The Invincible War/Angstrom Reckoning": {
+    "name": "hub/The Invincible War/Angstrom Reckoning",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Angstrom Reckoning"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Invincible War",
+        "objectiveId": "reckoning"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Invincible War",
+        "objectiveId": "reckoning"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Invincible War",
+        "objectiveId": "face"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "Offer: After the Smoke": {
+    "name": "Offer: After the Smoke",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Metropolis"
+      },
+      {
+        "type": "quest-status",
+        "questId": "After the Smoke",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(0|3|6)$"
+      },
+      {
+        "type": "day",
+        "operator": "greaterThanOrEqual",
+        "value": 5
+      },
+      {
+        "type": "read-number",
+        "key": "crisesResolved",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A reporter who covered the recent crisis catches the party with a folder of irregularities, someone who profited too cleanly, responded too slowly or knew too early, and asks them to find out who benefited, enabled or foresaw it. The folder bristles with flagged timestamps. The work is in Metropolis. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "After the Smoke"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

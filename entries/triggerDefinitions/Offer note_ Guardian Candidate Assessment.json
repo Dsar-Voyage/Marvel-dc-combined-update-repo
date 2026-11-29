@@ -1,0 +1,25 @@
+{
+  "Offer note: Guardian Candidate Assessment": {
+    "name": "Offer note: Guardian Candidate Assessment",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Guardian Candidate Assessment",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A Guardians of the Globe recruiter brings the party a tryout invitation now, in this scene: a message offers them a slot in the next practical assessment for new candidates. The ask is to complete the tryout scenario and show what they can do under pressure. The work is at Guardians of the Globe Headquarters, Chicago. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

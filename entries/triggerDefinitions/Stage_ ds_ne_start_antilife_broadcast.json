@@ -1,0 +1,49 @@
+{
+  "Stage: ds_ne_start_antilife_broadcast": {
+    "name": "Stage: ds_ne_start_antilife_broadcast",
+    "recurring": false,
+    "conditions": [
+      {
+        "key": "darkseidInvasionActive",
+        "type": "read-boolean",
+        "value": true,
+        "operator": "equals"
+      },
+      {
+        "key": "darkseidArcStage",
+        "type": "read-string",
+        "value": "antilife",
+        "operator": "equals"
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "5"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "ds_ne_antilife_broadcast"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "ds_ne_antilife_broadcast"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Survive the Anti-Life broadcast and help who you can.",
+        "source": "objective"
+      }
+    ]
+  }
+}

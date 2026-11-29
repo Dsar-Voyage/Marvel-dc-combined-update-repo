@@ -1,0 +1,25 @@
+{
+  "Offer note: Whispers in the Static": {
+    "name": "Offer note: Whispers in the Static",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Whispers in the Static",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A contact who listens to signals brings the party a lead now, in this scene: a recording of leaking HYDRA chatter, running on stolen Stark and LexCorp tech, hunting the Mind Stone and Vision. The ask is to trace the signal to its cell and learn what they have and who buys from them. The work is in New York City. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

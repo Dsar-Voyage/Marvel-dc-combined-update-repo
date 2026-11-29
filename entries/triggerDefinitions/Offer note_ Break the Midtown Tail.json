@@ -1,0 +1,25 @@
+{
+  "Offer note: Break the Midtown Tail": {
+    "name": "Offer note: Break the Midtown Tail",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Break the Midtown Tail",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: The crew tailing the party brings the problem to them now, in this scene: the same faces turn up at the next corner and a car slows alongside, done with being subtle. The choice is to beat, evade or outplay them before they take the package back. The work is in Midtown Manhattan, New York City. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

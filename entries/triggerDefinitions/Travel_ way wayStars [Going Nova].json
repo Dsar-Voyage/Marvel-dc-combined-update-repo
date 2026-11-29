@@ -1,0 +1,21 @@
+{
+  "Travel: way wayStars [Going Nova]": {
+    "name": "Travel: way wayStars [Going Nova]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Going Nova"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayStars",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

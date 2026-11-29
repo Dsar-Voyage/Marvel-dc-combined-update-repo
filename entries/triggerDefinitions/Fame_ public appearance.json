@@ -1,0 +1,39 @@
+{
+  "Fame: public appearance": {
+    "name": "Fame: public appearance",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "\\b([Ii]nterview|[Pp]ress conf|[Ss]peech to|[Aa]nnounc|[Ll]ivestr|[Aa]utograph|[Ss]elfie)"
+      },
+      {
+        "type": "read-number",
+        "key": "fame",
+        "operator": "lessThan",
+        "value": 100
+      },
+      {
+        "type": "read-boolean",
+        "key": "fameTalk",
+        "operator": "notEquals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-number",
+        "key": "fame",
+        "operator": "add",
+        "value": 2
+      },
+      {
+        "type": "write-boolean",
+        "key": "fameTalk",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

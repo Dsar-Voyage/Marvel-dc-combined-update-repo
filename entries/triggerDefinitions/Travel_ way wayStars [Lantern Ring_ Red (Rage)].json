@@ -1,0 +1,21 @@
+{
+  "Travel: way wayStars [Lantern Ring: Red (Rage)]": {
+    "name": "Travel: way wayStars [Lantern Ring: Red (Rage)]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Lantern Ring: Red (Rage)"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayStars",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

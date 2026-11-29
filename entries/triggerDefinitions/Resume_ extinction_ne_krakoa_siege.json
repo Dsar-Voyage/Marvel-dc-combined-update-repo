@@ -1,0 +1,54 @@
+{
+  "Resume: extinction_ne_krakoa_siege": {
+    "name": "Resume: extinction_ne_krakoa_siege",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "extinction_ne_krakoa_siege",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": "extinction_ne_krakoa_siege"
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "ne_rs_extinction_ne_krakoa_siege",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"The Island Falls\" resumes now, in this scene."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "extinction_ne_krakoa_siege"
+      },
+      {
+        "type": "write-boolean",
+        "key": "ne_rs_extinction_ne_krakoa_siege",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

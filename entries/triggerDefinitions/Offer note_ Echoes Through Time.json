@@ -1,0 +1,25 @@
+{
+  "Offer note: Echoes Through Time": {
+    "name": "Offer note: Echoes Through Time",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Echoes Through Time",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: Doctor Strange asks the party to be a second pair of eyes on the futures he scouted with the Eye of Agamotto and tell him what he may have missed. His message arrives as a ring of light at their feet. The work is at the Sanctum Sanctorum, New York City. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

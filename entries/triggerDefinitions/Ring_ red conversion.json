@@ -1,0 +1,41 @@
+{
+  "Ring: red conversion": {
+    "name": "Ring: red conversion",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Survive the Blood Trial"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the blood trial is done and the Red Lantern ring is offered to the character who survived it. It takes them only if they accept it, and it replaces any ring they wore."
+      },
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Red Ring Bearer"
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Green Lantern Bearer"
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Yellow Ring Bearer"
+      },
+      {
+        "type": "known-entity",
+        "entity": "Red Lantern Corps",
+        "operator": "set",
+        "value": true
+      }
+    ],
+    "scope": "player"
+  }
+}

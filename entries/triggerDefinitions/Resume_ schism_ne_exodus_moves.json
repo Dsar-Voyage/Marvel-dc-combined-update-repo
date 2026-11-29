@@ -1,0 +1,54 @@
+{
+  "Resume: schism_ne_exodus_moves": {
+    "name": "Resume: schism_ne_exodus_moves",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "schism_ne_exodus_moves",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": "schism_ne_exodus_moves"
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "ne_rs_schism_ne_exodus_moves",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"The Splinter Acts\" resumes now, in this scene."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "schism_ne_exodus_moves"
+      },
+      {
+        "type": "write-boolean",
+        "key": "ne_rs_schism_ne_exodus_moves",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

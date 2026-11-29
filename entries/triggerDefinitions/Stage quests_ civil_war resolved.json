@@ -1,0 +1,31 @@
+{
+  "Stage quests: civil_war resolved": {
+    "name": "Stage quests: civil_war resolved",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "civilWarStage",
+        "operator": "equals",
+        "value": "resolved"
+      },
+      {
+        "type": "quest-status",
+        "questId": "What It Costs",
+        "operator": "equals",
+        "value": "hidden"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A former ally from the Registration fight calls the party now that the conflict is over, and asks them to help account for what the resolution cost and begin rebuilding. The caller reads off a list of people still in custody. The work is in Washington, D.C. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "What It Costs"
+      }
+    ]
+  }
+}

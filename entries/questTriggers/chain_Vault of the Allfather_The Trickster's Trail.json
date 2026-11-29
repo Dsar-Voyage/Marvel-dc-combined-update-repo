@@ -1,0 +1,20 @@
+{
+  "chain/Vault of the Allfather/The Trickster's Trail": {
+    "name": "chain/Vault of the Allfather/The Trickster's Trail",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Vault of the Allfather"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Trickster's Trail"
+      }
+    ]
+  }
+}

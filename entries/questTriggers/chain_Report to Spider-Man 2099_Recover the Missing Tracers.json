@@ -1,0 +1,20 @@
+{
+  "chain/Report to Spider-Man 2099/Recover the Missing Tracers": {
+    "name": "chain/Report to Spider-Man 2099/Recover the Missing Tracers",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Report to Spider-Man 2099"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Recover the Missing Tracers"
+      }
+    ]
+  }
+}

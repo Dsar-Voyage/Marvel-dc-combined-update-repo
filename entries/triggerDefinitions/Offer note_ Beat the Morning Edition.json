@@ -1,0 +1,25 @@
+{
+  "Offer note: Beat the Morning Edition": {
+    "name": "Offer note: Beat the Morning Edition",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Beat the Morning Edition",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: The Daily Bugle night desk brings the party a deadline now, in this scene: a call says edits, threats and newsroom politics are closing in on their story. The ask is to get the story into the morning edition, keep the byline if they can and decide what the city reads. The work is at the Daily Bugle, New York City. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

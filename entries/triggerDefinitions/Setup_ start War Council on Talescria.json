@@ -1,0 +1,44 @@
+{
+  "Setup: start War Council on Talescria": {
+    "name": "Setup: start War Council on Talescria",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story-start",
+        "operator": "equals",
+        "value": "War Council on Talescria"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "pace",
+        "operator": "set",
+        "value": "action"
+      },
+      {
+        "type": "write-string",
+        "key": "lanes",
+        "operator": "set",
+        "value": "|cosmic|invincible|"
+      },
+      {
+        "type": "time-of-day",
+        "operator": "set",
+        "value": "evening"
+      },
+      {
+        "type": "write-string",
+        "key": "activeArc",
+        "operator": "set",
+        "value": "go:viltrumite_war"
+      },
+      {
+        "type": "write-string",
+        "key": "openAsk",
+        "operator": "set",
+        "value": "Secure actionable Viltrumite intelligence"
+      }
+    ]
+  }
+}

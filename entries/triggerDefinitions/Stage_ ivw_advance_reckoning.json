@@ -1,0 +1,60 @@
+{
+  "Stage: ivw_advance_reckoning": {
+    "name": "Stage: ivw_advance_reckoning",
+    "recurring": false,
+    "conditions": [
+      {
+        "key": "invincibleWarActive",
+        "type": "read-boolean",
+        "value": true,
+        "operator": "equals"
+      },
+      {
+        "key": "invincibleWarStage",
+        "type": "read-string",
+        "value": "wasteland",
+        "operator": "equals"
+      },
+      {
+        "type": "quests-completed",
+        "value": "Wasteland Convergence",
+        "operator": "contains"
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "5"
+      }
+    ],
+    "effects": [
+      {
+        "key": "invincibleWarStage",
+        "type": "write-string",
+        "value": "reckoning",
+        "operator": "set"
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "ivw_ne_reckoning"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "ivw_ne_reckoning"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Confront Angstrom Levy and end his campaign.",
+        "source": "objective"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "din_ne_aftermath": {
+    "beats": "The Dinosaurus crisis is over, and some of the systems he created to prevent future collapse may actually work. In a crowded public hearing, in Chicago where his warning first surfaced unless the story has moved it, survivors, scientists, governments, environmental powers, affected communities and the Coalition all disagree, publicly and privately, about what can be kept without endorsing mass harm, and none of the disagreement resolves cleanly. Show one visible benefit (a redirection that is measurably reducing harm right now, a system that is quietly saving lives at the cost of accepting Dinosaurus's arithmetic) beside one visible cost (a community holding funerals for the ones the arithmetic gave up, a scientist refusing to work on the reformed project, a survivor whose life was in the delta and now cannot look at what saved it). Unless someone takes it on, the hearing closes with every system, prisoner and policy left in someone else's hands.\n\nOne concrete choice belongs only to the people who ended the crisis: a policy signature, a technology to take custody of, a prisoner's disposition, a piece of testimony to offer or refuse. A hero or team party is asked to vouch for or against the reformed systems. An agency or government party holds the signature. A civilian or street-level party carries the testimony. A cosmic party speaks where the Coalition is listening. A party elsewhere is asked to the hearing as a witness and, if it accepts, arrives as it opens.\n\nThe event is complete when responsibility for a lasting policy, technology, prisoner or consequence of the crisis has been taken on, in a form the aftermath will keep referring back to.",
+    "title": "What the Catastrophe Changed",
+    "targetTurns": 20,
+    "onCompleteEffects": [
+      {
+        "key": "din_ne_aftermathDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "The Dinosaurus crisis is closed. Follow up on the communities and systems it changed.",
+        "source": "objective"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Dinosaurus Crisis",
+        "objectiveId": "after"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Dinosaurus Crisis",
+        "objectiveId": "after"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "Arc: hub infinity_war [Wrong Place Right Time]": {
+    "name": "Arc: hub infinity_war [Wrong Place Right Time]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "infinityWarActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "quest-status",
+        "questId": "Wrong Place Right Time",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: Wong brings the party a plea now, in this scene: the wards over the Sanctum on Bleecker Street flicker and crack as they pass, and Wong calls from the doorway for anyone who can help. The ask is to survive the siege and help, watch, or get out with what they saw. The work is on Bleecker Street, New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Wrong Place Right Time"
+      }
+    ]
+  }
+}

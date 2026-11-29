@@ -1,0 +1,49 @@
+{
+  "Stage: schism_ne_start_exodus_moves": {
+    "name": "Stage: schism_ne_start_exodus_moves",
+    "recurring": false,
+    "conditions": [
+      {
+        "key": "krakoanSchismActive",
+        "type": "read-boolean",
+        "value": true,
+        "operator": "equals"
+      },
+      {
+        "key": "schismStage",
+        "type": "read-string",
+        "value": "council_break",
+        "operator": "equals"
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "6"
+      }
+    ],
+    "effects": [
+      {
+        "type": "narrative-event-start",
+        "eventId": "schism_ne_exodus_moves"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "schism_ne_exodus_moves"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Respond to the Splinter's first move.",
+        "source": "objective"
+      }
+    ]
+  }
+}

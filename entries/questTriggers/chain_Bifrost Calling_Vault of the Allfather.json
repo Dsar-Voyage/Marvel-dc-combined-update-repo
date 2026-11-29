@@ -1,0 +1,20 @@
+{
+  "chain/Bifrost Calling/Vault of the Allfather": {
+    "name": "chain/Bifrost Calling/Vault of the Allfather",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Bifrost Calling"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Vault of the Allfather"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "chain/Move the Hot Prototype/Refuse the Syndicate Tax": {
+    "name": "chain/Move the Hot Prototype/Refuse the Syndicate Tax",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Move the Hot Prototype"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Refuse the Syndicate Tax"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "Offer: Force the Confession": {
+    "name": "Offer: Force the Confession",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Belle Reve Penitentiary"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Force the Confession",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(1|5)$"
+      },
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Terms of Service"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A contact who knows Belle Reve's back channels tells the party a prisoner there holds information the authorities lack, and asks if they want a way in to reach that prisoner. The contact describes a visiting-hour route that could work. The work is at Belle Reve Penitentiary, Louisiana. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Force the Confession"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

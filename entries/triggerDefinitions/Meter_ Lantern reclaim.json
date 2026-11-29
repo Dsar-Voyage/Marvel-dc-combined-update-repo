@@ -1,0 +1,68 @@
+{
+  "Meter: Lantern reclaim": {
+    "name": "Meter: Lantern reclaim",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-number",
+        "key": "trkLantern",
+        "operator": "lessThan",
+        "value": 30
+      },
+      {
+        "type": "read-boolean",
+        "key": "trkLanternUp",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the ring-bearer masters the light again now. The entity lets go: the takeover state ends, the ring settles to its own color and charge, and what was done while it held stays done."
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Adara-Lit"
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Butcher-Ridden"
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Ion-Bonded"
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Nekron-Marked"
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Parallax-Touched"
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Predator-Bonded"
+      },
+      {
+        "type": "player-traits",
+        "operator": "remove",
+        "value": "Umbrax-Bound"
+      },
+      {
+        "type": "write-boolean",
+        "key": "trkLanternUp",
+        "operator": "set",
+        "value": false
+      }
+    ],
+    "scope": "player"
+  }
+}

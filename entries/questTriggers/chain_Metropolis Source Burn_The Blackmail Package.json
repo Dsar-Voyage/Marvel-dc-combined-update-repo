@@ -1,0 +1,20 @@
+{
+  "chain/Metropolis Source Burn/The Blackmail Package": {
+    "name": "chain/Metropolis Source Burn/The Blackmail Package",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Metropolis Source Burn"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Blackmail Package"
+      }
+    ]
+  }
+}

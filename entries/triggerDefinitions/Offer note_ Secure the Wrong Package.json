@@ -1,0 +1,25 @@
+{
+  "Offer note: Secure the Wrong Package": {
+    "name": "Offer note: Secure the Wrong Package",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Secure the Wrong Package",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: The party's new contact brings them a courier job for rent money now, in this scene: the contact hands over a Midtown pickup address and a fee that covers the month. The package that changes hands turns out to be the wrong one, and dangerous people want it back. The work is in Midtown Manhattan, New York City. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

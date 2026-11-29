@@ -1,0 +1,30 @@
+{
+  "hub/The Infinity War/A Pact with the Trickster": {
+    "name": "hub/The Infinity War/A Pact with the Trickster",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "A Pact with the Trickster"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "space"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Infinity War",
+        "objectiveId": "space"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "reality"
+      }
+    ]
+  }
+}

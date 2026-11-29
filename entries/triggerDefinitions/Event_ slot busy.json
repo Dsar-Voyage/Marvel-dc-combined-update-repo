@@ -1,0 +1,29 @@
+{
+  "Event: slot busy": {
+    "name": "Event: slot busy",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "notEquals",
+        "value": ""
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "notEquals",
+        "value": "busy"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "evSlot",
+        "operator": "set",
+        "value": "busy"
+      }
+    ],
+    "phase": "planning"
+  }
+}

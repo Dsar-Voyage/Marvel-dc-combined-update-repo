@@ -1,0 +1,25 @@
+{
+  "Offer note: Wakanda Stands": {
+    "name": "Offer note: Wakanda Stands",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Wakanda Stands",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: An alliance officer at the Wakanda muster asks the party to anchor a flank and hold it long enough for the battle's climax to land, with Thanos on his way. The officer marks their assigned flank on a field map. The work is in Wakanda. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

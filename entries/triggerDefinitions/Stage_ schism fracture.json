@@ -1,0 +1,65 @@
+{
+  "Stage: schism fracture": {
+    "name": "Stage: schism fracture",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "krakoanSchismActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "schismStage",
+        "operator": "equals",
+        "value": "opening"
+      },
+      {
+        "type": "narrative-event-status",
+        "eventId": "schism_ne_gate_incident",
+        "operator": "regex",
+        "value": "^(completed|stopped)$"
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "5"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the divide inside the Quiet Council is now visible and named. Exodus and the radical faction work openly, and mutants on Krakoa are taking sides."
+      },
+      {
+        "type": "write-string",
+        "key": "schismStage",
+        "operator": "set",
+        "value": "fracture"
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "schism_ne_fracture_declared"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "schism_ne_fracture_declared"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Decide whether you stand with the Council or the Splinter.",
+        "source": "objective"
+      }
+    ]
+  }
+}

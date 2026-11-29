@@ -1,0 +1,26 @@
+{
+  "Level: Frost Giant": {
+    "name": "Level: Frost Giant",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Frost Giant"
+      },
+      {
+        "type": "player-level",
+        "operator": "lessThan",
+        "value": 10
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-level",
+        "operator": "set",
+        "value": 10
+      }
+    ],
+    "scope": "player"
+  }
+}

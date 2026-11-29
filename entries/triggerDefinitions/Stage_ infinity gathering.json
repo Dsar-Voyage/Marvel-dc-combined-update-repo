@@ -1,0 +1,64 @@
+{
+  "Stage: infinity gathering": {
+    "name": "Stage: infinity gathering",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "infinityWarActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "thanosArcStage",
+        "operator": "equals",
+        "value": "discovery"
+      },
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "The Eye's Keeper"
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "2"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Time Stone has moved and the Maw has told Thanos. More than one Stone is in motion and the famous heroes are taking visible positions."
+      },
+      {
+        "type": "write-string",
+        "key": "thanosArcStage",
+        "operator": "set",
+        "value": "gathering"
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "iw_ne_gathering_pivot"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "iw_ne_gathering_pivot"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Follow the Stones before Thanos reaches them.",
+        "source": "objective"
+      }
+    ]
+  }
+}

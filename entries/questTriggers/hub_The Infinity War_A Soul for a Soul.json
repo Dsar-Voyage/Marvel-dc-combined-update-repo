@@ -1,0 +1,30 @@
+{
+  "hub/The Infinity War/A Soul for a Soul": {
+    "name": "hub/The Infinity War/A Soul for a Soul",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "A Soul for a Soul"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "soul"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Infinity War",
+        "objectiveId": "soul"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Infinity War",
+        "objectiveId": "wakanda"
+      }
+    ]
+  }
+}

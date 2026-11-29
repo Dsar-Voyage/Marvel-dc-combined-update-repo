@@ -1,0 +1,41 @@
+{
+  "Setup: gear Green Kryptonite": {
+    "name": "Setup: gear Green Kryptonite",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Signature Gear — Green Kryptonite"
+      },
+      {
+        "type": "player-item",
+        "item": "Green Kryptonite",
+        "operator": "lessThan",
+        "value": 1
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "game-tick",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Green Kryptonite is with the character from the start; it is theirs."
+      },
+      {
+        "type": "item-add",
+        "item": "Green Kryptonite",
+        "quantity": 1
+      }
+    ],
+    "scope": "player"
+  }
+}

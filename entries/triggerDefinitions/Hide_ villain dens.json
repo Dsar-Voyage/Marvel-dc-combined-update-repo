@@ -1,0 +1,39 @@
+{
+  "Hide: villain dens": {
+    "name": "Hide: villain dens",
+    "effects": [
+      {
+        "type": "location-hidden",
+        "value": true,
+        "location": "Gotham Narrows Backroom Den",
+        "operator": "set"
+      },
+      {
+        "type": "location-hidden",
+        "value": true,
+        "location": "Chicago Underbridge Chop Shop",
+        "operator": "set"
+      },
+      {
+        "type": "location-hidden",
+        "value": true,
+        "location": "Blüdhaven Blackline Warehouse",
+        "operator": "set"
+      },
+      {
+        "type": "location-hidden",
+        "value": true,
+        "location": "Los Angeles Boardwalk Drop House",
+        "operator": "set"
+      }
+    ],
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "game-tick",
+        "value": 0,
+        "operator": "greaterThanOrEqual"
+      }
+    ]
+  }
+}

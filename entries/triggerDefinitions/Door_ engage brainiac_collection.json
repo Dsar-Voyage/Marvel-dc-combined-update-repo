@@ -1,0 +1,36 @@
+{
+  "Door: engage brainiac_collection": {
+    "name": "Door: engage brainiac_collection",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "Brainiac|Midvale|[Bb]ottled|missing (city|town)|went dark|[Bb]lackout"
+      },
+      {
+        "type": "read-string",
+        "key": "activeArc",
+        "operator": "regex",
+        "value": "^(due|knock):brainiac_collection$"
+      },
+      {
+        "type": "day",
+        "operator": "lessThanOrEqual",
+        "value": 73
+      },
+      {
+        "type": "action",
+        "query": "The player chooses, in this action, to investigate or act on the vanished towns and Brainiac's collection now. Not when the player only hears about it on the news, as a rumor, or plans to look later."
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "activeArc",
+        "operator": "set",
+        "value": "go:brainiac_collection"
+      }
+    ]
+  }
+}

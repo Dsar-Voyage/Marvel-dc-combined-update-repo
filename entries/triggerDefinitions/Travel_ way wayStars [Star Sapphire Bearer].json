@@ -1,0 +1,21 @@
+{
+  "Travel: way wayStars [Star Sapphire Bearer]": {
+    "name": "Travel: way wayStars [Star Sapphire Bearer]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Star Sapphire Bearer"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayStars",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

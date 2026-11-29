@@ -1,0 +1,53 @@
+{
+  "Meter: Rider dark": {
+    "name": "Meter: Rider dark",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Spirit of Vengeance"
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "unish|enance|ellfire|[Bb]urn|engeance|[Hh]unt|[Kk]ill|[Cc]hain|et the (Rider|Spirit)|[Jj]udg"
+      },
+      {
+        "type": "read-boolean",
+        "key": "trkRiderDk",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-number",
+        "key": "trkRider",
+        "operator": "lessThanOrEqual",
+        "value": 80
+      },
+      {
+        "type": "action",
+        "query": "The Spirit of Vengeance host, by their own choice, gives the Rider its head: punishment out of all proportion, suffering inflicted for its own sake, hunting the guilty past need, or letting the Rider override their judgment. Not when they stop a real threat in proportion, protect an innocent, use the Penance Stare only on the truly guilty, or only talk about vengeance."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Rider's hold on its host grows with this choice. Show it at the edges (heat behind the eyes, chains stirring, the guilty drawing its head around), never as a number."
+      },
+      {
+        "type": "write-number",
+        "key": "trkRider",
+        "operator": "add",
+        "value": 20
+      },
+      {
+        "type": "write-boolean",
+        "key": "trkRiderDk",
+        "operator": "set",
+        "value": true
+      }
+    ],
+    "scope": "player"
+  }
+}

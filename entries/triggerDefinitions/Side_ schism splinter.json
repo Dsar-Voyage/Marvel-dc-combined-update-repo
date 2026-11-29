@@ -1,0 +1,41 @@
+{
+  "Side: schism splinter": {
+    "name": "Side: schism splinter",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "krakoanSchismActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "playerKrakoanAlignment",
+        "operator": "notEquals",
+        "value": "splinter"
+      },
+      {
+        "type": "story-text",
+        "operator": "regex",
+        "value": "Exodus|Splinter|refuse"
+      },
+      {
+        "type": "story",
+        "query": "The player helps the Splinter in action, refuses to report Splinter activity to the Council, or openly rejects the Council's authority. Not when the player only discusses it."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the player now stands with the Splinter. Exodus treats them as a proven ally; most of the Quiet Council answers with suspicion."
+      },
+      {
+        "type": "write-string",
+        "key": "playerKrakoanAlignment",
+        "operator": "set",
+        "value": "splinter"
+      }
+    ]
+  }
+}

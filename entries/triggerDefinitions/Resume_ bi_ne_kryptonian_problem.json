@@ -1,0 +1,54 @@
+{
+  "Resume: bi_ne_kryptonian_problem": {
+    "name": "Resume: bi_ne_kryptonian_problem",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "bi_ne_kryptonian_problem",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": "bi_ne_kryptonian_problem"
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "ne_rs_bi_ne_kryptonian_problem",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"Kara Knows\" resumes now, in this scene."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "bi_ne_kryptonian_problem"
+      },
+      {
+        "type": "write-boolean",
+        "key": "ne_rs_bi_ne_kryptonian_problem",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

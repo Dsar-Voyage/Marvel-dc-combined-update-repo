@@ -1,0 +1,62 @@
+{
+  "Stage: schism resolved": {
+    "name": "Stage: schism resolved",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "krakoanSchismActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "schismStage",
+        "operator": "equals",
+        "value": "resolution"
+      },
+      {
+        "type": "read-boolean",
+        "key": "schism_ne_cost_countedDone",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Krakoan Schism has ended. Its political cost stays visible in who trusts whom on Krakoa and in the Council seats that changed hands."
+      },
+      {
+        "type": "write-string",
+        "key": "schismStage",
+        "operator": "set",
+        "value": "resolved"
+      },
+      {
+        "type": "write-boolean",
+        "key": "krakoanSchismActive",
+        "operator": "set",
+        "value": false
+      },
+      {
+        "type": "write-string",
+        "key": "activeArc",
+        "operator": "set",
+        "value": "none"
+      },
+      {
+        "type": "write-string",
+        "key": "lastArcResolved",
+        "operator": "set",
+        "value": "Krakoan Schism"
+      },
+      {
+        "type": "write-number",
+        "key": "crisesResolved",
+        "operator": "add",
+        "value": 1
+      }
+    ]
+  }
+}

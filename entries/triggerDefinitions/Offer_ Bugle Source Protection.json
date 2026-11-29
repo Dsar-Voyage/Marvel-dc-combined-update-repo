@@ -1,0 +1,48 @@
+{
+  "Offer: Bugle Source Protection": {
+    "name": "Offer: Bugle Source Protection",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "party-location",
+        "operator": "equals",
+        "value": "Daily Bugle"
+      },
+      {
+        "type": "quest-status",
+        "questId": "Bugle Source Protection",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "read-string",
+        "key": "offerTok",
+        "operator": "regex",
+        "value": "^(0|1|2|3|4|5|6|7)$"
+      },
+      {
+        "type": "read-boolean",
+        "key": "crisisOK",
+        "operator": "equals",
+        "value": true
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A Daily Bugle editor brings the party a request now, in this scene: the editor's call says a source with proof of a cover-up will release nothing until someone shows they can survive the fallout. The ask is to keep the source alive and verify the documents. The work is at the Daily Bugle, New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Bugle Source Protection"
+      },
+      {
+        "type": "write-string",
+        "key": "offerTok",
+        "operator": "set",
+        "value": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "Meter: Lantern dark [Black Ring Bearer]": {
+    "name": "Meter: Lantern dark [Black Ring Bearer]",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-traits",
+        "operator": "contains",
+        "value": "Black Ring Bearer"
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[Rr]ais|[Dd]ead|orpse|[Kk]ill|[Dd]rain|ilenc|nd (him|her|them|it)|[Gg]rave|[Rr]ise|ommand|[Nn]umb"
+      },
+      {
+        "type": "read-boolean",
+        "key": "trkLanternDk",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-number",
+        "key": "trkLantern",
+        "operator": "lessThanOrEqual",
+        "value": 80
+      },
+      {
+        "type": "action",
+        "query": "The Black ring bearer, by their own choice, serves death: raising or commanding the dead, draining a living person's life or feeling, killing past need, or shutting out the living. Not when they speak with the dead respectfully, defend someone in proportion, or only talk about death."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the emotional entity behind this ring pulls harder on its bearer with this choice. Show it at the edges (the light running brighter than the bearer meant, the emotion arriving before the thought), never as a number."
+      },
+      {
+        "type": "write-number",
+        "key": "trkLantern",
+        "operator": "add",
+        "value": 20
+      },
+      {
+        "type": "write-boolean",
+        "key": "trkLanternDk",
+        "operator": "set",
+        "value": true
+      }
+    ],
+    "scope": "player"
+  }
+}

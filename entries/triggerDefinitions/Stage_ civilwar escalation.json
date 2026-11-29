@@ -1,0 +1,65 @@
+{
+  "Stage: civilwar escalation": {
+    "name": "Stage: civilwar escalation",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "civilWarActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "civilWarStage",
+        "operator": "equals",
+        "value": "active"
+      },
+      {
+        "type": "read-boolean",
+        "key": "registrationPassed",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "1"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the Registration Act has moved from argument to enforcement. The first detentions and the first public namings are on record; show them where the party is."
+      },
+      {
+        "type": "write-string",
+        "key": "civilWarStage",
+        "operator": "set",
+        "value": "escalation"
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "cw_ne_first_enforcement"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "cw_ne_first_enforcement"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Answer the first enforcement of the Act.",
+        "source": "objective"
+      }
+    ]
+  }
+}

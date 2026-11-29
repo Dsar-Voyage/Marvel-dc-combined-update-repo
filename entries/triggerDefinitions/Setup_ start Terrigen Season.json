@@ -1,0 +1,38 @@
+{
+  "Setup: start Terrigen Season": {
+    "name": "Setup: start Terrigen Season",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story-start",
+        "operator": "equals",
+        "value": "Terrigen Season"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "pace",
+        "operator": "set",
+        "value": "living"
+      },
+      {
+        "type": "write-string",
+        "key": "lanes",
+        "operator": "set",
+        "value": "|cosmic|divine|"
+      },
+      {
+        "type": "time-of-day",
+        "operator": "set",
+        "value": "morning"
+      },
+      {
+        "type": "write-string",
+        "key": "openAsk",
+        "operator": "set",
+        "value": "Keep your outsider pass through Terrigen season without breaking Attilan's protocol"
+      }
+    ]
+  }
+}

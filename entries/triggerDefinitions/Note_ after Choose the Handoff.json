@@ -1,0 +1,19 @@
+{
+  "Note: after Choose the Handoff": {
+    "name": "Note: after Choose the Handoff",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Choose the Handoff"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the courier job is over. Consequences branch from who the player trusted, robbed, exposed or protected, and arrive as grounded pressure: local crime, neighborhood allies, street-level heroes, corporate fixers or quiet agency interest."
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "Setup: start Crime Family Underboss": {
+    "name": "Setup: start Crime Family Underboss",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story-start",
+        "operator": "equals",
+        "value": "Crime Family Underboss"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "pace",
+        "operator": "set",
+        "value": "action"
+      },
+      {
+        "type": "write-string",
+        "key": "lanes",
+        "operator": "set",
+        "value": "|villain|street|"
+      },
+      {
+        "type": "time-of-day",
+        "operator": "set",
+        "value": "night"
+      },
+      {
+        "type": "write-string",
+        "key": "openAsk",
+        "operator": "set",
+        "value": "Identify who authorized the rival crew's incursion and end the dispute in your favor"
+      }
+    ]
+  }
+}

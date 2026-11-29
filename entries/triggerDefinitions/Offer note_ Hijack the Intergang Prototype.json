@@ -1,0 +1,25 @@
+{
+  "Offer note: Hijack the Intergang Prototype": {
+    "name": "Offer note: Hijack the Intergang Prototype",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Hijack the Intergang Prototype",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A fence on the party's network brings them a tip now, in this scene: a burner text gives the route and hour of an Intergang shipment carrying a prototype. The ask is to intercept it, take the prototype if they can and survive whatever guards it. The work is in Metropolis. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

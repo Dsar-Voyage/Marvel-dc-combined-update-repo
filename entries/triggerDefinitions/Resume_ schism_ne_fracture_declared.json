@@ -1,0 +1,54 @@
+{
+  "Resume: schism_ne_fracture_declared": {
+    "name": "Resume: schism_ne_fracture_declared",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "narrative-event-status",
+        "eventId": "schism_ne_fracture_declared",
+        "operator": "equals",
+        "value": "stopped"
+      },
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "equals",
+        "value": "schism_ne_fracture_declared"
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "lessThanOrEqual",
+        "value": 2
+      },
+      {
+        "type": "read-boolean",
+        "key": "ne_rs_schism_ne_fracture_declared",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "pace",
+        "operator": "regex",
+        "value": "^(living|action)?$"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: \"The Argument Becomes a Faction\" resumes now, in this scene."
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "schism_ne_fracture_declared"
+      },
+      {
+        "type": "write-boolean",
+        "key": "ne_rs_schism_ne_fracture_declared",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

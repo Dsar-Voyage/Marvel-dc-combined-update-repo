@@ -1,0 +1,61 @@
+{
+  "Stage: brainiac repelled": {
+    "name": "Stage: brainiac repelled",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "brainiacInvasionActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "brainiacArcStage",
+        "operator": "equals",
+        "value": "siege"
+      },
+      {
+        "type": "read-boolean",
+        "key": "bi_ne_kryptonian_problemDone",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "6"
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "brainiacArcStage",
+        "operator": "set",
+        "value": "repelled"
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "bi_ne_ship_departs"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "bi_ne_ship_departs"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Decide what to do about the places Brainiac took.",
+        "source": "objective"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "inv_ne_reaniman_incident": {
+    "beats": "A Reaniman, one of D.A. Sinclair's cybernetic undead soldiers, malfunctions during a GDA operation and goes rogue now in a civilian area: a farmers' market, a school pickup lane or a bus terminal. The creature is strong, fast and running corrupted combat programming that treats everyone as a threat, moving at a tempo that outruns the police already on scene. It was once a person; enough of that person's face and posture is still visible to make the situation horrifying for bystanders, and one of the bystanders recognises them. The GDA operators on scene carry the wrong tools for a public capture and will escalate to lethal without permission if the perimeter breaks. The GDA wants the unit recovered for analysis, the ethical questions about Reanimen are louder every time one of these incidents happens, and a witness with a phone camera is filming the scene as evidence for a hearing already scheduled next month. Unless someone changes it, the perimeter breaks and the operators open fire with the crowd still around it.\n\nThe aim is to stop it without destroying it if possible. A hero or team party is the only one there who can match its speed. An agency or government party is among the GDA operators and holds the escalation call. A civilian or street-level party is the bystander who recognises the face, or stands next in its path. A party elsewhere hears the operation's alarms and chooses whether to go toward them.\n\nThe event is complete when the Reaniman is contained or destroyed and how much of what happened goes on the record has been decided.",
+    "title": "Reaniman Incident",
+    "targetTurns": 24,
+    "onCompleteEffects": [
+      {
+        "key": "inv_ne_reaniman_incidentDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "The Reaniman is down. Find who let Sinclair's work loose.",
+        "source": "objective"
+      }
+    ]
+  }
+}

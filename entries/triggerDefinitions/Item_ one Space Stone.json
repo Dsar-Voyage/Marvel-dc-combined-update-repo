@@ -1,0 +1,22 @@
+{
+  "Item: one Space Stone": {
+    "name": "Item: one Space Stone",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Space Stone",
+        "operator": "greaterThanOrEqual",
+        "value": 2
+      }
+    ],
+    "effects": [
+      {
+        "type": "item-remove",
+        "item": "Space Stone",
+        "quantity": 1
+      }
+    ],
+    "scope": "player"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "vin_ne_aftermath": {
+    "beats": "The decisive Viltrumite campaign has ended, and the shape of what comes next is being decided in a hundred rooms at once; this scene is one of them, at the Coalition Command Station. Coalition worlds are counting losses in a currency they had no word for a month ago. Occupied populations demand a voice in the settlement and will not accept a Coalition-authored version of it. Surviving Viltrumites are trying to work out where authority sits — the imperial line, a splinter, an occupation council, a criminal court, or something reformist that neither the Empire nor the Coalition trusts. Earth's role carries political consequences that Cecil, the Council and the Watchtower are each managing in a different register. The default course, as pressure that can be changed: one relationship or institution directly changed by choices made during the war comes forward now and asks for something — a defector who needs a safe place to be seen in, a Coalition faction wanting a witness at the tribunal, an Earth agency asking for something to be brokered, or a Viltrumite survivor asking for something nobody will enjoy providing. Unless someone answers it here, the settlement is written without them.\n\nA hero or team party is asked as the people the war remembers. An agency party carries Earth's position, with Cecil's register behind it. A cosmic or alien party speaks for a Coalition world or an occupied population. A party elsewhere receives the request as a message from the defector, the faction, the agency or the survivor, and the negotiation opens where the party chooses to meet them.\n\nThe event is complete when what peace, accountability or reconstruction now requires has been stated as a commitment that stays true after the room empties.",
+    "title": "After the Viltrumite War",
+    "targetTurns": 24,
+    "onCompleteEffects": [
+      {
+        "key": "vin_ne_aftermathDone",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "The Viltrumite War is settled. Take up Earth's new standing in the Coalition.",
+        "source": "objective"
+      },
+      {
+        "type": "quest-objective-reveal",
+        "questId": "The Viltrumite War",
+        "objectiveId": "settlement"
+      },
+      {
+        "type": "quest-objective-complete",
+        "questId": "The Viltrumite War",
+        "objectiveId": "settlement"
+      }
+    ]
+  }
+}

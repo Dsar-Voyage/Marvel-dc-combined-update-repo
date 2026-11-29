@@ -1,0 +1,36 @@
+{
+  "Arc: hub civil_war [The Vote]": {
+    "name": "Arc: hub civil_war [The Vote]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "civilWarActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Vote",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A news alert reaches the party: the Superhuman Registration Act passed just after midnight, and enforcement is being improvised. A contact in the capital calls and asks them to see what the Act means on the ground and decide where they stand. The work is in Washington, D.C. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Vote"
+      }
+    ]
+  }
+}

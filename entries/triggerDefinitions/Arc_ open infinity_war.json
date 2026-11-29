@@ -1,0 +1,88 @@
+{
+  "Arc: open infinity_war": {
+    "name": "Arc: open infinity_war",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "activeArc",
+        "operator": "equals",
+        "value": "go:infinity_war"
+      },
+      {
+        "type": "read-string",
+        "key": "thanosArcStage",
+        "operator": "regex",
+        "value": "^(due)?$"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "read-boolean",
+        "key": "dayTurn",
+        "operator": "notEquals",
+        "value": true
+      },
+      {
+        "type": "read-string",
+        "key": "evSlot",
+        "operator": "equals",
+        "value": "1"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the first Infinity Stone move lands on Bleecker Street now, in this scene, and the party is close enough to help Wong hold the Sanctum Sanctorum. Let the player choose whether to step in."
+      },
+      {
+        "key": "infinityWarActive",
+        "type": "write-boolean",
+        "value": true,
+        "operator": "set"
+      },
+      {
+        "key": "thanosArcStage",
+        "type": "write-string",
+        "value": "discovery",
+        "operator": "set"
+      },
+      {
+        "key": "snapState",
+        "type": "write-string",
+        "value": "none",
+        "operator": "set"
+      },
+      {
+        "type": "write-string",
+        "key": "activeArc",
+        "operator": "set",
+        "value": "Infinity War"
+      },
+      {
+        "type": "narrative-event-start",
+        "eventId": "iw_ne_sanctum_siege"
+      },
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": "iw_ne_sanctum_siege"
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      },
+      {
+        "type": "party-next-step-set",
+        "text": "Survive the first Stone move at the Sanctum Sanctorum on Bleecker Street, New York City.",
+        "source": "objective"
+      }
+    ]
+  }
+}

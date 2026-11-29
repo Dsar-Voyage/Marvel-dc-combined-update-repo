@@ -1,0 +1,22 @@
+{
+  "Travel: way wayRealms [Cosmic Cube]": {
+    "name": "Travel: way wayRealms [Cosmic Cube]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Cosmic Cube",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-boolean",
+        "key": "wayRealms",
+        "operator": "set",
+        "value": true
+      }
+    ]
+  }
+}

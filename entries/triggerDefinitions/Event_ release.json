@@ -1,0 +1,34 @@
+{
+  "Event: release": {
+    "name": "Event: release",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "read-string",
+        "key": "evLive",
+        "operator": "notEquals",
+        "value": ""
+      },
+      {
+        "type": "read-number",
+        "key": "evAge",
+        "operator": "greaterThanOrEqual",
+        "value": 60
+      }
+    ],
+    "effects": [
+      {
+        "type": "write-string",
+        "key": "evLive",
+        "operator": "set",
+        "value": ""
+      },
+      {
+        "type": "write-number",
+        "key": "evAge",
+        "operator": "set",
+        "value": 0
+      }
+    ]
+  }
+}

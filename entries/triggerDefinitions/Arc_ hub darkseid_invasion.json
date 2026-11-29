@@ -1,0 +1,36 @@
+{
+  "Arc: hub darkseid_invasion": {
+    "name": "Arc: hub darkseid_invasion",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "read-boolean",
+        "key": "darkseidInvasionActive",
+        "operator": "equals",
+        "value": true
+      },
+      {
+        "type": "quest-status",
+        "questId": "The Darkseid Invasion",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A contact in Detroit brings the party evidence now, in this scene: photos of scorch marks and strange debris on a Detroit street where something opened for a moment, the mark of Apokolips testing Earth. The ask is to hold Earth through the Darkseid invasion. The work begins in Detroit. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "The Darkseid Invasion"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "Offer note: Choose the Handoff": {
+    "name": "Offer note: Choose the Handoff",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Choose the Handoff",
+        "operator": "equals",
+        "value": "available"
+      },
+      {
+        "type": "game-tick",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: A message reaches the party about the package they hold, laying out the options plainly, return it, expose it, sell it or trade it for a place in someone's orbit, and asking for their decision. The message carries a callback number. The work is in New York City. Let the player accept, bargain or decline."
+      }
+    ]
+  }
+}

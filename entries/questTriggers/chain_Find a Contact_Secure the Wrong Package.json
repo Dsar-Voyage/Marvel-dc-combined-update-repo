@@ -1,0 +1,20 @@
+{
+  "chain/Find a Contact/Secure the Wrong Package": {
+    "name": "chain/Find a Contact/Secure the Wrong Package",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Find a Contact"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Secure the Wrong Package"
+      }
+    ]
+  }
+}
