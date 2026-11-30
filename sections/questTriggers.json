@@ -114,6 +114,72 @@
       }
     ]
   },
+  "A Place of Our Own_objective": {
+    "name": "A Place of Our Own_objective",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "A Place of Our Own",
+        "operator": "equals",
+        "value": "accepted"
+      },
+      {
+        "type": "story",
+        "query": "The party has secured a specific site as their own base, lair or hideout on screen: a deal paid or agreed, a lease or claim settled, or a squat made safe, and the place is named. Not when they are only looking, comparing sites or planning to come back."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "A Place of Our Own"
+      }
+    ]
+  },
+  "Make It Ours_objective": {
+    "name": "Make It Ours_objective",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Make It Ours",
+        "operator": "equals",
+        "value": "accepted"
+      },
+      {
+        "type": "story",
+        "query": "All three are finished on screen in the party's base: working power, working security or concealment (locks, alarms, cameras, wards or a hidden entrance), and at least one named working room the party built or installed. Not when any of the three is still planned, priced, half done or named as the next step."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "Make It Ours"
+      }
+    ]
+  },
+  "Open for Business_objective": {
+    "name": "Open for Business_objective",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quest-status",
+        "questId": "Open for Business",
+        "operator": "equals",
+        "value": "accepted"
+      },
+      {
+        "type": "story",
+        "query": "A job, plea or lead that reached the party at or through their base (a visitor at the door, a message, a call, a scanner hit or a contact's referral) has a clear result on screen: the job done or refused, the person helped or turned away, the signal traced. Not when the lead has only arrived or is still being discussed."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "Open for Business"
+      }
+    ]
+  },
   "chain/Chase the Midtown Sighting/Beat the Rival Stringers": {
     "name": "chain/Chase the Midtown Sighting/Beat the Rival Stringers",
     "recurring": false,
@@ -1176,6 +1242,42 @@
       }
     ]
   },
+  "chain/A Place of Our Own/Make It Ours": {
+    "name": "chain/A Place of Our Own/Make It Ours",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "A Place of Our Own"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Make It Ours"
+      }
+    ]
+  },
+  "chain/Make It Ours/Open for Business": {
+    "name": "chain/Make It Ours/Open for Business",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Make It Ours"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Open for Business"
+      }
+    ]
+  },
   "hub/The Infinity War/Wakandan Option": {
     "name": "hub/The Infinity War/Wakandan Option",
     "recurring": false,
@@ -1977,6 +2079,54 @@
       {
         "type": "quest-progress",
         "questId": "Markovia Says No"
+      }
+    ]
+  },
+  "__generated_quest_progress__/A Place of Our Own": {
+    "name": "__generated_quest_progress__/A Place of Our Own",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story",
+        "query": "The party has secured a specific site as their own base, lair or hideout on screen: a deal paid or agreed, a lease or claim settled, or a squat made safe, and the place is named. Not when they are only looking, comparing sites or planning to come back."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "A Place of Our Own"
+      }
+    ]
+  },
+  "__generated_quest_progress__/Make It Ours": {
+    "name": "__generated_quest_progress__/Make It Ours",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story",
+        "query": "All three are finished on screen in the party's base: working power, working security or concealment (locks, alarms, cameras, wards or a hidden entrance), and at least one named working room the party built or installed. Not when any of the three is still planned, priced, half done or named as the next step."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "Make It Ours"
+      }
+    ]
+  },
+  "__generated_quest_progress__/Open for Business": {
+    "name": "__generated_quest_progress__/Open for Business",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "story",
+        "query": "A job, plea or lead that reached the party at or through their base (a visitor at the door, a message, a call, a scanner hit or a contact's referral) has a clear result on screen: the job done or refused, the person helped or turned away, the signal traced. Not when the lead has only arrived or is still being discussed."
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-progress",
+        "questId": "Open for Business"
       }
     ]
   }

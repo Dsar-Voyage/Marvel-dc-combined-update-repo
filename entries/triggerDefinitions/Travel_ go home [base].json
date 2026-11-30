@@ -1,0 +1,24 @@
+{
+  "Travel: go home [base]": {
+    "name": "Travel: go home [base]",
+    "recurring": true,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "Open for Business"
+      },
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "\\b(go(es)?|heads?|walks?|rides?|gets?|returns?|fl(y|ies)|drives?)( \\w+){0,3} home\\b"
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the party's home is the base they set up and outfitted (the A Place of Our Own chain); going home ends at that base, in the room the player names or its main room, never at the apartment the story started in, a rented flat or anyone else's house. Name the base as it was named when it was secured."
+      }
+    ]
+  }
+}

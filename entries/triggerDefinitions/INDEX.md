@@ -1,4 +1,4 @@
-# triggerDefinitions: 954 entries (11.28)
+# triggerDefinitions: 959 entries (11.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -392,6 +392,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Note: after Beat the Morning Edition | `Note: after Beat the Morning Edition` | [Note_ after Beat the Morning Edition.json](<Note_ after Beat the Morning Edition.json>) |
 | Note: after Choose the Handoff | `Note: after Choose the Handoff` | [Note_ after Choose the Handoff.json](<Note_ after Choose the Handoff.json>) |
 | Note: after Hold the Coast City Evacuation | `Note: after Hold the Coast City Evacuation` | [Note_ after Hold the Coast City Evacuation.json](<Note_ after Hold the Coast City Evacuation.json>) |
+| Note: after Open for Business | `Note: after Open for Business` | [Note_ after Open for Business.json](<Note_ after Open for Business.json>) |
 | Note: after Refuse the Syndicate Tax | `Note: after Refuse the Syndicate Tax` | [Note_ after Refuse the Syndicate Tax.json](<Note_ after Refuse the Syndicate Tax.json>) |
 | Note: after Stop the Salvage Raid | `Note: after Stop the Salvage Raid` | [Note_ after Stop the Salvage Raid.json](<Note_ after Stop the Salvage Raid.json>) |
 | Note: after Wakandan Option | `Note: after Wakandan Option` | [Note_ after Wakandan Option.json](<Note_ after Wakandan Option.json>) |
@@ -431,9 +432,11 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Offer note: Hold the Coast City Evacuation | `Offer note: Hold the Coast City Evacuation` | [Offer note_ Hold the Coast City Evacuation.json](<Offer note_ Hold the Coast City Evacuation.json>) |
 | Offer note: Judgment of Dinosaurus | `Offer note: Judgment of Dinosaurus` | [Offer note_ Judgment of Dinosaurus.json](<Offer note_ Judgment of Dinosaurus.json>) |
 | Offer note: Machine Head's Auction | `Offer note: Machine Head's Auction` | [Offer note_ Machine Head's Auction.json](<Offer note_ Machine Head's Auction.json>) |
+| Offer note: Make It Ours | `Offer note: Make It Ours` | [Offer note_ Make It Ours.json](<Offer note_ Make It Ours.json>) |
 | Offer note: Mordo's Reckoning | `Offer note: Mordo's Reckoning` | [Offer note_ Mordo's Reckoning.json](<Offer note_ Mordo's Reckoning.json>) |
 | Offer note: Move the Hot Prototype | `Offer note: Move the Hot Prototype` | [Offer note_ Move the Hot Prototype.json](<Offer note_ Move the Hot Prototype.json>) |
 | Offer note: Necessary Catastrophe | `Offer note: Necessary Catastrophe` | [Offer note_ Necessary Catastrophe.json](<Offer note_ Necessary Catastrophe.json>) |
+| Offer note: Open for Business | `Offer note: Open for Business` | [Offer note_ Open for Business.json](<Offer note_ Open for Business.json>) |
 | Offer note: Protect the Rooftop Source | `Offer note: Protect the Rooftop Source` | [Offer note_ Protect the Rooftop Source.json](<Offer note_ Protect the Rooftop Source.json>) |
 | Offer note: Quiet Council | `Offer note: Quiet Council` | [Offer note_ Quiet Council.json](<Offer note_ Quiet Council.json>) |
 | Offer note: Recover the Missing Salvage | `Offer note: Recover the Missing Salvage` | [Offer note_ Recover the Missing Salvage.json](<Offer note_ Recover the Missing Salvage.json>) |
@@ -473,6 +476,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Offer note: Whispers in the Static | `Offer note: Whispers in the Static` | [Offer note_ Whispers in the Static.json](<Offer note_ Whispers in the Static.json>) |
 | Offer note: Whispers of the Soul | `Offer note: Whispers of the Soul` | [Offer note_ Whispers of the Soul.json](<Offer note_ Whispers of the Soul.json>) |
 | Offer note: Xandarian Distress | `Offer note: Xandarian Distress` | [Offer note_ Xandarian Distress.json](<Offer note_ Xandarian Distress.json>) |
+| Offer: A Place of Our Own [engage] | `Offer: A Place of Our Own [engage]` | [Offer_ A Place of Our Own [engage].json](<Offer_ A Place of Our Own [engage].json>) |
 | Offer: Acquire the Serum | `Offer: Acquire the Serum` | [Offer_ Acquire the Serum.json](<Offer_ Acquire the Serum.json>) |
 | Offer: After the Smoke | `Offer: After the Smoke` | [Offer_ After the Smoke.json](<Offer_ After the Smoke.json>) |
 | Offer: Answer the Red Summons | `Offer: Answer the Red Summons` | [Offer_ Answer the Red Summons.json](<Offer_ Answer the Red Summons.json>) |
@@ -885,6 +889,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Travel: gateway Metropolis City Limits | `Travel: gateway Metropolis City Limits` | [Travel_ gateway Metropolis City Limits.json](<Travel_ gateway Metropolis City Limits.json>) |
 | Travel: gateway New York City Limits | `Travel: gateway New York City Limits` | [Travel_ gateway New York City Limits.json](<Travel_ gateway New York City Limits.json>) |
 | Travel: go home | `Travel: go home` | [Travel_ go home.json](<Travel_ go home.json>) |
+| Travel: go home [base] | `Travel: go home [base]` | [Travel_ go home [base].json](<Travel_ go home [base].json>) |
 | Travel: go home [Chicago] | `Travel: go home [Chicago]` | [Travel_ go home [Chicago].json](<Travel_ go home [Chicago].json>) |
 | Travel: go home [Metropolis] | `Travel: go home [Metropolis]` | [Travel_ go home [Metropolis].json](<Travel_ go home [Metropolis].json>) |
 | Travel: resolver | `Travel: resolver` | [Travel_ resolver.json](<Travel_ resolver.json>) |
@@ -957,4 +962,4 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Travel: way wayStars [Yellow Ring Bearer] | `Travel: way wayStars [Yellow Ring Bearer]` | [Travel_ way wayStars [Yellow Ring Bearer].json](<Travel_ way wayStars [Yellow Ring Bearer].json>) |
 | Travel: wilderness | `Travel: wilderness` | [Travel_ wilderness.json](<Travel_ wilderness.json>) |
 | Turn: watch | `Turn: watch` | [Turn_ watch.json](<Turn_ watch.json>) |
-| Version check: build 2026-11-16.ee7757 | `Version check: build 2026-11-16.ee7757` | [Version check_ build 2026-11-16.ee7757.json](<Version check_ build 2026-11-16.ee7757.json>) |
+| Version check: build 2026-11-16.7b877d | `Version check: build 2026-11-16.7b877d` | [Version check_ build 2026-11-16.7b877d.json](<Version check_ build 2026-11-16.7b877d.json>) |

@@ -4050,5 +4050,53 @@
     "status": "hidden",
     "spatialRelationship": "existingLocalArea",
     "questLocation": ""
+  },
+  "A Place of Our Own": {
+    "name": "A Place of Our Own",
+    "conclusive": false,
+    "detailType": "basic",
+    "questSource": "The party decided to set up a base of their own",
+    "mainObjective": "Find a site for the party's base and secure it",
+    "questStatement": "Find a place in the city the party chose (a warehouse, a rooftop, a basement, a ruin, a hidden cave or an abandoned facility, whatever fits the party: a hero base, a villain lair or a neutral safehouse) and secure it as theirs by renting, buying, claiming, a favor owed or quiet squatting.",
+    "questDesignBrief": "Player-started. The player picks the city and the kind of base; offer two or three concrete sites with a real tradeoff (cost in Credits, a landlord or rival claim, exposure, a past tenant's trouble). Securing it is one clear scene: a deal paid in Credits, a signed lease, a favor, a fight with squatters, or a claim nobody contests. Keep it in one city and finishable in a few scenes. The base belongs to the party, and hero or villain framing follows the party.",
+    "completionCondition": {
+      "type": "story",
+      "query": "The party has secured a specific site as their own base, lair or hideout on screen: a deal paid or agreed, a lease or claim settled, or a squat made safe, and the place is named. Not when they are only looking, comparing sites or planning to come back."
+    },
+    "status": "hidden",
+    "spatialRelationship": "existingLocalArea",
+    "questLocation": ""
+  },
+  "Make It Ours": {
+    "name": "Make It Ours",
+    "conclusive": false,
+    "detailType": "basic",
+    "questSource": "The party's new base is an empty shell",
+    "mainObjective": "Outfit the base with power, security and one working room",
+    "questStatement": "Turn the new base into a working one: power and water, security or concealment, and at least one room that fits the party (a workshop, a med bay, a training room, a lab, a sanctum, a server room or a war room), paid for in Credits, salvage, favors or the party's own skills.",
+    "questDesignBrief": "Second step of the base chain. Use the party's skills: engineering, gadgeteering, security systems, enchanting, streetwise contacts. Costs are real: Credits are spent, salvage is consumed, favors are owed. One complication fits (a utility inspector, a nosy neighbor, a gang that used the place, a faction that noticed the power draw). The finished rooms are part of the base from now on; never strip them later without a story event.",
+    "completionCondition": {
+      "type": "story",
+      "query": "All three are finished on screen in the party's base: working power, working security or concealment (locks, alarms, cameras, wards or a hidden entrance), and at least one named working room the party built or installed. Not when any of the three is still planned, priced, half done or named as the next step."
+    },
+    "status": "hidden",
+    "spatialRelationship": "existingLocalArea",
+    "questLocation": ""
+  },
+  "Open for Business": {
+    "name": "Open for Business",
+    "conclusive": false,
+    "detailType": "basic",
+    "questSource": "Word of the party's base has started to get around",
+    "mainObjective": "Answer the first lead that comes to the base",
+    "questStatement": "The base is running, and the first lead comes to it: someone from the city finds the door, a scanner picks something up, or a contact sends a job. Answer that first lead from the base and decide what kind of place this will be.",
+    "questDesignBrief": "Final step of the base chain. The lead comes from the base's own city and fits the party's lane: a hero gets a plea for help or a police-scanner hit, a villain gets a job offer or a rival's challenge, a neutral crew gets paying work. It links the base to the city's local troubles: from now on, local leads in that city can reach the party at their base.",
+    "completionCondition": {
+      "type": "story",
+      "query": "A job, plea or lead that reached the party at or through their base (a visitor at the door, a message, a call, a scanner hit or a contact's referral) has a clear result on screen: the job done or refused, the person helped or turned away, the signal traced. Not when the lead has only arrived or is still being discussed."
+    },
+    "status": "hidden",
+    "spatialRelationship": "existingLocalArea",
+    "questLocation": ""
   }
 }

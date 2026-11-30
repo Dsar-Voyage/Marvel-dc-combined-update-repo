@@ -1,4 +1,4 @@
-# worldLore: 460 entries (11.28)
+# worldLore: 460 entries (11.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 

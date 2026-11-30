@@ -1,0 +1,34 @@
+{
+  "Offer: A Place of Our Own [engage]": {
+    "name": "Offer: A Place of Our Own [engage]",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "action-text",
+        "operator": "regex",
+        "value": "[Bb]ase|[Ll]air|[Hh]ide-?out|[Hh]eadquarters|\\bHQ\\b|[Ss]afe ?house|[Hh]ideaway"
+      },
+      {
+        "type": "quest-status",
+        "questId": "A Place of Our Own",
+        "operator": "equals",
+        "value": "hidden"
+      },
+      {
+        "type": "action",
+        "query": "The player chooses, in this action, to start setting up a base, lair, hideout, safehouse or headquarters of the party's own now: looking for a site, buying, renting or claiming one. Not when they only mention, visit or use an existing base or someone else's."
+      }
+    ],
+    "effects": [
+      {
+        "type": "story",
+        "instruction": "Narrator only: the party's decision to set up a base of their own lands now, in this scene: two or three concrete sites in this city come up through a contact, a listing, a rumor or a place they already know, each with a real cost or catch. Let the player pick, bargain or wait. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+      },
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "A Place of Our Own"
+      }
+    ]
+  }
+}

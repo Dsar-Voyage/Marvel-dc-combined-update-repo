@@ -1,0 +1,20 @@
+{
+  "chain/A Place of Our Own/Make It Ours": {
+    "name": "chain/A Place of Our Own/Make It Ours",
+    "recurring": false,
+    "conditions": [
+      {
+        "type": "quests-completed",
+        "operator": "contains",
+        "value": "A Place of Our Own"
+      }
+    ],
+    "effects": [
+      {
+        "type": "quest-init",
+        "operator": "set",
+        "value": "Make It Ours"
+      }
+    ]
+  }
+}

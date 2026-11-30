@@ -7,6 +7,11 @@
         "type": "action-text",
         "operator": "regex",
         "value": "\\b(go(es)?|heads?|walks?|rides?|gets?|returns?|fl(y|ies)|drives?)( \\w+){0,3} home\\b"
+      },
+      {
+        "type": "quests-completed",
+        "operator": "notContains",
+        "value": "Open for Business"
       }
     ],
     "effects": [

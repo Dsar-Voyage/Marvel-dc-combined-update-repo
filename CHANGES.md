@@ -5,6 +5,38 @@ Each published update lists the sections and entries it changed, so you can copy
 
 ---
 
+## 11.30 — Bases, fights and fixes (2026-11-30)
+
+Fixes and features built from your reports and comments since 11.28.
+Machine list: [`releases/11.30.changes.md`](releases/11.30.changes.md).
+
+**What changed and why**
+- **Build your own base** (`quests`, `questTriggers`, `triggerDefinitions`: `Offer: A Place of Our Own [engage]`,
+  `Offer note:`, `Note: after Open for Business`, `Travel: go home [base]`): a three-quest chain the player starts by
+  asking for a base, lair, hideout, safehouse or HQ: A Place of Our Own -> Make It Ours -> Open for Business. After
+  the chain the base is home in that city ("go to my base" always works).
+- **Fights** (`triggerDefinitions`: `Combat: turning points`): kill words (kill, slay, behead, "finish him off",
+  "finish <name> off", killing blow) finish a foe, even one already knocked out, and the story shows the death;
+  Parademons, Chitauri, Outriders, the Brood and other shock troops die at 0 HP instead of being knocked out.
+- **Fencing** (`skills`: `fencing`, `melee`, `martial_arts`): a new agility skill for rapiers, sabers, épées and sword
+  canes; melee and martial arts hand those blades to it.
+- **Gear and money** (`aiInstructions`: `ItemGenerationAndUsage`): built-in weapons spend ammo or energy, never the
+  item; new loot never removes held gear; paying takes Credits that turn; Legendary crafting needs a real master maker.
+- **Arcs that move on without you** (`triggerDefinitions`: `Event: twins [1]`-`[10]`): a stage that plays out while
+  the party is elsewhere no longer completes, reveals or sets the party's objectives; the quest still closes.
+- **Batgirl** (`premadeCharacters`, `traits`): the premade has her own portrait, and playing her no longer removes
+  Barbara Gordon from the world.
+- **Images:** only the entries listed in the machine list changed.
+
+**What to copy**
+
+Starting a new game gets everything. For a running save, copy the listed entries: the `ItemGenerationAndUsage`
+instruction, the new quests with their quest triggers and the `Offer`/`Note`/`Travel: go home` triggers together,
+the `fencing`, `melee` and `martial_arts` skills, and `Combat: turning points`. The `Event: twins` triggers are
+rebuilt inside a save's party as events start, so an old save keeps its old twins for an event already running.
+
+---
+
 ## 11.28 — Realms, Reign of Doom, world clock, combat and crafting (2026-11-28)
 
 The big one. Everything built since 11.16 ships together: Earth and the cosmos rebuilt as 33 layered realms, a new

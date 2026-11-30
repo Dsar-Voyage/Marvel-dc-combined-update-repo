@@ -52,7 +52,7 @@
     "name": "melee",
     "type": "combat",
     "attribute": "strength",
-    "description": "Used for close combat with handheld weapons — blades, staffs, batons, spears, chains. Covers weapon technique, edge geometry, and structured combat discipline.\nSimple: landing reliable strikes, maintaining guard, disarming a less skilled opponent.\nModerate: exploiting armor gaps with a blade, fighting effectively with an unfamiliar weapon, holding ground against multiple attackers.\nHard: matching weapon-users who have trained for decades, fighting through vibranium-level material resistance, holding a position under sustained assault by enhanced opponents.",
+    "description": "Used for close combat with handheld weapons — heavy or chopping blades, katanas, axes, staffs, batons, spears. Covers weapon technique, edge geometry, and structured combat discipline.\nNot: rapiers, sabers, épées, foils, sword canes and other light one-handed blades fought with footwork, feints and ripostes (fencing); whips and chains (flexible_weapons).\nSimple: landing reliable strikes, maintaining guard, disarming a less skilled opponent.\nModerate: exploiting armor gaps with a blade, fighting effectively with an unfamiliar weapon, holding ground against multiple attackers.\nHard: matching weapon-users who have trained for decades, fighting through vibranium-level material resistance, holding a position under sustained assault by enhanced opponents.",
     "startingItems": []
   },
   "occult": {
@@ -185,7 +185,7 @@
     "name": "martial_arts",
     "type": "combat",
     "attribute": "agility",
-    "description": "Formal martial training within a recognized combat discipline. Covers technique execution, style-specific maneuvers, discipline-based counters, and the precise application of trained fighting forms. Only characters with a Combat Discipline trait develop meaningful martial_arts skill — characters without a discipline should invest in melee or brawling instead. DC 15: reliable execution of a trained technique under standard pressure. DC 25: advanced technique under combat stress. DC 35: mastery-level form expression. DC 45: legendary discipline output. When a character has both martial_arts and melee, martial_arts takes precedence for all discipline-related actions at 1.5x the effective value of equivalent melee investment.",
+    "description": "Formal martial training within a recognized combat discipline. Covers technique execution, style-specific maneuvers, discipline-based counters, and the precise application of trained fighting forms. Only characters with a Combat Discipline trait develop meaningful martial_arts skill — characters without a discipline should invest in melee or brawling instead.\nNot: a rapier, saber, épée, foil, sword cane or other light blade in hand, even for a trained martial artist (fencing); whips and chains (flexible_weapons).\nDC 15: reliable execution of a trained technique under standard pressure. DC 25: advanced technique under combat stress. DC 35: mastery-level form expression. DC 45: legendary discipline output. When a character has both martial_arts and melee, martial_arts takes precedence for all unarmed and discipline-weapon actions at 1.5x the effective value of equivalent melee investment.",
     "startingItems": []
   },
   "power_control": {
@@ -1278,6 +1278,13 @@
     "type": "utility",
     "attribute": "presence",
     "description": "Used to talk a way into systems and buildings: pretexting, phishing calls, tailgating through doors, and getting passwords, codes and access from the people who guard them.\nNot: breaking the system technically (hacking); general lying (deception).\nSimple: tailgating through a badge door, calling a help desk for a password reset, posing as IT to borrow a desk.\nModerate: pretexting into a Stark Industries lab, phishing an employee for credentials on a deadline, getting past a trained front desk.\nHard: talking into a S.H.I.E.L.D. facility whose staff are drilled against it, getting an A.R.G.U.S. officer to read out an access code, reaching a Wayne Enterprises R&D floor with no badge.",
+    "startingItems": []
+  },
+  "fencing": {
+    "name": "fencing",
+    "type": "combat",
+    "attribute": "agility",
+    "description": "Used to fight with light one-handed blades (rapiers, sabers, épées, foils, light swords, a cane sword or an escrima stick used like one): footwork, distance, feints, parries, ripostes and precise thrusts that win on speed and timing instead of strength.\nNot: heavy, two-handed or chopping weapons, staffs and spears (melee); whips and chains (flexible_weapons).\nSimple: parrying a thug's knife, keeping a brawler at blade's length, disarming an untrained swordsman with a bind.\nModerate: riposting through a trained duelist's guard, fencing two opponents on a narrow stair, pinning a sleeve to a door without drawing blood.\nHard: matching a League of Assassins master blade for blade, parrying a speedster's strike on reflex alone, threading a thrust through the gap in powered armor mid-flight.",
     "startingItems": []
   }
 }

@@ -1,4 +1,4 @@
-# traits: 1656 entries (11.28)
+# traits: 1656 entries (11.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -1221,7 +1221,6 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Premade: Bane | `Premade: Bane` | [Premade_ Bane.json](<Premade_ Bane.json>) |
 | Premade: Baron Mordo | `Premade: Baron Mordo` | [Premade_ Baron Mordo.json](<Premade_ Baron Mordo.json>) |
 | Premade: Baron Strucker | `Premade: Baron Strucker` | [Premade_ Baron Strucker.json](<Premade_ Baron Strucker.json>) |
-| Premade: Batgirl | `Premade: Batgirl` | [Premade_ Batgirl.json](<Premade_ Batgirl.json>) |
 | Premade: Batman | `Premade: Batman` | [Premade_ Batman.json](<Premade_ Batman.json>) |
 | Premade: Batwoman | `Premade: Batwoman` | [Premade_ Batwoman.json](<Premade_ Batwoman.json>) |
 | Premade: Beast | `Premade: Beast` | [Premade_ Beast.json](<Premade_ Beast.json>) |
@@ -1233,6 +1232,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Premade: Captain America | `Premade: Captain America` | [Premade_ Captain America.json](<Premade_ Captain America.json>) |
 | Premade: Captain Marvel | `Premade: Captain Marvel` | [Premade_ Captain Marvel.json](<Premade_ Captain Marvel.json>) |
 | Premade: Carnage | `Premade: Carnage` | [Premade_ Carnage.json](<Premade_ Carnage.json>) |
+| Premade: Cassandra Cain | `Premade: Cassandra Cain` | [Premade_ Cassandra Cain.json](<Premade_ Cassandra Cain.json>) |
 | Premade: Catwoman | `Premade: Catwoman` | [Premade_ Catwoman.json](<Premade_ Catwoman.json>) |
 | Premade: Clayface | `Premade: Clayface` | [Premade_ Clayface.json](<Premade_ Clayface.json>) |
 | Premade: Cyclops | `Premade: Cyclops` | [Premade_ Cyclops.json](<Premade_ Cyclops.json>) |

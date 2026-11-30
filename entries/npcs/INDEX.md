@@ -1,4 +1,4 @@
-# npcs: 733 entries (11.28)
+# npcs: 735 entries (11.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -117,6 +117,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Captain Marvel | `Captain Marvel` | [Captain Marvel.json](<Captain Marvel.json>) |
 | Carnage | `Carnage` | [Carnage.json](<Carnage.json>) |
 | Carol Ferris | `Carol Ferris` | [Carol Ferris.json](<Carol Ferris.json>) |
+| Cassandra Cain | `Cassandra Cain` | [Cassandra Cain.json](<Cassandra Cain.json>) |
 | Cassandra Nova | `Cassandra Nova` | [Cassandra Nova.json](<Cassandra Nova.json>) |
 | Cat Grant | `Cat Grant` | [Cat Grant.json](<Cat Grant.json>) |
 | Catwoman | `Catwoman` | [Catwoman.json](<Catwoman.json>) |
@@ -367,6 +368,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Lady Bullseye | `Lady Bullseye` | [Lady Bullseye.json](<Lady Bullseye.json>) |
 | Lady Deathstrike | `Lady Deathstrike` | [Lady Deathstrike.json](<Lady Deathstrike.json>) |
 | Lady Eve | `Lady Eve` | [Lady Eve.json](<Lady Eve.json>) |
+| Lady Shiva | `Lady Shiva` | [Lady Shiva.json](<Lady Shiva.json>) |
 | Lagoon Boy | `Lagoon Boy` | [Lagoon Boy.json](<Lagoon Boy.json>) |
 | Lana Lang | `Lana Lang` | [Lana Lang.json](<Lana Lang.json>) |
 | Lantern Low | `Lantern Low` | [Lantern Low.json](<Lantern Low.json>) |

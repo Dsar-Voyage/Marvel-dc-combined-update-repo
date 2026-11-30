@@ -1,4 +1,4 @@
-# quests: 254 entries (11.28)
+# quests: 257 entries (11.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -7,6 +7,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | A Claim in the Zone | `A Claim in the Zone` | [A Claim in the Zone.json](<A Claim in the Zone.json>) |
 | A Friend Before Invincible | `A Friend Before Invincible` | [A Friend Before Invincible.json](<A Friend Before Invincible.json>) |
 | A Pact with the Trickster | `A Pact with the Trickster` | [A Pact with the Trickster.json](<A Pact with the Trickster.json>) |
+| A Place of Our Own | `A Place of Our Own` | [A Place of Our Own.json](<A Place of Our Own.json>) |
 | A Soul for a Soul | `A Soul for a Soul` | [A Soul for a Soul.json](<A Soul for a Soul.json>) |
 | Acquire the Serum | `Acquire the Serum` | [Acquire the Serum.json](<Acquire the Serum.json>) |
 | After the Protocol | `After the Protocol` | [After the Protocol.json](<After the Protocol.json>) |
@@ -113,6 +114,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Machine Head's Auction | `Machine Head's Auction` | [Machine Head's Auction.json](<Machine Head's Auction.json>) |
 | Madripoor Black Market Score | `Madripoor Black Market Score` | [Madripoor Black Market Score.json](<Madripoor Black Market Score.json>) |
 | Madripoor Harbor Ledger | `Madripoor Harbor Ledger` | [Madripoor Harbor Ledger.json](<Madripoor Harbor Ledger.json>) |
+| Make It Ours | `Make It Ours` | [Make It Ours.json](<Make It Ours.json>) |
 | Markovia Says No | `Markovia Says No` | [Markovia Says No.json](<Markovia Says No.json>) |
 | Metropolis Source Burn | `Metropolis Source Burn` | [Metropolis Source Burn.json](<Metropolis Source Burn.json>) |
 | Mordo's Reckoning | `Mordo's Reckoning` | [Mordo's Reckoning.json](<Mordo's Reckoning.json>) |
@@ -127,6 +129,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Noon Petition | `Noon Petition` | [Noon Petition.json](<Noon Petition.json>) |
 | Old Team New Problem | `Old Team New Problem` | [Old Team New Problem.json](<Old Team New Problem.json>) |
 | On Machine Head’s Payroll | `On Machine Head’s Payroll` | [On Machine Head’s Payroll.json](<On Machine Head’s Payroll.json>) |
+| Open for Business | `Open for Business` | [Open for Business.json](<Open for Business.json>) |
 | Open House Duty | `Open House Duty` | [Open House Duty.json](<Open House Duty.json>) |
 | Orientation Day | `Orientation Day` | [Orientation Day.json](<Orientation Day.json>) |
 | Placement Week | `Placement Week` | [Placement Week.json](<Placement Week.json>) |

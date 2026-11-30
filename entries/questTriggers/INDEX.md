@@ -1,16 +1,21 @@
-# questTriggers: 96 entries (11.28)
+# questTriggers: 104 entries (11.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
 | Entry | Key | File |
 |---|---|---|
+| __generated_quest_progress__/A Place of Our Own | `__generated_quest_progress__/A Place of Our Own` | [__generated_quest_progress___A Place of Our Own.json](<__generated_quest_progress___A Place of Our Own.json>) |
 | __generated_quest_progress__/Doom's Engine | `__generated_quest_progress__/Doom's Engine` | [__generated_quest_progress___Doom's Engine.json](<__generated_quest_progress___Doom's Engine.json>) |
+| __generated_quest_progress__/Make It Ours | `__generated_quest_progress__/Make It Ours` | [__generated_quest_progress___Make It Ours.json](<__generated_quest_progress___Make It Ours.json>) |
 | __generated_quest_progress__/Markovia Says No | `__generated_quest_progress__/Markovia Says No` | [__generated_quest_progress___Markovia Says No.json](<__generated_quest_progress___Markovia Says No.json>) |
+| __generated_quest_progress__/Open for Business | `__generated_quest_progress__/Open for Business` | [__generated_quest_progress___Open for Business.json](<__generated_quest_progress___Open for Business.json>) |
 | __generated_quest_progress__/Something in the Building | `__generated_quest_progress__/Something in the Building` | [__generated_quest_progress___Something in the Building.json](<__generated_quest_progress___Something in the Building.json>) |
 | __generated_quest_progress__/The Man in the Sweater | `__generated_quest_progress__/The Man in the Sweater` | [__generated_quest_progress___The Man in the Sweater.json](<__generated_quest_progress___The Man in the Sweater.json>) |
 | __generated_quest_progress__/The Remade City | `__generated_quest_progress__/The Remade City` | [__generated_quest_progress___The Remade City.json](<__generated_quest_progress___The Remade City.json>) |
 | __generated_quest_progress__/Under Doomstadt | `__generated_quest_progress__/Under Doomstadt` | [__generated_quest_progress___Under Doomstadt.json](<__generated_quest_progress___Under Doomstadt.json>) |
+| A Place of Our Own_objective | `A Place of Our Own_objective` | [A Place of Our Own_objective.json](<A Place of Our Own_objective.json>) |
 | chain/A Pact with the Trickster/Severed Head of a God | `chain/A Pact with the Trickster/Severed Head of a God` | [chain_A Pact with the Trickster_Severed Head of a God.json](<chain_A Pact with the Trickster_Severed Head of a God.json>) |
+| chain/A Place of Our Own/Make It Ours | `chain/A Place of Our Own/Make It Ours` | [chain_A Place of Our Own_Make It Ours.json](<chain_A Place of Our Own_Make It Ours.json>) |
 | chain/A Soul for a Soul/Thanos Has Five | `chain/A Soul for a Soul/Thanos Has Five` | [chain_A Soul for a Soul_Thanos Has Five.json](<chain_A Soul for a Soul_Thanos Has Five.json>) |
 | chain/Acquire the Serum/Clean the Data Core | `chain/Acquire the Serum/Clean the Data Core` | [chain_Acquire the Serum_Clean the Data Core.json](<chain_Acquire the Serum_Clean the Data Core.json>) |
 | chain/Aftermath of Xandar/Whispers of the Soul | `chain/Aftermath of Xandar/Whispers of the Soul` | [chain_Aftermath of Xandar_Whispers of the Soul.json](<chain_Aftermath of Xandar_Whispers of the Soul.json>) |
@@ -36,6 +41,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | chain/Guardians Evaluation/Guardian Candidate Assessment | `chain/Guardians Evaluation/Guardian Candidate Assessment` | [chain_Guardians Evaluation_Guardian Candidate Assessment.json](<chain_Guardians Evaluation_Guardian Candidate Assessment.json>) |
 | chain/Hear the Sinestro Offer/Earn the Yellow Ring | `chain/Hear the Sinestro Offer/Earn the Yellow Ring` | [chain_Hear the Sinestro Offer_Earn the Yellow Ring.json](<chain_Hear the Sinestro Offer_Earn the Yellow Ring.json>) |
 | chain/Hijack the Intergang Prototype/Survive the Young Justice Sweep | `chain/Hijack the Intergang Prototype/Survive the Young Justice Sweep` | [chain_Hijack the Intergang Prototype_Survive the Young Justice Sweep.json](<chain_Hijack the Intergang Prototype_Survive the Young Justice Sweep.json>) |
+| chain/Make It Ours/Open for Business | `chain/Make It Ours/Open for Business` | [chain_Make It Ours_Open for Business.json](<chain_Make It Ours_Open for Business.json>) |
 | chain/Metropolis Source Burn/The Blackmail Package | `chain/Metropolis Source Burn/The Blackmail Package` | [chain_Metropolis Source Burn_The Blackmail Package.json](<chain_Metropolis Source Burn_The Blackmail Package.json>) |
 | chain/Mordo's Reckoning/The Eye's Keeper | `chain/Mordo's Reckoning/The Eye's Keeper` | [chain_Mordo's Reckoning_The Eye's Keeper.json](<chain_Mordo's Reckoning_The Eye's Keeper.json>) |
 | chain/Move the Hot Prototype/Refuse the Syndicate Tax | `chain/Move the Hot Prototype/Refuse the Syndicate Tax` | [chain_Move the Hot Prototype_Refuse the Syndicate Tax.json](<chain_Move the Hot Prototype_Refuse the Syndicate Tax.json>) |
@@ -96,7 +102,9 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | hub/The Viltrumite War/Break the Supply Line | `hub/The Viltrumite War/Break the Supply Line` | [hub_The Viltrumite War_Break the Supply Line.json](<hub_The Viltrumite War_Break the Supply Line.json>) |
 | hub/The Viltrumite War/Coalition Intelligence Run | `hub/The Viltrumite War/Coalition Intelligence Run` | [hub_The Viltrumite War_Coalition Intelligence Run.json](<hub_The Viltrumite War_Coalition Intelligence Run.json>) |
 | hub/The Viltrumite War/Hold Earth | `hub/The Viltrumite War/Hold Earth` | [hub_The Viltrumite War_Hold Earth.json](<hub_The Viltrumite War_Hold Earth.json>) |
+| Make It Ours_objective | `Make It Ours_objective` | [Make It Ours_objective.json](<Make It Ours_objective.json>) |
 | No Papers, No Way Home_objective | `No Papers, No Way Home_objective` | [No Papers, No Way Home_objective.json](<No Papers, No Way Home_objective.json>) |
+| Open for Business_objective | `Open for Business_objective` | [Open for Business_objective.json](<Open for Business_objective.json>) |
 | Survive the First Strike_objective | `Survive the First Strike_objective` | [Survive the First Strike_objective.json](<Survive the First Strike_objective.json>) |
 | The Burner Call_objective | `The Burner Call_objective` | [The Burner Call_objective.json](<The Burner Call_objective.json>) |
 | The First Thread_objective | `The First Thread_objective` | [The First Thread_objective.json](<The First Thread_objective.json>) |

@@ -1,4 +1,4 @@
-# skills: 183 entries (11.28)
+# skills: 184 entries (11.30)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -61,6 +61,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | explosives | `explosives` | [explosives.json](<explosives.json>) |
 | farming | `farming` | [farming.json](<farming.json>) |
 | feats_of_strength | `feats_of_strength` | [feats_of_strength.json](<feats_of_strength.json>) |
+| fencing | `fencing` | [fencing.json](<fencing.json>) |
 | finance | `finance` | [finance.json](<finance.json>) |
 | firearms | `firearms` | [firearms.json](<firearms.json>) |
 | firefighting | `firefighting` | [firefighting.json](<firefighting.json>) |
