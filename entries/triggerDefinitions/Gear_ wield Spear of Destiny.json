@@ -1,0 +1,27 @@
+{
+  "Gear: wield Spear of Destiny": {
+    "name": "Gear: wield Spear of Destiny",
+    "recurring": false,
+    "scope": "player",
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Spear of Destiny",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Wielder: Spear of Destiny"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Wielder: Spear of Destiny"
+      }
+    ]
+  }
+}

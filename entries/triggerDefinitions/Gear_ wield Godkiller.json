@@ -1,0 +1,27 @@
+{
+  "Gear: wield Godkiller": {
+    "name": "Gear: wield Godkiller",
+    "recurring": false,
+    "scope": "player",
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Godkiller",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Wielder: Godkiller"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Wielder: Godkiller"
+      }
+    ]
+  }
+}

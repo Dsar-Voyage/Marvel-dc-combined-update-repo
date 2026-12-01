@@ -1,4 +1,4 @@
-# skills: 184 entries (11.30)
+# skills: 184 entries (12.01)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 

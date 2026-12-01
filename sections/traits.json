@@ -830,7 +830,20 @@
   },
   "Mutant": {
     "name": "Mutant",
-    "skills": [],
+    "skills": [
+      {
+        "skill": "power_control",
+        "modifier": 6
+      },
+      {
+        "skill": "survival",
+        "modifier": 5
+      },
+      {
+        "skill": "stealth",
+        "modifier": 5
+      }
+    ],
     "abilities": [
       "Mutation Surge",
       "Instinct Read"
@@ -857,6 +870,10 @@
       {
         "modifier": 1,
         "attribute": "willpower"
+      },
+      {
+        "modifier": 1,
+        "attribute": "agility"
       }
     ],
     "excludedBy": [],
@@ -4339,7 +4356,20 @@
   },
   "Meta-Human": {
     "name": "Meta-Human",
-    "skills": [],
+    "skills": [
+      {
+        "skill": "power_control",
+        "modifier": 6
+      },
+      {
+        "skill": "athletics",
+        "modifier": 5
+      },
+      {
+        "skill": "resolve",
+        "modifier": 5
+      }
+    ],
     "abilities": [
       "Meta Surge",
       "Physiological Edge"
@@ -37893,5 +37923,386 @@
         "modifier": -5
       }
     ]
+  },
+  "Mutation: Physical": {
+    "name": "Mutation: Physical",
+    "skills": [
+      {
+        "skill": "athletics",
+        "modifier": 6
+      },
+      {
+        "skill": "durability",
+        "modifier": 5
+      }
+    ],
+    "abilities": [],
+    "resources": [
+      {
+        "modifier": 30,
+        "resource": "health"
+      }
+    ],
+    "attributes": [
+      {
+        "modifier": 1,
+        "attribute": "strength"
+      },
+      {
+        "modifier": 1,
+        "attribute": "endurance"
+      }
+    ],
+    "excludedBy": [],
+    "immunities": [],
+    "unlockedBy": [
+      "Mutant"
+    ],
+    "resistances": [],
+    "requirements": [],
+    "startingItems": [],
+    "vulnerabilities": [],
+    "description": "💪 Your X-gene rebuilt the body itself: dense muscle, reinforced bone, claws, fur, scales, extra reach or a frame that shrugs off punishment (think Beast, Colossus, Wolverine).\n\n🧬 Mutant only. Strength +1, endurance +1, athletics 6, durability 5, health +30.",
+    "traitNarrativeEffects": "Physical mutant: the X-gene shows in the body, so the mutation is always on and often visible. Show strength, toughness and recovery that a baseline human body could not reach, along with the costs: clothes and furniture that don't fit, stares, a body that eats and aches more. Physical mutation sets how hard the character hits and how much punishment they take; it does not grant energy powers, flight or telepathy unless a Powerset does. Anti-mutant fear lands hardest on mutants who cannot pass as human."
+  },
+  "Mutation: Energy": {
+    "name": "Mutation: Energy",
+    "skills": [
+      {
+        "skill": "power_control",
+        "modifier": 6
+      },
+      {
+        "skill": "perception",
+        "modifier": 5
+      }
+    ],
+    "abilities": [],
+    "resources": [
+      {
+        "modifier": 15,
+        "resource": "energy"
+      }
+    ],
+    "attributes": [
+      {
+        "modifier": 1,
+        "attribute": "presence"
+      },
+      {
+        "modifier": 1,
+        "attribute": "willpower"
+      }
+    ],
+    "excludedBy": [],
+    "immunities": [],
+    "unlockedBy": [
+      "Mutant"
+    ],
+    "resistances": [],
+    "requirements": [],
+    "startingItems": [],
+    "vulnerabilities": [],
+    "description": "⚡ Your X-gene turns you into a living conduit: optic blasts, weather, plasma, light or kinetic charge pour through you (think Cyclops, Storm, Havok, Jubilee).\n\n🧬 Mutant only. Presence +1, willpower +1, power control 6, perception 5, energy +15.",
+    "traitNarrativeEffects": "Energy mutant: power moves through the character and wants out. Show reserves that refill with rest, output that scales with focus and control, and the danger of a power that can overflow (a slipped visor, a storm tied to mood, a charge that has to go somewhere). Energy mutation sets how much power the character can push and how cleanly they aim it; the kind of energy comes from their Powersets. Losing control costs collateral and trust before it costs health."
+  },
+  "Mutation: Psionic": {
+    "name": "Mutation: Psionic",
+    "skills": [
+      {
+        "skill": "psionics",
+        "modifier": 6
+      },
+      {
+        "skill": "insight",
+        "modifier": 5
+      }
+    ],
+    "abilities": [],
+    "resources": [
+      {
+        "modifier": 15,
+        "resource": "focus"
+      }
+    ],
+    "attributes": [
+      {
+        "modifier": 1,
+        "attribute": "willpower"
+      },
+      {
+        "modifier": 1,
+        "attribute": "intellect"
+      }
+    ],
+    "excludedBy": [],
+    "immunities": [],
+    "unlockedBy": [
+      "Mutant"
+    ],
+    "resistances": [],
+    "requirements": [],
+    "startingItems": [],
+    "vulnerabilities": [],
+    "description": "🧠 Your X-gene woke in the mind: thoughts, emotions, psychic blades or a telekinetic grip answer you (think Jean Grey, Emma Frost, Psylocke, Professor X).\n\n🧬 Mutant only. Willpower +1, intellect +1, psionics 6, insight 5, focus +15.",
+    "traitNarrativeEffects": "Psionic mutant: the X-gene works through the mind. Show sharp reading of people and minds, mental defenses that hold, and the strain of crowds, noise and other people's pain. Psionic mutation sets how well the character senses, resists and focuses mental power; telepathy or telekinesis itself comes from their Powersets. Psi-dampeners, inhibitor collars, helmets and other trained minds are real counters, and an overload costs focus and composure before anything else."
+  },
+  "Mutation: Kinetic": {
+    "name": "Mutation: Kinetic",
+    "skills": [
+      {
+        "skill": "acrobatics",
+        "modifier": 6
+      },
+      {
+        "skill": "athletics",
+        "modifier": 5
+      }
+    ],
+    "abilities": [],
+    "resources": [
+      {
+        "modifier": 15,
+        "resource": "stamina"
+      }
+    ],
+    "attributes": [
+      {
+        "modifier": 2,
+        "attribute": "agility"
+      }
+    ],
+    "excludedBy": [],
+    "immunities": [],
+    "unlockedBy": [
+      "Mutant"
+    ],
+    "resistances": [],
+    "requirements": [],
+    "startingItems": [],
+    "vulnerabilities": [],
+    "description": "💨 Your X-gene made you fast, light or impossible to pin: speed, teleport-jumps, wall-crawling, flight or reflexes that read a fight before it happens (think Quicksilver, Nightcrawler, Northstar).\n\n🧬 Mutant only. Agility +2, acrobatics 6, athletics 5, stamina +15.",
+    "traitNarrativeEffects": "Kinetic mutant: the X-gene shows in motion. Show reflexes, balance and speed that make the character hard to hit, hard to catch and first to arrive, along with the costs: a metabolism that burns hot, restlessness, fatigue after long bursts. Kinetic mutation sets how well the character dodges, moves and gets into position; actual superspeed, teleportation or flight comes from their Powersets. Area attacks, grapples, tight spaces and opponents who read patterns are real counters."
+  },
+  "Mutation: Adaptive": {
+    "name": "Mutation: Adaptive",
+    "skills": [
+      {
+        "skill": "hardiness",
+        "modifier": 6
+      },
+      {
+        "skill": "survival",
+        "modifier": 5
+      }
+    ],
+    "abilities": [],
+    "resources": [
+      {
+        "modifier": 20,
+        "resource": "health"
+      }
+    ],
+    "attributes": [
+      {
+        "modifier": 1,
+        "attribute": "endurance"
+      },
+      {
+        "modifier": 1,
+        "attribute": "willpower"
+      }
+    ],
+    "excludedBy": [],
+    "immunities": [],
+    "unlockedBy": [
+      "Mutant"
+    ],
+    "resistances": [],
+    "requirements": [],
+    "startingItems": [],
+    "vulnerabilities": [],
+    "description": "🧪 Your X-gene keeps you alive: fast healing, toxin resistance, a body that adjusts to heat, cold, air and injury (think Darwin, Elixir, Wolverine's healing).\n\n🧬 Mutant only. Endurance +1, willpower +1, hardiness 6, survival 5, health +20.",
+    "traitNarrativeEffects": "Adaptive mutant: the X-gene's job is keeping the character alive. Show recovery between scenes, resistance to toxins, extreme temperatures and thin air, and a body that slowly learns what hurt it. Adaptive mutation makes the character hard to wear down; it is not invulnerability, and it does not stop one big hit or a power-dampening collar. Fast healing out of combat is fine, but in a fight health returns only through a resolved heal or ability."
+  },
+  "Mutation: Covert": {
+    "name": "Mutation: Covert",
+    "skills": [
+      {
+        "skill": "stealth",
+        "modifier": 6
+      },
+      {
+        "skill": "deception",
+        "modifier": 5
+      }
+    ],
+    "abilities": [],
+    "resources": [],
+    "attributes": [
+      {
+        "modifier": 1,
+        "attribute": "agility"
+      },
+      {
+        "modifier": 1,
+        "attribute": "presence"
+      }
+    ],
+    "excludedBy": [],
+    "immunities": [],
+    "unlockedBy": [
+      "Mutant"
+    ],
+    "resistances": [],
+    "requirements": [],
+    "startingItems": [],
+    "vulnerabilities": [],
+    "description": "🎭 Your X-gene helps you hide: a borrowed face, phasing, invisibility, a power that is easy to miss or a mutation you learned to hide early (think Mystique, Shadowcat, Copycat).\n\n🧬 Mutant only. Agility +1, presence +1, stealth 6, deception 5.",
+    "traitNarrativeEffects": "Covert mutant: the X-gene shows in what people don't notice. Show a character who passes, slips through security, blends into crowds and talks their way out, and who carries the double life that comes with it: friends who don't know, forged papers, the fear of exposure. Covert mutation sets how well the character hides and misleads; shapeshifting, phasing or invisibility itself comes from their Powersets. Mutant detectors, telepaths, scent trackers and Sentinels are real counters."
+  },
+  "Wielder: Mjolnir": {
+    "name": "Wielder: Mjolnir",
+    "skills": [],
+    "abilities": [
+      "Mjolnir Strike"
+    ],
+    "resources": [],
+    "attributes": [],
+    "excludedBy": [],
+    "immunities": [],
+    "unlockedBy": [],
+    "resistances": [],
+    "requirements": [],
+    "startingItems": [],
+    "vulnerabilities": [],
+    "description": "⚔️ You have wielded Mjolnir and learned its signature strike, Mjolnir Strike.",
+    "traitNarrativeEffects": "This character has wielded Mjolnir. Attacking with Mjolnir in hand is Mjolnir Strike: resolve it as that ability with its arcane damage type. The trait stays if the weapon is lost; without Mjolnir in hand the ability is an ordinary blow."
+  },
+  "Wielder: Stormbreaker": {
+    "name": "Wielder: Stormbreaker",
+    "skills": [],
+    "abilities": [
+      "Stormbreaker Cleave"
+    ],
+    "resources": [],
+    "attributes": [],
+    "excludedBy": [],
+    "immunities": [],
+    "unlockedBy": [],
+    "resistances": [],
+    "requirements": [],
+    "startingItems": [],
+    "vulnerabilities": [],
+    "description": "⚔️ You have wielded Stormbreaker and learned its signature strike, Stormbreaker Cleave.",
+    "traitNarrativeEffects": "This character has wielded Stormbreaker. Attacking with Stormbreaker in hand is Stormbreaker Cleave: resolve it as that ability with its arcane damage type. The trait stays if the weapon is lost; without Stormbreaker in hand the ability is an ordinary blow."
+  },
+  "Wielder: Muramasa Blade": {
+    "name": "Wielder: Muramasa Blade",
+    "skills": [],
+    "abilities": [
+      "Muramasa Cut"
+    ],
+    "resources": [],
+    "attributes": [],
+    "excludedBy": [],
+    "immunities": [],
+    "unlockedBy": [],
+    "resistances": [],
+    "requirements": [],
+    "startingItems": [],
+    "vulnerabilities": [],
+    "description": "⚔️ You have wielded Muramasa Blade and learned its signature strike, Muramasa Cut.",
+    "traitNarrativeEffects": "This character has wielded Muramasa Blade. Attacking with Muramasa Blade in hand is Muramasa Cut: resolve it as that ability with its arcane damage type. The trait stays if the weapon is lost; without Muramasa Blade in hand the ability is an ordinary blow."
+  },
+  "Wielder: Godkiller": {
+    "name": "Wielder: Godkiller",
+    "skills": [],
+    "abilities": [
+      "Godkiller Thrust"
+    ],
+    "resources": [],
+    "attributes": [],
+    "excludedBy": [],
+    "immunities": [],
+    "unlockedBy": [],
+    "resistances": [],
+    "requirements": [],
+    "startingItems": [],
+    "vulnerabilities": [],
+    "description": "⚔️ You have wielded Godkiller and learned its signature strike, Godkiller Thrust.",
+    "traitNarrativeEffects": "This character has wielded Godkiller. Attacking with Godkiller in hand is Godkiller Thrust: resolve it as that ability with its divine damage type. The trait stays if the weapon is lost; without Godkiller in hand the ability is an ordinary blow."
+  },
+  "Wielder: Spear of Destiny": {
+    "name": "Wielder: Spear of Destiny",
+    "skills": [],
+    "abilities": [
+      "Spear of Destiny Thrust"
+    ],
+    "resources": [],
+    "attributes": [],
+    "excludedBy": [],
+    "immunities": [],
+    "unlockedBy": [],
+    "resistances": [],
+    "requirements": [],
+    "startingItems": [],
+    "vulnerabilities": [],
+    "description": "⚔️ You have wielded Spear of Destiny and learned its signature strike, Spear of Destiny Thrust.",
+    "traitNarrativeEffects": "This character has wielded Spear of Destiny. Attacking with Spear of Destiny in hand is Spear of Destiny Thrust: resolve it as that ability with its divine damage type. The trait stays if the weapon is lost; without Spear of Destiny in hand the ability is an ordinary blow."
+  },
+  "Wielder: Enchanted Blade": {
+    "name": "Wielder: Enchanted Blade",
+    "skills": [],
+    "abilities": [
+      "Enchanted Blade Strike"
+    ],
+    "resources": [],
+    "attributes": [],
+    "excludedBy": [],
+    "immunities": [],
+    "unlockedBy": [],
+    "resistances": [],
+    "requirements": [],
+    "startingItems": [],
+    "vulnerabilities": [],
+    "description": "⚔️ You have wielded Enchanted Blade and learned its signature strike, Enchanted Blade Strike.",
+    "traitNarrativeEffects": "This character has wielded Enchanted Blade. Attacking with Enchanted Blade in hand is Enchanted Blade Strike: resolve it as that ability with its arcane damage type. The trait stays if the weapon is lost; without Enchanted Blade in hand the ability is an ordinary blow."
+  },
+  "Wielder: Bound Relic Weapon": {
+    "name": "Wielder: Bound Relic Weapon",
+    "skills": [],
+    "abilities": [
+      "Relic Weapon Strike"
+    ],
+    "resources": [],
+    "attributes": [],
+    "excludedBy": [],
+    "immunities": [],
+    "unlockedBy": [],
+    "resistances": [],
+    "requirements": [],
+    "startingItems": [],
+    "vulnerabilities": [],
+    "description": "⚔️ You have wielded Bound Relic Weapon and learned its signature strike, Relic Weapon Strike.",
+    "traitNarrativeEffects": "This character has wielded Bound Relic Weapon. Attacking with Bound Relic Weapon in hand is Relic Weapon Strike: resolve it as that ability with its arcane damage type. The trait stays if the weapon is lost; without Bound Relic Weapon in hand the ability is an ordinary blow."
+  },
+  "Wielder: Kryptonite Shard Knife": {
+    "name": "Wielder: Kryptonite Shard Knife",
+    "skills": [],
+    "abilities": [
+      "Kryptonite Knife Strike"
+    ],
+    "resources": [],
+    "attributes": [],
+    "excludedBy": [],
+    "immunities": [],
+    "unlockedBy": [],
+    "resistances": [],
+    "requirements": [],
+    "startingItems": [],
+    "vulnerabilities": [],
+    "description": "⚔️ You have wielded Kryptonite Shard Knife and learned its signature strike, Kryptonite Knife Strike.",
+    "traitNarrativeEffects": "This character has wielded Kryptonite Shard Knife. Attacking with Kryptonite Shard Knife in hand is Kryptonite Knife Strike: resolve it as that ability with its kryptonite damage type. The trait stays if the weapon is lost; without Kryptonite Shard Knife in hand the ability is an ordinary blow."
   }
 }

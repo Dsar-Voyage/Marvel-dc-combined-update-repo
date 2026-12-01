@@ -1,4 +1,4 @@
-# traitCategories: 12 entries (11.30)
+# traitCategories: 13 entries (12.01)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -10,6 +10,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Combat Discipline | `Combat Discipline` | [Combat Discipline.json](<Combat Discipline.json>) |
 | Lantern Ring | `Lantern Ring` | [Lantern Ring.json](<Lantern Ring.json>) |
 | Lifestyle | `Lifestyle` | [Lifestyle.json](<Lifestyle.json>) |
+| Mutation Type | `Mutation Type` | [Mutation Type.json](<Mutation Type.json>) |
 | Personality | `Personality` | [Personality.json](<Personality.json>) |
 | Power Proficiency | `Power Proficiency` | [Power Proficiency.json](<Power Proficiency.json>) |
 | Powersets | `Powersets` | [Powersets.json](<Powersets.json>) |

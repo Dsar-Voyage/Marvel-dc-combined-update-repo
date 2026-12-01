@@ -1,4 +1,4 @@
-# traits: 1656 entries (11.30)
+# traits: 1670 entries (12.01)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -875,6 +875,12 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Mutant | `Mutant` | [Mutant.json](<Mutant.json>) |
 | Mutant Academy Uniform | `Mutant Academy Uniform` | [Mutant Academy Uniform.json](<Mutant Academy Uniform.json>) |
 | Mutant Sanctuary Raised | `Mutant Sanctuary Raised` | [Mutant Sanctuary Raised.json](<Mutant Sanctuary Raised.json>) |
+| Mutation: Adaptive | `Mutation: Adaptive` | [Mutation_ Adaptive.json](<Mutation_ Adaptive.json>) |
+| Mutation: Covert | `Mutation: Covert` | [Mutation_ Covert.json](<Mutation_ Covert.json>) |
+| Mutation: Energy | `Mutation: Energy` | [Mutation_ Energy.json](<Mutation_ Energy.json>) |
+| Mutation: Kinetic | `Mutation: Kinetic` | [Mutation_ Kinetic.json](<Mutation_ Kinetic.json>) |
+| Mutation: Physical | `Mutation: Physical` | [Mutation_ Physical.json](<Mutation_ Physical.json>) |
+| Mutation: Psionic | `Mutation: Psionic` | [Mutation_ Psionic.json](<Mutation_ Psionic.json>) |
 | Muted Green Eyes | `Muted Green Eyes` | [Muted Green Eyes.json](<Muted Green Eyes.json>) |
 | Mutton Chops | `Mutton Chops` | [Mutton Chops.json](<Mutton Chops.json>) |
 | Mystic Armory | `Mystic Armory` | [Mystic Armory.json](<Mystic Armory.json>) |
@@ -1643,6 +1649,14 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | White Hair | `White Hair` | [White Hair.json](<White Hair.json>) |
 | White Martian | `White Martian` | [White Martian.json](<White Martian.json>) |
 | White Skin | `White Skin` | [White Skin.json](<White Skin.json>) |
+| Wielder: Bound Relic Weapon | `Wielder: Bound Relic Weapon` | [Wielder_ Bound Relic Weapon.json](<Wielder_ Bound Relic Weapon.json>) |
+| Wielder: Enchanted Blade | `Wielder: Enchanted Blade` | [Wielder_ Enchanted Blade.json](<Wielder_ Enchanted Blade.json>) |
+| Wielder: Godkiller | `Wielder: Godkiller` | [Wielder_ Godkiller.json](<Wielder_ Godkiller.json>) |
+| Wielder: Kryptonite Shard Knife | `Wielder: Kryptonite Shard Knife` | [Wielder_ Kryptonite Shard Knife.json](<Wielder_ Kryptonite Shard Knife.json>) |
+| Wielder: Mjolnir | `Wielder: Mjolnir` | [Wielder_ Mjolnir.json](<Wielder_ Mjolnir.json>) |
+| Wielder: Muramasa Blade | `Wielder: Muramasa Blade` | [Wielder_ Muramasa Blade.json](<Wielder_ Muramasa Blade.json>) |
+| Wielder: Spear of Destiny | `Wielder: Spear of Destiny` | [Wielder_ Spear of Destiny.json](<Wielder_ Spear of Destiny.json>) |
+| Wielder: Stormbreaker | `Wielder: Stormbreaker` | [Wielder_ Stormbreaker.json](<Wielder_ Stormbreaker.json>) |
 | Windswept Hair | `Windswept Hair` | [Windswept Hair.json](<Windswept Hair.json>) |
 | Wine Red Eyes | `Wine Red Eyes` | [Wine Red Eyes.json](<Wine Red Eyes.json>) |
 | Wine Red Hair | `Wine Red Hair` | [Wine Red Hair.json](<Wine Red Hair.json>) |

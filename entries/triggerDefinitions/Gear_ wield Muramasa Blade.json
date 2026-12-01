@@ -1,0 +1,27 @@
+{
+  "Gear: wield Muramasa Blade": {
+    "name": "Gear: wield Muramasa Blade",
+    "recurring": false,
+    "scope": "player",
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Muramasa Blade",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Wielder: Muramasa Blade"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Wielder: Muramasa Blade"
+      }
+    ]
+  }
+}

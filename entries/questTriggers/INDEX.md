@@ -1,4 +1,4 @@
-# questTriggers: 104 entries (11.30)
+# questTriggers: 104 entries (12.01)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 

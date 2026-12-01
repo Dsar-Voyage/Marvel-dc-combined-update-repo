@@ -1,4 +1,4 @@
-# triggerDefinitions: 959 entries (11.30)
+# triggerDefinitions: 967 entries (12.01)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -144,6 +144,14 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Fame: tier Prominent | `Fame: tier Prominent` | [Fame_ tier Prominent.json](<Fame_ tier Prominent.json>) |
 | Fame: tier Recognized | `Fame: tier Recognized` | [Fame_ tier Recognized.json](<Fame_ tier Recognized.json>) |
 | Fame: word spreads | `Fame: word spreads` | [Fame_ word spreads.json](<Fame_ word spreads.json>) |
+| Gear: wield Bound Relic Weapon | `Gear: wield Bound Relic Weapon` | [Gear_ wield Bound Relic Weapon.json](<Gear_ wield Bound Relic Weapon.json>) |
+| Gear: wield Enchanted Blade | `Gear: wield Enchanted Blade` | [Gear_ wield Enchanted Blade.json](<Gear_ wield Enchanted Blade.json>) |
+| Gear: wield Godkiller | `Gear: wield Godkiller` | [Gear_ wield Godkiller.json](<Gear_ wield Godkiller.json>) |
+| Gear: wield Kryptonite Shard Knife | `Gear: wield Kryptonite Shard Knife` | [Gear_ wield Kryptonite Shard Knife.json](<Gear_ wield Kryptonite Shard Knife.json>) |
+| Gear: wield Mjolnir | `Gear: wield Mjolnir` | [Gear_ wield Mjolnir.json](<Gear_ wield Mjolnir.json>) |
+| Gear: wield Muramasa Blade | `Gear: wield Muramasa Blade` | [Gear_ wield Muramasa Blade.json](<Gear_ wield Muramasa Blade.json>) |
+| Gear: wield Spear of Destiny | `Gear: wield Spear of Destiny` | [Gear_ wield Spear of Destiny.json](<Gear_ wield Spear of Destiny.json>) |
+| Gear: wield Stormbreaker | `Gear: wield Stormbreaker` | [Gear_ wield Stormbreaker.json](<Gear_ wield Stormbreaker.json>) |
 | Handoff: Klyntar unhosted | `Handoff: Klyntar unhosted` | [Handoff_ Klyntar unhosted.json](<Handoff_ Klyntar unhosted.json>) |
 | Heat: cools off | `Heat: cools off` | [Heat_ cools off.json](<Heat_ cools off.json>) |
 | Heat: cools to wanted | `Heat: cools to wanted` | [Heat_ cools to wanted.json](<Heat_ cools to wanted.json>) |

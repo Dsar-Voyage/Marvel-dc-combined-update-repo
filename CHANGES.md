@@ -5,6 +5,41 @@ Each published update lists the sections and entries it changed, so you can copy
 
 ---
 
+## 12.01 — The Rebalance (2026-12-01)
+
+A full rebalance built from your comments since 11.30, plus the fixes found along the way.
+Machine list: [`releases/12.01.changes.md`](releases/12.01.changes.md).
+
+**What changed and why**
+- **Power scale** (`npcs`: every record above level 40, `level` and `damageReductionModifier`; `locations` and
+  `regions`: `npcLevelRange`; `npcTypes`: level bands in the descriptions): the strongest characters sat 20-30 levels
+  above the player's level cap behind 85-90% damage reduction. Levels above 40 are now pressed onto the player's
+  scale (Batman 51, Superman 65, Thanos 67, Odin 68, nobody above 70) and damage reduction is 25 for headliners, 50-55
+  for gods.
+- **NPC health** (`npcs`: `healthMultiplier`): Deathstroke 0.7, other very tanky NPCs 0.9, street and elite villains
+  a further 0.85.
+- **Mutation Types** (`traitCategories`: `Mutation Type`, `Appearance Builder`; `traits`: `Mutation: Physical`,
+  `Energy`, `Psionic`, `Kinetic`, `Adaptive`, `Covert`, `Mutant`, `Meta-Human`): a Mutant-only tab after Race, and real
+  skill bonuses for Mutant and Meta-Human. Appearance Builder allows 24 picks (Voyage's 40-pick cap).
+- **Weapons and damage types** (`itemTypes`: every weapon's description ends with its damage type; `abilities`: the
+  eight weapon Strikes and four more typed attacks; `traits`: `Wielder: <weapon>`; `triggerDefinitions`:
+  `Gear: wield <weapon>`; `npcTypes`: Amazon, Atlantean, Green Martian, White Martian, Frost Giant, Czarnian Hybrid,
+  Unopan resist physical damage, Viltrumite is weak to disease).
+- **Rules** (`aiInstructions`: `generateActionInfo`, `generateNPCIntents`, `ItemGenerationAndUsage`, the
+  generated-NPC rules; `resourceSettings`: health usage): what attributes and skills mean, how race, stats, skills,
+  gear and abilities stack, counters, every attack typed, no health taken for an unresolved blow, a purchase charged
+  once. Three new loading tips (`tipSettings`).
+- **Images:** none changed.
+
+**What to copy**
+
+Starting a new game gets everything. For a running save, copy the `aiInstructions` entries named above and the
+`npcTypes`, `abilities`, `itemTypes` and `triggerDefinitions` entries listed in the machine list. NPC levels, damage
+reduction and health live on each NPC record, and a running save keeps its own NPCs, so the new scale fully applies
+only to a new game. A new Mutation Type can only be picked in character creation.
+
+---
+
 ## 11.30 — Bases, fights and fixes (2026-11-30)
 
 Fixes and features built from your reports and comments since 11.28.

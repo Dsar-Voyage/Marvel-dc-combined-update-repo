@@ -1,4 +1,4 @@
-# abilities: 1146 entries (11.30)
+# abilities: 1154 entries (12.01)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -337,6 +337,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Emotional Read | `Emotional Read` | [Emotional Read.json](<Emotional Read.json>) |
 | EMP Pulse | `EMP Pulse` | [EMP Pulse.json](<EMP Pulse.json>) |
 | Empty Shadow Technique | `Empty Shadow Technique` | [Empty Shadow Technique.json](<Empty Shadow Technique.json>) |
+| Enchanted Blade Strike | `Enchanted Blade Strike` | [Enchanted Blade Strike.json](<Enchanted Blade Strike.json>) |
 | Enchantment Disruption | `Enchantment Disruption` | [Enchantment Disruption.json](<Enchantment Disruption.json>) |
 | Energy Artillery | `Energy Artillery` | [Energy Artillery.json](<Energy Artillery.json>) |
 | Energy Intake | `Energy Intake` | [Energy Intake.json](<Energy Intake.json>) |
@@ -431,6 +432,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Glacial Undertow | `Glacial Undertow` | [Glacial Undertow.json](<Glacial Undertow.json>) |
 | Glamour Lattice | `Glamour Lattice` | [Glamour Lattice.json](<Glamour Lattice.json>) |
 | God-Scale Targeting | `God-Scale Targeting` | [God-Scale Targeting.json](<God-Scale Targeting.json>) |
+| Godkiller Thrust | `Godkiller Thrust` | [Godkiller Thrust.json](<Godkiller Thrust.json>) |
 | Godly Vigor | `Godly Vigor` | [Godly Vigor.json](<Godly Vigor.json>) |
 | Grab Port | `Grab Port` | [Grab Port.json](<Grab Port.json>) |
 | Grapnel Line | `Grapnel Line` | [Grapnel Line.json](<Grapnel Line.json>) |
@@ -566,6 +568,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Kryptonian Heat Vision | `Kryptonian Heat Vision` | [Kryptonian Heat Vision.json](<Kryptonian Heat Vision.json>) |
 | Kryptonian Solar Body | `Kryptonian Solar Body` | [Kryptonian Solar Body.json](<Kryptonian Solar Body.json>) |
 | Kryptonian Vacuum Survival | `Kryptonian Vacuum Survival` | [Kryptonian Vacuum Survival.json](<Kryptonian Vacuum Survival.json>) |
+| Kryptonite Knife Strike | `Kryptonite Knife Strike` | [Kryptonite Knife Strike.json](<Kryptonite Knife Strike.json>) |
 | Lasso-Line Control | `Lasso-Line Control` | [Lasso-Line Control.json](<Lasso-Line Control.json>) |
 | Last Stand Protocol | `Last Stand Protocol` | [Last Stand Protocol.json](<Last Stand Protocol.json>) |
 | Last Testimony | `Last Testimony` | [Last Testimony.json](<Last Testimony.json>) |
@@ -640,6 +643,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Misfortune Hex | `Misfortune Hex` | [Misfortune Hex.json](<Misfortune Hex.json>) |
 | Mission Contingency | `Mission Contingency` | [Mission Contingency.json](<Mission Contingency.json>) |
 | Mist Veil | `Mist Veil` | [Mist Veil.json](<Mist Veil.json>) |
+| Mjolnir Strike | `Mjolnir Strike` | [Mjolnir Strike.json](<Mjolnir Strike.json>) |
 | Mobile Bastion | `Mobile Bastion` | [Mobile Bastion.json](<Mobile Bastion.json>) |
 | Modular Combat Frame | `Modular Combat Frame` | [Modular Combat Frame.json](<Modular Combat Frame.json>) |
 | Modular Scarab Arsenal | `Modular Scarab Arsenal` | [Modular Scarab Arsenal.json](<Modular Scarab Arsenal.json>) |
@@ -660,6 +664,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Multi-Shell Feint | `Multi-Shell Feint` | [Multi-Shell Feint.json](<Multi-Shell Feint.json>) |
 | Multi-Threat Disable | `Multi-Threat Disable` | [Multi-Threat Disable.json](<Multi-Threat Disable.json>) |
 | Multipoint Ambush | `Multipoint Ambush` | [Multipoint Ambush.json](<Multipoint Ambush.json>) |
+| Muramasa Cut | `Muramasa Cut` | [Muramasa Cut.json](<Muramasa Cut.json>) |
 | Mutable Reach Control | `Mutable Reach Control` | [Mutable Reach Control.json](<Mutable Reach Control.json>) |
 | Mutant Resilience | `Mutant Resilience` | [Mutant Resilience.json](<Mutant Resilience.json>) |
 | Mutation Surge | `Mutation Surge` | [Mutation Surge.json](<Mutation Surge.json>) |
@@ -827,6 +832,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Reinforced Frame | `Reinforced Frame` | [Reinforced Frame.json](<Reinforced Frame.json>) |
 | Reinforcement Cycle | `Reinforcement Cycle` | [Reinforcement Cycle.json](<Reinforcement Cycle.json>) |
 | Relic Ascension | `Relic Ascension` | [Relic Ascension.json](<Relic Ascension.json>) |
+| Relic Weapon Strike | `Relic Weapon Strike` | [Relic Weapon Strike.json](<Relic Weapon Strike.json>) |
 | Remote Gate Relay | `Remote Gate Relay` | [Remote Gate Relay.json](<Remote Gate Relay.json>) |
 | Remote Shell Control | `Remote Shell Control` | [Remote Shell Control.json](<Remote Shell Control.json>) |
 | Rending Frenzy | `Rending Frenzy` | [Rending Frenzy.json](<Rending Frenzy.json>) |
@@ -924,6 +930,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Sovereign Deep | `Sovereign Deep` | [Sovereign Deep.json](<Sovereign Deep.json>) |
 | Sovereign Machine Chorus | `Sovereign Machine Chorus` | [Sovereign Machine Chorus.json](<Sovereign Machine Chorus.json>) |
 | Sovereign Overdrive | `Sovereign Overdrive` | [Sovereign Overdrive.json](<Sovereign Overdrive.json>) |
+| Spear of Destiny Thrust | `Spear of Destiny Thrust` | [Spear of Destiny Thrust.json](<Spear of Destiny Thrust.json>) |
 | Spearwall Advance | `Spearwall Advance` | [Spearwall Advance.json](<Spearwall Advance.json>) |
 | Spectral Form | `Spectral Form` | [Spectral Form.json](<Spectral Form.json>) |
 | Spectrum Vision | `Spectrum Vision` | [Spectrum Vision.json](<Spectrum Vision.json>) |
@@ -968,6 +975,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Storm Rail | `Storm Rail` | [Storm Rail.json](<Storm Rail.json>) |
 | Storm Wing | `Storm Wing` | [Storm Wing.json](<Storm Wing.json>) |
 | Storm-Crowned Authority | `Storm-Crowned Authority` | [Storm-Crowned Authority.json](<Storm-Crowned Authority.json>) |
+| Stormbreaker Cleave | `Stormbreaker Cleave` | [Stormbreaker Cleave.json](<Stormbreaker Cleave.json>) |
 | Stress-Fueled Output | `Stress-Fueled Output` | [Stress-Fueled Output.json](<Stress-Fueled Output.json>) |
 | Structural Breach Rush | `Structural Breach Rush` | [Structural Breach Rush.json](<Structural Breach Rush.json>) |
 | Structural Reinforcement | `Structural Reinforcement` | [Structural Reinforcement.json](<Structural Reinforcement.json>) |

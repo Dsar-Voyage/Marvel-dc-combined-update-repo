@@ -1,0 +1,27 @@
+{
+  "Gear: wield Kryptonite Shard Knife": {
+    "name": "Gear: wield Kryptonite Shard Knife",
+    "recurring": false,
+    "scope": "player",
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Kryptonite Shard Knife",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Wielder: Kryptonite Shard Knife"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Wielder: Kryptonite Shard Knife"
+      }
+    ]
+  }
+}

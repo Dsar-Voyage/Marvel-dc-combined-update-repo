@@ -1,0 +1,27 @@
+{
+  "Gear: wield Stormbreaker": {
+    "name": "Gear: wield Stormbreaker",
+    "recurring": false,
+    "scope": "player",
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Stormbreaker",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Wielder: Stormbreaker"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Wielder: Stormbreaker"
+      }
+    ]
+  }
+}

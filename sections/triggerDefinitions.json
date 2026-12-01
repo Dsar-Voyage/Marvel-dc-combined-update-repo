@@ -34975,5 +34975,205 @@
     ],
     "effects": [],
     "script": "(function(){const A=check({type:'action-text'});const t=String(Array.isArray(A)?(A[A.length-1]||''):(A||'')).replace(/\\b(I|we)\\s+(\\w+\\s+){0,2}(get|stand|sit)\\s+up\\b/gi,' ');if(!/\\b(get up|stand up|on your feet|up you get|sit up|get on your knees)\\b/i.test(t)){skip=true;return;}effects.push({type:'story',instruction:'Narrator only: if someone the player orders up was knocked out or downed in a fight and has not been treated or rested since, named or not (a thug, a villain, a sparring partner), the body will not do it: they stay flat where they fell, at most a twitch or a groan; no sitting, kneeling or standing. Anyone not downed does as they choose.'});log('downed stay down: order up');})();\n"
+  },
+  "Gear: wield Mjolnir": {
+    "name": "Gear: wield Mjolnir",
+    "recurring": false,
+    "scope": "player",
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Mjolnir",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Wielder: Mjolnir"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Wielder: Mjolnir"
+      }
+    ]
+  },
+  "Gear: wield Stormbreaker": {
+    "name": "Gear: wield Stormbreaker",
+    "recurring": false,
+    "scope": "player",
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Stormbreaker",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Wielder: Stormbreaker"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Wielder: Stormbreaker"
+      }
+    ]
+  },
+  "Gear: wield Muramasa Blade": {
+    "name": "Gear: wield Muramasa Blade",
+    "recurring": false,
+    "scope": "player",
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Muramasa Blade",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Wielder: Muramasa Blade"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Wielder: Muramasa Blade"
+      }
+    ]
+  },
+  "Gear: wield Godkiller": {
+    "name": "Gear: wield Godkiller",
+    "recurring": false,
+    "scope": "player",
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Godkiller",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Wielder: Godkiller"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Wielder: Godkiller"
+      }
+    ]
+  },
+  "Gear: wield Spear of Destiny": {
+    "name": "Gear: wield Spear of Destiny",
+    "recurring": false,
+    "scope": "player",
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Spear of Destiny",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Wielder: Spear of Destiny"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Wielder: Spear of Destiny"
+      }
+    ]
+  },
+  "Gear: wield Enchanted Blade": {
+    "name": "Gear: wield Enchanted Blade",
+    "recurring": false,
+    "scope": "player",
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Enchanted Blade",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Wielder: Enchanted Blade"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Wielder: Enchanted Blade"
+      }
+    ]
+  },
+  "Gear: wield Bound Relic Weapon": {
+    "name": "Gear: wield Bound Relic Weapon",
+    "recurring": false,
+    "scope": "player",
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Bound Relic Weapon",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Wielder: Bound Relic Weapon"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Wielder: Bound Relic Weapon"
+      }
+    ]
+  },
+  "Gear: wield Kryptonite Shard Knife": {
+    "name": "Gear: wield Kryptonite Shard Knife",
+    "recurring": false,
+    "scope": "player",
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Kryptonite Shard Knife",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Wielder: Kryptonite Shard Knife"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Wielder: Kryptonite Shard Knife"
+      }
+    ]
   }
 }

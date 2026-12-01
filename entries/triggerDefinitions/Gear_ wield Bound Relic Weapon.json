@@ -1,0 +1,27 @@
+{
+  "Gear: wield Bound Relic Weapon": {
+    "name": "Gear: wield Bound Relic Weapon",
+    "recurring": false,
+    "scope": "player",
+    "conditions": [
+      {
+        "type": "player-item",
+        "item": "Bound Relic Weapon",
+        "operator": "greaterThanOrEqual",
+        "value": 1
+      },
+      {
+        "type": "player-traits",
+        "operator": "notContains",
+        "value": "Wielder: Bound Relic Weapon"
+      }
+    ],
+    "effects": [
+      {
+        "type": "player-traits",
+        "operator": "add",
+        "value": "Wielder: Bound Relic Weapon"
+      }
+    ]
+  }
+}
