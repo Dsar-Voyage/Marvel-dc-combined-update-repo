@@ -1,36 +1,45 @@
 {
   "Power Economy": {
-    "name": "Power Economy",
-    "skills": [
-      {
-        "skill": "athletics",
-        "modifier": 5
+    "id": "Power Economy",
+    "components": {
+      "Trait": {
+        "name": "Power Economy",
+        "skills": [
+          {
+            "skill": "athletics",
+            "modifier": 5
+          },
+          {
+            "skill": "insight",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "energy"
+          },
+          {
+            "modifier": 5,
+            "resource": "stamina"
+          }
+        ],
+        "attributes": [],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🔋 Timing, leverage, breath, system management and smaller, controlled outputs have taught you to pay less strain for the same result.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Apply this when the character uses a narrower beam, shorter burst, cleaner spell, better suit setting, or more efficient movement. It reduces waste and strain; it does not remove costs from major effects."
       },
-      {
-        "skill": "insight",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 322
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "energy"
-      },
-      {
-        "modifier": 5,
-        "resource": "stamina"
-      }
-    ],
-    "attributes": [],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🔋 Timing, leverage, breath, system management and smaller, controlled outputs have taught you to pay less strain for the same result.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Apply this when the character uses a narrower beam, shorter burst, cleaner spell, better suit setting, or more efficient movement. It reduces waste and strain; it does not remove costs from major effects."
+    }
   }
 }

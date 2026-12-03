@@ -1,44 +1,53 @@
 {
   "Setup: start Witness of the Moon": {
-    "name": "Setup: start Witness of the Moon",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "Witness of the Moon"
+    "id": "Setup: start Witness of the Moon",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start Witness of the Moon",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "Witness of the Moon"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "living"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|mystic|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "night"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 8
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Find out what left the sealed archive and killed the night watchman before moonset"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 60
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "living"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|mystic|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "night"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 8
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Find out what left the sealed archive and killed the night watchman before moonset"
-      }
-    ]
+    }
   }
 }

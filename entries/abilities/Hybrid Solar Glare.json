@@ -1,15 +1,24 @@
 {
   "Hybrid Solar Glare": {
-    "name": "Hybrid Solar Glare",
-    "bonus": 15,
-    "cooldown": 18,
-    "description": "Focus developing solar eye output into a flash, cutting line, or punishing thermal burst. It is less stable and less powerful than full Kryptonian heat vision, but remains a meaningful ranged advantage.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Human-Kryptonian Hybrid"
+    "id": "Hybrid Solar Glare",
+    "components": {
+      "Ability": {
+        "name": "Hybrid Solar Glare",
+        "bonus": 15,
+        "cooldown": 18,
+        "description": "Focus developing solar eye output into a flash, cutting line, or punishing thermal burst. It is less stable and less powerful than full Kryptonian heat vision, but remains a meaningful ranged advantage.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "KdxB50PA"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 739
       }
-    ]
+    }
   }
 }

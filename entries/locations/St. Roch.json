@@ -1,166 +1,60 @@
 {
   "St. Roch": {
-    "x": 25,
-    "y": -25,
-    "name": "St. Roch",
-    "areas": {
-      "Old Port": {
-        "paths": [
-          "St. Roch Museum Mile",
-          "French Blocks",
-          "Excavation Quarter"
+    "id": "St. Roch",
+    "components": {
+      "Location": {
+        "x": 25,
+        "y": -25,
+        "name": "St. Roch",
+        "radius": 1,
+        "region": "Louisiana Gulf Coast",
+        "factions": [
+          "Thanagarian Empire",
+          "Justice League"
         ],
-        "description": "A historic waterfront of brick warehouses, trade routes, river traffic and the practical origins of the city's wealth. Restored warehouses with faded lettering face piers where barges tie up three abreast. Barge horns and gulls carry over the brown-gold glare off the river. Cargo agents still keep offices upstairs, above the restaurants.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/08a03f2f-362f-45db-a09b-e197280894bc.png"
-          }
-        }
-      },
-      "St. Roch Museum Mile": {
-        "paths": [
-          "Old Port",
-          "Excavation Quarter",
-          "Cathedral Blocks"
+        "basicInfo": "A Gulf Coast city of museums, excavation culture, trade routes, restored brick districts, and a fascination with ancient history that borders on obsession. St. Roch feels scholarly and weathered at once, shaped by river commerce, old architecture, and the uneasy fact that too much of its local prestige depends on digging up things better left buried.\n\n## LAYOUT\nA Gulf Coast city of museums, restored brick districts, excavation infrastructure, and trade routes running inland. The archaeology sector is unusually large for the city's size.\n\n## WHO IS HERE\nMuseum and university archaeologists, restoration workers, traders, and old families whose collections are private and extensive.\n\n## ACCESS\nFully open. Collections and dig sites require academic or family sponsorship, and the families matter more.\n\n## WHAT YOU CAN DO HERE\nResearch artefacts and their provenance. Access a private collection. Find something excavated and never cataloged. Encounter Thanagarian material in a museum that does not know what it holds.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nSt. Roch's history culture makes it easy to normalize moving dangerous relics. Many people here can date an artifact; few ask whether it should be here at all. Thanagarian relics keep surfacing in the Excavation Quarter, and Tivan Enterprise buyers pay well for them.\n\n## SECRET\nByth, a Thanagarian shapeshifter, poses as a visiting archaeologist and collects Nth metal from the digs for the Thanagarian Empire. The clue: dig crews report that one archaeologist never eats with them and never gets cold.\n\n## PEOPLE\n- St. Roch Museum Mile: Hawkman (Carter Hall), curator and hero, who recognizes some relics from his past lives.\n\n## HOOKS\n- A dig worker sells a winged relic to a stranger and then disappears.\n\n## REGIONAL MAP PLACEMENT\nSt. Roch lies in Louisiana Gulf Coast, on the world map of Earth.",
+        "visualTags": [
+          "museum facades",
+          "river port brickwork",
+          "artifact vaults",
+          "cathedral stone",
+          "humid gulf air",
+          "balcony-lined streets",
+          "archaeological crates",
+          "old trade roads"
         ],
-        "description": "A polished district of galleries, archives, private collections and public institutions built around archaeology and cultural prestige. Limestone fronts with tall bronze doors face an avenue of palms. Inside, the halls are cool and softly lit, and footsteps carry on the marble. School groups come in the mornings and scholars stay until closing.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/adf5e7dd-ea27-47ff-b5d1-0c9febb6a718.png"
-          }
-        }
-      },
-      "French Blocks": {
-        "paths": [
-          "Old Port",
-          "Cathedral Blocks",
-          "Rail Depot Spine"
-        ],
-        "description": "A lively old district of courtyards, balconies, restaurants, music and layered architecture shaped by older colonial memory. Iron balconies hang over archways into shaded courtyards, freshly restored on some blocks and flaking on others. Music drifts from restaurant doors in the evening. Kitchen staff take their breaks in the courtyards, out of the diners' sight.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/7dded4c9-5db4-4ec7-b8fa-5fab7e45033d.png"
-          }
-        }
-      },
-      "Cathedral Blocks": {
-        "paths": [
-          "St. Roch Museum Mile",
-          "French Blocks",
-          "Rail Depot Spine"
-        ],
-        "description": "A solemn zone of churches, old schools, memorial stone and the moral theater that balances the city's more mercenary instincts. A twin-spired cathedral of pale stone anchors a square of parish schools. Bells mark the hours, and pigeons lift off the steps at every peal. Uniformed students cross the square between classes.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ec0b6af0-fe8e-4d1a-838a-ed27e5a2ee3d.png"
-          }
-        }
-      },
-      "Rail Depot Spine": {
-        "paths": [
-          "Excavation Quarter",
-          "French Blocks",
-          "Cathedral Blocks"
-        ],
-        "description": "A service corridor of depots, transfer sheds, machine lots and discreet movement for cargo too valuable or dangerous to leave unattended. Sidings run beside long brick sheds and locked containers under floodlights. Couplings bang and diesels idle at all hours. Armed escorts ride with certain crates, and the crews never ask which ones.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/111c4997-2dd2-4ac7-b880-7c571f3396ef.png"
-          }
-        }
-      },
-      "Excavation Quarter": {
-        "paths": [
-          "St. Roch Museum Mile",
-          "Old Port",
-          "Rail Depot Spine"
-        ],
-        "description": "A mixed academic-industrial zone of dig storage, artifact labs, secured lots and the machinery of turning old ruins into present power. Fenced lots hold sieving frames and crated finds under blue tarps. Stone saws whine behind open bay doors, and lab windows stay lit late. Students and conservators share the lunch trucks with guards.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/36b01cea-4d79-459c-9936-649077382f62.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Louisiana Gulf Coast",
-    "factions": [
-      "Thanagarian Empire",
-      "Justice League"
-    ],
-    "basicInfo": "A Gulf Coast city of museums, excavation culture, trade routes, restored brick districts, and a fascination with ancient history that borders on obsession. St. Roch feels scholarly and weathered at once, shaped by river commerce, old architecture, and the uneasy fact that too much of its local prestige depends on digging up things better left buried.\n\n## LAYOUT\nA Gulf Coast city of museums, restored brick districts, excavation infrastructure, and trade routes running inland. The archaeology sector is unusually large for the city's size.\n\n## WHO IS HERE\nMuseum and university archaeologists, restoration workers, traders, and old families whose collections are private and extensive.\n\n## ACCESS\nFully open. Collections and dig sites require academic or family sponsorship, and the families matter more.\n\n## WHAT YOU CAN DO HERE\nResearch artefacts and their provenance. Access a private collection. Find something excavated and never cataloged. Encounter Thanagarian material in a museum that does not know what it holds.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nSt. Roch's history culture makes it easy to normalize moving dangerous relics. Many people here can date an artifact; few ask whether it should be here at all. Thanagarian relics keep surfacing in the Excavation Quarter, and Tivan Enterprise buyers pay well for them.\n\n## SECRET\nByth, a Thanagarian shapeshifter, poses as a visiting archaeologist and collects Nth metal from the digs for the Thanagarian Empire. The clue: dig crews report that one archaeologist never eats with them and never gets cold.\n\n## PEOPLE\n- St. Roch Museum Mile: Hawkman (Carter Hall), curator and hero, who recognizes some relics from his past lives.\n\n## HOOKS\n- A dig worker sells a winged relic to a stranger and then disappears.\n\n## REGIONAL MAP PLACEMENT\nSt. Roch lies in Louisiana Gulf Coast, on the world map of Earth.",
-    "visualTags": [
-      "museum facades",
-      "river port brickwork",
-      "artifact vaults",
-      "cathedral stone",
-      "humid gulf air",
-      "balcony-lined streets",
-      "archaeological crates",
-      "old trade roads"
-    ],
-    "npcLevelRange": {
-      "min": 1,
-      "max": 38
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 1,
+          "max": 38
         },
-        "imageUrl": "legacy/location_images/746a334e-b6fd-44a7-a6ec-4d8868af533f.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/746a334e-b6fd-44a7-a6ec-4d8868af533f.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Old Port": true,
+          "St. Roch Museum Mile": true,
+          "French Blocks": true,
+          "Cathedral Blocks": true,
+          "Rail Depot Spine": true,
+          "Excavation Quarter": true
+        }
+      },
+      "Order": {
+        "order": 29
       }
-    },
-    "initialKnown": true
+    }
   }
 }

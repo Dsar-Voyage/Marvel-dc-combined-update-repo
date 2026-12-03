@@ -1,25 +1,33 @@
 {
   "Dread Citadel Wastes": {
-    "name": "Dread Citadel Wastes",
-    "realm": "Dark Dimension",
-    "x": 1,
-    "y": 2,
-    "basicInfo": "Shattered plateaus of floating masonry and crystalline mirror wastes drift at crooked angles beneath a churning sky of violet and magenta flame. Around the outer ramparts of the Dread Citadel, the air thins without warning and pathways twist back upon themselves in violated geometry.",
-    "hiddenInfo": "The mirror wastes near the outer bailey have trapped the living reflection of an off-world sorcerer, and the reflection is offering forbidden spells to anyone who shatters its glass.",
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5ae906ae-1870-4ab2-af73-78b6f4d4fb3c.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "Dread Citadel Wastes",
+    "components": {
+      "Region": {
+        "name": "Dread Citadel Wastes",
+        "realm": "Dark Dimension",
+        "x": 1,
+        "y": 2,
+        "basicInfo": "Shattered plateaus of floating masonry and crystalline mirror wastes drift at crooked angles beneath a churning sky of violet and magenta flame. Around the outer ramparts of the Dread Citadel, the air thins without warning and pathways twist back upon themselves in violated geometry.",
+        "hiddenInfo": "The mirror wastes near the outer bailey have trapped the living reflection of an off-world sorcerer, and the reflection is offering forbidden spells to anyone who shatters its glass.",
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5ae906ae-1870-4ab2-af73-78b6f4d4fb3c.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "factions": [
+          "Dark Dimension Cults"
+        ]
+      },
+      "Order": {
+        "order": 525
       }
-    },
-    "factions": [
-      "Dark Dimension Cults"
-    ]
+    }
   }
 }

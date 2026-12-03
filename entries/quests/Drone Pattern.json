@@ -1,17 +1,26 @@
 {
   "Drone Pattern": {
-    "name": "Drone Pattern",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Three scientists working independently have noticed the same thing: Brainiac scout drones are moving in a pattern consistent with prioritization targeting rather than open exploration. The logic matches a cataloging algorithm used to identify irreplaceable samples — specific architectural eras, unique biological populations, one-of-a-kind landmarks. The selection has already happened. Understanding the criteria is the intelligence that matters now.",
-    "mainObjective": "Decode the Brainiac drone targeting pattern to identify which locations are selected and in what order",
-    "questLocation": "New York City",
-    "questStatement": "Analyze the Brainiac drone movement pattern to identify which locations have been selected and how much time remains before active collection begins.",
-    "questDesignBrief": "Pattern-analysis payoff. Decoding the drones should produce a priority list, route map, scientist contact, countermeasure lead, or hard choice about which target to warn first. Avoid automatic Brainiac defeat; the reward is preparedness and branch visibility.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The drone targeting pattern is decoded: which locations Brainiac has selected, and in what order, is now known."
-    },
-    "status": "hidden"
+    "id": "Drone Pattern",
+    "components": {
+      "Quest": {
+        "name": "Drone Pattern",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Three scientists working independently have noticed the same thing: Brainiac scout drones are moving in a pattern consistent with prioritization targeting rather than open exploration. The logic matches a cataloging algorithm used to identify irreplaceable samples — specific architectural eras, unique biological populations, one-of-a-kind landmarks. The selection has already happened. Understanding the criteria is the intelligence that matters now.",
+        "mainObjective": "Decode the Brainiac drone targeting pattern to identify which locations are selected and in what order",
+        "questLocation": "New York City",
+        "questStatement": "Analyze the Brainiac drone movement pattern to identify which locations have been selected and how much time remains before active collection begins.",
+        "questDesignBrief": "Pattern-analysis payoff. Decoding the drones should produce a priority list, route map, scientist contact, countermeasure lead, or hard choice about which target to warn first. Avoid automatic Brainiac defeat; the reward is preparedness and branch visibility.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The drone targeting pattern is decoded: which locations Brainiac has selected, and in what order, is now known."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 12
+      }
+    }
   }
 }

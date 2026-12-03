@@ -1,15 +1,24 @@
 {
   "Night Veil": {
-    "name": "Night Veil",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Spread concealment through dimness, blur, and living shadow to break target locks and confuse hostile sightlines.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Shadow Arts"
+    "id": "Night Veil",
+    "components": {
+      "Ability": {
+        "name": "Night Veil",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Spread concealment through dimness, blur, and living shadow to break target locks and confuse hostile sightlines.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Shadow Arts"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 73
       }
-    ]
+    }
   }
 }

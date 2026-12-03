@@ -1,20 +1,29 @@
 {
   "chain/Find a Contact/Secure the Wrong Package": {
-    "name": "chain/Find a Contact/Secure the Wrong Package",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Find a Contact"
+    "id": "chain/Find a Contact/Secure the Wrong Package",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Find a Contact/Secure the Wrong Package",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Find a Contact"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Secure the Wrong Package"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 357
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Secure the Wrong Package"
-      }
-    ]
+    }
   }
 }

@@ -1,17 +1,26 @@
 {
   "Noon Petition": {
-    "name": "Noon Petition",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The gatekeepers of the bronze gates",
-    "mainObjective": "Reach your noon hearing without owing a household on the mountain more than you can pay",
-    "questStatement": "The player's petition is heard at noon on Olympus. Between dawn and noon, the households make their offers. Reach the hearing without owing a household more than you can pay.",
-    "questDesignBrief": "Petitioner at the Bronze Gates opener. Help from one Olympian is not help from the pantheon. Every gift is counted. The petition's answer is not this quest; arriving at it on fair terms is.",
-    "completionCondition": {
-      "type": "story",
-      "query": "On Olympus, the player's petition has been heard at noon and every debt they took on that morning is one they can pay. Not before the hearing."
-    },
-    "status": "hidden",
-    "questLocation": "Olympus"
+    "id": "Noon Petition",
+    "components": {
+      "Quest": {
+        "name": "Noon Petition",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The gatekeepers of the bronze gates",
+        "mainObjective": "Reach your noon hearing without owing a household on the mountain more than you can pay",
+        "questStatement": "The player's petition is heard at noon on Olympus. Between dawn and noon, the households make their offers. Reach the hearing without owing a household more than you can pay.",
+        "questDesignBrief": "Petitioner at the Bronze Gates opener. Help from one Olympian is not help from the pantheon. Every gift is counted. The petition's answer is not this quest; arriving at it on fair terms is.",
+        "completionCondition": {
+          "type": "story",
+          "query": "On Olympus, the player's petition has been heard at noon and every debt they took on that morning is one they can pay. Not before the hearing."
+        },
+        "status": "hidden",
+        "questLocation": "Olympus"
+      },
+      "Template": {},
+      "Order": {
+        "order": 251
+      }
+    }
   }
 }

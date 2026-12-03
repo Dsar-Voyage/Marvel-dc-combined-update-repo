@@ -1,41 +1,50 @@
 {
   "Power: Solar depletion onset [Tamaranean]": {
-    "name": "Power: Solar depletion onset [Tamaranean]",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Tamaranean"
+    "id": "Power: Solar depletion onset [Tamaranean]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Power: Solar depletion onset [Tamaranean]",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "GtqFjz4n"
+          },
+          {
+            "type": "read-boolean",
+            "key": "weakSolar",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Rr]ed sun|[Rr]ed-sun|no sun|[Dd]arkness|[Ss]olar|[Dd]rained|[Ee]clipse"
+          },
+          {
+            "type": "story",
+            "query": "A solar-powered player character (Kryptonian, Daxamite or Tamaranean) is under a red sun, cut off from sunlight for a long time, or has burned through their stored solar power. Not when it is only discussed."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the character's solar reserve is depleted. Their powers are reduced to a fraction until they get real sunlight."
+          },
+          {
+            "type": "write-boolean",
+            "key": "weakSolar",
+            "operator": "set",
+            "value": true
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "read-boolean",
-        "key": "weakSolar",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "[Rr]ed sun|[Rr]ed-sun|no sun|[Dd]arkness|[Ss]olar|[Dd]rained|[Ee]clipse"
-      },
-      {
-        "type": "story",
-        "query": "A solar-powered player character (Kryptonian, Daxamite or Tamaranean) is under a red sun, cut off from sunlight for a long time, or has burned through their stored solar power. Not when it is only discussed."
+      "Template": {},
+      "Order": {
+        "order": 762
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the character's solar reserve is depleted. Their powers are reduced to a fraction until they get real sunlight."
-      },
-      {
-        "type": "write-boolean",
-        "key": "weakSolar",
-        "operator": "set",
-        "value": true
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

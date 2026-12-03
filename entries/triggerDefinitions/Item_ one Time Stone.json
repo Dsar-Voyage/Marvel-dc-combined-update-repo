@@ -1,22 +1,31 @@
 {
   "Item: one Time Stone": {
-    "name": "Item: one Time Stone",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-item",
-        "item": "Time Stone",
-        "operator": "greaterThanOrEqual",
-        "value": 2
+    "id": "Item: one Time Stone",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Item: one Time Stone",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-item",
+            "item": "Time Stone",
+            "operator": "greaterThanOrEqual",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "type": "item-remove",
+            "item": "Time Stone",
+            "quantity": 1
+          }
+        ],
+        "scope": "player"
+      },
+      "Template": {},
+      "Order": {
+        "order": 840
       }
-    ],
-    "effects": [
-      {
-        "type": "item-remove",
-        "item": "Time Stone",
-        "quantity": 1
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

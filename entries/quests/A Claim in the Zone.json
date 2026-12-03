@@ -1,17 +1,26 @@
 {
   "A Claim in the Zone": {
-    "name": "A Claim in the Zone",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The Claim Hall of Zone Shard Keep",
-    "mainObjective": "Secure a place among the Phantom Zone prisoners before someone claims you",
-    "questStatement": "In the Phantom Zone every arrival is claimed by someone. The player needs a place among the prisoners that they chose, before General Zod's people or Jax-Ur's decide it for them.",
-    "questDesignBrief": "Sentence Without End opener. A place can be accepted protection, earned standing, a bargain with Jax-Ur at Echo Bastion, or hard-won independence. Every option is watched and remembered for decades. Escape is a much longer thread.",
-    "completionCondition": {
-      "type": "story",
-      "query": "In the Phantom Zone, the player's position among the prisoners is settled by their own choice: an accepted claim, a bargain struck, or standing recognized by the Keep or Echo Bastion. Not when a claim is only offered, threatened or under discussion."
-    },
-    "status": "hidden",
-    "questLocation": "Zone Shard Keep"
+    "id": "A Claim in the Zone",
+    "components": {
+      "Quest": {
+        "name": "A Claim in the Zone",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The Claim Hall of Zone Shard Keep",
+        "mainObjective": "Secure a place among the Phantom Zone prisoners before someone claims you",
+        "questStatement": "In the Phantom Zone every arrival is claimed by someone. The player needs a place among the prisoners that they chose, before General Zod's people or Jax-Ur's decide it for them.",
+        "questDesignBrief": "Sentence Without End opener. A place can be accepted protection, earned standing, a bargain with Jax-Ur at Echo Bastion, or hard-won independence. Every option is watched and remembered for decades. Escape is a much longer thread.",
+        "completionCondition": {
+          "type": "story",
+          "query": "In the Phantom Zone, the player's position among the prisoners is settled by their own choice: an accepted claim, a bargain struck, or standing recognized by the Keep or Echo Bastion. Not when a claim is only offered, threatened or under discussion."
+        },
+        "status": "hidden",
+        "questLocation": "Zone Shard Keep"
+      },
+      "Template": {},
+      "Order": {
+        "order": 219
+      }
+    }
   }
 }

@@ -1,23 +1,32 @@
 {
   "Offer: turn 3": {
-    "name": "Offer: turn 3",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "offerTok",
-        "operator": "equals",
-        "value": "3"
+    "id": "Offer: turn 3",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: turn 3",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "offerTok",
+            "operator": "equals",
+            "value": "3"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "offerTok",
+            "operator": "set",
+            "value": "4"
+          }
+        ],
+        "phase": "planning"
+      },
+      "Template": {},
+      "Order": {
+        "order": 635
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "offerTok",
-        "operator": "set",
-        "value": "4"
-      }
-    ],
-    "phase": "planning"
+    }
   }
 }

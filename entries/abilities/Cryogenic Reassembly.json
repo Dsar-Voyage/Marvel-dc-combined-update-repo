@@ -1,20 +1,29 @@
 {
   "Cryogenic Reassembly": {
-    "name": "Cryogenic Reassembly",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Combine precise molecular repair with controlled freezing to stabilize structures, machinery, or hazardous materials.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Ice Control"
+    "id": "Cryogenic Reassembly",
+    "components": {
+      "Ability": {
+        "name": "Cryogenic Reassembly",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Combine precise molecular repair with controlled freezing to stabilize structures, machinery, or hazardous materials.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Ice Control"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Molecular Transmutation"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Molecular Transmutation"
+      "Template": {},
+      "Order": {
+        "order": 867
       }
-    ]
+    }
   }
 }

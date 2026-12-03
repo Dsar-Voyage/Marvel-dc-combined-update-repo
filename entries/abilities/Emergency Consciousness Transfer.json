@@ -1,15 +1,24 @@
 {
   "Emergency Consciousness Transfer": {
-    "name": "Emergency Consciousness Transfer",
-    "bonus": 14,
-    "cooldown": 22,
-    "description": "Move the controlling identity from a failing shell to a prepared backup path when infrastructure and time permit.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Synthetic Body Network"
+    "id": "Emergency Consciousness Transfer",
+    "components": {
+      "Ability": {
+        "name": "Emergency Consciousness Transfer",
+        "bonus": 14,
+        "cooldown": 22,
+        "description": "Move the controlling identity from a failing shell to a prepared backup path when infrastructure and time permit.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Synthetic Body Network"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1117
       }
-    ]
+    }
   }
 }

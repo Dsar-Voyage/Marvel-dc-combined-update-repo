@@ -1,15 +1,24 @@
 {
   "Metabolic Rewrite": {
-    "name": "Metabolic Rewrite",
-    "bonus": 9,
-    "cooldown": 30,
-    "description": "Adjust digestion, oxygen use, toxin processing, or sleep requirements after sustained environmental need.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Adaptive Evolution"
+    "id": "Metabolic Rewrite",
+    "components": {
+      "Ability": {
+        "name": "Metabolic Rewrite",
+        "bonus": 9,
+        "cooldown": 30,
+        "description": "Adjust digestion, oxygen use, toxin processing, or sleep requirements after sustained environmental need.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Adaptive Evolution"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 666
       }
-    ]
+    }
   }
 }

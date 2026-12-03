@@ -1,29 +1,38 @@
 {
   "Meter: Lantern new day": {
-    "name": "Meter: Lantern new day",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "dayNew",
-        "operator": "equals",
-        "value": true
+    "id": "Meter: Lantern new day",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Lantern new day",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "dayNew",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkLanternDk",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "trkLanternDk",
+            "operator": "set",
+            "value": false
+          }
+        ],
+        "phase": "planning"
       },
-      {
-        "type": "read-boolean",
-        "key": "trkLanternDk",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 825
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "trkLanternDk",
-        "operator": "set",
-        "value": false
-      }
-    ],
-    "phase": "planning"
+    }
   }
 }

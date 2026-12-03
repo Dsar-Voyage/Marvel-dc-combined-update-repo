@@ -1,158 +1,60 @@
 {
   "Xandar Prime": {
-    "x": 0,
-    "y": 0,
-    "name": "Xandar Prime",
-    "areas": {
-      "Nova Forum": {
-        "paths": [
-          "Worldmind Sanctum",
-          "Memorial Plaza"
+    "id": "Xandar Prime",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Xandar Prime",
+        "radius": 1,
+        "region": "Xandar Prime Metropolis",
+        "factions": [
+          "Nova Corps"
         ],
-        "description": "An open civic plaza where Corps business is conducted in public view on principle. Citizens attend hearings they have no part in, and the Corps considers being watched a feature of legitimacy. A raised dais of white stone faces tiered steps where crowds sit under gold awnings, and loudspeakers carry every word across the square. The steps are rarely empty.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c56248e2-9cbc-452b-ba43-8a52ff749baf.png"
-          }
-        }
-      },
-      "Worldmind Sanctum": {
-        "paths": [
-          "Nova Forum",
-          "Corps Muster Yard"
+        "basicInfo": "The shining civic heart of Xandar, where law, public confidence, and planetary administration are built into the skyline. Xandar has been destroyed and rebuilt more than once, and the city carries that openly — reconstruction is visible everywhere, and the confidence is a decision rather than an assumption.\n\n## LAYOUT\nA Nova forum where Corps business is conducted publicly on principle, a Worldmind sanctum interface chamber, a corps muster yard with posted washout rates, and a reconstruction district left deliberately unfinished.\n\n## WHO IS HERE\nNova Centurions, Worldmind technicians, recruits training visibly, and reconstruction crews who work here by choice and will tell visitors what used to stand.\n\n## ACCESS\nOpen civic access; the Worldmind sanctum requires authorization.\n\n## WHAT YOU CAN DO HERE\nAttend a public hearing you have no part in. Interface with the Worldmind. Watch a washout. Talk to a survivor in the reconstruction district and hear the unedited version.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nXandar Prime's order is hard maintained. It must look stable, because too many nearby worlds depend on that image not cracking. Everything is done in public on principle, so whatever a party does here enters the record.\n\n## SECRET\nA memorial block in the Reconstruction District covers a sealed bunker from the last fall. The survivors' records inside were never claimed; a reconstruction crew chief knows the access hatch and has kept quiet out of grief.\n\n## PEOPLE\nNova Forum: civic councilors and citizens who attend hearings they have no part in. Worldmind Sanctum: interface technicians. Corps Muster Yard: recruits under the posted washout rates. Civic Archive: an archivist who resents the one sealed record in her care.\n\n## HOOKS\n- Paperwork in the Civic Archive hides a real problem: the overdraw hearing was sealed by the Corps, not the council.\n- A patrol call interrupts a public hearing just as a witness starts to speak.\n\n## REGIONAL MAP PLACEMENT\nXandar Prime lies in Xandar Prime Metropolis, on the map of Xandar.",
+        "visualTags": [
+          "sleek capital",
+          "nova banners",
+          "planetary forums",
+          "clean towers",
+          "civic radiance",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "The interface chamber for the planetary intelligence that carries Xandarian law, memory and Corps authority. It speaks to whoever is authorised, and it remembers everyone who ever was. A ring of green light hangs at the center of a tall domed hall, and its voice comes from everywhere at once, calm and even. Guards at the door check authorisation twice.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/dcc8c424-7823-4299-80b7-a788d4b2ea51.png"
-          }
-        }
-      },
-      "Corps Muster Yard": {
-        "paths": [
-          "Worldmind Sanctum",
-          "Reconstruction District"
-        ],
-        "description": "A launch and formation ground where Nova recruits are fitted to the Nova Force. The washout rate is public, posted and unflinching. Recruits in training blues form ranks on pale paving scorched dark at the launch marks. Commands ring off the walls, and launches leave with a sharp crack of air. Citizens watch from the railings in bright daylight.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/6e010ca7-f230-42d6-a9f2-d228a6459c12.png"
-          }
-        }
-      },
-      "Reconstruction District": {
-        "paths": [
-          "Corps Muster Yard",
-          "Civic Archive"
-        ],
-        "description": "Blocks still being rebuilt from the last time the planet fell, kept deliberately unfinished as a civic reminder. Survivors work here by choice and tell visitors what used to stand. New white towers rise beside scorched foundations under turning cranes. Rivet guns and work songs echo between the blocks. Rubble lots hold small markers of what stood on them.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/cc5ba4a9-e334-4ebd-ac00-6b4d3229741a.png"
-          }
-        }
-      },
-      "Civic Archive": {
-        "paths": [
-          "Reconstruction District",
-          "Memorial Plaza"
-        ],
-        "description": "Public records open to any citizen, which Xandar considers a defining institution. The archive includes the reconstruction's full accounting. Reading rooms of pale stone and glass hold rows of terminals and long tables under clerestory daylight. Archivists answer questions at an open counter over a low murmur of reading aloud. The doors never close.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Memorial Plaza": {
-        "paths": [
-          "Civic Archive",
-          "Nova Forum"
-        ],
-        "description": "Open ground listing the dead of each time the planet fell, added to rather than replaced. Survivors gather here and so do tourists, and both are welcome. Low walls of dark stone run in widening rings, one ring per fall, the names lit gold from below after dark. Fountains along the walls cover quiet conversation. The newest ring still has blank stone.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Xandar Prime Metropolis",
-    "factions": [
-      "Nova Corps"
-    ],
-    "basicInfo": "The shining civic heart of Xandar, where law, public confidence, and planetary administration are built into the skyline. Xandar has been destroyed and rebuilt more than once, and the city carries that openly — reconstruction is visible everywhere, and the confidence is a decision rather than an assumption.\n\n## LAYOUT\nA Nova forum where Corps business is conducted publicly on principle, a Worldmind sanctum interface chamber, a corps muster yard with posted washout rates, and a reconstruction district left deliberately unfinished.\n\n## WHO IS HERE\nNova Centurions, Worldmind technicians, recruits training visibly, and reconstruction crews who work here by choice and will tell visitors what used to stand.\n\n## ACCESS\nOpen civic access; the Worldmind sanctum requires authorization.\n\n## WHAT YOU CAN DO HERE\nAttend a public hearing you have no part in. Interface with the Worldmind. Watch a washout. Talk to a survivor in the reconstruction district and hear the unedited version.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nXandar Prime's order is hard maintained. It must look stable, because too many nearby worlds depend on that image not cracking. Everything is done in public on principle, so whatever a party does here enters the record.\n\n## SECRET\nA memorial block in the Reconstruction District covers a sealed bunker from the last fall. The survivors' records inside were never claimed; a reconstruction crew chief knows the access hatch and has kept quiet out of grief.\n\n## PEOPLE\nNova Forum: civic councilors and citizens who attend hearings they have no part in. Worldmind Sanctum: interface technicians. Corps Muster Yard: recruits under the posted washout rates. Civic Archive: an archivist who resents the one sealed record in her care.\n\n## HOOKS\n- Paperwork in the Civic Archive hides a real problem: the overdraw hearing was sealed by the Corps, not the council.\n- A patrol call interrupts a public hearing just as a witness starts to speak.\n\n## REGIONAL MAP PLACEMENT\nXandar Prime lies in Xandar Prime Metropolis, on the map of Xandar.",
-    "visualTags": [
-      "sleek capital",
-      "nova banners",
-      "planetary forums",
-      "clean towers",
-      "civic radiance",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 8,
-      "max": 45
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 8,
+          "max": 45
         },
-        "imageUrl": "legacy/location_images/36930a0d-5882-46eb-834c-245717a2734f.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/36930a0d-5882-46eb-834c-245717a2734f.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Nova Forum": true,
+          "Worldmind Sanctum": true,
+          "Corps Muster Yard": true,
+          "Reconstruction District": true,
+          "Civic Archive": true,
+          "Memorial Plaza": true
+        }
+      },
+      "Order": {
+        "order": 112
       }
-    },
-    "initialKnown": false
+    }
   }
 }

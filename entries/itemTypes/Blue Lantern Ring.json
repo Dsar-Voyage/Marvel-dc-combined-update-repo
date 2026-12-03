@@ -1,23 +1,32 @@
 {
   "Blue Lantern Ring": {
-    "name": "Blue Lantern Ring",
-    "slot": "Accessory",
-    "bonuses": [
-      {
-        "type": "resource",
-        "value": 5,
-        "variable": "focus"
+    "id": "Blue Lantern Ring",
+    "components": {
+      "ItemDefinition": {
+        "name": "Blue Lantern Ring",
+        "slot": "Accessory",
+        "bonuses": [
+          {
+            "type": "resource",
+            "value": 5,
+            "variable": "focus"
+          },
+          {
+            "type": "resource",
+            "value": 3,
+            "variable": "energy"
+          }
+        ],
+        "category": "Accessory",
+        "description": "🟠 Legendary · A hope-powered ring tuned toward protection, support, healing reinforcement, shielding, and steady flight more than raw aggression. It strengthens allied Lantern energy, helps preserve life in harsh conditions, and works best when the bearer can genuinely inspire hope in others.",
+        "mediaContent": "",
+        "tier": "legendary",
+        "estimatedValue": 220000
       },
-      {
-        "type": "resource",
-        "value": 3,
-        "variable": "energy"
+      "Template": {},
+      "Order": {
+        "order": 145
       }
-    ],
-    "category": "Accessory",
-    "description": "🟠 Legendary · A hope-powered ring tuned toward protection, support, healing reinforcement, shielding, and steady flight more than raw aggression. It strengthens allied Lantern energy, helps preserve life in harsh conditions, and works best when the bearer can genuinely inspire hope in others.",
-    "mediaContent": "",
-    "tier": "legendary",
-    "estimatedValue": 220000
+    }
   }
 }

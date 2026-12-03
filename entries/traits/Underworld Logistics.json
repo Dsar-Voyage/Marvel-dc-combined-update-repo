@@ -1,41 +1,50 @@
 {
   "Underworld Logistics": {
-    "name": "Underworld Logistics",
-    "skills": [
-      {
-        "skill": "streetwise",
-        "modifier": 8
+    "id": "Underworld Logistics",
+    "components": {
+      "Trait": {
+        "name": "Underworld Logistics",
+        "skills": [
+          {
+            "skill": "streetwise",
+            "modifier": 8
+          },
+          {
+            "skill": "larceny",
+            "modifier": 5
+          },
+          {
+            "skill": "leadership",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "intellect"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🚚 Illegal work moves on storage, favors, fences, drivers, cutouts, timings, debts and quiet cleanup, and you understand how all of it actually fits together.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "For villain, criminal, mercenary, and gray-market play, surface practical operating concerns and options. The trait creates operational competence, not free henchmen, money, items, or faction ownership."
       },
-      {
-        "skill": "larceny",
-        "modifier": 5
-      },
-      {
-        "skill": "leadership",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 772
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "intellect"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🚚 Illegal work moves on storage, favors, fences, drivers, cutouts, timings, debts and quiet cleanup, and you understand how all of it actually fits together.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "For villain, criminal, mercenary, and gray-market play, surface practical operating concerns and options. The trait creates operational competence, not free henchmen, money, items, or faction ownership."
+    }
   }
 }

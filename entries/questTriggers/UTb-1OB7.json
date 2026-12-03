@@ -1,0 +1,27 @@
+{
+  "UTb-1OB7": {
+    "id": "UTb-1OB7",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Brotherhood Overture",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player's relationship with the Brotherhood is determined — alliance, neutral rejection, or hostile refusal"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Brotherhood Overture"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 199
+      }
+    }
+  }
+}

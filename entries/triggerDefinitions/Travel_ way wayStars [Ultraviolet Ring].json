@@ -1,22 +1,31 @@
 {
   "Travel: way wayStars [Ultraviolet Ring]": {
-    "name": "Travel: way wayStars [Ultraviolet Ring]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-item",
-        "item": "Ultraviolet Ring",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "Travel: way wayStars [Ultraviolet Ring]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Ultraviolet Ring]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-item",
+            "item": "Ultraviolet Ring",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 904
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

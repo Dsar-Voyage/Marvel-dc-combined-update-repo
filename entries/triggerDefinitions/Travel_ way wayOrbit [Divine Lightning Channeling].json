@@ -1,21 +1,30 @@
 {
   "Travel: way wayOrbit [Divine Lightning Channeling]": {
-    "name": "Travel: way wayOrbit [Divine Lightning Channeling]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Divine Lightning Channeling"
+    "id": "Travel: way wayOrbit [Divine Lightning Channeling]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayOrbit [Divine Lightning Channeling]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Divine Lightning Channeling"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayOrbit",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 922
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayOrbit",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

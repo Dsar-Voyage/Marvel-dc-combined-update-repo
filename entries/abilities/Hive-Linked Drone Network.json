@@ -1,20 +1,29 @@
 {
   "Hive-Linked Drone Network": {
-    "name": "Hive-Linked Drone Network",
-    "bonus": 14,
-    "cooldown": 30,
-    "description": "Coordinate synthetic drones through a bounded biological hive signal while preserving operator identity and anti-takeover safeguards.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Synthetic Body Network"
+    "id": "Hive-Linked Drone Network",
+    "components": {
+      "Ability": {
+        "name": "Hive-Linked Drone Network",
+        "bonus": 14,
+        "cooldown": 30,
+        "description": "Coordinate synthetic drones through a bounded biological hive signal while preserving operator identity and anti-takeover safeguards.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Synthetic Body Network"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Sequid Hive-Mind"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Sequid Hive-Mind"
+      "Template": {},
+      "Order": {
+        "order": 1079
       }
-    ]
+    }
   }
 }

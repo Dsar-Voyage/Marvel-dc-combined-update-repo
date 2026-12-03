@@ -1,30 +1,39 @@
 {
   "ivw_ne_aftermath": {
-    "beats": "In Chicago, the Invincible War cannot be undone by closing the portals. The damaged blocks are already producing footage: hostile Marks circulate on every feed, every commuter has an opinion, and every mutual-aid group has a queue. The GDA is building countermeasures Cecil will not publicly describe but will privately let trusted people see the shape of. Dimensional research is under political pressure, some of it deserved and some of it a convenient excuse to close programs someone wanted closed anyway. The main Mark carries guilt for crimes committed by other versions of himself, and the public does not fully distinguish. Each principal variant is tracked separately — captured, killed, missing or free — because the aftermath treats them differently. The default course, as pressure that can be changed: one concrete responsibility sized to the role of whoever is standing in it lands here today — witness at a hearing, courier for a survivor, sponsor for a captured variant, spokesperson for the GDA's countermeasures, or the person who publicly draws a line between Mark and the versions of him nobody chose. Nobody solves the entire world's fear in a single scene.\n\nA hero or team party is asked to stand beside Mark at the hearing or on camera. An agency party is shown the shape of Cecil's countermeasures and asked to speak for them. A civilian or street-level party is in the mutual-aid queue or the footage itself. A party elsewhere receives the request as a message, the survivor needing a courier or the hearing's summons, and the scene opens where it chooses to answer.\n\nThe event is complete when one immediate aftermath responsibility has been accepted, rather than an attempt to solve the entire world's fear at once.",
-    "title": "The Face the World Remembers",
-    "targetTurns": 24,
-    "onCompleteEffects": [
-      {
-        "key": "ivw_ne_aftermathDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
+    "id": "ivw_ne_aftermath",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "In Chicago, the Invincible War cannot be undone by closing the portals. The damaged blocks are already producing footage: hostile Marks circulate on every feed, every commuter has an opinion, and every mutual-aid group has a queue. The GDA is building countermeasures Cecil will not publicly describe but will privately let trusted people see the shape of. Dimensional research is under political pressure, some of it deserved and some of it a convenient excuse to close programs someone wanted closed anyway. The main Mark carries guilt for crimes committed by other versions of himself, and the public does not fully distinguish. Each principal variant is tracked separately — captured, killed, missing or free — because the aftermath treats them differently. The default course, as pressure that can be changed: one concrete responsibility sized to the role of whoever is standing in it lands here today — witness at a hearing, courier for a survivor, sponsor for a captured variant, spokesperson for the GDA's countermeasures, or the person who publicly draws a line between Mark and the versions of him nobody chose. Nobody solves the entire world's fear in a single scene.\n\nA hero or team party is asked to stand beside Mark at the hearing or on camera. An agency party is shown the shape of Cecil's countermeasures and asked to speak for them. A civilian or street-level party is in the mutual-aid queue or the footage itself. A party elsewhere receives the request as a message, the survivor needing a courier or the hearing's summons, and the scene opens where it chooses to answer.\n\nThe event is complete when one immediate aftermath responsibility has been accepted, rather than an attempt to solve the entire world's fear at once.",
+        "title": "The Face the World Remembers",
+        "targetTurns": 24,
+        "onCompleteEffects": [
+          {
+            "key": "ivw_ne_aftermathDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "The Invincible War is over. Rebuild where you can and watch the GDA's countermeasures.",
+            "source": "objective"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Invincible War",
+            "objectiveId": "face"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Invincible War",
+            "objectiveId": "face"
+          }
+        ]
       },
-      {
-        "type": "party-next-step-set",
-        "text": "The Invincible War is over. Rebuild where you can and watch the GDA's countermeasures.",
-        "source": "objective"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Invincible War",
-        "objectiveId": "face"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Invincible War",
-        "objectiveId": "face"
+      "Template": {},
+      "Order": {
+        "order": 11
       }
-    ]
+    }
   }
 }

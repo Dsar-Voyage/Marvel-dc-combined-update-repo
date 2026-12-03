@@ -1,16 +1,25 @@
 {
   "Hall of Justice Embassy Panic": {
-    "name": "Hall of Justice Embassy Panic",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A visiting delegation at the Hall of Justice is about to walk out after a security incident that may have been staged to kill the meeting.",
-    "mainObjective": "Resolve the Hall of Justice embassy crisis",
-    "questLocation": "Hall of Justice",
-    "questStatement": "Stabilize the embassy crisis at the Hall of Justice before a preventable panic becomes policy.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The embassy crisis at the Hall of Justice is resolved: the delegation has stayed or walked, and whether the incident was staged has been established."
-    },
-    "status": "hidden"
+    "id": "Hall of Justice Embassy Panic",
+    "components": {
+      "Quest": {
+        "name": "Hall of Justice Embassy Panic",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A visiting delegation at the Hall of Justice is about to walk out after a security incident that may have been staged to kill the meeting.",
+        "mainObjective": "Resolve the Hall of Justice embassy crisis",
+        "questLocation": "Hall of Justice",
+        "questStatement": "Stabilize the embassy crisis at the Hall of Justice before a preventable panic becomes policy.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The embassy crisis at the Hall of Justice is resolved: the delegation has stayed or walked, and whether the incident was staged has been established."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 191
+      }
+    }
   }
 }

@@ -1,25 +1,33 @@
 {
   "Urath System": {
-    "name": "Urath System",
-    "realm": "The Cosmos",
-    "x": 11,
-    "y": 4,
-    "basicInfo": "Clean yellow starlight illuminates a well-ordered system framed by soft rose nebula wisps and steady navigation beacons.",
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/36c3f746-4547-4ed2-92ee-ff1a1afb3be7.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "Urath System",
+    "components": {
+      "Region": {
+        "name": "Urath System",
+        "realm": "The Cosmos",
+        "x": 11,
+        "y": 4,
+        "basicInfo": "Clean yellow starlight illuminates a well-ordered system framed by soft rose nebula wisps and steady navigation beacons.",
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/36c3f746-4547-4ed2-92ee-ff1a1afb3be7.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "factions": [
+          "Coalition of Planets"
+        ],
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 334
       }
-    },
-    "factions": [
-      "Coalition of Planets"
-    ],
-    "initialKnown": true
+    }
   }
 }

@@ -1,41 +1,50 @@
 {
   "Recovery Discipline": {
-    "name": "Recovery Discipline",
-    "skills": [
-      {
-        "skill": "medicine",
-        "modifier": 8
+    "id": "Recovery Discipline",
+    "components": {
+      "Trait": {
+        "name": "Recovery Discipline",
+        "skills": [
+          {
+            "skill": "medicine",
+            "modifier": 8
+          },
+          {
+            "skill": "survival",
+            "modifier": 5
+          },
+          {
+            "skill": "insight",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "health"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🛏️ Healing is serious business to you: sleep, food, rehab, therapy, meditation, wound care, and never reopening an injury just to look tough.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "This supports better downtime recovery, injury management, rehab montages, and recognizing when rest matters. It is not a healing factor; serious trauma still needs time, care, magic, medicine, or consequences."
       },
-      {
-        "skill": "survival",
-        "modifier": 5
-      },
-      {
-        "skill": "insight",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 712
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "health"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🛏️ Healing is serious business to you: sleep, food, rehab, therapy, meditation, wound care, and never reopening an injury just to look tough.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "This supports better downtime recovery, injury management, rehab montages, and recognizing when rest matters. It is not a healing factor; serious trauma still needs time, care, magic, medicine, or consequences."
+    }
   }
 }

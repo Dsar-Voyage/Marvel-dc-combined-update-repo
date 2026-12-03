@@ -1,20 +1,29 @@
 {
   "Atomic Consensus": {
-    "name": "Atomic Consensus",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Combine intuitive smart-atom control with disciplined molecular analysis for complex repair while preserving living-matter safeguards.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Smart Atom Affinity"
+    "id": "Atomic Consensus",
+    "components": {
+      "Ability": {
+        "name": "Atomic Consensus",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Combine intuitive smart-atom control with disciplined molecular analysis for complex repair while preserving living-matter safeguards.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Smart Atom Affinity"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Molecular Transmutation"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Molecular Transmutation"
+      "Template": {},
+      "Order": {
+        "order": 523
       }
-    ]
+    }
   }
 }

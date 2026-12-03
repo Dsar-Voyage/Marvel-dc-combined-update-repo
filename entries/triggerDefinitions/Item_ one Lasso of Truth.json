@@ -1,22 +1,31 @@
 {
   "Item: one Lasso of Truth": {
-    "name": "Item: one Lasso of Truth",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-item",
-        "item": "Lasso of Truth",
-        "operator": "greaterThanOrEqual",
-        "value": 2
+    "id": "Item: one Lasso of Truth",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Item: one Lasso of Truth",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-item",
+            "item": "Lasso of Truth",
+            "operator": "greaterThanOrEqual",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "type": "item-remove",
+            "item": "Lasso of Truth",
+            "quantity": 1
+          }
+        ],
+        "scope": "player"
+      },
+      "Template": {},
+      "Order": {
+        "order": 844
       }
-    ],
-    "effects": [
-      {
-        "type": "item-remove",
-        "item": "Lasso of Truth",
-        "quantity": 1
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

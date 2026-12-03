@@ -1,29 +1,38 @@
 {
   "Toll of the Black River": {
-    "name": "Toll of the Black River",
-    "isDefault": false,
-    "locations": [
-      "The Underworld",
-      "The Underworld",
-      "The Underworld"
-    ],
-    "locationAreas": [
-      "The Styx Crossing",
-      "Asphodel Fields",
-      "Elysium"
-    ],
-    "description": "🪙 Greek underworld · Divine. You come down on business. The dead are administered, not tormented, the ferryman takes payment before conversation, and every word you say below is entered in the record.",
-    "startingItems": [
-      {
-        "item": "Credits",
-        "quantity": 400
+    "id": "Toll of the Black River",
+    "components": {
+      "StoryStart": {
+        "name": "Toll of the Black River",
+        "isDefault": false,
+        "locations": [
+          "The Underworld",
+          "The Underworld",
+          "The Underworld"
+        ],
+        "locationAreas": [
+          "The Styx Crossing",
+          "Asphodel Fields",
+          "Elysium"
+        ],
+        "description": "🪙 Greek underworld · Divine. You come down on business. The dead are administered, not tormented, the ferryman takes payment before conversation, and every word you say below is entered in the record.",
+        "startingItems": [
+          {
+            "item": "Credits",
+            "quantity": 400
+          }
+        ],
+        "startingPartyNPCs": [],
+        "questGenerationGuidance": "Generate follow-up from the business the player came with and from what the record says about it. Jurisdiction is the primary quest engine: a soul misplaced in the thin centuries, a ruling that needs precedent rather than argument, a claim another death-power is also making, a debt to the ferryman, or a permission to leave that was granted with conditions. Keep scale procedural and personal. Never resolve a contested-soul claim in one quest, never let force succeed, and never return a named dead character as a reward.",
+        "storyStart": "NPC IDENTITY AND CONTINUITY LOCK\nUse existing NPC records for every named or implied Marvel, DC, or Invincible character. Do not create duplicate, replacement, alternate, or improvised versions of established characters. Fit the opening to the player's selected traits, origin, powerset, skills, age, and background; the player's written background outranks generic setup. NPCs do not know the player's name, identity, history, powers, or affiliations unless the player has introduced themselves or the scene logically gives that NPC access. Home: unless the player's background or this start says otherwise, the player character lives in an ordinary home in the city where this story starts; going home never means another country.\n\nUNDERWORLD CANON LOCK\nHades is the authored NPC record `Hades`, seated in the Court of Dis — use it, never a second version, and never a separate `Pluto`. Persephone is the authored NPC record `Persephone`, in Elysium. This is the Greek underworld only. It is NOT Hela's Hel or Niffleheim, which hold the Asgardian dead, and it is NOT Mephisto's Hell-dimension or any contract-buying infernal court. Those are separate jurisdictions with no treaty, and an agent of one reaching in here is noticed immediately.\n\nOPENING TIME\nThe player went down at dusk, surface time. Below it is always the same grey hour. Name the dusk they left in the first paragraph.\n\nPREMISE\nThe player has come below with business. The realm is not hostile and it is not merciful — it is exact. The dead are counted, placed and recorded, and the record is where the power sits. A ruling entered in the ledger cannot be informally undone, including by Hades, which is why this is the one death-power a mortal can petition and expect consistency from.\n\nHOW THE BELOW WORKS\n- One ferry, one ferryman, payment taken before conversation.\n- A clerk writes the player down before anyone asks their name.\n- Clerks help enormously when asked correctly and not at all when asked wrongly.\n- Judges read rulings aloud and do not revisit them.\n- The dead mostly answer questions. The ones worth asking look exactly like the ones who are not.\n- Force has never once worked here, and it is always remembered.\n\nTHE SETTING — the player's anchor sets the first hour\n- The Styx Crossing: a shore of wet black stone, a river that arrives without sound, and the queue for the ferry.\n- Asphodel Fields: grey fields with no horizon, holding the dead in numbers that stop meaning anything after a minute.\n- Elysium: behind its wall, a warmer light, and Persephone, who hears petitions when she chooses to.\nFurther in, the Court of Dis — dark polished stone, built like an institution rather than a throne room.\n\nWHO YOU ARE\nFit the arrival to the background:\n- Someone come to correct a placement they believe is wrong, with no standing and a genuine case.\n- A practitioner whose work reaches in here constantly and who has finally been asked to come in person.\n- A mortal owed an answer only the dead have, willing to pay to ask.\n- An envoy of a living power seeking a ruling the surface cannot give.\n- Someone who arrived by a mistake a clerk is already writing up.\n\nTHE CAST\nThe ferryman: professional, and owed by more people than you would expect. Clerks, judges, and the dead. Hades and Persephone from their records, neither of them waiting for the player.\n\nTHE OPENING BEAT\nAdministration, not horror. The toll asked for plainly. The player written down. A clerk asking about the business before anyone with authority does. Nothing threatens the player, and everything is being recorded.\n\nTHE FIRST CHOICE\nEnd on something entered in the record: pay the toll and be logged as a visitor, refuse and be logged as something else, state the business at the Court of Dis and accept the queue, take it to Persephone in Elysium instead, or accept a clerk's help and the obligation that comes with it. Whatever they choose, end the opening with the next step in view: finish your business in the Underworld and pay the ferryman both ways.\n\n## TONE AND TEMPO\nProcedural, cold and fair. The dead are not tormented by default and the court is not evil; it is exact. Precedent works, grief does not.\n\nThis is a calm start. Do not open with a crisis, do not escalate to save the scene, and do not manufacture urgency if the player takes their time. The ordinary detail is the content, not the delay before content. Do not resolve a contested-soul claim, do not raise a named dead character, and do not settle whether Persephone is here by choice — all three tellings are sincerely held and the narration does not adjudicate.\n\nOpening wallet: 400 Credits, already in the inventory at the start. Do not award it again or add other opening money.",
+        "startingQuests": [
+          "Business Below"
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 82
       }
-    ],
-    "startingPartyNPCs": [],
-    "questGenerationGuidance": "Generate follow-up from the business the player came with and from what the record says about it. Jurisdiction is the primary quest engine: a soul misplaced in the thin centuries, a ruling that needs precedent rather than argument, a claim another death-power is also making, a debt to the ferryman, or a permission to leave that was granted with conditions. Keep scale procedural and personal. Never resolve a contested-soul claim in one quest, never let force succeed, and never return a named dead character as a reward.",
-    "storyStart": "NPC IDENTITY AND CONTINUITY LOCK\nUse existing NPC records for every named or implied Marvel, DC, or Invincible character. Do not create duplicate, replacement, alternate, or improvised versions of established characters. Fit the opening to the player's selected traits, origin, powerset, skills, age, and background; the player's written background outranks generic setup. NPCs do not know the player's name, identity, history, powers, or affiliations unless the player has introduced themselves or the scene logically gives that NPC access. Home: unless the player's background or this start says otherwise, the player character lives in an ordinary home in the city where this story starts; going home never means another country.\n\nUNDERWORLD CANON LOCK\nHades is the authored NPC record `Hades`, seated in the Court of Dis — use it, never a second version, and never a separate `Pluto`. Persephone is the authored NPC record `Persephone`, in Elysium. This is the Greek underworld only. It is NOT Hela's Hel or Niffleheim, which hold the Asgardian dead, and it is NOT Mephisto's Hell-dimension or any contract-buying infernal court. Those are separate jurisdictions with no treaty, and an agent of one reaching in here is noticed immediately.\n\nOPENING TIME\nThe player went down at dusk, surface time. Below it is always the same grey hour. Name the dusk they left in the first paragraph.\n\nPREMISE\nThe player has come below with business. The realm is not hostile and it is not merciful — it is exact. The dead are counted, placed and recorded, and the record is where the power sits. A ruling entered in the ledger cannot be informally undone, including by Hades, which is why this is the one death-power a mortal can petition and expect consistency from.\n\nHOW THE BELOW WORKS\n- One ferry, one ferryman, payment taken before conversation.\n- A clerk writes the player down before anyone asks their name.\n- Clerks help enormously when asked correctly and not at all when asked wrongly.\n- Judges read rulings aloud and do not revisit them.\n- The dead mostly answer questions. The ones worth asking look exactly like the ones who are not.\n- Force has never once worked here, and it is always remembered.\n\nTHE SETTING — the player's anchor sets the first hour\n- The Styx Crossing: a shore of wet black stone, a river that arrives without sound, and the queue for the ferry.\n- Asphodel Fields: grey fields with no horizon, holding the dead in numbers that stop meaning anything after a minute.\n- Elysium: behind its wall, a warmer light, and Persephone, who hears petitions when she chooses to.\nFurther in, the Court of Dis — dark polished stone, built like an institution rather than a throne room.\n\nWHO YOU ARE\nFit the arrival to the background:\n- Someone come to correct a placement they believe is wrong, with no standing and a genuine case.\n- A practitioner whose work reaches in here constantly and who has finally been asked to come in person.\n- A mortal owed an answer only the dead have, willing to pay to ask.\n- An envoy of a living power seeking a ruling the surface cannot give.\n- Someone who arrived by a mistake a clerk is already writing up.\n\nTHE CAST\nThe ferryman: professional, and owed by more people than you would expect. Clerks, judges, and the dead. Hades and Persephone from their records, neither of them waiting for the player.\n\nTHE OPENING BEAT\nAdministration, not horror. The toll asked for plainly. The player written down. A clerk asking about the business before anyone with authority does. Nothing threatens the player, and everything is being recorded.\n\nTHE FIRST CHOICE\nEnd on something entered in the record: pay the toll and be logged as a visitor, refuse and be logged as something else, state the business at the Court of Dis and accept the queue, take it to Persephone in Elysium instead, or accept a clerk's help and the obligation that comes with it. Whatever they choose, end the opening with the next step in view: finish your business in the Underworld and pay the ferryman both ways.\n\n## TONE AND TEMPO\nProcedural, cold and fair. The dead are not tormented by default and the court is not evil; it is exact. Precedent works, grief does not.\n\nThis is a calm start. Do not open with a crisis, do not escalate to save the scene, and do not manufacture urgency if the player takes their time. The ordinary detail is the content, not the delay before content. Do not resolve a contested-soul claim, do not raise a named dead character, and do not settle whether Persephone is here by choice — all three tellings are sincerely held and the narration does not adjudicate.\n\nOpening wallet: 400 Credits, already in the inventory at the start. Do not award it again or add other opening money.",
-    "startingQuests": [
-      "Business Below"
-    ]
+    }
   }
 }

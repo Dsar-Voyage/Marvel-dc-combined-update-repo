@@ -1,60 +1,69 @@
 {
   "Stage: din_advance_judgment": {
-    "name": "Stage: din_advance_judgment",
-    "recurring": false,
-    "conditions": [
-      {
-        "key": "dinosaurusArcActive",
-        "type": "read-boolean",
-        "value": true,
-        "operator": "equals"
+    "id": "Stage: din_advance_judgment",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: din_advance_judgment",
+        "recurring": false,
+        "conditions": [
+          {
+            "key": "dinosaurusArcActive",
+            "type": "read-boolean",
+            "value": true,
+            "operator": "equals"
+          },
+          {
+            "key": "dinosaurusArcStage",
+            "type": "read-string",
+            "value": "catastrophe",
+            "operator": "equals"
+          },
+          {
+            "type": "quests-completed",
+            "value": "Necessary Catastrophe",
+            "operator": "contains"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "5"
+          }
+        ],
+        "effects": [
+          {
+            "key": "dinosaurusArcStage",
+            "type": "write-string",
+            "value": "judgment",
+            "operator": "set"
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "din_ne_judgment"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "din_ne_judgment"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Decide what happens to Dinosaurus himself.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "key": "dinosaurusArcStage",
-        "type": "read-string",
-        "value": "catastrophe",
-        "operator": "equals"
-      },
-      {
-        "type": "quests-completed",
-        "value": "Necessary Catastrophe",
-        "operator": "contains"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "5"
+      "Template": {},
+      "Order": {
+        "order": 287
       }
-    ],
-    "effects": [
-      {
-        "key": "dinosaurusArcStage",
-        "type": "write-string",
-        "value": "judgment",
-        "operator": "set"
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "din_ne_judgment"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "din_ne_judgment"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Decide what happens to Dinosaurus himself.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

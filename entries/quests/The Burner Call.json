@@ -1,18 +1,27 @@
 {
   "The Burner Call": {
-    "name": "The Burner Call",
-    "conclusive": false,
-    "detailType": "basic",
-    "questSource": "A message from a number nobody recognizes",
-    "mainObjective": "Decide, as a room, what to do about the call every phone just received",
-    "questStatement": "Every burner phone in the room received the same message: something has come loose and is reachable for a short window. The room has to decide what to do about it.",
-    "questDesignBrief": "MP Start - Open Call opener. The players need not agree. The thing that came loose fits the assembled party. Securing it, taking it, selling it, exposing it or letting it go are all outcomes. If the room goes criminal, Fund the Crew in Gotham City is a later offer.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The thing named in the burner message has been secured, taken, sold, exposed, destroyed or deliberately let go by the people who got the call. Not when the room is still discussing it."
-    },
-    "status": "hidden",
-    "spatialRelationship": "existingLocalArea",
-    "questLocation": ""
+    "id": "The Burner Call",
+    "components": {
+      "Quest": {
+        "name": "The Burner Call",
+        "conclusive": false,
+        "detailType": "basic",
+        "questSource": "A message from a number nobody recognizes",
+        "mainObjective": "Decide, as a room, what to do about the call every phone just received",
+        "questStatement": "Every burner phone in the room received the same message: something has come loose and is reachable for a short window. The room has to decide what to do about it.",
+        "questDesignBrief": "MP Start - Open Call opener. The players need not agree. The thing that came loose fits the assembled party. Securing it, taking it, selling it, exposing it or letting it go are all outcomes. If the room goes criminal, Fund the Crew in Gotham City is a later offer.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The thing named in the burner message has been secured, taken, sold, exposed, destroyed or deliberately let go by the people who got the call. Not when the room is still discussing it."
+        },
+        "status": "hidden",
+        "spatialRelationship": "existingLocalArea",
+        "questLocation": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 250
+      }
+    }
   }
 }

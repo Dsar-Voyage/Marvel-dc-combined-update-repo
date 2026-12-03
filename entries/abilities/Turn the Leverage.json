@@ -1,24 +1,33 @@
 {
   "Turn the Leverage": {
-    "name": "Turn the Leverage",
-    "bonus": 24,
-    "cooldown": 18,
-    "description": "Identify what the subject is protecting and offer, threaten, or reframe around that pressure instead of escalating blindly. Improves negotiation or interrogation when the leverage is real and the target can respond to it.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Interrogation Reader"
+    "id": "Turn the Leverage",
+    "components": {
+      "Ability": {
+        "name": "Turn the Leverage",
+        "bonus": 24,
+        "cooldown": 18,
+        "description": "Identify what the subject is protecting and offer, threaten, or reframe around that pressure instead of escalating blindly. Improves negotiation or interrogation when the leverage is real and the target can respond to it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Interrogation Reader"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "insight"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 30
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 45,
-        "variable": "insight"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 30
+      "Template": {},
+      "Order": {
+        "order": 703
       }
-    ]
+    }
   }
 }

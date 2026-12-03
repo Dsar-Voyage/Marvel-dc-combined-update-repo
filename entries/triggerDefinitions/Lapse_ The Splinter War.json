@@ -1,30 +1,39 @@
 {
   "Lapse: The Splinter War": {
-    "name": "Lapse: The Splinter War",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "schismStage",
-        "operator": "equals",
-        "value": "lapsed"
+    "id": "Lapse: The Splinter War",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lapse: The Splinter War",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "schismStage",
+            "operator": "equals",
+            "value": "lapsed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Splinter War",
+            "operator": "equals",
+            "value": "accepted"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"The Splinter War\" is over: the Krakoan Schism ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+          },
+          {
+            "type": "quest-complete",
+            "questId": "The Splinter War"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "The Splinter War",
-        "operator": "equals",
-        "value": "accepted"
+      "Template": {},
+      "Order": {
+        "order": 429
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"The Splinter War\" is over: the Krakoan Schism ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
-      },
-      {
-        "type": "quest-complete",
-        "questId": "The Splinter War"
-      }
-    ]
+    }
   }
 }

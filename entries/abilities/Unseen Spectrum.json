@@ -1,15 +1,24 @@
 {
   "Unseen Spectrum": {
-    "name": "Unseen Spectrum",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Umbrax strikes with light nobody sees coming: impact 175 radiant damage to one target in sight, through cover and shields that only stop visible light. Damage type: radiant.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Umbrax-Bound"
+    "id": "Unseen Spectrum",
+    "components": {
+      "Ability": {
+        "name": "Unseen Spectrum",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Umbrax strikes with light nobody sees coming: impact 175 radiant damage to one target in sight, through cover and shields that only stop visible light. Damage type: radiant.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Umbrax-Bound"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 515
       }
-    ]
+    }
   }
 }

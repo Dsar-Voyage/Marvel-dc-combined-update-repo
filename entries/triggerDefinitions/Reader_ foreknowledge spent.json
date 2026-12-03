@@ -1,25 +1,34 @@
 {
   "Reader: foreknowledge spent": {
-    "name": "Reader: foreknowledge spent",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Displaced Reader"
+    "id": "Reader: foreknowledge spent",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Reader: foreknowledge spent",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Displaced Reader"
+          },
+          {
+            "type": "read-number",
+            "key": "displacedReaderDivergence",
+            "operator": "greaterThanOrEqual",
+            "value": 6
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: from now on the Displaced Reader's foreknowledge is mostly spent. It is a memory of a story that no longer describes this world: good for names and old relationships, wrong about anything they have already touched. Show it only as things not going the way they were sure they would."
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "displacedReaderDivergence",
-        "operator": "greaterThanOrEqual",
-        "value": 6
+      "Template": {},
+      "Order": {
+        "order": 176
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: from now on the Displaced Reader's foreknowledge is mostly spent. It is a memory of a story that no longer describes this world: good for names and old relationships, wrong about anything they have already touched. Show it only as things not going the way they were sure they would."
-      }
-    ]
+    }
   }
 }

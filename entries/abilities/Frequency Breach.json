@@ -1,25 +1,34 @@
 {
   "Frequency Breach": {
-    "name": "Frequency Breach",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Electronic security runs on signal frequencies. Sonic Mastery can generate or disrupt those frequencies physically rather than through software intrusion, providing a hardware attack vector that bypasses software hardening entirely. Technopathy identifies the exact frequency the target system uses; Sonic Mastery delivers physical disruption at that precise resonant value. Hardened physical casings reduce sonic penetration; EMP-isolated systems remove the technopathy read. Both layers are required — Sonic Mastery alone guesses frequency, and Technopathy alone cannot physically damage hardware. Damage type: emp.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Technopathy"
+    "id": "Frequency Breach",
+    "components": {
+      "Ability": {
+        "name": "Frequency Breach",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Electronic security runs on signal frequencies. Sonic Mastery can generate or disrupt those frequencies physically rather than through software intrusion, providing a hardware attack vector that bypasses software hardening entirely. Technopathy identifies the exact frequency the target system uses; Sonic Mastery delivers physical disruption at that precise resonant value. Hardened physical casings reduce sonic penetration; EMP-isolated systems remove the technopathy read. Both layers are required — Sonic Mastery alone guesses frequency, and Technopathy alone cannot physically damage hardware. Damage type: emp.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Technopathy"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Sonic Mastery"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "hacking"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Sonic Mastery"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "hacking"
+      "Template": {},
+      "Order": {
+        "order": 558
       }
-    ]
+    }
   }
 }

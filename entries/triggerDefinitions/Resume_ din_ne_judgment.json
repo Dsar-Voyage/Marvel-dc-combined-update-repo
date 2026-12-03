@@ -1,54 +1,63 @@
 {
   "Resume: din_ne_judgment": {
-    "name": "Resume: din_ne_judgment",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "din_ne_judgment",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: din_ne_judgment",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: din_ne_judgment",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "din_ne_judgment",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "din_ne_judgment"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_din_ne_judgment",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Judgment of Dinosaurus\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "din_ne_judgment"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_din_ne_judgment",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "din_ne_judgment"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_din_ne_judgment",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 512
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Judgment of Dinosaurus\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "din_ne_judgment"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_din_ne_judgment",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

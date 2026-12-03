@@ -1,25 +1,34 @@
 {
   "Blood Oath Precision": {
-    "name": "Blood Oath Precision",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Khund warrior culture's total commitment to violence channeled through technical weapon discipline. It takes the force that Khund culture demands be given fully and adds the timing and angle precision raw aggression alone lacks. Hits as hard as biology allows at exactly the right moment. Costs stamina quickly because Khund combat demands full effort on every exchange. Damage type: slashing.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Khund"
+    "id": "Blood Oath Precision",
+    "components": {
+      "Ability": {
+        "name": "Blood Oath Precision",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Khund warrior culture's total commitment to violence channeled through technical weapon discipline. It takes the force that Khund culture demands be given fully and adds the timing and angle precision raw aggression alone lacks. Hits as hard as biology allows at exactly the right moment. Costs stamina quickly because Khund combat demands full effort on every exchange. Damage type: slashing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "1zNAfyxY"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Martial Weapon Master"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "melee"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Martial Weapon Master"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "melee"
+      "Template": {},
+      "Order": {
+        "order": 862
       }
-    ]
+    }
   }
 }

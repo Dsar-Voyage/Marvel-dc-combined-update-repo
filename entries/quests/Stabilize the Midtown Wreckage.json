@@ -1,16 +1,25 @@
 {
   "Stabilize the Midtown Wreckage": {
-    "name": "Stabilize the Midtown Wreckage",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Damage Control sends the crew into a fresh New York wreck site that clearly contains more danger than the dispatch sheet admitted.",
-    "mainObjective": "Stabilize the active wreckage site in New York City",
-    "questLocation": "New York City",
-    "questStatement": "Secure the zone, identify the unstable hazard, and stop the cleanup from becoming another disaster headline.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The wreckage site is stabilized: the dangers the dispatch sheet omitted have been contained and the site is safe enough to hand off."
-    },
-    "status": "hidden"
+    "id": "Stabilize the Midtown Wreckage",
+    "components": {
+      "Quest": {
+        "name": "Stabilize the Midtown Wreckage",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Damage Control sends the crew into a fresh New York wreck site that clearly contains more danger than the dispatch sheet admitted.",
+        "mainObjective": "Stabilize the active wreckage site in New York City",
+        "questLocation": "New York City",
+        "questStatement": "Secure the zone, identify the unstable hazard, and stop the cleanup from becoming another disaster headline.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The wreckage site is stabilized: the dangers the dispatch sheet omitted have been contained and the site is safe enough to hand off."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 197
+      }
+    }
   }
 }

@@ -1,43 +1,52 @@
 {
   "Meter: Lantern ascend [Ultraviolet Ring Bearer]": {
-    "name": "Meter: Lantern ascend [Ultraviolet Ring Bearer]",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "trkLantern",
-        "operator": "greaterThanOrEqual",
-        "value": 60
+    "id": "Meter: Lantern ascend [Ultraviolet Ring Bearer]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Lantern ascend [Ultraviolet Ring Bearer]",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "trkLantern",
+            "operator": "greaterThanOrEqual",
+            "value": 60
+          },
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Ultraviolet Ring Bearer"
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkLanternUp",
+            "operator": "notEquals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the entity behind this ring is steering its bearer now. The bearer has gained the Umbrax-Bound state: play it by its trait text from this scene on, with its danger visible, and show in this scene one concrete way back the player could take (restraint, grounding, someone they trust)."
+          },
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "Umbrax-Bound"
+          },
+          {
+            "type": "write-boolean",
+            "key": "trkLanternUp",
+            "operator": "set",
+            "value": true
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Ultraviolet Ring Bearer"
-      },
-      {
-        "type": "read-boolean",
-        "key": "trkLanternUp",
-        "operator": "notEquals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 822
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the entity behind this ring is steering its bearer now. The bearer has gained the Umbrax-Bound state: play it by its trait text from this scene on, with its danger visible, and show in this scene one concrete way back the player could take (restraint, grounding, someone they trust)."
-      },
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "Umbrax-Bound"
-      },
-      {
-        "type": "write-boolean",
-        "key": "trkLanternUp",
-        "operator": "set",
-        "value": true
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

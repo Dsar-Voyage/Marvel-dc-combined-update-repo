@@ -1,32 +1,41 @@
 {
   "Lane: lapse inv_ne_flaxan_breach": {
-    "name": "Lane: lapse inv_ne_flaxan_breach",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "laneWin",
-        "operator": "equals",
-        "value": "inv_ne_flaxan_breach"
+    "id": "Lane: lapse inv_ne_flaxan_breach",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lane: lapse inv_ne_flaxan_breach",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "laneWin",
+            "operator": "equals",
+            "value": "inv_ne_flaxan_breach"
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "greaterThanOrEqual",
+            "value": 11
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Flaxan breach was closed by others. The wave was held at the evacuation line, and both sides are counting their dead."
+          },
+          {
+            "type": "write-string",
+            "key": "laneWin",
+            "operator": "set",
+            "value": "-inv_ne_flaxan_breach"
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "greaterThanOrEqual",
-        "value": 11
+      "Template": {},
+      "Order": {
+        "order": 445
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Flaxan breach was closed by others. The wave was held at the evacuation line, and both sides are counting their dead."
-      },
-      {
-        "type": "write-string",
-        "key": "laneWin",
-        "operator": "set",
-        "value": "-inv_ne_flaxan_breach"
-      }
-    ]
+    }
   }
 }

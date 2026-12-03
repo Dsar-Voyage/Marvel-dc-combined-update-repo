@@ -1,15 +1,24 @@
 {
   "Spider Sense": {
-    "name": "Spider Sense",
-    "bonus": 13,
-    "cooldown": 14,
-    "description": "Catch danger a split-second before it fully happens, letting you read the bad angle, hidden strike, or wrong movement before most people can react.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Spider Physiology"
+    "id": "Spider Sense",
+    "components": {
+      "Ability": {
+        "name": "Spider Sense",
+        "bonus": 13,
+        "cooldown": 14,
+        "description": "Catch danger a split-second before it fully happens, letting you read the bad angle, hidden strike, or wrong movement before most people can react.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Spider Physiology"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 237
       }
-    ]
+    }
   }
 }

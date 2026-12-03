@@ -1,31 +1,40 @@
 {
   "Level: Flaxan": {
-    "name": "Level: Flaxan",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Flaxan"
+    "id": "Level: Flaxan",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Level: Flaxan",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "52fOdPch"
+          },
+          {
+            "type": "player-level",
+            "operator": "lessThan",
+            "value": 5
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Seasoned Start — Level 10"
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-level",
+            "operator": "set",
+            "value": 5
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-level",
-        "operator": "lessThan",
-        "value": 5
-      },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Seasoned Start — Level 10"
+      "Template": {},
+      "Order": {
+        "order": 151
       }
-    ],
-    "effects": [
-      {
-        "type": "player-level",
-        "operator": "set",
-        "value": 5
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

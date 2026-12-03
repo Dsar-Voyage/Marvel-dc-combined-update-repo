@@ -1,20 +1,29 @@
 {
   "Heat-Line Feint": {
-    "name": "Heat-Line Feint",
-    "bonus": 12,
-    "cooldown": 18,
-    "description": "Use a narrow energy beam as a positioning threat, forcing a durable opponent into the path of a precise physical counter without sweeping the environment. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Kryptonian Combat Forms"
+    "id": "Heat-Line Feint",
+    "components": {
+      "Ability": {
+        "name": "Heat-Line Feint",
+        "bonus": 12,
+        "cooldown": 18,
+        "description": "Use a narrow energy beam as a positioning threat, forcing a durable opponent into the path of a precise physical counter without sweeping the environment. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Kryptonian Combat Forms"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Energy Projection"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Energy Projection"
+      "Template": {},
+      "Order": {
+        "order": 472
       }
-    ]
+    }
   }
 }

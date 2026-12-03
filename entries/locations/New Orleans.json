@@ -1,184 +1,60 @@
 {
   "New Orleans": {
-    "x": 0,
-    "y": 25,
-    "name": "New Orleans",
-    "areas": {
-      "Bayou Edge": {
-        "paths": [
-          "Riverfront Wharves",
-          "Warehouse Ward"
+    "id": "New Orleans",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 25,
+        "name": "New Orleans",
+        "radius": 1,
+        "region": "Louisiana Gulf Coast",
+        "factions": [
+          "Midnight Sons"
         ],
-        "description": "A murkier outer threshold of marsh routes, decaying shacks, hidden shrines and waters that feel too still when they should not be. Stilt shacks with rusted roofs lean over brown channels under moss-hung cypress. Crabbers work the routes at first light, and frogs take over at dusk. Candle shrines in the roots are left alone.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5f1d78a6-91cc-4da1-9bbd-0714d5fb90b8.png"
-          }
-        }
-      },
-      "Uptown Blocks": {
-        "paths": [
-          "Garden District",
-          "Warehouse Ward",
-          "St. Louis Cemetery"
+        "basicInfo": "A dense southern port city of music, ritual, layered cultures, old cemeteries, hidden courtyards, flood memory, and a spiritual atmosphere that never quite feels mundane. New Orleans is vibrant, social, and alive in ways many cities are not, but it is also one of the easiest places on Earth for folklore, old magic, bloodlines, and predatory supernatural forces to move beneath ordinary life.\n\n## LAYOUT\nA dense port city of music, courtyards, above-ground cemeteries, and neighborhoods with hard cultural boundaries. The river and the water table shape everything. Nothing here is built on solid ground.\n\n## WHO IS HERE\nResidents with deep family roots, musicians, port workers, tourists in the quarter, and practitioners whose obligations are inherited rather than chosen.\n\n## ACCESS\nFully open. The occult layer is gated by relationship and family standing, and cannot be bought or forced.\n\n## WHAT YOU CAN DO HERE\nWork a case where family obligation is the mechanism. Access practitioners through proper introduction. Find something in a cemetery or a courtyard that has been there generations. Incur a debt you did not understand.\n\n## PRESSURE\nTwo systems run at once: the visible one of tourism and port trade, and the older one of houses, debts, and inherited obligations that appear in no record. Family standing opens what money cannot.\n\n## ORDINARY LIFE\nMusic from open doors at all hours, po'boys and chicory coffee, second lines, and courtyards where people sit for hours. Neighborhood bars that are living rooms. Festival season structures the calendar and everyone participates. Cooking is serious and shared. Cemeteries are visited rather than avoided. A character can play in a band, work a kitchen, guide tours, or tend a family plot and have a rich life. This city is one of the best slice-of-life settings in the world.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nNew Orleans does not need to advertise its supernatural side: ritual habit, inherited fear and spiritual openness make the unnatural feel plausible. A vampire nest is feeding in the Warehouse Ward, and Darkhold cultists meet in a family tomb. The Midnight Sons, with Blade, Elsa Bloodstone and Daimon Hellstrom, are hunting both.\n\n## SECRET\nThe Midnight Sons keep a weapons cache in a church basement in the Uptown Blocks. The clue: a priest who buys holy water by the case.\n\n## HOOKS\n- A clinic on the Riverfront Wharves treats a string of dockworkers for blood loss.\n- A Garden District family asks for help with a debt their grandmother owed to something in St. Louis Cemetery.\n\n## REGIONAL MAP PLACEMENT\nNew Orleans lies in Louisiana Gulf Coast, on the world map of Earth.",
+        "visualTags": [
+          "iron balconies",
+          "humid streets",
+          "jazz lights",
+          "river docks",
+          "cemetery tombs",
+          "gas lamps",
+          "storm-dark clouds",
+          "bayou water"
         ],
-        "description": "A broad residential-cultural district of streetcars, schools, local bars, corner stores and long community memory. Shotgun houses in faded pastels sit on oak-shaded streets, raised a few steps against floods. The streetcar clangs down the grassy median, and neighbours talk across porch rails in the evening. Everyone knows which corner store stays open late.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/4310f54b-26b4-4e52-8b16-28748704c9b7.png"
-          }
-        }
-      },
-      "French Quarter": {
-        "paths": [
-          "Riverfront Wharves",
-          "Garden District",
-          "St. Louis Cemetery"
-        ],
-        "description": "A tight historic core of balconies, music clubs, old brick, ritual echoes, packed nightlife and streets where the city feels oldest after dark. Fern-hung iron galleries overhang stucco in faded ochre and rose. Gas lamps flicker by the doorways, and brass spills from the clubs. Street musicians claim their corners early and keep them.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/7b625b0e-d041-43c5-881e-e322297e67dc.png"
-          }
-        }
-      },
-      "Warehouse Ward": {
-        "paths": [
-          "Riverfront Wharves",
-          "Uptown Blocks",
-          "Bayou Edge"
-        ],
-        "description": "A mixed zone of repurposed lofts, freight buildings, machine spaces and hidden rooms ideal for meetings no one wants interrupted. Arched brick warehouses now hold studios and machine shops, and a few still take freight. Forklifts beep by day; after hours only a few loft windows stay lit. Many buildings have more rooms than their doors suggest.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/d66a2c98-0e91-4b5c-b3c8-c46c631a1cd1.png"
-          }
-        }
-      },
-      "Garden District": {
-        "paths": [
-          "French Quarter",
-          "Uptown Blocks",
-          "St. Louis Cemetery"
-        ],
-        "description": "A quieter district of old mansions, tree shade, wrought iron, inherited wealth and family histories that run much deeper than they admit. Columned houses sit behind cast-iron fences and magnolias. Live oaks heave the brick sidewalks into ridges, and sprinklers tick behind the fences. Yard crews and tour groups pass daily; the families are rarely seen on foot.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/b6327d83-b59c-4ff5-a333-14fe81cdba72.png"
-          }
-        }
-      },
-      "Riverfront Wharves": {
-        "paths": [
-          "French Quarter",
-          "Warehouse Ward",
-          "Bayou Edge"
-        ],
-        "description": "A humid working waterfront of cargo sheds, old docks, ferries, storm barriers and river traffic flowing past history and vice alike. Corrugated sheds and steel floodwall gates line the levee above the fast brown river. Tug horns and ferry bells carry across the water. Dockworkers change shifts at the gates, and the wharf bars open to meet them.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/9fe48e19-055a-47a9-baa9-3c285f93f6e3.png"
-          }
-        }
-      },
-      "St. Louis Cemetery": {
-        "paths": [
-          "French Quarter",
-          "Garden District",
-          "Uptown Blocks"
-        ],
-        "description": "A haunting city of tombs, heat, prayer and old spiritual gravity where memory, grief and fear seem unusually close together. Whitewashed tombs stand above ground in tight rows, plaster cracked to the brick. Heat comes off the stone, and voices drop to a murmur inside the walls. Families tend plots on weekends; visitors leave chalk marks on certain tombs.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/45f652bb-9ddc-482a-84ad-0ec46380d522.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Louisiana Gulf Coast",
-    "factions": [
-      "Midnight Sons"
-    ],
-    "basicInfo": "A dense southern port city of music, ritual, layered cultures, old cemeteries, hidden courtyards, flood memory, and a spiritual atmosphere that never quite feels mundane. New Orleans is vibrant, social, and alive in ways many cities are not, but it is also one of the easiest places on Earth for folklore, old magic, bloodlines, and predatory supernatural forces to move beneath ordinary life.\n\n## LAYOUT\nA dense port city of music, courtyards, above-ground cemeteries, and neighborhoods with hard cultural boundaries. The river and the water table shape everything. Nothing here is built on solid ground.\n\n## WHO IS HERE\nResidents with deep family roots, musicians, port workers, tourists in the quarter, and practitioners whose obligations are inherited rather than chosen.\n\n## ACCESS\nFully open. The occult layer is gated by relationship and family standing, and cannot be bought or forced.\n\n## WHAT YOU CAN DO HERE\nWork a case where family obligation is the mechanism. Access practitioners through proper introduction. Find something in a cemetery or a courtyard that has been there generations. Incur a debt you did not understand.\n\n## PRESSURE\nTwo systems run at once: the visible one of tourism and port trade, and the older one of houses, debts, and inherited obligations that appear in no record. Family standing opens what money cannot.\n\n## ORDINARY LIFE\nMusic from open doors at all hours, po'boys and chicory coffee, second lines, and courtyards where people sit for hours. Neighborhood bars that are living rooms. Festival season structures the calendar and everyone participates. Cooking is serious and shared. Cemeteries are visited rather than avoided. A character can play in a band, work a kitchen, guide tours, or tend a family plot and have a rich life. This city is one of the best slice-of-life settings in the world.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nNew Orleans does not need to advertise its supernatural side: ritual habit, inherited fear and spiritual openness make the unnatural feel plausible. A vampire nest is feeding in the Warehouse Ward, and Darkhold cultists meet in a family tomb. The Midnight Sons, with Blade, Elsa Bloodstone and Daimon Hellstrom, are hunting both.\n\n## SECRET\nThe Midnight Sons keep a weapons cache in a church basement in the Uptown Blocks. The clue: a priest who buys holy water by the case.\n\n## HOOKS\n- A clinic on the Riverfront Wharves treats a string of dockworkers for blood loss.\n- A Garden District family asks for help with a debt their grandmother owed to something in St. Louis Cemetery.\n\n## REGIONAL MAP PLACEMENT\nNew Orleans lies in Louisiana Gulf Coast, on the world map of Earth.",
-    "visualTags": [
-      "iron balconies",
-      "humid streets",
-      "jazz lights",
-      "river docks",
-      "cemetery tombs",
-      "gas lamps",
-      "storm-dark clouds",
-      "bayou water"
-    ],
-    "npcLevelRange": {
-      "min": 2,
-      "max": 38
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 2,
+          "max": 38
         },
-        "imageUrl": "legacy/location_images/a175d521-3ea8-48fd-93bd-25f7296fd8e8.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/a175d521-3ea8-48fd-93bd-25f7296fd8e8.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Bayou Edge": true,
+          "Uptown Blocks": true,
+          "French Quarter": true,
+          "Warehouse Ward": true,
+          "Garden District": true,
+          "Riverfront Wharves": true,
+          "St. Louis Cemetery": true
+        }
+      },
+      "Order": {
+        "order": 79
       }
-    },
-    "initialKnown": true
+    }
   }
 }

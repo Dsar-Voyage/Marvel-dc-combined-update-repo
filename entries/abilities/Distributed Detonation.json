@@ -1,20 +1,29 @@
 {
   "Distributed Detonation": {
-    "name": "Distributed Detonation",
-    "bonus": 14,
-    "cooldown": 30,
-    "description": "Have several duplicates prepare and trigger a bounded charge sequence while each remains exposed to the plan's risk.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Self-Duplication"
+    "id": "Distributed Detonation",
+    "components": {
+      "Ability": {
+        "name": "Distributed Detonation",
+        "bonus": 14,
+        "cooldown": 30,
+        "description": "Have several duplicates prepare and trigger a bounded charge sequence while each remains exposed to the plan's risk.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Self-Duplication"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Kinetic Charge"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Kinetic Charge"
+      "Template": {},
+      "Order": {
+        "order": 978
       }
-    ]
+    }
   }
 }

@@ -1,23 +1,32 @@
 {
   "Phantom Zone Projector": {
-    "name": "Phantom Zone Projector",
-    "slot": "Tool",
-    "bonuses": [
-      {
-        "type": "skill",
-        "value": 5,
-        "variable": "engineering"
+    "id": "Phantom Zone Projector",
+    "components": {
+      "ItemDefinition": {
+        "name": "Phantom Zone Projector",
+        "slot": "Tool",
+        "bonuses": [
+          {
+            "type": "skill",
+            "value": 5,
+            "variable": "engineering"
+          },
+          {
+            "type": "resource",
+            "value": 10,
+            "variable": "energy"
+          }
+        ],
+        "category": "Tool",
+        "description": "🟠 Legendary · Kryptonian penal technology that projects a target into the Phantom Zone, a dimensional extension where prisoners neither age nor die and can observe the world that sentenced them. Projection is near-instantaneous and works on almost anything within line of sight, including things far stronger than the operator. Retrieval requires a working projector on the outside, which is why most of the Zone's population is permanent. The projector does not discriminate, has been used accidentally, and can be turned on its operator by anyone quick enough. Zone occupants who see a projector activate know exactly what it means.",
+        "mediaContent": "",
+        "tier": "legendary",
+        "estimatedValue": 220000
       },
-      {
-        "type": "resource",
-        "value": 10,
-        "variable": "energy"
+      "Template": {},
+      "Order": {
+        "order": 255
       }
-    ],
-    "category": "Tool",
-    "description": "🟠 Legendary · Kryptonian penal technology that projects a target into the Phantom Zone, a dimensional extension where prisoners neither age nor die and can observe the world that sentenced them. Projection is near-instantaneous and works on almost anything within line of sight, including things far stronger than the operator. Retrieval requires a working projector on the outside, which is why most of the Zone's population is permanent. The projector does not discriminate, has been used accidentally, and can be turned on its operator by anyone quick enough. Zone occupants who see a projector activate know exactly what it means.",
-    "mediaContent": "",
-    "tier": "legendary",
-    "estimatedValue": 220000
+    }
   }
 }

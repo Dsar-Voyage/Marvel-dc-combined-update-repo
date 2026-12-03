@@ -1,21 +1,30 @@
 {
   "Travel: way wayStars [Blue Lantern Bearer]": {
-    "name": "Travel: way wayStars [Blue Lantern Bearer]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Blue Lantern Bearer"
+    "id": "Travel: way wayStars [Blue Lantern Bearer]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Blue Lantern Bearer]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Blue Lantern Bearer"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 874
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

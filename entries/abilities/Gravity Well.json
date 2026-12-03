@@ -1,20 +1,29 @@
 {
   "Gravity Well": {
-    "name": "Gravity Well",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Crush a zone under amplified gravity, pinning, slowing, or grounding everything inside it. Damage type: cosmic.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Nova Force"
+    "id": "Gravity Well",
+    "components": {
+      "Ability": {
+        "name": "Gravity Well",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Crush a zone under amplified gravity, pinning, slowing, or grounding everything inside it. Damage type: cosmic.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Nova Force"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 204
       }
-    ]
+    }
   }
 }

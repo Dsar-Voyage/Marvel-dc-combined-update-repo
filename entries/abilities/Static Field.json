@@ -1,15 +1,24 @@
 {
   "Static Field": {
-    "name": "Static Field",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Flood the immediate area with unstable electrical pressure that interferes with movement, electronics, and clean attacks. Damage type: lightning.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Lightning Control"
+    "id": "Static Field",
+    "components": {
+      "Ability": {
+        "name": "Static Field",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Flood the immediate area with unstable electrical pressure that interferes with movement, electronics, and clean attacks. Damage type: lightning.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Lightning Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 239
       }
-    ]
+    }
   }
 }

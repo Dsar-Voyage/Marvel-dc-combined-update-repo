@@ -1,25 +1,34 @@
 {
   "Offer note: Thanos at the Door": {
-    "name": "Offer note: Thanos at the Door",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Thanos at the Door",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Thanos at the Door",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Thanos at the Door",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Thanos at the Door",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: One of the Collector's staff runs to the party: Thanos and the Black Order have arrived, the defenses will not hold and the Stone will change hands in minutes, and the staffer begs them to save what they can. The station shudders under the first blows. The work is at Knowhere Port. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 700
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: One of the Collector's staff runs to the party: Thanos and the Black Order have arrived, the defenses will not hold and the Stone will change hands in minutes, and the staffer begs them to save what they can. The station shudders under the first blows. The work is at Knowhere Port. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

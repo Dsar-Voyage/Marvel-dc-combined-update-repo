@@ -1,20 +1,29 @@
 {
   "Technopathic Fire-Control Loop": {
-    "name": "Technopathic Fire-Control Loop",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Link compatible weapons, optics, and sensors into a temporary precision network that corrects aim and target priority without firing autonomously or overriding the user.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Tactical Shooting"
+    "id": "Technopathic Fire-Control Loop",
+    "components": {
+      "Ability": {
+        "name": "Technopathic Fire-Control Loop",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Link compatible weapons, optics, and sensors into a temporary precision network that corrects aim and target priority without firing autonomously or overriding the user.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Tactical Shooting"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Technopathy"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Technopathy"
+      "Template": {},
+      "Order": {
+        "order": 1113
       }
-    ]
+    }
   }
 }

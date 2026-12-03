@@ -1,20 +1,29 @@
 {
   "chain/The Other Vultures/Wakanda Stands": {
-    "name": "chain/The Other Vultures/Wakanda Stands",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "The Other Vultures"
+    "id": "chain/The Other Vultures/Wakanda Stands",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/The Other Vultures/Wakanda Stands",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Other Vultures"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Wakanda Stands"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 390
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Wakanda Stands"
-      }
-    ]
+    }
   }
 }

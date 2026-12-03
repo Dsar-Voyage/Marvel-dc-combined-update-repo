@@ -1,15 +1,24 @@
 {
   "Resonant Cry": {
-    "name": "Resonant Cry",
-    "bonus": 13,
-    "cooldown": 14,
-    "description": "Release a focused sonic burst that staggers bodies, shakes concentration, and punishes tight formations.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Sonic Mastery"
+    "id": "Resonant Cry",
+    "components": {
+      "Ability": {
+        "name": "Resonant Cry",
+        "bonus": 13,
+        "cooldown": 14,
+        "description": "Release a focused sonic burst that staggers bodies, shakes concentration, and punishes tight formations.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Sonic Mastery"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 225
       }
-    ]
+    }
   }
 }

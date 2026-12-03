@@ -1,20 +1,29 @@
 {
   "chain/Guardians Evaluation/Guardian Candidate Assessment": {
-    "name": "chain/Guardians Evaluation/Guardian Candidate Assessment",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Guardians Evaluation"
+    "id": "chain/Guardians Evaluation/Guardian Candidate Assessment",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Guardians Evaluation/Guardian Candidate Assessment",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Guardians Evaluation"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Guardian Candidate Assessment"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 394
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Guardian Candidate Assessment"
-      }
-    ]
+    }
   }
 }

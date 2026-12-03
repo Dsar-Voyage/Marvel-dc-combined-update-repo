@@ -1,16 +1,25 @@
 {
   "Anti-Life Source": {
-    "name": "Anti-Life Source",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The Anti-Life Equation is broadcasting from a transmission node somewhere in the city. The signal is using compromised communications infrastructure as an amplifier and the affected radius is expanding. Every hour the broadcast runs, more people fall under its influence and the window to reverse the effect without permanent damage shrinks. The source has to be found and silenced.",
-    "mainObjective": "Locate and destroy the Anti-Life Equation transmission source",
-    "questLocation": "Metropolis",
-    "questStatement": "Locate the Anti-Life Equation transmission source and shut it down before the broadcast radius makes coordinated resistance impossible.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The Anti-Life transmission source is destroyed or silenced and the broadcast’s expanding radius has collapsed."
-    },
-    "status": "hidden"
+    "id": "Anti-Life Source",
+    "components": {
+      "Quest": {
+        "name": "Anti-Life Source",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The Anti-Life Equation is broadcasting from a transmission node somewhere in the city. The signal is using compromised communications infrastructure as an amplifier and the affected radius is expanding. Every hour the broadcast runs, more people fall under its influence and the window to reverse the effect without permanent damage shrinks. The source has to be found and silenced.",
+        "mainObjective": "Locate and destroy the Anti-Life Equation transmission source",
+        "questLocation": "Metropolis",
+        "questStatement": "Locate the Anti-Life Equation transmission source and shut it down before the broadcast radius makes coordinated resistance impossible.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Anti-Life transmission source is destroyed or silenced and the broadcast’s expanding radius has collapsed."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 45
+      }
+    }
   }
 }

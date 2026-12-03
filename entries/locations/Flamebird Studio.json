@@ -1,155 +1,57 @@
 {
   "Flamebird Studio": {
-    "x": -38,
-    "y": -20,
-    "name": "Flamebird Studio",
-    "areas": {
-      "Editing Bay": {
-        "paths": [
-          "Recording Floor",
-          "Evidence Wall"
+    "id": "Flamebird Studio",
+    "components": {
+      "Location": {
+        "x": -38,
+        "y": -20,
+        "name": "Flamebird Studio",
+        "radius": 2,
+        "region": "Suicide Slum and Northshore",
+        "factions": [],
+        "basicInfo": "A compact Metropolis media studio where Jimmy Olsen turns alien evidence, conspiracy research, photography, interviews, and enthusiastic speculation into Flamebird reports. Bright practical lights, camera rigs, editing stations, a crowded evidence wall, shelves of strange souvenirs, sound treatment, and a narrow fire escape give the space equal parts professional ambition and barely contained curiosity.\n\n## LAYOUT\nA compact media studio on an upper floor — editing suites, a small set, print archives, and walls covered in material connected by string that turns out to be correct. Equipment is good and second-hand. The place is cluttered because everything in it is in use.\n\n## WHO IS HERE\nJimmy Olsen and whoever he has pulled in. Freelancers, sources who prefer somewhere that is not the Planet, and occasional visitors who do not want to be seen at a newspaper.\n\n## ACCESS\nBuzzed in. There is no real security and there is a great deal of sensitive material, which is a known problem nobody has solved. Sources arrive unannounced and are usually let in.\n\n## WHAT YOU CAN DO HERE\nVerify alien evidence nobody else will look at. Have a photograph analysed. Get a lead the Planet passed on. Discover the wall of string is tracking you. Use it as a meeting place that is not on anyone's list of places to watch.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nJimmy Olsen keeps sensitive alien material offline and physically separate from production systems. The Evidence Wall mixes several correct connections with unfinished theories, so the studio is valuable to investigators and dangerous if raided.\n\n## SECRET\nA thread on the Evidence Wall correctly links the LexCorp cleanup contractor to a Hob's Bay depot. Jimmy Olsen has not noticed it yet; anyone who photographs the wall has.\n\n## HOOKS\n- A source arrives at the Interview Corner with a piece of alien metal and a pursuer.\n- Someone broke in through the Flamebird Studio Fire Escape and took nothing, which means they copied something.\n\n## REGIONAL MAP PLACEMENT\nFlamebird Studio lies in Suicide Slum and Northshore, on the map of Greater Metropolis.",
+        "visualTags": [
+          "independent media studio",
+          "camera rigs",
+          "bright practical lights",
+          "crowded evidence wall",
+          "alien souvenirs",
+          "editing stations",
+          "sound-treated interview corner",
+          "Metropolis fire escape"
         ],
-        "description": "Multiple monitors, audio controls, storage drives, headphones and half-finished Flamebird cuts crowd a focused production desk. The monitors are mismatched, on clamp arms, and the drives are labeled in marker by date. Cuts get finished late, by blue screen glow alone. A fan whirs under the desk, and the chair is patched with tape.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5aa8cbb0-101b-4c15-8285-e1af4201b2a7.png"
-          }
-        }
-      },
-      "Flamebird Studio Fire Escape": {
-        "paths": [
-          "Evidence Wall"
-        ],
-        "description": "A narrow metal platform overlooks Metropolis alleys and rooftops, useful for fresh air, discreet meetings and emergency exits. The black iron grating is chipped to rust, lit from below by a buzzing alley lamp. Sirens and alley echoes rise from the street. Sources who would rather skip the buzzer sometimes come up this way.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/251e2591-7310-4871-9a7e-bab842e736a9.png"
-          }
-        }
-      },
-      "Evidence Wall": {
-        "paths": [
-          "Editing Bay",
-          "Flamebird Studio Fire Escape"
-        ],
-        "description": "Photographs, maps, alien symbols, printed messages, colored string and handwritten questions cover an entire reinforced wall. Pins hold layers three deep, and the string follows a color code. A clip lamp is aimed at the center, and loose pages rustle when the fan turns. New material goes on top, and nothing is ever taken down.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/efed1930-2c27-4ca9-b049-141ed8be3fc9.png"
-          }
-        }
-      },
-      "Recording Floor": {
-        "paths": [
-          "Editing Bay",
-          "Interview Corner",
-          "Equipment Closet"
-        ],
-        "description": "Camera rigs, practical lights, movable backdrops, microphones and taped floor marks fill the flexible main studio. Cable runs are taped across scuffed concrete, and foam panels cover the brick. The lights run hot and bright, and the radiators knock between takes. Everyone steps over the same loose cable.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/93496204-7b92-499b-96bb-d694fee80bf7.png"
-          }
-        }
-      },
-      "Equipment Closet": {
-        "paths": [
-          "Recording Floor"
-        ],
-        "description": "Shelves hold cameras, drones, batteries, press gear, field kits and carefully labeled containers for objects of uncertain origin. Charging lights blink green and red along a power strip. The containers are plastic tubs taped shut, each marked with a date and where it was found. The door sticks, and this is the only tidy room in the studio.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/d41b8423-7cc5-40a1-9f0e-ff4d29acaaab.png"
-          }
-        }
-      },
-      "Interview Corner": {
-        "paths": [
-          "Recording Floor"
-        ],
-        "description": "Two chairs, soft lights, acoustic panels and a small Flamebird backdrop create an intimate on-camera conversation space. The chairs are mismatched armchairs, with tissues on a side table. Warm softbox light keeps faces gentle, and the panels deaden street noise. Nervous sources get water and time before the camera rolls.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/d2357de2-c66e-4609-bf4d-a2709ed1c900.png"
-          }
-        }
-      }
-    },
-    "radius": 2,
-    "region": "Suicide Slum and Northshore",
-    "factions": [],
-    "basicInfo": "A compact Metropolis media studio where Jimmy Olsen turns alien evidence, conspiracy research, photography, interviews, and enthusiastic speculation into Flamebird reports. Bright practical lights, camera rigs, editing stations, a crowded evidence wall, shelves of strange souvenirs, sound treatment, and a narrow fire escape give the space equal parts professional ambition and barely contained curiosity.\n\n## LAYOUT\nA compact media studio on an upper floor — editing suites, a small set, print archives, and walls covered in material connected by string that turns out to be correct. Equipment is good and second-hand. The place is cluttered because everything in it is in use.\n\n## WHO IS HERE\nJimmy Olsen and whoever he has pulled in. Freelancers, sources who prefer somewhere that is not the Planet, and occasional visitors who do not want to be seen at a newspaper.\n\n## ACCESS\nBuzzed in. There is no real security and there is a great deal of sensitive material, which is a known problem nobody has solved. Sources arrive unannounced and are usually let in.\n\n## WHAT YOU CAN DO HERE\nVerify alien evidence nobody else will look at. Have a photograph analysed. Get a lead the Planet passed on. Discover the wall of string is tracking you. Use it as a meeting place that is not on anyone's list of places to watch.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nJimmy Olsen keeps sensitive alien material offline and physically separate from production systems. The Evidence Wall mixes several correct connections with unfinished theories, so the studio is valuable to investigators and dangerous if raided.\n\n## SECRET\nA thread on the Evidence Wall correctly links the LexCorp cleanup contractor to a Hob's Bay depot. Jimmy Olsen has not noticed it yet; anyone who photographs the wall has.\n\n## HOOKS\n- A source arrives at the Interview Corner with a piece of alien metal and a pursuer.\n- Someone broke in through the Flamebird Studio Fire Escape and took nothing, which means they copied something.\n\n## REGIONAL MAP PLACEMENT\nFlamebird Studio lies in Suicide Slum and Northshore, on the map of Greater Metropolis.",
-    "visualTags": [
-      "independent media studio",
-      "camera rigs",
-      "bright practical lights",
-      "crowded evidence wall",
-      "alien souvenirs",
-      "editing stations",
-      "sound-treated interview corner",
-      "Metropolis fire escape"
-    ],
-    "npcLevelRange": {
-      "min": 1,
-      "max": 37
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 1,
+          "max": 37
         },
-        "imageUrl": "legacy/location_images/1f3de755-19af-4512-b682-80803c4acf1b.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/1f3de755-19af-4512-b682-80803c4acf1b.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Editing Bay": true,
+          "Flamebird Studio Fire Escape": true,
+          "Evidence Wall": true,
+          "Recording Floor": true,
+          "Equipment Closet": true,
+          "Interview Corner": true
+        }
+      },
+      "Order": {
+        "order": 153
       }
-    },
-    "initialKnown": true
+    }
   }
 }

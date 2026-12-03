@@ -1,15 +1,24 @@
 {
   "Calculated Retaliation": {
-    "name": "Calculated Retaliation",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Spend a moment reading an opponent's pattern, then strike exactly where their last two attacks left them open. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Latverian Iron Doctrine"
+    "id": "Calculated Retaliation",
+    "components": {
+      "Ability": {
+        "name": "Calculated Retaliation",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Spend a moment reading an opponent's pattern, then strike exactly where their last two attacks left them open. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Latverian Iron Doctrine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1139
       }
-    ]
+    }
   }
 }

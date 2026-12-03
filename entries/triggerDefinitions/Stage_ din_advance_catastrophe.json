@@ -1,60 +1,69 @@
 {
   "Stage: din_advance_catastrophe": {
-    "name": "Stage: din_advance_catastrophe",
-    "recurring": false,
-    "conditions": [
-      {
-        "key": "dinosaurusArcActive",
-        "type": "read-boolean",
-        "value": true,
-        "operator": "equals"
+    "id": "Stage: din_advance_catastrophe",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: din_advance_catastrophe",
+        "recurring": false,
+        "conditions": [
+          {
+            "key": "dinosaurusArcActive",
+            "type": "read-boolean",
+            "value": true,
+            "operator": "equals"
+          },
+          {
+            "key": "dinosaurusArcStage",
+            "type": "read-string",
+            "value": "warning",
+            "operator": "equals"
+          },
+          {
+            "type": "quests-completed",
+            "value": "The Impossible Solution",
+            "operator": "contains"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "5"
+          }
+        ],
+        "effects": [
+          {
+            "key": "dinosaurusArcStage",
+            "type": "write-string",
+            "value": "catastrophe",
+            "operator": "set"
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "din_ne_catastrophe"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "din_ne_catastrophe"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Stop the system Dinosaurus switched on near you.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "key": "dinosaurusArcStage",
-        "type": "read-string",
-        "value": "warning",
-        "operator": "equals"
-      },
-      {
-        "type": "quests-completed",
-        "value": "The Impossible Solution",
-        "operator": "contains"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "5"
+      "Template": {},
+      "Order": {
+        "order": 286
       }
-    ],
-    "effects": [
-      {
-        "key": "dinosaurusArcStage",
-        "type": "write-string",
-        "value": "catastrophe",
-        "operator": "set"
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "din_ne_catastrophe"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "din_ne_catastrophe"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Stop the system Dinosaurus switched on near you.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

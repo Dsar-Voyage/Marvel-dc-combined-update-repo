@@ -1,18 +1,27 @@
 {
   "Combat: Breaking Point aftermath": {
-    "name": "Combat: Breaking Point aftermath",
-    "recurring": true,
-    "phase": "planning",
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "puOn",
-        "operator": "equals",
-        "value": true
+    "id": "Combat: Breaking Point aftermath",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Combat: Breaking Point aftermath",
+        "recurring": true,
+        "phase": "planning",
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "puOn",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [],
+        "script": "(function(){const C={\"surge\":\"Breaking Point: Surge\",\"spent\":\"Breaking Point: Spent\",\"strain\":\"energy\",\"hp_edge\":35,\"strain_edge\":8,\"strain_cost\":15,\"surge_turns\":2,\"spent_turns\":8,\"cooldown\":20};const S=storage.pu;if(!S||!S.st){storage.puOn=false;return;}const tk=check({type:'game-tick'})||0;if(S.st===1&&tk-S.t>=C.surge_turns){S.st=2;S.t2=tk;effects.push({type:'player-traits',operator:'remove',value:C.surge,target:'satisfyingPlayers'});effects.push({type:'player-traits',operator:'add',value:C.spent,target:'satisfyingPlayers'});effects.push({type:'player-resource',resource:C.strain,operator:'subtract',value:C.strain_cost,target:'satisfyingPlayers'});effects.push({type:'story',instruction:'Narrator only: the Breaking Point surge burns out this turn and the cost lands: shaking hands, sluggish reflexes, their power sputtering at the smallest use. They are Spent and cannot push like that again until they have rested.'});log('pu spent');return;}const __tk=check({type:'game-tick'})||0;let __W=storage.fw;if(!__W||__W.t!==__tk){const __c=check({type:'npc-in-combat',npc:'anySceneNPC'});const __on=__c===true||(__c&&typeof __c==='object'&&Object.values(__c).some(v=>v===true));const __h=Object.assign({},check({type:'npc-health',npc:'anySceneNPC'})||{});let __p=check({type:'player-resource',resource:'health'});if(__p&&typeof __p==='object')__p=Object.values(__p).find(x=>typeof x==='number');if(typeof __p==='number')__h['~PC']=__p;const __o={};String((__W&&__W.h)||'').split('|').forEach(e=>{const i=e.lastIndexOf(':');if(i>0)__o[e.slice(0,i)]=+e.slice(i+1);});const __hit=Object.keys(__h).some(k=>typeof __h[k]==='number'&&typeof __o[k]==='number'&&__h[k]<__o[k]);const __A=check({type:'action-text'});const __at=String(Array.isArray(__A)?(__A[__A.length-1]||''):(__A||''));const __fw=/\\b(punch|strike|attack|charge|hit|fight|spar|kick|blast|tackle|swing|shoot|counter|dodge|block|grapple|zap|web|beam|slam|throw)\\b/i.test(__at);const __tw=/\\b(spar\\w*|drills?|drilling|danger room|simulat\\w*|training|train(s|ed)? with|practi[cs]\\w*|friendly (bout|match|fight)|rounds? (of|with|one|two|three|four|five|\\d)|bout|gloves|mitts|go(ing)? easy|pull(s|ing)? (my|his|her|their|the) punch\\w*|warm[- ]?up|workout|lesson)\\b/i.test(__at);const __rl=/\\b(for real|real fight|no more (games|training)|kill\\w*|ambush\\w*|attacks? (me|us))\\b/i.test(__at);if(__tw||(__fw&&!__rl&&__tk-(typeof storage.trT==='number'?storage.trT:-99)<=3))storage.trT=__tk;const __tr=!__rl&&(__tw||__tk-(typeof storage.trT==='number'?storage.trT:-99)<=3);__W=storage.fw={t:__tk,h:Object.keys(__h).filter(k=>typeof __h[k]==='number').map(k=>k+':'+__h[k]).join('|'),x:!!(__on&&(__hit||__fw)&&!__tr)};if(__W.x)storage.fightT=__tk;}const __now=__W.x;const inFight=__now||(__tk-(typeof storage.fightT==='number'?storage.fightT:-99))<=3;const fight=inFight;if(S.st===2&&(tk-S.t2>=C.spent_turns||(!fight&&tk>S.t2))){S.st=0;storage.puOn=false;effects.push({type:'player-traits',operator:'remove',value:C.spent,target:'satisfyingPlayers'});log('pu recovered');return;}if(S.st===1&&tk>S.t){effects.push({type:'story',instruction:'Narrator only: the player character is surging past their limit this turn (the engine bonus is active): their power hits harder and faster than ever before. Show that extra force land, and the strain riding with it.'});log('pu surging');return;}skip=true;})();",
+        "scope": "player"
+      },
+      "Template": {},
+      "Order": {
+        "order": 957
       }
-    ],
-    "effects": [],
-    "script": "(function(){const C={\"surge\": \"Breaking Point: Surge\", \"spent\": \"Breaking Point: Spent\", \"strain\": \"energy\", \"hp_edge\": 35, \"strain_edge\": 8, \"strain_cost\": 15, \"surge_turns\": 2, \"spent_turns\": 8, \"cooldown\": 20};const S=storage.pu;if(!S||!S.st){storage.puOn=false;return;}const tk=check({type:'game-tick'})||0;if(S.st===1&&tk-S.t>=C.surge_turns){S.st=2;S.t2=tk;effects.push({type:'player-traits',operator:'remove',value:C.surge,target:'satisfyingPlayers'});effects.push({type:'player-traits',operator:'add',value:C.spent,target:'satisfyingPlayers'});effects.push({type:'player-resource',resource:C.strain,operator:'subtract',value:C.strain_cost,target:'satisfyingPlayers'});effects.push({type:'story',instruction:'Narrator only: the Breaking Point surge burns out this turn and the cost lands: shaking hands, sluggish reflexes, their power sputtering at the smallest use. They are Spent and cannot push like that again until they have rested.'});log('pu spent');return;}const __tk=check({type:'game-tick'})||0;let __W=storage.fw;if(!__W||__W.t!==__tk){const __c=check({type:'npc-in-combat',npc:'anySceneNPC'});const __on=__c===true||(__c&&typeof __c==='object'&&Object.values(__c).some(v=>v===true));const __h=Object.assign({},check({type:'npc-health',npc:'anySceneNPC'})||{});let __p=check({type:'player-resource',resource:'health'});if(__p&&typeof __p==='object')__p=Object.values(__p).find(x=>typeof x==='number');if(typeof __p==='number')__h['~PC']=__p;const __o={};String((__W&&__W.h)||'').split('|').forEach(e=>{const i=e.lastIndexOf(':');if(i>0)__o[e.slice(0,i)]=+e.slice(i+1);});const __hit=Object.keys(__h).some(k=>typeof __h[k]==='number'&&typeof __o[k]==='number'&&__h[k]<__o[k]);const __A=check({type:'action-text'});const __at=String(Array.isArray(__A)?(__A[__A.length-1]||''):(__A||''));const __fw=/\\b(punch|strike|attack|charge|hit|fight|spar|kick|blast|tackle|swing|shoot|counter|dodge|block|grapple|zap|web|beam|slam|throw)\\b/i.test(__at);__W=storage.fw={t:__tk,h:Object.keys(__h).filter(k=>typeof __h[k]==='number').map(k=>k+':'+__h[k]).join('|'),x:!!(__on&&(__hit||__fw))};if(__W.x)storage.fightT=__tk;}const __now=__W.x;const inFight=__now||(__tk-(typeof storage.fightT==='number'?storage.fightT:-99))<=3;const fight=inFight;if(S.st===2&&(tk-S.t2>=C.spent_turns||(!fight&&tk>S.t2))){S.st=0;storage.puOn=false;effects.push({type:'player-traits',operator:'remove',value:C.spent,target:'satisfyingPlayers'});log('pu recovered');return;}if(S.st===1&&tk>S.t){effects.push({type:'story',instruction:'Narrator only: the player character is surging past their limit this turn (the engine bonus is active): their power hits harder and faster than ever before. Show that extra force land, and the strain riding with it.'});log('pu surging');return;}skip=true;})();",
-    "scope": "player"
+    }
   }
 }

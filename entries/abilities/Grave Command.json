@@ -1,15 +1,24 @@
 {
   "Grave Command": {
-    "name": "Grave Command",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Black light raises the dead nearby as Black Lanterns under the bearer's command: their attacks land at impact 130 shadow damage, and they keep coming until the bearer releases them or white light ends them. Damage type: shadow.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Nekron-Marked"
+    "id": "Grave Command",
+    "components": {
+      "Ability": {
+        "name": "Grave Command",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Black light raises the dead nearby as Black Lanterns under the bearer's command: their attacks land at impact 130 shadow damage, and they keep coming until the bearer releases them or white light ends them. Damage type: shadow.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Nekron-Marked"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 290
       }
-    ]
+    }
   }
 }

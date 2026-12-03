@@ -1,40 +1,49 @@
 {
   "Door: knock extinction_protocol": {
-    "name": "Door: knock extinction_protocol",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "knockOK",
-        "operator": "equals",
-        "value": true
+    "id": "Door: knock extinction_protocol",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Door: knock extinction_protocol",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "knockOK",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "activeArc",
+            "operator": "equals",
+            "value": "knock:extinction_protocol"
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "lessThanOrEqual",
+            "value": 409
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "go:extinction_protocol"
+          },
+          {
+            "type": "write-boolean",
+            "key": "arcKnock",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "activeArc",
-        "operator": "equals",
-        "value": "knock:extinction_protocol"
-      },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "lessThanOrEqual",
-        "value": 409
+      "Template": {},
+      "Order": {
+        "order": 259
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "go:extinction_protocol"
-      },
-      {
-        "type": "write-boolean",
-        "key": "arcKnock",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

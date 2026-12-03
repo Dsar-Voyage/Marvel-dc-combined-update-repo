@@ -1,38 +1,47 @@
 {
   "Meter: Phoenix reclaim": {
-    "name": "Meter: Phoenix reclaim",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "trkPhoenix",
-        "operator": "lessThan",
-        "value": 30
+    "id": "Meter: Phoenix reclaim",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Phoenix reclaim",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "trkPhoenix",
+            "operator": "lessThan",
+            "value": 30
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkPhoenixUp",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the host takes the Phoenix back in hand now. Dark Phoenix Ascendant ends: the fire banks, the host is spent and shaken, and what they did while it held stays done."
+          },
+          {
+            "type": "player-traits",
+            "operator": "remove",
+            "value": "Dark Phoenix Ascendant"
+          },
+          {
+            "type": "write-boolean",
+            "key": "trkPhoenixUp",
+            "operator": "set",
+            "value": false
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "read-boolean",
-        "key": "trkPhoenixUp",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 780
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the host takes the Phoenix back in hand now. Dark Phoenix Ascendant ends: the fire banks, the host is spent and shaken, and what they did while it held stays done."
-      },
-      {
-        "type": "player-traits",
-        "operator": "remove",
-        "value": "Dark Phoenix Ascendant"
-      },
-      {
-        "type": "write-boolean",
-        "key": "trkPhoenixUp",
-        "operator": "set",
-        "value": false
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

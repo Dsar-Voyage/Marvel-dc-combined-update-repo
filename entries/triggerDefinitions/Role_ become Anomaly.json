@@ -1,76 +1,85 @@
 {
   "Role: become Anomaly": {
-    "name": "Role: become Anomaly",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Anomaly"
+    "id": "Role: become Anomaly",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Role: become Anomaly",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Anomaly"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "([Ee]mbrac|[Aa]ccept).{0,30}(anomal|not human|what I am|I'?ve become|beyond)"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 5
+          },
+          {
+            "type": "read-boolean",
+            "key": "roleLock",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "action",
+            "query": "In this action the player embraces a change that has already happened in the story: a transformation or a revelation has left the character outside every box in this world, no longer hero, villain, criminal or ordinary person, and they accept it as who they are now. Not when the change is only feared, imagined or planned, when a power is simply used, when it is a joke or a boast, or when other people call them a freak or a monster."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: this action is a turning point in who the player character is. From now on they live as an anomaly, something no box in this world holds. Show the decision in this scene with its weight: what they leave behind, what they take on, and how the people present take it. Do not settle the world's answer now. Over the following days the world catches up in ways that fit the move, through the press, agencies, heroes, the underworld and family, each in its own time. Never mention game mechanics, the character sheet or trait names."
+          },
+          {
+            "type": "player-traits",
+            "operator": "remove",
+            "value": "Hero"
+          },
+          {
+            "type": "player-traits",
+            "operator": "remove",
+            "value": "Anti-Hero"
+          },
+          {
+            "type": "player-traits",
+            "operator": "remove",
+            "value": "Criminal"
+          },
+          {
+            "type": "player-traits",
+            "operator": "remove",
+            "value": "Super-Villain"
+          },
+          {
+            "type": "player-traits",
+            "operator": "remove",
+            "value": "Civilian"
+          },
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "Anomaly"
+          },
+          {
+            "type": "write-boolean",
+            "key": "roleLock",
+            "operator": "set",
+            "value": true
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "([Ee]mbrac|[Aa]ccept).{0,30}(anomal|not human|what I am|I'?ve become|beyond)"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 5
-      },
-      {
-        "type": "read-boolean",
-        "key": "roleLock",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "action",
-        "query": "In this action the player embraces a change that has already happened in the story: a transformation or a revelation has left the character outside every box in this world, no longer hero, villain, criminal or ordinary person, and they accept it as who they are now. Not when the change is only feared, imagined or planned, when a power is simply used, when it is a joke or a boast, or when other people call them a freak or a monster."
+      "Template": {},
+      "Order": {
+        "order": 831
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: this action is a turning point in who the player character is. From now on they live as an anomaly, something no box in this world holds. Show the decision in this scene with its weight: what they leave behind, what they take on, and how the people present take it. Do not settle the world's answer now. Over the following days the world catches up in ways that fit the move, through the press, agencies, heroes, the underworld and family, each in its own time. Never mention game mechanics, the character sheet or trait names."
-      },
-      {
-        "type": "player-traits",
-        "operator": "remove",
-        "value": "Hero"
-      },
-      {
-        "type": "player-traits",
-        "operator": "remove",
-        "value": "Anti-Hero"
-      },
-      {
-        "type": "player-traits",
-        "operator": "remove",
-        "value": "Criminal"
-      },
-      {
-        "type": "player-traits",
-        "operator": "remove",
-        "value": "Super-Villain"
-      },
-      {
-        "type": "player-traits",
-        "operator": "remove",
-        "value": "Civilian"
-      },
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "Anomaly"
-      },
-      {
-        "type": "write-boolean",
-        "key": "roleLock",
-        "operator": "set",
-        "value": true
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

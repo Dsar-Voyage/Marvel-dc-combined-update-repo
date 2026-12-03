@@ -1,27 +1,36 @@
 {
   "Gear: wield Mjolnir": {
-    "name": "Gear: wield Mjolnir",
-    "recurring": false,
-    "scope": "player",
-    "conditions": [
-      {
-        "type": "player-item",
-        "item": "Mjolnir",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "Gear: wield Mjolnir",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Gear: wield Mjolnir",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-item",
+            "item": "Mjolnir",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Wielder: Mjolnir"
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "Wielder: Mjolnir"
+          }
+        ]
       },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Wielder: Mjolnir"
+      "Template": {},
+      "Order": {
+        "order": 959
       }
-    ],
-    "effects": [
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "Wielder: Mjolnir"
-      }
-    ]
+    }
   }
 }

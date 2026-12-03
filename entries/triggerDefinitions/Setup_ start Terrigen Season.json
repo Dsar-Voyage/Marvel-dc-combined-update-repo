@@ -1,44 +1,53 @@
 {
   "Setup: start Terrigen Season": {
-    "name": "Setup: start Terrigen Season",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "Terrigen Season"
+    "id": "Setup: start Terrigen Season",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start Terrigen Season",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "Terrigen Season"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "living"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|cosmic|divine|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "morning"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Keep your outsider pass through Terrigen season without breaking Attilan's protocol"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 52
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "living"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|cosmic|divine|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "morning"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Keep your outsider pass through Terrigen season without breaking Attilan's protocol"
-      }
-    ]
+    }
   }
 }

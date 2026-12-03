@@ -1,24 +1,33 @@
 {
   "A Place of Our Own_objective": {
-    "name": "A Place of Our Own_objective",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "A Place of Our Own",
-        "operator": "equals",
-        "value": "accepted"
+    "id": "A Place of Our Own_objective",
+    "components": {
+      "QuestTrigger": {
+        "name": "A Place of Our Own_objective",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "A Place of Our Own",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "story",
+            "query": "The party has secured a specific site as their own base, lair or hideout on screen: a deal paid or agreed, a lease or claim settled, or a squat made safe, and the place is named. Not when they are only looking, comparing sites or planning to come back."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Place of Our Own"
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The party has secured a specific site as their own base, lair or hideout on screen: a deal paid or agreed, a lease or claim settled, or a squat made safe, and the place is named. Not when they are only looking, comparing sites or planning to come back."
+      "Template": {},
+      "Order": {
+        "order": 338
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-progress",
-        "questId": "A Place of Our Own"
-      }
-    ]
+    }
   }
 }

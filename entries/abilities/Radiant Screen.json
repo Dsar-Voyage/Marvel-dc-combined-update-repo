@@ -1,15 +1,24 @@
 {
   "Radiant Screen": {
-    "name": "Radiant Screen",
-    "bonus": 14,
-    "cooldown": 16,
-    "description": "Spread hard-bright light into a defensive screen that blinds, reveals, and makes concealment much harder to maintain.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Light Control"
+    "id": "Radiant Screen",
+    "components": {
+      "Ability": {
+        "name": "Radiant Screen",
+        "bonus": 14,
+        "cooldown": 16,
+        "description": "Spread hard-bright light into a defensive screen that blinds, reveals, and makes concealment much harder to maintain.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Light Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 411
       }
-    ]
+    }
   }
 }

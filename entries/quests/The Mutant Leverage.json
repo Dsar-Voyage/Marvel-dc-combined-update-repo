@@ -1,16 +1,25 @@
 {
   "The Mutant Leverage": {
-    "name": "The Mutant Leverage",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Genosha's political infrastructure contains information valuable to multiple competing parties — hero organizations, villain factions, and mutant power blocs. It is currently accessible. That window will close.",
-    "mainObjective": "Obtain the political intelligence from Genosha's institutional infrastructure",
-    "questLocation": "Genosha",
-    "questStatement": "Extract the political intelligence from Genosha's institutional infrastructure before access closes.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The political intelligence from Genosha’s infrastructure is obtained — or the access window has closed with someone else holding it."
-    },
-    "status": "hidden"
+    "id": "The Mutant Leverage",
+    "components": {
+      "Quest": {
+        "name": "The Mutant Leverage",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Genosha's political infrastructure contains information valuable to multiple competing parties — hero organizations, villain factions, and mutant power blocs. It is currently accessible. That window will close.",
+        "mainObjective": "Obtain the political intelligence from Genosha's institutional infrastructure",
+        "questLocation": "Genosha",
+        "questStatement": "Extract the political intelligence from Genosha's institutional infrastructure before access closes.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The political intelligence from Genosha’s infrastructure is obtained — or the access window has closed with someone else holding it."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 91
+      }
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Cognitive Siege": {
-    "name": "Cognitive Siege",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "An Eternal mind that has existed for millennia applies accumulated psychic weight to active psionic work: pressure that is steady, precise, and difficult to outlast. Wins through thoroughness rather than speed or surprise. Costs significantly more focus per extended engagement than standard psionic output, and the patience required is not faked.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Eternal"
+    "id": "Cognitive Siege",
+    "components": {
+      "Ability": {
+        "name": "Cognitive Siege",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "An Eternal mind that has existed for millennia applies accumulated psychic weight to active psionic work: pressure that is steady, precise, and difficult to outlast. Wins through thoroughness rather than speed or surprise. Costs significantly more focus per extended engagement than standard psionic output, and the patience required is not faked.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "RUof9jeO"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Psionics"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "psionics"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Psionics"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "psionics"
+      "Template": {},
+      "Order": {
+        "order": 453
       }
-    ]
+    }
   }
 }

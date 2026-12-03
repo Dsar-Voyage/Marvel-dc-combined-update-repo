@@ -1,21 +1,30 @@
 {
   "Travel: way wayOrbit [Custom Powerset]": {
-    "name": "Travel: way wayOrbit [Custom Powerset]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Custom Powerset"
+    "id": "Travel: way wayOrbit [Custom Powerset]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayOrbit [Custom Powerset]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Custom Powerset"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayOrbit",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 929
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayOrbit",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

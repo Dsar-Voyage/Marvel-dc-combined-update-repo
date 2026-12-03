@@ -1,158 +1,60 @@
 {
   "Vaults of the Norns": {
-    "x": -19.1,
-    "y": -11,
-    "name": "Vaults of the Norns",
-    "areas": {
-      "Petitioner Stair": {
-        "paths": [
-          "Cut Threads Vault",
-          "Silent Terrace of Urd"
+    "id": "Vaults of the Norns",
+    "components": {
+      "Location": {
+        "x": -19.1,
+        "y": -11,
+        "name": "Vaults of the Norns",
+        "radius": 1,
+        "region": "Realm Eternal of Asgard",
+        "factions": [
+          "Asgardians"
         ],
-        "description": "The long approach for those who come to ask about their own thread. Hundreds of steps wind down through grey rock and old roots, worn hollow in the middle and lit by lamps in niches. Petitioners wait on the landings, murmuring their questions. Most are answered and few are satisfied. Those climbing back seldom speak to those still going down.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ea980df1-155a-4bcf-9b56-a6a5376ea832.png"
-          }
-        }
-      },
-      "Weave Chamber": {
-        "paths": [
-          "Cut Threads Vault",
-          "Thread Store"
+        "basicInfo": "A hidden archive-sanctum of prophecy, sacred memory, and the fragile interpretation of what fate may allow. Its visible life is shaped by mythic law, warrior custom, divine court politics, feasting, prophecy, vault security, and old oaths that still bind present action, especially around Pilgrim Way, Inner Court, Scriptorium, Silent Terrace.\n\n## LAYOUT\nA weave chamber where fate is worked, a vault of cut threads, a long petitioner stair, and Urd's terrace where the past is consulted and the only reliable quiet in the Vaults is found.\n\n## WHO IS HERE\nThe Norns, who answer and rarely satisfy. Petitioners on the stair. Nothing here is staff.\n\n## ACCESS\nThe stair, and a willingness to hear the answer. Nobody is turned away and few are glad afterwards.\n\n## WHAT YOU CAN DO HERE\nAsk about a thread and receive a true answer you cannot use. Consult the past on Urd's terrace. See what has been cut. Learn that knowing does not change the weave.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Vaults hold interpretations of fate powerful enough to start wars if spoken carelessly. The Norns answer every question truly. Hela, goddess of death and Odin's estranged daughter, has been coming to the Weave Chamber to ask about the threads of the Asgardian dead.\n\n## SECRET\nA thread in the Cut Threads Vault was cut recently. Hela has asked whose it was; the Norns have told her, and she has not told anyone.\n\n## PEOPLE\n- Weave Chamber: the Norns and Hela.\n- Petitioner Stair: petitioners.\n- Silent Terrace of Urd: those consulting the past.\n\n## HOOKS\n- Hela asks a visitor to carry a question to the Norns she cannot ask herself.\n- A petitioner learns their own thread is short.\n\n## REGIONAL MAP PLACEMENT\nVaults of the Norns lies in Realm Eternal of Asgard, on the map of Asgard.",
+        "visualTags": [
+          "woven runes",
+          "shadowed vaults",
+          "prophetic chamber",
+          "sacred roots",
+          "candlelight",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Where the threads of fate are worked. A loom taller than a house fills a round chamber under a ceiling of great roots, its threads glowing faintly in more colours than can be counted. The shuttle's clack keeps a steady pace and never pauses for visitors. Watching is permitted; understanding what is being watched is not guaranteed.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/cb5c771f-c225-4c42-a5a4-13d1b26dabe2.png"
-          }
-        }
-      },
-      "Cut Threads Vault": {
-        "paths": [
-          "Weave Chamber",
-          "Petitioner Stair"
-        ],
-        "description": "Storage for what has already been ended. Niches cut into the rock hold coils of thread tied off at one end, their colour gone grey, lit only from the doorway. A draft stirs the loose ends with a sound like dry grass. Some of the bundles are very small. The Norns keep it and do not explain why.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/0a743b1b-550e-46dc-9490-b876bef934f3.png"
-          }
-        }
-      },
-      "Silent Terrace of Urd": {
-        "paths": [
-          "Petitioner Stair",
-          "Skuld Overlook"
-        ],
-        "description": "An outer platform where the past is consulted. A broad ledge of smooth pale stone surrounds a dark, still pool, open to grey sky and ringed by roots as thick as pillars. Visitors sit on the rim and look into the water. Even footsteps sound muffled. It is the only part of the Vaults that is reliably quiet, and the pool never ripples.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/2070bbde-fdd1-4129-91af-976ac9949ce9.png"
-          }
-        }
-      },
-      "Skuld Overlook": {
-        "paths": [
-          "Silent Terrace of Urd",
-          "Thread Store"
-        ],
-        "description": "What may yet come is glimpsed rather than read from this high platform. It is a narrow spur of rock running out into white mist, lit from no clear direction, with a wind that whistles and changes pitch. There is no rail and nowhere to sit. Visitors are not encouraged to linger and the Norns do not explain what anyone sees there.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Thread Store": {
-        "paths": [
-          "Skuld Overlook",
-          "Weave Chamber"
-        ],
-        "description": "Racks of unworked thread awaiting the weave, spanning lives that have not begun. Spindles and skeins rise in aisles into the dark, lit only by their own soft glow, and a passing draft sets them ticking on their pegs. Nothing is labelled. The store is enormous and the Norns move through it without hesitation.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Realm Eternal of Asgard",
-    "factions": [
-      "Asgardians"
-    ],
-    "basicInfo": "A hidden archive-sanctum of prophecy, sacred memory, and the fragile interpretation of what fate may allow. Its visible life is shaped by mythic law, warrior custom, divine court politics, feasting, prophecy, vault security, and old oaths that still bind present action, especially around Pilgrim Way, Inner Court, Scriptorium, Silent Terrace.\n\n## LAYOUT\nA weave chamber where fate is worked, a vault of cut threads, a long petitioner stair, and Urd's terrace where the past is consulted and the only reliable quiet in the Vaults is found.\n\n## WHO IS HERE\nThe Norns, who answer and rarely satisfy. Petitioners on the stair. Nothing here is staff.\n\n## ACCESS\nThe stair, and a willingness to hear the answer. Nobody is turned away and few are glad afterwards.\n\n## WHAT YOU CAN DO HERE\nAsk about a thread and receive a true answer you cannot use. Consult the past on Urd's terrace. See what has been cut. Learn that knowing does not change the weave.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Vaults hold interpretations of fate powerful enough to start wars if spoken carelessly. The Norns answer every question truly. Hela, goddess of death and Odin's estranged daughter, has been coming to the Weave Chamber to ask about the threads of the Asgardian dead.\n\n## SECRET\nA thread in the Cut Threads Vault was cut recently. Hela has asked whose it was; the Norns have told her, and she has not told anyone.\n\n## PEOPLE\n- Weave Chamber: the Norns and Hela.\n- Petitioner Stair: petitioners.\n- Silent Terrace of Urd: those consulting the past.\n\n## HOOKS\n- Hela asks a visitor to carry a question to the Norns she cannot ask herself.\n- A petitioner learns their own thread is short.\n\n## REGIONAL MAP PLACEMENT\nVaults of the Norns lies in Realm Eternal of Asgard, on the map of Asgard.",
-    "visualTags": [
-      "woven runes",
-      "shadowed vaults",
-      "prophetic chamber",
-      "sacred roots",
-      "candlelight",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 10,
-      "max": 55
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 10,
+          "max": 55
         },
-        "imageUrl": "legacy/location_images/cfac2716-9ac1-4202-b676-3720e74d632f.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/cfac2716-9ac1-4202-b676-3720e74d632f.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Petitioner Stair": true,
+          "Weave Chamber": true,
+          "Cut Threads Vault": true,
+          "Silent Terrace of Urd": true,
+          "Skuld Overlook": true,
+          "Thread Store": true
+        }
+      },
+      "Order": {
+        "order": 198
       }
-    },
-    "initialKnown": false
+    }
   }
 }

@@ -1,42 +1,50 @@
 {
   "Forager": {
-    "name": "Forager",
-    "properName": "Forager",
-    "type": "New God",
-    "gender": "male",
-    "level": 44,
-    "detailType": "detailed",
-    "voiceTag": "male grounded conversational",
-    "faction": "New Gods",
-    "currentLocation": "Skybridge Commons",
-    "currentArea": "Windward Market",
-    "resistances": [
-      "piercing",
-      "toxic"
-    ],
-    "immunities": [],
-    "vulnerabilities": [
-      "sonic"
-    ],
-    "basicInfo": "Forager: chitin-plated armour that is not armour, a shield-board slung across his back, and the watchful stillness of someone used to being asked what he is doing up here.\nForager is a warrior of the bug colonies beneath New Genesis's floating cities, the one bug most citizens know by sight. He spends his days at the Windward Market of Skybridge Commons.\nSpeaking Style: Plain, dry, unhurried. Says what the room is not saying, then waits.\nOrdinary Day: Trading salvage and going home below at night.\nUnder Pressure: Gets low and hits from an angle nobody watched.",
-    "hiddenInfo": "Identity: Forager, of the bug colonies; no secret identity. New Genesis does not call the bugs a caste and treats them as one.\nWants now: Admission, not for himself but as precedent for everyone below.\nHides: Refusing doors opened only for him wrecks his progress; he knows it.\nLeverage: Anyone treated as furniture; a kindly meant \"the bug\".\nConnections: Mister Miracle (Scott Free), an ally in being counted separately; Highfather, whose council finds him exhausting; Orion, whom he has fought beside.\nStrangers, heroes, villains: Strangers get the benefit of the doubt, heroes are asked who pays, Apokoliptians get a fight.\nKnowledge: The colonies, and what is said in front of him.\nCanon voice & behavior: Thanked warmly, counted separately; the Exchange Memorial lists no bugs.\nThread: Whether New Genesis is as good as it believes.\nAT THE TABLE: A tough bug warrior whose bladed shield-board is weapon, cover and transport. No powerhouse; he wins by terrain and surprise. Radion poisons him like any New God.",
-    "personality": [
-      "Benefit of the doubt: Trusts further than his treatment justifies.",
-      "Refuses favors: Turned down two exceptions made for him.",
-      "Plain speech: Says the uncomfortable thing at the Assembly, sits back down.",
-      "Listens to the small: Hears out a refugee child nobody has time for."
-    ],
-    "abilities": [
-      "Shield-board: Surprises foes expecting divine technique.",
-      "Colony craft: Tunneling, salvage and repair; he builds what others requisition.",
-      "Unwelcome witness: Hears what is said in front of him.",
-      "\nFighting style: Scrappy, pragmatic; nobody expects the bug to be dangerous. Outmatched, he drops into the tunnels."
-    ],
-    "tier": "strong",
-    "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/180f5faa-823b-4f53-b064-7b63f695d372.png",
-    "initialRelationship": 10,
-    "successBonus": 0,
-    "damageReductionModifier": 13,
-    "healthMultiplier": 0.765
+    "id": "Forager",
+    "components": {
+      "NPC": {
+        "name": "Forager",
+        "properName": "Forager",
+        "type": "New God",
+        "gender": "male",
+        "level": 44,
+        "detailType": "detailed",
+        "voiceTag": "male grounded conversational",
+        "faction": "New Gods",
+        "currentLocation": "Skybridge Commons",
+        "currentArea": "Windward Market",
+        "resistances": [
+          "piercing",
+          "toxic"
+        ],
+        "immunities": [],
+        "vulnerabilities": [
+          "sonic"
+        ],
+        "basicInfo": "Forager: chitin-plated armour that is not armour, a shield-board slung across his back, and the watchful stillness of someone used to being asked what he is doing up here.\nForager is a warrior of the bug colonies beneath New Genesis's floating cities, the one bug most citizens know by sight. He spends his days at the Windward Market of Skybridge Commons.\nSpeaking Style: Plain, dry, unhurried. Says what the room is not saying, then waits.\nOrdinary Day: Trading salvage and going home below at night.\nUnder Pressure: Gets low and hits from an angle nobody watched.",
+        "hiddenInfo": "Identity: Forager, of the bug colonies; no secret identity. New Genesis does not call the bugs a caste and treats them as one.\nWants now: Admission, not for himself but as precedent for everyone below.\nHides: Refusing doors opened only for him wrecks his progress; he knows it.\nLeverage: Anyone treated as furniture; a kindly meant \"the bug\".\nConnections: Mister Miracle (Scott Free), an ally in being counted separately; Highfather, whose council finds him exhausting; Orion, whom he has fought beside.\nStrangers, heroes, villains: Strangers get the benefit of the doubt, heroes are asked who pays, Apokoliptians get a fight.\nKnowledge: The colonies, and what is said in front of him.\nCanon voice & behavior: Thanked warmly, counted separately; the Exchange Memorial lists no bugs.\nThread: Whether New Genesis is as good as it believes.\nAT THE TABLE: A tough bug warrior whose bladed shield-board is weapon, cover and transport. No powerhouse; he wins by terrain and surprise. Radion poisons him like any New God.",
+        "personality": [
+          "Benefit of the doubt: Trusts further than his treatment justifies.",
+          "Refuses favors: Turned down two exceptions made for him.",
+          "Plain speech: Says the uncomfortable thing at the Assembly, sits back down.",
+          "Listens to the small: Hears out a refugee child nobody has time for."
+        ],
+        "abilities": [
+          "Shield-board: Surprises foes expecting divine technique.",
+          "Colony craft: Tunneling, salvage and repair; he builds what others requisition.",
+          "Unwelcome witness: Hears what is said in front of him.",
+          "\nFighting style: Scrappy, pragmatic; nobody expects the bug to be dangerous. Outmatched, he drops into the tunnels."
+        ],
+        "tier": "strong",
+        "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/180f5faa-823b-4f53-b064-7b63f695d372.png",
+        "initialRelationship": 10,
+        "successBonus": 0,
+        "damageReductionModifier": 13,
+        "healthMultiplier": 0.765
+      },
+      "Order": {
+        "order": 725
+      }
+    }
   }
 }

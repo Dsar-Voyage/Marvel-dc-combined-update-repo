@@ -1,15 +1,24 @@
 {
   "Hybrid Solar Lift": {
-    "name": "Hybrid Solar Lift",
-    "bonus": 14,
-    "cooldown": 16,
-    "description": "Use developing solar physiology for controlled flight, aerial rescue, and short high-output movement. The power is below a full Kryptonian ceiling but can grow with charge, age, control, and experience.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Human-Kryptonian Hybrid"
+    "id": "Hybrid Solar Lift",
+    "components": {
+      "Ability": {
+        "name": "Hybrid Solar Lift",
+        "bonus": 14,
+        "cooldown": 16,
+        "description": "Use developing solar physiology for controlled flight, aerial rescue, and short high-output movement. The power is below a full Kryptonian ceiling but can grow with charge, age, control, and experience.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "KdxB50PA"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 659
       }
-    ]
+    }
   }
 }

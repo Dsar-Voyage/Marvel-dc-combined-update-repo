@@ -1,15 +1,24 @@
 {
   "Role": {
-    "name": "Role",
-    "traits": [
-      "Hero",
-      "Anti-Hero",
-      "Criminal",
-      "Super-Villain",
-      "Civilian",
-      "Anomaly"
-    ],
-    "maxSelections": 1,
-    "description": "🎭 Where your character stands when the city is watching: Hero, Anti-Hero, Criminal, Super-Villain, Civilian or Anomaly. Pick one. It frames how heroes, villains and institutions read you from the first scene."
+    "id": "Role",
+    "components": {
+      "TraitCategory": {
+        "name": "Role",
+        "traits": [
+          "Hero",
+          "Anti-Hero",
+          "Criminal",
+          "Super-Villain",
+          "Civilian",
+          "Anomaly"
+        ],
+        "maxSelections": 1,
+        "description": "🎭 Where your character stands when the city is watching: Hero, Anti-Hero, Criminal, Super-Villain, Civilian or Anomaly. Pick one. It frames how heroes, villains and institutions read you from the first scene."
+      },
+      "Template": {},
+      "Order": {
+        "order": 7
+      }
+    }
   }
 }

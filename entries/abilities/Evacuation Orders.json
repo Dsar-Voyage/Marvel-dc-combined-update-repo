@@ -1,24 +1,33 @@
 {
   "Evacuation Orders": {
-    "name": "Evacuation Orders",
-    "bonus": 12,
-    "cooldown": 14,
-    "description": "Turn panic into a short list of actions people can actually follow: move there, carry them, open that door, stay low. Improves emergency crowd direction when danger is visible and the orders are practical.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Crisis Coordinator"
+    "id": "Evacuation Orders",
+    "components": {
+      "Ability": {
+        "name": "Evacuation Orders",
+        "bonus": 12,
+        "cooldown": 14,
+        "description": "Turn panic into a short list of actions people can actually follow: move there, carry them, open that door, stay low. Improves emergency crowd direction when danger is visible and the orders are practical.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Crisis Coordinator"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "leadership"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 15,
-        "variable": "leadership"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 645
       }
-    ]
+    }
   }
 }

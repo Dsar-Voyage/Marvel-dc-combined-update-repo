@@ -1,166 +1,60 @@
 {
   "Empire State University": {
-    "x": 21,
-    "y": 40,
-    "name": "Empire State University",
-    "areas": {
-      "Science Hall": {
-        "paths": [
-          "Main Quadrangle",
-          "Library Steps",
-          "Sublevel Labs"
+    "id": "Empire State University",
+    "components": {
+      "Location": {
+        "x": 21,
+        "y": 40,
+        "name": "Empire State University",
+        "radius": 1,
+        "region": "Lower Manhattan and Greenwich Village",
+        "factions": [
+          "Fantastic Four",
+          "A.I.M."
         ],
-        "description": "A research-heavy building of laboratories, faculty offices, grant projects and the practical machinery of ambitious science. Fluorescent corridors are lined with research posters and faculty doors papered with cartoons and office hours. Fume hoods roar in the labs, and carts rattle over the floor seams. A freight elevator at the back runs down to the sublevels, and graduate students queue for it with carts of glassware. Departments set out tables in the lobby for open houses, and its bulletin boards carry the most job offers on campus.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/f1b2f9f7-20f7-444c-a005-0035ce8fa9d6.png"
-          }
-        }
-      },
-      "Library Steps": {
-        "paths": [
-          "Main Quadrangle",
-          "Science Hall",
-          "Dormitory Towers",
-          "Student Commons"
+        "basicInfo": "A major New York university campus of lecture halls, science buildings, student housing, research grants, and the relentless pressure of urban academia. ESU is prestigious but not insulated, existing at the point where student life, city energy, advanced science, and dangerous curiosity all constantly overlap.\n\n## LAYOUT\nA dense urban campus with no clear boundary — buildings interleaved with the city around them. Science halls hold serious research and serious funding pressure. Sublevel labs are not on student maps. The quad is the social center and is occupied continuously.\n\n## WHO IS HERE\nStudents carrying too much, faculty balancing research against teaching, research assistants working fixed hours, and administrators managing donors. A significant proportion of the student body is working alongside study and short of money.\n\n## ACCESS\nPublic campus with restricted buildings. Lab access requires enrollment or sponsorship. Sublevel access requires a supervisor who will vouch for you, which is a relationship rather than a credential.\n\n## WHAT YOU CAN DO HERE\nUse university research and equipment. Recruit a graduate student who knows something. Attend a lecture that turns out to matter. Miss a mandatory lab session and discover it cannot be made up. Find funding that traces back somewhere unpleasant.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nESU shows how easily world-changing discoveries begin in places funded and managed like ordinary schools. Grant money is tight and some generous donors are fronts: A.I.M. funds two Science Hall labs through a venture fund, while the Fantastic Four sponsor a fellowship that brings Mr. Fantastic (Reed Richards) to campus twice a term.\n\n## SECRET\nMorbius (Michael Morbius) works in the Sublevel Labs on a cure for his blood condition and feeds on lab animals when synthetic plasma runs short; a run of missing-pet flyers on the Main Quadrangle tracks his bad weeks. Silk (Cindy Moon), who studies on the Library Steps, has noticed.\n\n## SCHEDULE\nThis location runs a fixed timetable. See the world lore entry \"Empire State University — Weekly Schedule\" for the full weekly structure and apply it consistently: scheduled blocks happen whether or not the player attends, absence is noticed by the people whose job it is to notice, and the administrative consequence arrives later rather than immediately.\n\n## HOOKS\n- A graduate student in the Science Hall needs help returning equipment borrowed from an A.I.M.-funded lab.\n- A Dormitory Towers resident manifests powers during orientation week.\n\n## REGIONAL MAP PLACEMENT\nEmpire State University lies in Lower Manhattan and Greenwich Village, on the map of Greater New York.",
+        "visualTags": [
+          "urban campus",
+          "brick lecture halls",
+          "science labs",
+          "student quad",
+          "library steps",
+          "dorm towers",
+          "bulletin boards",
+          "sublevel research rooms"
         ],
-        "description": "A central academic threshold of archives, study halls, tutoring and information moving faster than most people can absorb. Wide granite steps rise to a columned library facade, crowded at all hours with laptops, study groups and arguments. Inside, the study halls stay lit late. Tutors tape their rates to the pillars, and the top step is where everyone agrees to meet.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/f82e1ca1-077b-45b8-8c6b-a504ec94a18f.png"
-          }
-        }
-      },
-      "Sublevel Labs": {
-        "paths": [
-          "Science Hall",
-          "Student Commons"
-        ],
-        "description": "Beneath the science buildings lies a more restricted research area of sealed rooms, after-hours work and projects the public-facing campus barely acknowledges. Concrete corridors link windowless labs behind card-reader doors, past humming freezers and stacked crates under flickering tubes. The night staff nod to each other without stopping to talk.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a42788e5-4b84-4567-a84b-4dafd3b22127.png"
-          }
-        }
-      },
-      "Main Quadrangle": {
-        "paths": [
-          "Science Hall",
-          "Dormitory Towers",
-          "Library Steps"
-        ],
-        "description": "A busy central green of lecture buildings, student foot traffic, public events and academic daily life. A rectangle of lawn crossed by paved paths is boxed in by brick lecture halls and a clock tower, with the city's towers rising behind them. Folding tables appear on the paths for club fairs, rallies and bake sales, their recruiters calling to passers-by, and a big job board stands beside the main walk. Students sprawl on the grass and cut across it despite the signs. Lamps along the paths stay on all night, and somebody is always crossing.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/d33fba7a-dddd-4775-a3a9-d69c114bfeca.png"
-          }
-        }
-      },
-      "Student Commons": {
-        "paths": [
-          "Dormitory Towers",
-          "Library Steps",
-          "Sublevel Labs"
-        ],
-        "description": "A mixed social zone of food counters, club tables, flyers and campus politics in constant low-grade motion. A two-level atrium under a glass roof holds food counters, long tables and a wall of flyers stapled ten deep. Chatter and clattering trays echo under the glass. Clubs claim tables by habit, and a new club finds its first members by sitting at the wrong one.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/da7cfeb9-56ba-4ff4-add8-77c51c355afc.png"
-          }
-        }
-      },
-      "Dormitory Towers": {
-        "paths": [
-          "Main Quadrangle",
-          "Student Commons",
-          "Library Steps"
-        ],
-        "description": "A vertical student housing cluster of shared rooms, lounges, stress and the intimate chaos of campus life. Concrete towers rise around a loading zone and a small plaza, their bright lobbies holding key-card turnstiles, mail slots and a front desk staffed by resident assistants. The elevators are slow and crowded, and the stairwells echo with music and slammed doors. Rooms are small doubles with cinderblock walls, two beds and one window. On move-in days the loading zone is double-parked, and every lounge door carries a whiteboard nobody leaves blank.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/df0094b6-6f9a-4fe9-a5ae-8b4beed46400.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Lower Manhattan and Greenwich Village",
-    "factions": [
-      "Fantastic Four",
-      "A.I.M."
-    ],
-    "basicInfo": "A major New York university campus of lecture halls, science buildings, student housing, research grants, and the relentless pressure of urban academia. ESU is prestigious but not insulated, existing at the point where student life, city energy, advanced science, and dangerous curiosity all constantly overlap.\n\n## LAYOUT\nA dense urban campus with no clear boundary — buildings interleaved with the city around them. Science halls hold serious research and serious funding pressure. Sublevel labs are not on student maps. The quad is the social center and is occupied continuously.\n\n## WHO IS HERE\nStudents carrying too much, faculty balancing research against teaching, research assistants working fixed hours, and administrators managing donors. A significant proportion of the student body is working alongside study and short of money.\n\n## ACCESS\nPublic campus with restricted buildings. Lab access requires enrollment or sponsorship. Sublevel access requires a supervisor who will vouch for you, which is a relationship rather than a credential.\n\n## WHAT YOU CAN DO HERE\nUse university research and equipment. Recruit a graduate student who knows something. Attend a lecture that turns out to matter. Miss a mandatory lab session and discover it cannot be made up. Find funding that traces back somewhere unpleasant.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nESU shows how easily world-changing discoveries begin in places funded and managed like ordinary schools. Grant money is tight and some generous donors are fronts: A.I.M. funds two Science Hall labs through a venture fund, while the Fantastic Four sponsor a fellowship that brings Mr. Fantastic (Reed Richards) to campus twice a term.\n\n## SECRET\nMorbius (Michael Morbius) works in the Sublevel Labs on a cure for his blood condition and feeds on lab animals when synthetic plasma runs short; a run of missing-pet flyers on the Main Quadrangle tracks his bad weeks. Silk (Cindy Moon), who studies on the Library Steps, has noticed.\n\n## SCHEDULE\nThis location runs a fixed timetable. See the world lore entry \"Empire State University — Weekly Schedule\" for the full weekly structure and apply it consistently: scheduled blocks happen whether or not the player attends, absence is noticed by the people whose job it is to notice, and the administrative consequence arrives later rather than immediately.\n\n## HOOKS\n- A graduate student in the Science Hall needs help returning equipment borrowed from an A.I.M.-funded lab.\n- A Dormitory Towers resident manifests powers during orientation week.\n\n## REGIONAL MAP PLACEMENT\nEmpire State University lies in Lower Manhattan and Greenwich Village, on the map of Greater New York.",
-    "visualTags": [
-      "urban campus",
-      "brick lecture halls",
-      "science labs",
-      "student quad",
-      "library steps",
-      "dorm towers",
-      "bulletin boards",
-      "sublevel research rooms"
-    ],
-    "npcLevelRange": {
-      "min": 1,
-      "max": 44
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 1,
+          "max": 44
         },
-        "imageUrl": "legacy/location_images/cafbc9b8-a2b3-46f4-8c1c-03569c01c628.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/cafbc9b8-a2b3-46f4-8c1c-03569c01c628.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Science Hall": true,
+          "Library Steps": true,
+          "Sublevel Labs": true,
+          "Main Quadrangle": true,
+          "Student Commons": true,
+          "Dormitory Towers": true
+        }
+      },
+      "Order": {
+        "order": 218
       }
-    },
-    "initialKnown": true
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Offer note: The Pilgrimage": {
-    "name": "Offer note: The Pilgrimage",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "The Pilgrimage",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: The Pilgrimage",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: The Pilgrimage",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "The Pilgrimage",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A trusted contact hands the party a star chart to Vormir, where the Stonekeeper waits for visitors to declare what they came for, and asks them to go and learn how the Soul Stone is truly obtained. The chart is etched on cold metal. The work is on Vormir. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 706
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A trusted contact hands the party a star chart to Vormir, where the Stonekeeper waits for visitors to declare what they came for, and asks them to go and learn how the Soul Stone is truly obtained. The chart is etched on cold metal. The work is on Vormir. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

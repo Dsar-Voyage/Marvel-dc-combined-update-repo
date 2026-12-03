@@ -1,21 +1,30 @@
 {
   "Travel: way wayStars [Nova Force]": {
-    "name": "Travel: way wayStars [Nova Force]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Nova Force"
+    "id": "Travel: way wayStars [Nova Force]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Nova Force]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Nova Force"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 894
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

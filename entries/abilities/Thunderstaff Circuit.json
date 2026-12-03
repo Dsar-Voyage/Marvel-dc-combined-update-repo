@@ -1,20 +1,29 @@
 {
   "Thunderstaff Circuit": {
-    "name": "Thunderstaff Circuit",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Carry controlled lightning along a staff or polearm’s reach, threatening multiple approach angles while keeping the electrical path away from nearby allies.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Staff and Reach Arts"
+    "id": "Thunderstaff Circuit",
+    "components": {
+      "Ability": {
+        "name": "Thunderstaff Circuit",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Carry controlled lightning along a staff or polearm’s reach, threatening multiple approach angles while keeping the electrical path away from nearby allies.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Staff and Reach Arts"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Lightning Control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Lightning Control"
+      "Template": {},
+      "Order": {
+        "order": 909
       }
-    ]
+    }
   }
 }

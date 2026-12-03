@@ -1,15 +1,24 @@
 {
   "Molecular Seal": {
-    "name": "Molecular Seal",
-    "bonus": 9,
-    "cooldown": 18,
-    "description": "Fuse cracks, doors, restraints, or containment seams into a continuous material bond.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Molecular Transmutation"
+    "id": "Molecular Seal",
+    "components": {
+      "Ability": {
+        "name": "Molecular Seal",
+        "bonus": 9,
+        "cooldown": 18,
+        "description": "Fuse cracks, doors, restraints, or containment seams into a continuous material bond.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Molecular Transmutation"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 396
       }
-    ]
+    }
   }
 }

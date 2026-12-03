@@ -1,0 +1,27 @@
+{
+  "EMObe-gc": {
+    "id": "EMObe-gc",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Judgment of Dinosaurus",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Dinosaurus has been captured, killed, escaped, recruited, or otherwise decisively resolved, and the future of his beneficial systems has been chosen. Not while the fight or the negotiation is still under way, or when his fate is only proposed."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Judgment of Dinosaurus"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 234
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "pPCK6dOP": {
+    "id": "pPCK6dOP",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Council Break",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has committed to the Council or the splinter faction by acting for one side. Not when the player only states an intention, argues a position or plays devil's advocate."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Council Break"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 115
+      }
+    }
+  }
+}

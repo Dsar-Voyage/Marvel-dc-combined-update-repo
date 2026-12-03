@@ -1,14 +1,23 @@
 {
   "ivw_ne_wasteland": {
-    "beats": "In the Levy Wasteland — the dimensional dead-zone Angstrom uses as a discard heap — the surviving variants are stranded, and the register shifts from global war to survival horror. Ruined cities that were something once, scarce supplies at the Abandoned Relief Depot, portals that open where they were not called, a sky that reads wrong in ways nobody has words for. Different variants react differently now the coordinated plan is dead: Mohawk Invincible and Sinister Invincible are especially dangerous and specifically opposed to each other; others are trying to build something, hide something or negotiate for extraction. The Wasteland treats a stranded arrival and a rescuer the same. The default course, as pressure that can be changed: the Mohawk and Sinister variants close on each other across the Ruined City Core with the weaker survivors between them, supplies run out by the hour, and at least once a variant recognises a newcomer as themselves under different pressure. Unless someone finds the way out, the survivors are picked off one by one.\n\nA hero or team party comes as rescuers, through the trail of the hunt. A cosmic or mystic party can open or follow a portal into the Wasteland by choice, which is also the way in for any party that sets out to find the stranded. A villain party may come to make a deal with a variant, and finds the Wasteland bargains harder.\n\nThe event is complete when the Dimensional Scar, the weak seam Angstrom uses to move discards, has been identified as the only viable route out and the price of using it has been stated.",
-    "title": "Wasteland Convergence",
-    "targetTurns": 28,
-    "onCompleteEffects": [
-      {
-        "type": "quest-init",
-        "value": "Wasteland Convergence",
-        "operator": "set"
+    "id": "ivw_ne_wasteland",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "In the Levy Wasteland — the dimensional dead-zone Angstrom uses as a discard heap — the surviving variants are stranded, and the register shifts from global war to survival horror. Ruined cities that were something once, scarce supplies at the Abandoned Relief Depot, portals that open where they were not called, a sky that reads wrong in ways nobody has words for. Different variants react differently now the coordinated plan is dead: Mohawk Invincible and Sinister Invincible are especially dangerous and specifically opposed to each other; others are trying to build something, hide something or negotiate for extraction. The Wasteland treats a stranded arrival and a rescuer the same. The default course, as pressure that can be changed: the Mohawk and Sinister variants close on each other across the Ruined City Core with the weaker survivors between them, supplies run out by the hour, and at least once a variant recognises a newcomer as themselves under different pressure. Unless someone finds the way out, the survivors are picked off one by one.\n\nA hero or team party comes as rescuers, through the trail of the hunt. A cosmic or mystic party can open or follow a portal into the Wasteland by choice, which is also the way in for any party that sets out to find the stranded. A villain party may come to make a deal with a variant, and finds the Wasteland bargains harder.\n\nThe event is complete when the Dimensional Scar, the weak seam Angstrom uses to move discards, has been identified as the only viable route out and the price of using it has been stated.",
+        "title": "Wasteland Convergence",
+        "targetTurns": 28,
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "value": "Wasteland Convergence",
+            "operator": "set"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 13
       }
-    ]
+    }
   }
 }

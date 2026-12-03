@@ -1,15 +1,24 @@
 {
   "Phantom Cue": {
-    "name": "Phantom Cue",
-    "bonus": 12,
-    "cooldown": 14,
-    "description": "Plant a false sound, silhouette, or afterimage in the wrong place to pull attention off the real threat.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Illusion Weaving"
+    "id": "Phantom Cue",
+    "components": {
+      "Ability": {
+        "name": "Phantom Cue",
+        "bonus": 12,
+        "cooldown": 14,
+        "description": "Plant a false sound, silhouette, or afterimage in the wrong place to pull attention off the real threat.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Illusion Weaving"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 135
       }
-    ]
+    }
   }
 }

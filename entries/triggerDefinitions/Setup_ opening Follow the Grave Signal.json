@@ -1,47 +1,56 @@
 {
   "Setup: opening Follow the Grave Signal": {
-    "name": "Setup: opening Follow the Grave Signal",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Black Ring Bearer"
+    "id": "Setup: opening Follow the Grave Signal",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: opening Follow the Grave Signal",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Black Ring Bearer"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "game-tick",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "quest-status",
+            "questId": "Follow the Grave Signal",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: The black ring brings its bearer a pull now, in this scene: it goes cold on the finger and drags toward a place where death is moving the wrong way. The ask is to follow the grave signal, learn what woke it and face first contact with the Black Lantern Corps. The work is at the Black Crypt, in the Nekron Rift. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Follow the Grave Signal"
+          },
+          {
+            "type": "known-entity",
+            "entity": "Black Lantern Corps",
+            "operator": "set",
+            "value": true
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "quest-status",
-        "questId": "Follow the Grave Signal",
-        "operator": "equals",
-        "value": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 193
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: The black ring brings its bearer a pull now, in this scene: it goes cold on the finger and drags toward a place where death is moving the wrong way. The ask is to follow the grave signal, learn what woke it and face first contact with the Black Lantern Corps. The work is at the Black Crypt, in the Nekron Rift. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Follow the Grave Signal"
-      },
-      {
-        "type": "known-entity",
-        "entity": "Black Lantern Corps",
-        "operator": "set",
-        "value": true
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

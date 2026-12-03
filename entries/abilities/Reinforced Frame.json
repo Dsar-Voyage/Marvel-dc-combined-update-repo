@@ -1,15 +1,24 @@
 {
   "Reinforced Frame": {
-    "name": "Reinforced Frame",
-    "bonus": 14,
-    "cooldown": 18,
-    "description": "Lock internal braces and armor around vital systems to withstand severe impact and structural stress.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Reanimen Augmentation"
+    "id": "Reinforced Frame",
+    "components": {
+      "Ability": {
+        "name": "Reinforced Frame",
+        "bonus": 14,
+        "cooldown": 18,
+        "description": "Lock internal braces and armor around vital systems to withstand severe impact and structural stress.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Reanimen Augmentation"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 594
       }
-    ]
+    }
   }
 }

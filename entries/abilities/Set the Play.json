@@ -1,24 +1,33 @@
 {
   "Set the Play": {
-    "name": "Set the Play",
-    "bonus": 12,
-    "cooldown": 14,
-    "description": "Frame a villainous or gray operation with timing, roles, bait, fallback, and a reason the opposition sees the wrong first move. Improves planning for theft, sabotage, coercion, ambush, or controlled public pressure.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Villain Operations"
+    "id": "Set the Play",
+    "components": {
+      "Ability": {
+        "name": "Set the Play",
+        "bonus": 12,
+        "cooldown": 14,
+        "description": "Frame a villainous or gray operation with timing, roles, bait, fallback, and a reason the opposition sees the wrong first move. Improves planning for theft, sabotage, coercion, ambush, or controlled public pressure.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Villain Operations"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "intimidation"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 15,
-        "variable": "intimidation"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 230
       }
-    ]
+    }
   }
 }

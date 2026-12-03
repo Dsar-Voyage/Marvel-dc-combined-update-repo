@@ -1,26 +1,34 @@
 {
   "Knowhere Expanse": {
-    "name": "Knowhere Expanse",
-    "realm": "The Cosmos",
-    "x": 8,
-    "y": 2,
-    "basicInfo": "Rose and violet nebula clouds swirl around a massive severed Celestial skull drifting in zero-gravity vacuum, its eye sockets blazing with neon dock lights.",
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0d81b44f-68b0-4dd0-a47d-cb2b7654a453.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "Knowhere Expanse",
+    "components": {
+      "Region": {
+        "name": "Knowhere Expanse",
+        "realm": "The Cosmos",
+        "x": 8,
+        "y": 2,
+        "basicInfo": "Rose and violet nebula clouds swirl around a massive severed Celestial skull drifting in zero-gravity vacuum, its eye sockets blazing with neon dock lights.",
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0d81b44f-68b0-4dd0-a47d-cb2b7654a453.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "factions": [
+          "Guardians of the Galaxy",
+          "Ravagers"
+        ],
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 355
       }
-    },
-    "factions": [
-      "Guardians of the Galaxy",
-      "Ravagers"
-    ],
-    "initialKnown": true
+    }
   }
 }

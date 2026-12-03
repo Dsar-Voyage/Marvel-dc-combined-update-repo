@@ -1,20 +1,29 @@
 {
   "Modular Scarab Arsenal": {
-    "name": "Modular Scarab Arsenal",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Fuse custom engineering with scarab fabrication to produce a field-tested tool the host understands instead of an unexplained perfect counter.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gadgeteer"
+    "id": "Modular Scarab Arsenal",
+    "components": {
+      "Ability": {
+        "name": "Modular Scarab Arsenal",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Fuse custom engineering with scarab fabrication to produce a field-tested tool the host understands instead of an unexplained perfect counter.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gadgeteer"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Scarab Bond"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Scarab Bond"
+      "Template": {},
+      "Order": {
+        "order": 997
       }
-    ]
+    }
   }
 }

@@ -1,188 +1,64 @@
 {
   "Blüdhaven": {
-    "x": 18,
-    "y": 16,
-    "name": "Blüdhaven",
-    "areas": {
-      "Civic Row": {
-        "paths": [
-          "Downtown Blüdhaven",
-          "Breakwater Strip",
-          "Trench Blocks"
+    "id": "Blüdhaven",
+    "components": {
+      "Location": {
+        "x": 18,
+        "y": 16,
+        "name": "Blüdhaven",
+        "radius": 1,
+        "region": "Blüdhaven Civic Row and Southside",
+        "factions": [
+          "Titans",
+          "Outsiders",
+          "Intergang",
+          "Black Mask Syndicate",
+          "H.I.V.E."
         ],
-        "description": "A district of city offices, legal chambers, police buildings, and political spaces where corruption wears a professional face. Granite buildings from the shipping boom climb the hill in the dock haze, steps cracked, beside a precinct house where car doors slam all day. Bail bondsmen work the coffee carts out front. Deals are made on the steps, not inside.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/f57f8d3b-011e-4b49-b9d7-0904fbf072f5.png"
-          }
-        }
-      },
-      "Trench Blocks": {
-        "paths": [
-          "Blüdhaven Southside Blocks",
-          "Civic Row",
-          "Rail Yard Fringe"
+        "basicInfo": "A brutal port city south of Gotham, built on shipping money, police corrosion, decayed housing, and communities long accustomed to surviving without clean help. It is less theatrical than Gotham but often more openly desperate, with labor decline, criminal opportunism, and municipal neglect visible on nearly every block.\n\n## LAYOUT\nA port city that runs downhill to the water, with dockside industry, decayed housing stock, and a civic center that gave up maintaining appearances. Streets are laid out for a shipping economy that has contracted. Nothing here is far from the water.\n\n## WHO IS HERE\nDockworkers, service staff, a police department with a corruption problem that is structural rather than incidental, and communities that organize their own protection because nothing else arrived.\n\n## ACCESS\nFully open and poorly policed. Entry is easy; establishing standing takes turning up repeatedly. The docks have their own access rules enforced by people who work there.\n\n## WHAT YOU CAN DO HERE\nWork the docks for information about anything moving through. Find someone hiding from Gotham. Discover police involvement in what you are investigating. Build genuine local standing faster than in Gotham, because the bar is competence rather than history.\n\n## PRESSURE\nThe city inherited Gotham's overflow without inheriting its resources. Police corruption is structural, and standing here is earned by competence rather than history, which is the one advantage it has over its neighbor.\n\n## ORDINARY LIFE\nDockside diners, a bowling alley that has not been renovated since it opened, church halls running bingo and food banks, and bars where longshoremen and nurses drink at the same time of day for different reasons. People here are practical and unimpressed by spectacle. Neighborhood barbecues, kids' leagues, and a strong instinct for looking after each other because the city will not. A character can be useful here quickly and be genuinely welcomed for it.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nBlüdhaven's rot is normalized: everyone knows the police command is bought and nobody expects it to change without force. The port is shrinking, so crews fight harder over what still moves through Haven Docks, and Gotham's crime families use the city as a place to store people and goods they cannot keep at home.\n\n## SECRET\nThe precinct on Civic Row runs a seized-property room that never empties: confiscated guns and drugs are resold through Black Mask fronts in the Blüdhaven Southside Blocks. The clue is a serial number from a gun logged into evidence turning up at a second crime scene.\n\n## PEOPLE\n- Civic Row: Nightwing (Dick Grayson), working days inside the department and nights against it; desk sergeants who know which officers to avoid.\n- Haven Docks and Breakwater Strip: longshoremen who enforce their own access rules, a union steward who sells shipping schedules.\n- Trench Blocks and Blüdhaven Southside Blocks: tenant organizers, church food banks, a H.I.V.E. after-school program recruiting angry kids.\n\n## HOOKS\n- A dock crane operator is paid to look away from one container and wants out before it lands.\n- A Titans contact asks for help finding a teenager who stopped coming home after joining a free coding class.\n\n## REGIONAL MAP PLACEMENT\nBlüdhaven lies in Blüdhaven Civic Row and Southside, on the map of Greater Gotham.",
+        "visualTags": [
+          "dirty harbor",
+          "rusted cranes",
+          "cracked brick blocks",
+          "cheap neon",
+          "industrial smog",
+          "wet alleys",
+          "port floodlights",
+          "grim high-rises"
         ],
-        "description": "A low-income, violence-prone district of dead-end alleys, condemned housing, back-lot commerce, and entire blocks that belong to whoever is strongest on any given night. It fills the low ground by the water, where puddles never drain, car stereos thump and boarded windows outnumber lit ones. Residents look out for each other; nobody else will.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/1b1425c9-a849-45a5-b9e0-8481a69e8938.png"
-          }
-        }
-      },
-      "Haven Docks": {
-        "paths": [
-          "Downtown Blüdhaven",
-          "Blüdhaven Southside Blocks",
-          "Breakwater Strip"
-        ],
-        "description": "A sprawling waterfront of cargo slips, rusting cranes, smuggling channels, warehouse sprawl, and labor routes controlled by fear as much as money. Container stacks and brick warehouses line the slips under orange floodlights, the harbor water black and slick with oil. Longshoremen gather at the hiring shed for every shift change while forklifts beep and ship horns carry across the basin. A dockside diner and a union hall that rents out its back room stay open late. The docks keep their own access rules, enforced by the people who work them.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/156375c5-41e3-484d-b6cb-51c20a6df65d.png"
-          }
-        }
-      },
-      "Breakwater Strip": {
-        "paths": [
-          "Haven Docks",
-          "Civic Row",
-          "Rail Yard Fringe"
-        ],
-        "description": "A nightlife and vice corridor of bars, cheap clubs, gambling rooms, and backroom deals hidden just above the waterline. Cheap neon reflects in wet pavement along the old breakwater, with harbor water slapping at the stones below. Bass thumps from open doorways until near dawn. Bouncers here know every cop by sight, and which ones drink free.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/db7ea1c7-6135-4337-a305-0b86a9ddff3b.png"
-          }
-        }
-      },
-      "Rail Yard Fringe": {
-        "paths": [
-          "Breakwater Strip",
-          "Trench Blocks"
-        ],
-        "description": "An industrial edge of freight lines, machine shops, fenced lots, and half-forgotten service roads used for both legitimate work and ugly disappearances. Rusted boxcars sit on weedy sidings, and machine shops spill blue welding light onto the gravel. Freight trains bang through at all hours. The service roads are unlit, and locals avoid them after dark.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/2cff4c34-6c0f-46ef-bcde-d578e5e4b8f0.png"
-          }
-        }
-      },
-      "Blüdhaven Southside Blocks": {
-        "paths": [
-          "Downtown Blüdhaven",
-          "Haven Docks",
-          "Trench Blocks"
-        ],
-        "description": "A battered residential district of crowded apartments, corner stores, gang corners, and whole streets that look like they were abandoned by the future. Brick walk-ups climb the hill under orange streetlights, laundry on every fire escape and a radio in every window. Church halls run bingo one night and a food bank the next, and both fill up.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5aa7db80-c67e-4bca-a0e3-f9f72a3a6f5e.png"
-          }
-        }
-      },
-      "Downtown Blüdhaven": {
-        "paths": [
-          "Haven Docks",
-          "Blüdhaven Southside Blocks",
-          "Civic Row"
-        ],
-        "description": "The strained civic and business center of the city, where municipal buildings, office towers, courthouses, and decaying redevelopment projects sit side by side. Half-finished towers stand in rusting cranes beside 1920s bank buildings, gray in the smog, while half-empty buses wheeze past. Renderings of long-stalled projects still hang on the construction fences.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/688c9339-e005-4204-b839-6253cd4bb5bd.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Blüdhaven Civic Row and Southside",
-    "factions": [
-      "Titans",
-      "Outsiders",
-      "Intergang",
-      "Black Mask Syndicate",
-      "H.I.V.E."
-    ],
-    "basicInfo": "A brutal port city south of Gotham, built on shipping money, police corrosion, decayed housing, and communities long accustomed to surviving without clean help. It is less theatrical than Gotham but often more openly desperate, with labor decline, criminal opportunism, and municipal neglect visible on nearly every block.\n\n## LAYOUT\nA port city that runs downhill to the water, with dockside industry, decayed housing stock, and a civic center that gave up maintaining appearances. Streets are laid out for a shipping economy that has contracted. Nothing here is far from the water.\n\n## WHO IS HERE\nDockworkers, service staff, a police department with a corruption problem that is structural rather than incidental, and communities that organize their own protection because nothing else arrived.\n\n## ACCESS\nFully open and poorly policed. Entry is easy; establishing standing takes turning up repeatedly. The docks have their own access rules enforced by people who work there.\n\n## WHAT YOU CAN DO HERE\nWork the docks for information about anything moving through. Find someone hiding from Gotham. Discover police involvement in what you are investigating. Build genuine local standing faster than in Gotham, because the bar is competence rather than history.\n\n## PRESSURE\nThe city inherited Gotham's overflow without inheriting its resources. Police corruption is structural, and standing here is earned by competence rather than history, which is the one advantage it has over its neighbor.\n\n## ORDINARY LIFE\nDockside diners, a bowling alley that has not been renovated since it opened, church halls running bingo and food banks, and bars where longshoremen and nurses drink at the same time of day for different reasons. People here are practical and unimpressed by spectacle. Neighborhood barbecues, kids' leagues, and a strong instinct for looking after each other because the city will not. A character can be useful here quickly and be genuinely welcomed for it.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nBlüdhaven's rot is normalized: everyone knows the police command is bought and nobody expects it to change without force. The port is shrinking, so crews fight harder over what still moves through Haven Docks, and Gotham's crime families use the city as a place to store people and goods they cannot keep at home.\n\n## SECRET\nThe precinct on Civic Row runs a seized-property room that never empties: confiscated guns and drugs are resold through Black Mask fronts in the Blüdhaven Southside Blocks. The clue is a serial number from a gun logged into evidence turning up at a second crime scene.\n\n## PEOPLE\n- Civic Row: Nightwing (Dick Grayson), working days inside the department and nights against it; desk sergeants who know which officers to avoid.\n- Haven Docks and Breakwater Strip: longshoremen who enforce their own access rules, a union steward who sells shipping schedules.\n- Trench Blocks and Blüdhaven Southside Blocks: tenant organizers, church food banks, a H.I.V.E. after-school program recruiting angry kids.\n\n## HOOKS\n- A dock crane operator is paid to look away from one container and wants out before it lands.\n- A Titans contact asks for help finding a teenager who stopped coming home after joining a free coding class.\n\n## REGIONAL MAP PLACEMENT\nBlüdhaven lies in Blüdhaven Civic Row and Southside, on the map of Greater Gotham.",
-    "visualTags": [
-      "dirty harbor",
-      "rusted cranes",
-      "cracked brick blocks",
-      "cheap neon",
-      "industrial smog",
-      "wet alleys",
-      "port floodlights",
-      "grim high-rises"
-    ],
-    "npcLevelRange": {
-      "min": 2,
-      "max": 40
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 2,
+          "max": 40
         },
-        "imageUrl": "legacy/location_images/6f2b20f0-a90d-41eb-ab7c-9ca8fe81a9e2.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/6f2b20f0-a90d-41eb-ab7c-9ca8fe81a9e2.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Civic Row": true,
+          "Trench Blocks": true,
+          "Haven Docks": true,
+          "Breakwater Strip": true,
+          "Rail Yard Fringe": true,
+          "Blüdhaven Southside Blocks": true,
+          "Downtown Blüdhaven": true
+        }
+      },
+      "Order": {
+        "order": 44
       }
-    },
-    "initialKnown": true
+    }
   }
 }

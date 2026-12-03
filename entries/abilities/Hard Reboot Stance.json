@@ -1,24 +1,33 @@
 {
   "Hard Reboot Stance": {
-    "name": "Hard Reboot Stance",
-    "bonus": 24,
-    "cooldown": 18,
-    "description": "Shut down a dangerous loop, reset your footing, and accept a controlled cost before an overload becomes catastrophic. Improves emergency recovery from failed overreach, suit error, ritual instability, or psychic feedback.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Backlash Management"
+    "id": "Hard Reboot Stance",
+    "components": {
+      "Ability": {
+        "name": "Hard Reboot Stance",
+        "bonus": 24,
+        "cooldown": 18,
+        "description": "Shut down a dangerous loop, reset your footing, and accept a controlled cost before an overload becomes catastrophic. Improves emergency recovery from failed overreach, suit error, ritual instability, or psychic feedback.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Backlash Management"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "durability"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 30
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 45,
-        "variable": "durability"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 30
+      "Template": {},
+      "Order": {
+        "order": 736
       }
-    ]
+    }
   }
 }

@@ -1,0 +1,27 @@
+{
+  "RdTwNQIg": {
+    "id": "RdTwNQIg",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/First Week at the Baxter Building",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "At the Baxter Building, the player's first project assignment has been handed in and reviewed, and the player has been issued a permanent lab badge or clearly refused one. Not when the work is still in progress or the badge is only promised."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "First Week at the Baxter Building"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 308
+      }
+    }
+  }
+}

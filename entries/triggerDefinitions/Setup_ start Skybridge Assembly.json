@@ -1,44 +1,53 @@
 {
   "Setup: start Skybridge Assembly": {
-    "name": "Setup: start Skybridge Assembly",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "Skybridge Assembly"
+    "id": "Setup: start Skybridge Assembly",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start Skybridge Assembly",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "Skybridge Assembly"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "living"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|divine|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "morning"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Find a refugee voice the New Gods will hear before the vote"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 50
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "living"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|divine|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "morning"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Find a refugee voice the New Gods will hear before the vote"
-      }
-    ]
+    }
   }
 }

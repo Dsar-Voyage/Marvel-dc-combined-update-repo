@@ -1,182 +1,58 @@
 {
   "Vlatava": {
-    "x": 31,
-    "y": 27.4,
-    "name": "Vlatava",
-    "areas": {
-      "Vlatava Embassy Rise": {
-        "paths": [
-          "Royal Bridge District",
-          "River Market",
-          "Cathedral Slope"
+    "id": "Vlatava",
+    "components": {
+      "Location": {
+        "x": 31,
+        "y": 27.4,
+        "name": "Vlatava",
+        "radius": 1,
+        "region": "Central European Sovereign Belt",
+        "factions": [],
+        "basicInfo": "A smaller eastern European state of river stone cities, aristocratic residue, fragile institutions, and political vulnerability hidden beneath old-world elegance. Vlatava looks graceful from a distance, with towers, bridges, palaces, and churches reflected in dark water, but its beauty rests on a precarious balance of influence, wealth concentration, and quiet fear of being dominated by stronger neighbors or internal predators.\n\n## LAYOUT\nA small state of river-stone cities, aristocratic architecture in varying repair, and institutions that are fragile rather than corrupt. Border infrastructure is thin. Rural areas are poor and traditional.\n\n## WHO IS HERE\nA population managing instability, a diminished aristocracy with residual influence, officials whose authority is uncertain, and outside interests taking advantage of the gaps.\n\n## ACCESS\nBorder crossings are enforced inconsistently. Official channels exist and may not survive to the next month.\n\n## WHAT YOU CAN DO HERE\nOperate where the state cannot reliably act. Find an aristocratic family whose influence outlasts the government. Investigate something the institutions cannot pursue. Watch a state fail slowly.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nVlatava's institutions are fragile rather than corrupt, and the gaps are being filled by outsiders. Latverian engineers run the capital's power grid from Vlatava Embassy Rise, the old aristocratic families of the Old Palace Ward decide more than the parliament, and a Brotherhood cell recruits young mutants in the Lower Town Blocks.\n\n## SECRET\nThe grid control station on Vlatava Embassy Rise can black out the capital on Doctor Doom's order. A blackout drill scheduled for a national holiday is the clue.\n\n## PEOPLE\n- Old Palace Ward: a diminished aristocracy with long memories.\n- Vlatava Embassy Rise: Latverian technicians, foreign diplomats, a nervous parliamentary aide.\n- River Market and Royal Bridge District: traders, students, bargemen.\n- Lower Town Blocks: unemployed young people, and a Brotherhood recruiter who offers them a purpose.\n- Garrison Gate: an underpaid army that may not obey the next order.\n\n## HOOKS\n- The capital goes dark for ten minutes.\n- A family asks for help finding a son who joined \"a mutant charity.\"\n\n## REGIONAL MAP PLACEMENT\nVlatava lies in Central European Sovereign Belt, on the world map of Earth.",
+        "visualTags": [
+          "river bridges",
+          "old palace towers",
+          "eastern european stone streets",
+          "cathedral domes",
+          "embassy villas",
+          "misty waterfront",
+          "narrow stairways",
+          "state guard posts"
         ],
-        "description": "Guarded villas, foreign offices and old walled gardens line this diplomatic ridge, where negotiations are conducted beneath formal politeness. The river and its bridges lie below the terraces, often under mist, and garden shears are the loudest sound most mornings. Several villas have changed tenants twice in a decade; the gardeners stayed.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/523d8cd9-4e6e-43f5-93c6-5df85ec3ea01.png"
-          }
-        }
-      },
-      "River Market": {
-        "paths": [
-          "Royal Bridge District",
-          "Lower Town Blocks",
-          "Vlatava Embassy Rise"
-        ],
-        "description": "A lively commercial quarter of stalls, cafe terraces, ferries, warehouses and trade routes layered into centuries-old streets. Barges unload at stone quays under arcaded warehouses while ferry bells carry over the dark water. Mist lingers here longer than anywhere else in the city. Traders still quote prices in two currencies, just in case.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a02b24c6-10e1-4082-b0cd-6cf3b378b25d.png"
-          }
-        }
-      },
-      "Garrison Gate": {
-        "paths": [
-          "Old Palace Ward",
-          "Lower Town Blocks"
-        ],
-        "description": "Military roads, inspection stations and defensive routes lead from this controlled outer threshold toward the national frontier. An old stone gatehouse stands beside floodlit prefab booths and striped barriers, and the barrier arm squeals each time it lifts. How hard anyone is searched depends on the shift, and regular drivers learn the shifts.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/57b9931b-8cb3-4b58-bb5c-d753bcd13ddf.png"
-          }
-        }
-      },
-      "Cathedral Slope": {
-        "paths": [
-          "Old Palace Ward",
-          "Vlatava Embassy Rise",
-          "Lower Town Blocks"
-        ],
-        "description": "A solemn district of churches, bell towers, stone stairways and the moral theater of national tradition. Green copper domes rise over steep steps worn hollow in the middle, and candles flicker in the open doors of side chapels as the bells answer one another on the hour. Officials who want to look patriotic are photographed climbing the steps on foot.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c6fe6ecf-30ad-481b-b4a6-da03b8ec0e09.png"
-          }
-        }
-      },
-      "Old Palace Ward": {
-        "paths": [
-          "Royal Bridge District",
-          "Cathedral Slope",
-          "Garrison Gate"
-        ],
-        "description": "Royal architecture, administrative halls and ancestral residences fill this fortified upper district, the seat of inherited political power. Pale towers look down over the river, patched with newer stone that does not match, and guards in greatcoats stamp their boots at the gates. Some family crests over the doors are polished daily; others have gone green.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a6c1b3ad-4630-444d-ad46-ee8852562e37.png"
-          }
-        }
-      },
-      "Lower Town Blocks": {
-        "paths": [
-          "River Market",
-          "Cathedral Slope",
-          "Garrison Gate"
-        ],
-        "description": "A residential-commercial quarter of narrow homes, workshops, schools and citizens living close to visible wealth but far from secure influence. Tall ochre and faded pink houses lean together over repair shops, with lathes and sewing machines audible through open windows. Neighbours keep spare keys for one another as a matter of course.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/740cd9da-adc6-408f-9cc8-d94725d2d12e.png"
-          }
-        }
-      },
-      "Royal Bridge District": {
-        "paths": [
-          "Old Palace Ward",
-          "River Market",
-          "Vlatava Embassy Rise"
-        ],
-        "description": "The ceremonial city center is a run of bridges, official buildings, palace-facing squares and highly visible national pageantry. Statues of saints and kings line the main bridge, its piers floodlit after dark, and brass bands rehearse in the squares before state occasions. Sweepers clear the squares before every ceremony, important guests or not.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/dd147c9c-9a0b-4d6a-aa37-94f29665a25f.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Central European Sovereign Belt",
-    "factions": [],
-    "basicInfo": "A smaller eastern European state of river stone cities, aristocratic residue, fragile institutions, and political vulnerability hidden beneath old-world elegance. Vlatava looks graceful from a distance, with towers, bridges, palaces, and churches reflected in dark water, but its beauty rests on a precarious balance of influence, wealth concentration, and quiet fear of being dominated by stronger neighbors or internal predators.\n\n## LAYOUT\nA small state of river-stone cities, aristocratic architecture in varying repair, and institutions that are fragile rather than corrupt. Border infrastructure is thin. Rural areas are poor and traditional.\n\n## WHO IS HERE\nA population managing instability, a diminished aristocracy with residual influence, officials whose authority is uncertain, and outside interests taking advantage of the gaps.\n\n## ACCESS\nBorder crossings are enforced inconsistently. Official channels exist and may not survive to the next month.\n\n## WHAT YOU CAN DO HERE\nOperate where the state cannot reliably act. Find an aristocratic family whose influence outlasts the government. Investigate something the institutions cannot pursue. Watch a state fail slowly.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nVlatava's institutions are fragile rather than corrupt, and the gaps are being filled by outsiders. Latverian engineers run the capital's power grid from Vlatava Embassy Rise, the old aristocratic families of the Old Palace Ward decide more than the parliament, and a Brotherhood cell recruits young mutants in the Lower Town Blocks.\n\n## SECRET\nThe grid control station on Vlatava Embassy Rise can black out the capital on Doctor Doom's order. A blackout drill scheduled for a national holiday is the clue.\n\n## PEOPLE\n- Old Palace Ward: a diminished aristocracy with long memories.\n- Vlatava Embassy Rise: Latverian technicians, foreign diplomats, a nervous parliamentary aide.\n- River Market and Royal Bridge District: traders, students, bargemen.\n- Lower Town Blocks: unemployed young people, and a Brotherhood recruiter who offers them a purpose.\n- Garrison Gate: an underpaid army that may not obey the next order.\n\n## HOOKS\n- The capital goes dark for ten minutes.\n- A family asks for help finding a son who joined \"a mutant charity.\"\n\n## REGIONAL MAP PLACEMENT\nVlatava lies in Central European Sovereign Belt, on the world map of Earth.",
-    "visualTags": [
-      "river bridges",
-      "old palace towers",
-      "eastern european stone streets",
-      "cathedral domes",
-      "embassy villas",
-      "misty waterfront",
-      "narrow stairways",
-      "state guard posts"
-    ],
-    "npcLevelRange": {
-      "min": 3,
-      "max": 42
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 3,
+          "max": 42
         },
-        "imageUrl": "legacy/location_images/2395707f-fa88-4fc1-b2f3-83199a315f36.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/2395707f-fa88-4fc1-b2f3-83199a315f36.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Vlatava Embassy Rise": true,
+          "River Market": true,
+          "Garrison Gate": true,
+          "Cathedral Slope": true,
+          "Old Palace Ward": true,
+          "Lower Town Blocks": true,
+          "Royal Bridge District": true
+        }
+      },
+      "Order": {
+        "order": 20
       }
-    },
-    "initialKnown": true
+    }
   }
 }

@@ -1,22 +1,31 @@
 {
   "Travel: way wayStars [Mother Box]": {
-    "name": "Travel: way wayStars [Mother Box]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-item",
-        "item": "Mother Box",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "Travel: way wayStars [Mother Box]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Mother Box]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-item",
+            "item": "Mother Box",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 905
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

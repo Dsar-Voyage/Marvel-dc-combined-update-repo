@@ -1,36 +1,45 @@
 {
   "Arc: hub reign_of_doom [Under Doomstadt]": {
-    "name": "Arc: hub reign_of_doom [Under Doomstadt]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "doomReignActive",
-        "operator": "equals",
-        "value": true
+    "id": "Arc: hub reign_of_doom [Under Doomstadt]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Arc: hub reign_of_doom [Under Doomstadt]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "doomReignActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "Under Doomstadt",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: a Latverian mother asks the party, quietly, to find out where her son went after his name left the Industrial Ward roster, and says the supply wagons go into the Catacomb Vaults at night. She does not say it twice. The work is in Latveria. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Under Doomstadt"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Under Doomstadt",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 238
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: a Latverian mother asks the party, quietly, to find out where her son went after his name left the Industrial Ward roster, and says the supply wagons go into the Catacomb Vaults at night. She does not say it twice. The work is in Latveria. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Under Doomstadt"
-      }
-    ]
+    }
   }
 }

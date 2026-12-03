@@ -1,16 +1,25 @@
 {
   "Angstrom Reckoning": {
-    "name": "Angstrom Reckoning",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Angstrom’s coordinated war has failed, but his portals, evidence campaign, and obsession remain active.",
-    "mainObjective": "Resolve Angstrom Levy’s final confrontation",
-    "questLocation": "Angstrom Levy Dimensional Laboratory",
-    "questStatement": "Confront Angstrom and end the Invincible War without erasing its consequences.",
-    "completionCondition": {
-      "type": "story",
-      "query": "Angstrom has been captured, defeated, escaped beyond immediate reach, or prevented from restarting the Invincible War. Not when he only slips through a portal mid-fight while the confrontation goes on, or when his defeat is only planned."
-    },
-    "status": "hidden"
+    "id": "Angstrom Reckoning",
+    "components": {
+      "Quest": {
+        "name": "Angstrom Reckoning",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Angstrom’s coordinated war has failed, but his portals, evidence campaign, and obsession remain active.",
+        "mainObjective": "Resolve Angstrom Levy’s final confrontation",
+        "questLocation": "Angstrom Levy Dimensional Laboratory",
+        "questStatement": "Confront Angstrom and end the Invincible War without erasing its consequences.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Angstrom has been captured, defeated, escaped beyond immediate reach, or prevented from restarting the Invincible War. Not when he only slips through a portal mid-fight while the confrontation goes on, or when his defeat is only planned."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 66
+      }
+    }
   }
 }

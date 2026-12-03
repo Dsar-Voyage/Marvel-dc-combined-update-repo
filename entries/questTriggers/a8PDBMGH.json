@@ -1,0 +1,27 @@
+{
+  "a8PDBMGH": {
+    "id": "a8PDBMGH",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Dinner at Seven",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "At Doom Manor, the first dinner has ended and the player has a room of their own that stays in place, or has chosen to leave the house. Not before dinner is over."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Dinner at Seven"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 322
+      }
+    }
+  }
+}

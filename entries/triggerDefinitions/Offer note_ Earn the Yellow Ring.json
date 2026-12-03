@@ -1,25 +1,34 @@
 {
   "Offer note: Earn the Yellow Ring": {
-    "name": "Offer note: Earn the Yellow Ring",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Earn the Yellow Ring",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Earn the Yellow Ring",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Earn the Yellow Ring",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Earn the Yellow Ring",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A Sinestro Corps lantern appears before the party, says the Corps will trust them once they prove they can turn fear into order, and asks them to take that trial. Yellow light gathers in the lantern's ring. The work is at the Anti-Matter Citadel, Qward. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 668
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A Sinestro Corps lantern appears before the party, says the Corps will trust them once they prove they can turn fear into order, and asks them to take that trial. Yellow light gathers in the lantern's ring. The work is at the Anti-Matter Citadel, Qward. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

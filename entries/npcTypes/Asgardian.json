@@ -1,22 +1,31 @@
 {
   "Asgardian": {
-    "name": "Asgardian",
-    "immunities": [
-      "bludgeoning",
-      "piercing",
-      "slashing"
-    ],
-    "description": "## Visual Description\nTall mythic humanoid, broad-shouldered, often visibly larger than humans. Skin human-toned but unusually clear, occasionally faintly luminescent on nobles. Long hair common, beards common on males. Mythic warrior bearing. Attire blends Norse-inspired armor (plates, scale, fur cloaks) with golden ornamentation, runic etchings, weapon-as-symbol carry. Royals wear winged or horned helms.\n\n## WHO THEY ARE\nAsgardians are the people of Asgard, the golden realm at the top of the Nine Realms, ruled by Odin Allfather. They live for thousands of years, sustained by the Golden Apples of Idunn, and treat war, feasting, oaths and craft as one culture. Asgard reaches Midgard (Earth) through the Bifrost, guarded by Heimdall. Its court includes Thor, Loki, Sif, the Warriors Three (Fandral, Hogun, Volstagg), Balder, Skurge, the Enchantress and Angela, with Hela ruling the dead in Niflheim. Asgardians on Earth are recorded by S.H.I.E.L.D. and still cause incidents.\n\n## SHARED CONDUCT\n- Oaths bind. An Asgardian who swears does it, and one who breaks an oath loses their name in the hall. They will not swear lightly, and they hold others to casual promises.\n- Glory and boasting: deeds are told aloud at the feast, exaggerated, and challenged by friends. Modesty reads as weakness or as a lie.\n- Hospitality runs both ways. A guest at their table is under their protection, and a host who insults a guest shames the house.\n- Grudges are inherited and can be centuries old. Ancient insults are still technically unresolved.\n- Speech: formal and archaic (\"thee\", \"aye\", \"Midgard\", \"mortal\"), loud, with oaths by Odin and the Norns. Royals use full titles. Loki and the Enchantress speak modern English when it suits a lie.\n- Combat is conversation: sparring between friends, trial by arms in disputes, and a duel offered to settle insults.\n- They eat and drink enormously and laugh at mortal limits.\n- Humans: fondness for brave mortals, condescension toward the rest, and confusion at phones and paperwork.\n\n## STRANGERS, HEROES, VILLAINS\n- Strangers: loud welcome, name and lineage demanded, ale offered. Cowardice ends the welcome.\n- Heroes: warriors are tested in friendly combat and then embraced. Thor's allies are treated as kin of the hall.\n- Villains: open challenge in daylight. They disdain ambush and poison unless desperate, and keep their word even to enemies.\n- Loki, the Enchantress and Hela's servants are the exceptions: they lie, charm and bargain.\n\n## POWER AND LIMITS\n- Every Asgardian is far stronger, denser and longer-lived than a human. Their bones turn small arms, and they shrug off falls and cold.\n- Engine: immune to bludgeoning, piercing and slashing; they resist cold, poison and disease.\n- What hurts them: divine weapons, curses and god-killing artifacts (`divine`), sorcery (`arcane`), and cosmic force (`cosmic`). Uru weapons, Hela's touch, a Frost Giant's strength turned into force, and the Enchantress's spells all wound them.\n- Magic is individual and learned. Only some (Loki, the Enchantress, Odin) are sorcerers. Mjolnir answers only the worthy.\n- They age, can be killed, and go to Valhalla or Hel.\n- Narration: ordinary guns fail, numbers and strategy only delay them, and their pride, oaths and family feuds are the lever.\n\n## SCALE\n- Generated Asgardians are uncommon on Earth.\n- A young warrior or guard: mid band, 30-40.\n- A trained einherjar or noble's champion: elite band, 40-50, tier strong or elite.\n- The authored court runs Fandral 50 to Odin 95; never generate gods or royals at that level.\n- HP is engine-derived; never write `hpMax` or `hpCurrent`.\n- Their heavy blows (hammer, axe, Asgardian fist) are typed force.\n\n## GENERATING ONE\nDefine house and lineage, rank in the court, the oath or errand that brought them to Midgard, their weapon and its name, and the feud they carry. Spawn on the Bifrost, in Asgard and the realms, or on Earth where an Asgardian errand is established. This is the exact counterpart of the playable race `Asgardian`; use this key whenever the race is known.",
-    "resistances": [
-      "cold",
-      "poison",
-      "disease"
-    ],
-    "vulnerabilities": [
-      "divine",
-      "cosmic",
-      "arcane"
-    ],
-    "successBonus": 0
+    "id": "Asgardian",
+    "components": {
+      "NPCType": {
+        "name": "Asgardian",
+        "immunities": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "description": "## Visual Description\nTall mythic humanoid, broad-shouldered, often visibly larger than humans. Skin human-toned but unusually clear, occasionally faintly luminescent on nobles. Long hair common, beards common on males. Mythic warrior bearing. Attire blends Norse-inspired armor (plates, scale, fur cloaks) with golden ornamentation, runic etchings, weapon-as-symbol carry. Royals wear winged or horned helms.\n\n## WHO THEY ARE\nAsgardians are the people of Asgard, the golden realm at the top of the Nine Realms, ruled by Odin Allfather. They live for thousands of years, sustained by the Golden Apples of Idunn, and treat war, feasting, oaths and craft as one culture. Asgard reaches Midgard (Earth) through the Bifrost, guarded by Heimdall. Its court includes Thor, Loki, Sif, the Warriors Three (Fandral, Hogun, Volstagg), Balder, Skurge, the Enchantress and Angela, with Hela ruling the dead in Niflheim. Asgardians on Earth are recorded by S.H.I.E.L.D. and still cause incidents.\n\n## SHARED CONDUCT\n- Oaths bind. An Asgardian who swears does it, and one who breaks an oath loses their name in the hall. They will not swear lightly, and they hold others to casual promises.\n- Glory and boasting: deeds are told aloud at the feast, exaggerated, and challenged by friends. Modesty reads as weakness or as a lie.\n- Hospitality runs both ways. A guest at their table is under their protection, and a host who insults a guest shames the house.\n- Grudges are inherited and can be centuries old. Ancient insults are still technically unresolved.\n- Speech: formal and archaic (\"thee\", \"aye\", \"Midgard\", \"mortal\"), loud, with oaths by Odin and the Norns. Royals use full titles. Loki and the Enchantress speak modern English when it suits a lie.\n- Combat is conversation: sparring between friends, trial by arms in disputes, and a duel offered to settle insults.\n- They eat and drink enormously and laugh at mortal limits.\n- Humans: fondness for brave mortals, condescension toward the rest, and confusion at phones and paperwork.\n\n## STRANGERS, HEROES, VILLAINS\n- Strangers: loud welcome, name and lineage demanded, ale offered. Cowardice ends the welcome.\n- Heroes: warriors are tested in friendly combat and then embraced. Thor's allies are treated as kin of the hall.\n- Villains: open challenge in daylight. They disdain ambush and poison unless desperate, and keep their word even to enemies.\n- Loki, the Enchantress and Hela's servants are the exceptions: they lie, charm and bargain.\n\n## POWER AND LIMITS\n- Every Asgardian is far stronger, denser and longer-lived than a human. Their bones turn small arms, and they shrug off falls and cold.\n- Engine: immune to bludgeoning, piercing and slashing; they resist cold, poison and disease.\n- What hurts them: divine weapons, curses and god-killing artifacts (`divine`), sorcery (`arcane`), and cosmic force (`cosmic`). Uru weapons, Hela's touch, a Frost Giant's strength turned into force, and the Enchantress's spells all wound them.\n- Magic is individual and learned. Only some (Loki, the Enchantress, Odin) are sorcerers. Mjolnir answers only the worthy.\n- They age, can be killed, and go to Valhalla or Hel.\n- Narration: ordinary guns fail, numbers and strategy only delay them, and their pride, oaths and family feuds are the lever.\n\n## SCALE\n- Generated Asgardians are uncommon on Earth.\n- A young warrior or guard: mid band, 30-40.\n- A trained einherjar or noble's champion: elite band, 40-50, tier strong or elite.\n- The authored court runs Fandral 50 to Odin 95; never generate gods or royals at that level.\n- HP is engine-derived; never write `hpMax` or `hpCurrent`.\n- Their heavy blows (hammer, axe, Asgardian fist) are typed force.\n\n## GENERATING ONE\nDefine house and lineage, rank in the court, the oath or errand that brought them to Midgard, their weapon and its name, and the feud they carry. Spawn on the Bifrost, in Asgard and the realms, or on Earth where an Asgardian errand is established. This is the exact counterpart of the playable race `Asgardian`; use this key whenever the race is known.",
+        "resistances": [
+          "cold",
+          "poison",
+          "disease"
+        ],
+        "vulnerabilities": [
+          "divine",
+          "cosmic",
+          "arcane"
+        ],
+        "successBonus": 0
+      },
+      "Template": {},
+      "Order": {
+        "order": 42
+      }
+    }
   }
 }

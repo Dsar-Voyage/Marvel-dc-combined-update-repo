@@ -1,25 +1,34 @@
 {
   "Hellshade Passage": {
-    "name": "Hellshade Passage",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Move through shadow with infernal intent, slipping across the field like a curse that already decided where it wants to land.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Demonic Sorcery"
+    "id": "Hellshade Passage",
+    "components": {
+      "Ability": {
+        "name": "Hellshade Passage",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Move through shadow with infernal intent, slipping across the field like a curse that already decided where it wants to land.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Demonic Sorcery"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Shadow Arts"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "sorcery"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Shadow Arts"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "sorcery"
+      "Template": {},
+      "Order": {
+        "order": 654
       }
-    ]
+    }
   }
 }

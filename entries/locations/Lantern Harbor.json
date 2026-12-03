@@ -1,158 +1,60 @@
 {
   "Lantern Harbor": {
-    "x": 0,
-    "y": -22,
-    "name": "Lantern Harbor",
-    "areas": {
-      "Mercy Berths": {
-        "paths": [
-          "Open Water Approach",
-          "Signal Loft"
+    "id": "Lantern Harbor",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": -22,
+        "name": "Lantern Harbor",
+        "radius": 1,
+        "region": "Odym Sector",
+        "factions": [
+          "Blue Lantern Corps"
         ],
-        "description": "Docks for Blue Lantern relief craft, built without weapons mounts. The design is a statement and a vulnerability, and Odym accepts both. Long white piers reach into calm water, each berth fitted with cargo cranes, fuel lines and wide ramps for stretchers. Relief crews in blue load supplies under floodlights at all hours, and the cranes whir constantly.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/02d8e88f-9253-4f3f-861e-f1f067694ba7.png"
-          }
-        }
-      },
-      "Open Water Approach": {
-        "paths": [
-          "Mercy Berths",
-          "Hope Beacon"
+        "basicInfo": "A serene port of disciplined departures, diplomatic arrivals, and relief missions launched into troubled sectors. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Dock Ring, Trade Deck, Crew Quarter, Signal Spire.\n\n## LAYOUT\nMercy berths built without weapon mounts, a wide unfortified open-water approach, a hope beacon amplifying willpower nearby, and sanctuary quarters for evacuees.\n\n## WHO IS HERE\nRelief crews, refugees from failing worlds, and Green Lanterns timing arrivals to catch the beacon.\n\n## ACCESS\nOpen approach with no defenses at all, by design.\n\n## WHAT YOU CAN DO HERE\nBring or receive refugees. Time an arrival for the beacon. Crew a relief ship with no armament. Attack a harbor that will not defend itself and learn what that means.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe harbor launches relief ships into failing systems and receives the people they bring back. It has no weapon mounts and no traffic control. Mogo, the living planet that serves in the Green Lantern Corps, has been holding near the Hope Beacon, and its presence is what gives blue rings here their full strength.\n\n## SECRET\nSomeone has been copying relief-ship departure schedules from a console in the Signal Loft, at hours when only the night relief crew is on shift. The copies are reaching raiders.\n\n## PEOPLE\n- Hope Beacon: Mogo, vast and patient, in near orbit.\n- Mercy Berths and Evacuee Berths: relief crews, Blue Lantern escorts, arriving refugees.\n- Signal Loft: the relief-crew signal operators.\n\n## HOOKS\n- A relief ship returns with more passengers than it reported.\n- Mogo is called away to another sector, and the harbor's crews ask whether anyone will stand watch while it is gone.\n\n## REGIONAL MAP PLACEMENT\nLantern Harbor lies in Odym Sector, on the star map of the Cosmos.",
+        "visualTags": [
+          "blue harbor lights",
+          "curved docks",
+          "mercy ships",
+          "open sky water",
+          "beacon towers",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "A wide unfortified sea lane leading in. There are no defences because the Blue Lanterns decided defences would contradict them. Marker buoys topped with blue lamps run in two long lines toward the harbor mouth, bobbing on open water. No booms, towers or guns stand on the headlands, and a bell buoy rings with the swell.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/21fb5985-c541-4fd0-86e6-48512e0f39e9.png"
-          }
-        }
-      },
-      "Hope Beacon": {
-        "paths": [
-          "Open Water Approach",
-          "Sanctuary Quarters"
-        ],
-        "description": "A signal tower whose light amplifies willpower in Green Lanterns nearby. Ships time their arrivals to catch it. The tower rises from the end of the breakwater in white stone, its crown a lens of blue crystal that sweeps the sky in slow, steady arcs. A low tone sounds at each pass, carrying across the water. Keepers log every ship that arrives in the beam.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/f1d7167e-a510-4ad2-a4e5-ca31c3d21c4a.png"
-          }
-        }
-      },
-      "Sanctuary Quarters": {
-        "paths": [
-          "Hope Beacon",
-          "Evacuee Berths"
-        ],
-        "description": "Housing for refugees and evacuees brought here from failing worlds. Nobody is asked how long they intend to stay. Terraced blocks of plain white rooms climb the hill above the harbor, balconies hung with washing and light-screens set for many species. Children of many kinds play loudly on the stairs between blocks. Some rooms have been lived in for generations.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/d5054939-3be3-4c4f-a9f0-d54aad42462a.png"
-          }
-        }
-      },
-      "Evacuee Berths": {
-        "paths": [
-          "Sanctuary Quarters",
-          "Signal Loft"
-        ],
-        "description": "Docking for craft arriving with populations from failing worlds, prioritised above everything else. Arrivals are received rather than processed. Wide, deep berths built for crowded transports lead by covered, lamp-lit walkways straight to clinics and blanket stores. A bell rings across the harbor when a transport is sighted, and free hands come down to the quay.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Signal Loft": {
-        "paths": [
-          "Evacuee Berths",
-          "Mercy Berths"
-        ],
-        "description": "Where distress traffic from the sector is monitored continuously by volunteers. The loft hears more than the Corps can answer and keeps listening anyway. Rows of receivers and blinking consoles fill a long attic room above the quay, lit by blue screen glow. Voices, static and coded pulses play softly from every speaker at once.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Odym Sector",
-    "factions": [
-      "Blue Lantern Corps"
-    ],
-    "basicInfo": "A serene port of disciplined departures, diplomatic arrivals, and relief missions launched into troubled sectors. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Dock Ring, Trade Deck, Crew Quarter, Signal Spire.\n\n## LAYOUT\nMercy berths built without weapon mounts, a wide unfortified open-water approach, a hope beacon amplifying willpower nearby, and sanctuary quarters for evacuees.\n\n## WHO IS HERE\nRelief crews, refugees from failing worlds, and Green Lanterns timing arrivals to catch the beacon.\n\n## ACCESS\nOpen approach with no defenses at all, by design.\n\n## WHAT YOU CAN DO HERE\nBring or receive refugees. Time an arrival for the beacon. Crew a relief ship with no armament. Attack a harbor that will not defend itself and learn what that means.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe harbor launches relief ships into failing systems and receives the people they bring back. It has no weapon mounts and no traffic control. Mogo, the living planet that serves in the Green Lantern Corps, has been holding near the Hope Beacon, and its presence is what gives blue rings here their full strength.\n\n## SECRET\nSomeone has been copying relief-ship departure schedules from a console in the Signal Loft, at hours when only the night relief crew is on shift. The copies are reaching raiders.\n\n## PEOPLE\n- Hope Beacon: Mogo, vast and patient, in near orbit.\n- Mercy Berths and Evacuee Berths: relief crews, Blue Lantern escorts, arriving refugees.\n- Signal Loft: the relief-crew signal operators.\n\n## HOOKS\n- A relief ship returns with more passengers than it reported.\n- Mogo is called away to another sector, and the harbor's crews ask whether anyone will stand watch while it is gone.\n\n## REGIONAL MAP PLACEMENT\nLantern Harbor lies in Odym Sector, on the star map of the Cosmos.",
-    "visualTags": [
-      "blue harbor lights",
-      "curved docks",
-      "mercy ships",
-      "open sky water",
-      "beacon towers",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 7,
-      "max": 66
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 7,
+          "max": 66
         },
-        "imageUrl": "legacy/location_images/90201a62-1f00-466c-bf6b-e1066fa112d5.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/90201a62-1f00-466c-bf6b-e1066fa112d5.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Mercy Berths": true,
+          "Open Water Approach": true,
+          "Hope Beacon": true,
+          "Sanctuary Quarters": true,
+          "Evacuee Berths": true,
+          "Signal Loft": true
+        }
+      },
+      "Order": {
+        "order": 132
       }
-    },
-    "initialKnown": false
+    }
   }
 }

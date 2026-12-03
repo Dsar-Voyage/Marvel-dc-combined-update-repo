@@ -1,21 +1,30 @@
 {
   "Travel: way wayStars [Lantern Ring: Blue (Hope)]": {
-    "name": "Travel: way wayStars [Lantern Ring: Blue (Hope)]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Lantern Ring: Blue (Hope)"
+    "id": "Travel: way wayStars [Lantern Ring: Blue (Hope)]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Lantern Ring: Blue (Hope)]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Lantern Ring: Blue (Hope)"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 883
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

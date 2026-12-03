@@ -1,158 +1,60 @@
 {
   "Zone Shard Keep": {
-    "x": 0,
-    "y": 0,
-    "name": "Zone Shard Keep",
-    "areas": {
-      "Spectral Battlements": {
-        "paths": [
-          "Improvised Armory",
-          "Arrival Deck"
+    "id": "Zone Shard Keep",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Zone Shard Keep",
+        "radius": 1,
+        "region": "Zone Shard Field",
+        "factions": [
+          "Sons of Zod"
         ],
-        "description": "Walls of half-real matter that hold because their builders agree they do. Consensus here is structural. The jagged battlements are translucent grey-white spectral metal fused with debris, and they ring faintly when struck. Sentries keep fixed posts along the top, watching the grey. Weak sections flicker, and nobody stands on them.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/1f288025-b67c-4c59-84a8-8143acc13bd2.png"
-          }
-        }
-      },
-      "Improvised Armory": {
-        "paths": [
-          "Spectral Battlements",
-          "Void Watch"
+        "basicInfo": "A broken defensive structure assembled from salvaged prison matter, occupied by those who refuse to remain passive in exile. Its visible life is shaped by exile physics, unstable memory, broken routes, stranded prisoners, time distortion, and the problem of identity under isolation, especially around Outer Gate, Command Hall, Armory Vault, Lower Works.\n\n## LAYOUT\nSpectral battlements holding because their builders agree they do, an improvised armory assembled from Zone debris, a void watch facing the gray, and a claim hall where precedence is argued.\n\n## WHO IS HERE\nKryptonian prisoners who have had decades to organize, faction leaders whose authority is endurance, and arrivals being processed socially within the hour.\n\n## ACCESS\nArrival by projection. Consensus determines everything else.\n\n## WHAT YOU CAN DO HERE\nClaim standing in the hall. Watch the outside world from the void watch and be unable to affect it. Arm yourself from debris. Start the long work of leaving where everyone can see you doing it.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Keep is the Sons of Zod's fortress, held together by consensus. General Zod commands from the Spectral Battlements, and every new arrival is brought to the Claim Hall within the hour to be offered a place or made an example.\n\n## SECRET\nFrom the Void Watch, the Sons of Zod have been watching one Earth location for years: where the Phantom Zone projector is kept. They know the custodians' routine.\n\n## PEOPLE\n- Spectral Battlements: General Zod, Non, Nam-Ek and Tor-An.\n- Improvised Armory: Faora, Ursa and Kru-El.\n- Claim Hall and Arrival Deck: new arrivals being processed.\n\n## HOOKS\n- General Zod offers a new arrival a place in his army.\n- Faora asks a visitor what they know about the outside world.\n\n## REGIONAL MAP PLACEMENT\nZone Shard Keep lies in Zone Shard Field, on the map of Phantom Zone.",
+        "visualTags": [
+          "shard fortress",
+          "improvised walls",
+          "spectral metal",
+          "void battlements",
+          "fractured gravity",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Weapons assembled from Phantom Zone debris by prisoners with time and grievance in equal measure. Blades ground from hull plating, crystal-shard clubs bound in wire and shields cut from cell doors hang on salvaged racks. Armorers grind edges by hand, and the slow scrape never stops. Nothing here ages, and some pieces have been in progress for decades.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/01efe236-0d05-4a15-90fa-9616e7fdb5f7.png"
-          }
-        }
-      },
-      "Void Watch": {
-        "paths": [
-          "Improvised Armory",
-          "Claim Hall"
-        ],
-        "description": "An observation post facing the Zone's endless grey, manned to spot the arrival of new prisoners and of Kryptonians. It is a narrow gallery on the Keep's outer edge, open on one side, with a rail of spectral metal worn smooth by hands. Through the grey the outside world shows faintly, like a reflection in a dark window: streets, faces, weather, moving without sound and never looking back. Watchers call sightings in short, flat voices. The posts are never empty, because nobody here needs sleep and nobody wants to miss a face.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5651f84d-e8e6-44ca-9a69-2a4f2c5b7a0d.png"
-          }
-        }
-      },
-      "Claim Hall": {
-        "paths": [
-          "Void Watch",
-          "Consensus Hall"
-        ],
-        "description": "Where the Keep's occupants argue precedence. Authority in the Zone is a matter of who can be endured longest. The hall is a broad, uneven space of fused debris and grey-white spectral metal, with a raised ledge at one end where the senior faction holds position under a ring of salvaged crystal glowing cold white. Arrivals are brought here within the hour to be received, assessed and spoken for, and the hall fills to watch. The argument never fully stops. Where each occupant stands is itself a claim, and every move toward the ledge is noticed.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ffb0e704-1da1-4c65-8e72-87ef429f44a2.png"
-          }
-        }
-      },
-      "Consensus Hall": {
-        "paths": [
-          "Claim Hall",
-          "Arrival Deck"
-        ],
-        "description": "The keep's structure is maintained here by agreement rather than material, and a faction losing consensus loses walls. The mechanism is understood and cannot be faked. Each wall section belongs to a faction and dims when its members waver. Sessions reaffirm them at fixed intervals to a low murmur of assent. Gaps from old losses are left open.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Arrival Deck": {
-        "paths": [
-          "Consensus Hall",
-          "Spectral Battlements"
-        ],
-        "description": "Newly projected prisoners appear here and are met within the hour, because a new person is the only new information the Zone receives. The deck is open salvaged plating ringed with pale scorch marks. A thin rising whine comes before each arrival, then a flat white flash. Every faction keeps a member posted at the rim; the post is a privilege.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Zone Shard Field",
-    "factions": [
-      "Sons of Zod"
-    ],
-    "basicInfo": "A broken defensive structure assembled from salvaged prison matter, occupied by those who refuse to remain passive in exile. Its visible life is shaped by exile physics, unstable memory, broken routes, stranded prisoners, time distortion, and the problem of identity under isolation, especially around Outer Gate, Command Hall, Armory Vault, Lower Works.\n\n## LAYOUT\nSpectral battlements holding because their builders agree they do, an improvised armory assembled from Zone debris, a void watch facing the gray, and a claim hall where precedence is argued.\n\n## WHO IS HERE\nKryptonian prisoners who have had decades to organize, faction leaders whose authority is endurance, and arrivals being processed socially within the hour.\n\n## ACCESS\nArrival by projection. Consensus determines everything else.\n\n## WHAT YOU CAN DO HERE\nClaim standing in the hall. Watch the outside world from the void watch and be unable to affect it. Arm yourself from debris. Start the long work of leaving where everyone can see you doing it.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Keep is the Sons of Zod's fortress, held together by consensus. General Zod commands from the Spectral Battlements, and every new arrival is brought to the Claim Hall within the hour to be offered a place or made an example.\n\n## SECRET\nFrom the Void Watch, the Sons of Zod have been watching one Earth location for years: where the Phantom Zone projector is kept. They know the custodians' routine.\n\n## PEOPLE\n- Spectral Battlements: General Zod, Non, Nam-Ek and Tor-An.\n- Improvised Armory: Faora, Ursa and Kru-El.\n- Claim Hall and Arrival Deck: new arrivals being processed.\n\n## HOOKS\n- General Zod offers a new arrival a place in his army.\n- Faora asks a visitor what they know about the outside world.\n\n## REGIONAL MAP PLACEMENT\nZone Shard Keep lies in Zone Shard Field, on the map of Phantom Zone.",
-    "visualTags": [
-      "shard fortress",
-      "improvised walls",
-      "spectral metal",
-      "void battlements",
-      "fractured gravity",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 8,
-      "max": 46
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 8,
+          "max": 46
         },
-        "imageUrl": "legacy/location_images/bd06dfac-5d78-4781-8e46-f8e0dda831cd.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/bd06dfac-5d78-4781-8e46-f8e0dda831cd.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Spectral Battlements": true,
+          "Improvised Armory": true,
+          "Void Watch": true,
+          "Claim Hall": true,
+          "Consensus Hall": true,
+          "Arrival Deck": true
+        }
+      },
+      "Order": {
+        "order": 150
       }
-    },
-    "initialKnown": false
+    }
   }
 }

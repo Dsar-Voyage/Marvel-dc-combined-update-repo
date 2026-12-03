@@ -1,25 +1,34 @@
 {
   "Offer note: Clean the Data Core": {
-    "name": "Offer note: Clean the Data Core",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Clean the Data Core",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Clean the Data Core",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Clean the Data Core",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Clean the Data Core",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: An A.I.M. supervisor contacts the party: a senior researcher with classified clearance has gone off-grid after unusual data access, and the supervisor asks them to find out what was taken and who received it. The workstation logs come attached. The work is at A.I.M. Atlantic Research Island, in the Caribbean. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 660
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: An A.I.M. supervisor contacts the party: a senior researcher with classified clearance has gone off-grid after unusual data access, and the supervisor asks them to find out what was taken and who received it. The workstation logs come attached. The work is at A.I.M. Atlantic Research Island, in the Caribbean. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

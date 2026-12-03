@@ -1,17 +1,26 @@
 {
   "Wrong Place Right Time": {
-    "name": "Wrong Place Right Time",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The Sanctum Sanctorum is under attack and the player happened to be on the block when the wards started to fail.",
-    "mainObjective": "Survive the Sanctum siege and either help Wong, observe, or escape with information",
-    "questLocation": "New York City",
-    "questStatement": "Survive the first three minutes of a Sanctum siege and decide what kind of person the player is when reality bends in front of them.",
-    "questDesignBrief": "The opening beat. Player is a civilian-adjacent figure who happens to be present. Do not frame them as chosen, expected, or special. The Maw is here for the Eye of Agamotto and reaches it briefly before Strange repels him. Wong takes wounds. The Maw escapes with intelligence on other Stones' locations rather than the Stone itself. End-state options: player helped (Wong knows their face), player observed (Strange may seek them out later), player fled (Wong tracks them down regardless). All three are valid entries to the next quest. Do not punish flight.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The Sanctum incident has resolved one way or another and the player has either engaged with Wong, witnessed Strange's defense, or escaped with what they saw."
-    },
-    "status": "hidden"
+    "id": "Wrong Place Right Time",
+    "components": {
+      "Quest": {
+        "name": "Wrong Place Right Time",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The Sanctum Sanctorum is under attack and the player happened to be on the block when the wards started to fail.",
+        "mainObjective": "Survive the Sanctum siege and either help Wong, observe, or escape with information",
+        "questLocation": "New York City",
+        "questStatement": "Survive the first three minutes of a Sanctum siege and decide what kind of person the player is when reality bends in front of them.",
+        "questDesignBrief": "The opening beat. Player is a civilian-adjacent figure who happens to be present. Do not frame them as chosen, expected, or special. The Maw is here for the Eye of Agamotto and reaches it briefly before Strange repels him. Wong takes wounds. The Maw escapes with intelligence on other Stones' locations rather than the Stone itself. End-state options: player helped (Wong knows their face), player observed (Strange may seek them out later), player fled (Wong tracks them down regardless). All three are valid entries to the next quest. Do not punish flight.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Sanctum incident has resolved one way or another and the player has either engaged with Wong, witnessed Strange's defense, or escaped with what they saw."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 137
+      }
+    }
   }
 }

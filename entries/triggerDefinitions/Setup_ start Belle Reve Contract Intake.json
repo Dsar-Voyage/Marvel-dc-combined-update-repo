@@ -1,44 +1,53 @@
 {
   "Setup: start Belle Reve Contract Intake": {
-    "name": "Setup: start Belle Reve Contract Intake",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "Belle Reve Contract Intake"
+    "id": "Setup: start Belle Reve Contract Intake",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start Belle Reve Contract Intake",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "Belle Reve Contract Intake"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "action"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|villain|prison|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "morning"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Secure a contract release and complete the first task-force assignment attached to it"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 61
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "action"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|villain|prison|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "morning"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Secure a contract release and complete the first task-force assignment attached to it"
-      }
-    ]
+    }
   }
 }

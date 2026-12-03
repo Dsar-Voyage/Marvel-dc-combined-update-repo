@@ -1,26 +1,35 @@
 {
   "Credits: none": {
-    "name": "Credits: none",
-    "scope": "player",
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "If this action spends money: the acting character holds no Credits. The payment cannot come from their own funds, so it is refused, fails, or is covered only if someone in the scene visibly pays or extends credit. Only Credits the character holds, or money someone in the scene hands over, can pay."
-      }
-    ],
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "action-text",
-        "value": "\\b([Bb]uy|[Pp]ay|[Pp]urchas|[Bb]rib|[Rr]ent|[Hh]ir)(e|es|s|ing)?\\b(?! (attent|time|a visit))",
-        "operator": "regex"
+    "id": "Credits: none",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Credits: none",
+        "scope": "player",
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "If this action spends money: the acting character holds no Credits. The payment cannot come from their own funds, so it is refused, fails, or is covered only if someone in the scene visibly pays or extends credit. Only Credits the character holds, or money someone in the scene hands over, can pay."
+          }
+        ],
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "action-text",
+            "value": "\\b([Bb]uy|[Pp]ay|[Pp]urchas|[Bb]rib|[Rr]ent|[Hh]ir)(e|es|s|ing)?\\b(?! (attent|time|a visit))",
+            "operator": "regex"
+          },
+          {
+            "item": "Credits",
+            "type": "player-item",
+            "value": 1,
+            "operator": "lessThan"
+          }
+        ]
       },
-      {
-        "item": "Credits",
-        "type": "player-item",
-        "value": 1,
-        "operator": "lessThan"
+      "Template": {},
+      "Order": {
+        "order": 860
       }
-    ]
+    }
   }
 }

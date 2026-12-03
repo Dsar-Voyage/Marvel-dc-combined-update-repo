@@ -1,29 +1,38 @@
 {
   "Meter: Nova new day": {
-    "name": "Meter: Nova new day",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "dayNew",
-        "operator": "equals",
-        "value": true
+    "id": "Meter: Nova new day",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Nova new day",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "dayNew",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkNovaDk",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "trkNovaDk",
+            "operator": "set",
+            "value": false
+          }
+        ],
+        "phase": "planning"
       },
-      {
-        "type": "read-boolean",
-        "key": "trkNovaDk",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 808
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "trkNovaDk",
-        "operator": "set",
-        "value": false
-      }
-    ],
-    "phase": "planning"
+    }
   }
 }

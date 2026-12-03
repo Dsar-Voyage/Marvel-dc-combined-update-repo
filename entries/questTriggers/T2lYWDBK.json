@@ -1,0 +1,27 @@
+{
+  "T2lYWDBK": {
+    "id": "T2lYWDBK",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Contract Job",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Madripoor broker's contract is closed: the job is finished within the client's terms, or the broken terms have been answered for to the client."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Contract Job"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 155
+      }
+    }
+  }
+}

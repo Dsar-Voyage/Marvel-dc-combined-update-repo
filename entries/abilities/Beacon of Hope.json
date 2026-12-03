@@ -1,15 +1,24 @@
 {
   "Beacon of Hope": {
-    "name": "Beacon of Hope",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Adara's light washes over every ally in sight: each heals up to 40% of their health, one ally downed this scene gets back up, and fear loses its hold on them for the scene. It deals no damage.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Adara-Lit"
+    "id": "Beacon of Hope",
+    "components": {
+      "Ability": {
+        "name": "Beacon of Hope",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Adara's light washes over every ally in sight: each heals up to 40% of their health, one ally downed this scene gets back up, and fear loses its hold on them for the scene. It deals no damage.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Adara-Lit"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 358
       }
-    ]
+    }
   }
 }

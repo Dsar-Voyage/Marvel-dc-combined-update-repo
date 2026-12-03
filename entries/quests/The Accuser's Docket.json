@@ -1,17 +1,26 @@
 {
   "The Accuser's Docket": {
-    "name": "The Accuser's Docket",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The clerk of the Hall of Accusers",
-    "mainObjective": "Get through the first hearing before Ronan and secure an advocate who will argue for you",
-    "questStatement": "The player stands charged under Kree law with three days before the Judgment Floor. The first hearing sets the terms of the case, and an advocate who will actually argue for them is the difference between a record and a verdict.",
-    "questDesignBrief": "Accused on Hala opener. Kree procedure is exact and fair by its own lights. The advocate can be the assigned one won over, another found, or the player's own standing to speak, granted. Korath's offer stays available and has a price. The verdict itself is not this quest.",
-    "completionCondition": {
-      "type": "story",
-      "query": "On Hala, the first hearing in the Hall of Accusers is over and someone (the assigned advocate, another advocate, or the player by granted right) has formally agreed to argue the player's case. Not when the hearing is only scheduled, or an advocate has only been asked."
-    },
-    "status": "hidden",
-    "questLocation": "Hall of Accusers"
+    "id": "The Accuser's Docket",
+    "components": {
+      "Quest": {
+        "name": "The Accuser's Docket",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The clerk of the Hall of Accusers",
+        "mainObjective": "Get through the first hearing before Ronan and secure an advocate who will argue for you",
+        "questStatement": "The player stands charged under Kree law with three days before the Judgment Floor. The first hearing sets the terms of the case, and an advocate who will actually argue for them is the difference between a record and a verdict.",
+        "questDesignBrief": "Accused on Hala opener. Kree procedure is exact and fair by its own lights. The advocate can be the assigned one won over, another found, or the player's own standing to speak, granted. Korath's offer stays available and has a price. The verdict itself is not this quest.",
+        "completionCondition": {
+          "type": "story",
+          "query": "On Hala, the first hearing in the Hall of Accusers is over and someone (the assigned advocate, another advocate, or the player by granted right) has formally agreed to argue the player's case. Not when the hearing is only scheduled, or an advocate has only been asked."
+        },
+        "status": "hidden",
+        "questLocation": "Hall of Accusers"
+      },
+      "Template": {},
+      "Order": {
+        "order": 217
+      }
+    }
   }
 }

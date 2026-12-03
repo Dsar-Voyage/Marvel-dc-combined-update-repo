@@ -1,15 +1,24 @@
 {
   "Predator Leap": {
-    "name": "Predator Leap",
-    "bonus": 14,
-    "cooldown": 16,
-    "description": "Explode into motion with a sudden lunge, pounce, or wall-assisted launch that closes distance brutally fast.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Feral Mutation"
+    "id": "Predator Leap",
+    "components": {
+      "Ability": {
+        "name": "Predator Leap",
+        "bonus": 14,
+        "cooldown": 16,
+        "description": "Explode into motion with a sudden lunge, pounce, or wall-assisted launch that closes distance brutally fast.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Feral Mutation"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 322
       }
-    ]
+    }
   }
 }

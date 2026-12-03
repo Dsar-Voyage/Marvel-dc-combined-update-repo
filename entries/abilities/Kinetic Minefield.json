@@ -1,15 +1,24 @@
 {
   "Kinetic Minefield": {
-    "name": "Kinetic Minefield",
-    "bonus": 10,
-    "cooldown": 22,
-    "description": "Prepare several small charges across a controlled area to shape enemy movement.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Kinetic Charge"
+    "id": "Kinetic Minefield",
+    "components": {
+      "Ability": {
+        "name": "Kinetic Minefield",
+        "bonus": 10,
+        "cooldown": 22,
+        "description": "Prepare several small charges across a controlled area to shape enemy movement.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Kinetic Charge"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 660
       }
-    ]
+    }
   }
 }

@@ -1,0 +1,27 @@
+{
+  "6cqodXpf": {
+    "id": "6cqodXpf",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Night Shift Containment",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "At S.T.A.R. Labs Central Campus in Central City, the containment run has ended (sealed or failed) and the dock shipment has been signed in, taken, or recovered. Not while either is still under way."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Night Shift Containment"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 314
+      }
+    }
+  }
+}

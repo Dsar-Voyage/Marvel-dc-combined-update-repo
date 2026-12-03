@@ -1,15 +1,24 @@
 {
   "Adaptive Weapon Formation": {
-    "name": "Adaptive Weapon Formation",
-    "bonus": 14,
-    "cooldown": 18,
-    "description": "Create one purpose-built nonlethal or lethal tool after the scarab analyzes the immediate threat and available energy.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Scarab Bond"
+    "id": "Adaptive Weapon Formation",
+    "components": {
+      "Ability": {
+        "name": "Adaptive Weapon Formation",
+        "bonus": 14,
+        "cooldown": 18,
+        "description": "Create one purpose-built nonlethal or lethal tool after the scarab analyzes the immediate threat and available energy.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Scarab Bond"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1073
       }
-    ]
+    }
   }
 }

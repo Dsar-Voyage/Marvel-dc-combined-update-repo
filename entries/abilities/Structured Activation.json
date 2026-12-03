@@ -1,25 +1,34 @@
 {
   "Structured Activation": {
-    "name": "Structured Activation",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Super-soldier discipline applied to a meta-gene body. Systematic training methodology creates consistent, reliable access to your meta-human powers rather than depending on adrenaline or crisis to trigger them. Your powers become tools you use rather than phenomena that happen to you. Does not unlock undeveloped powers; makes existing ones available on demand.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Meta-Human"
+    "id": "Structured Activation",
+    "components": {
+      "Ability": {
+        "name": "Structured Activation",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Super-soldier discipline applied to a meta-gene body. Systematic training methodology creates consistent, reliable access to your meta-human powers rather than depending on adrenaline or crisis to trigger them. Your powers become tools you use rather than phenomena that happen to you. Does not unlock undeveloped powers; makes existing ones available on demand.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "qRTODIWU"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Super-Soldier Training"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "athletics"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Super-Soldier Training"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "athletics"
+      "Template": {},
+      "Order": {
+        "order": 962
       }
-    ]
+    }
   }
 }

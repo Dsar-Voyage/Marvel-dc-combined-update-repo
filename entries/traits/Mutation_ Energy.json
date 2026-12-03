@@ -1,43 +1,52 @@
 {
   "Mutation: Energy": {
-    "name": "Mutation: Energy",
-    "skills": [
-      {
-        "skill": "power_control",
-        "modifier": 6
+    "id": "Mutation: Energy",
+    "components": {
+      "Trait": {
+        "name": "Mutation: Energy",
+        "skills": [
+          {
+            "skill": "power_control",
+            "modifier": 6
+          },
+          {
+            "skill": "perception",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 15,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "presence"
+          },
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [
+          "noV3b8X8"
+        ],
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "description": "⚡ Your X-gene turns you into a living conduit: optic blasts, weather, plasma, light or kinetic charge pour through you (think Cyclops, Storm, Havok, Jubilee).\n\n🧬 Mutant only. Presence +1, willpower +1, power control 6, perception 5, energy +15.",
+        "traitNarrativeEffects": "Energy mutant: power moves through the character and wants out. Show reserves that refill with rest, output that scales with focus and control, and the danger of a power that can overflow (a slipped visor, a storm tied to mood, a charge that has to go somewhere). Energy mutation sets how much power the character can push and how cleanly they aim it; the kind of energy comes from their Powersets. Losing control costs collateral and trust before it costs health."
       },
-      {
-        "skill": "perception",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1555
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 15,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "presence"
-      },
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [
-      "Mutant"
-    ],
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "description": "⚡ Your X-gene turns you into a living conduit: optic blasts, weather, plasma, light or kinetic charge pour through you (think Cyclops, Storm, Havok, Jubilee).\n\n🧬 Mutant only. Presence +1, willpower +1, power control 6, perception 5, energy +15.",
-    "traitNarrativeEffects": "Energy mutant: power moves through the character and wants out. Show reserves that refill with rest, output that scales with focus and control, and the danger of a power that can overflow (a slipped visor, a storm tied to mood, a charge that has to go somewhere). Energy mutation sets how much power the character can push and how cleanly they aim it; the kind of energy comes from their Powersets. Losing control costs collateral and trust before it costs health."
+    }
   }
 }

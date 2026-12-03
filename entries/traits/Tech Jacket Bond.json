@@ -1,77 +1,86 @@
 {
   "Tech Jacket Bond": {
-    "name": "Tech Jacket Bond",
-    "skills": [
-      {
-        "skill": "engineering",
-        "modifier": 5
+    "id": "Tech Jacket Bond",
+    "components": {
+      "Trait": {
+        "name": "Tech Jacket Bond",
+        "skills": [
+          {
+            "skill": "engineering",
+            "modifier": 5
+          },
+          {
+            "skill": "piloting",
+            "modifier": 6
+          },
+          {
+            "skill": "hacking",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          },
+          {
+            "skill": "alien_technology",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Tech Jacket Armor",
+          "Interstellar Flight",
+          "Energy Artillery"
+        ],
+        "resources": [
+          {
+            "modifier": 60,
+            "resource": "health"
+          },
+          {
+            "modifier": 20,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "intellect"
+          },
+          {
+            "modifier": 1,
+            "attribute": "agility"
+          },
+          {
+            "modifier": 2,
+            "attribute": "endurance"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🚀 You are permanently bonded to a living Geldarian combat suit that supplies adaptive armor, interstellar propulsion, artillery, tactical support, and self-repair.",
+        "resistances": [
+          "force",
+          "radiation",
+          "cold"
+        ],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Tech Jacket",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [
+          "emp",
+          "nullification"
+        ],
+        "traitNarrativeEffects": "The Tech Jacket is an advanced living platform, not infinite equipment. Armor integrity, energy reserves, damaged systems, hostile code, and repair time matter. New configurations require analysis or experience. Self-repair occurs after damage and cannot erase the original hit. The jacket is formidable in space and war zones, but it does not automatically exceed charged Kryptonians or veteran Viltrumites in raw physical output."
       },
-      {
-        "skill": "piloting",
-        "modifier": 6
-      },
-      {
-        "skill": "hacking",
-        "modifier": 5
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
-      },
-      {
-        "skill": "alien_technology",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 580
       }
-    ],
-    "abilities": [
-      "Tech Jacket Armor",
-      "Interstellar Flight",
-      "Energy Artillery"
-    ],
-    "resources": [
-      {
-        "modifier": 60,
-        "resource": "health"
-      },
-      {
-        "modifier": 20,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "intellect"
-      },
-      {
-        "modifier": 1,
-        "attribute": "agility"
-      },
-      {
-        "modifier": 2,
-        "attribute": "endurance"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🚀 You are permanently bonded to a living Geldarian combat suit that supplies adaptive armor, interstellar propulsion, artillery, tactical support, and self-repair.",
-    "resistances": [
-      "force",
-      "radiation",
-      "cold"
-    ],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Tech Jacket",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [
-      "emp",
-      "nullification"
-    ],
-    "traitNarrativeEffects": "The Tech Jacket is an advanced living platform, not infinite equipment. Armor integrity, energy reserves, damaged systems, hostile code, and repair time matter. New configurations require analysis or experience. Self-repair occurs after damage and cannot erase the original hit. The jacket is formidable in space and war zones, but it does not automatically exceed charged Kryptonians or veteran Viltrumites in raw physical output."
+    }
   }
 }

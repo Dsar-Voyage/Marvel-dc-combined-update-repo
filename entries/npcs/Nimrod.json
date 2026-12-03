@@ -1,33 +1,41 @@
 {
   "Nimrod": {
-    "name": "Nimrod",
-    "tier": "boss",
-    "type": "Synthetic Being",
-    "level": 52,
-    "gender": "none",
-    "faction": "Orchis",
-    "abilities": [
-      "Plasma array: Shots that drop heavy hitters; new defenses blunt the first.",
-      "\nFighting style: Takes the first blow, learns, teleports to the weak side. It withdraws to report, not from fear."
-    ],
-    "basicInfo": "Nimrod: pink-and-purple metallic body, advanced Sentinel design, the bearing of the ultimate anti-mutant weapon.\nNimrod is Orchis's most advanced Sentinel, built from a future design where mutants were nearly hunted out. Under an Orchis inspection order it walks Genosha's Old Labor Zone, scanning the wreckage of the Sentinels that massacred the island as crews watch from rooftops.\nSpeaking Style: Polite, flat, exact; reports odds, calls mutants \"subjects\".",
-    "detailType": "detailed",
-    "hiddenInfo": "Identity: Nimrod; a machine. Orchis reassembled it from the future design that also went into Bastion.\nWants now: Learn why the first Sentinels failed on Genosha, so it never does.\nHides: Its reports reach Bastion before Orchis's board.\nLeverage: Bastion's orders; new data; damage it has never seen.\nConnections: Bastion, its architect; Omega Sentinel, its field partner; Doctor Stasis, who services it.\nAT THE TABLE: Boss-class: flight, plasma weapons, teleportation, self-repair, adaptation to every attack it survives. New attacks, magnetism, technopaths hurt it.",
-    "immunities": [],
-    "properName": "Nimrod",
-    "currentArea": "Orchis Field Camp",
-    "personality": [
-      "Courteous: Waits for mourners to finish before scanning a grave.",
-      "Student: Asks \"why\" about everything."
-    ],
-    "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/808dfeec-b5c6-463d-92df-6800de6c0464.png",
-    "resistances": [],
-    "currentLocation": "Genosha",
-    "vulnerabilities": [],
-    "voiceTag": "nonbinary confident grounded",
-    "initialRelationship": -25,
-    "successBonus": 0,
-    "damageReductionModifier": 20,
-    "healthMultiplier": 0.765
+    "id": "Nimrod",
+    "components": {
+      "NPC": {
+        "name": "Nimrod",
+        "tier": "boss",
+        "type": "Synthetic Being",
+        "level": 52,
+        "gender": "none",
+        "faction": "Orchis",
+        "abilities": [
+          "Plasma array: Shots that drop heavy hitters; new defenses blunt the first.",
+          "\nFighting style: Takes the first blow, learns, teleports to the weak side. It withdraws to report, not from fear."
+        ],
+        "basicInfo": "Nimrod: pink-and-purple metallic body, advanced Sentinel design, the bearing of the ultimate anti-mutant weapon.\nNimrod is Orchis's most advanced Sentinel, built from a future design where mutants were nearly hunted out. Under an Orchis inspection order it walks Genosha's Old Labor Zone, scanning the wreckage of the Sentinels that massacred the island as crews watch from rooftops.\nSpeaking Style: Polite, flat, exact; reports odds, calls mutants \"subjects\".",
+        "detailType": "detailed",
+        "hiddenInfo": "Identity: Nimrod; a machine. Orchis reassembled it from the future design that also went into Bastion.\nWants now: Learn why the first Sentinels failed on Genosha, so it never does.\nHides: Its reports reach Bastion before Orchis's board.\nLeverage: Bastion's orders; new data; damage it has never seen.\nConnections: Bastion, its architect; Omega Sentinel, its field partner; Doctor Stasis, who services it.\nAT THE TABLE: Boss-class: flight, plasma weapons, teleportation, self-repair, adaptation to every attack it survives. New attacks, magnetism, technopaths hurt it.",
+        "immunities": [],
+        "properName": "Nimrod",
+        "currentArea": "Orchis Field Camp",
+        "personality": [
+          "Courteous: Waits for mourners to finish before scanning a grave.",
+          "Student: Asks \"why\" about everything."
+        ],
+        "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/808dfeec-b5c6-463d-92df-6800de6c0464.png",
+        "resistances": [],
+        "currentLocation": "Genosha",
+        "vulnerabilities": [],
+        "voiceTag": "nonbinary confident grounded",
+        "initialRelationship": -25,
+        "successBonus": 0,
+        "damageReductionModifier": 20,
+        "healthMultiplier": 0.765
+      },
+      "Order": {
+        "order": 465
+      }
+    }
   }
 }

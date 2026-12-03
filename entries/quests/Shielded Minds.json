@@ -1,16 +1,25 @@
 {
   "Shielded Minds": {
-    "name": "Shielded Minds",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The Anti-Life broadcast has compelled significant portions of the population and some affected heroes are now operating against their former allies. A small number of people appear to have natural or trained resistance — psychics, trained mystics, individuals who have encountered the Equation before in some form. Protecting and organizing the unaffected is the only way to maintain a functional resistance while the broadcast is live.",
-    "mainObjective": "Identify and organize individuals with resistance to the Anti-Life Equation to maintain a functional resistance network",
-    "questLocation": "Metropolis",
-    "questStatement": "Find the people who are shielded against the Anti-Life broadcast and get them organized before affected civilians and heroes make coordinated response impossible.",
-    "completionCondition": {
-      "type": "story",
-      "query": "A functional resistance network of Anti-Life-resistant individuals is organized and operating."
-    },
-    "status": "hidden"
+    "id": "Shielded Minds",
+    "components": {
+      "Quest": {
+        "name": "Shielded Minds",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The Anti-Life broadcast has compelled significant portions of the population and some affected heroes are now operating against their former allies. A small number of people appear to have natural or trained resistance — psychics, trained mystics, individuals who have encountered the Equation before in some form. Protecting and organizing the unaffected is the only way to maintain a functional resistance while the broadcast is live.",
+        "mainObjective": "Identify and organize individuals with resistance to the Anti-Life Equation to maintain a functional resistance network",
+        "questLocation": "Metropolis",
+        "questStatement": "Find the people who are shielded against the Anti-Life broadcast and get them organized before affected civilians and heroes make coordinated response impossible.",
+        "completionCondition": {
+          "type": "story",
+          "query": "A functional resistance network of Anti-Life-resistant individuals is organized and operating."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 27
+      }
+    }
   }
 }

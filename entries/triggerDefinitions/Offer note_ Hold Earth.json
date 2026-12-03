@@ -1,25 +1,34 @@
 {
   "Offer note: Hold Earth": {
-    "name": "Offer note: Hold Earth",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Hold Earth",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Hold Earth",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Hold Earth",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Hold Earth",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A GDA emergency channel opens to the party: Viltrumite forces are striking Earth's command, transport and defense infrastructure, and the duty officer asks them to help hold the defense network together. A priority routing code follows. The work is at GDA Headquarters — Pentagon Complex, outside Washington, D.C. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 676
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A GDA emergency channel opens to the party: Viltrumite forces are striking Earth's command, transport and defense infrastructure, and the duty officer asks them to help hold the defense network together. A priority routing code follows. The work is at GDA Headquarters — Pentagon Complex, outside Washington, D.C. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

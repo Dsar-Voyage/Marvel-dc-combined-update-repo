@@ -1,16 +1,25 @@
 {
   "Survive the First Strike": {
-    "name": "Survive the First Strike",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "You reached Viltrum as an unaffiliated outsider just as General Zod began a conquest intended to place the Viltrumite Empire beneath Kryptonian rule.",
-    "mainObjective": "Survive the opening assault and make a first choice",
-    "questLocation": "Viltrum",
-    "questStatement": "Survive Zod's opening strike, secure safety or an escape route, and choose your immediate response.",
-    "completionCondition": {
-      "type": "story",
-      "query": "On Viltrum, the player has survived Zod's opening assault, reached safety, and chosen an immediate response."
-    },
-    "status": "hidden"
+    "id": "Survive the First Strike",
+    "components": {
+      "Quest": {
+        "name": "Survive the First Strike",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "You reached Viltrum as an unaffiliated outsider just as General Zod began a conquest intended to place the Viltrumite Empire beneath Kryptonian rule.",
+        "mainObjective": "Survive the opening assault and make a first choice",
+        "questLocation": "Viltrum",
+        "questStatement": "Survive Zod's opening strike, secure safety or an escape route, and choose your immediate response.",
+        "completionCondition": {
+          "type": "story",
+          "query": "On Viltrum, the player has survived Zod's opening assault, reached safety, and chosen an immediate response."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 164
+      }
+    }
   }
 }

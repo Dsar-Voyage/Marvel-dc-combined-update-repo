@@ -1,25 +1,34 @@
 {
   "Starbolt Array": {
-    "name": "Starbolt Array",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Channel starbolt output through energy projection discipline into controlled beam work and multi-angle rapid fire. Solar reserves last longer under disciplined use than uninhibited bursts. The emotional connection to the output does not disappear; it becomes structural rather than reactive. Peak damage drops slightly compared to full uninhibited burst fire. Damage type: radiant.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Tamaranean"
+    "id": "Starbolt Array",
+    "components": {
+      "Ability": {
+        "name": "Starbolt Array",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Channel starbolt output through energy projection discipline into controlled beam work and multi-angle rapid fire. Solar reserves last longer under disciplined use than uninhibited bursts. The emotional connection to the output does not disappear; it becomes structural rather than reactive. Peak damage drops slightly compared to full uninhibited burst fire. Damage type: radiant.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "GtqFjz4n"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Energy Projection"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Energy Projection"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 420
       }
-    ]
+    }
   }
 }

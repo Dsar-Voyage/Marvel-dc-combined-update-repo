@@ -1,22 +1,31 @@
 {
   "Clock: day off": {
-    "name": "Clock: day off",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "dayTurn",
-        "operator": "equals",
-        "value": true
+    "id": "Clock: day off",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Clock: day off",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "dayTurn",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "dayTurn",
+            "operator": "set",
+            "value": false
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 210
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "dayTurn",
-        "operator": "set",
-        "value": false
-      }
-    ]
+    }
   }
 }

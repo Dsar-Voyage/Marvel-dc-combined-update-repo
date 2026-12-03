@@ -1,39 +1,48 @@
 {
   "Door: home infinity_war": {
-    "name": "Door: home infinity_war",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-realm",
-        "operator": "equals",
-        "value": "Greater New York"
+    "id": "Door: home infinity_war",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Door: home infinity_war",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-realm",
+            "operator": "equals",
+            "value": "Greater New York"
+          },
+          {
+            "type": "read-string",
+            "key": "activeArc",
+            "operator": "regex",
+            "value": "^(due|knock):infinity_war$"
+          },
+          {
+            "type": "read-boolean",
+            "key": "crisisOK",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "lessThanOrEqual",
+            "value": 136
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "go:infinity_war"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "activeArc",
-        "operator": "regex",
-        "value": "^(due|knock):infinity_war$"
-      },
-      {
-        "type": "read-boolean",
-        "key": "crisisOK",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "lessThanOrEqual",
-        "value": 136
+      "Template": {},
+      "Order": {
+        "order": 233
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "go:infinity_war"
-      }
-    ]
+    }
   }
 }

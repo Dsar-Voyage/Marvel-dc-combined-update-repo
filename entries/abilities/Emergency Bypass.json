@@ -1,24 +1,33 @@
 {
   "Emergency Bypass": {
-    "name": "Emergency Bypass",
-    "bonus": 18,
-    "cooldown": 16,
-    "description": "Bridge a damaged circuit, locked safety, jammed door, or failed local control without fully owning the system. Improves a technical bypass under pressure, but restricted systems still need access, tools, or time.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Field Engineer"
+    "id": "Emergency Bypass",
+    "components": {
+      "Ability": {
+        "name": "Emergency Bypass",
+        "bonus": 18,
+        "cooldown": 16,
+        "description": "Bridge a damaged circuit, locked safety, jammed door, or failed local control without fully owning the system. Improves a technical bypass under pressure, but restricted systems still need access, tools, or time.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Field Engineer"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "engineering"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 30,
-        "variable": "engineering"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 20
+      "Template": {},
+      "Order": {
+        "order": 548
       }
-    ]
+    }
   }
 }

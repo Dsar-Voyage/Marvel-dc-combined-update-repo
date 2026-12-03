@@ -1,159 +1,56 @@
 {
   "GDA Headquarters — Pentagon Complex": {
-    "x": 14.9,
-    "y": -41.2,
-    "name": "GDA Headquarters — Pentagon Complex",
-    "areas": {
-      "GDA Medical Bay": {
-        "paths": [
-          "Command Floor",
-          "Containment Level",
-          "Field Operations",
-          "Teleport Bay"
+    "id": "GDA Headquarters — Pentagon Complex",
+    "components": {
+      "Location": {
+        "x": 14.9,
+        "y": -41.2,
+        "name": "GDA Headquarters — Pentagon Complex",
+        "radius": 1,
+        "region": "Washington and Mid-Atlantic Federal Corridor",
+        "factions": [
+          "Global Defense Agency"
         ],
-        "description": "A trauma center built for metahuman-scale injuries. Surgical suites, recovery pods and cybernetic repair stations are staffed by personnel with the highest security clearances. Reinforced beds are bolted down under white surgical lamps, and monitors beep in overlapping rhythms. Staff wear no name badges, only clearance tags.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/80fb6079-ed3a-4ccf-8fcf-7250375b3104.png"
-          }
-        }
-      },
-      "Command Floor": {
-        "paths": [
-          "GDA Research Wing",
-          "Containment Level",
-          "Field Operations",
-          "GDA Medical Bay"
+        "basicInfo": "A vast clandestine command complex buried beneath the Pentagon and connected to secured federal tunnels. Heavy concrete, brushed steel, white illuminated corridors, dark observation glass, biometric checkpoints, military elevators, medical wards, research laboratories, containment levels, and enormous operations chambers filled with blue tactical displays allow the facility to function through invasion, political collapse, or the failure of Earth's strongest defenders.\n\n## LAYOUT\nA clandestine command complex beneath the Pentagon, connected by secured tunnels. Command floor, analysis bays, teleport pads on standby, medical, and holding. Everything is efficient, compartmentalized, and quieter than the volume of activity suggests.\n\n## WHO IS HERE\nGDA agents and analysts, teleport technicians, medical staff, and Cecil Stedman, who is present more often than his schedule implies. Personnel are compartmentalized and most do not know the full scope.\n\n## ACCESS\nClearance issued by Cecil personally or by his designate. Teleport insertion is the normal method of arrival and departure. There is no walking route in for anyone without authorization.\n\n## WHAT YOU CAN DO HERE\nReceive an assignment delivered in the order Cecil wants it received. Access threat assessment nobody else holds. Be deployed instantly. Refuse an order and find out what the GDA does about that. Discover a program you were not read into.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe facility goes deeper than official blueprints. Cecil Stedman runs it from the Command Floor with Donald Ferguson; Sergeant Steel and Brit lead Field Operations; D.A. Sinclair builds Reanimen in the GDA Research Wing; Rus Livingston watches the Containment Level. Sam Lane sits in as D.E.O. liaison. Several self-destruct protocols exist.\n\n## SECRET\nSub-basements hold contingency vaults, prototype weapons and countermeasures for every major hero, from Superman to the Guardians of the Globe. The clue: a requisition for a weapon rated against a Kryptonian-class target.\n\n## PEOPLE\n- Containment Level: Damien Darkblood, Dinosaurus (David Anders), Sequid Prime, The Mauler Twins.\n\n## HOOKS\n- In GDA Field Agent a mission briefing leaves out the fact that the target is a former Guardian.\n- The Mauler Twins offer information for a better cell.\n\n## REGIONAL MAP PLACEMENT\nGDA Headquarters — Pentagon Complex lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth.",
+        "visualTags": [
+          "command floor",
+          "research wing",
+          "containment level",
+          "field operations",
+          "medical bay"
         ],
-        "description": "Cecil Stedman's operational nerve center. Banks of screens track global metahuman activity, threat assessments and asset positions, and their blue glow lights the room. Analysts sit in tiers of consoles facing a central wall map, talking low into headsets, and the room runs on coffee and controlled urgency. Priority alerts sound as a soft double chime. Arriving agents come in along a glass-walled corridor and stand at a briefing rail below the director's desk. The floor is quieter than the volume of work on it suggests.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c9d11fb5-c2ad-41bb-ab30-e6bd6a5a1efa.png"
-          }
-        }
-      },
-      "GDA Research Wing": {
-        "paths": [
-          "Command Floor",
-          "Containment Level"
-        ],
-        "description": "Laboratories where GDA scientists study captured technology, develop countermeasures and maintain classified projects including Reaniman production oversight. Heavy security and ethical compromise share equal floor space. Alien hardware lies on benches under white task lights behind dark glass. Each door opens with a biometric chirp and an armed guard's nod.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/cae8b977-4fd9-4723-92dc-5cb17f4b664e.png"
-          }
-        }
-      },
-      "Field Operations": {
-        "paths": [
-          "Command Floor",
-          "GDA Medical Bay"
-        ],
-        "description": "Deployment staging area with armored transport bays, equipment lockers, briefing stations and rapid-egress tunnels to the surface. Field teams assemble here before insertion. The hall is bare concrete under white light banks, armored trucks parked nose-first toward the tunnel mouths. Agents suit up at long benches while quartermasters check gear against tablets. Briefing stations throw mission maps onto the floor in blue, and locker doors clank over the low talk. Every departure is signed on the board twice.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/9917dc4d-596d-4cce-8603-fe6f1ed0419b.png"
-          }
-        }
-      },
-      "Containment Level": {
-        "paths": [
-          "Command Floor",
-          "GDA Research Wing",
-          "GDA Medical Bay"
-        ],
-        "description": "Reinforced holding cells and observation units for metahuman prisoners, biological samples, alien artifacts and anything too dangerous to store above ground. Each cell is custom-designed for its occupant's capabilities. Dark observation glass faces a white-lit corridor where guards walk slow rounds and door seals hiss. Every door has its own binder of procedures.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a514fb20-a125-43b4-a4ac-acee186fe45e.png"
-          }
-        }
-      },
-      "Teleport Bay": {
-        "paths": [
-          "GDA Medical Bay"
-        ],
-        "description": "Pads held on continuous standby for instant insertion and recovery, with technicians who can move a team anywhere on Earth in seconds and log it before they arrive. The bay is a circular room of brushed steel with six raised pads ringed in blue light, overlooked by a control booth behind dark glass. A countdown tone sounds before each jump, and the air cracks when a team leaves or lands. Technicians call out the clock. Floor stripes show where to stand, and nobody crosses a live ring.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Washington and Mid-Atlantic Federal Corridor",
-    "factions": [
-      "Global Defense Agency"
-    ],
-    "basicInfo": "A vast clandestine command complex buried beneath the Pentagon and connected to secured federal tunnels. Heavy concrete, brushed steel, white illuminated corridors, dark observation glass, biometric checkpoints, military elevators, medical wards, research laboratories, containment levels, and enormous operations chambers filled with blue tactical displays allow the facility to function through invasion, political collapse, or the failure of Earth's strongest defenders.\n\n## LAYOUT\nA clandestine command complex beneath the Pentagon, connected by secured tunnels. Command floor, analysis bays, teleport pads on standby, medical, and holding. Everything is efficient, compartmentalized, and quieter than the volume of activity suggests.\n\n## WHO IS HERE\nGDA agents and analysts, teleport technicians, medical staff, and Cecil Stedman, who is present more often than his schedule implies. Personnel are compartmentalized and most do not know the full scope.\n\n## ACCESS\nClearance issued by Cecil personally or by his designate. Teleport insertion is the normal method of arrival and departure. There is no walking route in for anyone without authorization.\n\n## WHAT YOU CAN DO HERE\nReceive an assignment delivered in the order Cecil wants it received. Access threat assessment nobody else holds. Be deployed instantly. Refuse an order and find out what the GDA does about that. Discover a program you were not read into.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe facility goes deeper than official blueprints. Cecil Stedman runs it from the Command Floor with Donald Ferguson; Sergeant Steel and Brit lead Field Operations; D.A. Sinclair builds Reanimen in the GDA Research Wing; Rus Livingston watches the Containment Level. Sam Lane sits in as D.E.O. liaison. Several self-destruct protocols exist.\n\n## SECRET\nSub-basements hold contingency vaults, prototype weapons and countermeasures for every major hero, from Superman to the Guardians of the Globe. The clue: a requisition for a weapon rated against a Kryptonian-class target.\n\n## PEOPLE\n- Containment Level: Damien Darkblood, Dinosaurus (David Anders), Sequid Prime, The Mauler Twins.\n\n## HOOKS\n- In GDA Field Agent a mission briefing leaves out the fact that the target is a former Guardian.\n- The Mauler Twins offer information for a better cell.\n\n## REGIONAL MAP PLACEMENT\nGDA Headquarters — Pentagon Complex lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth.",
-    "visualTags": [
-      "command floor",
-      "research wing",
-      "containment level",
-      "field operations",
-      "medical bay"
-    ],
-    "npcLevelRange": {
-      "min": 9,
-      "max": 50
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 9,
+          "max": 50
         },
-        "imageUrl": "legacy/location_images/ba22d7fd-75b3-4467-aa29-4660abc6f1ef.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/ba22d7fd-75b3-4467-aa29-4660abc6f1ef.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "GDA Medical Bay": true,
+          "Command Floor": true,
+          "GDA Research Wing": true,
+          "Field Operations": true,
+          "Containment Level": true,
+          "Teleport Bay": true
+        }
+      },
+      "Order": {
+        "order": 247
       }
-    },
-    "initialKnown": true
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Imperial Blade Doctrine": {
-    "name": "Imperial Blade Doctrine",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Shi'ar imperial combat tradition and technical weapon mastery combine as disciplined, formal weapon application with avian physical speed and aggression behind it. Shi'ar warriors apply doctrine rather than improvise; this adds precise weapon angle reading to that framework. Less effective in conditions where imperial military doctrine is inappropriate or alien to the context.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Shi'ar"
+    "id": "Imperial Blade Doctrine",
+    "components": {
+      "Ability": {
+        "name": "Imperial Blade Doctrine",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Shi'ar imperial combat tradition and technical weapon mastery combine as disciplined, formal weapon application with avian physical speed and aggression behind it. Shi'ar warriors apply doctrine rather than improvise; this adds precise weapon angle reading to that framework. Less effective in conditions where imperial military doctrine is inappropriate or alien to the context.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "3PfKN4z8"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Martial Weapon Master"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "melee"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Martial Weapon Master"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "melee"
+      "Template": {},
+      "Order": {
+        "order": 1029
       }
-    ]
+    }
   }
 }

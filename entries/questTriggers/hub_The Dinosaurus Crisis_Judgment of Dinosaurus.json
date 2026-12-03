@@ -1,30 +1,39 @@
 {
   "hub/The Dinosaurus Crisis/Judgment of Dinosaurus": {
-    "name": "hub/The Dinosaurus Crisis/Judgment of Dinosaurus",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Judgment of Dinosaurus"
-      }
-    ],
-    "effects": [
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Dinosaurus Crisis",
-        "objectiveId": "judgment"
+    "id": "hub/The Dinosaurus Crisis/Judgment of Dinosaurus",
+    "components": {
+      "QuestTrigger": {
+        "name": "hub/The Dinosaurus Crisis/Judgment of Dinosaurus",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Judgment of Dinosaurus"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Dinosaurus Crisis",
+            "objectiveId": "judgment"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Dinosaurus Crisis",
+            "objectiveId": "judgment"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Dinosaurus Crisis",
+            "objectiveId": "after"
+          }
+        ]
       },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Dinosaurus Crisis",
-        "objectiveId": "judgment"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Dinosaurus Crisis",
-        "objectiveId": "after"
+      "Template": {},
+      "Order": {
+        "order": 419
       }
-    ]
+    }
   }
 }

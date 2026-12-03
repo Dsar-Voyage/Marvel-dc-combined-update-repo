@@ -1,20 +1,29 @@
 {
   "Resonance Counterstrike": {
-    "name": "Resonance Counterstrike",
-    "bonus": 13,
-    "cooldown": 20,
-    "description": "Read the opponent through reflected sound and return a precisely tuned sonic strike into their balance, armor seam, or held weapon. Sonic resistance still applies. Damage type: sonic.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Radar Combat Method"
+    "id": "Resonance Counterstrike",
+    "components": {
+      "Ability": {
+        "name": "Resonance Counterstrike",
+        "bonus": 13,
+        "cooldown": 20,
+        "description": "Read the opponent through reflected sound and return a precisely tuned sonic strike into their balance, armor seam, or held weapon. Sonic resistance still applies. Damage type: sonic.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Radar Combat Method"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Sonic Mastery"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Sonic Mastery"
+      "Template": {},
+      "Order": {
+        "order": 1036
       }
-    ]
+    }
   }
 }

@@ -1,158 +1,60 @@
 {
   "Lantern Barracks": {
-    "x": 0,
-    "y": 0,
-    "name": "Lantern Barracks",
-    "areas": {
-      "Training Vaults": {
-        "paths": [
-          "Charging Ring",
-          "Mess Concourse"
+    "id": "Lantern Barracks",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Lantern Barracks",
+        "radius": 1,
+        "region": "Corps Barracks Fields",
+        "factions": [
+          "Green Lantern Corps"
         ],
-        "description": "Construct-proofed chambers where recruits learn to hold a shape under pressure. Failure is loud and instructive. Each vault is a bare cube of dark composite with scorch-scarred walls and a viewing window set high in one corner, where drill instructors stand with tablets and say very little. Constructs shatter against the walls with a sound like breaking glass and leave green afterimages for a second or two. Recruits of a dozen species queue outside in their first uniforms. The doors carry a running tally of hours used, and the vaults are rarely idle.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/4bbfb9f5-a9eb-4e39-b756-19fb3c90893d.png"
-          }
-        }
-      },
-      "Charging Ring": {
-        "paths": [
-          "Training Vaults",
-          "Sector Assignment Board"
+        "basicInfo": "A disciplined operational quarter of barracks, response drills, and preparation for deployment across countless worlds. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Reception Hall, Operations Core, Archive Vault, Transit Bay.\n\n## LAYOUT\nConstruct-proofed training vaults, a charging ring where the oath is spoken daily, a sector assignment board checked compulsively, and a vault of rings whose bearers died before a successor was chosen.\n\n## WHO IS HERE\nRecruits, drill instructors, sector officers passing through, and rings that are restless in the vault.\n\n## ACCESS\nRing bearing, or escorted visit. The fallen ring vault is not encouraged.\n\n## WHAT YOU CAN DO HERE\nTrain constructs under pressure. Charge and speak the oath. Read the assignment board. Enter the fallen ring vault and hear that it is not silent.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThis is where cosmic idealism becomes duty rosters. Recruits outnumber trainers, and Kilowog is pushing classes through the Training Vaults faster than he likes because the Sector Assignment Board has gaps. Ring calibration has been unreliable since the Battery's reserve conduit was brought online: a construct flickers, a ring reports a sector ping that turns out to be an echo, a training construct keeps fighting after the drill ends.\n\n## SECRET\nIn the Fallen Ring Vault one ring keeps burning its seal from the inside and pulling toward a candidate the Guardians rejected. The scorch marks on the seal all point the same direction.\n\n## PEOPLE\n- Training Vaults: Kilowog and a rotation of drill instructors from a dozen species.\n- Sector Assignment Board: Tomar-Re and Sodam Yat, who decide postings in practice; recruits checking the board between drills.\n- Recruit Dormitories and Mess Concourse: new Lanterns, homesick, arguing about whose sector is worst.\n\n## HOOKS\n- A Lantern two sectors over asks for backup they should not need, and the board shows nobody free.\n- Kilowog offers to pass a recruit early if they prove judgment, not power, in a construct drill he has rigged to fail.\n\n## SCHEDULE\nThis location runs a fixed timetable. See the world lore entry \"Lantern Barracks — Weekly Schedule\" for the full weekly structure and apply it consistently: scheduled blocks happen whether or not the player attends, absence is noticed by the people whose job it is to notice, and the administrative consequence arrives later rather than immediately.\n\n## REGIONAL MAP PLACEMENT\nLantern Barracks lies in Corps Barracks Fields, on the map of Oa.",
+        "visualTags": [
+          "barracks ring",
+          "emerald armor",
+          "training vaults",
+          "launch pads",
+          "sector maps",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Rows of personal lanterns where rings are recharged and the oath is spoken. It is a chore and a ritual simultaneously. Hundreds of lanterns stand on numbered plinths in a wide circular hall, each glowing a soft green that brightens when a ring is held to it. Every day starts here, with Lanterns of every species reciting at their own pace so the oath overlaps into a low, constant murmur. The hall has no lamps of its own. Newcomers get the plinths nearest the door, where instructors can hear every line.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/670ff813-b046-4115-8fe4-012f2196f6b0.png"
-          }
-        }
-      },
-      "Sector Assignment Board": {
-        "paths": [
-          "Charging Ring",
-          "Fallen Ring Vault"
-        ],
-        "description": "Where Corps postings are issued. A sector is a life sentence of a kind, and everyone reads the board. The board is a curved wall of green light in a high atrium, mapping the sectors in numbered blocks with the names of assigned Lanterns scrolling beneath each one. Postings are read out in front of each class by a sector officer on a raised step, and the hall goes quiet for every name. Lanterns passing through stop to check it, then check again. Recruits tend to read it from the back of the hall, where their faces are harder to see.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/cf858089-4d38-4b94-a3f0-8057add239e5.png"
-          }
-        }
-      },
-      "Fallen Ring Vault": {
-        "paths": [
-          "Sector Assignment Board",
-          "Recruit Dormitories"
-        ],
-        "description": "Storage for rings whose bearers died before a successor was chosen. The rings are restless and the vault is not silent. They rest in small open niches along a narrow, dim hall, each lit only by its own faint green glow. A soft, irregular chiming moves from niche to niche as the rings stir. Visitors are few, and most stop at the threshold.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/0549c3b0-ab1e-4c23-af63-18e135dccdb5.png"
-          }
-        }
-      },
-      "Recruit Dormitories": {
-        "paths": [
-          "Fallen Ring Vault",
-          "Mess Concourse"
-        ],
-        "description": "Shared quarters assigned without regard to species, physiology, or atmosphere, which produces the Corps' first real test of tolerance. Nobody is reassigned for incompatibility. Bunks, tanks and perches share each room under lights set to whatever the occupants can agree on. Atmosphere seals hiss at the doors. Most doors carry notes about noise.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Mess Concourse": {
-        "paths": [
-          "Recruit Dormitories",
-          "Training Vaults"
-        ],
-        "description": "A wide hall serving thousands of biologies badly and equally. Corps friendships form here, sector rivalries surface here, and the food is a standing grievance across ten thousand years. Scuffed composite tables run beneath a ribbed, brightly lit ceiling, and the dispensers are labelled by chemistry rather than cuisine. Trays clatter at every table from the first shift to the last.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Corps Barracks Fields",
-    "factions": [
-      "Green Lantern Corps"
-    ],
-    "basicInfo": "A disciplined operational quarter of barracks, response drills, and preparation for deployment across countless worlds. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Reception Hall, Operations Core, Archive Vault, Transit Bay.\n\n## LAYOUT\nConstruct-proofed training vaults, a charging ring where the oath is spoken daily, a sector assignment board checked compulsively, and a vault of rings whose bearers died before a successor was chosen.\n\n## WHO IS HERE\nRecruits, drill instructors, sector officers passing through, and rings that are restless in the vault.\n\n## ACCESS\nRing bearing, or escorted visit. The fallen ring vault is not encouraged.\n\n## WHAT YOU CAN DO HERE\nTrain constructs under pressure. Charge and speak the oath. Read the assignment board. Enter the fallen ring vault and hear that it is not silent.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThis is where cosmic idealism becomes duty rosters. Recruits outnumber trainers, and Kilowog is pushing classes through the Training Vaults faster than he likes because the Sector Assignment Board has gaps. Ring calibration has been unreliable since the Battery's reserve conduit was brought online: a construct flickers, a ring reports a sector ping that turns out to be an echo, a training construct keeps fighting after the drill ends.\n\n## SECRET\nIn the Fallen Ring Vault one ring keeps burning its seal from the inside and pulling toward a candidate the Guardians rejected. The scorch marks on the seal all point the same direction.\n\n## PEOPLE\n- Training Vaults: Kilowog and a rotation of drill instructors from a dozen species.\n- Sector Assignment Board: Tomar-Re and Sodam Yat, who decide postings in practice; recruits checking the board between drills.\n- Recruit Dormitories and Mess Concourse: new Lanterns, homesick, arguing about whose sector is worst.\n\n## HOOKS\n- A Lantern two sectors over asks for backup they should not need, and the board shows nobody free.\n- Kilowog offers to pass a recruit early if they prove judgment, not power, in a construct drill he has rigged to fail.\n\n## SCHEDULE\nThis location runs a fixed timetable. See the world lore entry \"Lantern Barracks — Weekly Schedule\" for the full weekly structure and apply it consistently: scheduled blocks happen whether or not the player attends, absence is noticed by the people whose job it is to notice, and the administrative consequence arrives later rather than immediately.\n\n## REGIONAL MAP PLACEMENT\nLantern Barracks lies in Corps Barracks Fields, on the map of Oa.",
-    "visualTags": [
-      "barracks ring",
-      "emerald armor",
-      "training vaults",
-      "launch pads",
-      "sector maps",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 7,
-      "max": 58
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 7,
+          "max": 58
         },
-        "imageUrl": "legacy/location_images/931e0d47-3f82-4f86-97c7-e30bbfdef235.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/931e0d47-3f82-4f86-97c7-e30bbfdef235.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Training Vaults": true,
+          "Charging Ring": true,
+          "Sector Assignment Board": true,
+          "Fallen Ring Vault": true,
+          "Recruit Dormitories": true,
+          "Mess Concourse": true
+        }
+      },
+      "Order": {
+        "order": 158
       }
-    },
-    "initialKnown": false
+    }
   }
 }

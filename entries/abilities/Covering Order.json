@@ -1,24 +1,33 @@
 {
   "Covering Order": {
-    "name": "Covering Order",
-    "bonus": 18,
-    "cooldown": 16,
-    "description": "Direct the team into overlapping protection, fire lanes, shields, body placement, or distraction roles so one vulnerable member can act safely. Improves a coordinated defense or rescue action without forcing allies to ignore their own judgment.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Team Tactician"
+    "id": "Covering Order",
+    "components": {
+      "Ability": {
+        "name": "Covering Order",
+        "bonus": 18,
+        "cooldown": 16,
+        "description": "Direct the team into overlapping protection, fire lanes, shields, body placement, or distraction roles so one vulnerable member can act safely. Improves a coordinated defense or rescue action without forcing allies to ignore their own judgment.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Team Tactician"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "leadership"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 30,
-        "variable": "leadership"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 20
+      "Template": {},
+      "Order": {
+        "order": 368
       }
-    ]
+    }
   }
 }

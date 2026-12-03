@@ -1,20 +1,29 @@
 {
   "Gamma Bedrock Colossus": {
-    "name": "Gamma Bedrock Colossus",
-    "bonus": 14,
-    "cooldown": 30,
-    "description": "Drive gamma force through a living stone frame for siege-level impact while risking fractures, radiation leakage, and terrain collapse.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Living Stone Physiology"
+    "id": "Gamma Bedrock Colossus",
+    "components": {
+      "Ability": {
+        "name": "Gamma Bedrock Colossus",
+        "bonus": 14,
+        "cooldown": 30,
+        "description": "Drive gamma force through a living stone frame for siege-level impact while risking fractures, radiation leakage, and terrain collapse.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Living Stone Physiology"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gamma-Enhanced Physiology"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gamma-Enhanced Physiology"
+      "Template": {},
+      "Order": {
+        "order": 985
       }
-    ]
+    }
   }
 }

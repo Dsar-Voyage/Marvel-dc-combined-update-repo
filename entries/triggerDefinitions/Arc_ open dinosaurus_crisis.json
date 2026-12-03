@@ -1,82 +1,91 @@
 {
   "Arc: open dinosaurus_crisis": {
-    "name": "Arc: open dinosaurus_crisis",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "activeArc",
-        "operator": "equals",
-        "value": "go:dinosaurus_crisis"
+    "id": "Arc: open dinosaurus_crisis",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Arc: open dinosaurus_crisis",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "activeArc",
+            "operator": "equals",
+            "value": "go:dinosaurus_crisis"
+          },
+          {
+            "type": "read-string",
+            "key": "dinosaurusArcStage",
+            "operator": "regex",
+            "value": "^(due)?$"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-boolean",
+            "key": "dayTurn",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "1"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Dinosaurus's warning reaches the party now, in this scene: a plan to prevent collapse by causing a catastrophe, with numbers that are hard to argue with. Let the player decide what to do with it."
+          },
+          {
+            "key": "dinosaurusArcActive",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "key": "dinosaurusArcStage",
+            "type": "write-string",
+            "value": "warning",
+            "operator": "set"
+          },
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "Dinosaurus: Necessary Catastrophe"
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "din_ne_warning"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "din_ne_warning"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Weigh Dinosaurus's warning and find what his numbers leave out.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "dinosaurusArcStage",
-        "operator": "regex",
-        "value": "^(due)?$"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-boolean",
-        "key": "dayTurn",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "1"
+      "Template": {},
+      "Order": {
+        "order": 266
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Dinosaurus's warning reaches the party now, in this scene: a plan to prevent collapse by causing a catastrophe, with numbers that are hard to argue with. Let the player decide what to do with it."
-      },
-      {
-        "key": "dinosaurusArcActive",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
-      },
-      {
-        "key": "dinosaurusArcStage",
-        "type": "write-string",
-        "value": "warning",
-        "operator": "set"
-      },
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "Dinosaurus: Necessary Catastrophe"
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "din_ne_warning"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "din_ne_warning"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Weigh Dinosaurus's warning and find what his numbers leave out.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

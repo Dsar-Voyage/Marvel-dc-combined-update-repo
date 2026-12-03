@@ -1,15 +1,24 @@
 {
   "Iron State": {
-    "name": "Iron State",
-    "bonus": 13,
-    "cooldown": 18,
-    "description": "Shift to maximum physical density, dramatically increasing resistance to impact and force while adding devastating weight to your strikes. Movement becomes slower and stealth becomes impossible — you are heavier and louder in this state.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Density Control"
+    "id": "Iron State",
+    "components": {
+      "Ability": {
+        "name": "Iron State",
+        "bonus": 13,
+        "cooldown": 18,
+        "description": "Shift to maximum physical density, dramatically increasing resistance to impact and force while adding devastating weight to your strikes. Movement becomes slower and stealth becomes impossible — you are heavier and louder in this state.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Density Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 65
       }
-    ]
+    }
   }
 }

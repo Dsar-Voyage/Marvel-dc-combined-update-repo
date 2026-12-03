@@ -1,156 +1,58 @@
 {
   "Refuge Ring": {
-    "x": 22,
-    "y": 0,
-    "name": "Refuge Ring",
-    "areas": {
-      "Makeshift Market": {
-        "paths": [
-          "Patched Habitats",
-          "Schooling Deck"
+    "id": "Refuge Ring",
+    "components": {
+      "Location": {
+        "x": 22,
+        "y": 0,
+        "name": "Refuge Ring",
+        "radius": 1,
+        "region": "Vega System",
+        "factions": [],
+        "basicInfo": "A makeshift refuge station of displaced crews, barter economies, and survival politics in orbit around larger wars. Its visible life is shaped by salvage rights, dock favors, cheap repairs, contraband, crew politics, rumors, and survival outside clean jurisdiction, especially around Dock Spine, Trade Row, Back Warrens, Signal Mast.\n\n## LAYOUT\nA makeshift market of people selling what they carried, habitats extended past design capacity, a registry post keeping a list that has outlived several administrations, and a watch mast facing the Vega approaches.\n\n## WHO IS HERE\nRefugees from a dozen failed worlds, registry keepers, volunteer watchers who know exactly what they are watching for, and traders pricing desperation on both sides.\n\n## ACCESS\nOpen. The ring takes people in past the point of safety.\n\n## WHAT YOU CAN DO HERE\nTrade with people who have nothing. Search the registry for a name. Stand watch. Discover the habitats are structurally suspect and continuously occupied anyway.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe ring shelters refugees from a dozen failed worlds past the point of safety. The registry keepers hold the only list of who is alive and where.\n\n## SECRET\nA registry clerk at the Registry Post is selling convoy times to the old occupiers because her family is being held hostage. The Water Reclamation system is also failing faster than reported.\n\n## PEOPLE\n- Registry Post: registry keepers.\n- Makeshift Market: refugees trading what they carried.\n- Watch Mast: volunteer watchers.\n\n## HOOKS\n- A clerk asks a visitor to search for a name.\n- The water runs short.\n\n## REGIONAL MAP PLACEMENT\nRefuge Ring lies in Vega System, on the star map of the Cosmos.",
+        "visualTags": [
+          "ring station",
+          "makeshift markets",
+          "patched habitats",
+          "refuge lights",
+          "crowded corridors",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Trade conducted between people who arrived with nothing and are selling what they carried. Prices reflect desperation on both sides. Goods lie on blankets and upturned crates along a curved corridor under the flat white glare of salvaged strip lights. Haggling runs in many languages at once. Nobody asks where anything came from.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/755aff69-d5dc-493d-9bdf-5cefbaf16563.png"
-          }
-        }
-      },
-      "Patched Habitats": {
-        "paths": [
-          "Makeshift Market",
-          "Registry Post"
-        ],
-        "description": "Living sections extended past design capacity, structurally suspect and continuously occupied. Bulkheads are cut through to join old modules to newer shells, the seams welded, riveted or taped. Hanging sheets divide families, lit amber and blue by whatever lamps they brought. The hull creaks constantly. Every corner is someone's bed at some hour of the ring's day.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c98e15b2-f740-4e99-9d37-04a10616188b.png"
-          }
-        }
-      },
-      "Registry Post": {
-        "paths": [
-          "Patched Habitats",
-          "Watch Mast"
-        ],
-        "description": "Where new arrivals are recorded by whoever is currently keeping the list. The list has outlived several administrations. It lives on a battered terminal and a wall of handwritten sheets, because the power has failed before. One yellow lamp hangs over the desk. Keepers read each new name aloud once, so that someone has heard it.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5a273288-c51c-4e70-a3f1-b69f884b7c8f.png"
-          }
-        }
-      },
-      "Watch Mast": {
-        "paths": [
-          "Registry Post",
-          "Water Reclamation"
-        ],
-        "description": "A lookout facing the Vega approaches, staffed by volunteers who know exactly what they are watching for. A narrow tower of salvaged girders carries a viewing blister patched in squares. Vega's blue-white glare fills half the view, so watchers sit behind tinted visors in four-hour shifts. A hand bell hangs within reach and is never rung as a joke.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/6179298c-358d-4c88-8b10-9e39de9ab786.png"
-          }
-        }
-      },
-      "Water Reclamation": {
-        "paths": [
-          "Watch Mast",
-          "Schooling Deck"
-        ],
-        "description": "The habitat's most critical and least glamorous infrastructure, maintained by volunteers because there is no one else. A failure here empties the ring. Pipes of every gauge run between filter tanks under caged work lamps. The pumps keep a double knock that the whole ring notices only when it stops. Spare parts are hoarded here and nowhere else.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Schooling Deck": {
-        "paths": [
-          "Water Reclamation",
-          "Makeshift Market"
-        ],
-        "description": "Where the ring's children are taught by whoever has the relevant knowledge, in a dozen languages. The curriculum is improvised and the attendance is total. Groups sit on cargo pads under long light panels, gathered around a slate, a screen or an engine part. Four classes talk over one another, and the children learn to follow their own teacher.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Vega System",
-    "factions": [],
-    "basicInfo": "A makeshift refuge station of displaced crews, barter economies, and survival politics in orbit around larger wars. Its visible life is shaped by salvage rights, dock favors, cheap repairs, contraband, crew politics, rumors, and survival outside clean jurisdiction, especially around Dock Spine, Trade Row, Back Warrens, Signal Mast.\n\n## LAYOUT\nA makeshift market of people selling what they carried, habitats extended past design capacity, a registry post keeping a list that has outlived several administrations, and a watch mast facing the Vega approaches.\n\n## WHO IS HERE\nRefugees from a dozen failed worlds, registry keepers, volunteer watchers who know exactly what they are watching for, and traders pricing desperation on both sides.\n\n## ACCESS\nOpen. The ring takes people in past the point of safety.\n\n## WHAT YOU CAN DO HERE\nTrade with people who have nothing. Search the registry for a name. Stand watch. Discover the habitats are structurally suspect and continuously occupied anyway.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe ring shelters refugees from a dozen failed worlds past the point of safety. The registry keepers hold the only list of who is alive and where.\n\n## SECRET\nA registry clerk at the Registry Post is selling convoy times to the old occupiers because her family is being held hostage. The Water Reclamation system is also failing faster than reported.\n\n## PEOPLE\n- Registry Post: registry keepers.\n- Makeshift Market: refugees trading what they carried.\n- Watch Mast: volunteer watchers.\n\n## HOOKS\n- A clerk asks a visitor to search for a name.\n- The water runs short.\n\n## REGIONAL MAP PLACEMENT\nRefuge Ring lies in Vega System, on the star map of the Cosmos.",
-    "visualTags": [
-      "ring station",
-      "makeshift markets",
-      "patched habitats",
-      "refuge lights",
-      "crowded corridors",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 5,
-      "max": 32
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 5,
+          "max": 32
         },
-        "imageUrl": "legacy/location_images/150b5c0f-601d-4df1-9a7c-fcfd917e202e.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/150b5c0f-601d-4df1-9a7c-fcfd917e202e.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Makeshift Market": true,
+          "Patched Habitats": true,
+          "Registry Post": true,
+          "Watch Mast": true,
+          "Water Reclamation": true,
+          "Schooling Deck": true
+        }
+      },
+      "Order": {
+        "order": 83
       }
-    },
-    "initialKnown": false
+    }
   }
 }

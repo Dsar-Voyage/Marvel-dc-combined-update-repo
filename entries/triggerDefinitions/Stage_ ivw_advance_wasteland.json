@@ -1,66 +1,75 @@
 {
   "Stage: ivw_advance_wasteland": {
-    "name": "Stage: ivw_advance_wasteland",
-    "recurring": false,
-    "conditions": [
-      {
-        "key": "invincibleWarActive",
-        "type": "read-boolean",
-        "value": true,
-        "operator": "equals"
+    "id": "Stage: ivw_advance_wasteland",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: ivw_advance_wasteland",
+        "recurring": false,
+        "conditions": [
+          {
+            "key": "invincibleWarActive",
+            "type": "read-boolean",
+            "value": true,
+            "operator": "equals"
+          },
+          {
+            "key": "invincibleWarStage",
+            "type": "read-string",
+            "value": "hunt",
+            "operator": "equals"
+          },
+          {
+            "type": "quests-completed",
+            "value": "Variant Hunt",
+            "operator": "contains"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "5"
+          }
+        ],
+        "effects": [
+          {
+            "key": "invincibleWarStage",
+            "type": "write-string",
+            "value": "wasteland",
+            "operator": "set"
+          },
+          {
+            "type": "known-entity",
+            "value": true,
+            "entity": "Levy Wasteland",
+            "operator": "set"
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "ivw_ne_wasteland"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "ivw_ne_wasteland"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Survive the Levy Wasteland and find the stranded variants.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "key": "invincibleWarStage",
-        "type": "read-string",
-        "value": "hunt",
-        "operator": "equals"
-      },
-      {
-        "type": "quests-completed",
-        "value": "Variant Hunt",
-        "operator": "contains"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "5"
+      "Template": {},
+      "Order": {
+        "order": 290
       }
-    ],
-    "effects": [
-      {
-        "key": "invincibleWarStage",
-        "type": "write-string",
-        "value": "wasteland",
-        "operator": "set"
-      },
-      {
-        "type": "known-entity",
-        "value": true,
-        "entity": "Levy Wasteland",
-        "operator": "set"
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "ivw_ne_wasteland"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "ivw_ne_wasteland"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Survive the Levy Wasteland and find the stranded variants.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

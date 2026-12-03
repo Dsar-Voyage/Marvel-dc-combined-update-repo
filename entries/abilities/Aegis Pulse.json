@@ -1,15 +1,24 @@
 {
   "Aegis Pulse": {
-    "name": "Aegis Pulse",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Release a brief protective wave of force that can blunt incoming damage, catch a dangerous strike, or give yourself or an ally a survivable second.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Energy Projection"
+    "id": "Aegis Pulse",
+    "components": {
+      "Ability": {
+        "name": "Aegis Pulse",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Release a brief protective wave of force that can blunt incoming damage, catch a dangerous strike, or give yourself or an ally a survivable second.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Energy Projection"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 98
       }
-    ]
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Shadow Gate": {
-    "name": "Shadow Gate",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Open a portal inside shadow so the gate itself is visually masked with no ambient light signature on either end. Arrivals emerge in darkness without a visible event; departures vanish into concealment. Useful for transit with no detectable traversal signature. Lighting up either end collapses the shadow masking and reveals the gate to everyone present.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Portal Walking"
+    "id": "Shadow Gate",
+    "components": {
+      "Ability": {
+        "name": "Shadow Gate",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Open a portal inside shadow so the gate itself is visually masked with no ambient light signature on either end. Arrivals emerge in darkness without a visible event; departures vanish into concealment. Useful for transit with no detectable traversal signature. Lighting up either end collapses the shadow masking and reveals the gate to everyone present.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Portal Walking"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Shadow Arts"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "stealth"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Shadow Arts"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "stealth"
+      "Template": {},
+      "Order": {
+        "order": 147
       }
-    ]
+    }
   }
 }

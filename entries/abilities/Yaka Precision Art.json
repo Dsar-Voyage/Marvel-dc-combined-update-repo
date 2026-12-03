@@ -1,25 +1,34 @@
 {
   "Yaka Precision Art": {
-    "name": "Yaka Precision Art",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Apply technical weapon mastery to Centaurian whistling weaponry, transforming instinct-based arrow control into a disciplined precision system. The Yaka arrow becomes predictable at a level outsiders cannot read, with weapon-angle reading applied to sonic trajectories most fighters never account for in defensive calculations. Fails if whistling is disrupted or voice loss takes the control medium offline.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Centaurian"
+    "id": "Yaka Precision Art",
+    "components": {
+      "Ability": {
+        "name": "Yaka Precision Art",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Apply technical weapon mastery to Centaurian whistling weaponry, transforming instinct-based arrow control into a disciplined precision system. The Yaka arrow becomes predictable at a level outsiders cannot read, with weapon-angle reading applied to sonic trajectories most fighters never account for in defensive calculations. Fails if whistling is disrupted or voice loss takes the control medium offline.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "9gALrnD4"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Martial Weapon Master"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "melee"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Martial Weapon Master"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "melee"
+      "Template": {},
+      "Order": {
+        "order": 783
       }
-    ]
+    }
   }
 }

@@ -1,9 +1,18 @@
 {
   "robotics": {
-    "name": "robotics",
-    "type": "utility",
-    "attribute": "intellect",
-    "description": "Used to design, build, repair and program robots, androids and drones, and to know how to shut one down safely, from a warehouse arm to a Doombot.\nNot: flying a drone (drone_operation); artificial minds (artificial_intelligence).\nSimple: freeing a jammed servo on a factory arm, programming a delivery drone's route, finding the kill switch on a commercial robot.\nModerate: patching a damaged Stark rescue robot between waves of an attack, reprogramming a security robot's patrol pattern, building a robot that can map a collapsed tunnel.\nHard: finding the shutdown sequence on a Doombot before it self-destructs, disabling a Sentinel whose builders planned for every obvious shutdown, rebuilding an android's body without disturbing its core.",
-    "startingItems": []
+    "id": "robotics",
+    "components": {
+      "Skill": {
+        "name": "robotics",
+        "type": "utility",
+        "attribute": "intellect",
+        "description": "Used to design, build, repair and program robots, androids and drones, and to know how to shut one down safely, from a warehouse arm to a Doombot.\nNot: flying a drone (drone_operation); artificial minds (artificial_intelligence).\nSimple: freeing a jammed servo on a factory arm, programming a delivery drone's route, finding the kill switch on a commercial robot.\nModerate: patching a damaged Stark rescue robot between waves of an attack, reprogramming a security robot's patrol pattern, building a robot that can map a collapsed tunnel.\nHard: finding the shutdown sequence on a Doombot before it self-destructs, disabling a Sentinel whose builders planned for every obvious shutdown, rebuilding an android's body without disturbing its core.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 99
+      }
+    }
   }
 }

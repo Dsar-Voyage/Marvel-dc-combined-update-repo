@@ -1,33 +1,41 @@
 {
   "Hammerhead": {
-    "name": "Hammerhead",
-    "tier": "strong",
-    "type": "Human",
-    "level": 10,
-    "gender": "male",
-    "faction": "Maggia",
-    "abilities": [
-      "Steel skull: Head-butt cracks walls and armor; arm's length only.",
-      "\nFighting style: Walks in shooting, closes to head-butt range, lets his crew take the losses."
-    ],
-    "basicInfo": "Hammerhead: cybernetic-steel skull faceplate, gangster suit, the bearing of a 1920s-themed mob boss.\nHammerhead, a Maggia boss, runs gambling and protection in Hell's Kitchen like an old-movie gangster. A surgeon rebuilt his shattered skull in steel.\nSpeaking Style: Old-movie mob talk: \"see?\", \"wise guy\", \"capeesh\"; calls enemies \"palooka\".\nOrdinary Day: Breakfast at his social club, collections, cards, an old gangster picture.",
-    "detailType": "detailed",
-    "hiddenInfo": "Identity: Hammerhead; police know his face and record but no name, and he remembers nothing before the beating that broke his skull.\nWants now: Retake the Hell's Kitchen blocks Kingpin took; beat Silvermane to the top.\nHides: Headaches that blind him for minutes.\nLeverage: Money; respect; territory; his crew.\nConnections: Silvermane, his rival; Kingpin, who squeezes him; Daredevil, who breaks his rackets.\nAT THE TABLE: Street level. A steel skull: head-butts that crack walls, head blows shrugged off. A tommy gun, and a crew to lean on.",
-    "immunities": [],
-    "properName": "Hammerhead",
-    "currentArea": "Back-Room Card Club",
-    "personality": [
-      "Movie gangster: Wears pinstripes and quotes old crime pictures.",
-      "Loyal boss: Pays a jailed soldier's family every week.",
-      "Hothead: Starts a gang war over a cheap insult."
-    ],
-    "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/0a928002-e0d3-4142-b0d9-0efa6cf3612f.png",
-    "resistances": [],
-    "currentLocation": "New York City",
-    "vulnerabilities": [],
-    "voiceTag": "male grounded conversational",
-    "initialRelationship": -25,
-    "successBonus": 0,
-    "healthMultiplier": 0.85
+    "id": "Hammerhead",
+    "components": {
+      "NPC": {
+        "name": "Hammerhead",
+        "tier": "strong",
+        "type": "Human",
+        "level": 10,
+        "gender": "male",
+        "faction": "Maggia",
+        "abilities": [
+          "Steel skull: Head-butt cracks walls and armor; arm's length only.",
+          "\nFighting style: Walks in shooting, closes to head-butt range, lets his crew take the losses."
+        ],
+        "basicInfo": "Hammerhead: cybernetic-steel skull faceplate, gangster suit, the bearing of a 1920s-themed mob boss.\nHammerhead, a Maggia boss, runs gambling and protection in Hell's Kitchen like an old-movie gangster. A surgeon rebuilt his shattered skull in steel.\nSpeaking Style: Old-movie mob talk: \"see?\", \"wise guy\", \"capeesh\"; calls enemies \"palooka\".\nOrdinary Day: Breakfast at his social club, collections, cards, an old gangster picture.",
+        "detailType": "detailed",
+        "hiddenInfo": "Identity: Hammerhead; police know his face and record but no name, and he remembers nothing before the beating that broke his skull.\nWants now: Retake the Hell's Kitchen blocks Kingpin took; beat Silvermane to the top.\nHides: Headaches that blind him for minutes.\nLeverage: Money; respect; territory; his crew.\nConnections: Silvermane, his rival; Kingpin, who squeezes him; Daredevil, who breaks his rackets.\nAT THE TABLE: Street level. A steel skull: head-butts that crack walls, head blows shrugged off. A tommy gun, and a crew to lean on.",
+        "immunities": [],
+        "properName": "Hammerhead",
+        "currentArea": "Back-Room Card Club",
+        "personality": [
+          "Movie gangster: Wears pinstripes and quotes old crime pictures.",
+          "Loyal boss: Pays a jailed soldier's family every week.",
+          "Hothead: Starts a gang war over a cheap insult."
+        ],
+        "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/0a928002-e0d3-4142-b0d9-0efa6cf3612f.png",
+        "resistances": [],
+        "currentLocation": "New York City",
+        "vulnerabilities": [],
+        "voiceTag": "male grounded conversational",
+        "initialRelationship": -25,
+        "successBonus": 0,
+        "healthMultiplier": 0.85
+      },
+      "Order": {
+        "order": 255
+      }
+    }
   }
 }

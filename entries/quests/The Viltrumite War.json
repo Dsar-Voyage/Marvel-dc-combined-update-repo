@@ -1,45 +1,34 @@
 {
   "The Viltrumite War": {
-    "name": "The Viltrumite War",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The Coalition of Planets is going to war with the Viltrum Empire, and it needs people who can get close to the front.",
-    "mainObjective": "See the Coalition's war against Viltrum through to the settlement",
-    "questLocation": "Coalition Command Station",
-    "questStatement": "Follow the Viltrumite War from the Coalition's intelligence run to the post-war settlement. If the war reaches Earth, the journal records that too.",
-    "questDesignBrief": "Campaign tracker for the Viltrumite War arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the arc's aftermath scene.",
-    "completionCondition": {
-      "type": "narrative-event-completed",
-      "eventId": "vin_ne_aftermath"
-    },
-    "objectives": {
-      "council": {
-        "id": "council",
-        "text": "Run the Coalition's intelligence task before the war council votes",
-        "status": "active"
+    "id": "The Viltrumite War",
+    "components": {
+      "Quest": {
+        "name": "The Viltrumite War",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The Coalition of Planets is going to war with the Viltrum Empire, and it needs people who can get close to the front.",
+        "mainObjective": "See the Coalition's war against Viltrum through to the settlement",
+        "questLocation": "Coalition Command Station",
+        "questStatement": "Follow the Viltrumite War from the Coalition's intelligence run to the post-war settlement. If the war reaches Earth, the journal records that too.",
+        "questDesignBrief": "Campaign tracker for the Viltrumite War arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the arc's aftermath scene.",
+        "completionCondition": {
+          "type": "narrative-event-completed",
+          "eventId": "vin_ne_aftermath"
+        },
+        "activeObjectiveId": "J3UvTukN",
+        "status": "hidden",
+        "objectives": {
+          "J3UvTukN": true,
+          "ekjOr9r6": true,
+          "earth": true,
+          "viltrum": true,
+          "settlement": true
+        }
       },
-      "front": {
-        "id": "front",
-        "text": "Hold your piece of the Viltrumite War front",
-        "status": "hidden"
-      },
-      "earth": {
-        "id": "earth",
-        "text": "Hold Earth against the Viltrumite strike",
-        "status": "hidden"
-      },
-      "viltrum": {
-        "id": "viltrum",
-        "text": "Take your objective in the Battle for Viltrum",
-        "status": "hidden"
-      },
-      "settlement": {
-        "id": "settlement",
-        "text": "Shape Earth's place in the post-war settlement",
-        "status": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 206
       }
-    },
-    "activeObjectiveId": "council",
-    "status": "hidden"
+    }
   }
 }

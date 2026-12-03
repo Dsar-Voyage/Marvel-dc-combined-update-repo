@@ -1,37 +1,46 @@
 {
   "Stage quests: reign_of_doom terms": {
-    "name": "Stage quests: reign_of_doom terms",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "doomReignStage",
-        "operator": "equals",
-        "value": "terms"
+    "id": "Stage quests: reign_of_doom terms",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage quests: reign_of_doom terms",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "doomReignStage",
+            "operator": "equals",
+            "value": "terms"
+          },
+          {
+            "type": "read-boolean",
+            "key": "doomReignActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "Markovia Says No",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Looker (Emily Briggs) reaches the party from Markovia: Geo-Force refused Doom on live television, Doombots stand at the Border Barracks, and someone at court has hired Symkarian mercenaries. She asks for help she can trust. The work is in Markovia. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Markovia Says No"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "doomReignActive",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "quest-status",
-        "questId": "Markovia Says No",
-        "operator": "equals",
-        "value": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 379
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Looker (Emily Briggs) reaches the party from Markovia: Geo-Force refused Doom on live television, Doombots stand at the Border Barracks, and someone at court has hired Symkarian mercenaries. She asks for help she can trust. The work is in Markovia. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Markovia Says No"
-      }
-    ]
+    }
   }
 }

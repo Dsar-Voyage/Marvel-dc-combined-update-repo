@@ -1,15 +1,24 @@
 {
   "Gale Step": {
-    "name": "Gale Step",
-    "bonus": 13,
-    "cooldown": 14,
-    "description": "Use air pressure and lift to move with abrupt speed, softened landings, and unusually free three-dimensional mobility.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Air Control"
+    "id": "Gale Step",
+    "components": {
+      "Ability": {
+        "name": "Gale Step",
+        "bonus": 13,
+        "cooldown": 14,
+        "description": "Use air pressure and lift to move with abrupt speed, softened landings, and unusually free three-dimensional mobility.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Air Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 21
       }
-    ]
+    }
   }
 }

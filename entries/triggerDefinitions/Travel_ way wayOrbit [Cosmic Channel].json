@@ -1,21 +1,30 @@
 {
   "Travel: way wayOrbit [Cosmic Channel]": {
-    "name": "Travel: way wayOrbit [Cosmic Channel]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Cosmic Channel"
+    "id": "Travel: way wayOrbit [Cosmic Channel]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayOrbit [Cosmic Channel]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Cosmic Channel"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayOrbit",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 915
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayOrbit",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

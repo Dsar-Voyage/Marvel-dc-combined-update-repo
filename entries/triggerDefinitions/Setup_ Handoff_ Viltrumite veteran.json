@@ -1,36 +1,45 @@
 {
   "Setup: Handoff: Viltrumite veteran": {
-    "name": "Setup: Handoff: Viltrumite veteran",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Viltrumite"
+    "id": "Setup: Handoff: Viltrumite veteran",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: Handoff: Viltrumite veteran",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "NiXAhGeX"
+          },
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Adult"
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Viltrumite Campaign Veteran"
+          },
+          {
+            "type": "game-tick",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "Viltrumite Campaign Veteran"
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Adult"
-      },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Viltrumite Campaign Veteran"
-      },
-      {
-        "type": "game-tick",
-        "operator": "lessThanOrEqual",
-        "value": 2
+      "Template": {},
+      "Order": {
+        "order": 156
       }
-    ],
-    "effects": [
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "Viltrumite Campaign Veteran"
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

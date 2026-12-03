@@ -1,51 +1,60 @@
 {
   "Air Control": {
-    "name": "Air Control",
-    "skills": [
-      {
-        "skill": "acrobatics",
-        "modifier": 5
+    "id": "Air Control",
+    "components": {
+      "Trait": {
+        "name": "Air Control",
+        "skills": [
+          {
+            "skill": "acrobatics",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          }
+        ],
+        "abilities": [
+          "Gale Step",
+          "Cutting Gust"
+        ],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "stamina"
+          },
+          {
+            "modifier": 5,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "agility"
+          },
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🌬️ You bend wind, lift, pressure, and motion to your will in an elemental style built for speed, mobility, and evasion.",
+        "resistances": [
+          "sonic",
+          "toxic"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Air reads as freedom with leverage — updrafts under heels, stolen breath, conversations impossible in the wind that arrives on command. It is fast, invisible, and everywhere, which makes restraint the visible skill: tornadoes are easy, gentleness is mastery. Enclosed spaces, vacuum, and toxic atmospheres rewrite the rules; fragile bystanders and loose debris make every gust a choice. Falling is for other people."
       },
-      {
-        "skill": "power_control",
-        "modifier": 3
+      "Template": {},
+      "Order": {
+        "order": 151
       }
-    ],
-    "abilities": [
-      "Gale Step",
-      "Cutting Gust"
-    ],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "stamina"
-      },
-      {
-        "modifier": 5,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "agility"
-      },
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🌬️ You bend wind, lift, pressure, and motion to your will in an elemental style built for speed, mobility, and evasion.",
-    "resistances": [
-      "sonic",
-      "toxic"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Air reads as freedom with leverage — updrafts under heels, stolen breath, conversations impossible in the wind that arrives on command. It is fast, invisible, and everywhere, which makes restraint the visible skill: tornadoes are easy, gentleness is mastery. Enclosed spaces, vacuum, and toxic atmospheres rewrite the rules; fragile bystanders and loose debris make every gust a choice. Falling is for other people."
+    }
   }
 }

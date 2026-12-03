@@ -1,54 +1,63 @@
 {
   "Resume: vin_ne_decisive": {
-    "name": "Resume: vin_ne_decisive",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "vin_ne_decisive",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: vin_ne_decisive",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: vin_ne_decisive",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "vin_ne_decisive",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "vin_ne_decisive"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_vin_ne_decisive",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"The Battle for Viltrum\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "vin_ne_decisive"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_vin_ne_decisive",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "vin_ne_decisive"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_vin_ne_decisive",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 565
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"The Battle for Viltrum\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "vin_ne_decisive"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_vin_ne_decisive",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

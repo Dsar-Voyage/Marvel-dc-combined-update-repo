@@ -1,48 +1,57 @@
 {
   "Offer: Walls Have Politics": {
-    "name": "Offer: Walls Have Politics",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "The Raft"
+    "id": "Offer: Walls Have Politics",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: Walls Have Politics",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "The Raft"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Walls Have Politics",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "offerTok",
+            "operator": "regex",
+            "value": "^(0|1|2|3|4|5|6|7)$"
+          },
+          {
+            "type": "read-string",
+            "key": "lanes",
+            "operator": "regex",
+            "value": "\\|(prison|villain)\\|"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: An older inmate sizes up the party in the common block, tells them every faction inside is testing them, and asks which way they mean to earn standing, through respect, fear or alliance. Eyes from three crews follow the exchange. The work is at The Raft, New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Walls Have Politics"
+          },
+          {
+            "type": "write-string",
+            "key": "offerTok",
+            "operator": "set",
+            "value": ""
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Walls Have Politics",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "read-string",
-        "key": "offerTok",
-        "operator": "regex",
-        "value": "^(0|1|2|3|4|5|6|7)$"
-      },
-      {
-        "type": "read-string",
-        "key": "lanes",
-        "operator": "regex",
-        "value": "\\|(prison|villain)\\|"
+      "Template": {},
+      "Order": {
+        "order": 608
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: An older inmate sizes up the party in the common block, tells them every faction inside is testing them, and asks which way they mean to earn standing, through respect, fear or alliance. Eyes from three crews follow the exchange. The work is at The Raft, New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Walls Have Politics"
-      },
-      {
-        "type": "write-string",
-        "key": "offerTok",
-        "operator": "set",
-        "value": ""
-      }
-    ]
+    }
   }
 }

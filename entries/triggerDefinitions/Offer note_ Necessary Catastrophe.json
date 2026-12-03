@@ -1,25 +1,34 @@
 {
   "Offer note: Necessary Catastrophe": {
-    "name": "Offer note: Necessary Catastrophe",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Necessary Catastrophe",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Necessary Catastrophe",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Necessary Catastrophe",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Necessary Catastrophe",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A GDA liaison brings the party an urgent request now, in this scene: a priority call carries a map of coordinated disruptions spreading from Dinosaurus's network. The ask is to stop, redirect or seize that network before the mass-casualty phase. The work is at GDA Headquarters — Pentagon Complex, Washington, D.C. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 683
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A GDA liaison brings the party an urgent request now, in this scene: a priority call carries a map of coordinated disruptions spreading from Dinosaurus's network. The ask is to stop, redirect or seize that network before the mass-casualty phase. The work is at GDA Headquarters — Pentagon Complex, Washington, D.C. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

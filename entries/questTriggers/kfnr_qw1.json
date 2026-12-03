@@ -1,0 +1,27 @@
+{
+  "kfnr_qw1": {
+    "id": "kfnr_qw1",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Sanctum Debt Collection",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The claimed debt at the Sanctum is resolved: honored, disproven, renegotiated, or refused with the consequences accepted."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Sanctum Debt Collection"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 250
+      }
+    }
+  }
+}

@@ -1,15 +1,24 @@
 {
   "Resonant Strike": {
-    "name": "Resonant Strike",
-    "bonus": 15,
-    "cooldown": 16,
-    "description": "Channel internal force through a blow to hit deeper than muscle alone, disrupting balance and staggering tougher targets. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Chi Mastery"
+    "id": "Resonant Strike",
+    "components": {
+      "Ability": {
+        "name": "Resonant Strike",
+        "bonus": 15,
+        "cooldown": 16,
+        "description": "Channel internal force through a blow to hit deeper than muscle alone, disrupting balance and staggering tougher targets. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Chi Mastery"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 503
       }
-    ]
+    }
   }
 }

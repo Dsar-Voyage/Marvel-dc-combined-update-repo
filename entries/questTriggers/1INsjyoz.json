@@ -1,0 +1,27 @@
+{
+  "1INsjyoz": {
+    "id": "1INsjyoz",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Emma's Warning",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player meets with Emma and either agrees to act, declines, or negotiates a third option"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Emma's Warning"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 127
+      }
+    }
+  }
+}

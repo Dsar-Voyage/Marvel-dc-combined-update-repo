@@ -1,20 +1,29 @@
 {
   "Total-Spectrum Read": {
-    "name": "Total-Spectrum Read",
-    "bonus": 13,
-    "cooldown": 18,
-    "description": "Fuse multiple enhanced senses into a stable combat map, reducing dependence on any one channel and identifying hidden movement without granting perfect omniscience.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Radar Combat Method"
+    "id": "Total-Spectrum Read",
+    "components": {
+      "Ability": {
+        "name": "Total-Spectrum Read",
+        "bonus": 13,
+        "cooldown": 18,
+        "description": "Fuse multiple enhanced senses into a stable combat map, reducing dependence on any one channel and identifying hidden movement without granting perfect omniscience.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Radar Combat Method"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Enhanced Senses"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Enhanced Senses"
+      "Template": {},
+      "Order": {
+        "order": 846
       }
-    ]
+    }
   }
 }

@@ -1,163 +1,59 @@
 {
   "Oblivion Bar": {
-    "x": 0,
-    "y": 0,
-    "name": "Oblivion Bar",
-    "areas": {
-      "Back Hall": {
-        "paths": [
-          "Front Room",
-          "Private Booth",
-          "Oblivion Cellar Door"
+    "id": "Oblivion Bar",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Oblivion Bar",
+        "radius": 1,
+        "region": "Oblivion Bar Alley",
+        "factions": [
+          "Masters of the Mystic Arts"
         ],
-        "description": "A narrower interior route of side rooms, private negotiations, hidden sigils and secondary exits for patrons who know where to look. The hall runs behind the bar under a low beamed ceiling, its dark panelling worn pale where shoulders brush it. Side doors carry small brass numbers and no handles on the outside. Lamps in red glass give just enough light to recognise a face. The card game that has run for decades sits behind one of those doors, and the shuffle of cards carries into the hall. Deals here are struck quietly, and the doorways are not for lingering.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/87a49c11-a6a8-4283-b5b7-e8583b9b5449.png"
-          }
-        }
-      },
-      "Front Room": {
-        "paths": [
-          "Back Hall",
-          "Upper Booths",
-          "Oblivion Cellar Door"
+        "basicInfo": "A hidden extradimensional tavern and magical refuge masked from ordinary sight, serving as a gathering point, safehouse, and meeting ground for mystics, occult operatives, and those who survive the stranger edges of reality. The Oblivion Bar feels welcoming only in the way old dangerous places do, full of old wood, impossible corners, whispered names, and the understanding that everyone inside has seen something they should not have.\n\n## LAYOUT\nA hidden extradimensional tavern masked from ordinary sight — a long room, a bar, and doors that open onto wherever the patron came from. Neutrality is structural rather than policed.\n\n## WHO IS HERE\nPractitioners, entities, and refugees of the magical world under truce. The bartender enforces nothing and nothing needs enforcing.\n\n## ACCESS\nKnowing how to find it, which is the entire security model. Anyone who can reach it is admitted.\n\n## WHAT YOU CAN DO HERE\nMeet an enemy under absolute truce. Gather information from people who would not speak elsewhere. Broker something. Break the neutrality and discover what the establishment does about it.\n\n## PRESSURE\nNeutrality is absolute and enforced by the establishment itself on people who could level cities. Nobody has needed it explained. The truce is why this place is valuable and why breaking it is unforgivable.\n\n## ORDINARY LIFE\nUnderneath the extradimensional strangeness it is a good bar. The drinks are excellent and occasionally impossible. Practitioners come here to unwind rather than transact: to complain about apprentices, argue theory, mark a colleague's passing, or sit somewhere nothing can find them. There is a card game that has run for decades. A character with standing in the magical world can simply be a regular, and the company is warm in a way the rest of that world rarely is.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Oblivion Bar is safest as neutral ground; any power that tries to own it invites retaliation from the bar itself. The truce has been tested twice this season by patrons pushed by an old debt now being collected across the occult houses.\n\n## SECRET\nThe Shadowpact meets in the Back Hall and wants the debt settled quietly, even if that means handing John Constantine to his creditor. Their table always has one chair too many.\n\n## PEOPLE\n- Front Room: Zatanna, regulars, the card game that has run for decades.\n- Private Booth: Madame Xanadu (Nimue Inwudu), reading cards for anyone who sits.\n- Back Hall and Upper Booths: Shadowpact members, brokers, and entities that are not people.\n- Ward Chamber and Oblivion Cellar Door: the bar's own wards, which no one tends because they do not need tending.\n\n## HOOKS\n- A patron draws a weapon, and the bar answers in front of everyone.\n- Madame Xanadu turns a card and asks a stranger to sit down.\n\n## REGIONAL MAP PLACEMENT\nOblivion Bar lies in Oblivion Bar Alley, on the map of The Crossroads.",
+        "visualTags": [
+          "hidden tavern",
+          "old dark wood",
+          "occult sigils",
+          "dim candlelight",
+          "private booths",
+          "warded cellar",
+          "mystic safehouse",
+          "impossible interior geometry"
         ],
-        "description": "A low-lit public chamber of heavy tables, quiet conversations, warded bottle shelves and constant watchfulness behind casual posture. A long bar of scarred oak runs under shelves of bottles, some glowing faintly, some labelled in dead alphabets. Doors in the far wall creak open onto wherever each patron came from, and a gust of rain or desert heat sometimes crosses the floor. Practitioners and entities drink side by side under a truce nobody needs explained. Prices are spoken aloud at the bar, where the whole room can hear them.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/03f939cd-4060-4985-9c36-5557c029fdd8.png"
-          }
-        }
-      },
-      "Oblivion Cellar Door": {
-        "paths": [
-          "Front Room",
-          "Back Hall",
-          "Ward Chamber"
-        ],
-        "description": "A reinforced descent into the bar's lower storage and emergency shelter spaces, protected by seals older than the building itself. An iron-banded trapdoor behind the bar is ringed with carved seals that glow dull red at a touch, and its hinges groan loud enough to turn heads. Stone steps lead down to barrel vaults and shelter rooms stocked with blankets and candles.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/2c6fd928-805a-44d9-a564-68c8887e80f1.png"
-          }
-        }
-      },
-      "Upper Booths": {
-        "paths": [
-          "Front Room",
-          "Private Booth"
-        ],
-        "description": "A raised seating gallery of shadowed alcoves, long memory, and old magical politics conducted in near-whispers. A narrow stair climbs to a mezzanine of high-backed booths over the main floor, each lit by one candle. Regulars keep the same booth for decades. The floorboards creak under anyone who stops to listen.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/eb0ecb48-1f33-4cac-80d5-4f76e7938dd4.png"
-          }
-        }
-      },
-      "Ward Chamber": {
-        "paths": [
-          "Private Booth",
-          "Oblivion Cellar Door"
-        ],
-        "description": "A hidden lower chamber of occult protections, emergency circles, artifact lockers and the last-resort defenses that keep the place standing. The floor is a single slab of dark stone cut with three concentric circles, inlaid with silver that brightens when a ward is raised. Tall iron candle stands give the only light, and the flames lean inward while the circles are active. A low ringing, like a wet finger on a glass rim, fills the room while the wards are up. The bar loans the room on terms, chalked on a slate by the door before anything starts.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/047c35e7-48b5-4b0a-ad16-83f3906ed3bf.png"
-          }
-        }
-      },
-      "Private Booth": {
-        "paths": [
-          "Back Hall",
-          "Upper Booths",
-          "Ward Chamber"
-        ],
-        "description": "A screened meeting nook used for confidential bargains, tactical briefings, and the kind of talk that should not carry across a room. Heavy green velvet closes off a small table and two padded benches under a shaded wall lamp. Sigils stitched into the hem swallow sound, so the bar's noise vanishes once the curtain falls. A brass bell on the table calls for service.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/b5ac59b9-c552-4061-a841-314550db29d5.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Oblivion Bar Alley",
-    "factions": [
-      "Masters of the Mystic Arts"
-    ],
-    "basicInfo": "A hidden extradimensional tavern and magical refuge masked from ordinary sight, serving as a gathering point, safehouse, and meeting ground for mystics, occult operatives, and those who survive the stranger edges of reality. The Oblivion Bar feels welcoming only in the way old dangerous places do, full of old wood, impossible corners, whispered names, and the understanding that everyone inside has seen something they should not have.\n\n## LAYOUT\nA hidden extradimensional tavern masked from ordinary sight — a long room, a bar, and doors that open onto wherever the patron came from. Neutrality is structural rather than policed.\n\n## WHO IS HERE\nPractitioners, entities, and refugees of the magical world under truce. The bartender enforces nothing and nothing needs enforcing.\n\n## ACCESS\nKnowing how to find it, which is the entire security model. Anyone who can reach it is admitted.\n\n## WHAT YOU CAN DO HERE\nMeet an enemy under absolute truce. Gather information from people who would not speak elsewhere. Broker something. Break the neutrality and discover what the establishment does about it.\n\n## PRESSURE\nNeutrality is absolute and enforced by the establishment itself on people who could level cities. Nobody has needed it explained. The truce is why this place is valuable and why breaking it is unforgivable.\n\n## ORDINARY LIFE\nUnderneath the extradimensional strangeness it is a good bar. The drinks are excellent and occasionally impossible. Practitioners come here to unwind rather than transact: to complain about apprentices, argue theory, mark a colleague's passing, or sit somewhere nothing can find them. There is a card game that has run for decades. A character with standing in the magical world can simply be a regular, and the company is warm in a way the rest of that world rarely is.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Oblivion Bar is safest as neutral ground; any power that tries to own it invites retaliation from the bar itself. The truce has been tested twice this season by patrons pushed by an old debt now being collected across the occult houses.\n\n## SECRET\nThe Shadowpact meets in the Back Hall and wants the debt settled quietly, even if that means handing John Constantine to his creditor. Their table always has one chair too many.\n\n## PEOPLE\n- Front Room: Zatanna, regulars, the card game that has run for decades.\n- Private Booth: Madame Xanadu (Nimue Inwudu), reading cards for anyone who sits.\n- Back Hall and Upper Booths: Shadowpact members, brokers, and entities that are not people.\n- Ward Chamber and Oblivion Cellar Door: the bar's own wards, which no one tends because they do not need tending.\n\n## HOOKS\n- A patron draws a weapon, and the bar answers in front of everyone.\n- Madame Xanadu turns a card and asks a stranger to sit down.\n\n## REGIONAL MAP PLACEMENT\nOblivion Bar lies in Oblivion Bar Alley, on the map of The Crossroads.",
-    "visualTags": [
-      "hidden tavern",
-      "old dark wood",
-      "occult sigils",
-      "dim candlelight",
-      "private booths",
-      "warded cellar",
-      "mystic safehouse",
-      "impossible interior geometry"
-    ],
-    "npcLevelRange": {
-      "min": 5,
-      "max": 48
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 5,
+          "max": 48
         },
-        "imageUrl": "legacy/location_images/9df42f1a-852e-49fb-bbe6-570f76213c09.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/9df42f1a-852e-49fb-bbe6-570f76213c09.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Back Hall": true,
+          "Front Room": true,
+          "Oblivion Cellar Door": true,
+          "Upper Booths": true,
+          "Ward Chamber": true,
+          "Private Booth": true
+        }
+      },
+      "Order": {
+        "order": 106
       }
-    },
-    "initialKnown": true
+    }
   }
 }

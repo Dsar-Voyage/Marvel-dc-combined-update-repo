@@ -1,25 +1,34 @@
 {
   "Hive Signal Burst": {
-    "name": "Hive Signal Burst",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Extend your Brood hive-sense through trained psionic amplification: broadcasting collective awareness across a wider radius, reading multiple targets simultaneously, or projecting a signal that triggers disorientation in minds not shielded against Brood frequency. Urban interference and psionic shielding both narrow the effective radius rapidly.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Brood"
+    "id": "Hive Signal Burst",
+    "components": {
+      "Ability": {
+        "name": "Hive Signal Burst",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Extend your Brood hive-sense through trained psionic amplification: broadcasting collective awareness across a wider radius, reading multiple targets simultaneously, or projecting a signal that triggers disorientation in minds not shielded against Brood frequency. Urban interference and psionic shielding both narrow the effective radius rapidly.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "rBuWKkxs"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Psionics"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "psionics"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Psionics"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "psionics"
+      "Template": {},
+      "Order": {
+        "order": 656
       }
-    ]
+    }
   }
 }

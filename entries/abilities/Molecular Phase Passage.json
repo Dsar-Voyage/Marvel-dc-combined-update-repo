@@ -1,20 +1,29 @@
 {
   "Molecular Phase Passage": {
-    "name": "Molecular Phase Passage",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Analyze and temporarily loosen an inorganic barrier's molecular structure to pass through without granting unrestricted phasing.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Intangibility"
+    "id": "Molecular Phase Passage",
+    "components": {
+      "Ability": {
+        "name": "Molecular Phase Passage",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Analyze and temporarily loosen an inorganic barrier's molecular structure to pass through without granting unrestricted phasing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Intangibility"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Molecular Transmutation"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Molecular Transmutation"
+      "Template": {},
+      "Order": {
+        "order": 1033
       }
-    ]
+    }
   }
 }

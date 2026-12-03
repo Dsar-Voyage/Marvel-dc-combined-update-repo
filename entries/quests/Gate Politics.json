@@ -1,17 +1,26 @@
 {
   "Gate Politics": {
-    "name": "Gate Politics",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Something came through a Krakoa gate that shouldn't have. The island is in lockdown and no one is saying what it was.",
-    "mainObjective": "Investigate the gate lockdown on Krakoa",
-    "questLocation": "Krakoa",
-    "questStatement": "Find out why the gate is locked and what came through it.",
-    "questDesignBrief": "Arc-branch visibility quest. The answer can be reported to the Council, hidden for a civilian reason, given to the splinter faction, traded for protection, or used to prevent a panic. Make each path visibly alter who trusts the player, who watches them, and which later Krakoan doors open or close.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The nature of the gate incident is determined and reported to the Council or the relevant X-Men"
-    },
-    "status": "hidden"
+    "id": "Gate Politics",
+    "components": {
+      "Quest": {
+        "name": "Gate Politics",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Something came through a Krakoa gate that shouldn't have. The island is in lockdown and no one is saying what it was.",
+        "mainObjective": "Investigate the gate lockdown on Krakoa",
+        "questLocation": "Krakoa",
+        "questStatement": "Find out why the gate is locked and what came through it.",
+        "questDesignBrief": "Arc-branch visibility quest. The answer can be reported to the Council, hidden for a civilian reason, given to the splinter faction, traded for protection, or used to prevent a panic. Make each path visibly alter who trusts the player, who watches them, and which later Krakoan doors open or close.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The nature of the gate incident is determined and reported to the Council or the relevant X-Men"
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 16
+      }
+    }
   }
 }

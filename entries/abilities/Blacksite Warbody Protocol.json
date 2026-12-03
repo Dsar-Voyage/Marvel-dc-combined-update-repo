@@ -1,20 +1,29 @@
 {
   "Blacksite Warbody Protocol": {
-    "name": "Blacksite Warbody Protocol",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Combine disciplined combat doctrine with cybernetic targeting and restraint procedures for precise high-force engagements.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Super-Soldier Training"
+    "id": "Blacksite Warbody Protocol",
+    "components": {
+      "Ability": {
+        "name": "Blacksite Warbody Protocol",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Combine disciplined combat doctrine with cybernetic targeting and restraint procedures for precise high-force engagements.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Super-Soldier Training"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Reanimen Augmentation"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Reanimen Augmentation"
+      "Template": {},
+      "Order": {
+        "order": 1084
       }
-    ]
+    }
   }
 }

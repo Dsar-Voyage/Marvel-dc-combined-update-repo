@@ -1,14 +1,23 @@
 {
   "inv_ne_flaxan_breach": {
-    "beats": "A Flaxan invasion portal opens in a major city, in New York City unless the story has placed it elsewhere, over a plaza, a rail terminus or a rooftop above a school, and armoured soldiers pour through in a wave that has aged decades since the last frame. The Flaxan time differential makes the invaders unpredictable: soldiers who were teenagers when the portal opened are middle-aged by the second minute, commanders are dying in view of their troops from age Earth has never inflicted this fast, and the survivors press the attack anyway because slowing down costs them lifespan they cannot spare. The response is still improvised: a police perimeter, evacuation on the wrong sides of the plaza, one hero already on scene without backup. The portal needs to be closed and the Flaxan forces need to be routed, and neither task alone is enough. Show one moment where the time differential turns a soldier into someone who cannot be fought in the register anyone expected. Unless someone changes it, the wave reaches the evacuation line and the portal holds open behind it.\n\nA hero or team party is on scene or arrives while the response is still improvised and becomes the backup the lone hero lacks. An agency or government party takes over the police perimeter with GDA sensors reading the portal. A civilian or street-level party is caught on the wrong side of the plaza. A cosmic or technical party can read the portal itself. A party elsewhere sees the distortion over the skyline and on the news, and enters this scene when it chooses to go toward the portal.\n\nThe event is complete when the portal is closed, the Flaxan forces are routed or held, and the human cost on both sides, Flaxan and civilian, has been dealt with.",
-    "title": "Flaxan Dimensional Incursion",
-    "targetTurns": 24,
-    "onCompleteEffects": [
-      {
-        "type": "quest-init",
-        "value": "Flaxan Dimensional Breach",
-        "operator": "set"
+    "id": "inv_ne_flaxan_breach",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "A Flaxan invasion portal opens in a major city, in New York City unless the story has placed it elsewhere, over a plaza, a rail terminus or a rooftop above a school, and armoured soldiers pour through in a wave that has aged decades since the last frame. The Flaxan time differential makes the invaders unpredictable: soldiers who were teenagers when the portal opened are middle-aged by the second minute, commanders are dying in view of their troops from age Earth has never inflicted this fast, and the survivors press the attack anyway because slowing down costs them lifespan they cannot spare. The response is still improvised: a police perimeter, evacuation on the wrong sides of the plaza, one hero already on scene without backup. The portal needs to be closed and the Flaxan forces need to be routed, and neither task alone is enough. Show one moment where the time differential turns a soldier into someone who cannot be fought in the register anyone expected. Unless someone changes it, the wave reaches the evacuation line and the portal holds open behind it.\n\nA hero or team party is on scene or arrives while the response is still improvised and becomes the backup the lone hero lacks. An agency or government party takes over the police perimeter with GDA sensors reading the portal. A civilian or street-level party is caught on the wrong side of the plaza. A cosmic or technical party can read the portal itself. A party elsewhere sees the distortion over the skyline and on the news, and enters this scene when it chooses to go toward the portal.\n\nThe event is complete when the portal is closed, the Flaxan forces are routed or held, and the human cost on both sides, Flaxan and civilian, has been dealt with.",
+        "title": "Flaxan Dimensional Incursion",
+        "targetTurns": 24,
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "value": "Flaxan Dimensional Breach",
+            "operator": "set"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 27
       }
-    ]
+    }
   }
 }

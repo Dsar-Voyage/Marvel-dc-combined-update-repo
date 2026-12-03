@@ -1,48 +1,57 @@
 {
   "Fire Control": {
-    "name": "Fire Control",
-    "skills": [
-      {
-        "skill": "intimidation",
-        "modifier": 4
+    "id": "Fire Control",
+    "components": {
+      "Trait": {
+        "name": "Fire Control",
+        "skills": [
+          {
+            "skill": "intimidation",
+            "modifier": 4
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          }
+        ],
+        "abilities": [
+          "Ember Cast",
+          "Flame Jet"
+        ],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          },
+          {
+            "modifier": 1,
+            "attribute": "presence"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🔥 Heat, flame, and combustion are your specialty, and you shape fire to put aggressive pressure on the environment around you.",
+        "resistances": [
+          "fire"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "cold"
+        ],
+        "traitNarrativeEffects": "Fire narrates as appetite — heat shimmer before flame, oxygen thinning in closed rooms, the roar that answers anger. Control is the entire discipline; fear and fury widen the burn. Costs are collateral, smoke, and the way crowds remember arsonists faster than heroes. Water, foam, vacuum, and rain are honest problems. Nothing tests the power like someone trapped behind the thing it does best."
       },
-      {
-        "skill": "power_control",
-        "modifier": 3
+      "Template": {},
+      "Order": {
+        "order": 237
       }
-    ],
-    "abilities": [
-      "Ember Cast",
-      "Flame Jet"
-    ],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      },
-      {
-        "modifier": 1,
-        "attribute": "presence"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🔥 Heat, flame, and combustion are your specialty, and you shape fire to put aggressive pressure on the environment around you.",
-    "resistances": [
-      "fire"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "cold"
-    ],
-    "traitNarrativeEffects": "Fire narrates as appetite — heat shimmer before flame, oxygen thinning in closed rooms, the roar that answers anger. Control is the entire discipline; fear and fury widen the burn. Costs are collateral, smoke, and the way crowds remember arsonists faster than heroes. Water, foam, vacuum, and rain are honest problems. Nothing tests the power like someone trapped behind the thing it does best."
+    }
   }
 }

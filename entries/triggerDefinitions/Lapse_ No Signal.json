@@ -1,30 +1,39 @@
 {
   "Lapse: No Signal": {
-    "name": "Lapse: No Signal",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "brainiacArcStage",
-        "operator": "equals",
-        "value": "lapsed"
+    "id": "Lapse: No Signal",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lapse: No Signal",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "brainiacArcStage",
+            "operator": "equals",
+            "value": "lapsed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "No Signal",
+            "operator": "equals",
+            "value": "accepted"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"No Signal\" is over: the Brainiac Collection ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+          },
+          {
+            "type": "quest-complete",
+            "questId": "No Signal"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "No Signal",
-        "operator": "equals",
-        "value": "accepted"
+      "Template": {},
+      "Order": {
+        "order": 384
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"No Signal\" is over: the Brainiac Collection ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
-      },
-      {
-        "type": "quest-complete",
-        "questId": "No Signal"
-      }
-    ]
+    }
   }
 }

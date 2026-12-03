@@ -1,158 +1,60 @@
 {
   "Bifrost Gate": {
-    "x": 0,
-    "y": 0,
-    "name": "Bifrost Gate",
-    "areas": {
-      "Rainbow Terminus": {
-        "paths": [
-          "Heimdall Watch",
-          "Quarantine Hold"
+    "id": "Bifrost Gate",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Bifrost Gate",
+        "radius": 1,
+        "region": "Bifrost Span",
+        "factions": [
+          "Asgardians"
         ],
-        "description": "The bridge's Asgardian anchor, where travellers arrive at speed and are stopped by architecture rather than guards. It ends on a gold-paved apron against a curved wall of rune-cut stone, cracked where arrivals have struck it. Each landing brings a thunderclap and a wash of shifting colour before gate wardens step forward. The stonework has taken worse.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/72e2d74d-be9b-4075-a7f8-a21fef036cb1.png"
-          }
-        }
-      },
-      "Heimdall Watch": {
-        "paths": [
-          "Rainbow Terminus",
-          "Realm Manifest"
+        "basicInfo": "The heavily guarded threshold where realm-travel, military passage, and sacred infrastructure converge. Its visible life is shaped by mythic law, warrior custom, divine court politics, feasting, prophecy, vault security, and old oaths that still bind present action, especially around Dock Ring, Trade Deck, Crew Quarter, Signal Spire.\n\n## LAYOUT\nThe rainbow terminus where travelers arrive at speed and are stopped by architecture, a watch post surveying the Nine Realms, a manifest hall recording crossings, and a traveler hall for those waiting.\n\n## WHO IS HERE\nThe Watcher, gate wardens, envoys, and mortals who arrived by accident and are being treated extremely well while being examined.\n\n## ACCESS\nBifrost transit or other routes, which are known and considered rude. All crossings are logged and unlogged travel is always noticed.\n\n## WHAT YOU CAN DO HERE\nTravel between realms. Consult the manifest on who went where and with whose leave. Be greeted by name by someone who saw you before you departed. Arrive unannounced and become a matter of record.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Gate is Asgard's weakest point and therefore its most guarded. Heimdall watches from Heimdall Watch. Malekith, king of the Dark Elves, has arrived under an envoy's truce and waits on the Rainbow Terminus, with Skurge, the Enchantress's devoted executioner, watching him. Beta Ray Bill, a Korbinite warrior and friend of Asgard, is also at the terminus and does not trust the truce.\n\n## SECRET\nThe Realm Manifest records one crossing that Heimdall did not see. It was veiled by the Enchantress's magic, and whoever came through is still in Asgard.\n\n## PEOPLE\n- Heimdall Watch: Heimdall.\n- Rainbow Terminus: Sif, Beta Ray Bill, Malekith and Skurge.\n- Realm Manifest and Traveller Hall: gate wardens and waiting envoys.\n\n## HOOKS\n- Malekith demands to be received.\n- Heimdall asks a visitor whom he did not see arrive.\n\n## REGIONAL MAP PLACEMENT\nBifrost Gate lies in Bifrost Span, on the map of Asgard.",
+        "visualTags": [
+          "rainbow bridge",
+          "gate towers",
+          "watch posts",
+          "transit causeway",
+          "cosmic sky",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "From this observation post the Nine Realms are surveyed. The chamber is gold from base to dome, its floor engraved with a chart of the realms around the raised step where the Watcher stands. The bridge's colours play overhead and its low roar comes through the walls. The Watcher sees arrivals before they depart and greets some by name.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/985eddf5-bddc-4917-9e64-b1ab2898a029.png"
-          }
-        }
-      },
-      "Realm Manifest": {
-        "paths": [
-          "Heimdall Watch",
-          "Traveller Hall"
-        ],
-        "description": "Where crossings are recorded: who went where, when, and with whose leave. Scribes at bronze lecterns copy the gate wardens' reports into bound ledgers by lamplight, and the scratch of their pens rarely stops. Older volumes fill shelves up into the vault. Every entry is signed by two hands. Unlogged travel is possible and always noticed.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c6b1cea8-d25b-4b75-97ae-f44dda66aebd.png"
-          }
-        }
-      },
-      "Traveller Hall": {
-        "paths": [
-          "Realm Manifest",
-          "Observatory Rim"
-        ],
-        "description": "Envoys, petitioners and mortals who arrived by accident wait in this hall. Fur-draped benches line a long hearth, and attendants bring bread and filled cups along with polite questions. Talk runs low in a dozen languages. The seats nearest the fire go first to whoever looks most lost. The hospitality is genuine and the scrutiny is total.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/b829dfb7-335f-4f2e-a5f8-cd86d796bc13.png"
-          }
-        }
-      },
-      "Observatory Rim": {
-        "paths": [
-          "Traveller Hall",
-          "Quarantine Hold"
-        ],
-        "description": "The outer edge of the gate structure, open to the void, where the bridge's mechanism is visible and its operators work. Bronze rings as tall as towers turn beside the walkway, each locking into place with a deep note. Beyond the lip there is only starlit dark. Falling from here is survivable for Asgardians and nobody else.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Quarantine Hold": {
-        "paths": [
-          "Observatory Rim",
-          "Rainbow Terminus"
-        ],
-        "description": "A warded chamber for arrivals that require examination before entry, whether by illness, curse or claim. Rune circles in the pale stone floor glow faint blue around each cot and chime when crossed. Healers and rune-readers visit in turn, and the door has no inside handle. Detention here is polite, indefinite and entirely at the Watcher's discretion.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Bifrost Span",
-    "factions": [
-      "Asgardians"
-    ],
-    "basicInfo": "The heavily guarded threshold where realm-travel, military passage, and sacred infrastructure converge. Its visible life is shaped by mythic law, warrior custom, divine court politics, feasting, prophecy, vault security, and old oaths that still bind present action, especially around Dock Ring, Trade Deck, Crew Quarter, Signal Spire.\n\n## LAYOUT\nThe rainbow terminus where travelers arrive at speed and are stopped by architecture, a watch post surveying the Nine Realms, a manifest hall recording crossings, and a traveler hall for those waiting.\n\n## WHO IS HERE\nThe Watcher, gate wardens, envoys, and mortals who arrived by accident and are being treated extremely well while being examined.\n\n## ACCESS\nBifrost transit or other routes, which are known and considered rude. All crossings are logged and unlogged travel is always noticed.\n\n## WHAT YOU CAN DO HERE\nTravel between realms. Consult the manifest on who went where and with whose leave. Be greeted by name by someone who saw you before you departed. Arrive unannounced and become a matter of record.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Gate is Asgard's weakest point and therefore its most guarded. Heimdall watches from Heimdall Watch. Malekith, king of the Dark Elves, has arrived under an envoy's truce and waits on the Rainbow Terminus, with Skurge, the Enchantress's devoted executioner, watching him. Beta Ray Bill, a Korbinite warrior and friend of Asgard, is also at the terminus and does not trust the truce.\n\n## SECRET\nThe Realm Manifest records one crossing that Heimdall did not see. It was veiled by the Enchantress's magic, and whoever came through is still in Asgard.\n\n## PEOPLE\n- Heimdall Watch: Heimdall.\n- Rainbow Terminus: Sif, Beta Ray Bill, Malekith and Skurge.\n- Realm Manifest and Traveller Hall: gate wardens and waiting envoys.\n\n## HOOKS\n- Malekith demands to be received.\n- Heimdall asks a visitor whom he did not see arrive.\n\n## REGIONAL MAP PLACEMENT\nBifrost Gate lies in Bifrost Span, on the map of Asgard.",
-    "visualTags": [
-      "rainbow bridge",
-      "gate towers",
-      "watch posts",
-      "transit causeway",
-      "cosmic sky",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 8,
-      "max": 55
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 8,
+          "max": 55
         },
-        "imageUrl": "legacy/location_images/ade8610d-367a-47fd-ac5d-4b7e77b70c98.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/ade8610d-367a-47fd-ac5d-4b7e77b70c98.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Rainbow Terminus": true,
+          "Heimdall Watch": true,
+          "Realm Manifest": true,
+          "Traveller Hall": true,
+          "Observatory Rim": true,
+          "Quarantine Hold": true
+        }
+      },
+      "Order": {
+        "order": 88
       }
-    },
-    "initialKnown": false
+    }
   }
 }

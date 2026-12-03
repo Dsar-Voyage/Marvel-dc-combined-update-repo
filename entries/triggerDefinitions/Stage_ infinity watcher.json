@@ -1,48 +1,57 @@
 {
   "Stage: infinity watcher": {
-    "name": "Stage: infinity watcher",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "infinityWarActive",
-        "operator": "equals",
-        "value": true
+    "id": "Stage: infinity watcher",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: infinity watcher",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "infinityWarActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Whispers in the Static"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "6"
+          }
+        ],
+        "effects": [
+          {
+            "type": "narrative-event-start",
+            "eventId": "iw_ne_watcher_appears"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "iw_ne_watcher_appears"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Understand why the Watcher broke his oath for you.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Whispers in the Static"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "6"
+      "Template": {},
+      "Order": {
+        "order": 335
       }
-    ],
-    "effects": [
-      {
-        "type": "narrative-event-start",
-        "eventId": "iw_ne_watcher_appears"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "iw_ne_watcher_appears"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Understand why the Watcher broke his oath for you.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

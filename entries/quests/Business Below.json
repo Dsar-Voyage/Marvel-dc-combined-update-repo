@@ -1,17 +1,26 @@
 {
   "Business Below": {
-    "name": "Business Below",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The ferryman at the Styx Crossing",
-    "mainObjective": "Finish your business in the Underworld and pay the ferryman both ways",
-    "questStatement": "The player came below with business. The Underworld records everything. Finish the business and pay the ferryman both ways.",
-    "questDesignBrief": "Toll of the Black River opener. The realm is exact, not cruel. The ruling the player gets is entered in the ledger. Hades and Persephone are not waiting for the player. Paying the return toll is part of finishing.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player's business in the Underworld has a recorded ruling or answer and the player has paid the return toll and crossed back over the Styx. Not when the business is still in the queue."
-    },
-    "status": "hidden",
-    "questLocation": "The Underworld"
+    "id": "Business Below",
+    "components": {
+      "Quest": {
+        "name": "Business Below",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The ferryman at the Styx Crossing",
+        "mainObjective": "Finish your business in the Underworld and pay the ferryman both ways",
+        "questStatement": "The player came below with business. The Underworld records everything. Finish the business and pay the ferryman both ways.",
+        "questDesignBrief": "Toll of the Black River opener. The realm is exact, not cruel. The ruling the player gets is entered in the ledger. Hades and Persephone are not waiting for the player. Paying the return toll is part of finishing.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player's business in the Underworld has a recorded ruling or answer and the player has paid the return toll and crossed back over the Styx. Not when the business is still in the queue."
+        },
+        "status": "hidden",
+        "questLocation": "The Underworld"
+      },
+      "Template": {},
+      "Order": {
+        "order": 252
+      }
+    }
   }
 }

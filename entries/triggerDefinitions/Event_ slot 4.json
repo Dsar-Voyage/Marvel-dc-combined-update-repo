@@ -1,35 +1,44 @@
 {
   "Event: slot 4": {
-    "name": "Event: slot 4",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": ""
+    "id": "Event: slot 4",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Event: slot 4",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": ""
+          },
+          {
+            "type": "read-string",
+            "key": "evTok",
+            "operator": "regex",
+            "value": "^(4)$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "evSlot",
+            "operator": "set",
+            "value": "4"
+          },
+          {
+            "type": "write-string",
+            "key": "evTok",
+            "operator": "set",
+            "value": "5"
+          }
+        ],
+        "phase": "planning"
       },
-      {
-        "type": "read-string",
-        "key": "evTok",
-        "operator": "regex",
-        "value": "^(4)$"
+      "Template": {},
+      "Order": {
+        "order": 949
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "evSlot",
-        "operator": "set",
-        "value": "4"
-      },
-      {
-        "type": "write-string",
-        "key": "evTok",
-        "operator": "set",
-        "value": "5"
-      }
-    ],
-    "phase": "planning"
+    }
   }
 }

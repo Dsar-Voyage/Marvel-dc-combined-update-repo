@@ -1,16 +1,25 @@
 {
   "The First Assignment": {
-    "name": "The First Assignment",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The Legion of Doom has given you an objective. It is not complicated. What it is, is a test — the way you handle it tells them exactly what kind of asset you are and whether giving you this seat was the right call.",
-    "mainObjective": "Complete the Legion of Doom's assigned objective on their terms",
-    "questLocation": "Hall of Doom",
-    "questStatement": "Complete the Legion's assigned objective and demonstrate what kind of villain you are.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The Legion’s objective is complete on their terms, or failed in a way the Legion has already registered."
-    },
-    "status": "hidden"
+    "id": "The First Assignment",
+    "components": {
+      "Quest": {
+        "name": "The First Assignment",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The Legion of Doom has given you an objective. It is not complicated. What it is, is a test — the way you handle it tells them exactly what kind of asset you are and whether giving you this seat was the right call.",
+        "mainObjective": "Complete the Legion of Doom's assigned objective on their terms",
+        "questLocation": "Hall of Doom",
+        "questStatement": "Complete the Legion's assigned objective and demonstrate what kind of villain you are.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Legion’s objective is complete on their terms, or failed in a way the Legion has already registered."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 107
+      }
+    }
   }
 }

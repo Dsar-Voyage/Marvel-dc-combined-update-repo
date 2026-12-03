@@ -1,16 +1,25 @@
 {
   "Clean the Data Core": {
-    "name": "Clean the Data Core",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A senior A.I.M. researcher has gone off-grid. They had active clearance on a classified project and their workstation shows unusual data access in the 48 hours before disappearance. Find out what they took and who they contacted.",
-    "mainObjective": "Determine what the missing A.I.M. researcher accessed and where that information went",
-    "questLocation": "A.I.M. Atlantic Research Island",
-    "questStatement": "Track what the missing researcher accessed and contain the damage before it reaches outside parties.",
-    "completionCondition": {
-      "type": "story",
-      "query": "What the missing A.I.M. researcher accessed is established, and where that data went and to whom is confirmed."
-    },
-    "status": "hidden"
+    "id": "Clean the Data Core",
+    "components": {
+      "Quest": {
+        "name": "Clean the Data Core",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A senior A.I.M. researcher has gone off-grid. They had active clearance on a classified project and their workstation shows unusual data access in the 48 hours before disappearance. Find out what they took and who they contacted.",
+        "mainObjective": "Determine what the missing A.I.M. researcher accessed and where that information went",
+        "questLocation": "A.I.M. Atlantic Research Island",
+        "questStatement": "Track what the missing researcher accessed and contain the damage before it reaches outside parties.",
+        "completionCondition": {
+          "type": "story",
+          "query": "What the missing A.I.M. researcher accessed is established, and where that data went and to whom is confirmed."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 85
+      }
+    }
   }
 }

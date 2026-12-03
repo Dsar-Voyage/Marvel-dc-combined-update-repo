@@ -1,16 +1,25 @@
 {
   "Madripoor Black Market Score": {
-    "name": "Madripoor Black Market Score",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A shipment of unusual tech moved through Madripoor's harbor and the seller does not know what they actually have. It will not stay available long. Find it before someone more capable does.",
-    "mainObjective": "Locate and identify the unrecognized shipment moving through Madripoor",
-    "questLocation": "Madripoor",
-    "questStatement": "Locate the shipment and determine what it is before deciding how to use that information.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The unrecognized shipment moving through Madripoor's harbour is located and identified, and the player has secured it or knows who reached it first."
-    },
-    "status": "hidden"
+    "id": "Madripoor Black Market Score",
+    "components": {
+      "Quest": {
+        "name": "Madripoor Black Market Score",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A shipment of unusual tech moved through Madripoor's harbor and the seller does not know what they actually have. It will not stay available long. Find it before someone more capable does.",
+        "mainObjective": "Locate and identify the unrecognized shipment moving through Madripoor",
+        "questLocation": "Madripoor",
+        "questStatement": "Locate the shipment and determine what it is before deciding how to use that information.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The unrecognized shipment moving through Madripoor's harbour is located and identified, and the player has secured it or knows who reached it first."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 186
+      }
+    }
   }
 }

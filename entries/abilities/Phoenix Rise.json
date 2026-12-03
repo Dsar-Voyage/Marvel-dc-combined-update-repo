@@ -1,20 +1,29 @@
 {
   "Phoenix Rise": {
-    "name": "Phoenix Rise",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Explode outward in a larger bloom of fire that can clear space, punish swarms, or turn desperation into immediate pressure.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Fire Control"
+    "id": "Phoenix Rise",
+    "components": {
+      "Ability": {
+        "name": "Phoenix Rise",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Explode outward in a larger bloom of fire that can clear space, punish swarms, or turn desperation into immediate pressure.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Fire Control"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 220
       }
-    ]
+    }
   }
 }

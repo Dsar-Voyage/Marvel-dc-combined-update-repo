@@ -1,25 +1,34 @@
 {
   "Iron Domain": {
-    "name": "Iron Domain",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Merge machine-mind interface with magnetic field command to achieve simultaneous dominion over every metallic and electronic element in a space. Metal repositions on command while embedded systems respond to mental override at the same moment. A hardened system can resist the technopathy layer while the magnetic force still moves it physically; a non-magnetic system can resist the magnetic layer while the technopathy reads and overrides it electronically. Full Iron Domain requires both metals and electronics to be present — purely ceramic, organic, or mystic spaces eliminate one axis entirely.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Technopathy"
+    "id": "Iron Domain",
+    "components": {
+      "Ability": {
+        "name": "Iron Domain",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Merge machine-mind interface with magnetic field command to achieve simultaneous dominion over every metallic and electronic element in a space. Metal repositions on command while embedded systems respond to mental override at the same moment. A hardened system can resist the technopathy layer while the magnetic force still moves it physically; a non-magnetic system can resist the magnetic layer while the technopathy reads and overrides it electronically. Full Iron Domain requires both metals and electronics to be present — purely ceramic, organic, or mystic spaces eliminate one axis entirely.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Technopathy"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Magnetic Control"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "hacking"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Magnetic Control"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "hacking"
+      "Template": {},
+      "Order": {
+        "order": 123
       }
-    ]
+    }
   }
 }

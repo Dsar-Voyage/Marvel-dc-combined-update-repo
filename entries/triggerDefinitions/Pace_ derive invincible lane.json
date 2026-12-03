@@ -1,34 +1,43 @@
 {
   "Pace: derive invincible lane": {
-    "name": "Pace: derive invincible lane",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "paceReady",
-        "operator": "equals",
-        "value": true
+    "id": "Pace: derive invincible lane",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Pace: derive invincible lane",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "paceReady",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          },
+          {
+            "type": "read-string",
+            "key": "lanes",
+            "operator": "contains",
+            "value": "|invincible|"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "invOK",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
-      },
-      {
-        "type": "read-string",
-        "key": "lanes",
-        "operator": "contains",
-        "value": "|invincible|"
+      "Template": {},
+      "Order": {
+        "order": 101
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "invOK",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

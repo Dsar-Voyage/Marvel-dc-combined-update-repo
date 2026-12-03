@@ -1,42 +1,51 @@
 {
   "Offer: Coast City False Clearance": {
-    "name": "Offer: Coast City False Clearance",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Coast City"
+    "id": "Offer: Coast City False Clearance",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: Coast City False Clearance",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Coast City"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Coast City False Clearance",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "offerTok",
+            "operator": "regex",
+            "value": "^(0|1|2|3|4|5|6|7)$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A Coast City port inspector brings the party a quiet lead now, in this scene: a call says a cargo transfer passed three security checks on a clearance code belonging to a dead employee. The ask is to follow the false clearance before the shipment leaves the city for good. The work is in Coast City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Coast City False Clearance"
+          },
+          {
+            "type": "write-string",
+            "key": "offerTok",
+            "operator": "set",
+            "value": ""
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Coast City False Clearance",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "read-string",
-        "key": "offerTok",
-        "operator": "regex",
-        "value": "^(0|1|2|3|4|5|6|7)$"
+      "Template": {},
+      "Order": {
+        "order": 624
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A Coast City port inspector brings the party a quiet lead now, in this scene: a call says a cargo transfer passed three security checks on a clearance code belonging to a dead employee. The ask is to follow the false clearance before the shipment leaves the city for good. The work is in Coast City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Coast City False Clearance"
-      },
-      {
-        "type": "write-string",
-        "key": "offerTok",
-        "operator": "set",
-        "value": ""
-      }
-    ]
+    }
   }
 }

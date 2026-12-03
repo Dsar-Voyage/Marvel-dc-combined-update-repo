@@ -1,61 +1,70 @@
 {
   "Necromancy": {
-    "name": "Necromancy",
-    "skills": [
-      {
-        "skill": "occult",
-        "modifier": 6
+    "id": "Necromancy",
+    "components": {
+      "Trait": {
+        "name": "Necromancy",
+        "skills": [
+          {
+            "skill": "occult",
+            "modifier": 6
+          },
+          {
+            "skill": "sorcery",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          },
+          {
+            "skill": "mediumship",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Last Testimony",
+          "Corpse Levy",
+          "Wasting Touch"
+        ],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "focus"
+          },
+          {
+            "modifier": 5,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 2,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [
+          "Spectre Host"
+        ],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🪦 Yours is the oldest of the forbidden disciplines. Three parts of it are dependable craft: the dead answer when you call, dead tissue moves at your bidding, and decay flows from your hand into flesh or matter and returns to you as borrowed strength. Soul-work, whether shielding a soul, cutting one loose, or bargaining for one, is within your reach to attempt, but it is slow, negotiated, and never settled in a moment. Nothing you raise is yours to keep, and nothing the dead tell you comes free.\n\n🚫 Not with Spectre Host.",
+        "resistances": [
+          "shadow",
+          "disease"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "radiant",
+          "divine"
+        ],
+        "traitNarrativeEffects": "Necromancy narrates as protocol, not horror: the dead are parties with standing who expect to be addressed correctly, paid and released. Its craft: a shade trading a name for a favor owed, borrowed bodies with borrowed strength and no wit, stolen vitality knitting the user's wounds while its source ages a season in a minute, and a withering touch that ends rope, timber, food and flesh alike. Soul-work is slow and negotiated. Cost is constant: focus spent holding down what wants to lie down, the long dead forgetting answers, a price named before the useful part arrives. Consecrated ground, wards, claimed or judged souls and radiant light close the channel. Against a player character, severing, possession, compelled testimony and draining are attempts that player answers. Worked before witnesses it costs sanctuary, allies and standing, and Hela keeps a ledger.\n\nIf this character also holds Spectre Host, the Spectre treats every raising of the dead as a crime to judge."
       },
-      {
-        "skill": "sorcery",
-        "modifier": 5
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
-      },
-      {
-        "skill": "mediumship",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1392
       }
-    ],
-    "abilities": [
-      "Last Testimony",
-      "Corpse Levy",
-      "Wasting Touch"
-    ],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "focus"
-      },
-      {
-        "modifier": 5,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 2,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [
-      "Spectre Host"
-    ],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🪦 Yours is the oldest of the forbidden disciplines. Three parts of it are dependable craft: the dead answer when you call, dead tissue moves at your bidding, and decay flows from your hand into flesh or matter and returns to you as borrowed strength. Soul-work, whether shielding a soul, cutting one loose, or bargaining for one, is within your reach to attempt, but it is slow, negotiated, and never settled in a moment. Nothing you raise is yours to keep, and nothing the dead tell you comes free.\n\n🚫 Not with Spectre Host.",
-    "resistances": [
-      "shadow",
-      "disease"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "radiant",
-      "divine"
-    ],
-    "traitNarrativeEffects": "Necromancy narrates as protocol, not horror: the dead are parties with standing who expect to be addressed correctly, paid and released. Its craft: a shade trading a name for a favor owed, borrowed bodies with borrowed strength and no wit, stolen vitality knitting the user's wounds while its source ages a season in a minute, and a withering touch that ends rope, timber, food and flesh alike. Soul-work is slow and negotiated. Cost is constant: focus spent holding down what wants to lie down, the long dead forgetting answers, a price named before the useful part arrives. Consecrated ground, wards, claimed or judged souls and radiant light close the channel. Against a player character, severing, possession, compelled testimony and draining are attempts that player answers. Worked before witnesses it costs sanctuary, allies and standing, and Hela keeps a ledger.\n\nIf this character also holds Spectre Host, the Spectre treats every raising of the dead as a crime to judge."
+    }
   }
 }

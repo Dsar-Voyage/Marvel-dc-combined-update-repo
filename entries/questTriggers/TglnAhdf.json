@@ -1,0 +1,27 @@
+{
+  "TglnAhdf": {
+    "id": "TglnAhdf",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Recovery Run",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The relay run is over: the bottled zone was recovered, or intelligence on the collection queue extracted, or the window closed with neither."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Recovery Run"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 112
+      }
+    }
+  }
+}

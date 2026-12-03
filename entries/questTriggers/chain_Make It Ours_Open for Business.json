@@ -1,20 +1,29 @@
 {
   "chain/Make It Ours/Open for Business": {
-    "name": "chain/Make It Ours/Open for Business",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Make It Ours"
+    "id": "chain/Make It Ours/Open for Business",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Make It Ours/Open for Business",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Make It Ours"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Open for Business"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 401
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Open for Business"
-      }
-    ]
+    }
   }
 }

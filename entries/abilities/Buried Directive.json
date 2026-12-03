@@ -1,20 +1,29 @@
 {
   "Buried Directive": {
-    "name": "Buried Directive",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Expose and weaponize hidden cybernetic conditioning through ultraviolet influence while preserving player agency.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Ultraviolet Ring Bearer"
+    "id": "Buried Directive",
+    "components": {
+      "Ability": {
+        "name": "Buried Directive",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Expose and weaponize hidden cybernetic conditioning through ultraviolet influence while preserving player agency.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Ultraviolet Ring Bearer"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Reanimen Augmentation"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Reanimen Augmentation"
+      "Template": {},
+      "Order": {
+        "order": 530
       }
-    ]
+    }
   }
 }

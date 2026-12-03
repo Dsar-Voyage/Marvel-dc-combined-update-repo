@@ -1,15 +1,24 @@
 {
   "Flame Jet": {
-    "name": "Flame Jet",
-    "bonus": 14,
-    "cooldown": 16,
-    "description": "Drive a stream of fire across the field to force movement, punish clustering, or scorch a line through cover. Damage type: fire.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Fire Control"
+    "id": "Flame Jet",
+    "components": {
+      "Ability": {
+        "name": "Flame Jet",
+        "bonus": 14,
+        "cooldown": 16,
+        "description": "Drive a stream of fire across the field to force movement, punish clustering, or scorch a line through cover. Damage type: fire.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Fire Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 20
       }
-    ]
+    }
   }
 }

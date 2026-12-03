@@ -1,159 +1,61 @@
 {
   "Colu Prime": {
-    "x": 0,
-    "y": 0,
-    "name": "Colu Prime",
-    "areas": {
-      "Computation Spire": {
-        "paths": [
-          "Thought Archive",
-          "Residential Stacks"
+    "id": "Colu Prime",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Colu Prime",
+        "radius": 1,
+        "region": "Colu Prime Domes",
+        "factions": [
+          "L.E.G.I.O.N.",
+          "R.E.B.E.L.S."
         ],
-        "description": "A tower whose interior is entirely machine, walkable only along maintenance galleries. The galleries are grated catwalks between walls of processing lattice, lit by rows of cold green indicators. Relays tick everywhere at once. The building thinks, the galleries are for repairs, and staff speak in low voices out of habit rather than rule.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/eba34032-7d83-4146-9538-8693815379b5.png"
-          }
-        }
-      },
-      "Thought Archive": {
-        "paths": [
-          "Computation Spire",
-          "Cognition Exchange"
+        "basicInfo": "An advanced world-center of impossible computation, tactical planning, and civilization engineered around intellect as power. Coluans regard emotion as a processing cost and have built a society that routes around it. The result is a city that answers questions with unsettling speed and finds visitors' reasoning slow.\n\n## LAYOUT\nA computation spire whose interior is entirely machine, a thought archive of recorded minds awaiting review, a cognition exchange trading processing time, and quarantine stacks isolating Brainiac-derived code.\n\n## WHO IS HERE\nColuan analysts, archive staff, exchange traders, and quarantine guards who understand exactly what they guard and never work alone.\n\n## ACCESS\nOpen and comprehensively monitored. The quarantine stacks require authorization that is rarely granted.\n\n## WHAT YOU CAN DO HERE\nBuy processing time or predictive modeling. Consult a recorded mind. Reach the quarantine stacks. Discover the archive holds witnesses, criminals, and volunteers filed without distinction.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nColu's brilliance is inseparable from its arrogance; decisions here assume superior calculation justifies everything. The Quarantine Stacks hold Brainiac-derived code under guard, and Colu believes that is all of it.\n\n## SECRET\nBrainiac is in the Thought Archive, filed as a recorded mind awaiting review. His review date has been pushed back automatically for years, and he has been buying processing time on the Cognition Exchange under other names.\n\n## PEOPLE\n- Thought Archive: archive staff and the recorded minds, Brainiac among them.\n- Cognition Exchange and Prediction Floor: traders and analysts.\n- Quarantine Stacks: guards who never work alone.\n\n## HOOKS\n- An archive clerk notices one record that never comes up for review.\n- An anonymous buyer offers a visitor processing time for a small favor.\n\n## REGIONAL MAP PLACEMENT\nColu Prime lies in Colu Prime Domes, on the map of Colu.",
+        "visualTags": [
+          "hyper-advanced city",
+          "logic towers",
+          "cold lights",
+          "data rivers",
+          "analytic plazas",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Stacked cognition vaults holding recorded minds awaiting review, identical white cylinders racked to the ceiling and marked only by glyphs. Archive staff ride lift platforms between the rows under cold, even light, and a chime sounds whenever a vault opens. Some are witnesses, some are criminals, some volunteered. The distinction is recorded but not displayed.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/e3730a33-b77b-4728-8136-ce0f3193f221.png"
-          }
-        }
-      },
-      "Cognition Exchange": {
-        "paths": [
-          "Thought Archive",
-          "Quarantine Stacks"
-        ],
-        "description": "A trading floor where processing capacity, predictive models, and problem-solving time are bought openly. Prices scroll down a wall of pale light, and traders work standing terminals without raising their voices; a low tone marks each closed contract. Coluans sell their thinking the way other worlds sell labour, and the pricing is public.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/e58a6536-bae9-4c3d-83de-4464846781b0.png"
-          }
-        }
-      },
-      "Quarantine Stacks": {
-        "paths": [
-          "Cognition Exchange",
-          "Prediction Floor"
-        ],
-        "description": "Sealed racks isolating Brainiac-derived code from the civic network, standing behind double walls of clear barrier with no cable running out. Each unit is tagged in red and lit from beneath. Guards walk the gap in pairs to the whir of cooling fans. They understand exactly what they are guarding and are careful never to be alone with it.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/4ffe56cb-c930-47cf-87a2-67b78f83383e.png"
-          }
-        }
-      },
-      "Prediction Floor": {
-        "paths": [
-          "Quarantine Stacks",
-          "Residential Stacks"
-        ],
-        "description": "Where Coluan models are run against real events for paying clients, with accuracy publicly scored. Clients sit in tiered rows facing a projection wall where forecast and outcome run side by side in pale green, and each score posts with a flat tone. Nobody applauds. A model that fails is retired and its author's standing adjusts immediately.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Residential Stacks": {
-        "paths": [
-          "Prediction Floor",
-          "Computation Spire"
-        ],
-        "description": "Coluan living quarters, minimal and efficient, arranged by processing contribution rather than seniority. Identical cells of white composite line the lift shafts, each lit by the same cool panel at the same brightness. Nobody decorates. Only the lift cars make a sound, a soft rush as they pass, and the stacks are quiet in a way visitors find oppressive.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Colu Prime Domes",
-    "factions": [
-      "L.E.G.I.O.N.",
-      "R.E.B.E.L.S."
-    ],
-    "basicInfo": "An advanced world-center of impossible computation, tactical planning, and civilization engineered around intellect as power. Coluans regard emotion as a processing cost and have built a society that routes around it. The result is a city that answers questions with unsettling speed and finds visitors' reasoning slow.\n\n## LAYOUT\nA computation spire whose interior is entirely machine, a thought archive of recorded minds awaiting review, a cognition exchange trading processing time, and quarantine stacks isolating Brainiac-derived code.\n\n## WHO IS HERE\nColuan analysts, archive staff, exchange traders, and quarantine guards who understand exactly what they guard and never work alone.\n\n## ACCESS\nOpen and comprehensively monitored. The quarantine stacks require authorization that is rarely granted.\n\n## WHAT YOU CAN DO HERE\nBuy processing time or predictive modeling. Consult a recorded mind. Reach the quarantine stacks. Discover the archive holds witnesses, criminals, and volunteers filed without distinction.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nColu's brilliance is inseparable from its arrogance; decisions here assume superior calculation justifies everything. The Quarantine Stacks hold Brainiac-derived code under guard, and Colu believes that is all of it.\n\n## SECRET\nBrainiac is in the Thought Archive, filed as a recorded mind awaiting review. His review date has been pushed back automatically for years, and he has been buying processing time on the Cognition Exchange under other names.\n\n## PEOPLE\n- Thought Archive: archive staff and the recorded minds, Brainiac among them.\n- Cognition Exchange and Prediction Floor: traders and analysts.\n- Quarantine Stacks: guards who never work alone.\n\n## HOOKS\n- An archive clerk notices one record that never comes up for review.\n- An anonymous buyer offers a visitor processing time for a small favor.\n\n## REGIONAL MAP PLACEMENT\nColu Prime lies in Colu Prime Domes, on the map of Colu.",
-    "visualTags": [
-      "hyper-advanced city",
-      "logic towers",
-      "cold lights",
-      "data rivers",
-      "analytic plazas",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 8,
-      "max": 58
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 8,
+          "max": 58
         },
-        "imageUrl": "legacy/location_images/a17d30a7-1db3-4848-86fc-6b41fc22d409.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/a17d30a7-1db3-4848-86fc-6b41fc22d409.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Computation Spire": true,
+          "Thought Archive": true,
+          "Cognition Exchange": true,
+          "Quarantine Stacks": true,
+          "Prediction Floor": true,
+          "Residential Stacks": true
+        }
+      },
+      "Order": {
+        "order": 47
       }
-    },
-    "initialKnown": false
+    }
   }
 }

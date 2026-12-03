@@ -1,15 +1,24 @@
 {
   "Immortal Might": {
-    "name": "Immortal Might",
-    "bonus": 14,
-    "cooldown": 16,
-    "description": "Apply ageless superhuman strength to lifting, grappling, striking, and emergency rescue.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Immortal Physiology"
+    "id": "Immortal Might",
+    "components": {
+      "Ability": {
+        "name": "Immortal Might",
+        "bonus": 14,
+        "cooldown": 16,
+        "description": "Apply ageless superhuman strength to lifting, grappling, striking, and emergency rescue.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Immortal Physiology"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 390
       }
-    ]
+    }
   }
 }

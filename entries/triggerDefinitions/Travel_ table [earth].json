@@ -1,16 +1,25 @@
 {
   "Travel: table [earth]": {
-    "name": "Travel: table [earth]",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "trvEV",
-        "operator": "notEquals",
-        "value": "e93254b4c"
+    "id": "Travel: table [earth]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: table [earth]",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "trvEV",
+            "operator": "notEquals",
+            "value": "e93254b4c"
+          }
+        ],
+        "effects": [],
+        "script": "(function () {storage.trvE = \"A.I.M. Atlantic Research Island|Amnesty Bay|Apocalypse's Celestial Fortress|Atlantis|Attilan|Belle Reve Penitentiary|Bialya|Blue Valley|Boston|Cale-Anderson Tower|Camp Hammond|Camp Lehigh|Castle Doom|Central City|Checkmate Bastion|Chicago City Limits|Chronopolis|Civic City|Coast City|D.E.O. Headquarters|Dakota City|Department H Headquarters — Ottawa|Detroit|Doom Manor|Fawcett City|Fortress of Solitude|GDA Black Site — Stasis Annex|GDA Headquarters — Pentagon Complex|Gateway City|Genosha|Gorilla City|Gotham City Limits|Guardians of the Globe Headquarters|H.I.V.E. Academy|Hall of Doom|Hall of Justice|Happy Harbor|Happy Harbor Bunker|Helicarrier|Hub City|Hydra Caribbean Island Base|Iron Heights Penitentiary|Ivy Town|K'un-Lun|Kahndaq|Keystone City|Krakoa|Latveria|Lemuria|London|Los Angeles|Los Angeles Boardwalk Drop House|Madripoor|Markovia|Massachusetts Academy|Metropolis City Limits|Midway City|Monster Isle|Moscow|Mount Justice|Mount Wundagore|Muir Island|Nanda Parbat|National City|New Carthage, New York|New Orleans|New Venice|New York City Limits|Opal City|Platinum Flats|Port Oswego|Project Cadmus|Project P.E.G.A.S.U.S. — Adirondack Facility|Project Wideawake|Qurac|Roxxon Tokyo Plaza|Salem Center|San Andreas Fault Network|San Francisco|San Francisco Workshop Loft|Savage Land|Smallville|St. Roch|Star City|Starrware Tower|Symkaria|Temple of Khonshu|The Block|The Trench|The Vault — Colorado Superhuman Prison|Themyscira|Titans Tower|Tokyo|Toronto|Vlatava|Wakanda|Washington, D.C.|Weapon X Facility — Alberta|Wyoming Missile Base|Xavier Institute|Xebel|Zambesi|Zandia\"; storage.trvG = \"{\\\"New York City Limits\\\": \\\"New York City\\\", \\\"Gotham City Limits\\\": \\\"Gotham City\\\", \\\"Metropolis City Limits\\\": \\\"Metropolis\\\", \\\"Chicago City Limits\\\": \\\"Chicago\\\"}\"; storage.trvEV = \"e93254b4c\";})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 943
       }
-    ],
-    "effects": [],
-    "script": "(function () {storage.trvE = \"A.I.M. Atlantic Research Island|Amnesty Bay|Apocalypse's Celestial Fortress|Atlantis|Attilan|Belle Reve Penitentiary|Bialya|Blue Valley|Boston|Cale-Anderson Tower|Camp Hammond|Camp Lehigh|Castle Doom|Central City|Checkmate Bastion|Chicago City Limits|Chronopolis|Civic City|Coast City|D.E.O. Headquarters|Dakota City|Department H Headquarters — Ottawa|Detroit|Doom Manor|Fawcett City|Fortress of Solitude|GDA Black Site — Stasis Annex|GDA Headquarters — Pentagon Complex|Gateway City|Genosha|Gorilla City|Gotham City Limits|Guardians of the Globe Headquarters|H.I.V.E. Academy|Hall of Doom|Hall of Justice|Happy Harbor|Happy Harbor Bunker|Helicarrier|Hub City|Hydra Caribbean Island Base|Iron Heights Penitentiary|Ivy Town|K'un-Lun|Kahndaq|Keystone City|Krakoa|Latveria|Lemuria|London|Los Angeles|Los Angeles Boardwalk Drop House|Madripoor|Markovia|Massachusetts Academy|Metropolis City Limits|Midway City|Monster Isle|Moscow|Mount Justice|Mount Wundagore|Muir Island|Nanda Parbat|National City|New Carthage, New York|New Orleans|New Venice|New York City Limits|Opal City|Platinum Flats|Port Oswego|Project Cadmus|Project P.E.G.A.S.U.S. — Adirondack Facility|Project Wideawake|Qurac|Roxxon Tokyo Plaza|Salem Center|San Andreas Fault Network|San Francisco|San Francisco Workshop Loft|Savage Land|Smallville|St. Roch|Star City|Starrware Tower|Symkaria|Temple of Khonshu|The Block|The Trench|The Vault — Colorado Superhuman Prison|Themyscira|Titans Tower|Tokyo|Toronto|Vlatava|Wakanda|Washington, D.C.|Weapon X Facility — Alberta|Wyoming Missile Base|Xavier Institute|Xebel|Zambesi|Zandia\"; storage.trvG = \"{\\\"New York City Limits\\\": \\\"New York City\\\", \\\"Gotham City Limits\\\": \\\"Gotham City\\\", \\\"Metropolis City Limits\\\": \\\"Metropolis\\\", \\\"Chicago City Limits\\\": \\\"Chicago\\\"}\"; storage.trvEV = \"e93254b4c\";})();"
+    }
   }
 }

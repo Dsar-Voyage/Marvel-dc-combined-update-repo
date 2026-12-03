@@ -1,20 +1,29 @@
 {
   "chain/Break the Midtown Tail/Choose the Handoff": {
-    "name": "chain/Break the Midtown Tail/Choose the Handoff",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Break the Midtown Tail"
+    "id": "chain/Break the Midtown Tail/Choose the Handoff",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Break the Midtown Tail/Choose the Handoff",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Break the Midtown Tail"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Choose the Handoff"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 360
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Choose the Handoff"
-      }
-    ]
+    }
   }
 }

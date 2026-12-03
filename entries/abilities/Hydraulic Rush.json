@@ -1,15 +1,24 @@
 {
   "Hydraulic Rush": {
-    "name": "Hydraulic Rush",
-    "bonus": 10,
-    "cooldown": 20,
-    "description": "Commit actuator power to a short burst of speed and impact at the cost of heat and system strain.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Reanimen Augmentation"
+    "id": "Hydraulic Rush",
+    "components": {
+      "Ability": {
+        "name": "Hydraulic Rush",
+        "bonus": 10,
+        "cooldown": 20,
+        "description": "Commit actuator power to a short burst of speed and impact at the cost of heat and system strain.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Reanimen Augmentation"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 389
       }
-    ]
+    }
   }
 }

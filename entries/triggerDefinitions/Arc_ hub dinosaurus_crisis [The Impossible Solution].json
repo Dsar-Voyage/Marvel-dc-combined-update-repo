@@ -1,36 +1,45 @@
 {
   "Arc: hub dinosaurus_crisis [The Impossible Solution]": {
-    "name": "Arc: hub dinosaurus_crisis [The Impossible Solution]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "dinosaurusArcActive",
-        "operator": "equals",
-        "value": true
+    "id": "Arc: hub dinosaurus_crisis [The Impossible Solution]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Arc: hub dinosaurus_crisis [The Impossible Solution]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "dinosaurusArcActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Impossible Solution",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Dinosaurus brings the party his warning now, in this scene: a message carries his data on an approaching ecological and infrastructure collapse, with a solution whose human cost is left blurred. The ask is to investigate that solution before anyone puts it in motion. The work is in Chicago. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Impossible Solution"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "The Impossible Solution",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 268
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Dinosaurus brings the party his warning now, in this scene: a message carries his data on an approaching ecological and infrastructure collapse, with a solution whose human cost is left blurred. The ask is to investigate that solution before anyone puts it in motion. The work is in Chicago. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Impossible Solution"
-      }
-    ]
+    }
   }
 }

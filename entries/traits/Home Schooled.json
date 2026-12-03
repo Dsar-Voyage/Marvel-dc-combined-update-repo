@@ -1,50 +1,59 @@
 {
   "Home Schooled": {
-    "name": "Home Schooled",
-    "skills": [
-      {
-        "skill": "investigation",
-        "modifier": 5
+    "id": "Home Schooled",
+    "components": {
+      "Trait": {
+        "name": "Home Schooled",
+        "skills": [
+          {
+            "skill": "investigation",
+            "modifier": 5
+          },
+          {
+            "skill": "science",
+            "modifier": 5
+          },
+          {
+            "skill": "research",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "focus"
+          },
+          {
+            "modifier": 5,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "intellect"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "✏️ You learned outside the usual school system. Your education followed a path shaped around you, and it left you relating to authority, structure and peers differently from most people your age.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Data Pad",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Education happened outside the herd — depth in odd subjects, autodidact confidence, social patterns learned from adults and books rather than hallways. Show the profile honestly: brilliant in conversation, occasionally blind to peer rituals everyone else absorbed at twelve. Institutions read them as unconventional. They learned to learn alone, which makes them fast wherever curiosity points."
       },
-      {
-        "skill": "science",
-        "modifier": 5
-      },
-      {
-        "skill": "research",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 298
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "focus"
-      },
-      {
-        "modifier": 5,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "intellect"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "✏️ You learned outside the usual school system. Your education followed a path shaped around you, and it left you relating to authority, structure and peers differently from most people your age.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Data Pad",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Education happened outside the herd — depth in odd subjects, autodidact confidence, social patterns learned from adults and books rather than hallways. Show the profile honestly: brilliant in conversation, occasionally blind to peer rituals everyone else absorbed at twelve. Institutions read them as unconventional. They learned to learn alone, which makes them fast wherever curiosity points."
+    }
   }
 }

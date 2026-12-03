@@ -1,15 +1,24 @@
 {
   "Water Whip": {
-    "name": "Water Whip",
-    "bonus": 13,
-    "cooldown": 14,
-    "description": "Shape nearby water into a flexible lash for striking, pulling, tripping, and battlefield control.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Water Control"
+    "id": "Water Whip",
+    "components": {
+      "Ability": {
+        "name": "Water Whip",
+        "bonus": 13,
+        "cooldown": 14,
+        "description": "Shape nearby water into a flexible lash for striking, pulling, tripping, and battlefield control.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Water Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 97
       }
-    ]
+    }
   }
 }

@@ -1,31 +1,40 @@
 {
   "Stage quests: brainiacCaptured": {
-    "name": "Stage quests: brainiacCaptured",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "brainiacCaptured",
-        "operator": "equals",
-        "value": true
+    "id": "Stage quests: brainiacCaptured",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage quests: brainiacCaptured",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "brainiacCaptured",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "Specimen Archive",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A fellow captive in Brainiac's specimen archive whispers to the party that the way out runs through the collection, and so does the data to recover the bottled locations, and asks them to find both. Rows of preserved samples stretch past the captive's shoulder. The work is in the archive above Metropolis. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Specimen Archive"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Specimen Archive",
-        "operator": "equals",
-        "value": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 377
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A fellow captive in Brainiac's specimen archive whispers to the party that the way out runs through the collection, and so does the data to recover the bottled locations, and asks them to find both. Rows of preserved samples stretch past the captive's shoulder. The work is in the archive above Metropolis. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Specimen Archive"
-      }
-    ]
+    }
   }
 }

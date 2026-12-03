@@ -1,25 +1,34 @@
 {
   "Micro Ops": {
-    "name": "Micro Ops",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Shrink to insect scale and place engineered devices inside machinery, locked infrastructure, or physical spaces no standard engineer can reach, then return to normal size and operate them. Giant form enables rapid large-scale field equipment deployment with physical bracing that would otherwise require cranes or teams. Gadgeteer constructs the tools; Size Manipulation determines where they reach and how they are placed. The combination gives engineering access across every scale of operation from sub-centimeter to structural without needing separate delivery systems for each.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Size Manipulation"
+    "id": "Micro Ops",
+    "components": {
+      "Ability": {
+        "name": "Micro Ops",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Shrink to insect scale and place engineered devices inside machinery, locked infrastructure, or physical spaces no standard engineer can reach, then return to normal size and operate them. Giant form enables rapid large-scale field equipment deployment with physical bracing that would otherwise require cranes or teams. Gadgeteer constructs the tools; Size Manipulation determines where they reach and how they are placed. The combination gives engineering access across every scale of operation from sub-centimeter to structural without needing separate delivery systems for each.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Size Manipulation"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gadgeteer"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "engineering"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gadgeteer"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "engineering"
+      "Template": {},
+      "Order": {
+        "order": 30
       }
-    ]
+    }
   }
 }

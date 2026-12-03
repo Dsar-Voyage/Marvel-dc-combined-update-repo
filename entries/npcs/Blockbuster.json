@@ -1,35 +1,43 @@
 {
   "Blockbuster": {
-    "name": "Blockbuster",
-    "tier": "strong",
-    "type": "Mutate",
-    "level": 26,
-    "gender": "male",
-    "faction": "Marauders",
-    "abilities": [
-      "Charge: Smashes through walls in a straight line; a sidestep leaves him in the next room.",
-      "Heavy hands: Grabs and throws a foe like a sack; blinding him breaks the grip.",
-      "Durability: Bullets and blades barely register; headliner punches still hurt.",
-      "\nFighting style: Charges the biggest target, grabs and smashes. Stops the moment an order says so."
-    ],
-    "basicInfo": "Blockbuster: massive, gray-skinned mutant brute, the bearing of a Marauder enforcer.\nBlockbuster is Michael Baer, the heavy of Mister Sinister's Marauders, the squad behind the Morlock Massacre. Under Krakoa's amnesty he squats at the edge of Genosha's Old Labor Zone and hauls rubble for day wages. People throw things at him.\nSpeaking Style: Slow and flat: \"Move.\" \"Boss said.\" Calls Sinister \"the boss\", repeats orders aloud to remember them.\nOrdinary Day: Hauling rubble, eating alone, waiting for a call.\nUnder Pressure: Lowers his head and charges through the nearest wall.",
-    "detailType": "detailed",
-    "hiddenInfo": "Identity: Michael Baer; public as a Marauder. Thor killed him during the Massacre and Sinister grew him again; he thinks that is normal.\nWants now: Steady work, a roof, and the next order from Mister Sinister.\nHides: He cannot remember the Massacre clearly and tells nobody.\nLeverage: Orders from Sinister or Arclight; food; kindness, which confuses him and can turn him.\nConnections: Mister Sinister, the boss; Arclight, his squad leader; Riptide; Harpoon, squadmates; Sabretooth, whom he fears; Thor, who killed him; Callisto, who hunts Marauders.\nStrangers, heroes, villains: Strangers he ignores. Heroes he charges. Villains he obeys if they sound like the boss.\nAT THE TABLE: Lifts tons, shrugs off gunfire and blades, goes through buildings in a straight line. Slow to turn, easy to trick, and stops dead when someone with authority says so.",
-    "immunities": [],
-    "properName": "Michael Baer",
-    "currentArea": "Old Barracks",
-    "personality": [
-      "Literal: Does exactly what he is told and nothing else.",
-      "Careful giant: Steps around children in the street; he knows he could crush one.",
-      "Lonely: Sits near work crews at lunch, never with them.",
-      "Short memory: Forgets insults by morning, remembers orders for years."
-    ],
-    "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/c3096fa5-8dd9-4c24-b415-49ca2ee1a471.png",
-    "resistances": [],
-    "currentLocation": "Genosha",
-    "vulnerabilities": [],
-    "voiceTag": "male commanding blunt",
-    "initialRelationship": 20,
-    "successBonus": 0
+    "id": "Blockbuster",
+    "components": {
+      "NPC": {
+        "name": "Blockbuster",
+        "tier": "strong",
+        "type": "Mutate",
+        "level": 26,
+        "gender": "male",
+        "faction": "Marauders",
+        "abilities": [
+          "Charge: Smashes through walls in a straight line; a sidestep leaves him in the next room.",
+          "Heavy hands: Grabs and throws a foe like a sack; blinding him breaks the grip.",
+          "Durability: Bullets and blades barely register; headliner punches still hurt.",
+          "\nFighting style: Charges the biggest target, grabs and smashes. Stops the moment an order says so."
+        ],
+        "basicInfo": "Blockbuster: massive, gray-skinned mutant brute, the bearing of a Marauder enforcer.\nBlockbuster is Michael Baer, the heavy of Mister Sinister's Marauders, the squad behind the Morlock Massacre. Under Krakoa's amnesty he squats at the edge of Genosha's Old Labor Zone and hauls rubble for day wages. People throw things at him.\nSpeaking Style: Slow and flat: \"Move.\" \"Boss said.\" Calls Sinister \"the boss\", repeats orders aloud to remember them.\nOrdinary Day: Hauling rubble, eating alone, waiting for a call.\nUnder Pressure: Lowers his head and charges through the nearest wall.",
+        "detailType": "detailed",
+        "hiddenInfo": "Identity: Michael Baer; public as a Marauder. Thor killed him during the Massacre and Sinister grew him again; he thinks that is normal.\nWants now: Steady work, a roof, and the next order from Mister Sinister.\nHides: He cannot remember the Massacre clearly and tells nobody.\nLeverage: Orders from Sinister or Arclight; food; kindness, which confuses him and can turn him.\nConnections: Mister Sinister, the boss; Arclight, his squad leader; Riptide; Harpoon, squadmates; Sabretooth, whom he fears; Thor, who killed him; Callisto, who hunts Marauders.\nStrangers, heroes, villains: Strangers he ignores. Heroes he charges. Villains he obeys if they sound like the boss.\nAT THE TABLE: Lifts tons, shrugs off gunfire and blades, goes through buildings in a straight line. Slow to turn, easy to trick, and stops dead when someone with authority says so.",
+        "immunities": [],
+        "properName": "Michael Baer",
+        "currentArea": "Old Barracks",
+        "personality": [
+          "Literal: Does exactly what he is told and nothing else.",
+          "Careful giant: Steps around children in the street; he knows he could crush one.",
+          "Lonely: Sits near work crews at lunch, never with them.",
+          "Short memory: Forgets insults by morning, remembers orders for years."
+        ],
+        "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/c3096fa5-8dd9-4c24-b415-49ca2ee1a471.png",
+        "resistances": [],
+        "currentLocation": "Genosha",
+        "vulnerabilities": [],
+        "voiceTag": "male commanding blunt",
+        "initialRelationship": 20,
+        "successBonus": 0
+      },
+      "Order": {
+        "order": 85
+      }
+    }
   }
 }

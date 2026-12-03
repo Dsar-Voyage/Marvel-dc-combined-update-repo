@@ -1,21 +1,30 @@
 {
   "Travel: way wayStars [Lantern Ring: Green (Will)]": {
-    "name": "Travel: way wayStars [Lantern Ring: Green (Will)]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Lantern Ring: Green (Will)"
+    "id": "Travel: way wayStars [Lantern Ring: Green (Will)]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Lantern Ring: Green (Will)]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Lantern Ring: Green (Will)"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 880
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

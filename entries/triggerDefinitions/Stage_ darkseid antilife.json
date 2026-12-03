@@ -1,43 +1,52 @@
 {
   "Stage: darkseid antilife": {
-    "name": "Stage: darkseid antilife",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "darkseidInvasionActive",
-        "operator": "equals",
-        "value": true
+    "id": "Stage: darkseid antilife",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: darkseid antilife",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "darkseidInvasionActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "darkseidArcStage",
+            "operator": "equals",
+            "value": "invasion"
+          },
+          {
+            "type": "read-boolean",
+            "key": "darkseidInvasionBegan",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Darkseid begins broadcasting the Anti-Life Equation. People in its range show compulsion or surrender, and a transmission node is live."
+          },
+          {
+            "type": "write-string",
+            "key": "darkseidArcStage",
+            "operator": "set",
+            "value": "antilife"
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Survive the Anti-Life broadcast and help who you can.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "darkseidArcStage",
-        "operator": "equals",
-        "value": "invasion"
-      },
-      {
-        "type": "read-boolean",
-        "key": "darkseidInvasionBegan",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 323
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Darkseid begins broadcasting the Anti-Life Equation. People in its range show compulsion or surrender, and a transmission node is live."
-      },
-      {
-        "type": "write-string",
-        "key": "darkseidArcStage",
-        "operator": "set",
-        "value": "antilife"
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Survive the Anti-Life broadcast and help who you can.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

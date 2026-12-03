@@ -1,16 +1,25 @@
 {
   "The Spider Problem": {
-    "name": "The Spider Problem",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Peter Parker's registration status has become a flashpoint. One of the most recognizable masks in New York is either going to comply, go underground, or do something that makes both sides worse. Someone needs to get ahead of this before it becomes the front page.",
-    "mainObjective": "Locate Peter Parker and determine his Registration Act decision",
-    "questLocation": "New York City",
-    "questStatement": "Find Peter Parker before the Act forces his hand and figure out what he is going to do.",
-    "completionCondition": {
-      "type": "story",
-      "query": "Peter Parker has been located and his Registration Act decision is known — compliance, defiance, or something neither side predicted."
-    },
-    "status": "hidden"
+    "id": "The Spider Problem",
+    "components": {
+      "Quest": {
+        "name": "The Spider Problem",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Peter Parker's registration status has become a flashpoint. One of the most recognizable masks in New York is either going to comply, go underground, or do something that makes both sides worse. Someone needs to get ahead of this before it becomes the front page.",
+        "mainObjective": "Locate Peter Parker and determine his Registration Act decision",
+        "questLocation": "New York City",
+        "questStatement": "Find Peter Parker before the Act forces his hand and figure out what he is going to do.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Peter Parker has been located and his Registration Act decision is known — compliance, defiance, or something neither side predicted."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 78
+      }
+    }
   }
 }

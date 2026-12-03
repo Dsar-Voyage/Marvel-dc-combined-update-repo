@@ -1,44 +1,53 @@
 {
   "Setup: start Sanctuary at Nanda Parbat": {
-    "name": "Setup: start Sanctuary at Nanda Parbat",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "Sanctuary at Nanda Parbat"
+    "id": "Setup: start Sanctuary at Nanda Parbat",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start Sanctuary at Nanda Parbat",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "Sanctuary at Nanda Parbat"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "calm"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|mystic|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "afternoon"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 4
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Earn the monks' leave to stay while your pursuers wait below"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 48
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "calm"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|mystic|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "afternoon"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 4
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Earn the monks' leave to stay while your pursuers wait below"
-      }
-    ]
+    }
   }
 }

@@ -1,163 +1,57 @@
 {
   "Gorilla City": {
-    "x": -25,
-    "y": -25,
-    "name": "Gorilla City",
-    "areas": {
-      "Gorilla City Royal Terrace": {
-        "paths": [
-          "Grand Causeway",
-          "Memory Archives",
-          "Scholar Courts"
+    "id": "Gorilla City",
+    "components": {
+      "Location": {
+        "x": -25,
+        "y": -25,
+        "name": "Gorilla City",
+        "radius": 1,
+        "region": "Hidden African Nations",
+        "factions": [],
+        "basicInfo": "A hidden African city of impossible engineering, psychic discipline, monumental design, and an advanced simian civilization that has deliberately remained apart from most human politics. Gorilla City feels ancient and futuristic at once, with immense stone structures, controlled civic order, and a social rhythm built around intelligence, memory, and the management of enormous physical power.\n\n## LAYOUT\nA hidden city of monumental engineering and psychic discipline, built to a scale and standard that outclasses most human capitals. Design is deliberate throughout. Concealment is technological and psychic.\n\n## WHO IS HERE\nCitizens of a species with its own science, politics, and grievances about contact. The council is divided and the division is substantive.\n\n## ACCESS\nConcealment must be passed and permission granted. Psychic screening is part of entry. Uninvited arrival is detected before it is close.\n\n## WHAT YOU CAN DO HERE\nNegotiate with a civilization that considers humanity a risk rather than a peer. Access science developed along a separate line. Encounter the contact debate. Be read psychically as a condition of entry.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nGorilla City's council is divided on contact with humans, and the division is substantive. Its worst problem is internal: Gorilla Grodd, outlawed by his own people, is back inside the city and hiding in the Memory Archives, using the city's records and his telepathy to prepare a coup.\n\n## SECRET\nArchivists come back from the lower stacks of the Memory Archives unable to remember why they went down. The visitor logs at the Scholar Courts list Grodd's admission under a scholar's name.\n\n## PEOPLE\n- Gorilla City Royal Terrace: council members who speak for contact and against it.\n- Scholar Courts and Memory Archives: archivists, and Gorilla Grodd in the lower stacks.\n- Outer Canopy Gate and Jungle Observatory: guards who screen every visitor psychically.\n\n## HOOKS\n- A gorilla scholar flees and asks a human for asylum.\n- A council member wants an outsider's mind read for proof that Grodd is inside.\n\n## REGIONAL MAP PLACEMENT\nGorilla City lies in Hidden African Nations, on the world map of Earth.",
+        "visualTags": [
+          "monumental stone towers",
+          "hidden jungle city",
+          "psychic geometry",
+          "terraced plazas",
+          "dense canopy",
+          "ancient-futurist architecture",
+          "sunlit high walls",
+          "emerald city center"
         ],
-        "description": "A monumental political high district of council chambers, command platforms and architectural dominance over the city below. Stepped terraces of sunlit stone climb to a domed council hall whose bronze doors stand three stories high. Debates roll out through the open doors in deep voices. Guards line the terrace edges, facing outward over the city.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/f401e9db-42dc-43e4-8091-9b5abb27f35b.png"
-          }
-        }
-      },
-      "Grand Causeway": {
-        "paths": [
-          "Gorilla City Royal Terrace",
-          "Scholar Courts",
-          "Outer Canopy Gate"
-        ],
-        "description": "Elevated stone, civic banners and controlled movement mark the broad ceremonial route into the visible heart of the city. Granite arches carry it across a gorge, wide enough for forty abreast and lined with carved pillars and bronze lamps. Travelers and carts keep to marked lanes while the river roars below. Guards at each pillar note every face.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/cca94c27-b5c0-4fed-8a27-c70c71e77b79.png"
-          }
-        }
-      },
-      "Scholar Courts": {
-        "paths": [
-          "Grand Causeway",
-          "Gorilla City Royal Terrace",
-          "Jungle Observatory"
-        ],
-        "description": "A district of learning halls, debate plazas, psychic training spaces and carefully ordered civic education. Young gorillas sit in rings around teachers in shaded, colonnaded plazas, while inner courts stay silent for psychic training. Debates run loud, and a palm slapped on stone marks a point well made. Lessons end before the midday heat.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/8562841d-4197-43a5-8603-4c74091d6dfd.png"
-          }
-        }
-      },
-      "Memory Archives": {
-        "paths": [
-          "Gorilla City Royal Terrace",
-          "Jungle Observatory",
-          "Outer Canopy Gate"
-        ],
-        "description": "Records, carved histories, psychic repositories and preserved civic memory are kept in a secure archive complex. Galleries cut into the mountainside carry reliefs from floor to ceiling, and deeper halls hold crystals that glow violet at a trained mind's touch. Visitors whisper by custom. The oldest reliefs are worn smooth at hand height.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/8b6076a5-62c1-4303-b98d-a7140e895c2d.png"
-          }
-        }
-      },
-      "Outer Canopy Gate": {
-        "paths": [
-          "Grand Causeway",
-          "Memory Archives",
-          "Jungle Observatory"
-        ],
-        "description": "A heavily controlled threshold where hidden-city security, jungle routes and the outside world meet under watchful scrutiny. A vine-hung stone arch beneath the canopy carries bronze emitters that shimmer as the concealment field is crossed. Guards with heavy staffs wait while a psychic screener reads each arrival. Jungle noise stops dead at the arch.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/29954e84-c171-48b2-ac7d-5810e890e696.png"
-          }
-        }
-      },
-      "Jungle Observatory": {
-        "paths": [
-          "Scholar Courts",
-          "Memory Archives",
-          "Outer Canopy Gate"
-        ],
-        "description": "From above the treetops, a scientific and environmental monitoring zone overlooks both city systems and the surrounding wild terrain. Its stone-and-glass tower is ringed by antenna masts, with telescopes trained on sky and jungle alike. Sensor alerts chirp while scientists log readings at long tables. The lookout platform is never left unattended.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c1b2bea7-96e5-4fe5-9ad3-f4461a56a8a2.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Hidden African Nations",
-    "factions": [],
-    "basicInfo": "A hidden African city of impossible engineering, psychic discipline, monumental design, and an advanced simian civilization that has deliberately remained apart from most human politics. Gorilla City feels ancient and futuristic at once, with immense stone structures, controlled civic order, and a social rhythm built around intelligence, memory, and the management of enormous physical power.\n\n## LAYOUT\nA hidden city of monumental engineering and psychic discipline, built to a scale and standard that outclasses most human capitals. Design is deliberate throughout. Concealment is technological and psychic.\n\n## WHO IS HERE\nCitizens of a species with its own science, politics, and grievances about contact. The council is divided and the division is substantive.\n\n## ACCESS\nConcealment must be passed and permission granted. Psychic screening is part of entry. Uninvited arrival is detected before it is close.\n\n## WHAT YOU CAN DO HERE\nNegotiate with a civilization that considers humanity a risk rather than a peer. Access science developed along a separate line. Encounter the contact debate. Be read psychically as a condition of entry.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nGorilla City's council is divided on contact with humans, and the division is substantive. Its worst problem is internal: Gorilla Grodd, outlawed by his own people, is back inside the city and hiding in the Memory Archives, using the city's records and his telepathy to prepare a coup.\n\n## SECRET\nArchivists come back from the lower stacks of the Memory Archives unable to remember why they went down. The visitor logs at the Scholar Courts list Grodd's admission under a scholar's name.\n\n## PEOPLE\n- Gorilla City Royal Terrace: council members who speak for contact and against it.\n- Scholar Courts and Memory Archives: archivists, and Gorilla Grodd in the lower stacks.\n- Outer Canopy Gate and Jungle Observatory: guards who screen every visitor psychically.\n\n## HOOKS\n- A gorilla scholar flees and asks a human for asylum.\n- A council member wants an outsider's mind read for proof that Grodd is inside.\n\n## REGIONAL MAP PLACEMENT\nGorilla City lies in Hidden African Nations, on the world map of Earth.",
-    "visualTags": [
-      "monumental stone towers",
-      "hidden jungle city",
-      "psychic geometry",
-      "terraced plazas",
-      "dense canopy",
-      "ancient-futurist architecture",
-      "sunlit high walls",
-      "emerald city center"
-    ],
-    "npcLevelRange": {
-      "min": 7,
-      "max": 43
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 7,
+          "max": 43
         },
-        "imageUrl": "legacy/location_images/25b16613-4a72-4c00-b87a-19c4b5878db3.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/25b16613-4a72-4c00-b87a-19c4b5878db3.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Gorilla City Royal Terrace": true,
+          "Grand Causeway": true,
+          "Scholar Courts": true,
+          "Memory Archives": true,
+          "Outer Canopy Gate": true,
+          "Jungle Observatory": true
+        }
+      },
+      "Order": {
+        "order": 97
       }
-    },
-    "initialKnown": true
+    }
   }
 }

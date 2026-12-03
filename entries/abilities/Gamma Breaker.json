@@ -1,20 +1,29 @@
 {
   "Gamma Breaker": {
-    "name": "Gamma Breaker",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Combine exceptional strength with gamma leverage for a devastating controlled impact that creates major collateral risk.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Super Strength"
+    "id": "Gamma Breaker",
+    "components": {
+      "Ability": {
+        "name": "Gamma Breaker",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Combine exceptional strength with gamma leverage for a devastating controlled impact that creates major collateral risk.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Super Strength"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gamma-Enhanced Physiology"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gamma-Enhanced Physiology"
+      "Template": {},
+      "Order": {
+        "order": 287
       }
-    ]
+    }
   }
 }

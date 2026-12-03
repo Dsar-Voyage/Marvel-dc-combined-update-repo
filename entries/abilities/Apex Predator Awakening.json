@@ -1,15 +1,24 @@
 {
   "Apex Predator Awakening": {
-    "name": "Apex Predator Awakening",
-    "bonus": 14,
-    "cooldown": 30,
-    "description": "The symbiote's predator mind rises over the host's: for the rest of the fight the host's strikes land at impact 175 slashing damage, and everything that is not the host counts as prey, allies included. Damage type: slashing.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Symbiote Unbound"
+    "id": "Apex Predator Awakening",
+    "components": {
+      "Ability": {
+        "name": "Apex Predator Awakening",
+        "bonus": 14,
+        "cooldown": 30,
+        "description": "The symbiote's predator mind rises over the host's: for the rest of the fight the host's strikes land at impact 175 slashing damage, and everything that is not the host counts as prey, allies included. Damage type: slashing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Symbiote Unbound"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1012
       }
-    ]
+    }
   }
 }

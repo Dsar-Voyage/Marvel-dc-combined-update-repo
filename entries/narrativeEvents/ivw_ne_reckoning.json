@@ -1,14 +1,23 @@
 {
   "ivw_ne_reckoning": {
-    "beats": "In the Main Chamber of the Angstrom Levy Dimensional Laboratory, the final confrontation returns to Angstrom Levy and to the consequences of his proof campaign, and the arc is not clean: Mark's reputation is damaged in ways prose cannot repair, several cities carry visible scars, some captured variants are still in GDA holding on charges nobody has decided how to file, dimensional politics have opinions, and the Coalition is watching. Angstrom insists the war revealed what Mark truly is, in a tone calmer than any previous scene, because for him this is not the argument, it is the conclusion. The default course, as pressure that can be changed: he is preparing to open his portals again, and reaching him costs something — a dimensional passage that leaves a mark, a witness who has to be brought along, an ally who insists on a different plan and has a case for it. Unless someone stops him, the coordinated war restarts. Nothing here erases the aftermath; what is left alive is what the arc leaves behind.\n\nA hero or team party comes through the costly passage, ally and witness in tow. An agency party comes with the GDA's case and the captured variants' charges unfiled. A mystic or cosmic party may reach the laboratory along a dimensional route of its own, and carries the mark it leaves. A party elsewhere learns from the GDA's portal readings where Angstrom is and reaches the laboratory by choosing to go, through the last route he has not closed.\n\nThe event is complete when Angstrom Levy can no longer restart the coordinated war, whether captured, portal-disabled, exhausted or otherwise contained, and the aftermath stands unerased.",
-    "title": "Angstrom Reckoning",
-    "targetTurns": 28,
-    "onCompleteEffects": [
-      {
-        "type": "quest-init",
-        "value": "Angstrom Reckoning",
-        "operator": "set"
+    "id": "ivw_ne_reckoning",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "In the Main Chamber of the Angstrom Levy Dimensional Laboratory, the final confrontation returns to Angstrom Levy and to the consequences of his proof campaign, and the arc is not clean: Mark's reputation is damaged in ways prose cannot repair, several cities carry visible scars, some captured variants are still in GDA holding on charges nobody has decided how to file, dimensional politics have opinions, and the Coalition is watching. Angstrom insists the war revealed what Mark truly is, in a tone calmer than any previous scene, because for him this is not the argument, it is the conclusion. The default course, as pressure that can be changed: he is preparing to open his portals again, and reaching him costs something — a dimensional passage that leaves a mark, a witness who has to be brought along, an ally who insists on a different plan and has a case for it. Unless someone stops him, the coordinated war restarts. Nothing here erases the aftermath; what is left alive is what the arc leaves behind.\n\nA hero or team party comes through the costly passage, ally and witness in tow. An agency party comes with the GDA's case and the captured variants' charges unfiled. A mystic or cosmic party may reach the laboratory along a dimensional route of its own, and carries the mark it leaves. A party elsewhere learns from the GDA's portal readings where Angstrom is and reaches the laboratory by choosing to go, through the last route he has not closed.\n\nThe event is complete when Angstrom Levy can no longer restart the coordinated war, whether captured, portal-disabled, exhausted or otherwise contained, and the aftermath stands unerased.",
+        "title": "Angstrom Reckoning",
+        "targetTurns": 28,
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "value": "Angstrom Reckoning",
+            "operator": "set"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 12
       }
-    ]
+    }
   }
 }

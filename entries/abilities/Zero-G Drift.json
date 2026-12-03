@@ -1,15 +1,24 @@
 {
   "Zero-G Drift": {
-    "name": "Zero-G Drift",
-    "bonus": 9,
-    "cooldown": 16,
-    "description": "Cancel or invert your local weight enough to float, redirect, or reposition with eerie smoothness in active danger.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gravity Control"
+    "id": "Zero-G Drift",
+    "components": {
+      "Ability": {
+        "name": "Zero-G Drift",
+        "bonus": 9,
+        "cooldown": 16,
+        "description": "Cancel or invert your local weight enough to float, redirect, or reposition with eerie smoothness in active danger.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gravity Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 251
       }
-    ]
+    }
   }
 }

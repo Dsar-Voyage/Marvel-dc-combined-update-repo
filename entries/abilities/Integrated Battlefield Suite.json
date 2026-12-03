@@ -1,20 +1,29 @@
 {
   "Integrated Battlefield Suite": {
-    "name": "Integrated Battlefield Suite",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Coordinate armor, sensors, communications, and deployable tools through drilled military movement so the squad’s technology functions as one operational system.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Military Combat System"
+    "id": "Integrated Battlefield Suite",
+    "components": {
+      "Ability": {
+        "name": "Integrated Battlefield Suite",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Coordinate armor, sensors, communications, and deployable tools through drilled military movement so the squad’s technology functions as one operational system.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Military Combat System"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gadgeteer"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gadgeteer"
+      "Template": {},
+      "Order": {
+        "order": 1101
       }
-    ]
+    }
   }
 }

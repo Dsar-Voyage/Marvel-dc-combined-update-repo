@@ -1,55 +1,64 @@
 {
   "Stage: zv submission": {
-    "name": "Stage: zv submission",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "zodViltrumWarActive",
-        "operator": "equals",
-        "value": true
+    "id": "Stage: zv submission",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: zv submission",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "zodViltrumWarActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "zodViltrumWarStage",
+            "operator": "equals",
+            "value": "first-strike-survived"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "4"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "zodViltrumWarStage",
+            "operator": "set",
+            "value": "submission"
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "zv_ne_kneel_or_bleed"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "zv_ne_kneel_or_bleed"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Answer Zod's submission terms.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "zodViltrumWarStage",
-        "operator": "equals",
-        "value": "first-strike-survived"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "4"
+      "Template": {},
+      "Order": {
+        "order": 345
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "zodViltrumWarStage",
-        "operator": "set",
-        "value": "submission"
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "zv_ne_kneel_or_bleed"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "zv_ne_kneel_or_bleed"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Answer Zod's submission terms.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

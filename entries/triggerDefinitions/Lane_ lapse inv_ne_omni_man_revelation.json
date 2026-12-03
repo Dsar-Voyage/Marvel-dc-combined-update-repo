@@ -1,32 +1,41 @@
 {
   "Lane: lapse inv_ne_omni_man_revelation": {
-    "name": "Lane: lapse inv_ne_omni_man_revelation",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "laneWin",
-        "operator": "equals",
-        "value": "inv_ne_omni_man_revelation"
+    "id": "Lane: lapse inv_ne_omni_man_revelation",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lane: lapse inv_ne_omni_man_revelation",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "laneWin",
+            "operator": "equals",
+            "value": "inv_ne_omni_man_revelation"
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "greaterThanOrEqual",
+            "value": 48
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the truth about Omni-Man spread faster than anyone could manage it. Nolan Grayson has left Earth, and the GDA is setting the terms of what follows."
+          },
+          {
+            "type": "write-string",
+            "key": "laneWin",
+            "operator": "set",
+            "value": "-inv_ne_omni_man_revelation"
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "greaterThanOrEqual",
-        "value": 48
+      "Template": {},
+      "Order": {
+        "order": 485
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the truth about Omni-Man spread faster than anyone could manage it. Nolan Grayson has left Earth, and the GDA is setting the terms of what follows."
-      },
-      {
-        "type": "write-string",
-        "key": "laneWin",
-        "operator": "set",
-        "value": "-inv_ne_omni_man_revelation"
-      }
-    ]
+    }
   }
 }

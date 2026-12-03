@@ -1,34 +1,43 @@
 {
   "Pace: derive lane home action": {
-    "name": "Pace: derive lane home action",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "paceReady",
-        "operator": "equals",
-        "value": true
+    "id": "Pace: derive lane home action",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Pace: derive lane home action",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "paceReady",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "equals",
+            "value": "action"
+          },
+          {
+            "type": "read-string",
+            "key": "lanes",
+            "operator": "regex",
+            "value": "^(?!.*\\|invincible\\|)"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "laneHome",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "equals",
-        "value": "action"
-      },
-      {
-        "type": "read-string",
-        "key": "lanes",
-        "operator": "regex",
-        "value": "^(?!.*\\|invincible\\|)"
+      "Template": {},
+      "Order": {
+        "order": 100
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "laneHome",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

@@ -1,165 +1,59 @@
 {
   "Attilan": {
-    "x": 24.7,
-    "y": -24.9,
-    "name": "Attilan",
-    "areas": {
-      "Sky Port": {
-        "paths": [
-          "Attilan Civic Ring",
-          "Genetic Archive Hall",
-          "Silent Gate"
+    "id": "Attilan",
+    "components": {
+      "Location": {
+        "x": 24.7,
+        "y": -24.9,
+        "name": "Attilan",
+        "radius": 1,
+        "region": "Himalayan Hidden Realms",
+        "factions": [
+          "Inhumans"
         ],
-        "description": "A refined transport and approach zone used for controlled arrivals, diplomatic contact and highly monitored external movement. Landing platforms of white stone and gold-veined glass reach out over a drop into cloud, with snowbound peaks around and a reception hall of curved arches behind. The thin mountain light is bright and cold. Craft settle with a soft rush of air, and attendants in pale uniforms meet each passenger, check papers and assign every outsider an escort. Visitors are led in single file, and the order is never left to chance.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/dc812b06-4fe5-4a3e-b551-13b42d6e5851.png"
-          }
-        }
-      },
-      "Attilan Civic Ring": {
-        "paths": [
-          "Attilan Royal Terrace",
-          "Genetic Archive Hall",
-          "Sky Port"
+        "basicInfo": "A hidden Inhuman city of elegant advanced design, rigid hierarchy, genetic ritual, and state power expressed through architecture as much as law. It feels less like a casual metropolis than a highly regulated social organism, beautiful, efficient, and faintly unnerving to outsiders.\n\n## LAYOUT\nAn Inhuman city of elegant advanced design with rigid spatial hierarchy — the Terrigen facilities, royal quarters, and residential tiers arranged by status. Everything is deliberate and the hierarchy is architectural.\n\n## WHO IS HERE\nInhuman citizens whose status derives from Terrigenesis outcomes, the Royal Family, and a genetic council whose decisions shape lives. Contact with outsiders is managed carefully.\n\n## ACCESS\nRoyal permission. The city's location is protected and its entry is controlled. Outsiders are rare and conspicuous.\n\n## WHAT YOU CAN DO HERE\nPetition the Royal Family. Witness a Terrigenesis decision and its consequences. Access Inhuman genetic records. Discover the status hierarchy is enforced in ways citizens describe as natural.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nAttilan's instability is internal. Its systems are built on control, and a Terrigen season is coming with a disputed candidate list. Black Bolt rules and keeps silent; Medusa governs and controls the list; Maximus, serving as a royal scholar, is altering it.\n\n## SECRET\nMaximus has added the children of crown opponents to the Terrigen list. The Genetic Archive Hall's edit seals carry his signet.\n\n## PEOPLE\n- Attilan Royal Terrace: Black Bolt (Blackagar Boltagon), Crystal (Crystalia Amaquelin).\n- Genetic Archive Hall: Medusa (Medusalith Amaquelin Boltagon), Maximus (Maximus Boltagon), genetic councilors.\n- Silent Gate: Karnak (Karnak Mander-Azur), who sees the flaw in every petition.\n- Attilan Civic Ring: Gorgon (Gorgon Petragon) and the working tiers.\n- Sky Port: Lockjaw, and pilots of the royal skiffs.\n- Terrigen Vaults: technicians, and candidates waiting in white.\n\n## HOOKS\n- A family wants a child's name struck from the list.\n- The Sky Port logs show arrivals with no departures.\n\n## REGIONAL MAP PLACEMENT\nAttilan lies in Himalayan Hidden Realms, on the world map of Earth.",
+        "visualTags": [
+          "white-blue towers",
+          "silent plazas",
+          "genetic iconography",
+          "floating architecture",
+          "crystal lighting",
+          "royal terraces",
+          "sealed vaults",
+          "austere symmetry"
         ],
-        "description": "The orderly public center of Attilan, where administration, formal movement and carefully managed citizen life unfold under constant structure. A circular concourse of white stone runs around a sunken garden, lined with administrative halls trimmed in gold. Citizens keep to lanes set by rank, the higher tiers on the inner ring, and soft chimes mark each hour. Clerks, couriers and citizens whose transformations show in feathers, scales or stone skin pass through without crowding. A newcomer draws a long look here, but never a second one.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c0e478d0-e76b-4ffe-a38d-6805a6494833.png"
-          }
-        }
-      },
-      "Silent Gate": {
-        "paths": [
-          "Attilan Royal Terrace",
-          "Terrigen Vaults",
-          "Sky Port"
-        ],
-        "description": "A guarded threshold of controlled entry, observation and layered security against both invasion and contamination from outside forces. A tall portal opens through three sets of doors, each bathing travelers in pale violet light. Guards in gold-trimmed armor signal each other by hand, and the doors close with a deep thud. Nothing is said aloud here.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5de294b0-249c-4396-a368-ad5ff3dda7da.png"
-          }
-        }
-      },
-      "Attilan Royal Terrace": {
-        "paths": [
-          "Attilan Civic Ring",
-          "Terrigen Vaults",
-          "Silent Gate"
-        ],
-        "description": "The elevated seat of royal authority, ceremonial rule and the visible hierarchy that organizes Attilan's political life. A white stone terrace at the summit holds a throne hall of gold columns, open on three sides to the mountains. Courtiers stand in fixed places by rank, and wind sings through the columns. Audiences pass almost without words.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a54f1894-5db7-47e9-b6e9-197b4e9f4a94.png"
-          }
-        }
-      },
-      "Terrigen Vaults": {
-        "paths": [
-          "Attilan Royal Terrace",
-          "Genetic Archive Hall",
-          "Silent Gate"
-        ],
-        "description": "Transformation, ancestry, danger and one of the most sacred powers in Inhuman civilization are bound up in this heavily restricted chamber-complex. Deep beneath the city, Terrigen crystals rest in cradles in sealed chambers, giving off a mist that glows pale blue-white. Machinery cycles the mist with a slow hiss. Only council attendants enter.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a515a73d-8c56-463f-b4cd-3cd91019972b.png"
-          }
-        }
-      },
-      "Genetic Archive Hall": {
-        "paths": [
-          "Attilan Civic Ring",
-          "Terrigen Vaults",
-          "Sky Port"
-        ],
-        "description": "A severe and beautiful archive district where bloodlines, civic records, transformation data and social history are preserved with exacting control. Its central hall is a vault of white stone ribbed in gold, where lineage trees are etched into glass panels that glow at an archivist's touch. Light falls in narrow bands through high slots. Archivists in grey robes work while families wait on benches for their records, most of all as the Terrigen season approaches. The only sounds are the click of the panels and the whisper of robes.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/55be51fd-a9ce-4f02-afea-e455de48a5c0.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Himalayan Hidden Realms",
-    "factions": [
-      "Inhumans"
-    ],
-    "basicInfo": "A hidden Inhuman city of elegant advanced design, rigid hierarchy, genetic ritual, and state power expressed through architecture as much as law. It feels less like a casual metropolis than a highly regulated social organism, beautiful, efficient, and faintly unnerving to outsiders.\n\n## LAYOUT\nAn Inhuman city of elegant advanced design with rigid spatial hierarchy — the Terrigen facilities, royal quarters, and residential tiers arranged by status. Everything is deliberate and the hierarchy is architectural.\n\n## WHO IS HERE\nInhuman citizens whose status derives from Terrigenesis outcomes, the Royal Family, and a genetic council whose decisions shape lives. Contact with outsiders is managed carefully.\n\n## ACCESS\nRoyal permission. The city's location is protected and its entry is controlled. Outsiders are rare and conspicuous.\n\n## WHAT YOU CAN DO HERE\nPetition the Royal Family. Witness a Terrigenesis decision and its consequences. Access Inhuman genetic records. Discover the status hierarchy is enforced in ways citizens describe as natural.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nAttilan's instability is internal. Its systems are built on control, and a Terrigen season is coming with a disputed candidate list. Black Bolt rules and keeps silent; Medusa governs and controls the list; Maximus, serving as a royal scholar, is altering it.\n\n## SECRET\nMaximus has added the children of crown opponents to the Terrigen list. The Genetic Archive Hall's edit seals carry his signet.\n\n## PEOPLE\n- Attilan Royal Terrace: Black Bolt (Blackagar Boltagon), Crystal (Crystalia Amaquelin).\n- Genetic Archive Hall: Medusa (Medusalith Amaquelin Boltagon), Maximus (Maximus Boltagon), genetic councilors.\n- Silent Gate: Karnak (Karnak Mander-Azur), who sees the flaw in every petition.\n- Attilan Civic Ring: Gorgon (Gorgon Petragon) and the working tiers.\n- Sky Port: Lockjaw, and pilots of the royal skiffs.\n- Terrigen Vaults: technicians, and candidates waiting in white.\n\n## HOOKS\n- A family wants a child's name struck from the list.\n- The Sky Port logs show arrivals with no departures.\n\n## REGIONAL MAP PLACEMENT\nAttilan lies in Himalayan Hidden Realms, on the world map of Earth.",
-    "visualTags": [
-      "white-blue towers",
-      "silent plazas",
-      "genetic iconography",
-      "floating architecture",
-      "crystal lighting",
-      "royal terraces",
-      "sealed vaults",
-      "austere symmetry"
-    ],
-    "npcLevelRange": {
-      "min": 6,
-      "max": 42
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 6,
+          "max": 42
         },
-        "imageUrl": "legacy/location_images/c9cffa2a-526b-4721-877d-727bd4675100.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/c9cffa2a-526b-4721-877d-727bd4675100.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Sky Port": true,
+          "Attilan Civic Ring": true,
+          "Silent Gate": true,
+          "Attilan Royal Terrace": true,
+          "Terrigen Vaults": true,
+          "Genetic Archive Hall": true
+        }
+      },
+      "Order": {
+        "order": 12
       }
-    },
-    "initialKnown": true
+    }
   }
 }

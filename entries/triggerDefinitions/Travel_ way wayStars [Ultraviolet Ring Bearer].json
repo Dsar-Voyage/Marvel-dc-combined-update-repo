@@ -1,21 +1,30 @@
 {
   "Travel: way wayStars [Ultraviolet Ring Bearer]": {
-    "name": "Travel: way wayStars [Ultraviolet Ring Bearer]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Ultraviolet Ring Bearer"
+    "id": "Travel: way wayStars [Ultraviolet Ring Bearer]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Ultraviolet Ring Bearer]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Ultraviolet Ring Bearer"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 878
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

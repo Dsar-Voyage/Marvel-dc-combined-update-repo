@@ -1,20 +1,29 @@
 {
   "chain/Wrong Place Right Time/The Sorcerer's Question": {
-    "name": "chain/Wrong Place Right Time/The Sorcerer's Question",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Wrong Place Right Time"
+    "id": "chain/Wrong Place Right Time/The Sorcerer's Question",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Wrong Place Right Time/The Sorcerer's Question",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Wrong Place Right Time"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Sorcerer's Question"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 368
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Sorcerer's Question"
-      }
-    ]
+    }
   }
 }

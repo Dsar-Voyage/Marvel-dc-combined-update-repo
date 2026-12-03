@@ -1,25 +1,34 @@
 {
   "Offer note: Viltrumite War Reconnaissance": {
-    "name": "Offer note: Viltrumite War Reconnaissance",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Viltrumite War Reconnaissance",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Viltrumite War Reconnaissance",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Viltrumite War Reconnaissance",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Viltrumite War Reconnaissance",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A GDA contact brings the party a reconnaissance request now, in this scene: a secure call relays reports of Viltrumite forces staging near Earth's sector. The ask is to confirm or deny the fleet positioning before panic becomes policy. The trail leads to Viltrum, in the Viltrum System. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 717
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A GDA contact brings the party a reconnaissance request now, in this scene: a secure call relays reports of Viltrumite forces staging near Earth's sector. The ask is to confirm or deny the fleet positioning before panic becomes policy. The trail leads to Viltrum, in the Viltrum System. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

@@ -1,26 +1,35 @@
 {
   "Level: Atlantean": {
-    "name": "Level: Atlantean",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Atlantean"
+    "id": "Level: Atlantean",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Level: Atlantean",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "kpg-1eQQ"
+          },
+          {
+            "type": "player-level",
+            "operator": "lessThan",
+            "value": 10
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-level",
+            "operator": "set",
+            "value": 10
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-level",
-        "operator": "lessThan",
-        "value": 10
+      "Template": {},
+      "Order": {
+        "order": 111
       }
-    ],
-    "effects": [
-      {
-        "type": "player-level",
-        "operator": "set",
-        "value": 10
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

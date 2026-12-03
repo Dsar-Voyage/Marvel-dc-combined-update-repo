@@ -1,24 +1,33 @@
 {
   "Command Post": {
-    "name": "Command Post",
-    "bonus": 18,
-    "cooldown": 16,
-    "description": "Establish a quick operating point with roles, signals, triage, maps, comms, or runners so a messy scene has a center. Improves multi-person coordination during disasters, raids, investigations, and cleanup.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Crisis Coordinator"
+    "id": "Command Post",
+    "components": {
+      "Ability": {
+        "name": "Command Post",
+        "bonus": 18,
+        "cooldown": 16,
+        "description": "Establish a quick operating point with roles, signals, triage, maps, comms, or runners so a messy scene has a center. Improves multi-person coordination during disasters, raids, investigations, and cleanup.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Crisis Coordinator"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "leadership"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 30,
-        "variable": "leadership"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 20
+      "Template": {},
+      "Order": {
+        "order": 183
       }
-    ]
+    }
   }
 }

@@ -1,21 +1,30 @@
 {
   "Travel: way wayStars [Lantern Ring: Violet (Love)]": {
-    "name": "Travel: way wayStars [Lantern Ring: Violet (Love)]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Lantern Ring: Violet (Love)"
+    "id": "Travel: way wayStars [Lantern Ring: Violet (Love)]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Lantern Ring: Violet (Love)]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Lantern Ring: Violet (Love)"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 884
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

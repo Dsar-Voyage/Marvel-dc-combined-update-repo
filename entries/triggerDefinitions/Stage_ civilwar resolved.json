@@ -1,91 +1,100 @@
 {
   "Stage: civilwar resolved": {
-    "name": "Stage: civilwar resolved",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "civilWarActive",
-        "operator": "equals",
-        "value": true
+    "id": "Stage: civilwar resolved",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: civilwar resolved",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "civilWarActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "civilWarStage",
+            "operator": "equals",
+            "value": "climax"
+          },
+          {
+            "type": "read-boolean",
+            "key": "cw_ne_final_confrontationDone",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "4"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "civilWarStage",
+            "operator": "set",
+            "value": "resolved"
+          },
+          {
+            "type": "write-boolean",
+            "key": "civilWarActive",
+            "operator": "set",
+            "value": false
+          },
+          {
+            "type": "write-boolean",
+            "key": "civilWarResolved",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "none"
+          },
+          {
+            "type": "write-string",
+            "key": "lastArcResolved",
+            "operator": "set",
+            "value": "Civil War"
+          },
+          {
+            "type": "write-number",
+            "key": "crisesResolved",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "cw_ne_aftermath_scene"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "cw_ne_aftermath_scene"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Face who you fought and what it cost.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "civilWarStage",
-        "operator": "equals",
-        "value": "climax"
-      },
-      {
-        "type": "read-boolean",
-        "key": "cw_ne_final_confrontationDone",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "4"
+      "Template": {},
+      "Order": {
+        "order": 319
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "civilWarStage",
-        "operator": "set",
-        "value": "resolved"
-      },
-      {
-        "type": "write-boolean",
-        "key": "civilWarActive",
-        "operator": "set",
-        "value": false
-      },
-      {
-        "type": "write-boolean",
-        "key": "civilWarResolved",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "none"
-      },
-      {
-        "type": "write-string",
-        "key": "lastArcResolved",
-        "operator": "set",
-        "value": "Civil War"
-      },
-      {
-        "type": "write-number",
-        "key": "crisesResolved",
-        "operator": "add",
-        "value": 1
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "cw_ne_aftermath_scene"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "cw_ne_aftermath_scene"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Face who you fought and what it cost.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

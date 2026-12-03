@@ -1,15 +1,24 @@
 {
   "Shatter Note": {
-    "name": "Shatter Note",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Hit the exact frequency needed to crack fragile structures, destabilize constructs, or rupture an enemy's composure through violent vibration. Damage type: sonic.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Sonic Mastery"
+    "id": "Shatter Note",
+    "components": {
+      "Ability": {
+        "name": "Shatter Note",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Hit the exact frequency needed to crack fragile structures, destabilize constructs, or rupture an enemy's composure through violent vibration. Damage type: sonic.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Sonic Mastery"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 231
       }
-    ]
+    }
   }
 }

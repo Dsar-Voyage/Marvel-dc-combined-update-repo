@@ -1,15 +1,24 @@
 {
   "Rage Plasma": {
-    "name": "Rage Plasma",
-    "bonus": 14,
-    "cooldown": 14,
-    "description": "Unleash boiling red plasma as a blast, spray, or brutal ranged lash fueled by fury rather than calm precision. Damage type: fire.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Red Ring Bearer"
+    "id": "Rage Plasma",
+    "components": {
+      "Ability": {
+        "name": "Rage Plasma",
+        "bonus": 14,
+        "cooldown": 14,
+        "description": "Unleash boiling red plasma as a blast, spray, or brutal ranged lash fueled by fury rather than calm precision. Damage type: fire.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Red Ring Bearer"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 138
       }
-    ]
+    }
   }
 }

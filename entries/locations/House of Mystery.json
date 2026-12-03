@@ -1,184 +1,60 @@
 {
   "House of Mystery": {
-    "x": 0,
-    "y": 22,
-    "name": "House of Mystery",
-    "areas": {
-      "Parlor": {
-        "paths": [
-          "House of Mystery Entry Hall",
-          "Library Room",
-          "House of Mystery Kitchen"
+    "id": "House of Mystery",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 22,
+        "name": "House of Mystery",
+        "radius": 1,
+        "region": "Wandering Houses Lane",
+        "factions": [
+          "Justice League Dark"
         ],
-        "description": "A quiet room of mismatched furniture, fireplace warmth, old books, and stories that feel too ready to surface. Faded velvet and cracked leather armchairs crowd a stone fireplace that is always lit and lights most of the room. Old books fill every gap between dark portraits. The mantel clock ticks loudly and never agrees with any other clock in the house.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/85102fc7-23e1-45e9-8523-ef3c277e7e2c.png"
-          }
-        }
-      },
-      "House of Mystery Kitchen": {
-        "paths": [
-          "House of Mystery Entry Hall",
-          "Parlor",
-          "Basement Threshold"
+        "basicInfo": "A wandering occult house of shifting rooms, hidden doors, story-heavy walls, and unstable attachment to ordinary geography. The House of Mystery is less a building than a supernatural environment, drawing in seekers, fugitives, and the unlucky with equal ease. It can feel warm, haunted, intimate, or hostile depending on what the house thinks you brought with you.\n\n## LAYOUT\nA wandering house of shifting rooms, hidden doors, and walls that hold stories. The interior does not correspond to any exterior. It relocates without notice.\n\n## WHO IS HERE\nThe house itself, its caretaker, and whoever it has admitted. Guests are not always aware they are guests.\n\n## ACCESS\nThe house admits who it chooses and finding it is not a matter of navigation. Leaving is a separate question.\n\n## WHAT YOU CAN DO HERE\nShelter somewhere nothing can follow. Find a room that contains what you need. Trade a story, which is the local currency. Discover the house has an intention regarding you.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe House of Mystery curates its secrets and shows guests only the version of itself it wants them to survive. Since the debt began to be collected, doors open onto rooms that were not there yesterday. The Justice League Dark use the house as a refuge; the Shadowpact keeps a room upstairs.\n\n## SECRET\nThe Basement Threshold opens onto the creditor's domain at midnight. Etrigan guards it and has been offered a deal of his own; his rhymes go clumsy when he lies.\n\n## PEOPLE\n- Parlor: John Constantine, who knows what he signed.\n- Upper Gallery: Deadman (Boston Brand), drifting through walls.\n- Basement Threshold: Etrigan.\n- House of Mystery Kitchen and Library Room: the house's caretaker, who serves tea and takes stories as payment.\n\n## HOOKS\n- Constantine needs a witness for a signature.\n- A room appears that holds exactly what a guest needs, at a price.\n\n## REGIONAL MAP PLACEMENT\nHouse of Mystery lies in Wandering Houses Lane, on the map of The Crossroads.",
+        "visualTags": [
+          "haunted townhouse",
+          "shifting rooms",
+          "old wallpaper",
+          "impossible staircases",
+          "occult library",
+          "firelit parlor",
+          "sealed basement",
+          "living mystery house"
         ],
-        "description": "A lived-in but unsettling domestic room of old cupboards, long conversations, and the strange comfort the house offers on its own terms. A scrubbed wooden table runs under a hanging lamp to a cast-iron stove, and a kettle whistles on it most hours. The green cupboards are chipped at the handles, and some open onto shelves nobody remembers putting up.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/45f2d23a-bc2a-4973-9537-c0951deeaa00.png"
-          }
-        }
-      },
-      "House of Mystery Entry Hall": {
-        "paths": [
-          "Parlor",
-          "House of Mystery Grand Stair",
-          "House of Mystery Kitchen"
-        ],
-        "description": "A deceptively domestic entrance of creaking boards, old wallpaper, impossible door placement, and the immediate sense of being assessed. Floral wallpaper peels above a dark wainscot, and the coat stand holds hats from several centuries. A brass lamp by the front door is the one fixture that never moves. Guests are expected to wipe their feet.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a8910459-93b2-4189-9d0f-b2b66fafbe67.png"
-          }
-        }
-      },
-      "House of Mystery Grand Stair": {
-        "paths": [
-          "House of Mystery Entry Hall",
-          "Upper Gallery",
-          "Basement Threshold"
-        ],
-        "description": "A vertical spine of shifting landings, uncertain floor plans, and routes that do not always lead where they did yesterday. Dark polished steps climb through the middle of the house under a banister carved with small figures, the runner worn thin at the centre. Landing windows show different weather from one floor to the next. The steps creak in a different order going down.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/952abbf3-f340-4314-9ea7-346a684fc90b.png"
-          }
-        }
-      },
-      "Library Room": {
-        "paths": [
-          "Parlor",
-          "Upper Gallery"
-        ],
-        "description": "A deep room of occult texts, memoir fragments, forgotten maps, and shelves that seem to gain books when no one is watching. Bookcases climb to the ceiling on every wall, reached by a rolling ladder that squeaks on its rail. Green-shaded lamps throw pools of light across tables piled with open volumes. Bookmarks turn up in different books.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/43349ae3-8d06-4083-b2e1-e880c1a48b3e.png"
-          }
-        }
-      },
-      "Upper Gallery": {
-        "paths": [
-          "House of Mystery Grand Stair",
-          "Library Room",
-          "Basement Threshold"
-        ],
-        "description": "A high interior overlook lined with doors, portraits, and passages that may open onto memory, danger, or somewhere else entirely. A long balcony with a carved rail overlooks the hall below, its portraits changing sitters between visits. Wall sconces with faded red shades give a low, warm light. Some of the doors knock from the inside.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/517e2a87-f212-4ccd-9c6b-d146ee0476eb.png"
-          }
-        }
-      },
-      "Basement Threshold": {
-        "paths": [
-          "House of Mystery Grand Stair",
-          "House of Mystery Kitchen",
-          "Upper Gallery"
-        ],
-        "description": "A lower door-sealed zone of older wards, stranger foundations, and the house's least welcoming secrets. Narrow steps of rough stone lead down to a heavy oak door bound with iron and scored with chalk marks over older carved sigils. The bulb on the stair flickers, and the air cools with each step. The caretaker keeps the key and does not lend it.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/d48532b0-b961-4f63-a074-198ef0c2366c.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Wandering Houses Lane",
-    "factions": [
-      "Justice League Dark"
-    ],
-    "basicInfo": "A wandering occult house of shifting rooms, hidden doors, story-heavy walls, and unstable attachment to ordinary geography. The House of Mystery is less a building than a supernatural environment, drawing in seekers, fugitives, and the unlucky with equal ease. It can feel warm, haunted, intimate, or hostile depending on what the house thinks you brought with you.\n\n## LAYOUT\nA wandering house of shifting rooms, hidden doors, and walls that hold stories. The interior does not correspond to any exterior. It relocates without notice.\n\n## WHO IS HERE\nThe house itself, its caretaker, and whoever it has admitted. Guests are not always aware they are guests.\n\n## ACCESS\nThe house admits who it chooses and finding it is not a matter of navigation. Leaving is a separate question.\n\n## WHAT YOU CAN DO HERE\nShelter somewhere nothing can follow. Find a room that contains what you need. Trade a story, which is the local currency. Discover the house has an intention regarding you.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe House of Mystery curates its secrets and shows guests only the version of itself it wants them to survive. Since the debt began to be collected, doors open onto rooms that were not there yesterday. The Justice League Dark use the house as a refuge; the Shadowpact keeps a room upstairs.\n\n## SECRET\nThe Basement Threshold opens onto the creditor's domain at midnight. Etrigan guards it and has been offered a deal of his own; his rhymes go clumsy when he lies.\n\n## PEOPLE\n- Parlor: John Constantine, who knows what he signed.\n- Upper Gallery: Deadman (Boston Brand), drifting through walls.\n- Basement Threshold: Etrigan.\n- House of Mystery Kitchen and Library Room: the house's caretaker, who serves tea and takes stories as payment.\n\n## HOOKS\n- Constantine needs a witness for a signature.\n- A room appears that holds exactly what a guest needs, at a price.\n\n## REGIONAL MAP PLACEMENT\nHouse of Mystery lies in Wandering Houses Lane, on the map of The Crossroads.",
-    "visualTags": [
-      "haunted townhouse",
-      "shifting rooms",
-      "old wallpaper",
-      "impossible staircases",
-      "occult library",
-      "firelit parlor",
-      "sealed basement",
-      "living mystery house"
-    ],
-    "npcLevelRange": {
-      "min": 6,
-      "max": 42
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 6,
+          "max": 42
         },
-        "imageUrl": "legacy/location_images/213d79c7-615d-43b4-a317-4dde17632deb.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/213d79c7-615d-43b4-a317-4dde17632deb.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Parlor": true,
+          "House of Mystery Kitchen": true,
+          "House of Mystery Entry Hall": true,
+          "House of Mystery Grand Stair": true,
+          "Library Room": true,
+          "Upper Gallery": true,
+          "Basement Threshold": true
+        }
+      },
+      "Order": {
+        "order": 156
       }
-    },
-    "initialKnown": true
+    }
   }
 }

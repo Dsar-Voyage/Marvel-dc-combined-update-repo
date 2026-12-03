@@ -1,24 +1,33 @@
 {
   "Signal Sweep": {
-    "name": "Signal Sweep",
-    "bonus": 12,
-    "cooldown": 14,
-    "description": "Check the local noise for trackers, active bugs, suspicious pings, drone handshakes, or repeating surveillance patterns. Improves detection of electronic observation without automatically identifying the operator.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Counter-Surveillance"
+    "id": "Signal Sweep",
+    "components": {
+      "Ability": {
+        "name": "Signal Sweep",
+        "bonus": 12,
+        "cooldown": 14,
+        "description": "Check the local noise for trackers, active bugs, suspicious pings, drone handshakes, or repeating surveillance patterns. Improves detection of electronic observation without automatically identifying the operator.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Counter-Surveillance"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "hacking"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 15,
-        "variable": "hacking"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 235
       }
-    ]
+    }
   }
 }

@@ -1,18 +1,27 @@
 {
   "Undead": {
-    "name": "Undead",
-    "immunities": [
-      "poison",
-      "disease"
-    ],
-    "description": "## Visual Description\nCorpse-derived body: pale or grey skin, hollow eyes or empty sockets, visible decay or preservation depending on age and method, old wounds visible, grave-stillness in posture. State of decay depends on animating force — fresh-dead nearly normal, ancient barely held together by magic or runes. Burial clothing remnants common; resurrected warriors wear armor of their era; lich-tier undead wear robes and regalia of power.\n\n## WHO THEY ARE\nUndead are beings kept past death by magic, science, curse or will: zombies, liches, revenants, and the Court of Owls' Talons, assassins revived by electrum. This world's record is Talon.\n\n## CONDUCT AND SPEECH\n- They are driven by hunger, orders, memory or revenge.\n- Many keep their old skills perfectly and their old self only in pieces.\n- Speech: flat, slow or absent. Ancient ones speak in their own era's words.\n\n## STRANGERS, HEROES, VILLAINS\nBy command or hunger. Talons serve the Court, and the Court's enemies are their targets.\n\n## POWER AND LIMITS\n- Tireless, without pain or fear, and some regenerate (Talons recover from near-death in the cold).\n- Engine: immune to poison and disease; they resist psychic attack, and are vulnerable to radiant power and fire.\n- Disrupting the animating force or destroying the anchor ends them.\n\n## SCALE\n- A shambler: 5-15.\n- A trained revenant: 20-35.\n- Talon 28 is authored.\n- HP is engine-derived; never write `hpMax` or `hpCurrent`.\n\n## GENERATING ONE\nDefine what animates them, who controls them, and what can release them.",
-    "resistances": [
-      "psychic"
-    ],
-    "vulnerabilities": [
-      "radiant",
-      "fire"
-    ],
-    "successBonus": -25
+    "id": "Undead",
+    "components": {
+      "NPCType": {
+        "name": "Undead",
+        "immunities": [
+          "poison",
+          "disease"
+        ],
+        "description": "## Visual Description\nCorpse-derived body: pale or grey skin, hollow eyes or empty sockets, visible decay or preservation depending on age and method, old wounds visible, grave-stillness in posture. State of decay depends on animating force — fresh-dead nearly normal, ancient barely held together by magic or runes. Burial clothing remnants common; resurrected warriors wear armor of their era; lich-tier undead wear robes and regalia of power.\n\n## WHO THEY ARE\nUndead are beings kept past death by magic, science, curse or will: zombies, liches, revenants, and the Court of Owls' Talons, assassins revived by electrum. This world's record is Talon.\n\n## CONDUCT AND SPEECH\n- They are driven by hunger, orders, memory or revenge.\n- Many keep their old skills perfectly and their old self only in pieces.\n- Speech: flat, slow or absent. Ancient ones speak in their own era's words.\n\n## STRANGERS, HEROES, VILLAINS\nBy command or hunger. Talons serve the Court, and the Court's enemies are their targets.\n\n## POWER AND LIMITS\n- Tireless, without pain or fear, and some regenerate (Talons recover from near-death in the cold).\n- Engine: immune to poison and disease; they resist psychic attack, and are vulnerable to radiant power and fire.\n- Disrupting the animating force or destroying the anchor ends them.\n\n## SCALE\n- A shambler: 5-15.\n- A trained revenant: 20-35.\n- Talon 28 is authored.\n- HP is engine-derived; never write `hpMax` or `hpCurrent`.\n\n## GENERATING ONE\nDefine what animates them, who controls them, and what can release them.",
+        "resistances": [
+          "psychic"
+        ],
+        "vulnerabilities": [
+          "radiant",
+          "fire"
+        ],
+        "successBonus": -25
+      },
+      "Template": {},
+      "Order": {
+        "order": 23
+      }
+    }
   }
 }

@@ -1,15 +1,24 @@
 {
   "Depth Grapple": {
-    "name": "Depth Grapple",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Control an underwater opponent by managing buoyancy, orientation, and leverage in three dimensions rather than seeking a conventional ground position.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Atlantean Depth Combat"
+    "id": "Depth Grapple",
+    "components": {
+      "Ability": {
+        "name": "Depth Grapple",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Control an underwater opponent by managing buoyancy, orientation, and leverage in three dimensions rather than seeking a conventional ground position.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Atlantean Depth Combat"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 277
       }
-    ]
+    }
   }
 }

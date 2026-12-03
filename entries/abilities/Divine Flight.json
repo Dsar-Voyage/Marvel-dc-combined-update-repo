@@ -1,15 +1,24 @@
 {
   "Divine Flight": {
-    "name": "Divine Flight",
-    "bonus": 13,
-    "cooldown": 16,
-    "description": "Move through the air under sacred power with controlled acceleration and rescue-capable maneuvering.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Divine Lightning Channeling"
+    "id": "Divine Flight",
+    "components": {
+      "Ability": {
+        "name": "Divine Flight",
+        "bonus": 13,
+        "cooldown": 16,
+        "description": "Move through the air under sacred power with controlled acceleration and rescue-capable maneuvering.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Divine Lightning Channeling"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 280
       }
-    ]
+    }
   }
 }

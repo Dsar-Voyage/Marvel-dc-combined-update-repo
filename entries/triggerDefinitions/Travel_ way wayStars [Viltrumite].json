@@ -1,21 +1,30 @@
 {
   "Travel: way wayStars [Viltrumite]": {
-    "name": "Travel: way wayStars [Viltrumite]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Viltrumite"
+    "id": "Travel: way wayStars [Viltrumite]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Viltrumite]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "NiXAhGeX"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 890
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

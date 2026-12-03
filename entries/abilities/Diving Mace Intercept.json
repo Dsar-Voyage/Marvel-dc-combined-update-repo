@@ -1,15 +1,24 @@
 {
   "Diving Mace Intercept": {
-    "name": "Diving Mace Intercept",
-    "bonus": 13,
-    "cooldown": 16,
-    "description": "Meet a moving target from above or across its path, using descending momentum and a heavy weapon to break the charge before it reaches its objective.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Thanagarian Mace Doctrine"
+    "id": "Diving Mace Intercept",
+    "components": {
+      "Ability": {
+        "name": "Diving Mace Intercept",
+        "bonus": 13,
+        "cooldown": 16,
+        "description": "Meet a moving target from above or across its path, using descending momentum and a heavy weapon to break the charge before it reaches its objective.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Thanagarian Mace Doctrine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 931
       }
-    ]
+    }
   }
 }

@@ -1,16 +1,25 @@
 {
   "Hold the Coast City Evacuation": {
-    "name": "Hold the Coast City Evacuation",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The paymaster answers exposure with a pressure play in Coast City, betting panic and collateral damage will break the new team faster than a fair fight would.",
-    "mainObjective": "Protect the Coast City evacuation from the H.I.V.E. counterstrike",
-    "questLocation": "Coast City",
-    "questStatement": "Reach Coast City, protect the evacuation, and prove the team can hold the line when the whole street is watching.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The Coast City evacuation is over — civilians clear or the corridor fallen — and the H.I.V.E. counterstrike has been fought off or absorbed."
-    },
-    "status": "hidden"
+    "id": "Hold the Coast City Evacuation",
+    "components": {
+      "Quest": {
+        "name": "Hold the Coast City Evacuation",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The paymaster answers exposure with a pressure play in Coast City, betting panic and collateral damage will break the new team faster than a fair fight would.",
+        "mainObjective": "Protect the Coast City evacuation from the H.I.V.E. counterstrike",
+        "questLocation": "Coast City",
+        "questStatement": "Reach Coast City, protect the evacuation, and prove the team can hold the line when the whole street is watching.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Coast City evacuation is over — civilians clear or the corridor fallen — and the H.I.V.E. counterstrike has been fought off or absorbed."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 196
+      }
+    }
   }
 }

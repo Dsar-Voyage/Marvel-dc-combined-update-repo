@@ -1,31 +1,40 @@
 {
   "Power: Kryptonite recovery": {
-    "name": "Power: Kryptonite recovery",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "weakGreenK",
-        "operator": "equals",
-        "value": true
+    "id": "Power: Kryptonite recovery",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Power: Kryptonite recovery",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "weakGreenK",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "story",
+            "query": "The Kryptonite affecting the Kryptonian player character has been removed, lead-shielded or left behind, and they have had a moment to recover."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Kryptonite is gone or shielded. The Kryptonian character's strength comes back over the next scene, not instantly."
+          },
+          {
+            "type": "write-boolean",
+            "key": "weakGreenK",
+            "operator": "set",
+            "value": false
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "story",
-        "query": "The Kryptonite affecting the Kryptonian player character has been removed, lead-shielded or left behind, and they have had a moment to recover."
+      "Template": {},
+      "Order": {
+        "order": 755
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Kryptonite is gone or shielded. The Kryptonian character's strength comes back over the next scene, not instantly."
-      },
-      {
-        "type": "write-boolean",
-        "key": "weakGreenK",
-        "operator": "set",
-        "value": false
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

@@ -1,44 +1,53 @@
 {
   "Setup: start Teen Team Veteran": {
-    "name": "Setup: start Teen Team Veteran",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "Teen Team Veteran"
+    "id": "Setup: start Teen Team Veteran",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start Teen Team Veteran",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "Teen Team Veteran"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "living"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|young|invincible|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "afternoon"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 4
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Face the unresolved Teen Team issue"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 26
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "living"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|young|invincible|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "afternoon"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 4
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Face the unresolved Teen Team issue"
-      }
-    ]
+    }
   }
 }

@@ -1,21 +1,30 @@
 {
   "Travel: way wayOrbit [Viltrumite Recovery]": {
-    "name": "Travel: way wayOrbit [Viltrumite Recovery]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Viltrumite Recovery"
+    "id": "Travel: way wayOrbit [Viltrumite Recovery]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayOrbit [Viltrumite Recovery]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "irjQgYPN"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayOrbit",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 925
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayOrbit",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

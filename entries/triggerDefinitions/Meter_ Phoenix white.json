@@ -1,37 +1,46 @@
 {
   "Meter: Phoenix white": {
-    "name": "Meter: Phoenix white",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Phoenix Force"
+    "id": "Meter: Phoenix white",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Phoenix white",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Phoenix Force"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "estrai|old(ing)? back|[Cc]alm|reath|edita|[Rr]est|[Gg]round|ontrol|ercy|[Ss]par(e|ing)|rie(f|v)"
+          },
+          {
+            "type": "read-number",
+            "key": "trkPhoenix",
+            "operator": "greaterThanOrEqual",
+            "value": 10
+          },
+          {
+            "type": "action",
+            "query": "The Phoenix Force host deliberately holds the Phoenix back: restraint while the fire wants out, honest grief, time with someone they love, rest or meditation, or choosing the smaller, controlled answer. Not when the calm is a pause before an attack, or they only say they are in control."
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "trkPhoenix",
+            "operator": "subtract",
+            "value": 10
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "estrai|old(ing)? back|[Cc]alm|reath|edita|[Rr]est|[Gg]round|ontrol|ercy|[Ss]par(e|ing)|rie(f|v)"
-      },
-      {
-        "type": "read-number",
-        "key": "trkPhoenix",
-        "operator": "greaterThanOrEqual",
-        "value": 10
-      },
-      {
-        "type": "action",
-        "query": "The Phoenix Force host deliberately holds the Phoenix back: restraint while the fire wants out, honest grief, time with someone they love, rest or meditation, or choosing the smaller, controlled answer. Not when the calm is a pause before an attack, or they only say they are in control."
+      "Template": {},
+      "Order": {
+        "order": 779
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "trkPhoenix",
-        "operator": "subtract",
-        "value": 10
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

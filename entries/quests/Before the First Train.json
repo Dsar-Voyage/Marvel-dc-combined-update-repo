@@ -1,17 +1,26 @@
 {
   "Before the First Train": {
-    "name": "Before the First Train",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A shrine family in the Old Shrine Quarter",
-    "mainObjective": "Handle what surfaced beneath Shinjuku quietly before the first morning train",
-    "questStatement": "Something has surfaced beneath the Old Shrine Quarter in Tokyo, and the custodian has not opened the gate for three days. The player has until the first morning train to handle it quietly.",
-    "questDesignBrief": "Shinjuku Quiet Hours opener. Order is the constraint: the right introduction opens doors, and a public incident closes them. The Hand and Roxxon work through generated people here. Quiet can mean contained, bargained or hidden.",
-    "completionCondition": {
-      "type": "story",
-      "query": "In Tokyo, by the first morning train, what surfaced beneath the Old Shrine Quarter has been contained, settled or sealed away and the shrine gate is open again, without a public incident. Not while the night is still running."
-    },
-    "status": "hidden",
-    "questLocation": "Tokyo"
+    "id": "Before the First Train",
+    "components": {
+      "Quest": {
+        "name": "Before the First Train",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A shrine family in the Old Shrine Quarter",
+        "mainObjective": "Handle what surfaced beneath Shinjuku quietly before the first morning train",
+        "questStatement": "Something has surfaced beneath the Old Shrine Quarter in Tokyo, and the custodian has not opened the gate for three days. The player has until the first morning train to handle it quietly.",
+        "questDesignBrief": "Shinjuku Quiet Hours opener. Order is the constraint: the right introduction opens doors, and a public incident closes them. The Hand and Roxxon work through generated people here. Quiet can mean contained, bargained or hidden.",
+        "completionCondition": {
+          "type": "story",
+          "query": "In Tokyo, by the first morning train, what surfaced beneath the Old Shrine Quarter has been contained, settled or sealed away and the shrine gate is open again, without a public incident. Not while the night is still running."
+        },
+        "status": "hidden",
+        "questLocation": "Tokyo"
+      },
+      "Template": {},
+      "Order": {
+        "order": 230
+      }
+    }
   }
 }

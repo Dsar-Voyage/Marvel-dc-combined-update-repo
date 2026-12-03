@@ -1,20 +1,29 @@
 {
   "Relic Ascension": {
-    "name": "Relic Ascension",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Call a higher-grade mystical weapon state into being, making your armament feel older, meaner, and far more intentional.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Mystic Armory"
+    "id": "Relic Ascension",
+    "components": {
+      "Ability": {
+        "name": "Relic Ascension",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Call a higher-grade mystical weapon state into being, making your armament feel older, meaner, and far more intentional.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Mystic Armory"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "melee"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "melee"
+      "Template": {},
+      "Order": {
+        "order": 502
       }
-    ]
+    }
   }
 }

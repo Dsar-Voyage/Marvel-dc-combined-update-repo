@@ -1,21 +1,30 @@
 {
   "Travel: way wayStars [Daxamite]": {
-    "name": "Travel: way wayStars [Daxamite]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Daxamite"
+    "id": "Travel: way wayStars [Daxamite]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Daxamite]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "t6yXWN1g"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 889
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

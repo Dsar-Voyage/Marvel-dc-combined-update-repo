@@ -1,54 +1,63 @@
 {
   "Test Subject": {
-    "name": "Test Subject",
-    "skills": [
-      {
-        "skill": "investigation",
-        "modifier": 5
+    "id": "Test Subject",
+    "components": {
+      "Trait": {
+        "name": "Test Subject",
+        "skills": [
+          {
+            "skill": "investigation",
+            "modifier": 5
+          },
+          {
+            "skill": "medicine",
+            "modifier": 5
+          },
+          {
+            "skill": "survival",
+            "modifier": 5
+          },
+          {
+            "skill": "resolve",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "focus"
+          },
+          {
+            "modifier": -5,
+            "resource": "health"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "💉 Someone observed, measured, restrained, altered or experimented on you, or pushed you past safe limits again and again. They wanted results far more than they wanted your consent.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Stabilizer Injector",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "They were the experiment — consent forms signed by someone else, procedures remembered as sensations, capabilities that came with paperwork they never saw. Show the aftermath: medical settings as threat environments, their own body treated as partially classified, glitches or gifts surfacing without a manual. The program that made them has successors, records, and sometimes warranty claims. Trust arrives late and leaves early."
       },
-      {
-        "skill": "medicine",
-        "modifier": 5
-      },
-      {
-        "skill": "survival",
-        "modifier": 5
-      },
-      {
-        "skill": "resolve",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 267
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "focus"
-      },
-      {
-        "modifier": -5,
-        "resource": "health"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "💉 Someone observed, measured, restrained, altered or experimented on you, or pushed you past safe limits again and again. They wanted results far more than they wanted your consent.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Stabilizer Injector",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "They were the experiment — consent forms signed by someone else, procedures remembered as sensations, capabilities that came with paperwork they never saw. Show the aftermath: medical settings as threat environments, their own body treated as partially classified, glitches or gifts surfacing without a manual. The program that made them has successors, records, and sometimes warranty claims. Trust arrives late and leaves early."
+    }
   }
 }

@@ -1,21 +1,30 @@
 {
   "Travel: way wayStars [Lantern Ring: Ultraviolet (Shame)]": {
-    "name": "Travel: way wayStars [Lantern Ring: Ultraviolet (Shame)]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Lantern Ring: Ultraviolet (Shame)"
+    "id": "Travel: way wayStars [Lantern Ring: Ultraviolet (Shame)]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Lantern Ring: Ultraviolet (Shame)]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Lantern Ring: Ultraviolet (Shame)"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 886
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

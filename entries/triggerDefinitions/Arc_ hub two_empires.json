@@ -1,36 +1,50 @@
 {
   "Arc: hub two_empires": {
-    "name": "Arc: hub two_empires",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "zodViltrumWarActive",
-        "operator": "equals",
-        "value": true
+    "id": "Arc: hub two_empires",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Arc: hub two_empires",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "zodViltrumWarActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "War of the Two Empires",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "party-realm",
+            "operator": "equals",
+            "value": "8kNMJain"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A Viltrumite in the street brings the party the war now, in this scene: General Zod's ships fill Viltrum's sky, and the Viltrumite shouts that anyone standing here is caught between two empires. The ask is to survive Zod's invasion and decide what to carry out of it. The work is on Viltrum. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "War of the Two Empires"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "War of the Two Empires",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 279
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A Viltrumite in the street brings the party the war now, in this scene: General Zod's ships fill Viltrum's sky, and the Viltrumite shouts that anyone standing here is caught between two empires. The ask is to survive Zod's invasion and decide what to carry out of it. The work is on Viltrum. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "War of the Two Empires"
-      }
-    ]
+    }
   }
 }

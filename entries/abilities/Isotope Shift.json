@@ -1,15 +1,24 @@
 {
   "Isotope Shift": {
-    "name": "Isotope Shift",
-    "bonus": 10,
-    "cooldown": 22,
-    "description": "Alter isotopic balance to neutralize some radiation hazards, create a tracer, or change material behavior at significant focus cost.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Molecular Transmutation"
+    "id": "Isotope Shift",
+    "components": {
+      "Ability": {
+        "name": "Isotope Shift",
+        "bonus": 10,
+        "cooldown": 22,
+        "description": "Alter isotopic balance to neutralize some radiation hazards, create a tracer, or change material behavior at significant focus cost.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Molecular Transmutation"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 300
       }
-    ]
+    }
   }
 }

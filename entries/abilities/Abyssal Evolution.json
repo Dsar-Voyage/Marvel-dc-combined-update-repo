@@ -1,20 +1,29 @@
 {
   "Abyssal Evolution": {
-    "name": "Abyssal Evolution",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Adapt after surviving deep-ocean pressure and cold, then command marine conditions with improved endurance rather than immunity.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Sea Lord"
+    "id": "Abyssal Evolution",
+    "components": {
+      "Ability": {
+        "name": "Abyssal Evolution",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Adapt after surviving deep-ocean pressure and cold, then command marine conditions with improved endurance rather than immunity.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Sea Lord"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Adaptive Evolution"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Adaptive Evolution"
+      "Template": {},
+      "Order": {
+        "order": 612
       }
-    ]
+    }
   }
 }

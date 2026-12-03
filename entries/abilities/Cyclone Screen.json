@@ -1,15 +1,24 @@
 {
   "Cyclone Screen": {
-    "name": "Cyclone Screen",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Spin air into a protective, disruptive curtain that throws off projectiles, sightlines, and direct approach.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Air Control"
+    "id": "Cyclone Screen",
+    "components": {
+      "Ability": {
+        "name": "Cyclone Screen",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Spin air into a protective, disruptive curtain that throws off projectiles, sightlines, and direct approach.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Air Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 369
       }
-    ]
+    }
   }
 }

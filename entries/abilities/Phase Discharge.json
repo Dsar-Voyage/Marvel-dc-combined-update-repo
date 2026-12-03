@@ -1,25 +1,34 @@
 {
   "Phase Discharge": {
-    "name": "Phase Discharge",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Phase through a target's physical form and release a focused energy discharge on the far side, so the projection travels through the intangible carrier and strikes from an interior angle that physical defense cannot intercept. The target experiences the energy from an angle inside their own guard. This costs both active phasing concentration and energy reserves simultaneously, making multiple attempts in one exchange genuinely unrealistic. If the phase state collapses before the discharge completes, the energy releases inside the carrier instead — which is catastrophic for the user. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Intangibility"
+    "id": "Phase Discharge",
+    "components": {
+      "Ability": {
+        "name": "Phase Discharge",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Phase through a target's physical form and release a focused energy discharge on the far side, so the projection travels through the intangible carrier and strikes from an interior angle that physical defense cannot intercept. The target experiences the energy from an angle inside their own guard. This costs both active phasing concentration and energy reserves simultaneously, making multiple attempts in one exchange genuinely unrealistic. If the phase state collapses before the discharge completes, the energy releases inside the carrier instead — which is catastrophic for the user. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Intangibility"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Energy Projection"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Energy Projection"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 491
       }
-    ]
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Emergency Air Share": {
-    "name": "Emergency Air Share",
-    "bonus": 24,
-    "cooldown": 18,
-    "description": "Extend limited air by coupling masks, managing breaths, rotating supply, or moving someone into a safer pocket before panic wastes oxygen. Improves rescue under atmosphere loss but does not create air or allow breathing vacuum.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Vacuum-Habitat Drills"
+    "id": "Emergency Air Share",
+    "components": {
+      "Ability": {
+        "name": "Emergency Air Share",
+        "bonus": 24,
+        "cooldown": 18,
+        "description": "Extend limited air by coupling masks, managing breaths, rotating supply, or moving someone into a safer pocket before panic wastes oxygen. Improves rescue under atmosphere loss but does not create air or allow breathing vacuum.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Vacuum-Habitat Drills"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "survival"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 30
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 45,
-        "variable": "survival"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 30
+      "Template": {},
+      "Order": {
+        "order": 801
       }
-    ]
+    }
   }
 }

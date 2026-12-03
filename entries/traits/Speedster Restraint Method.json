@@ -1,38 +1,47 @@
 {
   "Speedster Restraint Method": {
-    "name": "Speedster Restraint Method",
-    "skills": [
-      {
-        "skill": "martial_arts",
-        "modifier": 8
+    "id": "Speedster Restraint Method",
+    "components": {
+      "Trait": {
+        "name": "Speedster Restraint Method",
+        "skills": [
+          {
+            "skill": "martial_arts",
+            "modifier": 8
+          },
+          {
+            "skill": "acrobatics",
+            "modifier": 5
+          },
+          {
+            "skill": "perception",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Momentum-Safe Takedown"
+        ],
+        "resources": [],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "agility"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "⚡ Precise fighting for people who move at extreme speed: controlling momentum, disarming, pulling civilians clear, holding back strikes and stopping collisions before they kill. It grants no super-speed.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "The style emphasizes restraint and rescue rather than endless extra actions. It grants no super-speed. At ordinary speed, it remains strong footwork, reaction, and safe-interception training."
       },
-      {
-        "skill": "acrobatics",
-        "modifier": 5
-      },
-      {
-        "skill": "perception",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 969
       }
-    ],
-    "abilities": [
-      "Momentum-Safe Takedown"
-    ],
-    "resources": [],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "agility"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "⚡ Precise fighting for people who move at extreme speed: controlling momentum, disarming, pulling civilians clear, holding back strikes and stopping collisions before they kill. It grants no super-speed.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "The style emphasizes restraint and rescue rather than endless extra actions. It grants no super-speed. At ordinary speed, it remains strong footwork, reaction, and safe-interception training."
+    }
   }
 }

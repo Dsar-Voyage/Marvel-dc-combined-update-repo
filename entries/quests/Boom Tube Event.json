@@ -1,16 +1,25 @@
 {
   "Boom Tube Event": {
-    "name": "Boom Tube Event",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A Boom Tube just opened in the middle of a populated district. Not a scouting incursion — a breach. Parademons are coming through in numbers and civilians are in the impact zone. The window before the breach stabilizes and becomes a staging corridor for larger forces is narrow. Once it is established, the calculus changes entirely.",
-    "mainObjective": "Respond to and close the Boom Tube breach before it stabilizes into an invasion corridor",
-    "questLocation": "Metropolis",
-    "questStatement": "Respond to the Boom Tube breach. Drive back what comes through it and collapse the opening before it becomes a permanent staging point.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The Boom Tube breach is closed before stabilizing into an invasion corridor — or it stabilized, and the cost of that failure is on the ground."
-    },
-    "status": "hidden"
+    "id": "Boom Tube Event",
+    "components": {
+      "Quest": {
+        "name": "Boom Tube Event",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A Boom Tube just opened in the middle of a populated district. Not a scouting incursion — a breach. Parademons are coming through in numbers and civilians are in the impact zone. The window before the breach stabilizes and becomes a staging corridor for larger forces is narrow. Once it is established, the calculus changes entirely.",
+        "mainObjective": "Respond to and close the Boom Tube breach before it stabilizes into an invasion corridor",
+        "questLocation": "Metropolis",
+        "questStatement": "Respond to the Boom Tube breach. Drive back what comes through it and collapse the opening before it becomes a permanent staging point.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Boom Tube breach is closed before stabilizing into an invasion corridor — or it stabilized, and the cost of that failure is on the ground."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 34
+      }
+    }
   }
 }

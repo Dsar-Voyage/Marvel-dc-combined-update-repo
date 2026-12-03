@@ -1,15 +1,24 @@
 {
   "Environmental Seal": {
-    "name": "Environmental Seal",
-    "bonus": 9,
-    "cooldown": 20,
-    "description": "Lock the armor against vacuum, pressure, toxins, radiation, or hostile weather for a limited duration.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Scarab Bond"
+    "id": "Environmental Seal",
+    "components": {
+      "Ability": {
+        "name": "Environmental Seal",
+        "bonus": 9,
+        "cooldown": 20,
+        "description": "Lock the armor against vacuum, pressure, toxins, radiation, or hostile weather for a limited duration.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Scarab Bond"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 733
       }
-    ]
+    }
   }
 }

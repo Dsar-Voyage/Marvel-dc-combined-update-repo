@@ -1,15 +1,24 @@
 {
   "Deadfall Rush": {
-    "name": "Deadfall Rush",
-    "bonus": 11,
-    "cooldown": 18,
-    "description": "Hurl yourself through the fight in a black streak that feels less like movement and more like something being claimed.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Black Ring Bearer"
+    "id": "Deadfall Rush",
+    "components": {
+      "Ability": {
+        "name": "Deadfall Rush",
+        "bonus": 11,
+        "cooldown": 18,
+        "description": "Hurl yourself through the fight in a black streak that feels less like movement and more like something being claimed.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Black Ring Bearer"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 275
       }
-    ]
+    }
   }
 }

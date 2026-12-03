@@ -1,24 +1,33 @@
 {
   "Rapid Triage": {
-    "name": "Rapid Triage",
-    "bonus": 12,
-    "cooldown": 14,
-    "description": "Sort injuries, danger, and available help in seconds, deciding who needs pressure, movement, airway support, or a medic first. Improves emergency assessment and stabilization, but does not restore health by itself.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Crisis Medic"
+    "id": "Rapid Triage",
+    "components": {
+      "Ability": {
+        "name": "Rapid Triage",
+        "bonus": 12,
+        "cooldown": 14,
+        "description": "Sort injuries, danger, and available help in seconds, deciding who needs pressure, movement, airway support, or a medic first. Improves emergency assessment and stabilization, but does not restore health by itself.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Crisis Medic"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "medicine"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 15,
-        "variable": "medicine"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 224
       }
-    ]
+    }
   }
 }

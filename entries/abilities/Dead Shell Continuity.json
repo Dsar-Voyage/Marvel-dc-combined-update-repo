@@ -1,20 +1,29 @@
 {
   "Dead Shell Continuity": {
-    "name": "Dead Shell Continuity",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Maintain remote control of an artificial shell through necrotic interference without creating infinite resurrection.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Black Ring Bearer"
+    "id": "Dead Shell Continuity",
+    "components": {
+      "Ability": {
+        "name": "Dead Shell Continuity",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Maintain remote control of an artificial shell through necrotic interference without creating infinite resurrection.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Black Ring Bearer"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Synthetic Body Network"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Synthetic Body Network"
+      "Template": {},
+      "Order": {
+        "order": 929
       }
-    ]
+    }
   }
 }

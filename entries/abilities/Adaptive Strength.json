@@ -1,15 +1,24 @@
 {
   "Adaptive Strength": {
-    "name": "Adaptive Strength",
-    "bonus": 9,
-    "cooldown": 30,
-    "description": "Increase useful physical output after surviving repeated load and completing recovery, within the character's established scale.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Adaptive Evolution"
+    "id": "Adaptive Strength",
+    "components": {
+      "Ability": {
+        "name": "Adaptive Strength",
+        "bonus": 9,
+        "cooldown": 30,
+        "description": "Increase useful physical output after surviving repeated load and completing recovery, within the character's established scale.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Adaptive Evolution"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 613
       }
-    ]
+    }
   }
 }

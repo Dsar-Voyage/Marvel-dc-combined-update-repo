@@ -1,15 +1,24 @@
 {
   "Secure Uplink": {
-    "name": "Secure Uplink",
-    "bonus": 9,
-    "cooldown": 20,
-    "description": "Harden command channels against interception, spoofing, psychic noise, and hostile code.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Synthetic Body Network"
+    "id": "Secure Uplink",
+    "components": {
+      "Ability": {
+        "name": "Secure Uplink",
+        "bonus": 9,
+        "cooldown": 20,
+        "description": "Harden command channels against interception, spoofing, psychic noise, and hostile code.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Synthetic Body Network"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 332
       }
-    ]
+    }
   }
 }

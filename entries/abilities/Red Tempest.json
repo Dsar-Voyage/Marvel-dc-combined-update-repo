@@ -1,20 +1,29 @@
 {
   "Red Tempest": {
-    "name": "Red Tempest",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Detonate your rage into a fast-moving storm of red force that mauls the area around you and rewards total commitment to violence. Damage type: fire.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Red Ring Bearer"
+    "id": "Red Tempest",
+    "components": {
+      "Ability": {
+        "name": "Red Tempest",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Detonate your rage into a fast-moving storm of red force that mauls the area around you and rewards total commitment to violence. Damage type: fire.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Red Ring Bearer"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 140
       }
-    ]
+    }
   }
 }

@@ -1,16 +1,25 @@
 {
   "Seal the Spot Breach": {
-    "name": "Seal the Spot Breach",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Madame Web confirms the instability is being widened by Spot residue, and someone has to shut it down before the Nexus loses a whole strand.",
-    "mainObjective": "Seal the breach at Slipfall Terminal",
-    "questLocation": "Slipfall Terminal",
-    "questStatement": "Return to Slipfall Terminal and shut the active breach before it spreads.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The breach at Slipfall Terminal is sealed: the Spot residue widening it has been shut down and the strand is stable."
-    },
-    "status": "hidden"
+    "id": "Seal the Spot Breach",
+    "components": {
+      "Quest": {
+        "name": "Seal the Spot Breach",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Madame Web confirms the instability is being widened by Spot residue, and someone has to shut it down before the Nexus loses a whole strand.",
+        "mainObjective": "Seal the breach at Slipfall Terminal",
+        "questLocation": "Slipfall Terminal",
+        "questStatement": "Return to Slipfall Terminal and shut the active breach before it spreads.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The breach at Slipfall Terminal is sealed: the Spot residue widening it has been shut down and the strand is stable."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 104
+      }
+    }
   }
 }

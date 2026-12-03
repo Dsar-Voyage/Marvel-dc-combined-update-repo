@@ -1,70 +1,79 @@
 {
   "Lane: inv_ne_guardians_massacre home": {
-    "name": "Lane: inv_ne_guardians_massacre home",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "laneWin",
-        "operator": "equals",
-        "value": "inv_ne_guardians_massacre"
+    "id": "Lane: inv_ne_guardians_massacre home",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lane: inv_ne_guardians_massacre home",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "laneWin",
+            "operator": "equals",
+            "value": "inv_ne_guardians_massacre"
+          },
+          {
+            "type": "party-realm",
+            "operator": "equals",
+            "value": "Greater Chicago"
+          },
+          {
+            "type": "read-boolean",
+            "key": "laneHome",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "activeArc",
+            "operator": "regex",
+            "value": "^(none|due:.*)?$"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "1"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: The Guardians Are Dead begins now, in this scene, where the party is."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "inv_ne_guardians_massacre"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "inv_ne_guardians_massacre"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Respond to the Guardians' deaths and who did it.",
+            "source": "objective"
+          },
+          {
+            "type": "write-string",
+            "key": "laneWin",
+            "operator": "set",
+            "value": "-inv_ne_guardians_massacre"
+          }
+        ]
       },
-      {
-        "type": "party-realm",
-        "operator": "equals",
-        "value": "Greater Chicago"
-      },
-      {
-        "type": "read-boolean",
-        "key": "laneHome",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "activeArc",
-        "operator": "regex",
-        "value": "^(none|due:.*)?$"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "1"
+      "Template": {},
+      "Order": {
+        "order": 451
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: The Guardians Are Dead begins now, in this scene, where the party is."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "inv_ne_guardians_massacre"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "inv_ne_guardians_massacre"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Respond to the Guardians' deaths and who did it.",
-        "source": "objective"
-      },
-      {
-        "type": "write-string",
-        "key": "laneWin",
-        "operator": "set",
-        "value": "-inv_ne_guardians_massacre"
-      }
-    ]
+    }
   }
 }

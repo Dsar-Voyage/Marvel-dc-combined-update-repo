@@ -1,16 +1,25 @@
 {
   "Beat the Rival Stringers": {
-    "name": "Beat the Rival Stringers",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The first lead was real enough to start a photo war, and the next round is as much about rivals, sources, and access as it is about Spider-Man himself.",
-    "mainObjective": "Outmaneuver the rival stringers chasing the same Spider-Man lead",
-    "questLocation": "Daily Bugle",
-    "questStatement": "Protect your lead, outmaneuver the other Bugle vultures, and make sure the next shot lands with your crew instead of theirs.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The rival stringers chasing the same Spider-Man lead have been outmaneuvered, and the player controls the lead, the source, or the access they wanted."
-    },
-    "status": "hidden"
+    "id": "Beat the Rival Stringers",
+    "components": {
+      "Quest": {
+        "name": "Beat the Rival Stringers",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The first lead was real enough to start a photo war, and the next round is as much about rivals, sources, and access as it is about Spider-Man himself.",
+        "mainObjective": "Outmaneuver the rival stringers chasing the same Spider-Man lead",
+        "questLocation": "Daily Bugle",
+        "questStatement": "Protect your lead, outmaneuver the other Bugle vultures, and make sure the next shot lands with your crew instead of theirs.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The rival stringers chasing the same Spider-Man lead have been outmaneuvered, and the player controls the lead, the source, or the access they wanted."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 157
+      }
+    }
   }
 }

@@ -1,18 +1,27 @@
 {
   "Steak Knife": {
-    "name": "Steak Knife",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 1
+    "id": "Steak Knife",
+    "components": {
+      "ItemDefinition": {
+        "name": "Steak Knife",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 1
+          }
+        ],
+        "category": "Weapon",
+        "description": "⚪ Common · A small serrated table knife intended for cutting meat. Dangerous against exposed flesh, but largely irrelevant against serious armor or top-tier durability.\n\nDamage type: slashing.",
+        "mediaContent": "",
+        "tier": "common",
+        "estimatedValue": 120
+      },
+      "Template": {},
+      "Order": {
+        "order": 31
       }
-    ],
-    "category": "Weapon",
-    "description": "⚪ Common · A small serrated table knife intended for cutting meat. Dangerous against exposed flesh, but largely irrelevant against serious armor or top-tier durability.\n\nDamage type: slashing.",
-    "mediaContent": "",
-    "tier": "common",
-    "estimatedValue": 120
+    }
   }
 }

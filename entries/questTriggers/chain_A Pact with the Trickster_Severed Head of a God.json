@@ -1,20 +1,29 @@
 {
   "chain/A Pact with the Trickster/Severed Head of a God": {
-    "name": "chain/A Pact with the Trickster/Severed Head of a God",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "A Pact with the Trickster"
+    "id": "chain/A Pact with the Trickster/Severed Head of a God",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/A Pact with the Trickster/Severed Head of a God",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "A Pact with the Trickster"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Severed Head of a God"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 380
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Severed Head of a God"
-      }
-    ]
+    }
   }
 }

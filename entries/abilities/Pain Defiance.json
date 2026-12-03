@@ -1,15 +1,24 @@
 {
   "Pain Defiance": {
-    "name": "Pain Defiance",
-    "bonus": 14,
-    "cooldown": 16,
-    "description": "Keep moving through injury and shock long enough to finish the exchange before your body remembers what should have stopped it.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Healing Factor"
+    "id": "Pain Defiance",
+    "components": {
+      "Ability": {
+        "name": "Pain Defiance",
+        "bonus": 14,
+        "cooldown": 16,
+        "description": "Keep moving through injury and shock long enough to finish the exchange before your body remembers what should have stopped it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Healing Factor"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 310
       }
-    ]
+    }
   }
 }

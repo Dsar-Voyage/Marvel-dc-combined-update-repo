@@ -1,28 +1,37 @@
 {
   "Muramasa Blade": {
-    "name": "Muramasa Blade",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "skill",
-        "value": 8,
-        "variable": "melee"
+    "id": "Muramasa Blade",
+    "components": {
+      "ItemDefinition": {
+        "name": "Muramasa Blade",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "skill",
+            "value": 8,
+            "variable": "melee"
+          },
+          {
+            "type": "skill",
+            "value": 5,
+            "variable": "intimidation"
+          },
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 6
+          }
+        ],
+        "category": "Weapon",
+        "description": "🟠 Legendary · A katana forged with a fragment of its maker's soul worked into the steel, and the rage that came with it. It inflicts wounds that resist supernatural healing — regeneration, magical restoration, and divine intervention all fail against a cut from this blade, which makes it one of the very few things that can permanently harm a healing factor. The blade affects its wielder, sharpening aggression and eroding restraint the longer it is carried. It cannot be reforged, cannot be destroyed by conventional means, and its maker's soul is still present and unhappy.\n\nDamage type: arcane.",
+        "mediaContent": "",
+        "tier": "legendary",
+        "estimatedValue": 360000
       },
-      {
-        "type": "skill",
-        "value": 5,
-        "variable": "intimidation"
-      },
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 6
+      "Template": {},
+      "Order": {
+        "order": 263
       }
-    ],
-    "category": "Weapon",
-    "description": "🟠 Legendary · A katana forged with a fragment of its maker's soul worked into the steel, and the rage that came with it. It inflicts wounds that resist supernatural healing — regeneration, magical restoration, and divine intervention all fail against a cut from this blade, which makes it one of the very few things that can permanently harm a healing factor. The blade affects its wielder, sharpening aggression and eroding restraint the longer it is carried. It cannot be reforged, cannot be destroyed by conventional means, and its maker's soul is still present and unhappy.\n\nDamage type: arcane.",
-    "mediaContent": "",
-    "tier": "legendary",
-    "estimatedValue": 360000
+    }
   }
 }

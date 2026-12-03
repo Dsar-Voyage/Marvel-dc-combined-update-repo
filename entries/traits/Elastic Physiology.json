@@ -1,64 +1,73 @@
 {
   "Elastic Physiology": {
-    "name": "Elastic Physiology",
-    "skills": [
-      {
-        "skill": "acrobatics",
-        "modifier": 5
+    "id": "Elastic Physiology",
+    "components": {
+      "Trait": {
+        "name": "Elastic Physiology",
+        "skills": [
+          {
+            "skill": "acrobatics",
+            "modifier": 5
+          },
+          {
+            "skill": "stealth",
+            "modifier": 5
+          },
+          {
+            "skill": "larceny",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          }
+        ],
+        "abilities": [
+          "Elastic Extension",
+          "Compression Escape",
+          "Impact Distribution"
+        ],
+        "resources": [
+          {
+            "modifier": 35,
+            "resource": "health"
+          },
+          {
+            "modifier": 8,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 2,
+            "attribute": "agility"
+          },
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🪢 You can stretch, compress, flatten, and coil your body and spread out the force of a blow, all while staying one living organism. The power is defined by reach, infiltration, rescue, restraint, and unconventional defense.",
+        "resistances": [
+          "bludgeoning",
+          "piercing"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "cold",
+          "fire",
+          "sonic"
+        ],
+        "traitNarrativeEffects": "Elasticity is controlled anatomy, not unrestricted shapeshifting. Stretching increases reach and options but can reduce leverage and precision at extreme lengths. Cold stiffens the body, intense heat destabilizes cohesion, and sonic or exotic energy can disrupt control. The body may form tools, cushions, coils, and disguising contours, but cannot copy another person's exact biology, powers, memories, or mass without explicit supporting abilities."
       },
-      {
-        "skill": "stealth",
-        "modifier": 5
-      },
-      {
-        "skill": "larceny",
-        "modifier": 5
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
+      "Template": {},
+      "Order": {
+        "order": 644
       }
-    ],
-    "abilities": [
-      "Elastic Extension",
-      "Compression Escape",
-      "Impact Distribution"
-    ],
-    "resources": [
-      {
-        "modifier": 35,
-        "resource": "health"
-      },
-      {
-        "modifier": 8,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 2,
-        "attribute": "agility"
-      },
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🪢 You can stretch, compress, flatten, and coil your body and spread out the force of a blow, all while staying one living organism. The power is defined by reach, infiltration, rescue, restraint, and unconventional defense.",
-    "resistances": [
-      "bludgeoning",
-      "piercing"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "cold",
-      "fire",
-      "sonic"
-    ],
-    "traitNarrativeEffects": "Elasticity is controlled anatomy, not unrestricted shapeshifting. Stretching increases reach and options but can reduce leverage and precision at extreme lengths. Cold stiffens the body, intense heat destabilizes cohesion, and sonic or exotic energy can disrupt control. The body may form tools, cushions, coils, and disguising contours, but cannot copy another person's exact biology, powers, memories, or mass without explicit supporting abilities."
+    }
   }
 }

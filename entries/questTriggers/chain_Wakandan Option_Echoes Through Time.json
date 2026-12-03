@@ -1,20 +1,29 @@
 {
   "chain/Wakandan Option/Echoes Through Time": {
-    "name": "chain/Wakandan Option/Echoes Through Time",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Wakandan Option"
+    "id": "chain/Wakandan Option/Echoes Through Time",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Wakandan Option/Echoes Through Time",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Wakandan Option"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Echoes Through Time"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 373
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Echoes Through Time"
-      }
-    ]
+    }
   }
 }

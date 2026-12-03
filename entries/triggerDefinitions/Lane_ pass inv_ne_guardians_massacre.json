@@ -1,44 +1,53 @@
 {
   "Lane: pass inv_ne_guardians_massacre": {
-    "name": "Lane: pass inv_ne_guardians_massacre",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "laneWin",
-        "operator": "equals",
-        "value": "-inv_ne_flaxan_breach"
+    "id": "Lane: pass inv_ne_guardians_massacre",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lane: pass inv_ne_guardians_massacre",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "laneWin",
+            "operator": "equals",
+            "value": "-inv_ne_flaxan_breach"
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "greaterThanOrEqual",
+            "value": 14
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Guardians of the Globe are dead, and the GDA's official account is on record: an unknown assailant killed the team and nearly killed Omni-Man."
+          },
+          {
+            "key": "guardiansMassacre",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "key": "guardiansMassacreTick",
+            "type": "write-number",
+            "value": 0,
+            "operator": "set"
+          },
+          {
+            "type": "write-string",
+            "key": "laneWin",
+            "operator": "set",
+            "value": "-inv_ne_guardians_massacre"
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "greaterThanOrEqual",
-        "value": 14
+      "Template": {},
+      "Order": {
+        "order": 449
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Guardians of the Globe are dead, and the GDA's official account is on record: an unknown assailant killed the team and nearly killed Omni-Man."
-      },
-      {
-        "key": "guardiansMassacre",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
-      },
-      {
-        "key": "guardiansMassacreTick",
-        "type": "write-number",
-        "value": 0,
-        "operator": "set"
-      },
-      {
-        "type": "write-string",
-        "key": "laneWin",
-        "operator": "set",
-        "value": "-inv_ne_guardians_massacre"
-      }
-    ]
+    }
   }
 }

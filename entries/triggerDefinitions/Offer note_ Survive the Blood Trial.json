@@ -1,25 +1,34 @@
 {
   "Offer note: Survive the Blood Trial": {
-    "name": "Offer note: Survive the Blood Trial",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Survive the Blood Trial",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Survive the Blood Trial",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Survive the Blood Trial",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Survive the Blood Trial",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Atrocitus brings the party a trial now, in this scene: he raises a red ring in his fist and says it goes only to those who can survive fury and stay whole. The ask is to endure the blood trial and decide whether to take a red ring. The work is at Red Throne Crater, Ysmault. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 696
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Atrocitus brings the party a trial now, in this scene: he raises a red ring in his fist and says it goes only to those who can survive fury and stay whole. The ask is to endure the blood trial and decide whether to take a red ring. The work is at Red Throne Crater, Ysmault. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

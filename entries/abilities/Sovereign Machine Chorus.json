@@ -1,20 +1,29 @@
 {
   "Sovereign Machine Chorus": {
-    "name": "Sovereign Machine Chorus",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Coordinate remote shells and nearby machines through one secured command lattice while resisting hostile code and signal noise.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Technopathy"
+    "id": "Sovereign Machine Chorus",
+    "components": {
+      "Ability": {
+        "name": "Sovereign Machine Chorus",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Coordinate remote shells and nearby machines through one secured command lattice while resisting hostile code and signal noise.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Technopathy"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Synthetic Body Network"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Synthetic Body Network"
+      "Template": {},
+      "Order": {
+        "order": 1063
       }
-    ]
+    }
   }
 }

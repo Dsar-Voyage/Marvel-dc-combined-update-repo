@@ -1,53 +1,62 @@
 {
   "Door: flx_ne_incursion": {
-    "name": "Door: flx_ne_incursion",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Flaxan Staging World"
+    "id": "Door: flx_ne_incursion",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Door: flx_ne_incursion",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Flaxan Staging World"
+          },
+          {
+            "type": "narrative-event-status",
+            "eventId": "flx_ne_incursion",
+            "operator": "equals",
+            "value": "inactive"
+          },
+          {
+            "type": "read-boolean",
+            "key": "crisisOK",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "0"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Flaxan Incursion begins now, in this scene, where the party is."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "flx_ne_incursion"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "flx_ne_incursion"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          }
+        ]
       },
-      {
-        "type": "narrative-event-status",
-        "eventId": "flx_ne_incursion",
-        "operator": "equals",
-        "value": "inactive"
-      },
-      {
-        "type": "read-boolean",
-        "key": "crisisOK",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "0"
+      "Template": {},
+      "Order": {
+        "order": 496
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Flaxan Incursion begins now, in this scene, where the party is."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "flx_ne_incursion"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "flx_ne_incursion"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      }
-    ]
+    }
   }
 }

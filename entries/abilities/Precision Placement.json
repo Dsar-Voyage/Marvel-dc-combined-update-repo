@@ -1,15 +1,24 @@
 {
   "Precision Placement": {
-    "name": "Precision Placement",
-    "bonus": 13,
-    "cooldown": 16,
-    "description": "Fire with deliberate timing at a specific structural point rather than mass. Joint, weapon, sight line, power cell — placement does more work than caliber.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Tactical Shooting"
+    "id": "Precision Placement",
+    "components": {
+      "Ability": {
+        "name": "Precision Placement",
+        "bonus": 13,
+        "cooldown": 16,
+        "description": "Fire with deliberate timing at a specific structural point rather than mass. Joint, weapon, sight line, power cell — placement does more work than caliber.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Tactical Shooting"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 830
       }
-    ]
+    }
   }
 }

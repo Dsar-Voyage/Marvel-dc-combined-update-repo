@@ -1,82 +1,91 @@
 {
   "Arc: open extinction_protocol": {
-    "name": "Arc: open extinction_protocol",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "activeArc",
-        "operator": "equals",
-        "value": "go:extinction_protocol"
+    "id": "Arc: open extinction_protocol",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Arc: open extinction_protocol",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "activeArc",
+            "operator": "equals",
+            "value": "go:extinction_protocol"
+          },
+          {
+            "type": "read-string",
+            "key": "extinctionStage",
+            "operator": "regex",
+            "value": "^(due)?$"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-boolean",
+            "key": "dayTurn",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "1"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: three anti-mutant activation signals light up at once and one of them reaches the party now, in this scene. Let the player choose which one to chase."
+          },
+          {
+            "key": "extinctionProtocolActive",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "key": "extinctionStage",
+            "type": "write-string",
+            "value": "warning",
+            "operator": "set"
+          },
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "Extinction Protocol"
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "extinction_ne_three_signals"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "extinction_ne_three_signals"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Trace the three simultaneous activation signals.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "extinctionStage",
-        "operator": "regex",
-        "value": "^(due)?$"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-boolean",
-        "key": "dayTurn",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "1"
+      "Template": {},
+      "Order": {
+        "order": 254
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: three anti-mutant activation signals light up at once and one of them reaches the party now, in this scene. Let the player choose which one to chase."
-      },
-      {
-        "key": "extinctionProtocolActive",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
-      },
-      {
-        "key": "extinctionStage",
-        "type": "write-string",
-        "value": "warning",
-        "operator": "set"
-      },
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "Extinction Protocol"
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "extinction_ne_three_signals"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "extinction_ne_three_signals"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Trace the three simultaneous activation signals.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

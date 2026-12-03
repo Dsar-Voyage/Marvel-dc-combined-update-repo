@@ -1,20 +1,29 @@
 {
   "Bow Guard": {
-    "name": "Bow Guard",
-    "bonus": 10,
-    "cooldown": 14,
-    "description": "When opponents close to contact range, use the bow as a blocking tool and transition to close-range technique. An archer caught close is dangerous, not helpless.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Archery Form"
+    "id": "Bow Guard",
+    "components": {
+      "Ability": {
+        "name": "Bow Guard",
+        "bonus": 10,
+        "cooldown": 14,
+        "description": "When opponents close to contact range, use the bow as a blocking tool and transition to close-range technique. An archer caught close is dangerous, not helpless.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Archery Form"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "martial_arts"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 15,
-        "variable": "martial_arts"
+      "Template": {},
+      "Order": {
+        "order": 14
       }
-    ]
+    }
   }
 }

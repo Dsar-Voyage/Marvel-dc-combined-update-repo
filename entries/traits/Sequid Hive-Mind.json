@@ -1,58 +1,67 @@
 {
   "Sequid Hive-Mind": {
-    "name": "Sequid Hive-Mind",
-    "skills": [
-      {
-        "skill": "psionics",
-        "modifier": 6
+    "id": "Sequid Hive-Mind",
+    "components": {
+      "Trait": {
+        "name": "Sequid Hive-Mind",
+        "skills": [
+          {
+            "skill": "psionics",
+            "modifier": 6
+          },
+          {
+            "skill": "leadership",
+            "modifier": 4
+          },
+          {
+            "skill": "insight",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          }
+        ],
+        "abilities": [
+          "Hive Link",
+          "Distributed Perception",
+          "Swarm Coordination"
+        ],
+        "resources": [
+          {
+            "modifier": 15,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 2,
+            "attribute": "willpower"
+          },
+          {
+            "modifier": 1,
+            "attribute": "intellect"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🦑 A distributed biological hive network links you in, whether as a member or its director, letting you share perception, coordinate swarms, and apply collective neural pressure.",
+        "resistances": [
+          "psychic"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "fire",
+          "sonic"
+        ],
+        "traitNarrativeEffects": "Hive control is bounded and agency-safe. It cannot permanently seize another player character, erase consent, or turn resistance into an automatic failure. NPC hosts require opportunity, vulnerability, and active resistance checks. Swarm size, distance, psychic disruption, fire, biological countermeasures, and broken communication reduce effectiveness. The hive may share information without making every participant identical."
       },
-      {
-        "skill": "leadership",
-        "modifier": 4
-      },
-      {
-        "skill": "insight",
-        "modifier": 5
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
+      "Template": {},
+      "Order": {
+        "order": 1388
       }
-    ],
-    "abilities": [
-      "Hive Link",
-      "Distributed Perception",
-      "Swarm Coordination"
-    ],
-    "resources": [
-      {
-        "modifier": 15,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 2,
-        "attribute": "willpower"
-      },
-      {
-        "modifier": 1,
-        "attribute": "intellect"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🦑 A distributed biological hive network links you in, whether as a member or its director, letting you share perception, coordinate swarms, and apply collective neural pressure.",
-    "resistances": [
-      "psychic"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "fire",
-      "sonic"
-    ],
-    "traitNarrativeEffects": "Hive control is bounded and agency-safe. It cannot permanently seize another player character, erase consent, or turn resistance into an automatic failure. NPC hosts require opportunity, vulnerability, and active resistance checks. Swarm size, distance, psychic disruption, fire, biological countermeasures, and broken communication reduce effectiveness. The hive may share information without making every participant identical."
+    }
   }
 }

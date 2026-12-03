@@ -1,41 +1,50 @@
 {
   "Field Engineer": {
-    "name": "Field Engineer",
-    "skills": [
-      {
-        "skill": "engineering",
-        "modifier": 8
+    "id": "Field Engineer",
+    "components": {
+      "Trait": {
+        "name": "Field Engineer",
+        "skills": [
+          {
+            "skill": "engineering",
+            "modifier": 8
+          },
+          {
+            "skill": "science",
+            "modifier": 5
+          },
+          {
+            "skill": "hacking",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "intellect"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🔧 When the lab is gone and everything is still on fire, you can still repair, repurpose and diagnose the technology in front of you.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Use this for battle repairs, improvised sensors, damaged vehicles, alien consoles, armor diagnostics, and quick technical triage. It does not conjure rare parts or bypass story gates for restricted prototypes."
       },
-      {
-        "skill": "science",
-        "modifier": 5
-      },
-      {
-        "skill": "hacking",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 375
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "intellect"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🔧 When the lab is gone and everything is still on fire, you can still repair, repurpose and diagnose the technology in front of you.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Use this for battle repairs, improvised sensors, damaged vehicles, alien consoles, armor diagnostics, and quick technical triage. It does not conjure rare parts or bypass story gates for restricted prototypes."
+    }
   }
 }

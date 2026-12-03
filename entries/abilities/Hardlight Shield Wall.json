@@ -1,15 +1,24 @@
 {
   "Hardlight Shield Wall": {
-    "name": "Hardlight Shield Wall",
-    "bonus": 11,
-    "cooldown": 18,
-    "description": "Expand a construct barrier large enough to cover multiple allies at once, absorbing incoming fire and impacts across the line. Larger than a standard barrier construct. Incoming damage transfers to the wielder's focus and ring reserves. The wall collapses if concentration breaks.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Green Lantern Bearer"
+    "id": "Hardlight Shield Wall",
+    "components": {
+      "Ability": {
+        "name": "Hardlight Shield Wall",
+        "bonus": 11,
+        "cooldown": 18,
+        "description": "Expand a construct barrier large enough to cover multiple allies at once, absorbing incoming fire and impacts across the line. Larger than a standard barrier construct. Incoming damage transfers to the wielder's focus and ring reserves. The wall collapses if concentration breaks.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Green Lantern Bearer"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 936
       }
-    ]
+    }
   }
 }

@@ -1,41 +1,50 @@
 {
   "Setup: gear Grapple Line Launcher": {
-    "name": "Setup: gear Grapple Line Launcher",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Signature Gear — Grapple Line Launcher"
+    "id": "Setup: gear Grapple Line Launcher",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: gear Grapple Line Launcher",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Signature Gear — Grapple Line Launcher"
+          },
+          {
+            "type": "player-item",
+            "item": "Grapple Line Launcher",
+            "operator": "lessThan",
+            "value": 1
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "game-tick",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Grapple Line Launcher is with the character from the start; it is theirs."
+          },
+          {
+            "type": "item-add",
+            "item": "Grapple Line Launcher",
+            "quantity": 1
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-item",
-        "item": "Grapple Line Launcher",
-        "operator": "lessThan",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "lessThanOrEqual",
-        "value": 2
+      "Template": {},
+      "Order": {
+        "order": 178
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Grapple Line Launcher is with the character from the start; it is theirs."
-      },
-      {
-        "type": "item-add",
-        "item": "Grapple Line Launcher",
-        "quantity": 1
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

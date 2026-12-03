@@ -1,29 +1,38 @@
 {
   "Meter: Rider new day": {
-    "name": "Meter: Rider new day",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "dayNew",
-        "operator": "equals",
-        "value": true
+    "id": "Meter: Rider new day",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Rider new day",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "dayNew",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkRiderDk",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "trkRiderDk",
+            "operator": "set",
+            "value": false
+          }
+        ],
+        "phase": "planning"
       },
-      {
-        "type": "read-boolean",
-        "key": "trkRiderDk",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 798
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "trkRiderDk",
-        "operator": "set",
-        "value": false
-      }
-    ],
-    "phase": "planning"
+    }
   }
 }

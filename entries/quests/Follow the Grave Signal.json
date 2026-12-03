@@ -1,16 +1,25 @@
 {
   "Follow the Grave Signal": {
-    "name": "Follow the Grave Signal",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A black ring answered this scene because death is active here in a way it should not be, and the signal will keep pulling until somebody follows it or stops it.",
-    "mainObjective": "Follow the opening grave signal and identify what the Black Lantern ring wants",
-    "questLocation": "Black Crypt",
-    "questStatement": "Trace the first death-signal, determine what woke it, and survive first contact with the Black Lantern Corps.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The grave signal has been followed to its source and the black ring’s purpose is identified; what death wants here is now known."
-    },
-    "status": "hidden"
+    "id": "Follow the Grave Signal",
+    "components": {
+      "Quest": {
+        "name": "Follow the Grave Signal",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A black ring answered this scene because death is active here in a way it should not be, and the signal will keep pulling until somebody follows it or stops it.",
+        "mainObjective": "Follow the opening grave signal and identify what the Black Lantern ring wants",
+        "questLocation": "Black Crypt",
+        "questStatement": "Trace the first death-signal, determine what woke it, and survive first contact with the Black Lantern Corps.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The grave signal has been followed to its source and the black ring’s purpose is identified; what death wants here is now known."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 142
+      }
+    }
   }
 }

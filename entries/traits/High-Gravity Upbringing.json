@@ -1,56 +1,65 @@
 {
   "High-Gravity Upbringing": {
-    "name": "High-Gravity Upbringing",
-    "skills": [
-      {
-        "skill": "athletics",
-        "modifier": 4
+    "id": "High-Gravity Upbringing",
+    "components": {
+      "Trait": {
+        "name": "High-Gravity Upbringing",
+        "skills": [
+          {
+            "skill": "athletics",
+            "modifier": 4
+          },
+          {
+            "skill": "survival",
+            "modifier": 5
+          },
+          {
+            "skill": "feats_of_strength",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "health"
+          },
+          {
+            "modifier": 5,
+            "resource": "stamina"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "strength"
+          },
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          }
+        ],
+        "excludedBy": [
+          "Low-Gravity Upbringing"
+        ],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🪨 You grew up on a world that pushed back against every movement. Ordinary effort demanded more there, and adapting to it left you with a stubborn, hard-won strength.\n\n🚫 Not with Low-Gravity Upbringing.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Weighted Bracers",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Heavy gravity forged the frame — density, strength, and balance that standard worlds read as casual superhumanity. Show the physicality politely: furniture tested before trusting, handshakes calibrated, stairs taken like a native of burden. In light gravity they overshoot until recalibrated. Home was a place that punished weakness hourly, and it shows in what they consider tired.\n\nIf this character also holds Low-Gravity Upbringing, read one as what they were and the other as what they are now."
       },
-      {
-        "skill": "survival",
-        "modifier": 5
-      },
-      {
-        "skill": "feats_of_strength",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 848
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "health"
-      },
-      {
-        "modifier": 5,
-        "resource": "stamina"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "strength"
-      },
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      }
-    ],
-    "excludedBy": [
-      "Low-Gravity Upbringing"
-    ],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🪨 You grew up on a world that pushed back against every movement. Ordinary effort demanded more there, and adapting to it left you with a stubborn, hard-won strength.\n\n🚫 Not with Low-Gravity Upbringing.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Weighted Bracers",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Heavy gravity forged the frame — density, strength, and balance that standard worlds read as casual superhumanity. Show the physicality politely: furniture tested before trusting, handshakes calibrated, stairs taken like a native of burden. In light gravity they overshoot until recalibrated. Home was a place that punished weakness hourly, and it shows in what they consider tired.\n\nIf this character also holds Low-Gravity Upbringing, read one as what they were and the other as what they are now."
+    }
   }
 }

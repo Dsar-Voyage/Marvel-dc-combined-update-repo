@@ -1,51 +1,60 @@
 {
   "Bio-Electric": {
-    "name": "Bio-Electric",
-    "skills": [
-      {
-        "skill": "athletics",
-        "modifier": 5
+    "id": "Bio-Electric",
+    "components": {
+      "Trait": {
+        "name": "Bio-Electric",
+        "skills": [
+          {
+            "skill": "athletics",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          }
+        ],
+        "abilities": [
+          "Static Discharge",
+          "EMP Pulse"
+        ],
+        "resources": [
+          {
+            "modifier": 15,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          },
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          },
+          {
+            "modifier": 1,
+            "attribute": "agility"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🔌 Electricity is generated and channeled inside your own body, making you a living power source, a shock hazard at close range, and a constant electromagnetic threat to anything you touch. The charge rises from within you, not from the sky.",
+        "resistances": [
+          "lightning",
+          "emp"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Bio-electricity reads as weather under the skin — hair lifting, static kisses on metal, the smell of ozone before the arc. Charge is a budget: spent in bursts, rebuilt through rest or the grid. Water conducts consequences both ways; insulation and grounding are honest counters. Show the collateral instinct — electronics flinching, pacemakers mattering, storms feeling like family."
       },
-      {
-        "skill": "power_control",
-        "modifier": 3
+      "Template": {},
+      "Order": {
+        "order": 220
       }
-    ],
-    "abilities": [
-      "Static Discharge",
-      "EMP Pulse"
-    ],
-    "resources": [
-      {
-        "modifier": 15,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      },
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      },
-      {
-        "modifier": 1,
-        "attribute": "agility"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🔌 Electricity is generated and channeled inside your own body, making you a living power source, a shock hazard at close range, and a constant electromagnetic threat to anything you touch. The charge rises from within you, not from the sky.",
-    "resistances": [
-      "lightning",
-      "emp"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Bio-electricity reads as weather under the skin — hair lifting, static kisses on metal, the smell of ozone before the arc. Charge is a budget: spent in bursts, rebuilt through rest or the grid. Water conducts consequences both ways; insulation and grounding are honest counters. Show the collateral instinct — electronics flinching, pacemakers mattering, storms feeling like family."
+    }
   }
 }

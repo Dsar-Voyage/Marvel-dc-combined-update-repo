@@ -1,25 +1,34 @@
 {
   "Terrigen Latency Discharge": {
-    "name": "Terrigen Latency Discharge",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Suppressed Terrigen energy stored in your cells discharges suddenly in a concentrated burst, pushed out by intense focus or extreme danger. It leaves you briefly depleted and may shift your partial transformation slightly each time it fires.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Human-Inhuman Hybrid"
+    "id": "Terrigen Latency Discharge",
+    "components": {
+      "Ability": {
+        "name": "Terrigen Latency Discharge",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Suppressed Terrigen energy stored in your cells discharges suddenly in a concentrated burst, pushed out by intense focus or extreme danger. It leaves you briefly depleted and may shift your partial transformation slightly each time it fires.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "wuY6tcf3"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Energy Projection"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Energy Projection"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 1091
       }
-    ]
+    }
   }
 }

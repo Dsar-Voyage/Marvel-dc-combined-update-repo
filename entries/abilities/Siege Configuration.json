@@ -1,15 +1,24 @@
 {
   "Siege Configuration": {
-    "name": "Siege Configuration",
-    "bonus": 11,
-    "cooldown": 30,
-    "description": "Commit substantial energy to heavier armor and artillery for a major objective, reducing speed and flexibility until disengaged.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Tech Jacket Bond"
+    "id": "Siege Configuration",
+    "components": {
+      "Ability": {
+        "name": "Siege Configuration",
+        "bonus": 11,
+        "cooldown": 30,
+        "description": "Commit substantial energy to heavier armor and artillery for a major objective, reducing speed and flexibility until disengaged.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Tech Jacket Bond"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 838
       }
-    ]
+    }
   }
 }

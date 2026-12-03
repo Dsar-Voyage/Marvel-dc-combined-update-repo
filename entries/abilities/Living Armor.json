@@ -1,15 +1,24 @@
 {
   "Living Armor": {
-    "name": "Living Armor",
-    "bonus": 14,
-    "cooldown": 16,
-    "description": "Wrap yourself in dense symbiotic plating that reinforces your body against incoming damage and sudden punishment.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Symbiote Bond"
+    "id": "Living Armor",
+    "components": {
+      "Ability": {
+        "name": "Living Armor",
+        "bonus": 14,
+        "cooldown": 16,
+        "description": "Wrap yourself in dense symbiotic plating that reinforces your body against incoming damage and sudden punishment.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Symbiote Bond"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 209
       }
-    ]
+    }
   }
 }

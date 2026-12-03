@@ -1,22 +1,30 @@
 {
   "Kuril Trench": {
-    "name": "Kuril Trench",
-    "basicInfo": "Grey swells and freezing fog blanket the northwest Pacific above a yawning, pitch-black abyss where the seafloor plunges miles into the Kuril Trench.",
-    "realm": "Earth",
-    "x": 10,
-    "y": 3,
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d66c2ab3-3e7d-4dd8-94ba-5f186a6be97c.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "Kuril Trench",
+    "components": {
+      "Region": {
+        "name": "Kuril Trench",
+        "basicInfo": "Grey swells and freezing fog blanket the northwest Pacific above a yawning, pitch-black abyss where the seafloor plunges miles into the Kuril Trench.",
+        "realm": "Earth",
+        "x": 10,
+        "y": 3,
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/d66c2ab3-3e7d-4dd8-94ba-5f186a6be97c.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 70
       }
-    },
-    "initialKnown": true
+    }
   }
 }

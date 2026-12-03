@@ -1,24 +1,33 @@
 {
   "Clear the Route": {
-    "name": "Clear the Route",
-    "bonus": 24,
-    "cooldown": 18,
-    "description": "Identify and open the safest path through rubble, crowds, smoke, patrol pressure, hostile terrain, or damaged corridors. Improves a route-making action for groups who need to move now.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Crisis Coordinator"
+    "id": "Clear the Route",
+    "components": {
+      "Ability": {
+        "name": "Clear the Route",
+        "bonus": 24,
+        "cooldown": 18,
+        "description": "Identify and open the safest path through rubble, crowds, smoke, patrol pressure, hostile terrain, or damaged corridors. Improves a route-making action for groups who need to move now.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Crisis Coordinator"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "survival"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 30
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 45,
-        "variable": "survival"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 30
+      "Template": {},
+      "Order": {
+        "order": 452
       }
-    ]
+    }
   }
 }

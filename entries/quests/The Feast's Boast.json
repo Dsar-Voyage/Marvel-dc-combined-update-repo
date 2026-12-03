@@ -1,17 +1,26 @@
 {
   "The Feast's Boast": {
-    "name": "The Feast's Boast",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The hosts of the Mead Hall",
-    "mainObjective": "Get through the Mead Hall feast without a boast becoming an oath you cannot keep",
-    "questStatement": "In the Mead Hall, everything offered is really offered and every boast can become an oath. The player has to get through the feast without binding themselves to a promise they cannot keep.",
-    "questDesignBrief": "Guest of the Golden Hall opener; the danger is social. Volstagg, Fandral and Hogun are hosts; Loki has noticed the player. Obligations taken on are fine if the player can carry them. Single combat on Idavoll Plain is possible and costly.",
-    "completionCondition": {
-      "type": "story",
-      "query": "In the City of Asgard, the Mead Hall feast has ended and the player leaves with every obligation they took on understood and within their means, or has answered a boast on Idavoll Plain. Not while the feast is still going."
-    },
-    "status": "hidden",
-    "questLocation": "City of Asgard"
+    "id": "The Feast's Boast",
+    "components": {
+      "Quest": {
+        "name": "The Feast's Boast",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The hosts of the Mead Hall",
+        "mainObjective": "Get through the Mead Hall feast without a boast becoming an oath you cannot keep",
+        "questStatement": "In the Mead Hall, everything offered is really offered and every boast can become an oath. The player has to get through the feast without binding themselves to a promise they cannot keep.",
+        "questDesignBrief": "Guest of the Golden Hall opener; the danger is social. Volstagg, Fandral and Hogun are hosts; Loki has noticed the player. Obligations taken on are fine if the player can carry them. Single combat on Idavoll Plain is possible and costly.",
+        "completionCondition": {
+          "type": "story",
+          "query": "In the City of Asgard, the Mead Hall feast has ended and the player leaves with every obligation they took on understood and within their means, or has answered a boast on Idavoll Plain. Not while the feast is still going."
+        },
+        "status": "hidden",
+        "questLocation": "City of Asgard"
+      },
+      "Template": {},
+      "Order": {
+        "order": 225
+      }
+    }
   }
 }

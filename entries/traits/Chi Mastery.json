@@ -1,64 +1,73 @@
 {
   "Chi Mastery": {
-    "name": "Chi Mastery",
-    "skills": [
-      {
-        "skill": "brawling",
-        "modifier": 5
+    "id": "Chi Mastery",
+    "components": {
+      "Trait": {
+        "name": "Chi Mastery",
+        "skills": [
+          {
+            "skill": "brawling",
+            "modifier": 5
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          },
+          {
+            "skill": "meditation",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Centering Breath",
+          "Resonant Strike"
+        ],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "stamina"
+          },
+          {
+            "modifier": 5,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          },
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "☯️ You forge body, breath, and intent into a single disciplined force, so that every martial action becomes power you control.",
+        "resistances": [
+          "poison",
+          "disease"
+        ],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Focus Hand Wraps",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Chi reads as stillness before force — breath control, weight that settles, strikes that land deeper than their speed explains. Show the interior discipline: centering under pain, energy moved like held water, glowing focus at the peak. The cost is exactly that discipline; rage, exhaustion, and spiritual imbalance degrade it first. Mystics sense the current; brawlers learn mid-fight that muscle is not the same as mastery."
       },
-      {
-        "skill": "athletics",
-        "modifier": 5
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
-      },
-      {
-        "skill": "meditation",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 161
       }
-    ],
-    "abilities": [
-      "Centering Breath",
-      "Resonant Strike"
-    ],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "stamina"
-      },
-      {
-        "modifier": 5,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      },
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "☯️ You forge body, breath, and intent into a single disciplined force, so that every martial action becomes power you control.",
-    "resistances": [
-      "poison",
-      "disease"
-    ],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Focus Hand Wraps",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Chi reads as stillness before force — breath control, weight that settles, strikes that land deeper than their speed explains. Show the interior discipline: centering under pain, energy moved like held water, glowing focus at the peak. The cost is exactly that discipline; rage, exhaustion, and spiritual imbalance degrade it first. Mystics sense the current; brawlers learn mid-fight that muscle is not the same as mastery."
+    }
   }
 }

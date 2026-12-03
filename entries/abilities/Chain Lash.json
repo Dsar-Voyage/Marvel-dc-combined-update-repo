@@ -1,20 +1,29 @@
 {
   "Chain Lash": {
-    "name": "Chain Lash",
-    "bonus": 11,
-    "cooldown": 16,
-    "description": "Whip a length of soulfire chain to bind, drag, or shred a target.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Spirit of Vengeance"
+    "id": "Chain Lash",
+    "components": {
+      "Ability": {
+        "name": "Chain Lash",
+        "bonus": 11,
+        "cooldown": 16,
+        "description": "Whip a length of soulfire chain to bind, drag, or shred a target.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Spirit of Vengeance"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 48
       }
-    ]
+    }
   }
 }

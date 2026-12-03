@@ -1,53 +1,62 @@
 {
   "Forbidden Knowledge Seeker": {
-    "name": "Forbidden Knowledge Seeker",
-    "skills": [
-      {
-        "skill": "occult",
-        "modifier": 5
+    "id": "Forbidden Knowledge Seeker",
+    "components": {
+      "Trait": {
+        "name": "Forbidden Knowledge Seeker",
+        "skills": [
+          {
+            "skill": "occult",
+            "modifier": 5
+          },
+          {
+            "skill": "sorcery",
+            "modifier": 5
+          },
+          {
+            "skill": "deception",
+            "modifier": 4
+          },
+          {
+            "skill": "pact_making",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "energy"
+          },
+          {
+            "modifier": 5,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 2,
+            "attribute": "intellect"
+          },
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🗝️ Legitimate channels stopped giving you what you needed a long way back, so you went past them. You know some knowledge has a price, some doors open only from the inside, and the people holding the most dangerous secrets did not survive by playing it safe.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "They went past the warnings on purpose — texts that read back, doors opened from the inside, prices paid in installments they are still discovering. Show the seeker’s economy: occult contacts who trade in favors, wards that recognize them, curiosity as both engine and diagnosis. Mentors and cults track their progress with different intentions. Some of what they know now knows them."
       },
-      {
-        "skill": "sorcery",
-        "modifier": 5
-      },
-      {
-        "skill": "deception",
-        "modifier": 4
-      },
-      {
-        "skill": "pact_making",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 956
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "energy"
-      },
-      {
-        "modifier": 5,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 2,
-        "attribute": "intellect"
-      },
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🗝️ Legitimate channels stopped giving you what you needed a long way back, so you went past them. You know some knowledge has a price, some doors open only from the inside, and the people holding the most dangerous secrets did not survive by playing it safe.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "They went past the warnings on purpose — texts that read back, doors opened from the inside, prices paid in installments they are still discovering. Show the seeker’s economy: occult contacts who trade in favors, wards that recognize them, curiosity as both engine and diagnosis. Mentors and cults track their progress with different intentions. Some of what they know now knows them."
+    }
   }
 }

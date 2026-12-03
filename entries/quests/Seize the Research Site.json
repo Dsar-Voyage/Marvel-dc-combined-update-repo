@@ -1,16 +1,25 @@
 {
   "Seize the Research Site": {
-    "name": "Seize the Research Site",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A competing faction has moved into a shared research installation on Hydra Caribbean Island Base and begun extraction. The window to take back what they are removing is closing fast.",
-    "mainObjective": "Retake the research site and secure what the competitor was extracting",
-    "questLocation": "Hydra Caribbean Island Base",
-    "questStatement": "Clear the competitor from the research site and secure the extraction before it leaves the island.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The research site is retaken and what the competitor was extracting is secured — or gone, with its destination known."
-    },
-    "status": "hidden"
+    "id": "Seize the Research Site",
+    "components": {
+      "Quest": {
+        "name": "Seize the Research Site",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A competing faction has moved into a shared research installation on Hydra Caribbean Island Base and begun extraction. The window to take back what they are removing is closing fast.",
+        "mainObjective": "Retake the research site and secure what the competitor was extracting",
+        "questLocation": "Hydra Caribbean Island Base",
+        "questStatement": "Clear the competitor from the research site and secure the extraction before it leaves the island.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The research site is retaken and what the competitor was extracting is secured — or gone, with its destination known."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 147
+      }
+    }
   }
 }

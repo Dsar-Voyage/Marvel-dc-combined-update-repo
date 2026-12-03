@@ -1,16 +1,25 @@
 {
   "Genosha Protocol": {
-    "name": "Genosha Protocol",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Bastion has initiated the endgame. Coordinated strikes against Krakoa's gate network are beginning worldwide. If the gates go down, the island is isolated. If the island is isolated, the Sentinel network finishes what Weapon X started.",
-    "mainObjective": "Defend Krakoa's gate network from simultaneous coordinated strikes",
-    "questLocation": "Krakoa",
-    "questStatement": "Stop the coordinated attack on Krakoa's gate network.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The coordinated strikes on Krakoa's gate network are over: the network was defended, partially compromised, or lost, and each outcome has downstream consequences. Not when the strikes are still under way or the defense is still being organized."
-    },
-    "status": "hidden"
+    "id": "Genosha Protocol",
+    "components": {
+      "Quest": {
+        "name": "Genosha Protocol",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Bastion has initiated the endgame. Coordinated strikes against Krakoa's gate network are beginning worldwide. If the gates go down, the island is isolated. If the island is isolated, the Sentinel network finishes what Weapon X started.",
+        "mainObjective": "Defend Krakoa's gate network from simultaneous coordinated strikes",
+        "questLocation": "Krakoa",
+        "questStatement": "Stop the coordinated attack on Krakoa's gate network.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The coordinated strikes on Krakoa's gate network are over: the network was defended, partially compromised, or lost, and each outcome has downstream consequences. Not when the strikes are still under way or the defense is still being organized."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 48
+      }
+    }
   }
 }

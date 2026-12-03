@@ -1,44 +1,53 @@
 {
   "Arc: knock note": {
-    "name": "Arc: knock note",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "arcKnock",
-        "operator": "equals",
-        "value": true
+    "id": "Arc: knock note",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Arc: knock note",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "arcKnock",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "activeArc",
+            "operator": "contains",
+            "value": "go:"
+          },
+          {
+            "type": "read-boolean",
+            "key": "dayTurn",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "1"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: this crisis finds the party where they are rather than waiting to be found. If they are far from where it is happening, it reaches them as a call, a summons, a broadcast or someone who comes looking for them."
+          },
+          {
+            "type": "write-boolean",
+            "key": "arcKnock",
+            "operator": "set",
+            "value": false
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "activeArc",
-        "operator": "contains",
-        "value": "go:"
-      },
-      {
-        "type": "read-boolean",
-        "key": "dayTurn",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "1"
+      "Template": {},
+      "Order": {
+        "order": 285
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: this crisis finds the party where they are rather than waiting to be found. If they are far from where it is happening, it reaches them as a call, a summons, a broadcast or someone who comes looking for them."
-      },
-      {
-        "type": "write-boolean",
-        "key": "arcKnock",
-        "operator": "set",
-        "value": false
-      }
-    ]
+    }
   }
 }

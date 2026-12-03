@@ -1,15 +1,24 @@
 {
   "Sacred Rescue": {
-    "name": "Sacred Rescue",
-    "bonus": 10,
-    "cooldown": 20,
-    "description": "Move with a burst of lightning to intercept a falling, trapped, or endangered target before harm fully resolves.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Divine Lightning Channeling"
+    "id": "Sacred Rescue",
+    "components": {
+      "Ability": {
+        "name": "Sacred Rescue",
+        "bonus": 10,
+        "cooldown": 20,
+        "description": "Move with a burst of lightning to intercept a falling, trapped, or endangered target before harm fully resolves.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Divine Lightning Channeling"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 331
       }
-    ]
+    }
   }
 }

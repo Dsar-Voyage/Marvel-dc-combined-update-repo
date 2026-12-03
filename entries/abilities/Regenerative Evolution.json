@@ -1,20 +1,29 @@
 {
   "Regenerative Evolution": {
-    "name": "Regenerative Evolution",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Convert completed regeneration from a severe injury into a bounded lasting adaptation against that broad harm category.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Healing Factor"
+    "id": "Regenerative Evolution",
+    "components": {
+      "Ability": {
+        "name": "Regenerative Evolution",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Convert completed regeneration from a severe injury into a bounded lasting adaptation against that broad harm category.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Healing Factor"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Adaptive Evolution"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Adaptive Evolution"
+      "Template": {},
+      "Order": {
+        "order": 1006
       }
-    ]
+    }
   }
 }

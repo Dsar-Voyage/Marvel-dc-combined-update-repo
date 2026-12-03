@@ -1,17 +1,26 @@
 {
   "Three Signals": {
-    "name": "Three Signals",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Simultaneous activations of Weapon X, Sentinel production facilities, and Celestial-derived targeting technology have been detected within 48 hours of each other. This is not coincidence.",
-    "mainObjective": "Confirm the coordination link between Weapon X, Sentinel deployment, and Celestial-tech targeting",
-    "questLocation": "New York City",
-    "questStatement": "Investigate the three simultaneous activations and determine whether they are coordinated.",
-    "questDesignBrief": "Extinction Protocol setup payoff. Confirming the link should unlock preparation paths: safe-route planning, research contact, Sentinel countermeasure lead, rescued target list, or a hard choice about which front to prioritize. Do not make the three fronts solvable at once; the reward is strategic clarity.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player has confirmed that the Weapon X activation, the Sentinel production facilities, and the Celestial-derived targeting technology are one coordinated operation, and has named who is running it."
-    },
-    "status": "hidden"
+    "id": "Three Signals",
+    "components": {
+      "Quest": {
+        "name": "Three Signals",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Simultaneous activations of Weapon X, Sentinel production facilities, and Celestial-derived targeting technology have been detected within 48 hours of each other. This is not coincidence.",
+        "mainObjective": "Confirm the coordination link between Weapon X, Sentinel deployment, and Celestial-tech targeting",
+        "questLocation": "New York City",
+        "questStatement": "Investigate the three simultaneous activations and determine whether they are coordinated.",
+        "questDesignBrief": "Extinction Protocol setup payoff. Confirming the link should unlock preparation paths: safe-route planning, research contact, Sentinel countermeasure lead, rescued target list, or a hard choice about which front to prioritize. Do not make the three fronts solvable at once; the reward is strategic clarity.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has confirmed that the Weapon X activation, the Sentinel production facilities, and the Celestial-derived targeting technology are one coordinated operation, and has named who is running it."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 20
+      }
+    }
   }
 }

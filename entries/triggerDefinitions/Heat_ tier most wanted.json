@@ -1,32 +1,41 @@
 {
   "Heat: tier most wanted": {
-    "name": "Heat: tier most wanted",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "heat",
-        "operator": "greaterThanOrEqual",
-        "value": 75
+    "id": "Heat: tier most wanted",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Heat: tier most wanted",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "heat",
+            "operator": "greaterThanOrEqual",
+            "value": 75
+          },
+          {
+            "type": "read-number",
+            "key": "heatTier",
+            "operator": "lessThan",
+            "value": 3
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the player is now among the most wanted. Heroes and agencies plan for them specifically, and a capture attempt can come at any time."
+          },
+          {
+            "type": "write-number",
+            "key": "heatTier",
+            "operator": "set",
+            "value": 3
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "heatTier",
-        "operator": "lessThan",
-        "value": 3
+      "Template": {},
+      "Order": {
+        "order": 749
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the player is now among the most wanted. Heroes and agencies plan for them specifically, and a capture attempt can come at any time."
-      },
-      {
-        "type": "write-number",
-        "key": "heatTier",
-        "operator": "set",
-        "value": 3
-      }
-    ]
+    }
   }
 }

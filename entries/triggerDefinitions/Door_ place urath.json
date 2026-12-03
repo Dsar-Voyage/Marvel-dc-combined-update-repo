@@ -1,45 +1,54 @@
 {
   "Door: place urath": {
-    "name": "Door: place urath",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "greaterThanOrEqual",
-        "value": 3
+    "id": "Door: place urath",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Door: place urath",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "greaterThanOrEqual",
+            "value": 3
+          },
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Urath"
+          },
+          {
+            "type": "read-boolean",
+            "key": "allenUrathTestComplete",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "activeArc",
+            "operator": "regex",
+            "value": "^(none)?$"
+          },
+          {
+            "type": "read-boolean",
+            "key": "dayTurn",
+            "operator": "notEquals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "go:urath"
+          }
+        ]
       },
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Urath"
-      },
-      {
-        "type": "read-boolean",
-        "key": "allenUrathTestComplete",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "activeArc",
-        "operator": "regex",
-        "value": "^(none)?$"
-      },
-      {
-        "type": "read-boolean",
-        "key": "dayTurn",
-        "operator": "notEquals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 282
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "go:urath"
-      }
-    ]
+    }
   }
 }

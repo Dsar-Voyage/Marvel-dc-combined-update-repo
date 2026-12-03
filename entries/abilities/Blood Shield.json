@@ -1,15 +1,24 @@
 {
   "Blood Shield": {
-    "name": "Blood Shield",
-    "bonus": 15,
-    "cooldown": 16,
-    "description": "Wrap yourself in seething red force that lets you bull through pain, hold momentum, and look more dangerous than sane.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Red Ring Bearer"
+    "id": "Blood Shield",
+    "components": {
+      "Ability": {
+        "name": "Blood Shield",
+        "bonus": 15,
+        "cooldown": 16,
+        "description": "Wrap yourself in seething red force that lets you bull through pain, hold momentum, and look more dangerous than sane.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Red Ring Bearer"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 175
       }
-    ]
+    }
   }
 }

@@ -1,28 +1,37 @@
 {
   "Pace: school week over": {
-    "name": "Pace: school week over",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "schoolWeek",
-        "operator": "equals",
-        "value": true
+    "id": "Pace: school week over",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Pace: school week over",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "schoolWeek",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "greaterThanOrEqual",
+            "value": 8
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "paceReady",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "greaterThanOrEqual",
-        "value": 8
+      "Template": {},
+      "Order": {
+        "order": 93
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "paceReady",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

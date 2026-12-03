@@ -1,69 +1,78 @@
 {
   "Living Stone Physiology": {
-    "name": "Living Stone Physiology",
-    "skills": [
-      {
-        "skill": "durability",
-        "modifier": 6
+    "id": "Living Stone Physiology",
+    "components": {
+      "Trait": {
+        "name": "Living Stone Physiology",
+        "skills": [
+          {
+            "skill": "durability",
+            "modifier": 6
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          },
+          {
+            "skill": "brawling",
+            "modifier": 5
+          },
+          {
+            "skill": "survival",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          }
+        ],
+        "abilities": [
+          "Stone Strength",
+          "Mineral Armor",
+          "Grounded Stance"
+        ],
+        "resources": [
+          {
+            "modifier": 60,
+            "resource": "health"
+          },
+          {
+            "modifier": 8,
+            "resource": "stamina"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 2,
+            "attribute": "strength"
+          },
+          {
+            "modifier": 2,
+            "attribute": "endurance"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🗿 Permanent mineralization has turned your body to living stone, with immense mass, strength, structural resilience, and resistance to ordinary physical injury.",
+        "resistances": [
+          "bludgeoning",
+          "piercing",
+          "slashing",
+          "fire"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "sonic",
+          "acid"
+        ],
+        "traitNarrativeEffects": "Living stone is resilient matter, not physical immunity. Powerful impacts can crack, chip, or fragment the body, and internal vibration or sonic resonance can bypass surface toughness. Great mass affects stealth, weak floors, vehicles, swimming, and rescue work. Repair requires mineral material, rest, specialized treatment, or explicit abilities. Acid, sonic attacks, and structural collapse remain credible counters."
       },
-      {
-        "skill": "athletics",
-        "modifier": 5
-      },
-      {
-        "skill": "brawling",
-        "modifier": 5
-      },
-      {
-        "skill": "survival",
-        "modifier": 5
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
+      "Template": {},
+      "Order": {
+        "order": 850
       }
-    ],
-    "abilities": [
-      "Stone Strength",
-      "Mineral Armor",
-      "Grounded Stance"
-    ],
-    "resources": [
-      {
-        "modifier": 60,
-        "resource": "health"
-      },
-      {
-        "modifier": 8,
-        "resource": "stamina"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 2,
-        "attribute": "strength"
-      },
-      {
-        "modifier": 2,
-        "attribute": "endurance"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🗿 Permanent mineralization has turned your body to living stone, with immense mass, strength, structural resilience, and resistance to ordinary physical injury.",
-    "resistances": [
-      "bludgeoning",
-      "piercing",
-      "slashing",
-      "fire"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "sonic",
-      "acid"
-    ],
-    "traitNarrativeEffects": "Living stone is resilient matter, not physical immunity. Powerful impacts can crack, chip, or fragment the body, and internal vibration or sonic resonance can bypass surface toughness. Great mass affects stealth, weak floors, vehicles, swimming, and rescue work. Repair requires mineral material, rest, specialized treatment, or explicit abilities. Acid, sonic attacks, and structural collapse remain credible counters."
+    }
   }
 }

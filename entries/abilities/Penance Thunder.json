@@ -1,20 +1,29 @@
 {
   "Penance Thunder": {
-    "name": "Penance Thunder",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Carry sacred lightning through a penance effect to confront guilt without making moral judgment infallible.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Spirit of Vengeance"
+    "id": "Penance Thunder",
+    "components": {
+      "Ability": {
+        "name": "Penance Thunder",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Carry sacred lightning through a penance effect to confront guilt without making moral judgment infallible.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Spirit of Vengeance"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Divine Lightning Channeling"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Divine Lightning Channeling"
+      "Template": {},
+      "Order": {
+        "order": 490
       }
-    ]
+    }
   }
 }

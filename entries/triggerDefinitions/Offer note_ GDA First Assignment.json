@@ -1,25 +1,34 @@
 {
   "Offer note: GDA First Assignment": {
-    "name": "Offer note: GDA First Assignment",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "GDA First Assignment",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: GDA First Assignment",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: GDA First Assignment",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "GDA First Assignment",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Cecil Stedman flags a low-priority anomaly for the party, a signal matching Viltrumite communication protocols in a civilian area, and asks them to trace it and report back to GDA command. The signal readout comes with the briefing. The work is at GDA Headquarters — Pentagon Complex, outside Washington, D.C. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 673
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Cecil Stedman flags a low-priority anomaly for the party, a signal matching Viltrumite communication protocols in a civilian area, and asks them to trace it and report back to GDA command. The signal readout comes with the briefing. The work is at GDA Headquarters — Pentagon Complex, outside Washington, D.C. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

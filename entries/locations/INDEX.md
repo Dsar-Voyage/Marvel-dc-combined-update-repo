@@ -1,4 +1,4 @@
-# locations: 274 entries (12.01)
+# locations: 274 entries (12.03)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -174,7 +174,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Payton Penitentiary | `Payton Penitentiary` | [Payton Penitentiary.json](<Payton Penitentiary.json>) |
 | Platinum Flats | `Platinum Flats` | [Platinum Flats.json](<Platinum Flats.json>) |
 | Port Oswego | `Port Oswego` | [Port Oswego.json](<Port Oswego.json>) |
-| Project Cadmus | `Project Cadmus` | [Project Cadmus.json](<Project Cadmus.json>) |
+| Project Cadmus | `ZX1VVwJ-` | [ZX1VVwJ-.json](<ZX1VVwJ-.json>) |
 | Project P.E.G.A.S.U.S. — Adirondack Facility | `Project P.E.G.A.S.U.S. — Adirondack Facility` | [Project P.E.G.A.S.U.S. — Adirondack Facility.json](<Project P.E.G.A.S.U.S. — Adirondack Facility.json>) |
 | Project Wideawake | `Project Wideawake` | [Project Wideawake.json](<Project Wideawake.json>) |
 | Qurac | `Qurac` | [Qurac.json](<Qurac.json>) |
@@ -273,7 +273,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Xandar Orbit | `Xandar Orbit` | [Xandar Orbit.json](<Xandar Orbit.json>) |
 | Xandar Prime | `Xandar Prime` | [Xandar Prime.json](<Xandar Prime.json>) |
 | Xavier Institute | `Xavier Institute` | [Xavier Institute.json](<Xavier Institute.json>) |
-| Xebel | `Xebel` | [Xebel.json](<Xebel.json>) |
+| Xebel | `gbr-7SsD` | [gbr-7SsD.json](<gbr-7SsD.json>) |
 | Ysmault Orbit | `Ysmault Orbit` | [Ysmault Orbit.json](<Ysmault Orbit.json>) |
 | Zambesi | `Zambesi` | [Zambesi.json](<Zambesi.json>) |
 | Zandia | `Zandia` | [Zandia.json](<Zandia.json>) |

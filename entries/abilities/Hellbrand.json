@@ -1,15 +1,24 @@
 {
   "Hellbrand": {
-    "name": "Hellbrand",
-    "bonus": 14,
-    "cooldown": 16,
-    "description": "Mark the battlefield with infernal power, scorching spirit and flesh alike through a compact demonic burst. Damage type: fire.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Demonic Sorcery"
+    "id": "Hellbrand",
+    "components": {
+      "Ability": {
+        "name": "Hellbrand",
+        "bonus": 14,
+        "cooldown": 16,
+        "description": "Mark the battlefield with infernal power, scorching spirit and flesh alike through a compact demonic burst. Damage type: fire.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Demonic Sorcery"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 26
       }
-    ]
+    }
   }
 }

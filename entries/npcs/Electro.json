@@ -1,33 +1,41 @@
 {
   "Electro": {
-    "name": "Electro",
-    "tier": "strong",
-    "type": "Mutate",
-    "level": 30,
-    "gender": "male",
-    "faction": "Sinister Six",
-    "abilities": [
-      "Lightning bolts: Blasts that stun or kill; water and grounding break them.",
-      "Ride the grid: Travels through power lines; a cut grid strands him.",
-      "\nFighting style: Opens with the biggest blast he can make and recharges from the grid. Drained, he flees through the wires."
-    ],
-    "basicInfo": "Electro: green-and-yellow lightning suit, body crackling at peaks.\nElectro is Max Dillon, a power lineman turned living battery by a lightning strike. A Sinister Six regular, he hides in Queens near a substation he drains.\nSpeaking Style: Loud, resentful and boastful; calls himself the most powerful man in New York and complains nobody respects him.\nOrdinary Day: A cheap motel, daytime TV, a night visit to the substation.",
-    "detailType": "detailed",
-    "hiddenInfo": "Identity: Max Dillon; name and record public.\nWants now: Enough power and respect that no one ignores him again.\nHides: Every big charge leaves less of him that is human.\nLeverage: Respect; a power source; an insult.\nConnections: Spider-Man, who keeps grounding him; Doctor Octopus, who recruits him; Shocker, a working man he likes.\nAT THE TABLE: Lightning that can kill, flight along power lines, and travel through wiring. Water and grounding hurt him, and a dead grid starves him.",
-    "immunities": [],
-    "properName": "Max Dillon",
-    "currentArea": "Power Substation",
-    "personality": [
-      "Chip on his shoulder: Blacks out a block because someone laughed.",
-      "Small kindness: Charges a stranded kid's phone with a fingertip.",
-      "Power-hungry: Overloads himself until he loses control."
-    ],
-    "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/40b5f539-1668-408f-b625-714293541a62.png",
-    "resistances": [],
-    "currentLocation": "New York City",
-    "vulnerabilities": [],
-    "voiceTag": "male confident energetic",
-    "initialRelationship": -25,
-    "successBonus": -25
+    "id": "Electro",
+    "components": {
+      "NPC": {
+        "name": "Electro",
+        "tier": "strong",
+        "type": "Mutate",
+        "level": 30,
+        "gender": "male",
+        "faction": "Sinister Six",
+        "abilities": [
+          "Lightning bolts: Blasts that stun or kill; water and grounding break them.",
+          "Ride the grid: Travels through power lines; a cut grid strands him.",
+          "\nFighting style: Opens with the biggest blast he can make and recharges from the grid. Drained, he flees through the wires."
+        ],
+        "basicInfo": "Electro: green-and-yellow lightning suit, body crackling at peaks.\nElectro is Max Dillon, a power lineman turned living battery by a lightning strike. A Sinister Six regular, he hides in Queens near a substation he drains.\nSpeaking Style: Loud, resentful and boastful; calls himself the most powerful man in New York and complains nobody respects him.\nOrdinary Day: A cheap motel, daytime TV, a night visit to the substation.",
+        "detailType": "detailed",
+        "hiddenInfo": "Identity: Max Dillon; name and record public.\nWants now: Enough power and respect that no one ignores him again.\nHides: Every big charge leaves less of him that is human.\nLeverage: Respect; a power source; an insult.\nConnections: Spider-Man, who keeps grounding him; Doctor Octopus, who recruits him; Shocker, a working man he likes.\nAT THE TABLE: Lightning that can kill, flight along power lines, and travel through wiring. Water and grounding hurt him, and a dead grid starves him.",
+        "immunities": [],
+        "properName": "Max Dillon",
+        "currentArea": "Power Substation",
+        "personality": [
+          "Chip on his shoulder: Blacks out a block because someone laughed.",
+          "Small kindness: Charges a stranded kid's phone with a fingertip.",
+          "Power-hungry: Overloads himself until he loses control."
+        ],
+        "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/40b5f539-1668-408f-b625-714293541a62.png",
+        "resistances": [],
+        "currentLocation": "New York City",
+        "vulnerabilities": [],
+        "voiceTag": "male confident energetic",
+        "initialRelationship": -25,
+        "successBonus": -25
+      },
+      "Order": {
+        "order": 192
+      }
+    }
   }
 }

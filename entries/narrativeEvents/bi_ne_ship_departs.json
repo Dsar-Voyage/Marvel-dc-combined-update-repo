@@ -1,30 +1,39 @@
 {
   "bi_ne_ship_departs": {
-    "beats": "Brainiac's ship is withdrawing from orbit at a tempo that says he considers the operation successful enough to move on, and the bottled cities not recovered are going with him. The player characters watch from where they stand in or near Metropolis, a rooftop, a Watchtower monitor, a hospital window, the road out of somewhere that used to be next to somewhere else, as the ship's signature fades from every instrument that can still hear it. Superman and Kara are silent, on the shared channel, in the room, in the sky; neither is going to be the one who speaks first. The cities that were saved are back, and their residents are disoriented, structurally traumatised, working through the confused anger of people who know something happened to them and cannot fully take in what. The cities that were not saved are not coming back today, and the accounting for what that means will take weeks. This is not a victory scene. It is an accounting scene. The default course, as pressure the player characters can change: someone within earshot names one of the lost locations aloud, the name lands, and then someone turns and asks the player characters, specifically, what happens next.\n\nA hero or team party watches from the Watchtower or a rooftop with the two Kryptonians in earshot. An agency or government party is starting the count of who came back and who did not. A civilian or street-level party is at a hospital window or on the road out, among the returned and the bereaved. A villain party sees the gaps the ship left on the map and what they leave unguarded. The ship's departure crosses every sky that can see it; a party far from Metropolis sees it as news and a light overhead, and joins this scene by choosing to come.\n\nThe event is complete when a lost place has been named aloud, the loss has landed, and someone has asked the player characters directly what happens next.",
-    "title": "The Ship Leaves",
-    "targetTurns": 8,
-    "onCompleteEffects": [
-      {
-        "key": "bi_ne_ship_departsDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
+    "id": "bi_ne_ship_departs",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "Brainiac's ship is withdrawing from orbit at a tempo that says he considers the operation successful enough to move on, and the bottled cities not recovered are going with him. The player characters watch from where they stand in or near Metropolis, a rooftop, a Watchtower monitor, a hospital window, the road out of somewhere that used to be next to somewhere else, as the ship's signature fades from every instrument that can still hear it. Superman and Kara are silent, on the shared channel, in the room, in the sky; neither is going to be the one who speaks first. The cities that were saved are back, and their residents are disoriented, structurally traumatised, working through the confused anger of people who know something happened to them and cannot fully take in what. The cities that were not saved are not coming back today, and the accounting for what that means will take weeks. This is not a victory scene. It is an accounting scene. The default course, as pressure the player characters can change: someone within earshot names one of the lost locations aloud, the name lands, and then someone turns and asks the player characters, specifically, what happens next.\n\nA hero or team party watches from the Watchtower or a rooftop with the two Kryptonians in earshot. An agency or government party is starting the count of who came back and who did not. A civilian or street-level party is at a hospital window or on the road out, among the returned and the bereaved. A villain party sees the gaps the ship left on the map and what they leave unguarded. The ship's departure crosses every sky that can see it; a party far from Metropolis sees it as news and a light overhead, and joins this scene by choosing to come.\n\nThe event is complete when a lost place has been named aloud, the loss has landed, and someone has asked the player characters directly what happens next.",
+        "title": "The Ship Leaves",
+        "targetTurns": 8,
+        "onCompleteEffects": [
+          {
+            "key": "bi_ne_ship_departsDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Brainiac is gone with the cities. Decide whether to pursue, rebuild, or both.",
+            "source": "objective"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Brainiac Collection",
+            "objectiveId": "ship"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Brainiac Collection",
+            "objectiveId": "ship"
+          }
+        ]
       },
-      {
-        "type": "party-next-step-set",
-        "text": "Brainiac is gone with the cities. Decide whether to pursue, rebuild, or both.",
-        "source": "objective"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Brainiac Collection",
-        "objectiveId": "ship"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Brainiac Collection",
-        "objectiveId": "ship"
+      "Template": {},
+      "Order": {
+        "order": 16
       }
-    ]
+    }
   }
 }

@@ -1,21 +1,30 @@
 {
   "Travel: way wayRealms [Arcane Sorcery]": {
-    "name": "Travel: way wayRealms [Arcane Sorcery]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Arcane Sorcery"
+    "id": "Travel: way wayRealms [Arcane Sorcery]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayRealms [Arcane Sorcery]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Arcane Sorcery"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayRealms",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 931
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayRealms",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

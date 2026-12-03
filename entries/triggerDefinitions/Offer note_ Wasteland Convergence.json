@@ -1,25 +1,34 @@
 {
   "Offer note: Wasteland Convergence": {
-    "name": "Offer note: Wasteland Convergence",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Wasteland Convergence",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Wasteland Convergence",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Wasteland Convergence",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Wasteland Convergence",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: An ally from the Invincible War brings the party a rescue request now, in this scene: a breach reading shows surviving variants stranded by Angstrom Levy on a ruined alternate Earth. The ask is to enter the Levy Wasteland, reach the dimensional scar and get out alive. The work is in the Levy Wasteland. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 720
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: An ally from the Invincible War brings the party a rescue request now, in this scene: a breach reading shows surviving variants stranded by Angstrom Levy on a ruined alternate Earth. The ask is to enter the Levy Wasteland, reach the dimensional scar and get out alive. The work is in the Levy Wasteland. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

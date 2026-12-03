@@ -1,24 +1,33 @@
 {
   "Stabilize the Fallen": {
-    "name": "Stabilize the Fallen",
-    "bonus": 18,
-    "cooldown": 16,
-    "description": "Keep a wounded person alive through pressure, positioning, improvised splinting, airway control, and calm direction until better care arrives. Improves stabilization after a serious injury without creating a repeatable healing loop.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Crisis Medic"
+    "id": "Stabilize the Fallen",
+    "components": {
+      "Ability": {
+        "name": "Stabilize the Fallen",
+        "bonus": 18,
+        "cooldown": 16,
+        "description": "Keep a wounded person alive through pressure, positioning, improvised splinting, airway control, and calm direction until better care arrives. Improves stabilization after a serious injury without creating a repeatable healing loop.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Crisis Medic"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "medicine"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 30,
-        "variable": "medicine"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 20
+      "Template": {},
+      "Order": {
+        "order": 902
       }
-    ]
+    }
   }
 }

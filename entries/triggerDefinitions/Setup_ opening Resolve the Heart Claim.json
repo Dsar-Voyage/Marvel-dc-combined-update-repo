@@ -1,41 +1,50 @@
 {
   "Setup: opening Resolve the Heart Claim": {
-    "name": "Setup: opening Resolve the Heart Claim",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Star Sapphire Bearer"
+    "id": "Setup: opening Resolve the Heart Claim",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: opening Resolve the Heart Claim",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Star Sapphire Bearer"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "game-tick",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "quest-status",
+            "questId": "Resolve the Heart Claim",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: The violet ring brings its bearer a claim now, in this scene: it glows hot between two people whose bond is close to breaking, and the call of the Star Sapphire Corps rings through it. The ask is to settle the bond crisis, secure the ring's first claim and answer the Corps. The work is at the Sapphire Court, Zamaron. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Resolve the Heart Claim"
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "quest-status",
-        "questId": "Resolve the Heart Claim",
-        "operator": "equals",
-        "value": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 194
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: The violet ring brings its bearer a claim now, in this scene: it glows hot between two people whose bond is close to breaking, and the call of the Star Sapphire Corps rings through it. The ask is to settle the bond crisis, secure the ring's first claim and answer the Corps. The work is at the Sapphire Court, Zamaron. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Resolve the Heart Claim"
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

@@ -1,15 +1,24 @@
 {
   "Web Cushion": {
-    "name": "Web Cushion",
-    "bonus": 10,
-    "cooldown": 14,
-    "description": "Fire a rapid web pad to catch a falling person, object, or yourself at speed. Prevents impact damage on allies, captures fragile items mid-air, or arrests your own fall in a controlled way. Cheap, reliable support that can change an outcome silently.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Web-Slinging"
+    "id": "Web Cushion",
+    "components": {
+      "Ability": {
+        "name": "Web Cushion",
+        "bonus": 10,
+        "cooldown": 14,
+        "description": "Fire a rapid web pad to catch a falling person, object, or yourself at speed. Prevents impact damage on allies, captures fragile items mid-air, or arrests your own fall in a controlled way. Cheap, reliable support that can change an outcome silently.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Web-Slinging"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 169
       }
-    ]
+    }
   }
 }

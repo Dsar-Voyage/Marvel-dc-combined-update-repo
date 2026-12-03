@@ -1,37 +1,46 @@
 {
   "Stage quests: krakoan_schism resolution": {
-    "name": "Stage quests: krakoan_schism resolution",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "schismStage",
-        "operator": "equals",
-        "value": "resolution"
+    "id": "Stage quests: krakoan_schism resolution",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage quests: krakoan_schism resolution",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "schismStage",
+            "operator": "equals",
+            "value": "resolution"
+          },
+          {
+            "type": "read-boolean",
+            "key": "krakoanSchismActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Cost of Sovereignty",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: An ally from the Krakoan Schism brings the party the last call now, in this scene: the island's gates go quiet, and the ally says Krakoa's future rests on what their choices amounted to. The ask is to see the Schism's resolution through and face what it cost. The work is on Krakoa. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Cost of Sovereignty"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "krakoanSchismActive",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "quest-status",
-        "questId": "The Cost of Sovereignty",
-        "operator": "equals",
-        "value": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 370
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: An ally from the Krakoan Schism brings the party the last call now, in this scene: the island's gates go quiet, and the ally says Krakoa's future rests on what their choices amounted to. The ask is to see the Schism's resolution through and face what it cost. The work is on Krakoa. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Cost of Sovereignty"
-      }
-    ]
+    }
   }
 }

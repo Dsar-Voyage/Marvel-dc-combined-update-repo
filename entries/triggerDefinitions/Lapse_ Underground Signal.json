@@ -1,30 +1,39 @@
 {
   "Lapse: Underground Signal": {
-    "name": "Lapse: Underground Signal",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "civilWarStage",
-        "operator": "equals",
-        "value": "lapsed"
+    "id": "Lapse: Underground Signal",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lapse: Underground Signal",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "civilWarStage",
+            "operator": "equals",
+            "value": "lapsed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Underground Signal",
+            "operator": "equals",
+            "value": "accepted"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Underground Signal\" is over: the Civil War ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+          },
+          {
+            "type": "quest-complete",
+            "questId": "Underground Signal"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Underground Signal",
-        "operator": "equals",
-        "value": "accepted"
+      "Template": {},
+      "Order": {
+        "order": 403
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Underground Signal\" is over: the Civil War ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
-      },
-      {
-        "type": "quest-complete",
-        "questId": "Underground Signal"
-      }
-    ]
+    }
   }
 }

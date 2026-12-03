@@ -1,39 +1,48 @@
 {
   "Super-Villain": {
-    "name": "Super-Villain",
-    "skills": [
-      {
-        "skill": "intimidation",
-        "modifier": 5
+    "id": "Super-Villain",
+    "components": {
+      "Trait": {
+        "name": "Super-Villain",
+        "skills": [
+          {
+            "skill": "intimidation",
+            "modifier": 5
+          },
+          {
+            "skill": "leadership",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Technique Training"
+        ],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 2,
+            "attribute": "presence"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "😈 Domination, spectacle, obsession, or antagonism on a grand scale: this is what you are made for. Before you lift a finger, many people already see a threat that changes the room.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Super-villain status changes rooms before a word is spoken — silent alarms, hostage math, henchmen applications. Show the scale of the identity: schemes with staffing, reputations with dossiers, heroes as recurring cast rather than obstacles. The underworld offers respect with knives in it; the public offers fear that is occasionally useful and always isolating. Villainy is a career with infrastructure, and infrastructure is where the stories live."
       },
-      {
-        "skill": "leadership",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 336
       }
-    ],
-    "abilities": [
-      "Technique Training"
-    ],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 2,
-        "attribute": "presence"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "😈 Domination, spectacle, obsession, or antagonism on a grand scale: this is what you are made for. Before you lift a finger, many people already see a threat that changes the room.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Super-villain status changes rooms before a word is spoken — silent alarms, hostage math, henchmen applications. Show the scale of the identity: schemes with staffing, reputations with dossiers, heroes as recurring cast rather than obstacles. The underworld offers respect with knives in it; the public offers fear that is occasionally useful and always isolating. Villainy is a career with infrastructure, and infrastructure is where the stories live."
+    }
   }
 }

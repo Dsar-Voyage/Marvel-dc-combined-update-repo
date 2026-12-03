@@ -1,29 +1,38 @@
 {
   "Meter: Symbiote new day": {
-    "name": "Meter: Symbiote new day",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "dayNew",
-        "operator": "equals",
-        "value": true
+    "id": "Meter: Symbiote new day",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Symbiote new day",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "dayNew",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkSymbioteDk",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "trkSymbioteDk",
+            "operator": "set",
+            "value": false
+          }
+        ],
+        "phase": "planning"
       },
-      {
-        "type": "read-boolean",
-        "key": "trkSymbioteDk",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 788
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "trkSymbioteDk",
-        "operator": "set",
-        "value": false
-      }
-    ],
-    "phase": "planning"
+    }
   }
 }

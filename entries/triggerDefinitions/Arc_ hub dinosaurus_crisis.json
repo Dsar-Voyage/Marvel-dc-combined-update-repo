@@ -1,36 +1,45 @@
 {
   "Arc: hub dinosaurus_crisis": {
-    "name": "Arc: hub dinosaurus_crisis",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "dinosaurusArcActive",
-        "operator": "equals",
-        "value": true
+    "id": "Arc: hub dinosaurus_crisis",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Arc: hub dinosaurus_crisis",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "dinosaurusArcActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Dinosaurus Crisis",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Dinosaurus brings the party his numbers now, in this scene: a broadcast cuts into every nearby screen with his projection of the planet's collapse and the catastrophe he calls necessary. The ask is to find what his numbers leave out and decide what his systems become. The work begins in Chicago. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Dinosaurus Crisis"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "The Dinosaurus Crisis",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 267
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Dinosaurus brings the party his numbers now, in this scene: a broadcast cuts into every nearby screen with his projection of the planet's collapse and the catastrophe he calls necessary. The ask is to find what his numbers leave out and decide what his systems become. The work begins in Chicago. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Dinosaurus Crisis"
-      }
-    ]
+    }
   }
 }

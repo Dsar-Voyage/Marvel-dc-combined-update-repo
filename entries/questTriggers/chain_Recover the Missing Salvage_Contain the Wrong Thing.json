@@ -1,20 +1,29 @@
 {
   "chain/Recover the Missing Salvage/Contain the Wrong Thing": {
-    "name": "chain/Recover the Missing Salvage/Contain the Wrong Thing",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Recover the Missing Salvage"
+    "id": "chain/Recover the Missing Salvage/Contain the Wrong Thing",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Recover the Missing Salvage/Contain the Wrong Thing",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Recover the Missing Salvage"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Contain the Wrong Thing"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 346
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Contain the Wrong Thing"
-      }
-    ]
+    }
   }
 }

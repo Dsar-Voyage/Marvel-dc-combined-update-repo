@@ -1,33 +1,42 @@
 {
   "Setup: start Write Your Own": {
-    "name": "Setup: start Write Your Own",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "Write Your Own"
-      }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "living"
+    "id": "Setup: start Write Your Own",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start Write Your Own",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "Write Your Own"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "living"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|open|"
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Follow the opening's first concrete lead to its first clear outcome"
+          }
+        ]
       },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|open|"
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Follow the opening's first concrete lead to its first clear outcome"
+      "Template": {},
+      "Order": {
+        "order": 3
       }
-    ]
+    }
   }
 }

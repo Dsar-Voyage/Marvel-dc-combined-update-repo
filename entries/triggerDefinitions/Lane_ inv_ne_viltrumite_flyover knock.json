@@ -1,65 +1,74 @@
 {
   "Lane: inv_ne_viltrumite_flyover knock": {
-    "name": "Lane: inv_ne_viltrumite_flyover knock",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "laneWin",
-        "operator": "equals",
-        "value": "inv_ne_viltrumite_flyover"
+    "id": "Lane: inv_ne_viltrumite_flyover knock",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lane: inv_ne_viltrumite_flyover knock",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "laneWin",
+            "operator": "equals",
+            "value": "inv_ne_viltrumite_flyover"
+          },
+          {
+            "type": "read-boolean",
+            "key": "knockInv",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "activeArc",
+            "operator": "regex",
+            "value": "^(none|due:.*)?$"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "1"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Viltrumite Flyover begins now, in this scene, where the party is."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "inv_ne_viltrumite_flyover"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "inv_ne_viltrumite_flyover"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Decide what to do about the Viltrumite who wanted to be seen.",
+            "source": "objective"
+          },
+          {
+            "type": "write-string",
+            "key": "laneWin",
+            "operator": "set",
+            "value": "-inv_ne_viltrumite_flyover"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "knockInv",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "activeArc",
-        "operator": "regex",
-        "value": "^(none|due:.*)?$"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "1"
+      "Template": {},
+      "Order": {
+        "order": 492
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Viltrumite Flyover begins now, in this scene, where the party is."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "inv_ne_viltrumite_flyover"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "inv_ne_viltrumite_flyover"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Decide what to do about the Viltrumite who wanted to be seen.",
-        "source": "objective"
-      },
-      {
-        "type": "write-string",
-        "key": "laneWin",
-        "operator": "set",
-        "value": "-inv_ne_viltrumite_flyover"
-      }
-    ]
+    }
   }
 }

@@ -1,53 +1,62 @@
 {
   "Meter: Lantern dark [Star Sapphire Bearer]": {
-    "name": "Meter: Lantern dark [Star Sapphire Bearer]",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Star Sapphire Bearer"
+    "id": "Meter: Lantern dark [Star Sapphire Bearer]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Lantern dark [Star Sapphire Bearer]",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Star Sapphire Bearer"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Mm]ine( |[.!,]|$)|eep (him|her|them)|rysta|ossess|ever let|orce (him|her)|bsess|[Tt]rap|ealous"
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkLanternDk",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-number",
+            "key": "trkLantern",
+            "operator": "lessThanOrEqual",
+            "value": 80
+          },
+          {
+            "type": "action",
+            "query": "The Star Sapphire ring bearer, by their own choice, turns love into possession: keeping someone against their will, trapping them in crystal, forcing them to stay, or attacking a rival out of jealousy. Not when they protect a loved one in proportion, use violet light to heal or bind a real threat, or only talk about love."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the emotional entity behind this ring pulls harder on its bearer with this choice. Show it at the edges (the light running brighter than the bearer meant, the emotion arriving before the thought), never as a number."
+          },
+          {
+            "type": "write-number",
+            "key": "trkLantern",
+            "operator": "add",
+            "value": 20
+          },
+          {
+            "type": "write-boolean",
+            "key": "trkLanternDk",
+            "operator": "set",
+            "value": true
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "[Mm]ine( |[.!,]|$)|eep (him|her|them)|rysta|ossess|ever let|orce (him|her)|bsess|[Tt]rap|ealous"
-      },
-      {
-        "type": "read-boolean",
-        "key": "trkLanternDk",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-number",
-        "key": "trkLantern",
-        "operator": "lessThanOrEqual",
-        "value": 80
-      },
-      {
-        "type": "action",
-        "query": "The Star Sapphire ring bearer, by their own choice, turns love into possession: keeping someone against their will, trapping them in crystal, forcing them to stay, or attacking a rival out of jealousy. Not when they protect a loved one in proportion, use violet light to heal or bind a real threat, or only talk about love."
+      "Template": {},
+      "Order": {
+        "order": 817
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the emotional entity behind this ring pulls harder on its bearer with this choice. Show it at the edges (the light running brighter than the bearer meant, the emotion arriving before the thought), never as a number."
-      },
-      {
-        "type": "write-number",
-        "key": "trkLantern",
-        "operator": "add",
-        "value": 20
-      },
-      {
-        "type": "write-boolean",
-        "key": "trkLanternDk",
-        "operator": "set",
-        "value": true
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

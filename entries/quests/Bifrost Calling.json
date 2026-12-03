@@ -1,17 +1,26 @@
 {
   "Bifrost Calling": {
-    "name": "Bifrost Calling",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Heimdall has sent a summons through whichever channel will reach the player fastest. Asgard's vault has had a problem for longer than Asgard wants to admit.",
-    "mainObjective": "Arrive in Asgard and obtain Heimdall's full briefing on the vault situation",
-    "questLocation": "City of Asgard",
-    "questStatement": "Travel to Asgard and meet with Heimdall to learn why the vault is no longer secure.",
-    "questDesignBrief": "First off-world act. Tone shift to mythic. Player gets the realm-travel beat. Heimdall is wary — he sees what is coming and he is not used to having human-scale people involved. Establish that Asgard is not a tourist destination. The vault is the next quest's setting.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player has reached Asgard, met with Heimdall, and understood the nature of the vault problem."
-    },
-    "status": "hidden"
+    "id": "Bifrost Calling",
+    "components": {
+      "Quest": {
+        "name": "Bifrost Calling",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Heimdall has sent a summons through whichever channel will reach the player fastest. Asgard's vault has had a problem for longer than Asgard wants to admit.",
+        "mainObjective": "Arrive in Asgard and obtain Heimdall's full briefing on the vault situation",
+        "questLocation": "City of Asgard",
+        "questStatement": "Travel to Asgard and meet with Heimdall to learn why the vault is no longer secure.",
+        "questDesignBrief": "First off-world act. Tone shift to mythic. Player gets the realm-travel beat. Heimdall is wary — he sees what is coming and he is not used to having human-scale people involved. Establish that Asgard is not a tourist destination. The vault is the next quest's setting.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has reached Asgard, met with Heimdall, and understood the nature of the vault problem."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 33
+      }
+    }
   }
 }

@@ -1,16 +1,25 @@
 {
   "Necessary Catastrophe": {
-    "name": "Necessary Catastrophe",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Dinosaurus has begun coordinated interventions designed to force civilization into a sustainable shape through mass disruption.",
-    "mainObjective": "Prevent the mass-casualty phase",
-    "questLocation": "GDA Headquarters — Pentagon Complex",
-    "questStatement": "Stop, redirect, or seize control of the catastrophe network.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The major catastrophe network has been stopped, redirected, contained, or partially completed through the player’s deliberate choice. Not when the systems are still running and the player’s choice is still being weighed, or when the catastrophe is only threatened."
-    },
-    "status": "hidden"
+    "id": "Necessary Catastrophe",
+    "components": {
+      "Quest": {
+        "name": "Necessary Catastrophe",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Dinosaurus has begun coordinated interventions designed to force civilization into a sustainable shape through mass disruption.",
+        "mainObjective": "Prevent the mass-casualty phase",
+        "questLocation": "GDA Headquarters — Pentagon Complex",
+        "questStatement": "Stop, redirect, or seize control of the catastrophe network.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The major catastrophe network has been stopped, redirected, contained, or partially completed through the player’s deliberate choice. Not when the systems are still running and the player’s choice is still being weighed, or when the catastrophe is only threatened."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 112
+      }
+    }
   }
 }

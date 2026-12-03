@@ -1,53 +1,62 @@
 {
   "Speed Force": {
-    "name": "Speed Force",
-    "skills": [
-      {
-        "skill": "athletics",
-        "modifier": 5
+    "id": "Speed Force",
+    "components": {
+      "Trait": {
+        "name": "Speed Force",
+        "skills": [
+          {
+            "skill": "athletics",
+            "modifier": 5
+          },
+          {
+            "skill": "acrobatics",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          }
+        ],
+        "abilities": [
+          "Momentum Strike",
+          "Velocity Weave"
+        ],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "stamina"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 3,
+            "attribute": "agility"
+          },
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "⚡ You draw on the kinetic reservoir of the Speed Force to move faster than biology should permit and make momentum itself your weapon. Any surface can become a track, and any step can land as a strike.",
+        "resistances": [
+          "bludgeoning"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "cold",
+          "nullification"
+        ],
+        "traitNarrativeEffects": "Speed renders the world as a slow, breakable place — conversations between raindrops, rooms crossed inside a blink, lightning trailing decisions. Show the perceptual loneliness and the appetite: calories, friction, shoes. Momentum is a debt; stopping, cornering, and carrying passengers are where physics collects. The Speed Force listens back when overdrawn. Traps, timing, and terrain beat raw pace; smart enemies aim where the runner will be."
       },
-      {
-        "skill": "acrobatics",
-        "modifier": 5
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
+      "Template": {},
+      "Order": {
+        "order": 206
       }
-    ],
-    "abilities": [
-      "Momentum Strike",
-      "Velocity Weave"
-    ],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "stamina"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 3,
-        "attribute": "agility"
-      },
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "⚡ You draw on the kinetic reservoir of the Speed Force to move faster than biology should permit and make momentum itself your weapon. Any surface can become a track, and any step can land as a strike.",
-    "resistances": [
-      "bludgeoning"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "cold",
-      "nullification"
-    ],
-    "traitNarrativeEffects": "Speed renders the world as a slow, breakable place — conversations between raindrops, rooms crossed inside a blink, lightning trailing decisions. Show the perceptual loneliness and the appetite: calories, friction, shoes. Momentum is a debt; stopping, cornering, and carrying passengers are where physics collects. The Speed Force listens back when overdrawn. Traps, timing, and terrain beat raw pace; smart enemies aim where the runner will be."
+    }
   }
 }

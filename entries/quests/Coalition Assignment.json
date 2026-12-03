@@ -1,16 +1,25 @@
 {
   "Coalition Assignment": {
-    "name": "Coalition Assignment",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Coalition command needs someone capable of operating across military, civilian, diplomatic, or independent channels.",
-    "mainObjective": "Complete the first Coalition assignment",
-    "questLocation": "Talescria",
-    "questStatement": "Accept and complete a first Coalition assignment on Talescria.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player has completed a meaningful Coalition assignment and decided whether they serve as operative, ally, resident, or critic."
-    },
-    "status": "hidden"
+    "id": "Coalition Assignment",
+    "components": {
+      "Quest": {
+        "name": "Coalition Assignment",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Coalition command needs someone capable of operating across military, civilian, diplomatic, or independent channels.",
+        "mainObjective": "Complete the first Coalition assignment",
+        "questLocation": "Talescria",
+        "questStatement": "Accept and complete a first Coalition assignment on Talescria.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has completed a meaningful Coalition assignment and decided whether they serve as operative, ally, resident, or critic."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 96
+      }
+    }
   }
 }

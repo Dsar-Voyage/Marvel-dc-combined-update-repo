@@ -1,16 +1,25 @@
 {
   "The Long Tunnel": {
-    "name": "The Long Tunnel",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Custody is not a wall, it is a system - and systems have seams. Escape from a metahuman facility takes more than strength: dampener schedules, guard rotations, allies inside, a route past containment, and a plan for the first 48 hours outside.",
-    "mainObjective": "Escape custody through preparation, allies, and exploiting the facility's weaknesses",
-    "questLocation": "Belle Reve Penitentiary",
-    "questStatement": "Plan and execute an escape from the detention facility holding you.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player's escape from Belle Reve Penitentiary has resolved: they are out of the facility with pursuit behind them, or the attempt failed and its consequences inside Belle Reve have begun."
-    },
-    "status": "hidden"
+    "id": "The Long Tunnel",
+    "components": {
+      "Quest": {
+        "name": "The Long Tunnel",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Custody is not a wall, it is a system - and systems have seams. Escape from a metahuman facility takes more than strength: dampener schedules, guard rotations, allies inside, a route past containment, and a plan for the first 48 hours outside.",
+        "mainObjective": "Escape custody through preparation, allies, and exploiting the facility's weaknesses",
+        "questLocation": "Belle Reve Penitentiary",
+        "questStatement": "Plan and execute an escape from the detention facility holding you.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player's escape from Belle Reve Penitentiary has resolved: they are out of the facility with pursuit behind them, or the attempt failed and its consequences inside Belle Reve have begun."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 41
+      }
+    }
   }
 }

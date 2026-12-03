@@ -1,16 +1,25 @@
 {
   "Atlantis Embassy Leak": {
-    "name": "Atlantis Embassy Leak",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "An Atlantean diplomatic packet reached the wrong hands on purpose, and now both sides want the mistake explained quietly.",
-    "mainObjective": "Solve the Atlantis diplomatic leak",
-    "questLocation": "Atlantis",
-    "questStatement": "Identify who leaked the Atlantean packet and who benefits if the apology fails.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The Atlantean diplomatic leak is solved: who moved the packet and why is established, and both sides have received or been denied their quiet explanation."
-    },
-    "status": "hidden"
+    "id": "Atlantis Embassy Leak",
+    "components": {
+      "Quest": {
+        "name": "Atlantis Embassy Leak",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "An Atlantean diplomatic packet reached the wrong hands on purpose, and now both sides want the mistake explained quietly.",
+        "mainObjective": "Solve the Atlantis diplomatic leak",
+        "questLocation": "Atlantis",
+        "questStatement": "Identify who leaked the Atlantean packet and who benefits if the apology fails.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Atlantean diplomatic leak is solved: who moved the packet and why is established, and both sides have received or been denied their quiet explanation."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 110
+      }
+    }
   }
 }

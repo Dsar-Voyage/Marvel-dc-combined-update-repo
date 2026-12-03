@@ -1,46 +1,55 @@
 {
   "Stage quests: krakoan_schism council_break": {
-    "name": "Stage quests: krakoan_schism council_break",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "schismStage",
-        "operator": "equals",
-        "value": "council_break"
+    "id": "Stage quests: krakoan_schism council_break",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage quests: krakoan_schism council_break",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "schismStage",
+            "operator": "equals",
+            "value": "council_break"
+          },
+          {
+            "type": "read-boolean",
+            "key": "krakoanSchismActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "Night Harvest",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: An X-Men coordinator brings the party news that the splinter faction made an unsanctioned strike on a human intelligence target, and asks them to help contain the fallout before it becomes an international incident. A countdown of hours runs on the coordinator's screen. The work is on Krakoa. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "story",
+            "instruction": "Narrator only: A Krakoan messenger finds the party as gate access tightens and the Quiet Council splits publicly into opposing camps, and asks where they will stand before both sides decide for them. Envoys from each camp wait in the same corridor. The work is on Krakoa. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Night Harvest"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Council Break"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "krakoanSchismActive",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "quest-status",
-        "questId": "Night Harvest",
-        "operator": "equals",
-        "value": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 368
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: An X-Men coordinator brings the party news that the splinter faction made an unsanctioned strike on a human intelligence target, and asks them to help contain the fallout before it becomes an international incident. A countdown of hours runs on the coordinator's screen. The work is on Krakoa. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "story",
-        "instruction": "Narrator only: A Krakoan messenger finds the party as gate access tightens and the Quiet Council splits publicly into opposing camps, and asks where they will stand before both sides decide for them. Envoys from each camp wait in the same corridor. The work is on Krakoa. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Night Harvest"
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Council Break"
-      }
-    ]
+    }
   }
 }

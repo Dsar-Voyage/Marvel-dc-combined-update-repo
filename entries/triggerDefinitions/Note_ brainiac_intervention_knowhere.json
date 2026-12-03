@@ -1,40 +1,49 @@
 {
   "Note: brainiac_intervention_knowhere": {
-    "name": "Note: brainiac_intervention_knowhere",
-    "recurring": false,
-    "conditions": [
-      {
-        "key": "infinityWarActive",
-        "type": "read-boolean",
-        "value": true,
-        "operator": "equals"
+    "id": "Note: brainiac_intervention_knowhere",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Note: brainiac_intervention_knowhere",
+        "recurring": false,
+        "conditions": [
+          {
+            "key": "infinityWarActive",
+            "type": "read-boolean",
+            "value": true,
+            "operator": "equals"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "notContains",
+            "value": "Thanos at the Door"
+          },
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "Knowhere|Aether|Black Order"
+          },
+          {
+            "type": "story",
+            "query": "Thanos or the Black Order is actively engaging on Knowhere, the Aether is in the process of changing hands, and the scene is at its peak chaos."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: a single precision strike from an unseen third party intercepts the Aether mid-grab. Its signature is alien and matches no cosmic power the party, their allies or Thanos can place in the moment, so the intervener stays unnamed and Thanos is left guessing. The Aether is gone in a way no one planned. Let the player see the signature and keep it as an open question for later; it lands as an anomaly, not an answer."
+          },
+          {
+            "key": "brainiacObservedSignature",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          }
+        ]
       },
-      {
-        "type": "quests-completed",
-        "operator": "notContains",
-        "value": "Thanos at the Door"
-      },
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "Knowhere|Aether|Black Order"
-      },
-      {
-        "type": "story",
-        "query": "Thanos or the Black Order is actively engaging on Knowhere, the Aether is in the process of changing hands, and the scene is at its peak chaos."
+      "Template": {},
+      "Order": {
+        "order": 733
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: a single precision strike from an unseen third party intercepts the Aether mid-grab. Its signature is alien and matches no cosmic power the party, their allies or Thanos can place in the moment, so the intervener stays unnamed and Thanos is left guessing. The Aether is gone in a way no one planned. Let the player see the signature and keep it as an open question for later; it lands as an anomaly, not an answer."
-      },
-      {
-        "key": "brainiacObservedSignature",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
-      }
-    ]
+    }
   }
 }

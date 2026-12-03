@@ -1,25 +1,34 @@
 {
   "Offer note: Aftermath of Xandar": {
-    "name": "Offer note: Aftermath of Xandar",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Aftermath of Xandar",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Aftermath of Xandar",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Aftermath of Xandar",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Aftermath of Xandar",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A surviving Nova Corps officer asks the party to stay on Xandar a while, help the survivors sort through what the battle cost and settle their standing with what remains of Corps leadership. The officer gestures toward a briefing room. The work is at Nova Command, Xandar. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 647
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A surviving Nova Corps officer asks the party to stay on Xandar a while, help the survivors sort through what the battle cost and settle their standing with what remains of Corps leadership. The officer gestures toward a briefing room. The work is at Nova Command, Xandar. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

@@ -1,158 +1,60 @@
 {
   "Indigo Convent": {
-    "x": 0,
-    "y": 0,
-    "name": "Indigo Convent",
-    "areas": {
-      "Compassion Chamber": {
-        "paths": [
-          "Staff Sanctum",
-          "Ring Forge"
+    "id": "Indigo Convent",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Indigo Convent",
+        "radius": 1,
+        "region": "Nok Sector",
+        "factions": [
+          "Indigo Tribe"
         ],
-        "description": "Where the indigo ring is fitted to those who have shown none. The process rewrites the wearer and the Tribe considers this mercy. The chamber is a round hall of pale stone with one low dais, lit by a shaft of violet-blue light from above. Attendants stand at the walls with staves grounded. The floor is worn smooth in a ring around the dais where people have knelt.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c1ccb0de-1181-4ef6-be9b-12c0a3254a3c.png"
-          }
-        }
-      },
-      "Staff Sanctum": {
-        "paths": [
-          "Compassion Chamber",
-          "Silent Procession"
+        "basicInfo": "A secluded convent of compassion, silence, and transformative discipline set apart from more legible cosmic powers. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Pilgrim Way, Inner Court, Scriptorium, Silent Terrace.\n\n## LAYOUT\nA compassion chamber where the ring is fitted to those who have shown none, a staff sanctum anchoring the ring's effect, a silent procession route, and penitent cells for the recently converted.\n\n## WHO IS HERE\nTribe members communicating minimally, converts under close watch during the period the old self is reachable, and staff-keepers.\n\n## ACCESS\nThe Tribe does not refuse visitors and does not accommodate them.\n\n## WHAT YOU CAN DO HERE\nWitness a conversion described as mercy. Separate a convert from their staff and meet who they were. Attempt to argue with the Tribe. Understand that it works, which is the difficult part.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Convent is the center of Nok and the Tribe's only fixed house. Candidates are fitted in the Compassion Chamber and then housed in the Penitent Cells while the old self is still reachable. The Reversion Ward is full, because more converts than ever are being separated from their staffs by accident, sabotage, or old allies who want them back.\n\n## SECRET\nEvery staff in the Staff Sanctum is tuned to one convert, and Indigo-1's own staff is among them. She was not always what she is now. The Ring Forge records whose surrendered compassion made each ring, and that record would show who she was before.\n\n## PEOPLE\n- Staff Sanctum: Indigo-1 and the staff-keepers, who rarely leave it.\n- Silent Procession and Compassion Chamber: Tribe members moving without speech.\n- Penitent Cells and Reversion Ward: converts, some calm, some fighting the change from inside.\n\n## HOOKS\n- A convert in the Reversion Ward is a former Sinestro Corps soldier who has started remembering a Qwardian cache's access codes.\n- Indigo-1 asks a visitor, in four words, to escort a convert home.\n\n## REGIONAL MAP PLACEMENT\nIndigo Convent lies in Nok Sector, on the star map of the Cosmos.",
+        "visualTags": [
+          "indigo stone",
+          "silent cloisters",
+          "dim lanterns",
+          "masked figures",
+          "still pools",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Storage for the Tribe's staves, which anchor the ring's effect. Separation from the staff is a return to who the bearer was. The staves stand upright in carved sockets along curving stone walls, each crowned with a lantern head that glows a steady indigo. Keepers walk the rows at intervals and touch every staff once. A low resonance rises when anyone stands too close.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/12f02093-900c-4407-abe4-3874d6071dd0.png"
-          }
-        }
-      },
-      "Silent Procession": {
-        "paths": [
-          "Staff Sanctum",
-          "Penitent Cells"
-        ],
-        "description": "A walked route the Tribe follows in near-total quiet. Language is deliberately minimal and outsiders find it deeply unsettling. The path is a causeway of flat grey stones, marked every few paces by a short pillar capped with indigo light. Members walk it in single file with staves held level, and their footfalls are the only rhythm. Nobody walks the edges.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a87c34d2-431c-411b-838b-d85a58901c1a.png"
-          }
-        }
-      },
-      "Penitent Cells": {
-        "paths": [
-          "Silent Procession",
-          "Reversion Ward"
-        ],
-        "description": "Housing for the recently converted, who are watched closely during the period when the old self is still reachable. Bare cells with open doorways line a single rock gallery. Watchers sit outside in shifts, their rings casting a faint violet wash across the floor. Some converts talk for hours in a language they no longer use, and the watcher listens without answering.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/43ce851b-e4f2-4307-b671-a92a3e2cc768.png"
-          }
-        }
-      },
-      "Reversion Ward": {
-        "paths": [
-          "Penitent Cells",
-          "Ring Forge"
-        ],
-        "description": "Where converts separated from their staffs are held while the person they were resurfaces. The Tribe cares for them attentively and does not pretend the reversion is a relapse. Beds line a long low hall under plain white lamps, the one room without indigo light. Carers bring water and blankets and stay within reach. The shouting and weeping here go unhushed.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Ring Forge": {
-        "paths": [
-          "Reversion Ward",
-          "Compassion Chamber"
-        ],
-        "description": "Where indigo rings are made and paired to staffs, worked in near-silence. The process is not explained to anyone who has not undergone conversion. Stone benches hold unfinished bands and staff heads laid out in matched pairs. The light comes from the work, a deep indigo glow that pulses as each ring is set. A struck chime marks each pairing done.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Nok Sector",
-    "factions": [
-      "Indigo Tribe"
-    ],
-    "basicInfo": "A secluded convent of compassion, silence, and transformative discipline set apart from more legible cosmic powers. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Pilgrim Way, Inner Court, Scriptorium, Silent Terrace.\n\n## LAYOUT\nA compassion chamber where the ring is fitted to those who have shown none, a staff sanctum anchoring the ring's effect, a silent procession route, and penitent cells for the recently converted.\n\n## WHO IS HERE\nTribe members communicating minimally, converts under close watch during the period the old self is reachable, and staff-keepers.\n\n## ACCESS\nThe Tribe does not refuse visitors and does not accommodate them.\n\n## WHAT YOU CAN DO HERE\nWitness a conversion described as mercy. Separate a convert from their staff and meet who they were. Attempt to argue with the Tribe. Understand that it works, which is the difficult part.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Convent is the center of Nok and the Tribe's only fixed house. Candidates are fitted in the Compassion Chamber and then housed in the Penitent Cells while the old self is still reachable. The Reversion Ward is full, because more converts than ever are being separated from their staffs by accident, sabotage, or old allies who want them back.\n\n## SECRET\nEvery staff in the Staff Sanctum is tuned to one convert, and Indigo-1's own staff is among them. She was not always what she is now. The Ring Forge records whose surrendered compassion made each ring, and that record would show who she was before.\n\n## PEOPLE\n- Staff Sanctum: Indigo-1 and the staff-keepers, who rarely leave it.\n- Silent Procession and Compassion Chamber: Tribe members moving without speech.\n- Penitent Cells and Reversion Ward: converts, some calm, some fighting the change from inside.\n\n## HOOKS\n- A convert in the Reversion Ward is a former Sinestro Corps soldier who has started remembering a Qwardian cache's access codes.\n- Indigo-1 asks a visitor, in four words, to escort a convert home.\n\n## REGIONAL MAP PLACEMENT\nIndigo Convent lies in Nok Sector, on the star map of the Cosmos.",
-    "visualTags": [
-      "indigo stone",
-      "silent cloisters",
-      "dim lanterns",
-      "masked figures",
-      "still pools",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 8,
-      "max": 56
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 8,
+          "max": 56
         },
-        "imageUrl": "legacy/location_images/e96ac8c6-ef42-4db8-a650-37b3c3beb567.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/e96ac8c6-ef42-4db8-a650-37b3c3beb567.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Compassion Chamber": true,
+          "Staff Sanctum": true,
+          "Silent Procession": true,
+          "Penitent Cells": true,
+          "Reversion Ward": true,
+          "Ring Forge": true
+        }
+      },
+      "Order": {
+        "order": 131
       }
-    },
-    "initialKnown": false
+    }
   }
 }

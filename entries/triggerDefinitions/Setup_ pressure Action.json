@@ -1,31 +1,40 @@
 {
   "Setup: pressure Action": {
-    "name": "Setup: pressure Action",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "World Pressure: Action"
+    "id": "Setup: pressure Action",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: pressure Action",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "World Pressure: Action"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "game-tick",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "action"
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "lessThanOrEqual",
-        "value": 2
+      "Template": {},
+      "Order": {
+        "order": 91
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "action"
-      }
-    ]
+    }
   }
 }

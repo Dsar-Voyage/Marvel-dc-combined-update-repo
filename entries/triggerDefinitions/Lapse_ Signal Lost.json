@@ -1,30 +1,39 @@
 {
   "Lapse: Signal Lost": {
-    "name": "Lapse: Signal Lost",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "brainiacArcStage",
-        "operator": "equals",
-        "value": "lapsed"
+    "id": "Lapse: Signal Lost",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lapse: Signal Lost",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "brainiacArcStage",
+            "operator": "equals",
+            "value": "lapsed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Signal Lost",
+            "operator": "equals",
+            "value": "accepted"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Signal Lost\" is over: the Brainiac Collection ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+          },
+          {
+            "type": "quest-complete",
+            "questId": "Signal Lost"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Signal Lost",
-        "operator": "equals",
-        "value": "accepted"
+      "Template": {},
+      "Order": {
+        "order": 413
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Signal Lost\" is over: the Brainiac Collection ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
-      },
-      {
-        "type": "quest-complete",
-        "questId": "Signal Lost"
-      }
-    ]
+    }
   }
 }

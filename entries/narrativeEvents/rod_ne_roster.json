@@ -1,14 +1,23 @@
 {
   "rod_ne_roster": {
-    "beats": "Doctor Doom's Latveria shows its clean face now, in Doomstadt unless the party has gone somewhere else in the region: foreign delegations at Castle Heights, Doombots on every corner, streets swept before dawn, his portrait in every classroom. Under it, something is wrong in a way citizens will not say out loud. Names are vanishing from factory rosters in the Industrial Ward, supply wagons enter the Catacomb Vaults under Doomstadt Center at night with machine parts and no food, and next door in Vlatava the capital went dark for ten minutes on a schedule Latverian engineers wrote. Doctor Doom, or a Doombot no one can tell from him, is courteous to every visitor and watches every one. In the Old Quarter café, one family asks the party, carefully, where their son went. Unless someone changes it, the roster gap closes over, the family stops asking, and the vaults stay shut.\n\nWhoever is here gets one concrete way in that only they have. A hero or team party came with a delegation and holds a pass with limits. An agency or government party reads the Vlatava blackout and the Latverian loans from the embassy side. A civilian or street-level party knows a worker, a guard or a supply driver. A villain or mercenary party has been offered a position in the Scientific Annex. A cosmic or mystic party feels the ground under the city humming like a held breath. A party that is not in Latveria meets it as news: a worker's sister asking strangers online where he went.\n\nThe event is complete when the party has learned that the missing workers are building something in the Catacomb Vaults under Doomstadt Center, or has chosen to leave Latveria with what they know.",
-    "title": "The Missing Roster",
-    "targetTurns": 24,
-    "onCompleteEffects": [
-      {
-        "type": "quest-init",
-        "value": "Under Doomstadt",
-        "operator": "set"
+    "id": "rod_ne_roster",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "Doctor Doom's Latveria shows its clean face now, in Doomstadt unless the party has gone somewhere else in the region: foreign delegations at Castle Heights, Doombots on every corner, streets swept before dawn, his portrait in every classroom. Under it, something is wrong in a way citizens will not say out loud. Names are vanishing from factory rosters in the Industrial Ward, supply wagons enter the Catacomb Vaults under Doomstadt Center at night with machine parts and no food, and next door in Vlatava the capital went dark for ten minutes on a schedule Latverian engineers wrote. Doctor Doom, or a Doombot no one can tell from him, is courteous to every visitor and watches every one. In the Old Quarter café, one family asks the party, carefully, where their son went. Unless someone changes it, the roster gap closes over, the family stops asking, and the vaults stay shut.\n\nWhoever is here gets one concrete way in that only they have. A hero or team party came with a delegation and holds a pass with limits. An agency or government party reads the Vlatava blackout and the Latverian loans from the embassy side. A civilian or street-level party knows a worker, a guard or a supply driver. A villain or mercenary party has been offered a position in the Scientific Annex. A cosmic or mystic party feels the ground under the city humming like a held breath. A party that is not in Latveria meets it as news: a worker's sister asking strangers online where he went.\n\nThe event is complete when the party has learned that the missing workers are building something in the Catacomb Vaults under Doomstadt Center, or has chosen to leave Latveria with what they know.",
+        "title": "The Missing Roster",
+        "targetTurns": 24,
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "value": "Under Doomstadt",
+            "operator": "set"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 69
       }
-    ]
+    }
   }
 }

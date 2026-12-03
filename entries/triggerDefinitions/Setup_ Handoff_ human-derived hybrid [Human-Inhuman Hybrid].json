@@ -1,31 +1,40 @@
 {
   "Setup: Handoff: human-derived hybrid [Human-Inhuman Hybrid]": {
-    "name": "Setup: Handoff: human-derived hybrid [Human-Inhuman Hybrid]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Human-Inhuman Hybrid"
+    "id": "Setup: Handoff: human-derived hybrid [Human-Inhuman Hybrid]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: Handoff: human-derived hybrid [Human-Inhuman Hybrid]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "wuY6tcf3"
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Human-Derived Hybrid"
+          },
+          {
+            "type": "game-tick",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "Human-Derived Hybrid"
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Human-Derived Hybrid"
-      },
-      {
-        "type": "game-tick",
-        "operator": "lessThanOrEqual",
-        "value": 2
+      "Template": {},
+      "Order": {
+        "order": 167
       }
-    ],
-    "effects": [
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "Human-Derived Hybrid"
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Offer note: Clear the Watchlist Mix-Up": {
-    "name": "Offer note: Clear the Watchlist Mix-Up",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Clear the Watchlist Mix-Up",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Clear the Watchlist Mix-Up",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Clear the Watchlist Mix-Up",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Clear the Watchlist Mix-Up",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A League-side liaison brings the party a summons now, in this scene: a polite, firm message says the team has been flagged as possible suspects and asks them to the Hall of Justice to clear it up. The ask is to convince the liaison the team is no threat. The work is at the Hall of Justice, Washington, D.C. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 661
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A League-side liaison brings the party a summons now, in this scene: a polite, firm message says the team has been flagged as possible suspects and asks them to the Hall of Justice to clear it up. The ask is to convince the liaison the team is no threat. The work is at the Hall of Justice, Washington, D.C. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

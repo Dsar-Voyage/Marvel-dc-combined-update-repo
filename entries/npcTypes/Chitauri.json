@@ -1,16 +1,25 @@
 {
   "Chitauri": {
-    "name": "Chitauri",
-    "immunities": [],
-    "description": "## Visual Description\nmilitarized alien anatomy; reptilian, gray, synthetic, armored, or shapeshifter-warrior features may appear, but do not make them a smooth Skrull duplicate.\n\n## WHO THEY ARE\nThe Chitauri are a cybernetic warrior species built for invasion, linked to one another through a hive network, and long tied to Thanos's armies. Their name means invasion everywhere they are known. A Chitauri cut off from the hive is an individual for the first time, with a war record for a face.\n\n## CONDUCT AND SPEECH\n- Linked Chitauri move and decide as one: no orders are shouted, and flanks close without a word.\n- They speak in clipped, flat phrases when they speak to outsiders at all, and refer to themselves by unit.\n- Severed Chitauri are disoriented, then curious. They are slow to understand individual choice and fiercely loyal to whoever helped them through it.\n- Their doctrine is infiltration, then overwhelming assault.\n\n## STRANGERS, HEROES, VILLAINS\n- Strangers: targets or cover.\n- Heroes: obstacles, met with numbers.\n- Villains: masters (the Black Order) or paymasters.\n- Humans who recognize them react with panic or a gun.\n\n## POWER AND LIMITS\n- Cybernetic armor, energy weapons, flying chariots and great endurance, coordinated by the hive link.\n- Engine: they resist poison and disease, and are vulnerable to EMP and psychic attack.\n- Cutting the link or the command node collapses formations.\n\n## SCALE\n- A soldier: street to mid band, 12-25, tier strong.\n- A commander: 30-40.\n- HP is engine-derived; never write `hpMax` or `hpCurrent`.\n\n## GENERATING ONE\nDefine whether they are linked or severed, their unit, and their master. Spawn in Thanos's forces, invasion scenes and alien ports. This is the exact counterpart of the playable race `Chitauri`; use this key whenever the race is known.",
-    "resistances": [
-      "poison",
-      "disease"
-    ],
-    "vulnerabilities": [
-      "emp",
-      "psychic"
-    ],
-    "successBonus": 0
+    "id": "Chitauri",
+    "components": {
+      "NPCType": {
+        "name": "Chitauri",
+        "immunities": [],
+        "description": "## Visual Description\nmilitarized alien anatomy; reptilian, gray, synthetic, armored, or shapeshifter-warrior features may appear, but do not make them a smooth Skrull duplicate.\n\n## WHO THEY ARE\nThe Chitauri are a cybernetic warrior species built for invasion, linked to one another through a hive network, and long tied to Thanos's armies. Their name means invasion everywhere they are known. A Chitauri cut off from the hive is an individual for the first time, with a war record for a face.\n\n## CONDUCT AND SPEECH\n- Linked Chitauri move and decide as one: no orders are shouted, and flanks close without a word.\n- They speak in clipped, flat phrases when they speak to outsiders at all, and refer to themselves by unit.\n- Severed Chitauri are disoriented, then curious. They are slow to understand individual choice and fiercely loyal to whoever helped them through it.\n- Their doctrine is infiltration, then overwhelming assault.\n\n## STRANGERS, HEROES, VILLAINS\n- Strangers: targets or cover.\n- Heroes: obstacles, met with numbers.\n- Villains: masters (the Black Order) or paymasters.\n- Humans who recognize them react with panic or a gun.\n\n## POWER AND LIMITS\n- Cybernetic armor, energy weapons, flying chariots and great endurance, coordinated by the hive link.\n- Engine: they resist poison and disease, and are vulnerable to EMP and psychic attack.\n- Cutting the link or the command node collapses formations.\n\n## SCALE\n- A soldier: street to mid band, 12-25, tier strong.\n- A commander: 30-40.\n- HP is engine-derived; never write `hpMax` or `hpCurrent`.\n\n## GENERATING ONE\nDefine whether they are linked or severed, their unit, and their master. Spawn in Thanos's forces, invasion scenes and alien ports. This is the exact counterpart of the playable race `Chitauri`; use this key whenever the race is known.",
+        "resistances": [
+          "poison",
+          "disease"
+        ],
+        "vulnerabilities": [
+          "emp",
+          "psychic"
+        ],
+        "successBonus": 0
+      },
+      "Template": {},
+      "Order": {
+        "order": 38
+      }
+    }
   }
 }

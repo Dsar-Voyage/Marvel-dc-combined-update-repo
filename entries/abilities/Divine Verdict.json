@@ -1,15 +1,24 @@
 {
   "Divine Verdict": {
-    "name": "Divine Verdict",
-    "bonus": 14,
-    "cooldown": 22,
-    "description": "Call the Spectre's judgment down on one guilty target in sight: impact 200 divine damage. Against the innocent it does not fall at all. Damage type: divine.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Wrath of the Spectre"
+    "id": "Divine Verdict",
+    "components": {
+      "Ability": {
+        "name": "Divine Verdict",
+        "bonus": 14,
+        "cooldown": 22,
+        "description": "Call the Spectre's judgment down on one guilty target in sight: impact 200 divine damage. Against the innocent it does not fall at all. Damage type: divine.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Wrath of the Spectre"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 375
       }
-    ]
+    }
   }
 }

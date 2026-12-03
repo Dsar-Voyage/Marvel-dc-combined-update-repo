@@ -1,158 +1,60 @@
 {
   "Star Harbor of Tamaran": {
-    "x": 0,
-    "y": 0,
-    "name": "Star Harbor of Tamaran",
-    "areas": {
-      "Solar Landing": {
-        "paths": [
-          "Crown Customs",
-          "Dockside Commons"
+    "id": "Star Harbor of Tamaran",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Star Harbor of Tamaran",
+        "radius": 1,
+        "region": "Star Harbor Coast",
+        "factions": [
+          "Tamaranean Crown"
         ],
-        "description": "Open berths under Tamaran's amber light, where arriving crews are greeted warmly and assessed thoroughly. Both are sincere. Sandstone and bronze pads stand open in long rows, each with a mooring tower and an unused shade canopy. Ground crews shout landing calls and wave ships in by hand. New crews are often handed food before their papers are checked.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ce1304bd-e097-4a6f-a2b5-f4226a3fa53e.png"
-          }
-        }
-      },
-      "Crown Customs": {
-        "paths": [
-          "Solar Landing",
-          "Trade Terraces"
+        "basicInfo": "A proud high-orbit and surface-linked harbor for royal craft, trade ships, and interstellar arrivals under close watch. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Dock Ring, Trade Deck, Crew Quarter, Signal Spire.\n\n## LAYOUT\nSolar landings under amber light, a crown customs hall recording under whose authority each arrival came, open trade terraces serving the harbor, and envoy quarters set close to the palace road.\n\n## WHO IS HERE\nHarbour assessors who greet warmly and assess thoroughly, traders under permit, returning diaspora, and delegations in the envoy quarters.\n\n## ACCESS\nOrdinary authorized interstellar arrivals resolve here. An unannounced landing is a diplomatic incident before it is anything else.\n\n## WHAT YOU CAN DO HERE\nArrive correctly and be received. Trade under permit. Meet a returning Tamaranean with offworld obligations. Land unannounced and spend the rest of the visit explaining it.\n\n## PRESSURE\nArrival is a political act. The Crown tracks who lands and under whose authority, and an unannounced landing is a diplomatic incident before it is anything else.\n\n## ORDINARY LIFE\nHarbour life under warm amber light. Dockworkers and traders eating together at long tables, arguments conducted at volume and resolved with embraces, music in the evenings, and children running the trade terraces. Tamaraneans touch, feed, and include people as a matter of course, which visitors find overwhelming and then addictive. Sunlight is absorbed socially and sitting in it together is an activity. A character can work the docks here and be adopted into three families by the end of the month.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nEvery authorized arrival on Tamaran comes through here. Crown Customs records each arrival and under whose authority it came.\n\n## SECRET\nA ship held in the Quarantine Berths carries weapons Komand'r ordered off-world, listed as gifts for the Crown. The assessor who flagged it has been told to clear it.\n\n## PEOPLE\n- Crown Customs: assessors who greet warmly and assess thoroughly.\n- Trade Terraces and Dockside Commons: traders, dockworkers, families.\n- Envoy Quarters: delegations waiting to be received.\n\n## HOOKS\n- An arrival is accused of carrying Koriand'r's message.\n- A dockworker family offers to adopt a newcomer into the harbor.\n\n## REGIONAL MAP PLACEMENT\nStar Harbor of Tamaran lies in Star Harbor Coast, on the map of Tamaran.",
+        "visualTags": [
+          "star harbor",
+          "solar docks",
+          "bright hulls",
+          "landing towers",
+          "open cosmic sky",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Where arrivals are recorded under whose authority they came. An unannounced landing is a diplomatic incident before it is anything else. The hall is a high vault of pale stone open along one side to the landing fields, with amber light falling across long counters where Crown assessors in violet sashes receive each crew. Queues under the arches move slowly, because every answer goes into the record before the next question. Assessors greet newcomers with an embrace and a stack of declarations, and the crown seal thumps down on each entry.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/1717d94c-1603-491f-8b4c-717a8efe7160.png"
-          }
-        }
-      },
-      "Trade Terraces": {
-        "paths": [
-          "Crown Customs",
-          "Envoy Quarters"
-        ],
-        "description": "Open-air markets serving the harbour, where Tamaranean goods and offworld cargo change hands in full view of the Crown's assessors. Broad sandstone tiers step down toward the docks, crowded with stalls under bright cloth awnings and piled with fruit, woven cloth, worked metal and crates still sealed from the ships. Traders call prices at full volume and settle arguments with embraces. Children run messages between stalls for small coins. Permits hang at every stall, and the assessors walk the rows with a cheerful thoroughness that misses very little.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/34c233ff-52ac-411f-879d-b3e173f83de5.png"
-          }
-        }
-      },
-      "Envoy Quarters": {
-        "paths": [
-          "Trade Terraces",
-          "Quarantine Berths"
-        ],
-        "description": "Guest housing for visiting delegations, comfortable and deliberately close to the palace road. Honey-coloured stone villas face sunny courtyards with splashing fountains, each flying its guests' banner. Harbour staff bring food and invitations from early morning. Delegations learn quickly that a closed door reads as an insult and an open one as an invitation.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/631e5b97-5749-45be-a6f8-28de8da53006.png"
-          }
-        }
-      },
-      "Quarantine Berths": {
-        "paths": [
-          "Envoy Quarters",
-          "Dockside Commons"
-        ],
-        "description": "Docking for arrivals requiring examination, which is conducted warmly and thoroughly. Detention here is comfortable and not brief. The berths sit apart behind a low wall, each with a bright courtyard, cushioned benches and a medical post. Examiners visit in pairs and stay to talk. A bell rings at each release, and the whole row turns out to wave.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Dockside Commons": {
-        "paths": [
-          "Quarantine Berths",
-          "Solar Landing"
-        ],
-        "description": "Where harbour workers, traders and arriving crews eat and argue together. More is learned here about offworld politics than in the palace. Long tables under open roofs stay crowded from dawn to late under strings of lamps. The talk is loud and someone is usually playing music. Anyone sitting alone is fed and drawn in within minutes.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Star Harbor Coast",
-    "factions": [
-      "Tamaranean Crown"
-    ],
-    "basicInfo": "A proud high-orbit and surface-linked harbor for royal craft, trade ships, and interstellar arrivals under close watch. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Dock Ring, Trade Deck, Crew Quarter, Signal Spire.\n\n## LAYOUT\nSolar landings under amber light, a crown customs hall recording under whose authority each arrival came, open trade terraces serving the harbor, and envoy quarters set close to the palace road.\n\n## WHO IS HERE\nHarbour assessors who greet warmly and assess thoroughly, traders under permit, returning diaspora, and delegations in the envoy quarters.\n\n## ACCESS\nOrdinary authorized interstellar arrivals resolve here. An unannounced landing is a diplomatic incident before it is anything else.\n\n## WHAT YOU CAN DO HERE\nArrive correctly and be received. Trade under permit. Meet a returning Tamaranean with offworld obligations. Land unannounced and spend the rest of the visit explaining it.\n\n## PRESSURE\nArrival is a political act. The Crown tracks who lands and under whose authority, and an unannounced landing is a diplomatic incident before it is anything else.\n\n## ORDINARY LIFE\nHarbour life under warm amber light. Dockworkers and traders eating together at long tables, arguments conducted at volume and resolved with embraces, music in the evenings, and children running the trade terraces. Tamaraneans touch, feed, and include people as a matter of course, which visitors find overwhelming and then addictive. Sunlight is absorbed socially and sitting in it together is an activity. A character can work the docks here and be adopted into three families by the end of the month.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nEvery authorized arrival on Tamaran comes through here. Crown Customs records each arrival and under whose authority it came.\n\n## SECRET\nA ship held in the Quarantine Berths carries weapons Komand'r ordered off-world, listed as gifts for the Crown. The assessor who flagged it has been told to clear it.\n\n## PEOPLE\n- Crown Customs: assessors who greet warmly and assess thoroughly.\n- Trade Terraces and Dockside Commons: traders, dockworkers, families.\n- Envoy Quarters: delegations waiting to be received.\n\n## HOOKS\n- An arrival is accused of carrying Koriand'r's message.\n- A dockworker family offers to adopt a newcomer into the harbor.\n\n## REGIONAL MAP PLACEMENT\nStar Harbor of Tamaran lies in Star Harbor Coast, on the map of Tamaran.",
-    "visualTags": [
-      "star harbor",
-      "solar docks",
-      "bright hulls",
-      "landing towers",
-      "open cosmic sky",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 7,
-      "max": 49
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 7,
+          "max": 49
         },
-        "imageUrl": "legacy/location_images/d78d2a37-43f2-4f1c-8b7a-4e089b1131de.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/d78d2a37-43f2-4f1c-8b7a-4e089b1131de.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Solar Landing": true,
+          "Crown Customs": true,
+          "Trade Terraces": true,
+          "Envoy Quarters": true,
+          "Quarantine Berths": true,
+          "Dockside Commons": true
+        }
+      },
+      "Order": {
+        "order": 214
       }
-    },
-    "initialKnown": false
+    }
   }
 }

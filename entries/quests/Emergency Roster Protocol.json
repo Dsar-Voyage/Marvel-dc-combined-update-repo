@@ -1,17 +1,26 @@
 {
   "Emergency Roster Protocol": {
-    "name": "Emergency Roster Protocol",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The Guardians need an emergency roster for several simultaneous problems while the established team is divided, injured, or committed elsewhere.",
-    "mainObjective": "Complete the emergency multi-objective response",
-    "questLocation": "Guardians of the Globe Headquarters",
-    "questStatement": "Coordinate the temporary roster and resolve the crisis without allowing one objective or one powerhouse to erase the others.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The immediate emergency has concluded, the major objectives have clear outcomes, and the players have decided whether the temporary roster continues, changes, or disbands."
-    },
-    "questDesignBrief": "Use at least three simultaneous objectives suited to different capabilities: rescue, containment, technical or magical shutdown, investigation, public communication, pursuit, or medical support.",
-    "status": "hidden"
+    "id": "Emergency Roster Protocol",
+    "components": {
+      "Quest": {
+        "name": "Emergency Roster Protocol",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The Guardians need an emergency roster for several simultaneous problems while the established team is divided, injured, or committed elsewhere.",
+        "mainObjective": "Complete the emergency multi-objective response",
+        "questLocation": "Guardians of the Globe Headquarters",
+        "questStatement": "Coordinate the temporary roster and resolve the crisis without allowing one objective or one powerhouse to erase the others.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The immediate emergency has concluded, the major objectives have clear outcomes, and the players have decided whether the temporary roster continues, changes, or disbands."
+        },
+        "questDesignBrief": "Use at least three simultaneous objectives suited to different capabilities: rescue, containment, technical or magical shutdown, investigation, public communication, pursuit, or medical support.",
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 168
+      }
+    }
   }
 }

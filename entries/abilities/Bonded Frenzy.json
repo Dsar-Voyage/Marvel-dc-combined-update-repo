@@ -1,25 +1,34 @@
 {
   "Bonded Frenzy": {
-    "name": "Bonded Frenzy",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Push symbiote and feral mutation into synchronized aggression. The alien mass extends and reinforces claws, amplifies predator-forward momentum, and stops moderating the violence. Both systems want the same thing in this state. The result is overwhelming close-range pressure, but recovery afterward is real because neither system is quiet after you let them both fully run. Damage type: slashing.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Symbiote Bond"
+    "id": "Bonded Frenzy",
+    "components": {
+      "Ability": {
+        "name": "Bonded Frenzy",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Push symbiote and feral mutation into synchronized aggression. The alien mass extends and reinforces claws, amplifies predator-forward momentum, and stops moderating the violence. Both systems want the same thing in this state. The result is overwhelming close-range pressure, but recovery afterward is real because neither system is quiet after you let them both fully run. Damage type: slashing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Symbiote Bond"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Feral Mutation"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "brawling"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Feral Mutation"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "brawling"
+      "Template": {},
+      "Order": {
+        "order": 265
       }
-    ]
+    }
   }
 }

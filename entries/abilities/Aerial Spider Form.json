@@ -1,25 +1,34 @@
 {
   "Aerial Spider Form": {
-    "name": "Aerial Spider Form",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Your wall-crawl and Spider-Man mobility fuse with Acrobatic combat training into a style that does not exist without both. Attack, disengage, and reposition using surfaces as freely as open air — launching from walls, arresting motion mid-fall, controlling fight geometry in ways opponents have no frame of reference for. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Spider Physiology"
+    "id": "Aerial Spider Form",
+    "components": {
+      "Ability": {
+        "name": "Aerial Spider Form",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Your wall-crawl and Spider-Man mobility fuse with Acrobatic combat training into a style that does not exist without both. Attack, disengage, and reposition using surfaces as freely as open air — launching from walls, arresting motion mid-fall, controlling fight geometry in ways opponents have no frame of reference for. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Spider Physiology"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Acrobatic Form"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "acrobatics"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Acrobatic Form"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "acrobatics"
+      "Template": {},
+      "Order": {
+        "order": 713
       }
-    ]
+    }
   }
 }

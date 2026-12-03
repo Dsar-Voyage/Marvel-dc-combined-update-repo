@@ -1,32 +1,41 @@
 {
   "Breaking Point: Surge": {
-    "name": "Breaking Point: Surge",
-    "description": "💥 Breaking Point! Pushed to the edge, you surged past your limit.\n\n📈 For two turns: Power Control +20, Brawling +15, Martial Arts +15, Durability +15\n⚠️ Then the cost lands: Spent.",
-    "traitNarrativeEffects": "The character has surged past their breaking point: a short, fierce burst where their power hits harder than it ever has and sheer will keeps them standing. It is a moment, not a new power: nothing their power, training or gear cannot do.",
-    "attributes": [],
-    "resources": [],
-    "abilities": [],
-    "startingItems": [],
-    "unlockedBy": [],
-    "excludedBy": [],
-    "requirements": [],
-    "skills": [
-      {
-        "skill": "power_control",
-        "modifier": 20
+    "id": "Breaking Point: Surge",
+    "components": {
+      "Trait": {
+        "name": "Breaking Point: Surge",
+        "description": "💥 Breaking Point! Pushed to the edge, you surged past your limit.\n\n📈 For two turns: Power Control +20, Brawling +15, Martial Arts +15, Durability +15\n⚠️ Then the cost lands: Spent.",
+        "traitNarrativeEffects": "The character has surged past their breaking point: a short, fierce burst where their power hits harder than it ever has and sheer will keeps them standing. It is a moment, not a new power: nothing their power, training or gear cannot do.",
+        "attributes": [],
+        "resources": [],
+        "abilities": [],
+        "startingItems": [],
+        "unlockedBy": [],
+        "excludedBy": [],
+        "requirements": [],
+        "skills": [
+          {
+            "skill": "power_control",
+            "modifier": 20
+          },
+          {
+            "skill": "brawling",
+            "modifier": 15
+          },
+          {
+            "skill": "martial_arts",
+            "modifier": 15
+          },
+          {
+            "skill": "durability",
+            "modifier": 15
+          }
+        ]
       },
-      {
-        "skill": "brawling",
-        "modifier": 15
-      },
-      {
-        "skill": "martial_arts",
-        "modifier": 15
-      },
-      {
-        "skill": "durability",
-        "modifier": 15
+      "Template": {},
+      "Order": {
+        "order": 1552
       }
-    ]
+    }
   }
 }

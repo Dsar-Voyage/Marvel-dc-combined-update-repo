@@ -1,36 +1,45 @@
 {
   "Counter-Surveillance": {
-    "name": "Counter-Surveillance",
-    "skills": [
-      {
-        "skill": "hacking",
-        "modifier": 8
+    "id": "Counter-Surveillance",
+    "components": {
+      "Trait": {
+        "name": "Counter-Surveillance",
+        "skills": [
+          {
+            "skill": "hacking",
+            "modifier": 8
+          },
+          {
+            "skill": "investigation",
+            "modifier": 5
+          },
+          {
+            "skill": "stealth",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "📡 You can spot a tail, sweep for devices, break up tracking routines and cross monitored spaces while leaving fewer traces behind.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Bring up camera loops, metadata trails, drone routes, watchers, signal hygiene, and suspicious coincidences. This helps avoid attention but should still respect elite security, magic senses, telepathy, and narrative heat."
       },
-      {
-        "skill": "investigation",
-        "modifier": 5
-      },
-      {
-        "skill": "stealth",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 736
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "📡 You can spot a tail, sweep for devices, break up tracking routines and cross monitored spaces while leaving fewer traces behind.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Bring up camera loops, metadata trails, drone routes, watchers, signal hygiene, and suspicious coincidences. This helps avoid attention but should still respect elite security, magic senses, telepathy, and narrative heat."
+    }
   }
 }

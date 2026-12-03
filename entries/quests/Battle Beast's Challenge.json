@@ -1,17 +1,26 @@
 {
   "Battle Beast's Challenge": {
-    "name": "Battle Beast's Challenge",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Battle Beast has arrived on Earth seeking combat worthy of his attention. He's destroying things until someone provides it.",
-    "mainObjective": "Face Battle Beast in combat or find another way to stop his rampage",
-    "questLocation": "New York City",
-    "questStatement": "Confront Battle Beast before his rampage causes more destruction.",
-    "completionCondition": {
-      "type": "story",
-      "query": "Battle Beast has been defeated, satisfied, or redirected — the immediate rampage has stopped and the player has survived the encounter."
-    },
-    "questDesignBrief": "Battle Beast is not evil — he's bored. He comes from a warrior culture that measures worth through combat, and he's been systematically disappointed by every opponent this galaxy has offered. Fighting him directly requires overwhelming power or exceptional tactics. Alternatively, directing him toward a threat that actually challenges him — a Viltrumite, a cosmic entity, or something from the dimensional breaches — might solve two problems at once.",
-    "status": "hidden"
+    "id": "Battle Beast's Challenge",
+    "components": {
+      "Quest": {
+        "name": "Battle Beast's Challenge",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Battle Beast has arrived on Earth seeking combat worthy of his attention. He's destroying things until someone provides it.",
+        "mainObjective": "Face Battle Beast in combat or find another way to stop his rampage",
+        "questLocation": "New York City",
+        "questStatement": "Confront Battle Beast before his rampage causes more destruction.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Battle Beast has been defeated, satisfied, or redirected — the immediate rampage has stopped and the player has survived the encounter."
+        },
+        "questDesignBrief": "Battle Beast is not evil — he's bored. He comes from a warrior culture that measures worth through combat, and he's been systematically disappointed by every opponent this galaxy has offered. Fighting him directly requires overwhelming power or exceptional tactics. Alternatively, directing him toward a threat that actually challenges him — a Viltrumite, a cosmic entity, or something from the dimensional breaches — might solve two problems at once.",
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 155
+      }
+    }
   }
 }

@@ -1,28 +1,37 @@
 {
   "Pace: derive lane home living": {
-    "name": "Pace: derive lane home living",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "paceReady",
-        "operator": "equals",
-        "value": true
+    "id": "Pace: derive lane home living",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Pace: derive lane home living",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "paceReady",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "laneHome",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living)?$"
+      "Template": {},
+      "Order": {
+        "order": 99
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "laneHome",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

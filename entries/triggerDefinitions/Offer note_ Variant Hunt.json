@@ -1,25 +1,34 @@
 {
   "Offer note: Variant Hunt": {
-    "name": "Offer note: Variant Hunt",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Variant Hunt",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Variant Hunt",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Variant Hunt",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Variant Hunt",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A breach-response contact calls the party: the first assault has fragmented and the principal variants are operating beyond Angstrom's plan, and the caller asks them to track, capture, defeat or redirect those variants. Sighting coordinates arrive moments later. The work is in Chicago. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 715
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A breach-response contact calls the party: the first assault has fragmented and the principal variants are operating beyond Angstrom's plan, and the caller asks them to track, capture, defeat or redirect those variants. Sighting coordinates arrive moments later. The work is in Chicago. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

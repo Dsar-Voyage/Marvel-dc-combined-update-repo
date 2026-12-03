@@ -1,26 +1,34 @@
 {
   "Thraxa System": {
-    "name": "Thraxa System",
-    "realm": "The Cosmos",
-    "x": 11,
-    "y": 5,
-    "basicInfo": "Soft amber starlight warms a quiet, isolated planetary system tucked behind thin teal dust lanes. On Thraxa, light gravity supports tall, slender cities of living wood, terraced growing shelves, and humid jungle highlands thick with golden pollen.",
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4f2249a3-f16d-4db4-b54d-093b17849e1b.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "Thraxa System",
+    "components": {
+      "Region": {
+        "name": "Thraxa System",
+        "realm": "The Cosmos",
+        "x": 11,
+        "y": 5,
+        "basicInfo": "Soft amber starlight warms a quiet, isolated planetary system tucked behind thin teal dust lanes. On Thraxa, light gravity supports tall, slender cities of living wood, terraced growing shelves, and humid jungle highlands thick with golden pollen.",
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/4f2249a3-f16d-4db4-b54d-093b17849e1b.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "factions": [
+          "Coalition of Planets",
+          "Viltrumite Empire"
+        ],
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 322
       }
-    },
-    "factions": [
-      "Coalition of Planets",
-      "Viltrumite Empire"
-    ],
-    "initialKnown": true
+    }
   }
 }

@@ -1,36 +1,45 @@
 {
   "Precision Targeting": {
-    "name": "Precision Targeting",
-    "skills": [
-      {
-        "skill": "perception",
-        "modifier": 8
+    "id": "Precision Targeting",
+    "components": {
+      "Trait": {
+        "name": "Precision Targeting",
+        "skills": [
+          {
+            "skill": "perception",
+            "modifier": 8
+          },
+          {
+            "skill": "firearms",
+            "modifier": 5
+          },
+          {
+            "skill": "melee",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🎯 Rather than simply hitting harder, you are better at putting attacks, shots, spells or throws exactly where they matter.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Apply this to called shots, disabling equipment, aiming around armor, clipping restraints, or hitting weak points already established by the scene. It supports accuracy and restraint, not automatic critical hits."
       },
-      {
-        "skill": "firearms",
-        "modifier": 5
-      },
-      {
-        "skill": "melee",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 709
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🎯 Rather than simply hitting harder, you are better at putting attacks, shots, spells or throws exactly where they matter.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Apply this to called shots, disabling equipment, aiming around armor, clipping restraints, or hitting weak points already established by the scene. It supports accuracy and restraint, not automatic critical hits."
+    }
   }
 }

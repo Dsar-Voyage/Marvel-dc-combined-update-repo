@@ -1,20 +1,29 @@
 {
   "Directed Hive Mind": {
-    "name": "Directed Hive Mind",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Focus hive cognition through trained psionics for clearer communication and defense without automatic domination.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Psionics"
+    "id": "Directed Hive Mind",
+    "components": {
+      "Ability": {
+        "name": "Directed Hive Mind",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Focus hive cognition through trained psionics for clearer communication and defense without automatic domination.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Psionics"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Sequid Hive-Mind"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Sequid Hive-Mind"
+      "Template": {},
+      "Order": {
+        "order": 729
       }
-    ]
+    }
   }
 }

@@ -1,15 +1,24 @@
 {
   "Chain Charge": {
-    "name": "Chain Charge",
-    "bonus": 10,
-    "cooldown": 20,
-    "description": "Link several nearby charged objects so one detonation triggers the next in a planned sequence. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Kinetic Charge"
+    "id": "Chain Charge",
+    "components": {
+      "Ability": {
+        "name": "Chain Charge",
+        "bonus": 10,
+        "cooldown": 20,
+        "description": "Link several nearby charged objects so one detonation triggers the next in a planned sequence. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Kinetic Charge"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 180
       }
-    ]
+    }
   }
 }

@@ -1,165 +1,59 @@
 {
   "Fortress of Solitude": {
-    "x": 0,
-    "y": 0,
-    "name": "Fortress of Solitude",
-    "areas": {
-      "Memory Hall": {
-        "paths": [
-          "Crystal Gate",
-          "Fortress Archive Vault",
-          "Sanctuary Chamber"
+    "id": "Fortress of Solitude",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Fortress of Solitude",
+        "radius": 1,
+        "region": "Arctic Fortress of Solitude",
+        "factions": [
+          "Justice League"
         ],
-        "description": "Recorded histories, symbolic relics and preserved links to worlds, people and losses too large to abandon fill this solemn interior. Crystal pillars glow faint blue under a high vault, and at the far end two giant robed figures hold a globe aloft. Stopping at a pillar wakes a recorded voice speaking Kryptonian. Frost covers all but one worn path.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ab362a14-0222-4833-93f8-71c3faab1632.png"
-          }
-        }
-      },
-      "Crystal Gate": {
-        "paths": [
-          "Memory Hall",
-          "Fortress Archive Vault",
-          "Observation Spire"
+        "basicInfo": "A monumental Kryptonian sanctuary isolated within Greenland's polar ice, formed from translucent crystal, blue-white mineral planes, vast geometric chambers, frozen canyons, and aurora-lit sky. Alien archives, preserved artifacts, silent laboratories, and immense empty galleries contrast with the wind-carved ice and absolute cold beyond the entrance.\n\n## LAYOUT\nCrystalline Kryptonian architecture reading as geological until the geometry resolves, an archive of a dead world, preserved specimens, a memorial section, and an interface speaking with the voices of the dead.\n\n## WHO IS HERE\nAlmost nobody. Kryptonian interfaces, rare authorized visitors, and whatever is currently contained.\n\n## ACCESS\nFlight, extreme cold tolerance, or Kryptonian transport, plus a key. Unauthorized entry is handled by systems with no obligation to be gentle.\n\n## WHAT YOU CAN DO HERE\nConsult an authoritative archive on Krypton and nothing else. Access preserved specimens. Learn something about your own origin that you cannot unlearn. Trigger a containment response.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Fortress holds grief, knowledge and responsibility on a scale ordinary human life could never absorb. It is unstaffed. It answers to Superman (Clark Kent) and Supergirl (Kara Zor-El).\n\n## SECRET\nThe Sanctuary Chamber holds the bottled city of Kandor, alive and shrunk. The Workshop Annex holds Earth's only Phantom Zone projector behind a crystal lock. The clue: a faint hum from a sealed chamber the interface will not discuss.\n\n## HOOKS\n- The interface in the Memory Hall greets a visitor as a relative.\n- A LexCorp sensor buoy frozen in the ice near the Crystal Gate starts transmitting.\n\n## REGIONAL MAP PLACEMENT\nFortress of Solitude lies in Arctic Fortress of Solitude, on the world map of Earth.",
+        "visualTags": [
+          "arctic ice fields",
+          "crystal architecture",
+          "alien geometry",
+          "frozen horizon",
+          "solitary spire",
+          "glowing archive crystals",
+          "snow silence",
+          "polar sanctuary"
         ],
-        "description": "Angled crystal shafts jut from blue glacier ice around a monumental frozen entrance of ice, alien geometry and the severe quiet of a place meant to remain hidden from most of the world. The door reads as a fault in the ice until close. Wind scours the snow outside and falls silent at the threshold. The lock takes a key no ordinary person can lift.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/3864dcd7-7d4f-4dda-8757-cfc47ec0082b.png"
-          }
-        }
-      },
-      "Fortress Archive Vault": {
-        "paths": [
-          "Crystal Gate",
-          "Memory Hall",
-          "Workshop Annex"
-        ],
-        "description": "A secured knowledge chamber of alien records, scientific databanks, historical memory and tools beyond ordinary Earth understanding. Records are crystal rods in glowing walls, and drawing one sounds a clear note and spills images into the air. Few visitors are ever authorised here. The archive is complete on Krypton and silent on everything else.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/26717c50-2b63-4f3e-ae8e-f660245cd13a.png"
-          }
-        }
-      },
-      "Workshop Annex": {
-        "paths": [
-          "Fortress Archive Vault",
-          "Observation Spire",
-          "Sanctuary Chamber"
-        ],
-        "description": "Benches of white crystal hold opened machines and half-built projects in a private technical space of advanced fabrication, scientific analysis and problem-solving unconstrained by normal human limits. Cold, even light falls from above, and a fabrication field gives off a thin whine. Some tools are sized for hands that can bend steel.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a54a0b8b-d881-4854-8a43-3b148199ce41.png"
-          }
-        }
-      },
-      "Observation Spire": {
-        "paths": [
-          "Crystal Gate",
-          "Workshop Annex",
-          "Sanctuary Chamber"
-        ],
-        "description": "The Fortress's highest point is a crystalline overlook used for astronomical study, long-range scanning and solitude above the ice and sky. Clear walls enclose its platform, with the aurora or the hard white of the polar day beyond. Wind sings across the crystal outside. The star chart projected overhead keeps one red star marked.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a1aaa908-4fa8-428b-9ced-4912a39f25cf.png"
-          }
-        }
-      },
-      "Sanctuary Chamber": {
-        "paths": [
-          "Memory Hall",
-          "Observation Spire",
-          "Workshop Annex"
-        ],
-        "description": "A quieter interior refuge of reflection, personal stillness and the rare privacy needed by someone who is watched everywhere else. Frosted crystal walls turn daylight a muted blue, and the only sound is the crystal ticking in the cold. A plain bench sits under the window, the only furniture in the Fortress built to human scale.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/df4aa043-1add-43f5-964e-9a2a83694430.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Arctic Fortress of Solitude",
-    "factions": [
-      "Justice League"
-    ],
-    "basicInfo": "A monumental Kryptonian sanctuary isolated within Greenland's polar ice, formed from translucent crystal, blue-white mineral planes, vast geometric chambers, frozen canyons, and aurora-lit sky. Alien archives, preserved artifacts, silent laboratories, and immense empty galleries contrast with the wind-carved ice and absolute cold beyond the entrance.\n\n## LAYOUT\nCrystalline Kryptonian architecture reading as geological until the geometry resolves, an archive of a dead world, preserved specimens, a memorial section, and an interface speaking with the voices of the dead.\n\n## WHO IS HERE\nAlmost nobody. Kryptonian interfaces, rare authorized visitors, and whatever is currently contained.\n\n## ACCESS\nFlight, extreme cold tolerance, or Kryptonian transport, plus a key. Unauthorized entry is handled by systems with no obligation to be gentle.\n\n## WHAT YOU CAN DO HERE\nConsult an authoritative archive on Krypton and nothing else. Access preserved specimens. Learn something about your own origin that you cannot unlearn. Trigger a containment response.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Fortress holds grief, knowledge and responsibility on a scale ordinary human life could never absorb. It is unstaffed. It answers to Superman (Clark Kent) and Supergirl (Kara Zor-El).\n\n## SECRET\nThe Sanctuary Chamber holds the bottled city of Kandor, alive and shrunk. The Workshop Annex holds Earth's only Phantom Zone projector behind a crystal lock. The clue: a faint hum from a sealed chamber the interface will not discuss.\n\n## HOOKS\n- The interface in the Memory Hall greets a visitor as a relative.\n- A LexCorp sensor buoy frozen in the ice near the Crystal Gate starts transmitting.\n\n## REGIONAL MAP PLACEMENT\nFortress of Solitude lies in Arctic Fortress of Solitude, on the world map of Earth.",
-    "visualTags": [
-      "arctic ice fields",
-      "crystal architecture",
-      "alien geometry",
-      "frozen horizon",
-      "solitary spire",
-      "glowing archive crystals",
-      "snow silence",
-      "polar sanctuary"
-    ],
-    "npcLevelRange": {
-      "min": 5,
-      "max": 35
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 5,
+          "max": 35
         },
-        "imageUrl": "legacy/location_images/b78b1c59-afdf-4d20-b13c-7d83ef30e7e9.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/b78b1c59-afdf-4d20-b13c-7d83ef30e7e9.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Memory Hall": true,
+          "Crystal Gate": true,
+          "Fortress Archive Vault": true,
+          "Workshop Annex": true,
+          "Observation Spire": true,
+          "Sanctuary Chamber": true
+        }
+      },
+      "Order": {
+        "order": 200
       }
-    },
-    "initialKnown": true
+    }
   }
 }

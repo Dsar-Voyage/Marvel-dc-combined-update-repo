@@ -1,38 +1,47 @@
 {
   "Lane: pass inv_ne_flaxan_breach": {
-    "name": "Lane: pass inv_ne_flaxan_breach",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "laneWin",
-        "operator": "equals",
-        "value": ""
+    "id": "Lane: pass inv_ne_flaxan_breach",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lane: pass inv_ne_flaxan_breach",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "laneWin",
+            "operator": "equals",
+            "value": ""
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "greaterThanOrEqual",
+            "value": 11
+          },
+          {
+            "type": "read-boolean",
+            "key": "crisisOK",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Flaxan breach was closed by others. The wave was held at the evacuation line, and both sides are counting their dead."
+          },
+          {
+            "type": "write-string",
+            "key": "laneWin",
+            "operator": "set",
+            "value": "-inv_ne_flaxan_breach"
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "greaterThanOrEqual",
-        "value": 11
-      },
-      {
-        "type": "read-boolean",
-        "key": "crisisOK",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 444
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Flaxan breach was closed by others. The wave was held at the evacuation line, and both sides are counting their dead."
-      },
-      {
-        "type": "write-string",
-        "key": "laneWin",
-        "operator": "set",
-        "value": "-inv_ne_flaxan_breach"
-      }
-    ]
+    }
   }
 }

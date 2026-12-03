@@ -1,17 +1,26 @@
 {
   "The Trickster's Trail": {
-    "name": "The Trickster's Trail",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Loki has the real Tesseract and is planning to either betray Thanos for power or trade the Stone for sanctuary. He has not decided which. He has decided he does not want to be found until he has.",
-    "mainObjective": "Locate Loki and reach him before he completes the trade",
-    "questLocation": "City of Asgard",
-    "questStatement": "Intercept Loki before he makes the trade and before Thanos's forces close on his location.",
-    "questDesignBrief": "Pursuit quest. Loki is hard to find by design. Combat is not the only path — Loki responds to leverage, theatricality, and being seen for what he actually is. End-state: confrontation at a location Loki chose, with the Tesseract present.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player has intercepted Loki and is in direct contact with him, with the Tesseract still in play."
-    },
-    "status": "hidden"
+    "id": "The Trickster's Trail",
+    "components": {
+      "Quest": {
+        "name": "The Trickster's Trail",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Loki has the real Tesseract and is planning to either betray Thanos for power or trade the Stone for sanctuary. He has not decided which. He has decided he does not want to be found until he has.",
+        "mainObjective": "Locate Loki and reach him before he completes the trade",
+        "questLocation": "City of Asgard",
+        "questStatement": "Intercept Loki before he makes the trade and before Thanos's forces close on his location.",
+        "questDesignBrief": "Pursuit quest. Loki is hard to find by design. Combat is not the only path — Loki responds to leverage, theatricality, and being seen for what he actually is. End-state: confrontation at a location Loki chose, with the Tesseract present.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has intercepted Loki and is in direct contact with him, with the Tesseract still in play."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 122
+      }
+    }
   }
 }

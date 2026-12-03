@@ -1,16 +1,25 @@
 {
   "Hold Earth": {
-    "name": "Hold Earth",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Viltrumite forces have begun coordinated strikes against Earth’s command, transport, and defense infrastructure.",
-    "mainObjective": "Hold Earth’s defense network",
-    "questLocation": "GDA Headquarters — Pentagon Complex",
-    "questStatement": "Prevent the occupation force from breaking Earth’s ability to coordinate resistance.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The coordinated invasion has been repelled, contained, redirected, or negotiated without Earth losing independent control. Not while the fighting or the talks are still under way."
-    },
-    "status": "hidden"
+    "id": "Hold Earth",
+    "components": {
+      "Quest": {
+        "name": "Hold Earth",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Viltrumite forces have begun coordinated strikes against Earth’s command, transport, and defense infrastructure.",
+        "mainObjective": "Hold Earth’s defense network",
+        "questLocation": "GDA Headquarters — Pentagon Complex",
+        "questStatement": "Prevent the occupation force from breaking Earth’s ability to coordinate resistance.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The coordinated invasion has been repelled, contained, redirected, or negotiated without Earth losing independent control. Not while the fighting or the talks are still under way."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 5
+      }
+    }
   }
 }

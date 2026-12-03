@@ -1,15 +1,24 @@
 {
   "Tactical Advance": {
-    "name": "Tactical Advance",
-    "bonus": 13,
-    "cooldown": 16,
-    "description": "Close distance under pressure using structured footwork and body shielding. Maintains forward momentum without opening the approach to a clean counter.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Military Combat System"
+    "id": "Tactical Advance",
+    "components": {
+      "Ability": {
+        "name": "Tactical Advance",
+        "bonus": 13,
+        "cooldown": 16,
+        "description": "Close distance under pressure using structured footwork and body shielding. Maintains forward momentum without opening the approach to a clean counter.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Military Combat System"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 602
       }
-    ]
+    }
   }
 }

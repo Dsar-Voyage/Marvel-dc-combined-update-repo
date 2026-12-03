@@ -1,20 +1,29 @@
 {
   "Colossal Monolith": {
-    "name": "Colossal Monolith",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Increase the scale of a mineralized body for siege strength and shielding while multiplying mass, terrain damage, and mobility cost. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Size Manipulation"
+    "id": "Colossal Monolith",
+    "components": {
+      "Ability": {
+        "name": "Colossal Monolith",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Increase the scale of a mineralized body for siege strength and shielding while multiplying mass, terrain damage, and mobility cost. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Size Manipulation"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Living Stone Physiology"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Living Stone Physiology"
+      "Template": {},
+      "Order": {
+        "order": 628
       }
-    ]
+    }
   }
 }

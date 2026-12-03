@@ -1,25 +1,34 @@
 {
   "iw_ne_the_snap": {
-    "beats": "This is the climax of the Infinity War, on the battlefield in Wakanda where the final assault has just run its course. Thanos is here in person, and he is completing the Infinity Gauntlet. Those caught up in the war are close enough to see it happen and close enough to make one last attempt, and the attempt is allowed to matter dramatically even though it cannot mechanically prevent what comes next. This is the single heaviest moment of the arc: heroes throwing everything they have left, individual desperate gambits, someone almost reaching the gauntlet, Thanos absorbing it all with the terrible patience of someone who has already won. The default course, as pressure that can be shaped but not turned aside: the final Stone sets into the gauntlet, Thanos looks at what is arrayed against him, and every hero on the field understands in the same instant what is about to happen. He raises his hand. Who reaches him, what it costs and what they see is theirs to change; the snap is not. The scene stops at the snap itself, and who it takes is told afterwards, not here.\n\nEveryone here has come through the final approach and is already on the field. A hero or team party is within reach of the gauntlet; a mystic or cosmic party can spend whatever power it carries on one last gambit; an agency or government party holds what remains of the line around the people trying; a civilian party has nowhere left to run and sees all of it; a villain party can make its own grab for the gauntlet. Anyone pulled away is carried back into reach by the battle's own tide as the last Stone sets.\n\nThe event is complete when Thanos has snapped his fingers with the completed Infinity Gauntlet.",
-    "title": "The Snap",
-    "targetTurns": 12,
-    "onCompleteEffects": [
-      {
-        "key": "snapClimaxReached",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
+    "id": "iw_ne_the_snap",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "This is the climax of the Infinity War, on the battlefield in Wakanda where the final assault has just run its course. Thanos is here in person, and he is completing the Infinity Gauntlet. Those caught up in the war are close enough to see it happen and close enough to make one last attempt, and the attempt is allowed to matter dramatically even though it cannot mechanically prevent what comes next. This is the single heaviest moment of the arc: heroes throwing everything they have left, individual desperate gambits, someone almost reaching the gauntlet, Thanos absorbing it all with the terrible patience of someone who has already won. The default course, as pressure that can be shaped but not turned aside: the final Stone sets into the gauntlet, Thanos looks at what is arrayed against him, and every hero on the field understands in the same instant what is about to happen. He raises his hand. Who reaches him, what it costs and what they see is theirs to change; the snap is not. The scene stops at the snap itself, and who it takes is told afterwards, not here.\n\nEveryone here has come through the final approach and is already on the field. A hero or team party is within reach of the gauntlet; a mystic or cosmic party can spend whatever power it carries on one last gambit; an agency or government party holds what remains of the line around the people trying; a civilian party has nowhere left to run and sees all of it; a villain party can make its own grab for the gauntlet. Anyone pulled away is carried back into reach by the battle's own tide as the last Stone sets.\n\nThe event is complete when Thanos has snapped his fingers with the completed Infinity Gauntlet.",
+        "title": "The Snap",
+        "targetTurns": 12,
+        "onCompleteEffects": [
+          {
+            "key": "snapClimaxReached",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Infinity War",
+            "objectiveId": "gauntlet"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Infinity War",
+            "objectiveId": "gauntlet"
+          }
+        ]
       },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Infinity War",
-        "objectiveId": "gauntlet"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Infinity War",
-        "objectiveId": "gauntlet"
+      "Template": {},
+      "Order": {
+        "order": 3
       }
-    ]
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Pressure the Lie": {
-    "name": "Pressure the Lie",
-    "bonus": 18,
-    "cooldown": 16,
-    "description": "Lean on a contradiction, timeline gap, fear tell, or impossible detail so the lie has to change shape in front of you. Improves exposing deception when there is already something concrete to test.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Interrogation Reader"
+    "id": "Pressure the Lie",
+    "components": {
+      "Ability": {
+        "name": "Pressure the Lie",
+        "bonus": 18,
+        "cooldown": 16,
+        "description": "Lean on a contradiction, timeline gap, fear tell, or impossible detail so the lie has to change shape in front of you. Improves exposing deception when there is already something concrete to test.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Interrogation Reader"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "insight"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 30,
-        "variable": "insight"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 20
+      "Template": {},
+      "Order": {
+        "order": 587
       }
-    ]
+    }
   }
 }

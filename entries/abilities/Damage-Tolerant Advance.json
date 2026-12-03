@@ -1,15 +1,24 @@
 {
   "Damage-Tolerant Advance": {
-    "name": "Damage-Tolerant Advance",
-    "bonus": 10,
-    "cooldown": 20,
-    "description": "Continue a planned attack through impaired movement or localized structural damage while protecting the systems that remain essential. The damage still applies.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Reanimen Shock Doctrine"
+    "id": "Damage-Tolerant Advance",
+    "components": {
+      "Ability": {
+        "name": "Damage-Tolerant Advance",
+        "bonus": 10,
+        "cooldown": 20,
+        "description": "Continue a planned attack through impaired movement or localized structural damage while protecting the systems that remain essential. The damage still applies.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Reanimen Shock Doctrine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1019
       }
-    ]
+    }
   }
 }

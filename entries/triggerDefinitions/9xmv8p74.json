@@ -1,0 +1,24 @@
+{
+  "9xmv8p74": {
+    "id": "9xmv8p74",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Combat: downed watch",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\b(subd|unconsc|knock|out cold|pin|daz|craw|slump|colla|groan|limp|knee|face.d|bound|flat)"
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\nvar s = String(check({type: 'story-text'}) || '').split(/[.!?\\n]+/).filter(function (z) {\nreturn /\\b(subdued|unconscious|knocked out|out cold|pinned|pins|pinning|(held|holds?|pressed|presses) (him |her |them )?(down|flat)|flat on (his|her|their) (back|stomach|belly|face)|helpless|dazed|done fighting|no fight left|beaten|(on|to) (his|her|their|one|both) knees?|hands and knees|all fours|under (a|an|his|her|my|their|\\w+'s) (knee|boot|weight)|knee (in|on|across|into) (his|her|their|the)|crawl\\w*|slump\\w*|collaps\\w*|sprawl\\w*|(is|goes|stays|lies) down|on the (ground|floor|concrete|deck|pavement)|restrained|cuffed|zip-?tied|netted|face[- ]?down|bound|tied up|hog-?tied|groan\\w*|limp)\\b/.test(z.toLowerCase()) && !/\\b(rises?|rose|rising|gets? up|got up|scrambles? up|back on (his|her|their) feet|to (his|her|their) feet|(breaks?|broke|pulls?|wrenches?|twists?) free|gun in hand)\\b/.test(z.toLowerCase());\n}).join('. ');\nstorage.fbDn = {t: check({type: 'game-tick'}) || 0, s: s.slice(-800)};\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 203.25
+      }
+    }
+  }
+}

@@ -1,20 +1,29 @@
 {
   "Stage Rewrite": {
-    "name": "Stage Rewrite",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Expand your false imagery across a wider space so a room, corridor, or firing lane briefly plays by your version of events instead of reality.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Illusion Weaving"
+    "id": "Stage Rewrite",
+    "components": {
+      "Ability": {
+        "name": "Stage Rewrite",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Expand your false imagery across a wider space so a room, corridor, or firing lane briefly plays by your version of events instead of reality.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Illusion Weaving"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "performance"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "performance"
+      "Template": {},
+      "Order": {
+        "order": 336
       }
-    ]
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Solar Overcharge": {
-    "name": "Solar Overcharge",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Force a rapid solar energy intake that temporarily spikes all Kryptonian capabilities beyond their normal ceiling — faster movement, harder strikes, more resilient body. Burns through solar reserves quickly and leaves a measurable depletion window afterward.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Kryptonian"
+    "id": "Solar Overcharge",
+    "components": {
+      "Ability": {
+        "name": "Solar Overcharge",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Force a rapid solar energy intake that temporarily spikes all Kryptonian capabilities beyond their normal ceiling — faster movement, harder strikes, more resilient body. Burns through solar reserves quickly and leaves a measurable depletion window afterward.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "_009UlZZ"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Super-Soldier Training"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "athletics"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Super-Soldier Training"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "athletics"
+      "Template": {},
+      "Order": {
+        "order": 598
       }
-    ]
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Apply Leverage": {
-    "name": "Apply Leverage",
-    "bonus": 24,
-    "cooldown": 18,
-    "description": "Use debt, fear, blackmail, reputation, hostage pressure, faction risk, or social exposure to move someone without starting a direct fight. Improves coercive negotiation when the leverage has been established in play.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Villain Operations"
+    "id": "Apply Leverage",
+    "components": {
+      "Ability": {
+        "name": "Apply Leverage",
+        "bonus": 24,
+        "cooldown": 18,
+        "description": "Use debt, fear, blackmail, reputation, hostage pressure, faction risk, or social exposure to move someone without starting a direct fight. Improves coercive negotiation when the leverage has been established in play.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Villain Operations"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "intimidation"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 30
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 45,
-        "variable": "intimidation"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 30
+      "Template": {},
+      "Order": {
+        "order": 355
       }
-    ]
+    }
   }
 }

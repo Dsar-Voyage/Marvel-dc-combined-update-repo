@@ -1,30 +1,39 @@
 {
   "hub/The Darkseid Invasion/escape": {
-    "name": "hub/The Darkseid Invasion/escape",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "darkseidInvasionActive",
-        "operator": "equals",
-        "value": true
+    "id": "hub/The Darkseid Invasion/escape",
+    "components": {
+      "QuestTrigger": {
+        "name": "hub/The Darkseid Invasion/escape",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "darkseidInvasionActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "story",
+            "query": "The player, after being taken prisoner during the Darkseid invasion, has escaped Apokolips holding, broken out of Parademon containment, been freed by resistance forces, or otherwise regained freedom of movement. Not when the player was never taken prisoner, only broke free of a grip in a fight, or is still held."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Darkseid Invasion",
+            "objectiveId": "sJTSBW6y"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Darkseid Invasion",
+            "objectiveId": "sJTSBW6y"
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The player, after being taken prisoner during the Darkseid invasion, has escaped Apokolips holding, broken out of Parademon containment, been freed by resistance forces, or otherwise regained freedom of movement. Not when the player was never taken prisoner, only broke free of a grip in a fight, or is still held."
+      "Template": {},
+      "Order": {
+        "order": 427
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Darkseid Invasion",
-        "objectiveId": "escape"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Darkseid Invasion",
-        "objectiveId": "escape"
-      }
-    ]
+    }
   }
 }

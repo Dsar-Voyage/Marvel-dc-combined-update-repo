@@ -1,53 +1,62 @@
 {
   "Meter: Lantern dark [Green Lantern Bearer]": {
-    "name": "Meter: Lantern dark [Green Lantern Bearer]",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Green Lantern Bearer"
+    "id": "Meter: Lantern dark [Green Lantern Bearer]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Lantern dark [Green Lantern Bearer]",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Green Lantern Bearer"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "orce (my|the|them)|vercharg|ush the ring|ull power|[Cc]rush|nleash|verpower|mpose|o matter"
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkLanternDk",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-number",
+            "key": "trkLantern",
+            "operator": "lessThanOrEqual",
+            "value": 80
+          },
+          {
+            "type": "action",
+            "query": "The Green Lantern ring bearer, by their own choice, overdraws the ring or imposes their will past reason: forcing outcomes on people, crushing opposition with constructs far past need, or pushing the ring past its charge. Not when they use strong constructs in proportion, protect someone, or only talk about willpower."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the emotional entity behind this ring pulls harder on its bearer with this choice. Show it at the edges (the light running brighter than the bearer meant, the emotion arriving before the thought), never as a number."
+          },
+          {
+            "type": "write-number",
+            "key": "trkLantern",
+            "operator": "add",
+            "value": 20
+          },
+          {
+            "type": "write-boolean",
+            "key": "trkLanternDk",
+            "operator": "set",
+            "value": true
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "orce (my|the|them)|vercharg|ush the ring|ull power|[Cc]rush|nleash|verpower|mpose|o matter"
-      },
-      {
-        "type": "read-boolean",
-        "key": "trkLanternDk",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-number",
-        "key": "trkLantern",
-        "operator": "lessThanOrEqual",
-        "value": 80
-      },
-      {
-        "type": "action",
-        "query": "The Green Lantern ring bearer, by their own choice, overdraws the ring or imposes their will past reason: forcing outcomes on people, crushing opposition with constructs far past need, or pushing the ring past its charge. Not when they use strong constructs in proportion, protect someone, or only talk about willpower."
+      "Template": {},
+      "Order": {
+        "order": 809
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the emotional entity behind this ring pulls harder on its bearer with this choice. Show it at the edges (the light running brighter than the bearer meant, the emotion arriving before the thought), never as a number."
-      },
-      {
-        "type": "write-number",
-        "key": "trkLantern",
-        "operator": "add",
-        "value": 20
-      },
-      {
-        "type": "write-boolean",
-        "key": "trkLanternDk",
-        "operator": "set",
-        "value": true
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

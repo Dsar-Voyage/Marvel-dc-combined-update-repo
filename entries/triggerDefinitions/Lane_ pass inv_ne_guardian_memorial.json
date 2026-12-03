@@ -1,38 +1,47 @@
 {
   "Lane: pass inv_ne_guardian_memorial": {
-    "name": "Lane: pass inv_ne_guardian_memorial",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "laneWin",
-        "operator": "equals",
-        "value": "-inv_ne_guardians_massacre"
+    "id": "Lane: pass inv_ne_guardian_memorial",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lane: pass inv_ne_guardian_memorial",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "laneWin",
+            "operator": "equals",
+            "value": "-inv_ne_guardians_massacre"
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "greaterThanOrEqual",
+            "value": 16
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Guardians memorial was held. The speeches ran, the dais held, and the reception closed."
+          },
+          {
+            "key": "inv_ne_guardian_memorialDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "write-string",
+            "key": "laneWin",
+            "operator": "set",
+            "value": "-inv_ne_guardian_memorial"
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "greaterThanOrEqual",
-        "value": 16
+      "Template": {},
+      "Order": {
+        "order": 454
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Guardians memorial was held. The speeches ran, the dais held, and the reception closed."
-      },
-      {
-        "key": "inv_ne_guardian_memorialDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
-      },
-      {
-        "type": "write-string",
-        "key": "laneWin",
-        "operator": "set",
-        "value": "-inv_ne_guardian_memorial"
-      }
-    ]
+    }
   }
 }

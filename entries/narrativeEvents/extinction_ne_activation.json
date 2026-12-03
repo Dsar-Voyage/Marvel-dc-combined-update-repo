@@ -1,35 +1,44 @@
 {
   "extinction_ne_activation": {
-    "beats": "Night. The Extinction Protocol has moved from warning signs into operations, and they are running now. Weapon X teams are running paired sweeps in three metropolitan areas simultaneously. Sentinel production lines that were officially retired are visibly rerunning under new authorisation codes. Celestial-derived targeting data, the kind that names mutants by genome rather than by identity, is showing up in intercepted comms. The public sees one front, a Sentinel deployment somewhere unmissable or a Weapon X action too big to bury; the other two have to be found through a party's own channels. The default course, as pressure any party present can change: the sweeps take their first targets tonight, a targeted mutant is cornered, a safehouse is compromised, a Sentinel unit comes down with civilians nearby, and the coordination stays deniable.\n\nEach party gets one concrete objective sized to its role: a mutant hero or X-Men party rescues the targeted mutant or clears the compromised safehouse, and a street or civilian party is beside the Sentinel unit and its civilians when it lands. A tech, saboteur or villain party can hit a production line or a data cache, and an agency or government party can pull the authorisation chain or take the courier. A party away from the fronts finds the sweeps in its intercepts and the news, and chooses whether to go to the nearest one.\n\nThe event is complete when it has been confirmed from firsthand evidence, not from being told, that the three fronts are coordinated rather than coincidental and that Krakoa is spared tonight only because someone is timing it.",
-    "title": "Protocol Active",
-    "targetTurns": 28,
-    "onCompleteEffects": [
-      {
-        "key": "extinctionProtocolBegan",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
+    "id": "extinction_ne_activation",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "Night. The Extinction Protocol has moved from warning signs into operations, and they are running now. Weapon X teams are running paired sweeps in three metropolitan areas simultaneously. Sentinel production lines that were officially retired are visibly rerunning under new authorisation codes. Celestial-derived targeting data, the kind that names mutants by genome rather than by identity, is showing up in intercepted comms. The public sees one front, a Sentinel deployment somewhere unmissable or a Weapon X action too big to bury; the other two have to be found through a party's own channels. The default course, as pressure any party present can change: the sweeps take their first targets tonight, a targeted mutant is cornered, a safehouse is compromised, a Sentinel unit comes down with civilians nearby, and the coordination stays deniable.\n\nEach party gets one concrete objective sized to its role: a mutant hero or X-Men party rescues the targeted mutant or clears the compromised safehouse, and a street or civilian party is beside the Sentinel unit and its civilians when it lands. A tech, saboteur or villain party can hit a production line or a data cache, and an agency or government party can pull the authorisation chain or take the courier. A party away from the fronts finds the sweeps in its intercepts and the news, and chooses whether to go to the nearest one.\n\nThe event is complete when it has been confirmed from firsthand evidence, not from being told, that the three fronts are coordinated rather than coincidental and that Krakoa is spared tonight only because someone is timing it.",
+        "title": "Protocol Active",
+        "targetTurns": 28,
+        "onCompleteEffects": [
+          {
+            "key": "extinctionProtocolBegan",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Extinction Protocol",
+            "objectiveId": "activation"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Extinction Protocol",
+            "objectiveId": "activation"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Extinction Protocol",
+            "objectiveId": "fronts"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Extinction Protocol",
+            "objectiveId": "mastermind"
+          }
+        ]
       },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Extinction Protocol",
-        "objectiveId": "activation"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Extinction Protocol",
-        "objectiveId": "activation"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Extinction Protocol",
-        "objectiveId": "fronts"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Extinction Protocol",
-        "objectiveId": "mastermind"
+      "Template": {},
+      "Order": {
+        "order": 48
       }
-    ]
+    }
   }
 }

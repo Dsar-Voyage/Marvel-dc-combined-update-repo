@@ -1,20 +1,29 @@
 {
   "Solar-Burst Pursuit": {
-    "name": "Solar-Burst Pursuit",
-    "bonus": 12,
-    "cooldown": 18,
-    "description": "Use short controlled energy bursts to correct aerial trajectory between physical attacks, sustaining pursuit without simply firing continuously.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Tamaranean Aerial War Arts"
+    "id": "Solar-Burst Pursuit",
+    "components": {
+      "Ability": {
+        "name": "Solar-Burst Pursuit",
+        "bonus": 12,
+        "cooldown": 18,
+        "description": "Use short controlled energy bursts to correct aerial trajectory between physical attacks, sustaining pursuit without simply firing continuously.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Tamaranean Aerial War Arts"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Energy Projection"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Energy Projection"
+      "Template": {},
+      "Order": {
+        "order": 839
       }
-    ]
+    }
   }
 }

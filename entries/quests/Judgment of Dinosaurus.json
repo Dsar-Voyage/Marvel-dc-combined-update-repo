@@ -1,16 +1,25 @@
 {
   "Judgment of Dinosaurus": {
-    "name": "Judgment of Dinosaurus",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The immediate catastrophe is over, but Dinosaurus and the useful systems he created remain unresolved.",
-    "mainObjective": "Resolve Dinosaurus’s fate and surviving systems",
-    "questLocation": "GDA Headquarters — Pentagon Complex",
-    "questStatement": "Decide what happens to Dinosaurus and the beneficial parts of his work.",
-    "completionCondition": {
-      "type": "story",
-      "query": "Dinosaurus has been captured, killed, escaped, recruited, or otherwise decisively resolved, and the future of his beneficial systems has been chosen. Not while the fight or the negotiation is still under way, or when his fate is only proposed."
-    },
-    "status": "hidden"
+    "id": "Judgment of Dinosaurus",
+    "components": {
+      "Quest": {
+        "name": "Judgment of Dinosaurus",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The immediate catastrophe is over, but Dinosaurus and the useful systems he created remain unresolved.",
+        "mainObjective": "Resolve Dinosaurus’s fate and surviving systems",
+        "questLocation": "GDA Headquarters — Pentagon Complex",
+        "questStatement": "Decide what happens to Dinosaurus and the beneficial parts of his work.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Dinosaurus has been captured, killed, escaped, recruited, or otherwise decisively resolved, and the future of his beneficial systems has been chosen. Not while the fight or the negotiation is still under way, or when his fate is only proposed."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 130
+      }
+    }
   }
 }

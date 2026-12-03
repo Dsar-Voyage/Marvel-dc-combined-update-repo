@@ -1,22 +1,31 @@
 {
   "Travel: way wayRealms [Mother Box]": {
-    "name": "Travel: way wayRealms [Mother Box]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-item",
-        "item": "Mother Box",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "Travel: way wayRealms [Mother Box]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayRealms [Mother Box]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-item",
+            "item": "Mother Box",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayRealms",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 933
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayRealms",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

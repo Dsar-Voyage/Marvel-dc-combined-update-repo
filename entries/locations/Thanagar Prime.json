@@ -1,158 +1,60 @@
 {
   "Thanagar Prime": {
-    "x": 0,
-    "y": 0,
-    "name": "Thanagar Prime",
-    "areas": {
-      "Nth Metal Vault": {
-        "paths": [
-          "Wingman Barracks",
-          "Veterans Roost"
+    "id": "Thanagar Prime",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Thanagar Prime",
+        "radius": 1,
+        "region": "Thanagar Prime Sprawl",
+        "factions": [
+          "Thanagarian Empire"
         ],
-        "description": "The strategic reserve of the metal that gives Thanagar flight, strength and its foreign policy. Access is by rank, the inventory is counted daily, and a discrepancy is treated as an act of war. It sits high in a central spire behind a guarded landing ledge, grey ingots chained under a skylight of armoured glass. A bell rings at the start and end of every count.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/e167a6e9-f5ca-438d-bbe5-a5e1fa958658.png"
-          }
-        }
-      },
-      "Wingman Barracks": {
-        "paths": [
-          "Nth Metal Vault",
-          "Thanagarian Parade Ground"
+        "basicInfo": "The militarized capital of a disciplined hawk-warrior civilization built on strategy, rank, and aerial might. Thanagarian society is organized vertically in the literal sense: altitude is status, and the wingless live underneath the people who matter.\n\n## LAYOUT\nAn Nth metal vault counted daily, wingman barracks pairing officers for life, an aerial parade ground where units drill above the city, and downcity roosts where the wingless live with everything they need and nothing above them.\n\n## WHO IS HERE\nOfficers and their assigned partners, cadets, foundry workers, and a wingless ground population with no representation and considerable practical knowledge.\n\n## ACCESS\nMilitary approach control. Altitude is status and is read instantly.\n\n## WHAT YOU CAN DO HERE\nInspect or steal from the Nth metal vault and cause an act of war. Break or make a wingman pairing. Drill above a watching city. Reach the downcity roosts and learn how the city actually works.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThanagar Prime is orderly because its citizens are trained to treat vigilance as culture. The Nth metal count has been off in small amounts for months, each time recorded as a measuring error. In the Downcity Roosts the wingless crews have started slowing the Ascent Lifts when their petitions are ignored.\n\n## SECRET\nByth, a renegade shapeshifter with standing in the vault, has been wearing inventory officers' faces to skim Nth metal and fund a bid for the throne. The clue is a vault log showing an officer inside on a day she was flying patrol.\n\n## PEOPLE\n- Nth Metal Vault: Byth and inventory officers.\n- Wingman Barracks and Thanagarian Parade Ground: paired officers.\n- Downcity Roosts and Ascent Lifts: wingless crews and their foremen.\n- Veterans Roost: retired officers with long memories.\n\n## HOOKS\n- A discrepancy too big to explain, and an outsider handy to blame.\n- A veteran asks a visitor to find out how his wingman really died on vault guard.\n\n## REGIONAL MAP PLACEMENT\nThanagar Prime lies in Thanagar Prime Sprawl, on the map of Thanagar.",
+        "visualTags": [
+          "winged skyline",
+          "hawk standards",
+          "military plazas",
+          "aerial towers",
+          "bronze steel",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Paired quarters where officers are housed with their combat partners for life. The pairing is assigned, the loyalty is expected to follow, and it usually does. Each unit is two narrow rooms sharing a perch open to the air, stacked up a dark stone tower. Wings rustle and boots scrape on the perches before dawn patrols. Partners hang their harnesses on a single rack.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a01c1fd4-e4dc-4e98-8b96-0068e937b502.png"
-          }
-        }
-      },
-      "Thanagarian Parade Ground": {
-        "paths": [
-          "Wingman Barracks",
-          "Downcity Roosts"
-        ],
-        "description": "An aerial formation field where units drill in three dimensions above the city. Citizens watch from below, which is the point. Pylons on the spires frame the airspace while officers call commands from a reviewing platform. A full formation's wingbeats reach the streets as a deep thud. Sunlight flashes off the harnesses each time a formation turns.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/cf6746ea-dcb3-49f5-b4c8-5bbe9e1b574d.png"
-          }
-        }
-      },
-      "Downcity Roosts": {
-        "paths": [
-          "Thanagarian Parade Ground",
-          "Ascent Lifts"
-        ],
-        "description": "Ground-level districts for the wingless: labourers, the injured, the demoted. Everything they need is here, and nothing above them is. Markets, workshops and housing crowd the shade between the spire bases, lit by lamps at midday. Carts rattle over the drip of runoff from above. Downcity crews run the water, power and lifts, and know how the city works.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/d8773563-d9a6-408a-a6ec-6984b26017fa.png"
-          }
-        }
-      },
-      "Ascent Lifts": {
-        "paths": [
-          "Downcity Roosts",
-          "Veterans Roost"
-        ],
-        "description": "Mechanical lifts serving the wingless between levels, slow and always crowded. Their existence is a concession Thanagar does not discuss. Open iron cages climb the spires' shadowed flanks on chains, groaning at every stop. Workers and porters crowd in while flyers pass without looking. The operators are the only wingless who spend whole days at altitude.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Veterans Roost": {
-        "paths": [
-          "Ascent Lifts",
-          "Nth Metal Vault"
-        ],
-        "description": "Quarters for officers too injured to fly, positioned at mid-height as a compromise nobody is satisfied with. The occupants have very good information. Balconies step down a terrace halfway up a spire, railed where landing ledges used to be. Veterans sit out in old harnesses in the afternoon light, watching the traffic. Talk stops whenever a stranger lands.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Thanagar Prime Sprawl",
-    "factions": [
-      "Thanagarian Empire"
-    ],
-    "basicInfo": "The militarized capital of a disciplined hawk-warrior civilization built on strategy, rank, and aerial might. Thanagarian society is organized vertically in the literal sense: altitude is status, and the wingless live underneath the people who matter.\n\n## LAYOUT\nAn Nth metal vault counted daily, wingman barracks pairing officers for life, an aerial parade ground where units drill above the city, and downcity roosts where the wingless live with everything they need and nothing above them.\n\n## WHO IS HERE\nOfficers and their assigned partners, cadets, foundry workers, and a wingless ground population with no representation and considerable practical knowledge.\n\n## ACCESS\nMilitary approach control. Altitude is status and is read instantly.\n\n## WHAT YOU CAN DO HERE\nInspect or steal from the Nth metal vault and cause an act of war. Break or make a wingman pairing. Drill above a watching city. Reach the downcity roosts and learn how the city actually works.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThanagar Prime is orderly because its citizens are trained to treat vigilance as culture. The Nth metal count has been off in small amounts for months, each time recorded as a measuring error. In the Downcity Roosts the wingless crews have started slowing the Ascent Lifts when their petitions are ignored.\n\n## SECRET\nByth, a renegade shapeshifter with standing in the vault, has been wearing inventory officers' faces to skim Nth metal and fund a bid for the throne. The clue is a vault log showing an officer inside on a day she was flying patrol.\n\n## PEOPLE\n- Nth Metal Vault: Byth and inventory officers.\n- Wingman Barracks and Thanagarian Parade Ground: paired officers.\n- Downcity Roosts and Ascent Lifts: wingless crews and their foremen.\n- Veterans Roost: retired officers with long memories.\n\n## HOOKS\n- A discrepancy too big to explain, and an outsider handy to blame.\n- A veteran asks a visitor to find out how his wingman really died on vault guard.\n\n## REGIONAL MAP PLACEMENT\nThanagar Prime lies in Thanagar Prime Sprawl, on the map of Thanagar.",
-    "visualTags": [
-      "winged skyline",
-      "hawk standards",
-      "military plazas",
-      "aerial towers",
-      "bronze steel",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 8,
-      "max": 45
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 8,
+          "max": 45
         },
-        "imageUrl": "legacy/location_images/49e65b78-e7f6-45a9-8711-cc6397924054.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/49e65b78-e7f6-45a9-8711-cc6397924054.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Nth Metal Vault": true,
+          "Wingman Barracks": true,
+          "Thanagarian Parade Ground": true,
+          "Downcity Roosts": true,
+          "Ascent Lifts": true,
+          "Veterans Roost": true
+        }
+      },
+      "Order": {
+        "order": 138
       }
-    },
-    "initialKnown": false
+    }
   }
 }

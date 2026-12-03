@@ -1,30 +1,39 @@
 {
   "Lapse: He Will Return": {
-    "name": "Lapse: He Will Return",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "darkseidArcStage",
-        "operator": "equals",
-        "value": "lapsed"
+    "id": "Lapse: He Will Return",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lapse: He Will Return",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "darkseidArcStage",
+            "operator": "equals",
+            "value": "lapsed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "He Will Return",
+            "operator": "equals",
+            "value": "accepted"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"He Will Return\" is over: the Darkseid Invasion ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+          },
+          {
+            "type": "quest-complete",
+            "questId": "He Will Return"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "He Will Return",
-        "operator": "equals",
-        "value": "accepted"
+      "Template": {},
+      "Order": {
+        "order": 419
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"He Will Return\" is over: the Darkseid Invasion ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
-      },
-      {
-        "type": "quest-complete",
-        "questId": "He Will Return"
-      }
-    ]
+    }
   }
 }

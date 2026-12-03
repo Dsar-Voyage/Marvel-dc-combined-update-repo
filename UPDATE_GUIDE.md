@@ -1,5 +1,21 @@
 # Updating your save or remix
 
+> **Engine v38 (since 2026-12-02).** Voyage now stores worlds and saves as *entities*: every record (NPC, location,
+> area, trigger, quest, event ...) is one entity `{"id", "components": {"<Type>": {...}}}`. Releases from 12.03 on are
+> written in that layout: each entry file is `{"<id>": <entity>}`, keyed the way the world keys it.
+>
+> - In the State Editor the sections are `entities.*`. The world's trigger definitions are
+>   `entities.triggerDefinitions`, keyed by name; running triggers are separate entities with an 8-character id.
+> - A **new** record you add to a save needs an unused 8-character id (letters and digits), never a name key.
+> - Typed location references are **location ids** in v38 (party-location conditions, NPC placement, travel
+>   effects). Area names and script text stay names.
+> - **Game → Advanced → "Auto-update world settings"** refreshes world content (traits, NPC and location text and
+>   similar) when the save loads, but **not** triggers or events.
+>
+> This update changes many triggers, so **starting a new game is by far the safest choice.** The step-by-step below
+> was written for the older layout; the same idea (back up, copy only what changed, review, save, reload) still
+> applies.
+
 This is the same method as the tested guide for Dsar's *My Hero Academia: Your Story* repository (a trigger copied
 into a real save with the in-game State Editor took effect on the next turn). Marvel - DC Combined uses the same
 editor and the same save structure.

@@ -1,25 +1,34 @@
 {
   "Fear Chorus": {
-    "name": "Fear Chorus",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Read fear instantly and hard-light it into a coordinated wave that rattles nerve, shreds confidence, and makes a group feel hunted together.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Empathic Influence"
+    "id": "Fear Chorus",
+    "components": {
+      "Ability": {
+        "name": "Fear Chorus",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Read fear instantly and hard-light it into a coordinated wave that rattles nerve, shreds confidence, and makes a group feel hunted together.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Empathic Influence"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Yellow Ring Bearer"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "intimidation"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Yellow Ring Bearer"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "intimidation"
+      "Template": {},
+      "Order": {
+        "order": 111
       }
-    ]
+    }
   }
 }

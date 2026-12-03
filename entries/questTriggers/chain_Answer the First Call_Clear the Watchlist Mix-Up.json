@@ -1,20 +1,29 @@
 {
   "chain/Answer the First Call/Clear the Watchlist Mix-Up": {
-    "name": "chain/Answer the First Call/Clear the Watchlist Mix-Up",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Answer the First Call"
+    "id": "chain/Answer the First Call/Clear the Watchlist Mix-Up",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Answer the First Call/Clear the Watchlist Mix-Up",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Answer the First Call"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Clear the Watchlist Mix-Up"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 349
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Clear the Watchlist Mix-Up"
-      }
-    ]
+    }
   }
 }

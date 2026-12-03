@@ -1,44 +1,53 @@
 {
   "Setup: start S.H.I.E.L.D. Probationary Agent": {
-    "name": "Setup: start S.H.I.E.L.D. Probationary Agent",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "S.H.I.E.L.D. Probationary Agent"
+    "id": "Setup: start S.H.I.E.L.D. Probationary Agent",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start S.H.I.E.L.D. Probationary Agent",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "S.H.I.E.L.D. Probationary Agent"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "living"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|agency|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "morning"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Pass the Triskelion containment drill under your training officer"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 70
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "living"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|agency|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "morning"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Pass the Triskelion containment drill under your training officer"
-      }
-    ]
+    }
   }
 }

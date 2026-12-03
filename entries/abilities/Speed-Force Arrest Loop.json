@@ -1,20 +1,29 @@
 {
   "Speed-Force Arrest Loop": {
-    "name": "Speed-Force Arrest Loop",
-    "bonus": 13,
-    "cooldown": 18,
-    "description": "Circle and tap a moving target through repeated low-force redirects until their momentum collapses into a safe stop. It consumes stamina and can be broken by area attacks. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Speedster Restraint Method"
+    "id": "Speed-Force Arrest Loop",
+    "components": {
+      "Ability": {
+        "name": "Speed-Force Arrest Loop",
+        "bonus": 13,
+        "cooldown": 18,
+        "description": "Circle and tap a moving target through repeated low-force redirects until their momentum collapses into a safe stop. It consumes stamina and can be broken by area attacks. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Speedster Restraint Method"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Speed Force"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Speed Force"
+      "Template": {},
+      "Order": {
+        "order": 1040
       }
-    ]
+    }
   }
 }

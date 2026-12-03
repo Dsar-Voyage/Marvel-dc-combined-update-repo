@@ -1,15 +1,24 @@
 {
   "Psychic Screen": {
-    "name": "Psychic Screen",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Raise a disciplined mental barrier against telepathy, panic, emotional pressure, and concentration-breaking interference.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Psionics"
+    "id": "Psychic Screen",
+    "components": {
+      "Ability": {
+        "name": "Psychic Screen",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Raise a disciplined mental barrier against telepathy, panic, emotional pressure, and concentration-breaking interference.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Psionics"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 410
       }
-    ]
+    }
   }
 }

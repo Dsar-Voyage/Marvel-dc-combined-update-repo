@@ -1,15 +1,24 @@
 {
   "Fail-Safe Withdrawal": {
-    "name": "Fail-Safe Withdrawal",
-    "bonus": 11,
-    "cooldown": 18,
-    "description": "Recognize when containment is collapsing and execute a controlled retreat that preserves personnel, data, and civilians instead of turning failure into a rout.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "GDA Superhuman Containment Doctrine"
+    "id": "Fail-Safe Withdrawal",
+    "components": {
+      "Ability": {
+        "name": "Fail-Safe Withdrawal",
+        "bonus": 11,
+        "cooldown": 18,
+        "description": "Recognize when containment is collapsing and execute a controlled retreat that preserves personnel, data, and civilians instead of turning failure into a rout.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "GDA Superhuman Containment Doctrine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 874
       }
-    ]
+    }
   }
 }

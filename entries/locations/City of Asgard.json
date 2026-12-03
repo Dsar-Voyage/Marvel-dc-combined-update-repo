@@ -1,158 +1,60 @@
 {
   "City of Asgard": {
-    "x": 0,
-    "y": 22,
-    "name": "City of Asgard",
-    "areas": {
-      "Gladsheim Approach": {
-        "paths": [
-          "Mead Hall",
-          "Warriors Barrows"
+    "id": "City of Asgard",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 22,
+        "name": "City of Asgard",
+        "radius": 1,
+        "region": "Realm Eternal of Asgard",
+        "factions": [
+          "Asgardians"
         ],
-        "description": "The processional way to the throne hall, lined with the standards of the honoured dead. A broad road of gold-veined paving climbs between tall poles, each flying a faded and mended war banner, toward doors three storeys high. Torches in iron baskets are lit along it at sundown, and horns on the gate towers sound as each guest is announced. Einherjar stand at intervals while attendants walk new arrivals up. Guests keep to the middle of the road, since the edges belong to the dead. Arriving here without an invitation is legal, survivable, and remembered.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/96396dc0-3c6e-44b4-a1fd-a43820158658.png"
-          }
-        }
-      },
-      "Mead Hall": {
-        "paths": [
-          "Gladsheim Approach",
-          "Idavoll Plain"
+        "basicInfo": "The radiant capital of the Aesir, built from gold-lit halls, heroic memory, and the visible weight of divine rule. Asgard remembers a prophesied ending and has decided to be magnificent in the meantime. Every hall is built to be worth losing.\n\n## LAYOUT\nThe processional approach to Gladsheim lined with standards of the honored dead, the mead hall of long tables and old grudges, Idavoll Plain kept clear for assembly and single combat, and a craftsmen's quarter of shared forges.\n\n## WHO IS HERE\nAesir, Einherjar, dwarven smiths in uneasy partnership with Asgardian ones, and envoys from the realms. Everyone in the hall is a witness in the legal sense.\n\n## ACCESS\nOpen to guests, and guest status is granted readily and carries obligation.\n\n## WHAT YOU CAN DO HERE\nAccept hospitality and incur a debt. Make or answer a boast. Commission work from a craftsman who may refuse. Take a grievance to Idavoll Plain and settle it permanently.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe city projects majesty, and every avenue carries the strain of old promises. Odin holds court on the Gladsheim Approach and is overdue for the Odinsleep. In the Mead Hall, Loki has made a boast that binds him to deliver Malekith's head, and he plans to have someone else deliver it.\n\n## SECRET\nThe Enchantress is hiding whoever she brought through the Bifrost unseen. They are lodged in the Craftsmen Quarter, among the dwarven smiths.\n\n## PEOPLE\n- Gladsheim Approach: Odin and the Enchantress.\n- Mead Hall: Loki, Fandral and Hogun.\n- Idavoll Plain: Volstagg.\n- Craftsmen Quarter: Jane Foster and the smiths.\n\n## HOOKS\n- A guest accepts hospitality and is asked to witness a boast.\n- Loki offers a visitor the honor of fulfilling his boast.\n\n## REGIONAL MAP PLACEMENT\nCity of Asgard lies in Realm Eternal of Asgard, on the map of Asgard.",
+        "visualTags": [
+          "golden halls",
+          "rainbow light",
+          "mythic towers",
+          "storm clouds",
+          "warrior banners",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "A warriors' hall of long tables, old grudges, and boasts that carry legal weight in Asgard. Oak tables run its length beneath gilded rafters, with a fire trench down the centre and shields hung on every pillar. Servers carry jugs and roasts through a noise that rarely drops: cups on wood, laughter, a skald's harp at the high end. The hall fills from sundown. Oaths sworn drunk are still oaths, and everyone present is a witness. The table edges are notched where knives were driven in to seal a boast.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/78c9ba3b-9eee-46a4-850d-cd5b5972a36b.png"
-          }
-        }
-      },
-      "Idavoll Plain": {
-        "paths": [
-          "Mead Hall",
-          "Craftsmen Quarter"
-        ],
-        "description": "Beyond the city walls lies an open field kept clear for assembly, judgment, and single combat. Short grass covers hard ground around a ring of standing stones, with turf banks where crowds gather to watch. By day warriors drill here to the clack of practice blades, and after dark torches are planted whenever a judgment is called. Grievances settled here are settled permanently, and the plain is deliberately within sight of the throne. Inside the stone ring the grass never quite grows back.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/abaacc88-41e3-411f-822a-0a181c0f81b4.png"
-          }
-        }
-      },
-      "Craftsmen Quarter": {
-        "paths": [
-          "Idavoll Plain",
-          "Market Ring"
-        ],
-        "description": "Forges and workshops where Asgardian and dwarven smiths work in uneasy partnership. Stone workshops crowd shared yards, their doors glowing orange, and hammers ring on anvils from first light. Finished blades hang in doorways to be admired. The best pieces are commissioned rather than sold, and refusal is a craftsman's right.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/0fa36556-7fc0-4819-8668-d81ea4240438.png"
-          }
-        }
-      },
-      "Market Ring": {
-        "paths": [
-          "Craftsmen Quarter",
-          "Warriors Barrows"
-        ],
-        "description": "An open trading circle where Asgardian goods and realm imports change hands, with dwarven work commanding the highest prices and the longest arguments. Striped awnings throw coloured shade over furs, amber and silverwork around a bronze fountain. Deals struck here are witnessed and binding, sealed with a handclap loud enough for neighbours to hear.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Warriors Barrows": {
-        "paths": [
-          "Market Ring",
-          "Gladsheim Approach"
-        ],
-        "description": "Grave mounds at the city's edge for those who died in ways that did not earn a hall. Families tend them. Each turf mound has a rune-cut stone hung with small offerings that clink in the wind, and lamps burn on some after dark. Asgardians visit before campaigns and do not discuss what they say. Visitors leave their weapons at the first stone.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Realm Eternal of Asgard",
-    "factions": [
-      "Asgardians"
-    ],
-    "basicInfo": "The radiant capital of the Aesir, built from gold-lit halls, heroic memory, and the visible weight of divine rule. Asgard remembers a prophesied ending and has decided to be magnificent in the meantime. Every hall is built to be worth losing.\n\n## LAYOUT\nThe processional approach to Gladsheim lined with standards of the honored dead, the mead hall of long tables and old grudges, Idavoll Plain kept clear for assembly and single combat, and a craftsmen's quarter of shared forges.\n\n## WHO IS HERE\nAesir, Einherjar, dwarven smiths in uneasy partnership with Asgardian ones, and envoys from the realms. Everyone in the hall is a witness in the legal sense.\n\n## ACCESS\nOpen to guests, and guest status is granted readily and carries obligation.\n\n## WHAT YOU CAN DO HERE\nAccept hospitality and incur a debt. Make or answer a boast. Commission work from a craftsman who may refuse. Take a grievance to Idavoll Plain and settle it permanently.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe city projects majesty, and every avenue carries the strain of old promises. Odin holds court on the Gladsheim Approach and is overdue for the Odinsleep. In the Mead Hall, Loki has made a boast that binds him to deliver Malekith's head, and he plans to have someone else deliver it.\n\n## SECRET\nThe Enchantress is hiding whoever she brought through the Bifrost unseen. They are lodged in the Craftsmen Quarter, among the dwarven smiths.\n\n## PEOPLE\n- Gladsheim Approach: Odin and the Enchantress.\n- Mead Hall: Loki, Fandral and Hogun.\n- Idavoll Plain: Volstagg.\n- Craftsmen Quarter: Jane Foster and the smiths.\n\n## HOOKS\n- A guest accepts hospitality and is asked to witness a boast.\n- Loki offers a visitor the honor of fulfilling his boast.\n\n## REGIONAL MAP PLACEMENT\nCity of Asgard lies in Realm Eternal of Asgard, on the map of Asgard.",
-    "visualTags": [
-      "golden halls",
-      "rainbow light",
-      "mythic towers",
-      "storm clouds",
-      "warrior banners",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 10,
-      "max": 52
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 10,
+          "max": 52
         },
-        "imageUrl": "legacy/location_images/5095bd49-588e-4663-af9a-e63bc98552a0.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/5095bd49-588e-4663-af9a-e63bc98552a0.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Gladsheim Approach": true,
+          "Mead Hall": true,
+          "Idavoll Plain": true,
+          "Craftsmen Quarter": true,
+          "Market Ring": true,
+          "Warriors Barrows": true
+        }
+      },
+      "Order": {
+        "order": 129
       }
-    },
-    "initialKnown": false
+    }
   }
 }

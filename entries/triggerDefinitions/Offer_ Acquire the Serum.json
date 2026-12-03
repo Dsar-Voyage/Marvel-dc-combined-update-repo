@@ -1,48 +1,57 @@
 {
   "Offer: Acquire the Serum": {
-    "name": "Offer: Acquire the Serum",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "A.I.M. Atlantic Research Island"
+    "id": "Offer: Acquire the Serum",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: Acquire the Serum",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "A.I.M. Atlantic Research Island"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Acquire the Serum",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "offerTok",
+            "operator": "regex",
+            "value": "^(0|1|2|3|4|5|6|7)$"
+          },
+          {
+            "type": "read-string",
+            "key": "lanes",
+            "operator": "regex",
+            "value": "\\|(villain|science)\\|"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: An A.I.M. handler gives the party a retrieval assignment: a rival team extracted a prototype serum from a shared research site, and the handler asks them to recover it before it leaves the operational zone. The orders arrive on a sealed tablet. The work is at A.I.M. Atlantic Research Island, in the Caribbean. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Acquire the Serum"
+          },
+          {
+            "type": "write-string",
+            "key": "offerTok",
+            "operator": "set",
+            "value": ""
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Acquire the Serum",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "read-string",
-        "key": "offerTok",
-        "operator": "regex",
-        "value": "^(0|1|2|3|4|5|6|7)$"
-      },
-      {
-        "type": "read-string",
-        "key": "lanes",
-        "operator": "regex",
-        "value": "\\|(villain|science)\\|"
+      "Template": {},
+      "Order": {
+        "order": 610
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: An A.I.M. handler gives the party a retrieval assignment: a rival team extracted a prototype serum from a shared research site, and the handler asks them to recover it before it leaves the operational zone. The orders arrive on a sealed tablet. The work is at A.I.M. Atlantic Research Island, in the Caribbean. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Acquire the Serum"
-      },
-      {
-        "type": "write-string",
-        "key": "offerTok",
-        "operator": "set",
-        "value": ""
-      }
-    ]
+    }
   }
 }

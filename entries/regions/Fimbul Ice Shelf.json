@@ -1,22 +1,30 @@
 {
   "Fimbul Ice Shelf": {
-    "name": "Fimbul Ice Shelf",
-    "basicInfo": "Towering plates of coastal shelf ice groan against the polar swell, yet warm updrafts inland tint the low clouds with steam and carry faint glimpses of emerald canopy beyond the frozen escarpment.",
-    "realm": "Earth",
-    "x": -2,
-    "y": -4,
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/357d7273-ce84-4cb9-b322-b66ffb2f673e.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "Fimbul Ice Shelf",
+    "components": {
+      "Region": {
+        "name": "Fimbul Ice Shelf",
+        "basicInfo": "Towering plates of coastal shelf ice groan against the polar swell, yet warm updrafts inland tint the low clouds with steam and carry faint glimpses of emerald canopy beyond the frozen escarpment.",
+        "realm": "Earth",
+        "x": -2,
+        "y": -4,
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/357d7273-ce84-4cb9-b322-b66ffb2f673e.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 225
       }
-    },
-    "initialKnown": true
+    }
   }
 }

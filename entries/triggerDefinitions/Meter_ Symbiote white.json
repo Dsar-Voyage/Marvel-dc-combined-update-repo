@@ -1,32 +1,41 @@
 {
   "Meter: Symbiote white": {
-    "name": "Meter: Symbiote white",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "estrain|old(ing)? (it )?back|efus|rotect|[Ss]par(e|ing)|[Cc]alm|alk to|[Mm]ercy|[Ss]top|[Rr]est"
+    "id": "Meter: Symbiote white",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Symbiote white",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "estrain|old(ing)? (it )?back|efus|rotect|[Ss]par(e|ing)|[Cc]alm|alk to|[Mm]ercy|[Ss]top|[Rr]est"
+          },
+          {
+            "type": "read-number",
+            "key": "trkSymbiote",
+            "operator": "greaterThanOrEqual",
+            "value": 10
+          },
+          {
+            "type": "action",
+            "query": "The symbiote's host, or the Klyntar itself, deliberately refuses the hunger: restraint, sparing a downed enemy, protecting instead of feeding, talking the other down, or time with the people who ground them. Not when it is a pause before a kill, or they only say they are in control."
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "trkSymbiote",
+            "operator": "subtract",
+            "value": 10
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "read-number",
-        "key": "trkSymbiote",
-        "operator": "greaterThanOrEqual",
-        "value": 10
-      },
-      {
-        "type": "action",
-        "query": "The symbiote's host, or the Klyntar itself, deliberately refuses the hunger: restraint, sparing a downed enemy, protecting instead of feeding, talking the other down, or time with the people who ground them. Not when it is a pause before a kill, or they only say they are in control."
+      "Template": {},
+      "Order": {
+        "order": 786
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "trkSymbiote",
-        "operator": "subtract",
-        "value": 10
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

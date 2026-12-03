@@ -1,30 +1,39 @@
 {
   "extinction_ne_the_numbers": {
-    "beats": "The Extinction Protocol is broken, and on Krakoa the casualty count is being read now, at Gateway Grove, where the strike teams came back. Someone is reading the numbers aloud: not dramatically, but practically, the way resources are counted after an operation. The toll is specific: names, locations, gate nodes. The Quiet Council has not convened yet because several of its members are not available. Xavier is somewhere on the island doing something private. Cyclops is with the strike teams that came back. The world outside Krakoa does not yet know the full extent of what occurred. Anyone still here can be found, or the count can be stood beside with whoever is nearest. The default course, as pressure any party present can change: the reading goes on to the last name and the last node, and when it stops someone has to ask what Krakoa does now.\n\nA mutant hero or X-Men party came back with the strike teams or stands among those counting. A villain or Brotherhood party is on the island because it fought, and its own dead are on the list. A civilian, human envoy or agency party hears the numbers the outside world has not heard yet. A party elsewhere when the Protocol broke is invited back through a gate that still works, because its names are in the count, and comes if it chooses.\n\nThe event is complete when the count has been read to its last name and node, and someone on Krakoa has asked aloud what comes next for the island.",
-    "title": "The Numbers",
-    "targetTurns": 8,
-    "onCompleteEffects": [
-      {
-        "key": "extinction_ne_the_numbersDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
+    "id": "extinction_ne_the_numbers",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "The Extinction Protocol is broken, and on Krakoa the casualty count is being read now, at Gateway Grove, where the strike teams came back. Someone is reading the numbers aloud: not dramatically, but practically, the way resources are counted after an operation. The toll is specific: names, locations, gate nodes. The Quiet Council has not convened yet because several of its members are not available. Xavier is somewhere on the island doing something private. Cyclops is with the strike teams that came back. The world outside Krakoa does not yet know the full extent of what occurred. Anyone still here can be found, or the count can be stood beside with whoever is nearest. The default course, as pressure any party present can change: the reading goes on to the last name and the last node, and when it stops someone has to ask what Krakoa does now.\n\nA mutant hero or X-Men party came back with the strike teams or stands among those counting. A villain or Brotherhood party is on the island because it fought, and its own dead are on the list. A civilian, human envoy or agency party hears the numbers the outside world has not heard yet. A party elsewhere when the Protocol broke is invited back through a gate that still works, because its names are in the count, and comes if it chooses.\n\nThe event is complete when the count has been read to its last name and node, and someone on Krakoa has asked aloud what comes next for the island.",
+        "title": "The Numbers",
+        "targetTurns": 8,
+        "onCompleteEffects": [
+          {
+            "key": "extinction_ne_the_numbersDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "The count is done. Rebuild Krakoa's defenses before the next protocol.",
+            "source": "objective"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Extinction Protocol",
+            "objectiveId": "numbers"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Extinction Protocol",
+            "objectiveId": "numbers"
+          }
+        ]
       },
-      {
-        "type": "party-next-step-set",
-        "text": "The count is done. Rebuild Krakoa's defenses before the next protocol.",
-        "source": "objective"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Extinction Protocol",
-        "objectiveId": "numbers"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Extinction Protocol",
-        "objectiveId": "numbers"
+      "Template": {},
+      "Order": {
+        "order": 56
       }
-    ]
+    }
   }
 }

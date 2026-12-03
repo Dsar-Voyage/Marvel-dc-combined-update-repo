@@ -1,41 +1,50 @@
 {
   "Setup: gear Nth Metal Weapon": {
-    "name": "Setup: gear Nth Metal Weapon",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Signature Gear — Nth Metal Weapon"
+    "id": "Setup: gear Nth Metal Weapon",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: gear Nth Metal Weapon",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Signature Gear — Nth Metal Weapon"
+          },
+          {
+            "type": "player-item",
+            "item": "Nth Metal Weapon",
+            "operator": "lessThan",
+            "value": 1
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "game-tick",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Nth Metal Weapon is with the character from the start; it is theirs."
+          },
+          {
+            "type": "item-add",
+            "item": "Nth Metal Weapon",
+            "quantity": 1
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-item",
-        "item": "Nth Metal Weapon",
-        "operator": "lessThan",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "lessThanOrEqual",
-        "value": 2
+      "Template": {},
+      "Order": {
+        "order": 187
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Nth Metal Weapon is with the character from the start; it is theirs."
-      },
-      {
-        "type": "item-add",
-        "item": "Nth Metal Weapon",
-        "quantity": 1
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

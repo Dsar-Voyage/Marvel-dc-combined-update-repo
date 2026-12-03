@@ -1,0 +1,27 @@
+{
+  "ywGo8LKb": {
+    "id": "ywGo8LKb",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Force the Confession",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The target prisoner at Belle Reve Penitentiary has been reached and their information extracted, or the approach failed and that route into Belle Reve is burned."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Force the Confession"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 203
+      }
+    }
+  }
+}

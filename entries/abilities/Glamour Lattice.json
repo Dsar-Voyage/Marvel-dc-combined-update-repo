@@ -1,25 +1,34 @@
 {
   "Glamour Lattice": {
-    "name": "Glamour Lattice",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Anchor illusion into disciplined spell structure so the lie holds shape, resists casual disbelief, and turns a prepared space into your stage.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Illusion Weaving"
+    "id": "Glamour Lattice",
+    "components": {
+      "Ability": {
+        "name": "Glamour Lattice",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Anchor illusion into disciplined spell structure so the lie holds shape, resists casual disbelief, and turns a prepared space into your stage.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Illusion Weaving"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Arcane Sorcery"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "sorcery"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Arcane Sorcery"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "sorcery"
+      "Template": {},
+      "Order": {
+        "order": 468
       }
-    ]
+    }
   }
 }

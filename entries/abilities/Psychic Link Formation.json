@@ -1,20 +1,29 @@
 {
   "Psychic Link Formation": {
-    "name": "Psychic Link Formation",
-    "bonus": 13,
-    "cooldown": 20,
-    "description": "Hold a silent mental link across the team for one engagement, so plans, warnings and targets pass between allies faster than speech. Holding several minds at once is draining.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Young Justice Field Training"
+    "id": "Psychic Link Formation",
+    "components": {
+      "Ability": {
+        "name": "Psychic Link Formation",
+        "bonus": 13,
+        "cooldown": 20,
+        "description": "Hold a silent mental link across the team for one engagement, so plans, warnings and targets pass between allies faster than speech. Holding several minds at once is draining.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Young Justice Field Training"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Psionics"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Psionics"
+      "Template": {},
+      "Order": {
+        "order": 1137
       }
-    ]
+    }
   }
 }

@@ -1,41 +1,50 @@
 {
   "Setup: gear Smoke Pellet Bandolier": {
-    "name": "Setup: gear Smoke Pellet Bandolier",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Signature Gear — Smoke Pellet Bandolier"
+    "id": "Setup: gear Smoke Pellet Bandolier",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: gear Smoke Pellet Bandolier",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Signature Gear — Smoke Pellet Bandolier"
+          },
+          {
+            "type": "player-item",
+            "item": "Smoke Pellet Bandolier",
+            "operator": "lessThan",
+            "value": 1
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "game-tick",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Smoke Pellet Bandolier is with the character from the start; it is theirs."
+          },
+          {
+            "type": "item-add",
+            "item": "Smoke Pellet Bandolier",
+            "quantity": 1
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-item",
-        "item": "Smoke Pellet Bandolier",
-        "operator": "lessThan",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "lessThanOrEqual",
-        "value": 2
+      "Template": {},
+      "Order": {
+        "order": 179
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Smoke Pellet Bandolier is with the character from the start; it is theirs."
-      },
-      {
-        "type": "item-add",
-        "item": "Smoke Pellet Bandolier",
-        "quantity": 1
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

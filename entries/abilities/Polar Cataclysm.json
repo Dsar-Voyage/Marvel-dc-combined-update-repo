@@ -1,20 +1,29 @@
 {
   "Polar Cataclysm": {
-    "name": "Polar Cataclysm",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Rip metal, current, and momentum into one ugly magnetic event that distorts the whole space around the fight.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Magnetic Control"
+    "id": "Polar Cataclysm",
+    "components": {
+      "Ability": {
+        "name": "Polar Cataclysm",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Rip metal, current, and momentum into one ugly magnetic event that distorts the whole space around the fight.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Magnetic Control"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 493
       }
-    ]
+    }
   }
 }

@@ -1,21 +1,30 @@
 {
   "Travel: way wayRealms [Portal Walking]": {
-    "name": "Travel: way wayRealms [Portal Walking]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Portal Walking"
+    "id": "Travel: way wayRealms [Portal Walking]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayRealms [Portal Walking]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Portal Walking"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayRealms",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 930
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayRealms",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

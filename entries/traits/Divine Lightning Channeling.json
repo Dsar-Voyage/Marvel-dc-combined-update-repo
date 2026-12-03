@@ -1,72 +1,81 @@
 {
   "Divine Lightning Channeling": {
-    "name": "Divine Lightning Channeling",
-    "skills": [
-      {
-        "skill": "sorcery",
-        "modifier": 6
+    "id": "Divine Lightning Channeling",
+    "components": {
+      "Trait": {
+        "name": "Divine Lightning Channeling",
+        "skills": [
+          {
+            "skill": "sorcery",
+            "modifier": 6
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          },
+          {
+            "skill": "leadership",
+            "modifier": 4
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          },
+          {
+            "skill": "mythology",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Living Lightning",
+          "Divine Flight",
+          "Champion's Guard"
+        ],
+        "resources": [
+          {
+            "modifier": 50,
+            "resource": "health"
+          },
+          {
+            "modifier": 15,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "strength"
+          },
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          },
+          {
+            "modifier": 2,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🏛️ You are a divine champion, permanently empowered, who channels living magical lightning, flight, enhanced physical ability, sacred awareness, and wisdom granted by a patron, all without changing forms.",
+        "resistances": [
+          "lightning",
+          "arcane",
+          "radiant"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "nullification",
+          "divine"
+        ],
+        "traitNarrativeEffects": "Living lightning is magical authority expressed as motion, protection, judgment, and rescue rather than ordinary electricity. Great feats create divine overextension, visible consequences, and obligations to the empowering source. Patron conflict may complicate access or demand accountability but cannot arbitrarily delete the player's powerset. Nullification, divine rivals, corrupted sanctums, oath pressure, and magical containment provide counterplay."
       },
-      {
-        "skill": "athletics",
-        "modifier": 5
-      },
-      {
-        "skill": "leadership",
-        "modifier": 4
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
-      },
-      {
-        "skill": "mythology",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 994
       }
-    ],
-    "abilities": [
-      "Living Lightning",
-      "Divine Flight",
-      "Champion's Guard"
-    ],
-    "resources": [
-      {
-        "modifier": 50,
-        "resource": "health"
-      },
-      {
-        "modifier": 15,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "strength"
-      },
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      },
-      {
-        "modifier": 2,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🏛️ You are a divine champion, permanently empowered, who channels living magical lightning, flight, enhanced physical ability, sacred awareness, and wisdom granted by a patron, all without changing forms.",
-    "resistances": [
-      "lightning",
-      "arcane",
-      "radiant"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "nullification",
-      "divine"
-    ],
-    "traitNarrativeEffects": "Living lightning is magical authority expressed as motion, protection, judgment, and rescue rather than ordinary electricity. Great feats create divine overextension, visible consequences, and obligations to the empowering source. Patron conflict may complicate access or demand accountability but cannot arbitrarily delete the player's powerset. Nullification, divine rivals, corrupted sanctums, oath pressure, and magical containment provide counterplay."
+    }
   }
 }

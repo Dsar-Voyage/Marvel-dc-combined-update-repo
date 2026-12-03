@@ -1,43 +1,52 @@
 {
   "Mutation: Physical": {
-    "name": "Mutation: Physical",
-    "skills": [
-      {
-        "skill": "athletics",
-        "modifier": 6
+    "id": "Mutation: Physical",
+    "components": {
+      "Trait": {
+        "name": "Mutation: Physical",
+        "skills": [
+          {
+            "skill": "athletics",
+            "modifier": 6
+          },
+          {
+            "skill": "durability",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 30,
+            "resource": "health"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "strength"
+          },
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [
+          "noV3b8X8"
+        ],
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "description": "💪 Your X-gene rebuilt the body itself: dense muscle, reinforced bone, claws, fur, scales, extra reach or a frame that shrugs off punishment (think Beast, Colossus, Wolverine).\n\n🧬 Mutant only. Strength +1, endurance +1, athletics 6, durability 5, health +30.",
+        "traitNarrativeEffects": "Physical mutant: the X-gene shows in the body, so the mutation is always on and often visible. Show strength, toughness and recovery that a baseline human body could not reach, along with the costs: clothes and furniture that don't fit, stares, a body that eats and aches more. Physical mutation sets how hard the character hits and how much punishment they take; it does not grant energy powers, flight or telepathy unless a Powerset does. Anti-mutant fear lands hardest on mutants who cannot pass as human."
       },
-      {
-        "skill": "durability",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1554
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 30,
-        "resource": "health"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "strength"
-      },
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [
-      "Mutant"
-    ],
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "description": "💪 Your X-gene rebuilt the body itself: dense muscle, reinforced bone, claws, fur, scales, extra reach or a frame that shrugs off punishment (think Beast, Colossus, Wolverine).\n\n🧬 Mutant only. Strength +1, endurance +1, athletics 6, durability 5, health +30.",
-    "traitNarrativeEffects": "Physical mutant: the X-gene shows in the body, so the mutation is always on and often visible. Show strength, toughness and recovery that a baseline human body could not reach, along with the costs: clothes and furniture that don't fit, stares, a body that eats and aches more. Physical mutation sets how hard the character hits and how much punishment they take; it does not grant energy powers, flight or telepathy unless a Powerset does. Anti-mutant fear lands hardest on mutants who cannot pass as human."
+    }
   }
 }

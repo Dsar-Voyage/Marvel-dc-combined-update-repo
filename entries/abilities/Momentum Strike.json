@@ -1,15 +1,24 @@
 {
   "Momentum Strike": {
-    "name": "Momentum Strike",
-    "bonus": 13,
-    "cooldown": 18,
-    "description": "Convert running velocity into a single kinetic strike that transfers approach momentum as bone-rattling force, staggering or repositioning a target. Cannot be initiated from standing still or on frictionless surfaces — no approach means no kinetic transfer. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Speed Force"
+    "id": "Momentum Strike",
+    "components": {
+      "Ability": {
+        "name": "Momentum Strike",
+        "bonus": 13,
+        "cooldown": 18,
+        "description": "Convert running velocity into a single kinetic strike that transfers approach momentum as bone-rattling force, staggering or repositioning a target. Cannot be initiated from standing still or on frictionless surfaces — no approach means no kinetic transfer. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Speed Force"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 484
       }
-    ]
+    }
   }
 }

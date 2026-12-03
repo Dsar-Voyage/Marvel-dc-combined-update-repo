@@ -1,0 +1,27 @@
+{
+  "ThWNsjM6": {
+    "id": "ThWNsjM6",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Accuser's Docket",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "On Hala, the first hearing in the Hall of Accusers is over and someone (the assigned advocate, another advocate, or the player by granted right) has formally agreed to argue the player's case. Not when the hearing is only scheduled, or an advocate has only been asked."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Accuser's Docket"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 304
+      }
+    }
+  }
+}

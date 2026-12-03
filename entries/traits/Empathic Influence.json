@@ -1,67 +1,76 @@
 {
   "Empathic Influence": {
-    "name": "Empathic Influence",
-    "skills": [
-      {
-        "skill": "persuasion",
-        "modifier": 6
+    "id": "Empathic Influence",
+    "components": {
+      "Trait": {
+        "name": "Empathic Influence",
+        "skills": [
+          {
+            "skill": "persuasion",
+            "modifier": 6
+          },
+          {
+            "skill": "deception",
+            "modifier": 4
+          },
+          {
+            "skill": "investigation",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          },
+          {
+            "skill": "counseling",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Emotional Read",
+          "Mood Spike"
+        ],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "focus"
+          },
+          {
+            "modifier": 5,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          },
+          {
+            "modifier": 1,
+            "attribute": "presence"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🎭 You sense and steer emotion directly, turning fear, trust, doubt, anger, or devotion into leverage you can actually use.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Empath Lens",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [
+          "psychic"
+        ],
+        "traitNarrativeEffects": "Empathy reads as weather moving through a room — dread arriving unexplained, grief soothed by proximity, a mob’s temperature dropping one degree at a time. Reading is passive and constant; influencing is a hand on the scale with fingerprints. Costs are bleed-through — other people’s feelings wearing the wielder like clothes — and the consent question under every calm. Psychic shields and sociopaths read as silence; crowds are an instrument and a riptide."
       },
-      {
-        "skill": "deception",
-        "modifier": 4
-      },
-      {
-        "skill": "investigation",
-        "modifier": 5
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
-      },
-      {
-        "skill": "counseling",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 648
       }
-    ],
-    "abilities": [
-      "Emotional Read",
-      "Mood Spike"
-    ],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "focus"
-      },
-      {
-        "modifier": 5,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      },
-      {
-        "modifier": 1,
-        "attribute": "presence"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🎭 You sense and steer emotion directly, turning fear, trust, doubt, anger, or devotion into leverage you can actually use.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Empath Lens",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [
-      "psychic"
-    ],
-    "traitNarrativeEffects": "Empathy reads as weather moving through a room — dread arriving unexplained, grief soothed by proximity, a mob’s temperature dropping one degree at a time. Reading is passive and constant; influencing is a hand on the scale with fingerprints. Costs are bleed-through — other people’s feelings wearing the wielder like clothes — and the consent question under every calm. Psychic shields and sociopaths read as silence; crowds are an instrument and a riptide."
+    }
   }
 }

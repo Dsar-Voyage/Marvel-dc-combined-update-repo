@@ -1,29 +1,38 @@
 {
   "Bonds: friend visit new day": {
-    "name": "Bonds: friend visit new day",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "dayNew",
-        "operator": "equals",
-        "value": true
+    "id": "Bonds: friend visit new day",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Bonds: friend visit new day",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "dayNew",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-boolean",
+            "key": "bvDone",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "bvDone",
+            "operator": "set",
+            "value": false
+          }
+        ],
+        "phase": "planning"
       },
-      {
-        "type": "read-boolean",
-        "key": "bvDone",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 835
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "bvDone",
-        "operator": "set",
-        "value": false
-      }
-    ],
-    "phase": "planning"
+    }
   }
 }

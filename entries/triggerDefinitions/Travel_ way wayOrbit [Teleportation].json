@@ -1,21 +1,30 @@
 {
   "Travel: way wayOrbit [Teleportation]": {
-    "name": "Travel: way wayOrbit [Teleportation]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Teleportation"
+    "id": "Travel: way wayOrbit [Teleportation]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayOrbit [Teleportation]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Teleportation"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayOrbit",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 914
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayOrbit",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

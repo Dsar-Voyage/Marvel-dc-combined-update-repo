@@ -1,25 +1,34 @@
 {
   "Echo Cache": {
-    "name": "Echo Cache",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Absorb incoming sonic attacks — what would be a debilitating resonance frequency becomes stored charge. Sonic Mastery converts that charge back into weaponized sound at controlled frequency, intensity, and precise targeting rather than a raw burst release. Sonic weapons become the fuel for sonic counterattacks. Stored sound degrades if held too long — resonance dissipates over time, meaning discharge must follow absorption within a short window to retain full potency. The combination does not work against attacks that are not sonic in origin; physical and energy impacts cannot be stored through this method.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Energy Absorption"
+    "id": "Echo Cache",
+    "components": {
+      "Ability": {
+        "name": "Echo Cache",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Absorb incoming sonic attacks — what would be a debilitating resonance frequency becomes stored charge. Sonic Mastery converts that charge back into weaponized sound at controlled frequency, intensity, and precise targeting rather than a raw burst release. Sonic weapons become the fuel for sonic counterattacks. Stored sound degrades if held too long — resonance dissipates over time, meaning discharge must follow absorption within a short window to retain full potency. The combination does not work against attacks that are not sonic in origin; physical and energy impacts cannot be stored through this method.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Energy Absorption"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Sonic Mastery"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Sonic Mastery"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 55
       }
-    ]
+    }
   }
 }

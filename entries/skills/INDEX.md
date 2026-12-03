@@ -1,4 +1,4 @@
-# skills: 184 entries (12.01)
+# skills: 184 entries (12.03)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -158,7 +158,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | spelunking | `spelunking` | [spelunking.json](<spelunking.json>) |
 | sports | `sports` | [sports.json](<sports.json>) |
 | stage_magic | `stage_magic` | [stage_magic.json](<stage_magic.json>) |
-| stamina | `stamina` | [stamina.json](<stamina.json>) |
+| stamina | `DkOf2JEs` | [DkOf2JEs.json](<DkOf2JEs.json>) |
 | starship_operations | `starship_operations` | [starship_operations.json](<starship_operations.json>) |
 | stealth | `stealth` | [stealth.json](<stealth.json>) |
 | strategy | `strategy` | [strategy.json](<strategy.json>) |

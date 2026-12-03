@@ -1,25 +1,34 @@
 {
   "Storm Heritage": {
-    "name": "Storm Heritage",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Your Asgardian body and storm mastery lock into alignment. Lightning hits with divine strength behind it and a frame built to absorb the recoil without breaking form. This is not adding electricity to a strike; it is bringing storm power into alignment with a warrior built to endure it. Costs more when storm conditions are absent or atmospheric charge is too low. Damage type: lightning.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Asgardian"
+    "id": "Storm Heritage",
+    "components": {
+      "Ability": {
+        "name": "Storm Heritage",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Your Asgardian body and storm mastery lock into alignment. Lightning hits with divine strength behind it and a frame built to absorb the recoil without breaking form. This is not adding electricity to a strike; it is bringing storm power into alignment with a warrior built to endure it. Costs more when storm conditions are absent or atmospheric charge is too low. Damage type: lightning.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "tvmgdKtS"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Lightning Control"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Lightning Control"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 425
       }
-    ]
+    }
   }
 }

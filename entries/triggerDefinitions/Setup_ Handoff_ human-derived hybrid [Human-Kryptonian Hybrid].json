@@ -1,31 +1,40 @@
 {
   "Setup: Handoff: human-derived hybrid [Human-Kryptonian Hybrid]": {
-    "name": "Setup: Handoff: human-derived hybrid [Human-Kryptonian Hybrid]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Human-Kryptonian Hybrid"
+    "id": "Setup: Handoff: human-derived hybrid [Human-Kryptonian Hybrid]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: Handoff: human-derived hybrid [Human-Kryptonian Hybrid]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "KdxB50PA"
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Human-Derived Hybrid"
+          },
+          {
+            "type": "game-tick",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "Human-Derived Hybrid"
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Human-Derived Hybrid"
-      },
-      {
-        "type": "game-tick",
-        "operator": "lessThanOrEqual",
-        "value": 2
+      "Template": {},
+      "Order": {
+        "order": 171
       }
-    ],
-    "effects": [
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "Human-Derived Hybrid"
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

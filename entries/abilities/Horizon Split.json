@@ -1,20 +1,29 @@
 {
   "Horizon Split": {
-    "name": "Horizon Split",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Tear a broader path through space for one decisive reposition, pursuit break, or impossible angle of attack.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Portal Walking"
+    "id": "Horizon Split",
+    "components": {
+      "Ability": {
+        "name": "Horizon Split",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Tear a broader path through space for one decisive reposition, pursuit break, or impossible angle of attack.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Portal Walking"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 295
       }
-    ]
+    }
   }
 }

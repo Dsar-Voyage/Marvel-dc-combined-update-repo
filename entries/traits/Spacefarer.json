@@ -1,62 +1,71 @@
 {
   "Spacefarer": {
-    "name": "Spacefarer",
-    "skills": [
-      {
-        "skill": "survival",
-        "modifier": 5
+    "id": "Spacefarer",
+    "components": {
+      "Trait": {
+        "name": "Spacefarer",
+        "skills": [
+          {
+            "skill": "survival",
+            "modifier": 5
+          },
+          {
+            "skill": "engineering",
+            "modifier": 5
+          },
+          {
+            "skill": "investigation",
+            "modifier": 5
+          },
+          {
+            "skill": "zero_g_operations",
+            "modifier": 5
+          },
+          {
+            "skill": "astrogation",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "focus"
+          },
+          {
+            "modifier": 5,
+            "resource": "stamina"
+          },
+          {
+            "modifier": 5,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "intellect"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🚀 Ships, stations, colonies and the long hauls between worlds raised you. Air systems, cramped quarters, strange cultures and technical emergencies feel like home; a stable, ordinary life is what feels foreign.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Rebreather Mask",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "The void is their commute — airlocks cycled by muscle memory, gravity treated as a local custom, ship systems diagnosed by hum. Show the spacer culture: mass and air counted instinctively, ports read like neighborhoods, planet-dwellers gently pitied. Emergencies follow drill order without panic. Dirt-side, they walk slightly wrong for a week and sleep badly under weather."
       },
-      {
-        "skill": "engineering",
-        "modifier": 5
-      },
-      {
-        "skill": "investigation",
-        "modifier": 5
-      },
-      {
-        "skill": "zero_g_operations",
-        "modifier": 5
-      },
-      {
-        "skill": "astrogation",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 139
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "focus"
-      },
-      {
-        "modifier": 5,
-        "resource": "stamina"
-      },
-      {
-        "modifier": 5,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "intellect"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🚀 Ships, stations, colonies and the long hauls between worlds raised you. Air systems, cramped quarters, strange cultures and technical emergencies feel like home; a stable, ordinary life is what feels foreign.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Rebreather Mask",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "The void is their commute — airlocks cycled by muscle memory, gravity treated as a local custom, ship systems diagnosed by hum. Show the spacer culture: mass and air counted instinctively, ports read like neighborhoods, planet-dwellers gently pitied. Emergencies follow drill order without panic. Dirt-side, they walk slightly wrong for a week and sleep badly under weather."
+    }
   }
 }

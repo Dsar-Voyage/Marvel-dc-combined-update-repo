@@ -1,18 +1,27 @@
 {
   "__generated_quest_progress__/Make It Ours": {
-    "name": "__generated_quest_progress__/Make It Ours",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story",
-        "query": "All three are finished on screen in the party's base: working power, working security or concealment (locks, alarms, cameras, wards or a hidden entrance), and at least one named working room the party built or installed. Not when any of the three is still planned, priced, half done or named as the next step."
+    "id": "__generated_quest_progress__/Make It Ours",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Make It Ours",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "All three are finished on screen in the party's base: working power, working security or concealment (locks, alarms, cameras, wards or a hidden entrance), and at least one named working room the party built or installed. Not when any of the three is still planned, priced, half done or named as the next step."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Make It Ours"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 435
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-progress",
-        "questId": "Make It Ours"
-      }
-    ]
+    }
   }
 }

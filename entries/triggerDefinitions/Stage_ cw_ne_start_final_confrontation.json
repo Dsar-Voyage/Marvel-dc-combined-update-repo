@@ -1,49 +1,58 @@
 {
   "Stage: cw_ne_start_final_confrontation": {
-    "name": "Stage: cw_ne_start_final_confrontation",
-    "recurring": false,
-    "conditions": [
-      {
-        "key": "civilWarActive",
-        "type": "read-boolean",
-        "value": true,
-        "operator": "equals"
+    "id": "Stage: cw_ne_start_final_confrontation",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: cw_ne_start_final_confrontation",
+        "recurring": false,
+        "conditions": [
+          {
+            "key": "civilWarActive",
+            "type": "read-boolean",
+            "value": true,
+            "operator": "equals"
+          },
+          {
+            "key": "civilWarStage",
+            "type": "read-string",
+            "value": "climax",
+            "operator": "equals"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "6"
+          }
+        ],
+        "effects": [
+          {
+            "type": "narrative-event-start",
+            "eventId": "cw_ne_final_confrontation"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "cw_ne_final_confrontation"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Face an old friend on the other side.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "key": "civilWarStage",
-        "type": "read-string",
-        "value": "climax",
-        "operator": "equals"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "6"
+      "Template": {},
+      "Order": {
+        "order": 298
       }
-    ],
-    "effects": [
-      {
-        "type": "narrative-event-start",
-        "eventId": "cw_ne_final_confrontation"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "cw_ne_final_confrontation"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Face an old friend on the other side.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

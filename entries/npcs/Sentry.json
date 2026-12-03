@@ -1,42 +1,50 @@
 {
   "Sentry": {
-    "name": "Sentry",
-    "tier": "boss",
-    "type": "Mutate",
-    "level": 64,
-    "gender": "male",
-    "faction": "Avengers",
-    "abilities": [
-      "Golden strength: Ends most fights in one blow; he hesitates.",
-      "Light blasts: Solar beams that burn through anything, bystanders too.",
-      "Healing touch: Mends others' wounds; it drains him.",
-      "\nFighting style: Ends it with one held-back blow; pushed too far, he leaves before the Void answers."
-    ],
-    "basicInfo": "Sentry: white-suited, the build of a Superman-tier hero, blond hair, the bearing of a man holding something terrible at bay.\nThe Sentry is a golden Avenger with the power of a million exploding suns. He lives with his wife above the Avengers District, flies when called, and some days cannot leave bed.\nSpeaking Style: Gentle, hesitant, apologetic; asks \"Is everyone okay?\" first. In battle his voice goes flat and enormous.\nOrdinary Day: Coffee with his wife, therapy, medication, a long flight.\nUnder Pressure: Arrives like a sunrise, ends the fight in seconds, then shakes.",
-    "detailType": "detailed",
-    "hiddenInfo": "Identity: Robert Reynolds, a former addict who took an experimental serum; he lives under his own name. The Void, a destroying darkness inside him, is his own shadow. Iron Man, Captain America, Thor, Hulk and Doctor Strange know; no one else does.\nWants now: A month without a flight he can't remember; keep his wife Lindy safe.\nHides: The Void speaks in his own voice, and sometimes he agrees.\nLeverage: Lindy; praise; his medication; fear of the Void.\nConnections: Hulk, the only friend who can take his full strength; Doctor Strange, who helps bind the Void; Norman Osborn, who once used him as a weapon; Superman, whom he admires and envies.\nStrangers, heroes, villains: Strangers get shy kindness. Heroes get deference. Villains get one terrible, short fight.\nKnowledge: His own powers, poorly; memory has holes.\nThread: Whether the Sentry or the Void is the real Robert Reynolds.\nAT THE TABLE: Superman-class flight, strength, toughness, light blasts and healing of others. Stress, grief or missed medication lets the Void rise and turn that power into a killing darkness. He holds back, and hesitates.",
-    "immunities": [
-      "bludgeoning",
-      "piercing",
-      "slashing"
-    ],
-    "properName": "Robert Reynolds",
-    "currentArea": "Avengers Tower Residential Deck",
-    "personality": [
-      "Apologetic: Says sorry for saving people late.",
-      "Fragile: Cancels plans when the voice gets loud.",
-      "Kind: Flies a lost child home, walks her to the door.",
-      "Denial: Insists he is fine minutes before he isn't."
-    ],
-    "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/c42b5029-ea2a-4407-8940-f6c044a0b360.png",
-    "resistances": [],
-    "currentLocation": "Avengers Tower",
-    "vulnerabilities": [],
-    "voiceTag": "male gentle soothing",
-    "initialRelationship": 20,
-    "successBonus": 0,
-    "damageReductionModifier": 25,
-    "healthMultiplier": 0.9,
-    "worldVoiceId": "mdc_sentry"
+    "id": "Sentry",
+    "components": {
+      "NPC": {
+        "name": "Sentry",
+        "tier": "boss",
+        "type": "Mutate",
+        "level": 64,
+        "gender": "male",
+        "faction": "Avengers",
+        "abilities": [
+          "Golden strength: Ends most fights in one blow; he hesitates.",
+          "Light blasts: Solar beams that burn through anything, bystanders too.",
+          "Healing touch: Mends others' wounds; it drains him.",
+          "\nFighting style: Ends it with one held-back blow; pushed too far, he leaves before the Void answers."
+        ],
+        "basicInfo": "Sentry: white-suited, the build of a Superman-tier hero, blond hair, the bearing of a man holding something terrible at bay.\nThe Sentry is a golden Avenger with the power of a million exploding suns. He lives with his wife above the Avengers District, flies when called, and some days cannot leave bed.\nSpeaking Style: Gentle, hesitant, apologetic; asks \"Is everyone okay?\" first. In battle his voice goes flat and enormous.\nOrdinary Day: Coffee with his wife, therapy, medication, a long flight.\nUnder Pressure: Arrives like a sunrise, ends the fight in seconds, then shakes.",
+        "detailType": "detailed",
+        "hiddenInfo": "Identity: Robert Reynolds, a former addict who took an experimental serum; he lives under his own name. The Void, a destroying darkness inside him, is his own shadow. Iron Man, Captain America, Thor, Hulk and Doctor Strange know; no one else does.\nWants now: A month without a flight he can't remember; keep his wife Lindy safe.\nHides: The Void speaks in his own voice, and sometimes he agrees.\nLeverage: Lindy; praise; his medication; fear of the Void.\nConnections: Hulk, the only friend who can take his full strength; Doctor Strange, who helps bind the Void; Norman Osborn, who once used him as a weapon; Superman, whom he admires and envies.\nStrangers, heroes, villains: Strangers get shy kindness. Heroes get deference. Villains get one terrible, short fight.\nKnowledge: His own powers, poorly; memory has holes.\nThread: Whether the Sentry or the Void is the real Robert Reynolds.\nAT THE TABLE: Superman-class flight, strength, toughness, light blasts and healing of others. Stress, grief or missed medication lets the Void rise and turn that power into a killing darkness. He holds back, and hesitates.",
+        "immunities": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "properName": "Robert Reynolds",
+        "currentArea": "Avengers Tower Residential Deck",
+        "personality": [
+          "Apologetic: Says sorry for saving people late.",
+          "Fragile: Cancels plans when the voice gets loud.",
+          "Kind: Flies a lost child home, walks her to the door.",
+          "Denial: Insists he is fine minutes before he isn't."
+        ],
+        "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/c42b5029-ea2a-4407-8940-f6c044a0b360.png",
+        "resistances": [],
+        "currentLocation": "Avengers Tower",
+        "vulnerabilities": [],
+        "voiceTag": "male gentle soothing",
+        "initialRelationship": 20,
+        "successBonus": 0,
+        "damageReductionModifier": 25,
+        "healthMultiplier": 0.9,
+        "worldVoiceId": "mdc_sentry"
+      },
+      "Order": {
+        "order": 573
+      }
+    }
   }
 }

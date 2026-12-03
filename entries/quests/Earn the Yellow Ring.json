@@ -1,16 +1,25 @@
 {
   "Earn the Yellow Ring": {
-    "name": "Earn the Yellow Ring",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The Sinestro Corps will not trust you without proof that you can turn fear into order instead of flinching away from it.",
-    "mainObjective": "Prove you can weaponize fear for the Sinestro Corps",
-    "questLocation": "Anti-Matter Citadel",
-    "questStatement": "Prove you can weaponize fear strongly enough to be entrusted with a yellow ring.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The trial is over: the player has proven they can weaponize fear to the Corps’ satisfaction, or failed the demonstration decisively in front of them."
-    },
-    "status": "hidden"
+    "id": "Earn the Yellow Ring",
+    "components": {
+      "Quest": {
+        "name": "Earn the Yellow Ring",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The Sinestro Corps will not trust you without proof that you can turn fear into order instead of flinching away from it.",
+        "mainObjective": "Prove you can weaponize fear for the Sinestro Corps",
+        "questLocation": "Anti-Matter Citadel",
+        "questStatement": "Prove you can weaponize fear strongly enough to be entrusted with a yellow ring.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The trial is over: the player has proven they can weaponize fear to the Corps’ satisfaction, or failed the demonstration decisively in front of them."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 97
+      }
+    }
   }
 }

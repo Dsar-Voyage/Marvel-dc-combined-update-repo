@@ -1,15 +1,24 @@
 {
   "Portal Thread": {
-    "name": "Portal Thread",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Open a narrow spatial seam for short-range repositioning, extraction, object transfer, or a brief magical escape route.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Arcane Sorcery"
+    "id": "Portal Thread",
+    "components": {
+      "Ability": {
+        "name": "Portal Thread",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Open a narrow spatial seam for short-range repositioning, extraction, object transfer, or a brief magical escape route.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Arcane Sorcery"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 320
       }
-    ]
+    }
   }
 }

@@ -1,58 +1,67 @@
 {
   "Off-Grid Survivalist": {
-    "name": "Off-Grid Survivalist",
-    "skills": [
-      {
-        "skill": "survival",
-        "modifier": 5
+    "id": "Off-Grid Survivalist",
+    "components": {
+      "Trait": {
+        "name": "Off-Grid Survivalist",
+        "skills": [
+          {
+            "skill": "survival",
+            "modifier": 5
+          },
+          {
+            "skill": "athletics",
+            "modifier": 4
+          },
+          {
+            "skill": "investigation",
+            "modifier": 5
+          },
+          {
+            "skill": "tracking",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "stamina"
+          },
+          {
+            "modifier": 5,
+            "resource": "focus"
+          },
+          {
+            "modifier": 5,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🏕️ You grew up, or spent years, outside ordinary systems. Practical know-how and self-sufficiency kept you going, along with a deep distrust of living dependent on anyone else.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Survival Kit",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "They opted out and learned what that costs — water hauled, power rationed, food a project with seasons. Show the competence: repairs improvised, land read like text, systems distrusted on principle and understood in detail. Cities feel like dependency with better lighting. Their paranoia is annoying right up until the infrastructure fails, at which point they become the plan."
       },
-      {
-        "skill": "athletics",
-        "modifier": 4
-      },
-      {
-        "skill": "investigation",
-        "modifier": 5
-      },
-      {
-        "skill": "tracking",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 750
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "stamina"
-      },
-      {
-        "modifier": 5,
-        "resource": "focus"
-      },
-      {
-        "modifier": 5,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🏕️ You grew up, or spent years, outside ordinary systems. Practical know-how and self-sufficiency kept you going, along with a deep distrust of living dependent on anyone else.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Survival Kit",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "They opted out and learned what that costs — water hauled, power rationed, food a project with seasons. Show the competence: repairs improvised, land read like text, systems distrusted on principle and understood in detail. Cities feel like dependency with better lighting. Their paranoia is annoying right up until the infrastructure fails, at which point they become the plan."
+    }
   }
 }

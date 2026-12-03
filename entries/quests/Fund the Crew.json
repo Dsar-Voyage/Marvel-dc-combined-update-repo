@@ -1,16 +1,25 @@
 {
   "Fund the Crew": {
-    "name": "Fund the Crew",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A fresh villain group without money, leverage, or inventory does not stay fresh for long; the crew needs a real score immediately.",
-    "mainObjective": "Secure a first real payday in Gotham City",
-    "questLocation": "Gotham City",
-    "questStatement": "Hit the Gotham opportunity, secure operating cash, and find out who else expected to profit from it.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The score is done: the crew has its first real payday in hand, or the job collapsed and everyone knows it."
-    },
-    "status": "hidden"
+    "id": "Fund the Crew",
+    "components": {
+      "Quest": {
+        "name": "Fund the Crew",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A fresh villain group without money, leverage, or inventory does not stay fresh for long; the crew needs a real score immediately.",
+        "mainObjective": "Secure a first real payday in Gotham City",
+        "questLocation": "Gotham City",
+        "questStatement": "Hit the Gotham opportunity, secure operating cash, and find out who else expected to profit from it.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The score is done: the crew has its first real payday in hand, or the job collapsed and everyone knows it."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 15
+      }
+    }
   }
 }

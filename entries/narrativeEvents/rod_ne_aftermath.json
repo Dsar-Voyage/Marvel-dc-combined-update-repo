@@ -1,30 +1,39 @@
 {
   "rod_ne_aftermath": {
-    "beats": "The engine is silent, and the world counts what it kept. Latveria still stands, its streets swept, its workers home or mourned, and Doctor Doom has not taken off the mask. Show what the ending left behind: if the engine ran under Doom, remade streets still stand in Latveria and its neighbors, half the world calls him a visionary, and the governments that refused him keep their seats and their fear; if it broke, the remaking stopped where it stood, some of it undone at a price someone paid, and Doom blames Reed Richards for every life his order would have saved; if it ran in other hands, those hands are already being asked what else it can do. In Vlatava, people live in streets they did not choose and argue about whether to tear them down. Unless someone takes it on, those questions are answered in Castle Doom and in the world's capitals without the party.\n\nOne concrete choice belongs only to those who were there at the end: a remade street to keep or tear down, a piece of the engine to keep or destroy, testimony at a hearing about what Doom did and what he offered, or a private word with Doom himself. A hero or team party is asked to stand for one of those choices in public. An agency or government party holds a signature. A civilian or street-level party carries the testimony. A party elsewhere hears of it and can come to the hearing.\n\nThe event is complete when the party has taken on one lasting consequence of the Reign of Doom, in a form the world will keep referring back to.",
-    "title": "What Doom Leaves",
-    "targetTurns": 20,
-    "onCompleteEffects": [
-      {
-        "key": "rod_ne_aftermathDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
+    "id": "rod_ne_aftermath",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "The engine is silent, and the world counts what it kept. Latveria still stands, its streets swept, its workers home or mourned, and Doctor Doom has not taken off the mask. Show what the ending left behind: if the engine ran under Doom, remade streets still stand in Latveria and its neighbors, half the world calls him a visionary, and the governments that refused him keep their seats and their fear; if it broke, the remaking stopped where it stood, some of it undone at a price someone paid, and Doom blames Reed Richards for every life his order would have saved; if it ran in other hands, those hands are already being asked what else it can do. In Vlatava, people live in streets they did not choose and argue about whether to tear them down. Unless someone takes it on, those questions are answered in Castle Doom and in the world's capitals without the party.\n\nOne concrete choice belongs only to those who were there at the end: a remade street to keep or tear down, a piece of the engine to keep or destroy, testimony at a hearing about what Doom did and what he offered, or a private word with Doom himself. A hero or team party is asked to stand for one of those choices in public. An agency or government party holds a signature. A civilian or street-level party carries the testimony. A party elsewhere hears of it and can come to the hearing.\n\nThe event is complete when the party has taken on one lasting consequence of the Reign of Doom, in a form the world will keep referring back to.",
+        "title": "What Doom Leaves",
+        "targetTurns": 20,
+        "onCompleteEffects": [
+          {
+            "key": "rod_ne_aftermathDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "The Reign of Doom is over. Follow up on the people and the places it changed.",
+            "source": "objective"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Reign of Doom",
+            "objectiveId": "b3punC36"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Reign of Doom",
+            "objectiveId": "b3punC36"
+          }
+        ]
       },
-      {
-        "type": "party-next-step-set",
-        "text": "The Reign of Doom is over. Follow up on the people and the places it changed.",
-        "source": "objective"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Reign of Doom",
-        "objectiveId": "after"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Reign of Doom",
-        "objectiveId": "after"
+      "Template": {},
+      "Order": {
+        "order": 73
       }
-    ]
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Ferro Assembly": {
-    "name": "Ferro Assembly",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Use magnetic force to direct and assemble engineered components remotely, building equipment without physical contact at combat speed, or seizing and disabling machines in the environment simultaneously. A gadgeteer who controls metal does not need a workbench. Works poorly in non-metallic or ceramic-dominant spaces where the magnetic advantage disappears entirely.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Magnetic Control"
+    "id": "Ferro Assembly",
+    "components": {
+      "Ability": {
+        "name": "Ferro Assembly",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Use magnetic force to direct and assemble engineered components remotely, building equipment without physical contact at combat speed, or seizing and disabling machines in the environment simultaneously. A gadgeteer who controls metal does not need a workbench. Works poorly in non-metallic or ceramic-dominant spaces where the magnetic advantage disappears entirely.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Magnetic Control"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gadgeteer"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "engineering"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gadgeteer"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "engineering"
+      "Template": {},
+      "Order": {
+        "order": 380
       }
-    ]
+    }
   }
 }

@@ -1,130 +1,48 @@
 {
   "The Underworld": {
-    "x": 0,
-    "y": 0,
-    "name": "The Underworld",
-    "radius": 1,
-    "region": "River Styx Shore",
-    "factions": [
-      "The Olympians"
-    ],
-    "detailType": "detailed",
-    "complexityType": "complex",
-    "npcLevelRange": {
-      "min": 15,
-      "max": 66
-    },
-    "basicInfo": "The seat and the whole machinery of the Greek realm of the dead: a crossing, a receiving country, a court, a reward, and a prison, in that order and in that direction. It is administered rather than ruled, and the administration is very old and very good at itself.\n\n## LAYOUT\nA black river with a single sanctioned crossing and a ferryman who takes payment before conversation, gray fields beyond it that go on past any horizon, a court of dark polished stone where the dead are judged and the living are received, a bright walled country kept for the honored, and beneath everything a sealed deep that the court does not discuss.\n\n## WHO IS HERE\nThe dead, the court's household and clerks, judges, the ferryman, the honored in Elysium, and occasionally the living — invited, trespassing, or newly and unhappily eligible. Everyone employed here is competent and unhurried.\n\n## ACCESS\nThe crossing is the only sanctioned way in. Every other route is known, watched, and treated as a matter to be explained rather than punished on sight. Leaving requires a separate permission from the one that let you in.",
-    "hiddenInfo": "## SITUATION\nThe court is exact, not evil. The dead are not tormented by default. Hades holds the Court of Dis and keeps every rule he has ever made, because the border holds by consent. Persephone holds Elysium. Agents of other death-powers, Hela's Hel or Mephisto's Hell-dimension among them, are noticed the moment they reach in, and there is no treaty with any of them.\n\n## SECRET\nSouls in the Asphodel Fields were never judged, left over from the centuries when intake was understaffed. A clerk's correction sheet lists them by decade of arrival, and the clerk has been correcting them one at a time without telling the court.\n\n## PEOPLE\n- The Styx Crossing: the ferryman, who takes payment before conversation.\n- The Court of Dis: Hades, his judges and clerks.\n- Elysium: Persephone and the honored dead.\n- Asphodel Fields: the dead in vast numbers.\n\n## HOOKS\n- A living visitor arrives without the toll and is asked what else they carry.\n- A soul in Asphodel asks a visitor to find out why it was never judged.\n- Something below the seal of The Sealed Deep answers a question nobody asked it.\n\n## REGIONAL MAP PLACEMENT\nThe Underworld lies in River Styx Shore, on the map of The Underworld.",
-    "areas": {
-      "The Styx Crossing": {
-        "paths": [
-          "Asphodel Fields"
+    "id": "The Underworld",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "The Underworld",
+        "radius": 1,
+        "region": "River Styx Shore",
+        "factions": [
+          "The Olympians"
         ],
-        "description": "A shore of wet black stone where a river arrives without sound and leaves the same way. The water is genuinely black rather than dark, takes no reflection, and is cold enough at a distance to make the living step back without deciding to. A single flat-bottomed ferry works the crossing on a schedule nobody has ever seen written down. The ferryman takes payment first and talks afterwards, and he is owed by a startling number of people who assumed otherwise. The near bank holds a queue that does not push, and a long line of small offerings left by the living at the waterline — coins, mostly, and older things underneath. Oaths sworn over this water bind harder than oaths sworn anywhere above it, which is why the Font of Oaths on Olympus is fed from here.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/generated_content/0/images/area_images/ce294e17-8672-4b5e-b534-87fd7e0514a1.png"
-          }
-        }
-      },
-      "Asphodel Fields": {
-        "paths": [
-          "The Styx Crossing",
-          "The Court of Dis",
-          "Elysium"
-        ],
-        "description": "Grey grass to every horizon under a grey sky with no sun in it and no shadow beneath anything. The scale is the point: the fields do not end, and the dead standing in them are neither suffering nor content but simply present, in numbers that stop being comprehensible after the first minute. They are not hostile. Most will answer a question, and a few will answer it well, and the difficulty is that the ones worth asking are indistinguishable from the rest until they have been asked. Paths worn into the grass lead toward the court and the bright country, kept by use rather than construction. The living are conspicuous here — colour, breath, and noise all read at a distance.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/generated_content/0/images/area_images/c73df16f-ea4b-42af-b616-ddd22a48b3ec.png"
-          }
-        }
-      },
-      "The Court of Dis": {
-        "paths": [
-          "Asphodel Fields",
-          "Elysium",
-          "The Sealed Deep"
-        ],
-        "description": "A hall of dark polished stone built at the scale of an institution rather than a throne room, with the acoustics of a place designed for one voice to be heard clearly by everyone. Judges sit at a long bench with the ledger open in front of them, and clerks move between the bench and the shelved record without hurrying. The throne is present and usually empty; the work is done below it. Petitioners — dead and occasionally living — wait in marked places and are called in order. Rulings are read aloud, entered, and not revisited. Nothing here is decorated to intimidate, which is most of why it does.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/generated_content/0/images/area_images/5a95753e-f0f9-406a-add3-b07c3e95d7d3.png"
-          }
-        }
-      },
-      "Elysium": {
-        "paths": [
-          "Asphodel Fields",
-          "The Court of Dis"
-        ],
-        "description": "Elysium is a walled country with its own light, warmer than anywhere above the river and brighter than the sky over the fields. Olive groves, still water and worked stone in good repair surround the honoured dead living at ease in a place deliberately built to be worth the trouble of earning. Conversation and slow music carry between the groves. Amazons are here in numbers, which surprises visitors who assumed Themyscira kept its own dead. Nobody in Elysium is bored and nobody wants to leave, and the living take a while to place why that unsettles them. The wall has a gate and the gate has a list.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/generated_content/0/images/area_images/b7d05f92-cd4b-4c0e-8ef6-7f35332ac1cd.png"
-          }
-        }
-      },
-      "The Sealed Deep": {
-        "paths": [
-          "The Court of Dis"
-        ],
-        "description": "A shaft below the court closed by a seal that is simultaneously a door, a legal instrument, and a piece of engineering, maintained continuously and inspected on a schedule. What is held below is old, was put there by authority rather than by victory, and is described in the record only by case number. The air near the seal is warmer than anywhere else in the realm and moves slightly when nothing should be moving it. Staff assigned here are long-serving, unbothered, and completely unwilling to speculate. It is not a dungeon and there is nothing here to clear; it is a custody arrangement that has held for a very long time and everyone intends it to keep holding.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "https://images.aidungeon.com/generated_content/0/images/area_images/a8fbf53a-05eb-4e68-9135-ca55b9c4b92d.png"
-          }
-        }
-      }
-    },
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "detailType": "detailed",
+        "complexityType": "complex",
+        "npcLevelRange": {
+          "min": 15,
+          "max": 66
         },
-        "imageUrl": "https://images.aidungeon.com/generated_content/0/images/location_images/aba63c5e-821a-4d0e-8ad7-4492cd44d9d7.png"
+        "basicInfo": "The seat and the whole machinery of the Greek realm of the dead: a crossing, a receiving country, a court, a reward, and a prison, in that order and in that direction. It is administered rather than ruled, and the administration is very old and very good at itself.\n\n## LAYOUT\nA black river with a single sanctioned crossing and a ferryman who takes payment before conversation, gray fields beyond it that go on past any horizon, a court of dark polished stone where the dead are judged and the living are received, a bright walled country kept for the honored, and beneath everything a sealed deep that the court does not discuss.\n\n## WHO IS HERE\nThe dead, the court's household and clerks, judges, the ferryman, the honored in Elysium, and occasionally the living — invited, trespassing, or newly and unhappily eligible. Everyone employed here is competent and unhurried.\n\n## ACCESS\nThe crossing is the only sanctioned way in. Every other route is known, watched, and treated as a matter to be explained rather than punished on sight. Leaving requires a separate permission from the one that let you in.",
+        "hiddenInfo": "## SITUATION\nThe court is exact, not evil. The dead are not tormented by default. Hades holds the Court of Dis and keeps every rule he has ever made, because the border holds by consent. Persephone holds Elysium. Agents of other death-powers, Hela's Hel or Mephisto's Hell-dimension among them, are noticed the moment they reach in, and there is no treaty with any of them.\n\n## SECRET\nSouls in the Asphodel Fields were never judged, left over from the centuries when intake was understaffed. A clerk's correction sheet lists them by decade of arrival, and the clerk has been correcting them one at a time without telling the court.\n\n## PEOPLE\n- The Styx Crossing: the ferryman, who takes payment before conversation.\n- The Court of Dis: Hades, his judges and clerks.\n- Elysium: Persephone and the honored dead.\n- Asphodel Fields: the dead in vast numbers.\n\n## HOOKS\n- A living visitor arrives without the toll and is asked what else they carry.\n- A soul in Asphodel asks a visitor to find out why it was never judged.\n- Something below the seal of The Sealed Deep answers a question nobody asked it.\n\n## REGIONAL MAP PLACEMENT\nThe Underworld lies in River Styx Shore, on the map of The Underworld.",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "https://images.aidungeon.com/generated_content/0/images/location_images/aba63c5e-821a-4d0e-8ad7-4492cd44d9d7.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "The Styx Crossing": true,
+          "Asphodel Fields": true,
+          "The Court of Dis": true,
+          "Elysium": true,
+          "The Sealed Deep": true
+        }
+      },
+      "Order": {
+        "order": 251
       }
-    },
-    "initialKnown": false
+    }
   }
 }

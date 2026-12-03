@@ -1,22 +1,30 @@
 {
   "Gulf of Oman Coast": {
-    "name": "Gulf of Oman Coast",
-    "basicInfo": "Rust-colored limestone cliffs, gravel wadis, and jagged fjords drop straight into the warm, bottle-green waters of the Gulf of Oman under a bright, hazy sky. Supertankers, traditional wooden dhows, and coalition naval frigates crowd the strategic sea lane while radar stations watch from the baking headlands. Coastal ports smell of diesel, dried fish, and hot stone as helicopters clatter between offshore platforms.",
-    "realm": "Earth",
-    "x": 3,
-    "y": 1,
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0fa1469b-cd65-491c-83f0-603c0697466e.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "Gulf of Oman Coast",
+    "components": {
+      "Region": {
+        "name": "Gulf of Oman Coast",
+        "basicInfo": "Rust-colored limestone cliffs, gravel wadis, and jagged fjords drop straight into the warm, bottle-green waters of the Gulf of Oman under a bright, hazy sky. Supertankers, traditional wooden dhows, and coalition naval frigates crowd the strategic sea lane while radar stations watch from the baking headlands. Coastal ports smell of diesel, dried fish, and hot stone as helicopters clatter between offshore platforms.",
+        "realm": "Earth",
+        "x": 3,
+        "y": 1,
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0fa1469b-cd65-491c-83f0-603c0697466e.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 111
       }
-    },
-    "initialKnown": true
+    }
   }
 }

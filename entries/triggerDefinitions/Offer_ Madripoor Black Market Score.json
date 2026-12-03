@@ -1,48 +1,57 @@
 {
   "Offer: Madripoor Black Market Score": {
-    "name": "Offer: Madripoor Black Market Score",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Madripoor"
+    "id": "Offer: Madripoor Black Market Score",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: Madripoor Black Market Score",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Madripoor"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Madripoor Black Market Score",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "offerTok",
+            "operator": "regex",
+            "value": "^(1|4|7)$"
+          },
+          {
+            "type": "read-string",
+            "key": "lanes",
+            "operator": "regex",
+            "value": "\\|(gray\\-market|villain|street)\\|"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A harbor fence brings the party a tip now, in this scene: a message says a shipment of unusual tech just moved through Madripoor's harbor and the seller has no idea what it is. The ask is to find the shipment and identify it before someone more capable does. The work is in Madripoor. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Madripoor Black Market Score"
+          },
+          {
+            "type": "write-string",
+            "key": "offerTok",
+            "operator": "set",
+            "value": ""
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Madripoor Black Market Score",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "read-string",
-        "key": "offerTok",
-        "operator": "regex",
-        "value": "^(1|4|7)$"
-      },
-      {
-        "type": "read-string",
-        "key": "lanes",
-        "operator": "regex",
-        "value": "\\|(gray\\-market|villain|street)\\|"
+      "Template": {},
+      "Order": {
+        "order": 618
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A harbor fence brings the party a tip now, in this scene: a message says a shipment of unusual tech just moved through Madripoor's harbor and the seller has no idea what it is. The ask is to find the shipment and identify it before someone more capable does. The work is in Madripoor. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Madripoor Black Market Score"
-      },
-      {
-        "type": "write-string",
-        "key": "offerTok",
-        "operator": "set",
-        "value": ""
-      }
-    ]
+    }
   }
 }

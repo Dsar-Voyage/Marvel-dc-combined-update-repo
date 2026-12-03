@@ -1,31 +1,40 @@
 {
   "Stage quests: snapState snapped": {
-    "name": "Stage quests: snapState snapped",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "snapState",
-        "operator": "equals",
-        "value": "snapped"
+    "id": "Stage quests: snapState snapped",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage quests: snapState snapped",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "snapState",
+            "operator": "equals",
+            "value": "snapped"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Five Years Gone",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Someone who knew the party before the snap recognizes them on the street and asks them to come see what five years changed, who survived and what needs to happen next. Every one of those years shows on the person's face. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Five Years Gone"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Five Years Gone",
-        "operator": "equals",
-        "value": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 375
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Someone who knew the party before the snap recognizes them on the street and asks them to come see what five years changed, who survived and what needs to happen next. Every one of those years shows on the person's face. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Five Years Gone"
-      }
-    ]
+    }
   }
 }

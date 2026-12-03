@@ -1,184 +1,60 @@
 {
   "Qurac": {
-    "x": 0,
-    "y": 25,
-    "name": "Qurac",
-    "areas": {
-      "State Plaza": {
-        "paths": [
-          "Command District",
-          "Old Caravan Quarter",
-          "Outer Barricades"
+    "id": "Qurac",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 25,
+        "name": "Qurac",
+        "radius": 1,
+        "region": "Middle East and Egyptian Mystic Corridor",
+        "factions": [
+          "Brotherhood of Evil"
         ],
-        "description": "A rigid civic center of ministry towers, military statuary, parade space and centralized state symbolism. Pale stone paving stretches between concrete ministries, with bronze soldiers on plinths and flagpoles in ranks. Speakers on the light poles carry state radio over the glare. Soldiers drill here on parade days, and civilians cross quickly.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/2db48885-8b22-488c-aa79-66dd58073c65.png"
-          }
-        }
-      },
-      "Air Defense Road": {
-        "paths": [
-          "Foreign Compound Row",
-          "Residential Belt"
+        "basicInfo": "A militarized desert state of hard borders, internal pressure, state authority, and long regional memory. Qurac carries itself like a nation under permanent readiness, with central districts built for command and symbolic unity while outer districts reveal the strain of policing, nationalism, and the fear that a softer posture would invite intervention.\n\n## LAYOUT\nA militarized desert state of hard borders, state authority, and internal pressure held down rather than resolved. Government districts are fortified. Rural areas are neglected.\n\n## WHO IS HERE\nState officials, military, security services, and a population managing a great deal of unspoken tension. Regional grievances are long-standing and specific.\n\n## ACCESS\nDocumented entry with approval, and movement is monitored. Border regions are militarized.\n\n## WHAT YOU CAN DO HERE\nOperate in a state that watches. Contact opposition figures at real risk to them. Trace regional weapons movement. Discover the internal pressure is closer to the surface than the state believes.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nQurac's internal pressure is closer to the surface than the state believes. The Command District runs the country, but its foreign policy has been bought: Madame Rouge (Laura De Mille) of the Brotherhood of Evil lives in the Foreign Compound Row and trades weapons for safe harbor. Relics from Chronopolis are surfacing in the Old Caravan Quarter.\n\n## SECRET\nMadame Rouge pays the Air Defense Road crews to leave a radar gap open on certain nights for unmarked flights. A radar technician's overtime records match the nights exactly.\n\n## PEOPLE\n- Command District and State Plaza: officers, ministers, state media.\n- Foreign Compound Row: Madame Rouge under a borrowed face, foreign contractors, minders.\n- Old Caravan Quarter: an antiques dealer with impossible stock, tea sellers, opposition figures who meet at real risk.\n- Outer Barricades and Residential Belt: conscripts and families living with checkpoints.\n\n## HOOKS\n- A dealer sells a relic a priest swears was buried last week.\n- An opposition organizer needs a document carried past the barricades.\n\n## REGIONAL MAP PLACEMENT\nQurac lies in Middle East and Egyptian Mystic Corridor, on the world map of Earth.",
+        "visualTags": [
+          "desert capital",
+          "military avenues",
+          "fortified roadblocks",
+          "official statuary",
+          "stone arcades",
+          "heat shimmer",
+          "guard towers",
+          "sand-blown civic plazas"
         ],
-        "description": "A strategic route of depots, radar towers, maintenance yards and movement toward restricted state air infrastructure. The road runs straight across flat desert past fuel depots and trucks under camouflage netting. Radar dishes turn on their towers, and convoys grind past in plumes of dust. Drivers keep their phones out of sight at the checkpoints.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/cd4cdd1b-2b04-40d4-ba86-4fe20c0a7c80.png"
-          }
-        }
-      },
-      "Command District": {
-        "paths": [
-          "State Plaza",
-          "Foreign Compound Row",
-          "Outer Barricades"
-        ],
-        "description": "A highly secured government-military zone of planning rooms, armored compounds, signal posts and tightly layered authority. Blast walls and sandstone compounds sit behind repeated checkpoints, with antenna masts crowding the rooftops. Generators drone, and radios crackle at every guard post. Officers ride in armored cars even across the street.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/e1d6ed2e-1b3a-4aa2-8db3-284c20b3f277.png"
-          }
-        }
-      },
-      "Outer Barricades": {
-        "paths": [
-          "State Plaza",
-          "Command District",
-          "Residential Belt"
-        ],
-        "description": "A heavily militarized perimeter of checkpoints, fortified roads, convoy staging and the visible edge of state control. Concrete barriers, sandbagged posts and coiled wire funnel traffic into single lanes, with armored vehicles behind earth berms. Engines idle in long lines under the white sun. Conscripts check papers slowly, and the wait is part of the message.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/cdf521ee-753a-4edf-bc6d-d93fbc2fb317.png"
-          }
-        }
-      },
-      "Residential Belt": {
-        "paths": [
-          "Old Caravan Quarter",
-          "Air Defense Road",
-          "Outer Barricades"
-        ],
-        "description": "A large district of apartments, clinics, schools, local vendors and the practical civilian routines that continue beneath permanent tension. Sun-faded cream apartment blocks carry laundry on the balconies and tanks on the roofs. Schoolyards and pushcart vendors fill the streets with noise. Neighbours talk freely about prices and carefully about everything else.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/54248bf1-6a21-4038-9919-76b5af00631a.png"
-          }
-        }
-      },
-      "Old Caravan Quarter": {
-        "paths": [
-          "State Plaza",
-          "Residential Belt",
-          "Foreign Compound Row"
-        ],
-        "description": "A historic commercial district of trade lanes, arcades, workshops and older urban rhythms still beating beneath modern control. Vaulted brick arcades shade lanes of coppersmiths, weavers and spice stalls, lit by shafts of sun from the roof vents. Hammering rings under the vaults. Shopkeepers pour tea for serious buyers and haggle for an hour.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/28835348-f2fc-4799-bcb8-61a95a44d5d0.png"
-          }
-        }
-      },
-      "Foreign Compound Row": {
-        "paths": [
-          "Command District",
-          "Old Caravan Quarter",
-          "Air Defense Road"
-        ],
-        "description": "A guarded strip of embassies, aid offices, intelligence fronts and suspicious diplomacy under constant observation. High walls, blast barriers and flagpoles line one avenue, each compound with its own guards and cameras. Gate buzzers sound as diplomatic cars crawl through the checkpoints. Watchers sit in parked cars at both ends, and everyone on the row knows which cars.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/326f5859-fcd2-4b50-b1ff-ad1d011eb85a.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Middle East and Egyptian Mystic Corridor",
-    "factions": [
-      "Brotherhood of Evil"
-    ],
-    "basicInfo": "A militarized desert state of hard borders, internal pressure, state authority, and long regional memory. Qurac carries itself like a nation under permanent readiness, with central districts built for command and symbolic unity while outer districts reveal the strain of policing, nationalism, and the fear that a softer posture would invite intervention.\n\n## LAYOUT\nA militarized desert state of hard borders, state authority, and internal pressure held down rather than resolved. Government districts are fortified. Rural areas are neglected.\n\n## WHO IS HERE\nState officials, military, security services, and a population managing a great deal of unspoken tension. Regional grievances are long-standing and specific.\n\n## ACCESS\nDocumented entry with approval, and movement is monitored. Border regions are militarized.\n\n## WHAT YOU CAN DO HERE\nOperate in a state that watches. Contact opposition figures at real risk to them. Trace regional weapons movement. Discover the internal pressure is closer to the surface than the state believes.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nQurac's internal pressure is closer to the surface than the state believes. The Command District runs the country, but its foreign policy has been bought: Madame Rouge (Laura De Mille) of the Brotherhood of Evil lives in the Foreign Compound Row and trades weapons for safe harbor. Relics from Chronopolis are surfacing in the Old Caravan Quarter.\n\n## SECRET\nMadame Rouge pays the Air Defense Road crews to leave a radar gap open on certain nights for unmarked flights. A radar technician's overtime records match the nights exactly.\n\n## PEOPLE\n- Command District and State Plaza: officers, ministers, state media.\n- Foreign Compound Row: Madame Rouge under a borrowed face, foreign contractors, minders.\n- Old Caravan Quarter: an antiques dealer with impossible stock, tea sellers, opposition figures who meet at real risk.\n- Outer Barricades and Residential Belt: conscripts and families living with checkpoints.\n\n## HOOKS\n- A dealer sells a relic a priest swears was buried last week.\n- An opposition organizer needs a document carried past the barricades.\n\n## REGIONAL MAP PLACEMENT\nQurac lies in Middle East and Egyptian Mystic Corridor, on the world map of Earth.",
-    "visualTags": [
-      "desert capital",
-      "military avenues",
-      "fortified roadblocks",
-      "official statuary",
-      "stone arcades",
-      "heat shimmer",
-      "guard towers",
-      "sand-blown civic plazas"
-    ],
-    "npcLevelRange": {
-      "min": 3,
-      "max": 44
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 3,
+          "max": 44
         },
-        "imageUrl": "legacy/location_images/f66352cb-f9e5-4362-853c-4481b9a0d698.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/f66352cb-f9e5-4362-853c-4481b9a0d698.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "State Plaza": true,
+          "Air Defense Road": true,
+          "Command District": true,
+          "Outer Barricades": true,
+          "Residential Belt": true,
+          "Old Caravan Quarter": true,
+          "Foreign Compound Row": true
+        }
+      },
+      "Order": {
+        "order": 1
       }
-    },
-    "initialKnown": true
+    }
   }
 }

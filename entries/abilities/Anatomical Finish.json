@@ -1,20 +1,29 @@
 {
   "Anatomical Finish": {
-    "name": "Anatomical Finish",
-    "bonus": 11,
-    "cooldown": 20,
-    "description": "A finishing-intent strike targeting the specific structural point that ends the fight. Decisive when it lands clean. Requires committed setup position — cannot be improvised. Damage type: slashing.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Assassin's Doctrine"
+    "id": "Anatomical Finish",
+    "components": {
+      "Ability": {
+        "name": "Anatomical Finish",
+        "bonus": 11,
+        "cooldown": 20,
+        "description": "A finishing-intent strike targeting the specific structural point that ends the fight. Decisive when it lands clean. Requires committed setup position — cannot be improvised. Damage type: slashing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Assassin's Doctrine"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "martial_arts"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "martial_arts"
+      "Template": {},
+      "Order": {
+        "order": 617
       }
-    ]
+    }
   }
 }

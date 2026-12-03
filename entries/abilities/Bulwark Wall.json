@@ -1,15 +1,24 @@
 {
   "Bulwark Wall": {
-    "name": "Bulwark Wall",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Lift a sturdier barrier of packed earth or stone to block movement, shield allies, or reshape the battlefield.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Earth Control"
+    "id": "Bulwark Wall",
+    "components": {
+      "Ability": {
+        "name": "Bulwark Wall",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Lift a sturdier barrier of packed earth or stone to block movement, shield allies, or reshape the battlefield.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Earth Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 176
       }
-    ]
+    }
   }
 }

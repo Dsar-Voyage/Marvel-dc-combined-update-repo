@@ -1,15 +1,24 @@
 {
   "Grave Shroud": {
-    "name": "Grave Shroud",
-    "bonus": 15,
-    "cooldown": 16,
-    "description": "Wrap yourself in dead black light that muffles pain, deadens fear, and turns your presence into a walking bad omen.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Black Ring Bearer"
+    "id": "Grave Shroud",
+    "components": {
+      "Ability": {
+        "name": "Grave Shroud",
+        "bonus": 15,
+        "cooldown": 16,
+        "description": "Wrap yourself in dead black light that muffles pain, deadens fear, and turns your presence into a walking bad omen.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Black Ring Bearer"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 202
       }
-    ]
+    }
   }
 }

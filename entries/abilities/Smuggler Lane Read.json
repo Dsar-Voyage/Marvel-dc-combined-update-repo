@@ -1,24 +1,33 @@
 {
   "Smuggler Lane Read": {
-    "name": "Smuggler Lane Read",
-    "bonus": 18,
-    "cooldown": 16,
-    "description": "Recognize unofficial routes, port habits, patrol blind spots, cargo lies, and the kind of quiet that means someone is watching. Improves reading or using gray-market cosmic routes when the scene supports that knowledge.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Star-Route Sense"
+    "id": "Smuggler Lane Read",
+    "components": {
+      "Ability": {
+        "name": "Smuggler Lane Read",
+        "bonus": 18,
+        "cooldown": 16,
+        "description": "Recognize unofficial routes, port habits, patrol blind spots, cargo lies, and the kind of quiet that means someone is watching. Improves reading or using gray-market cosmic routes when the scene supports that knowledge.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Star-Route Sense"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "piloting"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 30,
-        "variable": "piloting"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 20
+      "Template": {},
+      "Order": {
+        "order": 770
       }
-    ]
+    }
   }
 }

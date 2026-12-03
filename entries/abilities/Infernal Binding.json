@@ -1,25 +1,34 @@
 {
   "Infernal Binding": {
-    "name": "Infernal Binding",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Two magical traditions that should not complement each other — ordered arcane law and chaos-adjacent demonic force — used together to trap something at their intersection. The binding is stronger than either tradition alone because it uses both frameworks simultaneously. Very hard to break from inside.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Arcane Sorcery"
+    "id": "Infernal Binding",
+    "components": {
+      "Ability": {
+        "name": "Infernal Binding",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Two magical traditions that should not complement each other — ordered arcane law and chaos-adjacent demonic force — used together to trap something at their intersection. The binding is stronger than either tradition alone because it uses both frameworks simultaneously. Very hard to break from inside.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Arcane Sorcery"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Demonic Sorcery"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "sorcery"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Demonic Sorcery"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "sorcery"
+      "Template": {},
+      "Order": {
+        "order": 565
       }
-    ]
+    }
   }
 }

@@ -1,40 +1,49 @@
 {
   "Door: knock darkseid_invasion": {
-    "name": "Door: knock darkseid_invasion",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "knockOK",
-        "operator": "equals",
-        "value": true
+    "id": "Door: knock darkseid_invasion",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Door: knock darkseid_invasion",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "knockOK",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "activeArc",
+            "operator": "equals",
+            "value": "knock:darkseid_invasion"
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "lessThanOrEqual",
+            "value": 231
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "go:darkseid_invasion"
+          },
+          {
+            "type": "write-boolean",
+            "key": "arcKnock",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "activeArc",
-        "operator": "equals",
-        "value": "knock:darkseid_invasion"
-      },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "lessThanOrEqual",
-        "value": 231
+      "Template": {},
+      "Order": {
+        "order": 247
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "go:darkseid_invasion"
-      },
-      {
-        "type": "write-boolean",
-        "key": "arcKnock",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

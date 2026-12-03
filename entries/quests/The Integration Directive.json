@@ -1,16 +1,25 @@
 {
   "The Integration Directive": {
-    "name": "The Integration Directive",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The Viltrumite directive requires you to live among humans, study them, form durable ties, and remain available to imperial authority.",
-    "mainObjective": "Complete the first integration report",
-    "questLocation": "Chicago",
-    "questStatement": "Establish a credible human life while deciding what your first report will say.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player has established a human life or cover and submitted, falsified, delayed, or rejected a meaningful Viltrumite report."
-    },
-    "status": "hidden"
+    "id": "The Integration Directive",
+    "components": {
+      "Quest": {
+        "name": "The Integration Directive",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The Viltrumite directive requires you to live among humans, study them, form durable ties, and remain available to imperial authority.",
+        "mainObjective": "Complete the first integration report",
+        "questLocation": "Chicago",
+        "questStatement": "Establish a credible human life while deciding what your first report will say.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has established a human life or cover and submitted, falsified, delayed, or rejected a meaningful Viltrumite report."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 172
+      }
+    }
   }
 }

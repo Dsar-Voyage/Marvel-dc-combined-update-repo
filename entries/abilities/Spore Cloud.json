@@ -1,15 +1,24 @@
 {
   "Spore Cloud": {
-    "name": "Spore Cloud",
-    "bonus": 13,
-    "cooldown": 18,
-    "description": "Release a targeted biological spore dispersal that disorients, blinds, or delivers contact compounds across a zone. Wind patterns, enclosed ventilation, and gas-filtering armor reduce spread and delivery effectiveness significantly.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Nature Control"
+    "id": "Spore Cloud",
+    "components": {
+      "Ability": {
+        "name": "Spore Cloud",
+        "bonus": 13,
+        "cooldown": 18,
+        "description": "Release a targeted biological spore dispersal that disorients, blinds, or delivers contact compounds across a zone. Wind patterns, enclosed ventilation, and gas-filtering armor reduce spread and delivery effectiveness significantly.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Nature Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 155
       }
-    ]
+    }
   }
 }

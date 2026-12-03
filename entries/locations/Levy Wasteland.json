@@ -1,16 +1,18 @@
 {
   "Levy Wasteland": {
-    "x": 0,
-    "y": 0,
-    "name": "Levy Wasteland",
-    "areas": {
-      "Ash Suburbs": {
-        "paths": [
-          "Abandoned Relief Depot",
-          "Dry Reservoir",
-          "Dimensional Scar"
-        ],
-        "description": "Rows of damaged homes beneath a gray sky, with burned lawns, smashed interiors, improvised traps and dangerously open sightlines. Ash banks against doors left open in a hurry, and the flat, faintly wrong light casts no clean shadow. Loose siding knocks in the wind. Tripwires guard a few driveways where someone held out longer than the rest.",
+    "id": "Levy Wasteland",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Levy Wasteland",
+        "radius": 18,
+        "region": "Levy's Wasteland Core",
+        "factions": [],
+        "basicInfo": "The remains of an inhabited reality, reachable only by dimensional transit. Ash suburbs stretch toward a ruined city core beneath a wrong-colored sky. A dry reservoir bed cuts through the middle distance, a collapsed transit hub marks where the population tried to leave, and a relief depot stands abandoned with its supplies still inside. The air is breathable, which is the most unsettling thing about it.\n\n## LAYOUT\nAsh suburbs stretching toward a ruined city core, a dry reservoir bed, a collapsed transit hub showing how many tried to leave at once, an abandoned relief depot with supplies still inside, and a dimensional scar.\n\n## WHO IS HERE\nNobody. Previous arrivals, their remains, and whatever adapted after the collapse.\n\n## ACCESS\nDimensional transit only, and neither safe nor consistent.\n\n## WHAT YOU CAN DO HERE\nSalvage from a depot that was never emptied. Read the transit hub. Study the scar and learn the collapse was inflicted. Find the route back before supplies run out.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThis reality died, and Angstrom Levy's rift-making killed it. Structures stand intact where they should be destroyed and destroyed where they should stand. There is no help, no resupply, and no reliable exit without the means that brought a party here. Time does not match the origin reality consistently, so a short expedition can cost weeks at home or the reverse. Anything encountered here arrived the same way the party did. This is one of the two rare crossings to other versions of this world.\n\n## SECRET\nThe Dimensional Scar's edges carry the same energy pattern as Levy's portals. The Collapsed Transit Hub has Levy's plans scratched into a wall by a variant who means to betray him.\n\n## PEOPLE\nRuined City Core: Flaxan-Armored Invincible, Mohawk Invincible, Omni-Invincible, Sinister Invincible, and Viltrumite Invincible, hostile variants Levy gathers for the Invincible War. They cannot leave without his portals and do not enter ordinary play before that war. Viltrumite Invincible is the strongest; Omni-Invincible insists he should lead.\n\n## HOOKS\n- The relief depot's supplies are vanishing, because someone else is eating them.\n- A variant offers a party the way home in exchange for help against Levy.\n\n## REGIONAL MAP PLACEMENT\nLevy Wasteland lies in Levy's Wasteland Core, on the map of Levy Wasteland.",
+        "complexityType": "complex",
         "images": {
           "establishingShot": {
             "crop": {
@@ -20,126 +22,22 @@
               },
               "zoom": 100
             },
-            "imageUrl": "legacy/area_images/ff2438f3-3d93-4f9e-9ced-2451e922d1bb.png"
+            "imageUrl": "legacy/location_images/da7bb21d-d6df-485e-8ecf-2af3a5a21ae2.png"
           }
-        }
-      },
-      "Dry Reservoir": {
-        "paths": [
-          "Collapsed Transit Hub",
-          "Ash Suburbs"
-        ],
-        "description": "A vast cracked basin littered with wreckage, exposed service tunnels and one of the few defensible open spaces. The mud has dried into pale plates under the off-colour sky, and boats lie where the water left them. Every step cracks loudly enough to carry. Old fire rings sit by the tunnel mouths, where concrete gives cover on three sides.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/7bc634df-4b1b-43dd-be94-3b8315d8a256.png"
-          }
-        }
-      },
-      "Dimensional Scar": {
-        "paths": [
-          "Ruined City Core",
-          "Ash Suburbs"
-        ],
-        "description": "A fractured plaza where unstable portal light reveals other skies, ruined streets and Angstrom Levy's discarded routes. A tall tear hangs above the paving, flickering through colours over stone that is glassed and buckled. It crackles like cooling metal, louder as it widens. Debris at its edge lies sorted into piles by earlier arrivals.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/fc44c04b-9992-4185-8b84-60dd7fdad30f.png"
-          }
-        }
-      },
-      "Ruined City Core": {
-        "paths": [
-          "Collapsed Transit Hub",
-          "Abandoned Relief Depot",
-          "Dimensional Scar"
-        ],
-        "description": "A canyon of hollow towers, burned vehicles, broken glass and streets cratered by repeated superhuman impacts. The towers are gutted to their frames, and dim, off-colour light barely reaches the street. Wind rattles loose panels on the empty floors. Body-shaped holes punch through several facades, all at different heights.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ca752e3f-b5d4-438f-812f-8efb11069c03.png"
-          }
-        }
-      },
-      "Collapsed Transit Hub": {
-        "paths": [
-          "Ruined City Core",
-          "Dry Reservoir"
-        ],
-        "description": "A sunken rail terminal of cracked concrete, flooded lower platforms, twisted signs and dark maintenance tunnels. The concourse roof came down in slabs, and dim light falls through onto drifts of abandoned luggage. Water drips steadily below. The ticket barriers are bent toward the trains, pushed by more people than they were built for.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/e6cbbc36-4c89-4f16-8659-36577bf51ff0.png"
-          }
-        }
-      },
-      "Abandoned Relief Depot": {
-        "paths": [
-          "Ruined City Core",
-          "Ash Suburbs"
-        ],
-        "description": "A stripped emergency warehouse with empty racks, dead generators, medical debris and old survivor barricades. The front aisles were emptied fast, but sealed pallets still stand behind the barricades at the back. Grimy skylights give a dim glow, and roof sheeting rattles overhead. Painted tallies on the office wall stop partway through a count.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/8b1cf24e-92f9-43a9-bb76-02ab8e0cb813.png"
-          }
-        }
-      }
-    },
-    "radius": 18,
-    "region": "Levy's Wasteland Core",
-    "factions": [],
-    "basicInfo": "The remains of an inhabited reality, reachable only by dimensional transit. Ash suburbs stretch toward a ruined city core beneath a wrong-colored sky. A dry reservoir bed cuts through the middle distance, a collapsed transit hub marks where the population tried to leave, and a relief depot stands abandoned with its supplies still inside. The air is breathable, which is the most unsettling thing about it.\n\n## LAYOUT\nAsh suburbs stretching toward a ruined city core, a dry reservoir bed, a collapsed transit hub showing how many tried to leave at once, an abandoned relief depot with supplies still inside, and a dimensional scar.\n\n## WHO IS HERE\nNobody. Previous arrivals, their remains, and whatever adapted after the collapse.\n\n## ACCESS\nDimensional transit only, and neither safe nor consistent.\n\n## WHAT YOU CAN DO HERE\nSalvage from a depot that was never emptied. Read the transit hub. Study the scar and learn the collapse was inflicted. Find the route back before supplies run out.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThis reality died, and Angstrom Levy's rift-making killed it. Structures stand intact where they should be destroyed and destroyed where they should stand. There is no help, no resupply, and no reliable exit without the means that brought a party here. Time does not match the origin reality consistently, so a short expedition can cost weeks at home or the reverse. Anything encountered here arrived the same way the party did. This is one of the two rare crossings to other versions of this world.\n\n## SECRET\nThe Dimensional Scar's edges carry the same energy pattern as Levy's portals. The Collapsed Transit Hub has Levy's plans scratched into a wall by a variant who means to betray him.\n\n## PEOPLE\nRuined City Core: Flaxan-Armored Invincible, Mohawk Invincible, Omni-Invincible, Sinister Invincible, and Viltrumite Invincible, hostile variants Levy gathers for the Invincible War. They cannot leave without his portals and do not enter ordinary play before that war. Viltrumite Invincible is the strongest; Omni-Invincible insists he should lead.\n\n## HOOKS\n- The relief depot's supplies are vanishing, because someone else is eating them.\n- A variant offers a party the way home in exchange for help against Levy.\n\n## REGIONAL MAP PLACEMENT\nLevy Wasteland lies in Levy's Wasteland Core, on the map of Levy Wasteland.",
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
         },
-        "imageUrl": "legacy/location_images/da7bb21d-d6df-485e-8ecf-2af3a5a21ae2.png"
+        "initialKnown": false,
+        "areas": {
+          "Ash Suburbs": true,
+          "Dry Reservoir": true,
+          "Dimensional Scar": true,
+          "Ruined City Core": true,
+          "Collapsed Transit Hub": true,
+          "Abandoned Relief Depot": true
+        }
+      },
+      "Order": {
+        "order": 133
       }
-    },
-    "initialKnown": false
+    }
   }
 }

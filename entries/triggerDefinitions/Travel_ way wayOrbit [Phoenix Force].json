@@ -1,21 +1,30 @@
 {
   "Travel: way wayOrbit [Phoenix Force]": {
-    "name": "Travel: way wayOrbit [Phoenix Force]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Phoenix Force"
+    "id": "Travel: way wayOrbit [Phoenix Force]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayOrbit [Phoenix Force]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Phoenix Force"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayOrbit",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 916
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayOrbit",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

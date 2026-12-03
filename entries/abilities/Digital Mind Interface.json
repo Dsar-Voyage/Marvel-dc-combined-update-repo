@@ -1,25 +1,34 @@
 {
   "Digital Mind Interface": {
-    "name": "Digital Mind Interface",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "A Coluan's extreme analytical capacity applied to psionic technique produces structured, deeply invasive mental work: patterns read faster, defenses modeled in real time, pressure applied at the logical weak point rather than broadcast broadly. Vulnerable to irrational thought patterns that do not behave as systems, which a purely logical mind finds genuinely difficult to counter.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Coluan"
+    "id": "Digital Mind Interface",
+    "components": {
+      "Ability": {
+        "name": "Digital Mind Interface",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "A Coluan's extreme analytical capacity applied to psionic technique produces structured, deeply invasive mental work: patterns read faster, defenses modeled in real time, pressure applied at the logical weak point rather than broadcast broadly. Vulnerable to irrational thought patterns that do not behave as systems, which a purely logical mind finds genuinely difficult to counter.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "qiBZmnoW"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Psionics"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "psionics"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Psionics"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "psionics"
+      "Template": {},
+      "Order": {
+        "order": 977
       }
-    ]
+    }
   }
 }

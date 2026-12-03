@@ -1,36 +1,45 @@
 {
   "Arc: hub reign_of_doom": {
-    "name": "Arc: hub reign_of_doom",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "doomReignActive",
-        "operator": "equals",
-        "value": true
+    "id": "Arc: hub reign_of_doom",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Arc: hub reign_of_doom",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "doomReignActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Reign of Doom",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Latveria's quiet reaches the party now, in this scene: a worker missing from a Doomstadt roster, a capital next door going dark on a Latverian schedule, or a delegation invitation to Castle Heights. Someone asks the party to look closer. The work begins in Latveria. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Reign of Doom"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "The Reign of Doom",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 237
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Latveria's quiet reaches the party now, in this scene: a worker missing from a Doomstadt roster, a capital next door going dark on a Latverian schedule, or a delegation invitation to Castle Heights. Someone asks the party to look closer. The work begins in Latveria. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Reign of Doom"
-      }
-    ]
+    }
   }
 }

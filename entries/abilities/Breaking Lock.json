@@ -1,20 +1,29 @@
 {
   "Breaking Lock": {
-    "name": "Breaking Lock",
-    "bonus": 11,
-    "cooldown": 20,
-    "description": "Apply a submission or joint control with enough commitment that the opponent chooses between releasing and structural damage. Effective regardless of the opponent's raw physical strength. Damage type: bludgeoning.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Grappling Arts"
+    "id": "Breaking Lock",
+    "components": {
+      "Ability": {
+        "name": "Breaking Lock",
+        "bonus": 11,
+        "cooldown": 20,
+        "description": "Apply a submission or joint control with enough commitment that the opponent chooses between releasing and structural damage. Effective regardless of the opponent's raw physical strength. Damage type: bludgeoning.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Grappling Arts"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "martial_arts"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "martial_arts"
+      "Template": {},
+      "Order": {
+        "order": 266
       }
-    ]
+    }
   }
 }

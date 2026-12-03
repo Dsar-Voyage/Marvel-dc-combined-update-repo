@@ -1,15 +1,24 @@
 {
   "Suppressing Fire": {
-    "name": "Suppressing Fire",
-    "bonus": 10,
-    "cooldown": 16,
-    "description": "Lay down a controlled pattern of fire that forces opponents to keep cover, break off movement, or hold position. The pressure is the point — not damage but the denial of movement and action for a brief window. Area effect within a defined firing arc. Requires appropriate ammunition. Opponents who ignore cover or have significant durability can push through it at cost. Damage type: piercing.",
-    "requirements": [
-      {
-        "type": "skill",
-        "amount": 30,
-        "variable": "firearms"
+    "id": "Suppressing Fire",
+    "components": {
+      "Ability": {
+        "name": "Suppressing Fire",
+        "bonus": 10,
+        "cooldown": 16,
+        "description": "Lay down a controlled pattern of fire that forces opponents to keep cover, break off movement, or hold position. The pressure is the point — not damage but the denial of movement and action for a brief window. Area effect within a defined firing arc. Requires appropriate ammunition. Opponents who ignore cover or have significant durability can push through it at cost. Damage type: piercing.",
+        "requirements": [
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "firearms"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 600
       }
-    ]
+    }
   }
 }

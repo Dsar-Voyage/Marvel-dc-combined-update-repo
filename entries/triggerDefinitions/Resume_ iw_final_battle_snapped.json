@@ -1,54 +1,63 @@
 {
   "Resume: iw_final_battle_snapped": {
-    "name": "Resume: iw_final_battle_snapped",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "iw_final_battle_snapped",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: iw_final_battle_snapped",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: iw_final_battle_snapped",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "iw_final_battle_snapped",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "iw_final_battle_snapped"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_iw_final_battle_snapped",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"The Return\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "iw_final_battle_snapped"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_iw_final_battle_snapped",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "iw_final_battle_snapped"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_iw_final_battle_snapped",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 540
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"The Return\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "iw_final_battle_snapped"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_iw_final_battle_snapped",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

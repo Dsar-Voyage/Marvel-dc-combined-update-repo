@@ -1,15 +1,24 @@
 {
   "Field Medicine": {
-    "name": "Field Medicine",
-    "bonus": 10,
-    "cooldown": 16,
-    "description": "Immediate triage and treatment under pressure. Stabilize a critical injury, counter a specific status condition, or restore a downed ally's ability to function. Keeps people alive past the point where the fight would otherwise have ended them.",
-    "requirements": [
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "medicine"
+    "id": "Field Medicine",
+    "components": {
+      "Ability": {
+        "name": "Field Medicine",
+        "bonus": 10,
+        "cooldown": 16,
+        "description": "Immediate triage and treatment under pressure. Stabilize a critical injury, counter a specific status condition, or restore a downed ally's ability to function. Keeps people alive past the point where the fight would otherwise have ended them.",
+        "requirements": [
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "medicine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 381
       }
-    ]
+    }
   }
 }

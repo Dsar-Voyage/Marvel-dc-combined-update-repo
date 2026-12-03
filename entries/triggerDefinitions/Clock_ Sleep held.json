@@ -1,25 +1,34 @@
 {
   "Clock: Sleep held": {
-    "name": "Clock: Sleep held",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "cbHold",
-        "operator": "equals",
-        "value": true
+    "id": "Clock: Sleep held",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Clock: Sleep held",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "cbHold",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(sleep\\w*|bed|nap|doze|crash|rest for the night|call it a night)\\b"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only, first rule: no sleep yet. A fight is still on or the player character is down: play the very next moment of it, still the same night or day; no waking up, no next morning, no time passing."
+          }
+        ]
       },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "\\b(sleep\\w*|bed|nap|doze|crash|rest for the night|call it a night)\\b"
+      "Template": {},
+      "Order": {
+        "order": 206
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only, first rule: no sleep yet. A fight is still on or the player character is down: play the very next moment of it, still the same night or day; no waking up, no next morning, no time passing."
-      }
-    ]
+    }
   }
 }

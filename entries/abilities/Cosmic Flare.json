@@ -1,15 +1,24 @@
 {
   "Cosmic Flare": {
-    "name": "Cosmic Flare",
-    "bonus": 14,
-    "cooldown": 16,
-    "description": "Release a bright pulse of cosmic power that hits with scale, force, and unnatural presence beyond mundane energy use. Damage type: cosmic.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Cosmic Channel"
+    "id": "Cosmic Flare",
+    "components": {
+      "Ability": {
+        "name": "Cosmic Flare",
+        "bonus": 14,
+        "cooldown": 16,
+        "description": "Release a bright pulse of cosmic power that hits with scale, force, and unnatural presence beyond mundane energy use. Damage type: cosmic.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Cosmic Channel"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 184
       }
-    ]
+    }
   }
 }

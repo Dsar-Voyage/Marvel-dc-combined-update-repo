@@ -1,20 +1,29 @@
 {
   "inv_ne_guardian_memorial": {
-    "beats": "In the Memorial Hall of the Guardians of the Globe Headquarters, a public memorial is held for the fallen original Guardians of the Globe, and the ceremony is political as much as it is respectful. Faction leaders use the occasion to position themselves: Cecil delivers remarks that read differently to insiders, the new Guardians roster is on the dais feeling every ounce of the legacy they are being handed, an unlikely diplomatic contingent has arrived, and someone at the reception is not who they claim to be. Show one moment where the memorial's language and the actual grief do not fit each other. The official account of the deaths is the one the ceremony recites; nothing at the memorial establishes who killed them. Unless someone changes it, the speeches run, the dais holds, and the reception closes with the false guest still unnoticed.\n\nA party attends as guests, participants or security, and each gets at least one substantive interaction: a member of the new roster asking a private question they will not ask on record, a relative of one of the fallen who wants the official story questioned rather than recited, a Coalition observer trying to read Earth's grief, a press contact asking the wrong question the right way. An agency or government party works the security detail. A cosmic party stands with the diplomatic contingent. A party elsewhere is invited to the hall and may arrive before the speeches end.\n\nThe event is complete when the memorial ceremony has concluded and at least one exchange at it has become something the room will remember.",
-    "title": "Guardians Memorial",
-    "targetTurns": 20,
-    "onCompleteEffects": [
-      {
-        "key": "inv_ne_guardian_memorialDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
+    "id": "inv_ne_guardian_memorial",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "In the Memorial Hall of the Guardians of the Globe Headquarters, a public memorial is held for the fallen original Guardians of the Globe, and the ceremony is political as much as it is respectful. Faction leaders use the occasion to position themselves: Cecil delivers remarks that read differently to insiders, the new Guardians roster is on the dais feeling every ounce of the legacy they are being handed, an unlikely diplomatic contingent has arrived, and someone at the reception is not who they claim to be. Show one moment where the memorial's language and the actual grief do not fit each other. The official account of the deaths is the one the ceremony recites; nothing at the memorial establishes who killed them. Unless someone changes it, the speeches run, the dais holds, and the reception closes with the false guest still unnoticed.\n\nA party attends as guests, participants or security, and each gets at least one substantive interaction: a member of the new roster asking a private question they will not ask on record, a relative of one of the fallen who wants the official story questioned rather than recited, a Coalition observer trying to read Earth's grief, a press contact asking the wrong question the right way. An agency or government party works the security detail. A cosmic party stands with the diplomatic contingent. A party elsewhere is invited to the hall and may arrive before the speeches end.\n\nThe event is complete when the memorial ceremony has concluded and at least one exchange at it has become something the room will remember.",
+        "title": "Guardians Memorial",
+        "targetTurns": 20,
+        "onCompleteEffects": [
+          {
+            "key": "inv_ne_guardian_memorialDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "The memorial is over. Follow the faction that used it.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "party-next-step-set",
-        "text": "The memorial is over. Follow the faction that used it.",
-        "source": "objective"
+      "Template": {},
+      "Order": {
+        "order": 49
       }
-    ]
+    }
   }
 }

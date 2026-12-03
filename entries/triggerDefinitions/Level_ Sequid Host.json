@@ -1,31 +1,40 @@
 {
   "Level: Sequid Host": {
-    "name": "Level: Sequid Host",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Sequid Host"
+    "id": "Level: Sequid Host",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Level: Sequid Host",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "7Q4WZz40"
+          },
+          {
+            "type": "player-level",
+            "operator": "lessThan",
+            "value": 5
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Seasoned Start — Level 10"
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-level",
+            "operator": "set",
+            "value": 5
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-level",
-        "operator": "lessThan",
-        "value": 5
-      },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Seasoned Start — Level 10"
+      "Template": {},
+      "Order": {
+        "order": 154
       }
-    ],
-    "effects": [
-      {
-        "type": "player-level",
-        "operator": "set",
-        "value": 5
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

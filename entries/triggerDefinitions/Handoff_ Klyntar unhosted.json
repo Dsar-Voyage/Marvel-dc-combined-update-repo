@@ -1,35 +1,44 @@
 {
   "Handoff: Klyntar unhosted": {
-    "name": "Handoff: Klyntar unhosted",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Klyntar"
+    "id": "Handoff: Klyntar unhosted",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Handoff: Klyntar unhosted",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "CkDAqszs"
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Symbiote Bond"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "game-tick",
+            "operator": "lessThanOrEqual",
+            "value": 3
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: this character is a Klyntar organism and begins without a host unless their own background established a bond. Do not give them a host as part of their identity or bond the whole party; a bond needs a significant, consent-aware story event."
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Symbiote Bond"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "lessThanOrEqual",
-        "value": 3
+      "Template": {},
+      "Order": {
+        "order": 173
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: this character is a Klyntar organism and begins without a host unless their own background established a bond. Do not give them a host as part of their identity or bond the whole party; a bond needs a significant, consent-aware story event."
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

@@ -1,43 +1,52 @@
 {
   "Meter: Spectre ascend": {
-    "name": "Meter: Spectre ascend",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "trkSpectre",
-        "operator": "greaterThanOrEqual",
-        "value": 60
+    "id": "Meter: Spectre ascend",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Spectre ascend",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "trkSpectre",
+            "operator": "greaterThanOrEqual",
+            "value": 60
+          },
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Spectre Host"
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkSpectreUp",
+            "operator": "notEquals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Spectre's judgment overrules its host now. The host is Wrath of the Spectre: play the state by its trait text from this scene on, with its danger visible, and show in this scene one concrete way back the player could take (restraint, grounding, someone they trust)."
+          },
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "Wrath of the Spectre"
+          },
+          {
+            "type": "write-boolean",
+            "key": "trkSpectreUp",
+            "operator": "set",
+            "value": true
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Spectre Host"
-      },
-      {
-        "type": "read-boolean",
-        "key": "trkSpectreUp",
-        "operator": "notEquals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 790
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Spectre's judgment overrules its host now. The host is Wrath of the Spectre: play the state by its trait text from this scene on, with its danger visible, and show in this scene one concrete way back the player could take (restraint, grounding, someone they trust)."
-      },
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "Wrath of the Spectre"
-      },
-      {
-        "type": "write-boolean",
-        "key": "trkSpectreUp",
-        "operator": "set",
-        "value": true
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

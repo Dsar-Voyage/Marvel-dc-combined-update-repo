@@ -1,15 +1,24 @@
 {
   "Living Armament": {
-    "name": "Living Armament",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Merge your conjured gear with your stance and body so the weapon fights like an extension of your intent rather than a separate object.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Mystic Armory"
+    "id": "Living Armament",
+    "components": {
+      "Ability": {
+        "name": "Living Armament",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Merge your conjured gear with your stance and body so the weapon fights like an extension of your intent rather than a separate object.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Mystic Armory"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 481
       }
-    ]
+    }
   }
 }

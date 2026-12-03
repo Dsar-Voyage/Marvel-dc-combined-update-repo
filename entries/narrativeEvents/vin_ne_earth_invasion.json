@@ -1,14 +1,23 @@
 {
   "vin_ne_earth_invasion": {
-    "beats": "Viltrumites launch coordinated strikes against Earth now, and every strike targets a system rather than a city. GDA command at the Pentagon Complex, Watchtower communications, Lantern access relays, Avengers and Justice League coordination, teleportation frames and orbital warning are all hit at once, with the timing of people who studied the network before they came. Marvel and DC heavyweights are not artificially weakened: they are engaged, effective and still not enough, because the danger is not any one Viltrumite but sabotage plus simultaneous fronts plus civilians in the line plus speed plus forced choices no plan survives. The default course, as pressure the defenders can change: one Viltrumite squad in gray-and-white imperial uniform exploits one specific weakness the heroes will fix afterwards, and the exploit is legible, showing why the network has to be defended and cannot be rescued from above. At one node — a hospital wing evacuating, a comms centre going dark, the Watchtower's Teleport Hub queue, a district cut off from support — a triage falls that only the people standing there can perform. Unless someone holds it, the node falls and the network loses another link.\n\nA hero or team party is at its own team's node when the strike lands, or is rerouted to the one that just went dark. An agency party is on the GDA command floor as its relays fail. A Lantern or cosmic party sees the access relays and orbital warning die around it. A civilian or street-level party is inside the evacuating hospital wing or the cut-off district. A party anywhere else on Earth is already in the strike's footprint, because the strikes hit systems everywhere at the same moment.\n\nThe event is complete when a defence network or population has been chosen and held, and the Viltrumite strike has been forced to work around that hold.",
-    "title": "Viltrumite Invasion of Earth",
-    "targetTurns": 28,
-    "onCompleteEffects": [
-      {
-        "type": "quest-init",
-        "value": "Hold Earth",
-        "operator": "set"
+    "id": "vin_ne_earth_invasion",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "Viltrumites launch coordinated strikes against Earth now, and every strike targets a system rather than a city. GDA command at the Pentagon Complex, Watchtower communications, Lantern access relays, Avengers and Justice League coordination, teleportation frames and orbital warning are all hit at once, with the timing of people who studied the network before they came. Marvel and DC heavyweights are not artificially weakened: they are engaged, effective and still not enough, because the danger is not any one Viltrumite but sabotage plus simultaneous fronts plus civilians in the line plus speed plus forced choices no plan survives. The default course, as pressure the defenders can change: one Viltrumite squad in gray-and-white imperial uniform exploits one specific weakness the heroes will fix afterwards, and the exploit is legible, showing why the network has to be defended and cannot be rescued from above. At one node — a hospital wing evacuating, a comms centre going dark, the Watchtower's Teleport Hub queue, a district cut off from support — a triage falls that only the people standing there can perform. Unless someone holds it, the node falls and the network loses another link.\n\nA hero or team party is at its own team's node when the strike lands, or is rerouted to the one that just went dark. An agency party is on the GDA command floor as its relays fail. A Lantern or cosmic party sees the access relays and orbital warning die around it. A civilian or street-level party is inside the evacuating hospital wing or the cut-off district. A party anywhere else on Earth is already in the strike's footprint, because the strikes hit systems everywhere at the same moment.\n\nThe event is complete when a defence network or population has been chosen and held, and the Viltrumite strike has been forced to work around that hold.",
+        "title": "Viltrumite Invasion of Earth",
+        "targetTurns": 28,
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "value": "Hold Earth",
+            "operator": "set"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 32
       }
-    ]
+    }
   }
 }

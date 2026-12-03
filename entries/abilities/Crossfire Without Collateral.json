@@ -1,20 +1,29 @@
 {
   "Crossfire Without Collateral": {
-    "name": "Crossfire Without Collateral",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Coordinate multiple ranged powers into staggered angles that trap movement while leaving a deliberate civilian-safe exit and avoiding indiscriminate saturation.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Guardians Crisis Combat"
+    "id": "Crossfire Without Collateral",
+    "components": {
+      "Ability": {
+        "name": "Crossfire Without Collateral",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Coordinate multiple ranged powers into staggered angles that trap movement while leaving a deliberate civilian-safe exit and avoiding indiscriminate saturation.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Guardians Crisis Combat"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Energy Projection"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Energy Projection"
+      "Template": {},
+      "Order": {
+        "order": 1098
       }
-    ]
+    }
   }
 }

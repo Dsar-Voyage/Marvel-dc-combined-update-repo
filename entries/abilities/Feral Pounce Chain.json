@@ -1,20 +1,29 @@
 {
   "Feral Pounce Chain": {
-    "name": "Feral Pounce Chain",
-    "bonus": 13,
-    "cooldown": 18,
-    "description": "Use claws, enhanced movement, and predatory timing in a chained leap, rake, and takedown sequence. The style remains directed by player intent and does not force berserk behavior. Damage type: slashing.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Weapon X Survival Method"
+    "id": "Feral Pounce Chain",
+    "components": {
+      "Ability": {
+        "name": "Feral Pounce Chain",
+        "bonus": 13,
+        "cooldown": 18,
+        "description": "Use claws, enhanced movement, and predatory timing in a chained leap, rake, and takedown sequence. The style remains directed by player intent and does not force berserk behavior. Damage type: slashing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Weapon X Survival Method"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Feral Mutation"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Feral Mutation"
+      "Template": {},
+      "Order": {
+        "order": 735
       }
-    ]
+    }
   }
 }

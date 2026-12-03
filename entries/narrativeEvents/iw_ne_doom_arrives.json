@@ -1,14 +1,23 @@
 {
   "iw_ne_doom_arrives": {
-    "beats": "Victor von Doom enters the Infinity Stone situation here, in the scene where his move is first noticed, and he does it the way Doom does everything: as if the room belonged to him before he walked into it. His arrival is an event, not an encounter: Latverian diplomatic channels go active without explanation, a teleportation signature is logged by security systems that cannot classify it, and then Doom himself is present, armored and unhurried. He is not here to fight those present and he does not explain himself to them, but he speaks to them directly at least once, because Doom has already calculated their relevance and found it non-zero. The default course, as pressure that can be changed: in the course of the scene it becomes clear that Doom has been watching the Stone situation longer than anyone realized, that he considers everyone else involved to be handling it incompetently, and that he has now decided to act. Pushing back, bargaining or attacking draws more of him out; it does not make this his fight. Unless someone changes it, his first move, toward Xandar and the Power Stone, is under way before he is gone.\n\nDoom comes to them; he does not wait to be found. A hero, team or agency party is where the signature is logged: a monitored facility, a secure floor, an embassy watch desk. A villain party is addressed as an asset Doom has already priced. A civilian party is in the room Doom chose to stand in. A cosmic party hears Latveria named where it should not be, among the powers moving on the Stones.\n\nThe event is complete when Doom's involvement in the Stone hunt is established as fact and his first move is visible or imminent.",
-    "title": "Doom Arrives",
-    "targetTurns": 24,
-    "onCompleteEffects": [
-      {
-        "type": "quest-init",
-        "value": "Doom Strikes",
-        "operator": "set"
+    "id": "iw_ne_doom_arrives",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "Victor von Doom enters the Infinity Stone situation here, in the scene where his move is first noticed, and he does it the way Doom does everything: as if the room belonged to him before he walked into it. His arrival is an event, not an encounter: Latverian diplomatic channels go active without explanation, a teleportation signature is logged by security systems that cannot classify it, and then Doom himself is present, armored and unhurried. He is not here to fight those present and he does not explain himself to them, but he speaks to them directly at least once, because Doom has already calculated their relevance and found it non-zero. The default course, as pressure that can be changed: in the course of the scene it becomes clear that Doom has been watching the Stone situation longer than anyone realized, that he considers everyone else involved to be handling it incompetently, and that he has now decided to act. Pushing back, bargaining or attacking draws more of him out; it does not make this his fight. Unless someone changes it, his first move, toward Xandar and the Power Stone, is under way before he is gone.\n\nDoom comes to them; he does not wait to be found. A hero, team or agency party is where the signature is logged: a monitored facility, a secure floor, an embassy watch desk. A villain party is addressed as an asset Doom has already priced. A civilian party is in the room Doom chose to stand in. A cosmic party hears Latveria named where it should not be, among the powers moving on the Stones.\n\nThe event is complete when Doom's involvement in the Stone hunt is established as fact and his first move is visible or imminent.",
+        "title": "Doom Arrives",
+        "targetTurns": 24,
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "value": "Doom Strikes",
+            "operator": "set"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 19
       }
-    ]
+    }
   }
 }

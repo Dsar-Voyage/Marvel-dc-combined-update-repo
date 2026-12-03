@@ -1,4 +1,4 @@
-# traits: 1670 entries (12.01)
+# traits: 1670 entries (12.03)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -13,16 +13,16 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Adult | `Adult` | [Adult.json](<Adult.json>) |
 | Aegis Combat Method | `Aegis Combat Method` | [Aegis Combat Method.json](<Aegis Combat Method.json>) |
 | Afro | `Afro` | [Afro.json](<Afro.json>) |
-| Agency Suit Outfit | `Agency Suit Outfit` | [Agency Suit Outfit.json](<Agency Suit Outfit.json>) |
+| Agency Suit Outfit | `Qf86U0d9` | [Qf86U0d9.json](<Qf86U0d9.json>) |
 | AI Dungeon Addict | `AI Dungeon Addict` | [AI Dungeon Addict.json](<AI Dungeon Addict.json>) |
 | Air Control | `Air Control` | [Air Control.json](<Air Control.json>) |
 | Alabaster Skin | `Alabaster Skin` | [Alabaster Skin.json](<Alabaster Skin.json>) |
 | Alien Customs Reader | `Alien Customs Reader` | [Alien Customs Reader.json](<Alien Customs Reader.json>) |
-| Alien Diplomat Outfit | `Alien Diplomat Outfit` | [Alien Diplomat Outfit.json](<Alien Diplomat Outfit.json>) |
-| Alien Reconstruction Workwear | `Alien Reconstruction Workwear` | [Alien Reconstruction Workwear.json](<Alien Reconstruction Workwear.json>) |
-| Amazon | `Amazon` | [Amazon.json](<Amazon.json>) |
-| Amazon Ceremonial Outfit | `Amazon Ceremonial Outfit` | [Amazon Ceremonial Outfit.json](<Amazon Ceremonial Outfit.json>) |
-| Amazon Training Outfit | `Amazon Training Outfit` | [Amazon Training Outfit.json](<Amazon Training Outfit.json>) |
+| Alien Diplomat Outfit | `5Qg0X2y5` | [5Qg0X2y5.json](<5Qg0X2y5.json>) |
+| Alien Reconstruction Workwear | `OahoOh2P` | [OahoOh2P.json](<OahoOh2P.json>) |
+| Amazon | `q1Bp6sS7` | [q1Bp6sS7.json](<q1Bp6sS7.json>) |
+| Amazon Ceremonial Outfit | `TPPz1q6h` | [TPPz1q6h.json](<TPPz1q6h.json>) |
+| Amazon Training Outfit | `j5Jrs8IA` | [j5Jrs8IA.json](<j5Jrs8IA.json>) |
 | Amber Brown Skin | `Amber Brown Skin` | [Amber Brown Skin.json](<Amber Brown Skin.json>) |
 | Amber Eyes | `Amber Eyes` | [Amber Eyes.json](<Amber Eyes.json>) |
 | Amber Hair | `Amber Hair` | [Amber Hair.json](<Amber Hair.json>) |
@@ -40,9 +40,9 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Archery Form | `Archery Form` | [Archery Form.json](<Archery Form.json>) |
 | Arena and Combat Culture | `Arena and Combat Culture` | [Arena and Combat Culture.json](<Arena and Combat Culture.json>) |
 | Armor Outfit | `Armor Outfit` | [Armor Outfit.json](<Armor Outfit.json>) |
-| Asgardian | `Asgardian` | [Asgardian.json](<Asgardian.json>) |
+| Asgardian | `tvmgdKtS` | [tvmgdKtS.json](<tvmgdKtS.json>) |
 | Asgardian War Arts | `Asgardian War Arts` | [Asgardian War Arts.json](<Asgardian War Arts.json>) |
-| Asgardian-Blooded | `Asgardian-Blooded` | [Asgardian-Blooded.json](<Asgardian-Blooded.json>) |
+| Asgardian-Blooded | `D_N2nNg1` | [D_N2nNg1.json](<D_N2nNg1.json>) |
 | Ash Blonde Hair | `Ash Blonde Hair` | [Ash Blonde Hair.json](<Ash Blonde Hair.json>) |
 | Ash Brown Hair | `Ash Brown Hair` | [Ash Brown Hair.json](<Ash Brown Hair.json>) |
 | Ash Gray Skin | `Ash Gray Skin` | [Ash Gray Skin.json](<Ash Gray Skin.json>) |
@@ -52,10 +52,10 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Athletic Build | `Athletic Build` | [Athletic Build.json](<Athletic Build.json>) |
 | Athletic Outfit | `Athletic Outfit` | [Athletic Outfit.json](<Athletic Outfit.json>) |
 | Athletic Routine | `Athletic Routine` | [Athletic Routine.json](<Athletic Routine.json>) |
-| Atlantean | `Atlantean` | [Atlantean.json](<Atlantean.json>) |
+| Atlantean | `kpg-1eQQ` | [kpg-1eQQ.json](<kpg-1eQQ.json>) |
 | Atlantean Depth Combat | `Atlantean Depth Combat` | [Atlantean Depth Combat.json](<Atlantean Depth Combat.json>) |
-| Atlantean Patrol Outfit | `Atlantean Patrol Outfit` | [Atlantean Patrol Outfit.json](<Atlantean Patrol Outfit.json>) |
-| Atlantean Royal Outfit | `Atlantean Royal Outfit` | [Atlantean Royal Outfit.json](<Atlantean Royal Outfit.json>) |
+| Atlantean Patrol Outfit | `X64mDMj3` | [X64mDMj3.json](<X64mDMj3.json>) |
+| Atlantean Royal Outfit | `2pB9PI3L` | [2pB9PI3L.json](<2pB9PI3L.json>) |
 | Auburn Hair | `Auburn Hair` | [Auburn Hair.json](<Auburn Hair.json>) |
 | Autumn Brown Eyes | `Autumn Brown Eyes` | [Autumn Brown Eyes.json](<Autumn Brown Eyes.json>) |
 | Average Civilian | `Average Civilian` | [Average Civilian.json](<Average Civilian.json>) |
@@ -273,13 +273,13 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Background - Workshop | `Background - Workshop` | [Background - Workshop.json](<Background - Workshop.json>) |
 | Background - Zero-G Repair Bay | `Background - Zero-G Repair Bay` | [Background - Zero-G Repair Bay.json](<Background - Zero-G Repair Bay.json>) |
 | Backlash Management | `Backlash Management` | [Backlash Management.json](<Backlash Management.json>) |
-| Badoon | `Badoon` | [Badoon.json](<Badoon.json>) |
+| Badoon | `GwMjiWJi` | [GwMjiWJi.json](<GwMjiWJi.json>) |
 | Bantu Knots | `Bantu Knots` | [Bantu Knots.json](<Bantu Knots.json>) |
 | Beard and Mustache | `Beard and Mustache` | [Beard and Mustache.json](<Beard and Mustache.json>) |
 | Beehive Hair | `Beehive Hair` | [Beehive Hair.json](<Beehive Hair.json>) |
 | Beige Blonde Hair | `Beige Blonde Hair` | [Beige Blonde Hair.json](<Beige Blonde Hair.json>) |
 | Big Family Upbringing | `Big Family Upbringing` | [Big Family Upbringing.json](<Big Family Upbringing.json>) |
-| Biker Leathers Outfit | `Biker Leathers Outfit` | [Biker Leathers Outfit.json](<Biker Leathers Outfit.json>) |
+| Biker Leathers Outfit | `tiIDDtHb` | [tiIDDtHb.json](<tiIDDtHb.json>) |
 | Bio-Electric | `Bio-Electric` | [Bio-Electric.json](<Bio-Electric.json>) |
 | Bio-Luminescent Patterned Skin | `Bio-Luminescent Patterned Skin` | [Bio-Luminescent Patterned Skin.json](<Bio-Luminescent Patterned Skin.json>) |
 | Bio-Modified Patterning | `Bio-Modified Patterning` | [Bio-Modified Patterning.json](<Bio-Modified Patterning.json>) |
@@ -313,7 +313,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Bronze Hair | `Bronze Hair` | [Bronze Hair.json](<Bronze Hair.json>) |
 | Bronze Metallic Skin | `Bronze Metallic Skin` | [Bronze Metallic Skin.json](<Bronze Metallic Skin.json>) |
 | Bronze Skin | `Bronze Skin` | [Bronze Skin.json](<Bronze Skin.json>) |
-| Brood | `Brood` | [Brood.json](<Brood.json>) |
+| Brood | `rBuWKkxs` | [rBuWKkxs.json](<rBuWKkxs.json>) |
 | Brooding Obsession | `Brooding Obsession` | [Brooding Obsession.json](<Brooding Obsession.json>) |
 | Brown Eyes | `Brown Eyes` | [Brown Eyes.json](<Brown Eyes.json>) |
 | Brown Hair | `Brown Hair` | [Brown Hair.json](<Brown Hair.json>) |
@@ -335,9 +335,9 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Campus Network | `Campus Network` | [Campus Network.json](<Campus Network.json>) |
 | Canary Method | `Canary Method` | [Canary Method.json](<Canary Method.json>) |
 | Caramel Brown Hair | `Caramel Brown Hair` | [Caramel Brown Hair.json](<Caramel Brown Hair.json>) |
-| Casual Outfit | `Casual Outfit` | [Casual Outfit.json](<Casual Outfit.json>) |
+| Casual Outfit | `cS8Z9fDS` | [cS8Z9fDS.json](<cS8Z9fDS.json>) |
 | Catastrophizer | `Catastrophizer` | [Catastrophizer.json](<Catastrophizer.json>) |
-| Centaurian | `Centaurian` | [Centaurian.json](<Centaurian.json>) |
+| Centaurian | `9gALrnD4` | [9gALrnD4.json](<9gALrnD4.json>) |
 | Cerulean Eyes | `Cerulean Eyes` | [Cerulean Eyes.json](<Cerulean Eyes.json>) |
 | Chalk White Skin | `Chalk White Skin` | [Chalk White Skin.json](<Chalk White Skin.json>) |
 | Champagne Blonde Hair | `Champagne Blonde Hair` | [Champagne Blonde Hair.json](<Champagne Blonde Hair.json>) |
@@ -356,7 +356,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Chi Arts | `Chi Arts` | [Chi Arts.json](<Chi Arts.json>) |
 | Chi Mastery | `Chi Mastery` | [Chi Mastery.json](<Chi Mastery.json>) |
 | Chin Strap Beard | `Chin Strap Beard` | [Chin Strap Beard.json](<Chin Strap Beard.json>) |
-| Chitauri | `Chitauri` | [Chitauri.json](<Chitauri.json>) |
+| Chitauri | `n3TX4FUr` | [n3TX4FUr.json](<n3TX4FUr.json>) |
 | Chrome Hair | `Chrome Hair` | [Chrome Hair.json](<Chrome Hair.json>) |
 | Chrome Metallic Skin | `Chrome Metallic Skin` | [Chrome Metallic Skin.json](<Chrome Metallic Skin.json>) |
 | Chronic Liar | `Chronic Liar` | [Chronic Liar.json](<Chronic Liar.json>) |
@@ -364,13 +364,13 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Chronically Online | `Chronically Online` | [Chronically Online.json](<Chronically Online.json>) |
 | Cinnamon Brown Hair | `Cinnamon Brown Hair` | [Cinnamon Brown Hair.json](<Cinnamon Brown Hair.json>) |
 | Civilian | `Civilian` | [Civilian.json](<Civilian.json>) |
-| Civilian Hoodie Outfit | `Civilian Hoodie Outfit` | [Civilian Hoodie Outfit.json](<Civilian Hoodie Outfit.json>) |
+| Civilian Hoodie Outfit | `-8Gxmn07` | [-8Gxmn07.json](<-8Gxmn07.json>) |
 | Civilian Problem-Solver | `Civilian Problem-Solver` | [Civilian Problem-Solver.json](<Civilian Problem-Solver.json>) |
 | Clean Shaven | `Clean Shaven` | [Clean Shaven.json](<Clean Shaven.json>) |
 | Coalition Anti-Viltrumite Doctrine | `Coalition Anti-Viltrumite Doctrine` | [Coalition Anti-Viltrumite Doctrine.json](<Coalition Anti-Viltrumite Doctrine.json>) |
-| Coalition Diplomatic Attire | `Coalition Diplomatic Attire` | [Coalition Diplomatic Attire.json](<Coalition Diplomatic Attire.json>) |
+| Coalition Diplomatic Attire | `zmsBWRrf` | [zmsBWRrf.json](<zmsBWRrf.json>) |
 | Coalition Diplomatic Ward | `Coalition Diplomatic Ward` | [Coalition Diplomatic Ward.json](<Coalition Diplomatic Ward.json>) |
-| Coalition Field Uniform | `Coalition Field Uniform` | [Coalition Field Uniform.json](<Coalition Field Uniform.json>) |
+| Coalition Field Uniform | `fXTmAf5U` | [fXTmAf5U.json](<fXTmAf5U.json>) |
 | Coalition War Orphan | `Coalition War Orphan` | [Coalition War Orphan.json](<Coalition War Orphan.json>) |
 | Cobalt Blue Eyes | `Cobalt Blue Eyes` | [Cobalt Blue Eyes.json](<Cobalt Blue Eyes.json>) |
 | Cobalt Blue Hair | `Cobalt Blue Hair` | [Cobalt Blue Hair.json](<Cobalt Blue Hair.json>) |
@@ -379,7 +379,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Coiled Hair | `Coiled Hair` | [Coiled Hair.json](<Coiled Hair.json>) |
 | Collateral Awareness | `Collateral Awareness` | [Collateral Awareness.json](<Collateral Awareness.json>) |
 | Colony World Raised | `Colony World Raised` | [Colony World Raised.json](<Colony World Raised.json>) |
-| Coluan | `Coluan` | [Coluan.json](<Coluan.json>) |
+| Coluan | `qiBZmnoW` | [qiBZmnoW.json](<qiBZmnoW.json>) |
 | Command Voice | `Command Voice` | [Command Voice.json](<Command Voice.json>) |
 | Compact Build | `Compact Build` | [Compact Build.json](<Compact Build.json>) |
 | Compulsive Planner | `Compulsive Planner` | [Compulsive Planner.json](<Compulsive Planner.json>) |
@@ -404,11 +404,11 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Cornrows | `Cornrows` | [Cornrows.json](<Cornrows.json>) |
 | Corporate Groomed | `Corporate Groomed` | [Corporate Groomed.json](<Corporate Groomed.json>) |
 | Cosmic Channel | `Cosmic Channel` | [Cosmic Channel.json](<Cosmic Channel.json>) |
-| Cosmic Mystic Outfit | `Cosmic Mystic Outfit` | [Cosmic Mystic Outfit.json](<Cosmic Mystic Outfit.json>) |
+| Cosmic Mystic Outfit | `Ut_HjKXt` | [Ut_HjKXt.json](<Ut_HjKXt.json>) |
 | Cosmic Scale Judgment | `Cosmic Scale Judgment` | [Cosmic Scale Judgment.json](<Cosmic Scale Judgment.json>) |
-| Cotati | `Cotati` | [Cotati.json](<Cotati.json>) |
+| Cotati | `_mLIXPGx` | [_mLIXPGx.json](<_mLIXPGx.json>) |
 | Counter-Surveillance | `Counter-Surveillance` | [Counter-Surveillance.json](<Counter-Surveillance.json>) |
-| Courier Runner Outfit | `Courier Runner Outfit` | [Courier Runner Outfit.json](<Courier Runner Outfit.json>) |
+| Courier Runner Outfit | `4Ch3v4KR` | [4Ch3v4KR.json](<4Ch3v4KR.json>) |
 | Cover Identity Practice | `Cover Identity Practice` | [Cover Identity Practice.json](<Cover Identity Practice.json>) |
 | Cream Blonde Hair | `Cream Blonde Hair` | [Cream Blonde Hair.json](<Cream Blonde Hair.json>) |
 | Criminal | `Criminal` | [Criminal.json](<Criminal.json>) |
@@ -428,7 +428,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Cyan Hair | `Cyan Hair` | [Cyan Hair.json](<Cyan Hair.json>) |
 | Cyan Skin | `Cyan Skin` | [Cyan Skin.json](<Cyan Skin.json>) |
 | Cybernetic Skin | `Cybernetic Skin` | [Cybernetic Skin.json](<Cybernetic Skin.json>) |
-| Czarnian Hybrid | `Czarnian Hybrid` | [Czarnian Hybrid.json](<Czarnian Hybrid.json>) |
+| Czarnian Hybrid | `cs8vwE-6` | [cs8vwE-6.json](<cs8vwE-6.json>) |
 | Dancer Build | `Dancer Build` | [Dancer Build.json](<Dancer Build.json>) |
 | Dark Blue Skin | `Dark Blue Skin` | [Dark Blue Skin.json](<Dark Blue Skin.json>) |
 | Dark Brown Eyes | `Dark Brown Eyes` | [Dark Brown Eyes.json](<Dark Brown Eyes.json>) |
@@ -439,7 +439,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Dark Phoenix Ascendant | `Dark Phoenix Ascendant` | [Dark Phoenix Ascendant.json](<Dark Phoenix Ascendant.json>) |
 | Dark Skin | `Dark Skin` | [Dark Skin.json](<Dark Skin.json>) |
 | Dark Violet Eyes | `Dark Violet Eyes` | [Dark Violet Eyes.json](<Dark Violet Eyes.json>) |
-| Daxamite | `Daxamite` | [Daxamite.json](<Daxamite.json>) |
+| Daxamite | `t6yXWN1g` | [t6yXWN1g.json](<t6yXWN1g.json>) |
 | Deep Amber Eyes | `Deep Amber Eyes` | [Deep Amber Eyes.json](<Deep Amber Eyes.json>) |
 | Deep Brown Skin | `Deep Brown Skin` | [Deep Brown Skin.json](<Deep Brown Skin.json>) |
 | Deep Copper Skin | `Deep Copper Skin` | [Deep Copper Skin.json](<Deep Copper Skin.json>) |
@@ -453,19 +453,19 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Deep Violet Skin | `Deep Violet Skin` | [Deep Violet Skin.json](<Deep Violet Skin.json>) |
 | Defensive Footwork | `Defensive Footwork` | [Defensive Footwork.json](<Defensive Footwork.json>) |
 | Delusions of Grandeur | `Delusions of Grandeur` | [Delusions of Grandeur.json](<Delusions of Grandeur.json>) |
-| Demigod | `Demigod` | [Demigod.json](<Demigod.json>) |
+| Demigod | `j4g5B-10` | [j4g5B-10.json](<j4g5B-10.json>) |
 | Demonic Sorcery | `Demonic Sorcery` | [Demonic Sorcery.json](<Demonic Sorcery.json>) |
 | Denim Blue Hair | `Denim Blue Hair` | [Denim Blue Hair.json](<Denim Blue Hair.json>) |
 | Dense Build | `Dense Build` | [Dense Build.json](<Dense Build.json>) |
 | Density Control | `Density Control` | [Density Control.json](<Density Control.json>) |
-| Detective Trench Outfit | `Detective Trench Outfit` | [Detective Trench Outfit.json](<Detective Trench Outfit.json>) |
-| Deviant | `Deviant` | [Deviant.json](<Deviant.json>) |
+| Detective Trench Outfit | `lt05WAq_` | [lt05WAq_.json](<lt05WAq_.json>) |
+| Deviant | `OBPsqxS8` | [OBPsqxS8.json](<OBPsqxS8.json>) |
 | Dirty Blonde Hair | `Dirty Blonde Hair` | [Dirty Blonde Hair.json](<Dirty Blonde Hair.json>) |
 | Disciplined Routine | `Disciplined Routine` | [Disciplined Routine.json](<Disciplined Routine.json>) |
 | Displaced Reader | `Displaced Reader` | [Displaced Reader.json](<Displaced Reader.json>) |
 | Dissociative Detachment | `Dissociative Detachment` | [Dissociative Detachment.json](<Dissociative Detachment.json>) |
 | Divine Lightning Channeling | `Divine Lightning Channeling` | [Divine Lightning Channeling.json](<Divine Lightning Channeling.json>) |
-| Dominator | `Dominator` | [Dominator.json](<Dominator.json>) |
+| Dominator | `DDbT22C_` | [DDbT22C_.json](<DDbT22C_.json>) |
 | Doomscroller | `Doomscroller` | [Doomscroller.json](<Doomscroller.json>) |
 | Dora Milaje Formation Arts | `Dora Milaje Formation Arts` | [Dora Milaje Formation Arts.json](<Dora Milaje Formation Arts.json>) |
 | Double-Life Routine | `Double-Life Routine` | [Double-Life Routine.json](<Double-Life Routine.json>) |
@@ -494,7 +494,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Enhanced Senses | `Enhanced Senses` | [Enhanced Senses.json](<Enhanced Senses.json>) |
 | Espresso Brown Hair | `Espresso Brown Hair` | [Espresso Brown Hair.json](<Espresso Brown Hair.json>) |
 | Espresso Skin | `Espresso Skin` | [Espresso Skin.json](<Espresso Skin.json>) |
-| Eternal | `Eternal` | [Eternal.json](<Eternal.json>) |
+| Eternal | `RUof9jeO` | [RUof9jeO.json](<RUof9jeO.json>) |
 | Exoskeletal Skin | `Exoskeletal Skin` | [Exoskeletal Skin.json](<Exoskeletal Skin.json>) |
 | Expression - Amused | `Expression - Amused` | [Expression - Amused.json](<Expression - Amused.json>) |
 | Expression - Barely Holding Together | `Expression - Barely Holding Together` | [Expression - Barely Holding Together.json](<Expression - Barely Holding Together.json>) |
@@ -571,10 +571,10 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Fire Control | `Fire Control` | [Fire Control.json](<Fire Control.json>) |
 | Fishtail Braid | `Fishtail Braid` | [Fishtail Braid.json](<Fishtail Braid.json>) |
 | Flame Orange Hair | `Flame Orange Hair` | [Flame Orange Hair.json](<Flame Orange Hair.json>) |
-| Flaxan | `Flaxan` | [Flaxan.json](<Flaxan.json>) |
+| Flaxan | `52fOdPch` | [52fOdPch.json](<52fOdPch.json>) |
 | Flaxan Dimensional War Doctrine | `Flaxan Dimensional War Doctrine` | [Flaxan Dimensional War Doctrine.json](<Flaxan Dimensional War Doctrine.json>) |
-| Flaxan Occupation Armor | `Flaxan Occupation Armor` | [Flaxan Occupation Armor.json](<Flaxan Occupation Armor.json>) |
-| Flaxan Officer Armor | `Flaxan Officer Armor` | [Flaxan Officer Armor.json](<Flaxan Officer Armor.json>) |
+| Flaxan Occupation Armor | `SeKwJELj` | [SeKwJELj.json](<SeKwJELj.json>) |
+| Flaxan Officer Armor | `7VDe4I8L` | [7VDe4I8L.json](<7VDe4I8L.json>) |
 | Flaxan Time-Lost Exile | `Flaxan Time-Lost Exile` | [Flaxan Time-Lost Exile.json](<Flaxan Time-Lost Exile.json>) |
 | Flaxen Blonde Hair | `Flaxen Blonde Hair` | [Flaxen Blonde Hair.json](<Flaxen Blonde Hair.json>) |
 | Fluffy Hair | `Fluffy Hair` | [Fluffy Hair.json](<Fluffy Hair.json>) |
@@ -587,10 +587,10 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Fourth World War Doctrine | `Fourth World War Doctrine` | [Fourth World War Doctrine.json](<Fourth World War Doctrine.json>) |
 | Frail Build | `Frail Build` | [Frail Build.json](<Frail Build.json>) |
 | French Braid | `French Braid` | [French Braid.json](<French Braid.json>) |
-| Freshwater Crab | `Freshwater Crab` | [Freshwater Crab.json](<Freshwater Crab.json>) |
+| Freshwater Crab | `HotPov8v` | [HotPov8v.json](<HotPov8v.json>) |
 | Frontier Moon Colonist | `Frontier Moon Colonist` | [Frontier Moon Colonist.json](<Frontier Moon Colonist.json>) |
 | Frost Blue Hair | `Frost Blue Hair` | [Frost Blue Hair.json](<Frost Blue Hair.json>) |
-| Frost Giant | `Frost Giant` | [Frost Giant.json](<Frost Giant.json>) |
+| Frost Giant | `0n3OQf11` | [0n3OQf11.json](<0n3OQf11.json>) |
 | Fuchsia Eyes | `Fuchsia Eyes` | [Fuchsia Eyes.json](<Fuchsia Eyes.json>) |
 | Fuchsia Hair | `Fuchsia Hair` | [Fuchsia Hair.json](<Fuchsia Hair.json>) |
 | Fulani Braids | `Fulani Braids` | [Fulani Braids.json](<Fulani Braids.json>) |
@@ -600,15 +600,15 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Gambling Problem | `Gambling Problem` | [Gambling Problem.json](<Gambling Problem.json>) |
 | Gamer | `Gamer` | [Gamer.json](<Gamer.json>) |
 | Gamma-Enhanced Physiology | `Gamma-Enhanced Physiology` | [Gamma-Enhanced Physiology.json](<Gamma-Enhanced Physiology.json>) |
-| GDA Field Suit | `GDA Field Suit` | [GDA Field Suit.json](<GDA Field Suit.json>) |
+| GDA Field Suit | `h69YLz7e` | [h69YLz7e.json](<h69YLz7e.json>) |
 | GDA Protected Asset | `GDA Protected Asset` | [GDA Protected Asset.json](<GDA Protected Asset.json>) |
 | GDA Superhuman Containment Doctrine | `GDA Superhuman Containment Doctrine` | [GDA Superhuman Containment Doctrine.json](<GDA Superhuman Containment Doctrine.json>) |
-| GDA Tactical Armor | `GDA Tactical Armor` | [GDA Tactical Armor.json](<GDA Tactical Armor.json>) |
-| Geldarian | `Geldarian` | [Geldarian.json](<Geldarian.json>) |
+| GDA Tactical Armor | `S2VFjBmN` | [S2VFjBmN.json](<S2VFjBmN.json>) |
+| Geldarian | `BV4p6erL` | [BV4p6erL.json](<BV4p6erL.json>) |
 | Geldarian Armor Combat Protocol | `Geldarian Armor Combat Protocol` | [Geldarian Armor Combat Protocol.json](<Geldarian Armor Combat Protocol.json>) |
-| Geldarian Tech Undersuit | `Geldarian Tech Undersuit` | [Geldarian Tech Undersuit.json](<Geldarian Tech Undersuit.json>) |
+| Geldarian Tech Undersuit | `M_vL-QKp` | [M_vL-QKp.json](<M_vL-QKp.json>) |
 | Ginger Hair | `Ginger Hair` | [Ginger Hair.json](<Ginger Hair.json>) |
-| Glam Rock Outfit | `Glam Rock Outfit` | [Glam Rock Outfit.json](<Glam Rock Outfit.json>) |
+| Glam Rock Outfit | `Hb_o0wdx` | [Hb_o0wdx.json](<Hb_o0wdx.json>) |
 | Goatee | `Goatee` | [Goatee.json](<Goatee.json>) |
 | Goblin Mode | `Goblin Mode` | [Goblin Mode.json](<Goblin Mode.json>) |
 | Goddess Braids | `Goddess Braids` | [Goddess Braids.json](<Goddess Braids.json>) |
@@ -620,7 +620,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Golden Brown Hair | `Golden Brown Hair` | [Golden Brown Hair.json](<Golden Brown Hair.json>) |
 | Golden Tan Skin | `Golden Tan Skin` | [Golden Tan Skin.json](<Golden Tan Skin.json>) |
 | Goldenrod Hair | `Goldenrod Hair` | [Goldenrod Hair.json](<Goldenrod Hair.json>) |
-| Goth Noir Outfit | `Goth Noir Outfit` | [Goth Noir Outfit.json](<Goth Noir Outfit.json>) |
+| Goth Noir Outfit | `IivoLc7p` | [IivoLc7p.json](<IivoLc7p.json>) |
 | Gotham Institutional Survivor | `Gotham Institutional Survivor` | [Gotham Institutional Survivor.json](<Gotham Institutional Survivor.json>) |
 | Gotham Vigilante Method | `Gotham Vigilante Method` | [Gotham Vigilante Method.json](<Gotham Vigilante Method.json>) |
 | Government Raised | `Government Raised` | [Government Raised.json](<Government Raised.json>) |
@@ -632,11 +632,11 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Green Eyes | `Green Eyes` | [Green Eyes.json](<Green Eyes.json>) |
 | Green Hair | `Green Hair` | [Green Hair.json](<Green Hair.json>) |
 | Green Lantern Bearer | `Green Lantern Bearer` | [Green Lantern Bearer.json](<Green Lantern Bearer.json>) |
-| Green Martian | `Green Martian` | [Green Martian.json](<Green Martian.json>) |
+| Green Martian | `82sxvKC0` | [82sxvKC0.json](<82sxvKC0.json>) |
 | Green Skin | `Green Skin` | [Green Skin.json](<Green Skin.json>) |
 | Guardians Crisis Combat | `Guardians Crisis Combat` | [Guardians Crisis Combat.json](<Guardians Crisis Combat.json>) |
 | Guardians Support Household | `Guardians Support Household` | [Guardians Support Household.json](<Guardians Support Household.json>) |
-| Guardians Team Uniform | `Guardians Team Uniform` | [Guardians Team Uniform.json](<Guardians Team Uniform.json>) |
+| Guardians Team Uniform | `TA_xLpi-` | [TA_xLpi-.json](<TA_xLpi-.json>) |
 | Gunmetal Eyes | `Gunmetal Eyes` | [Gunmetal Eyes.json](<Gunmetal Eyes.json>) |
 | Hair Color Pattern - Color Block Hair | `Hair Color Pattern - Color Block Hair` | [Hair Color Pattern - Color Block Hair.json](<Hair Color Pattern - Color Block Hair.json>) |
 | Hair Color Pattern - Dyed Tips | `Hair Color Pattern - Dyed Tips` | [Hair Color Pattern - Dyed Tips.json](<Hair Color Pattern - Dyed Tips.json>) |
@@ -724,13 +724,13 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Honey Brown Eyes | `Honey Brown Eyes` | [Honey Brown Eyes.json](<Honey Brown Eyes.json>) |
 | Hot Pink Hair | `Hot Pink Hair` | [Hot Pink Hair.json](<Hot Pink Hair.json>) |
 | Hot Pink Skin | `Hot Pink Skin` | [Hot Pink Skin.json](<Hot Pink Skin.json>) |
-| Human | `Human` | [Human.json](<Human.json>) |
-| Human-Amazonian Hybrid | `Human-Amazonian Hybrid` | [Human-Amazonian Hybrid.json](<Human-Amazonian Hybrid.json>) |
-| Human-Atlantean Hybrid | `Human-Atlantean Hybrid` | [Human-Atlantean Hybrid.json](<Human-Atlantean Hybrid.json>) |
+| Human | `1FXmiHhG` | [1FXmiHhG.json](<1FXmiHhG.json>) |
+| Human-Amazonian Hybrid | `aP6VqLnN` | [aP6VqLnN.json](<aP6VqLnN.json>) |
+| Human-Atlantean Hybrid | `LQhQeIrh` | [LQhQeIrh.json](<LQhQeIrh.json>) |
 | Human-Derived Hybrid | `Human-Derived Hybrid` | [Human-Derived Hybrid.json](<Human-Derived Hybrid.json>) |
-| Human-Inhuman Hybrid | `Human-Inhuman Hybrid` | [Human-Inhuman Hybrid.json](<Human-Inhuman Hybrid.json>) |
-| Human-Kryptonian Hybrid | `Human-Kryptonian Hybrid` | [Human-Kryptonian Hybrid.json](<Human-Kryptonian Hybrid.json>) |
-| Human-Martian Hybrid | `Human-Martian Hybrid` | [Human-Martian Hybrid.json](<Human-Martian Hybrid.json>) |
+| Human-Inhuman Hybrid | `wuY6tcf3` | [wuY6tcf3.json](<wuY6tcf3.json>) |
+| Human-Kryptonian Hybrid | `KdxB50PA` | [KdxB50PA.json](<KdxB50PA.json>) |
+| Human-Martian Hybrid | `hEH7lWMN` | [hEH7lWMN.json](<hEH7lWMN.json>) |
 | Hunter Green Eyes | `Hunter Green Eyes` | [Hunter Green Eyes.json](<Hunter Green Eyes.json>) |
 | Hunter Green Hair | `Hunter Green Hair` | [Hunter Green Hair.json](<Hunter Green Hair.json>) |
 | Hybrid Late Bloom | `Hybrid Late Bloom` | [Hybrid Late Bloom.json](<Hybrid Late Bloom.json>) |
@@ -747,13 +747,13 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Indigo Eyes | `Indigo Eyes` | [Indigo Eyes.json](<Indigo Eyes.json>) |
 | Indigo Hair | `Indigo Hair` | [Indigo Hair.json](<Indigo Hair.json>) |
 | Indigo Skin | `Indigo Skin` | [Indigo Skin.json](<Indigo Skin.json>) |
-| Inhuman | `Inhuman` | [Inhuman.json](<Inhuman.json>) |
+| Inhuman | `YuOlqsee` | [YuOlqsee.json](<YuOlqsee.json>) |
 | Insomniac | `Insomniac` | [Insomniac.json](<Insomniac.json>) |
 | Intangibility | `Intangibility` | [Intangibility.json](<Intangibility.json>) |
 | Interrogation Reader | `Interrogation Reader` | [Interrogation Reader.json](<Interrogation Reader.json>) |
-| Interstellar Refugee Clothing | `Interstellar Refugee Clothing` | [Interstellar Refugee Clothing.json](<Interstellar Refugee Clothing.json>) |
+| Interstellar Refugee Clothing | `kYLz-UkC` | [kYLz-UkC.json](<kYLz-UkC.json>) |
 | Inverted Bob | `Inverted Bob` | [Inverted Bob.json](<Inverted Bob.json>) |
-| Invincible-Setting Martian | `Invincible-Setting Martian` | [Invincible-Setting Martian.json](<Invincible-Setting Martian.json>) |
+| Invincible-Setting Martian | `Yme5vI8E` | [Yme5vI8E.json](<Yme5vI8E.json>) |
 | Ion-Bonded | `Ion-Bonded` | [Ion-Bonded.json](<Ion-Bonded.json>) |
 | Iridescent Eyes | `Iridescent Eyes` | [Iridescent Eyes.json](<Iridescent Eyes.json>) |
 | Iridescent Hair | `Iridescent Hair` | [Iridescent Hair.json](<Iridescent Hair.json>) |
@@ -766,14 +766,14 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Judgment Tempered | `Judgment Tempered` | [Judgment Tempered.json](<Judgment Tempered.json>) |
 | Junk Food Diet | `Junk Food Diet` | [Junk Food Diet.json](<Junk Food Diet.json>) |
 | Keyboard Warrior | `Keyboard Warrior` | [Keyboard Warrior.json](<Keyboard Warrior.json>) |
-| Khund | `Khund` | [Khund.json](<Khund.json>) |
+| Khund | `1zNAfyxY` | [1zNAfyxY.json](<1zNAfyxY.json>) |
 | Kinetic Charge | `Kinetic Charge` | [Kinetic Charge.json](<Kinetic Charge.json>) |
-| Klyntar | `Klyntar` | [Klyntar.json](<Klyntar.json>) |
-| Kree | `Kree` | [Kree.json](<Kree.json>) |
-| Kree Hybrid | `Kree Hybrid` | [Kree Hybrid.json](<Kree Hybrid.json>) |
-| Kryptonian | `Kryptonian` | [Kryptonian.json](<Kryptonian.json>) |
+| Klyntar | `CkDAqszs` | [CkDAqszs.json](<CkDAqszs.json>) |
+| Kree | `2h0Yb0J-` | [2h0Yb0J-.json](<2h0Yb0J-.json>) |
+| Kree Hybrid | `5aKLlZIL` | [5aKLlZIL.json](<5aKLlZIL.json>) |
+| Kryptonian | `_009UlZZ` | [_009UlZZ.json](<_009UlZZ.json>) |
 | Kryptonian Combat Forms | `Kryptonian Combat Forms` | [Kryptonian Combat Forms.json](<Kryptonian Combat Forms.json>) |
-| Lab Coat Outfit | `Lab Coat Outfit` | [Lab Coat Outfit.json](<Lab Coat Outfit.json>) |
+| Lab Coat Outfit | `dCFc97Du` | [dCFc97Du.json](<dCFc97Du.json>) |
 | Lanky Build | `Lanky Build` | [Lanky Build.json](<Lanky Build.json>) |
 | Lantern Construct Combat | `Lantern Construct Combat` | [Lantern Construct Combat.json](<Lantern Construct Combat.json>) |
 | Lantern Ring: Black (Death) | `Lantern Ring: Black (Death)` | [Lantern Ring_ Black (Death).json](<Lantern Ring_ Black (Death).json>) |
@@ -784,7 +784,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Lantern Ring: Violet (Love) | `Lantern Ring: Violet (Love)` | [Lantern Ring_ Violet (Love).json](<Lantern Ring_ Violet (Love).json>) |
 | Lantern Ring: Yellow (Fear) | `Lantern Ring: Yellow (Fear)` | [Lantern Ring_ Yellow (Fear).json](<Lantern Ring_ Yellow (Fear).json>) |
 | Latverian Iron Doctrine | `Latverian Iron Doctrine` | [Latverian Iron Doctrine.json](<Latverian Iron Doctrine.json>) |
-| Latverian Noble Outfit | `Latverian Noble Outfit` | [Latverian Noble Outfit.json](<Latverian Noble Outfit.json>) |
+| Latverian Noble Outfit | `uT352nI9` | [uT352nI9.json](<uT352nI9.json>) |
 | Lavender Eyes | `Lavender Eyes` | [Lavender Eyes.json](<Lavender Eyes.json>) |
 | Lavender Hair | `Lavender Hair` | [Lavender Hair.json](<Lavender Hair.json>) |
 | Lavender Skin | `Lavender Skin` | [Lavender Skin.json](<Lavender Skin.json>) |
@@ -816,7 +816,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Low Ponytail | `Low Ponytail` | [Low Ponytail.json](<Low Ponytail.json>) |
 | Low-Gravity Upbringing | `Low-Gravity Upbringing` | [Low-Gravity Upbringing.json](<Low-Gravity Upbringing.json>) |
 | Lumina Major Prototype Core | `Lumina Major Prototype Core` | [Lumina Major Prototype Core.json](<Lumina Major Prototype Core.json>) |
-| Luxury Gala Outfit | `Luxury Gala Outfit` | [Luxury Gala Outfit.json](<Luxury Gala Outfit.json>) |
+| Luxury Gala Outfit | `dmK6dKGr` | [dmK6dKGr.json](<dmK6dKGr.json>) |
 | Magenta Eyes | `Magenta Eyes` | [Magenta Eyes.json](<Magenta Eyes.json>) |
 | Magenta Hair | `Magenta Hair` | [Magenta Hair.json](<Magenta Hair.json>) |
 | Magenta Skin | `Magenta Skin` | [Magenta Skin.json](<Magenta Skin.json>) |
@@ -830,21 +830,21 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Maroon Hair | `Maroon Hair` | [Maroon Hair.json](<Maroon Hair.json>) |
 | Maroon Skin | `Maroon Skin` | [Maroon Skin.json](<Maroon Skin.json>) |
 | Martial Weapon Master | `Martial Weapon Master` | [Martial Weapon Master.json](<Martial Weapon Master.json>) |
-| Martian Diplomatic Attire | `Martian Diplomatic Attire` | [Martian Diplomatic Attire.json](<Martian Diplomatic Attire.json>) |
+| Martian Diplomatic Attire | `jJEvAY5u` | [jJEvAY5u.json](<jJEvAY5u.json>) |
 | Martian Morph Combat | `Martian Morph Combat` | [Martian Morph Combat.json](<Martian Morph Combat.json>) |
 | Masked Double Life | `Masked Double Life` | [Masked Double Life.json](<Masked Double Life.json>) |
 | Massive Build | `Massive Build` | [Massive Build.json](<Massive Build.json>) |
 | Mauve Eyes | `Mauve Eyes` | [Mauve Eyes.json](<Mauve Eyes.json>) |
 | Mauve Hair | `Mauve Hair` | [Mauve Hair.json](<Mauve Hair.json>) |
-| Mechanic Coveralls Outfit | `Mechanic Coveralls Outfit` | [Mechanic Coveralls Outfit.json](<Mechanic Coveralls Outfit.json>) |
+| Mechanic Coveralls Outfit | `wi_wsy36` | [wi_wsy36.json](<wi_wsy36.json>) |
 | Media-Savvy Operator | `Media-Savvy Operator` | [Media-Savvy Operator.json](<Media-Savvy Operator.json>) |
-| Medical Scrubs Outfit | `Medical Scrubs Outfit` | [Medical Scrubs Outfit.json](<Medical Scrubs Outfit.json>) |
+| Medical Scrubs Outfit | `F41WwoSi` | [F41WwoSi.json](<F41WwoSi.json>) |
 | Medium Brown Skin | `Medium Brown Skin` | [Medium Brown Skin.json](<Medium Brown Skin.json>) |
 | Medium Hair | `Medium Hair` | [Medium Hair.json](<Medium Hair.json>) |
 | Mentor's Patience | `Mentor's Patience` | [Mentor's Patience.json](<Mentor's Patience.json>) |
 | Messy Bun | `Messy Bun` | [Messy Bun.json](<Messy Bun.json>) |
 | Messy Hair | `Messy Hair` | [Messy Hair.json](<Messy Hair.json>) |
-| Meta-Human | `Meta-Human` | [Meta-Human.json](<Meta-Human.json>) |
+| Meta-Human | `qRTODIWU` | [qRTODIWU.json](<qRTODIWU.json>) |
 | Metallic Eyes | `Metallic Eyes` | [Metallic Eyes.json](<Metallic Eyes.json>) |
 | Metallic Skin | `Metallic Skin` | [Metallic Skin.json](<Metallic Skin.json>) |
 | Micro Braids | `Micro Braids` | [Micro Braids.json](<Micro Braids.json>) |
@@ -864,7 +864,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Molecular Transmutation | `Molecular Transmutation` | [Molecular Transmutation.json](<Molecular Transmutation.json>) |
 | Molten Gold Eyes | `Molten Gold Eyes` | [Molten Gold Eyes.json](<Molten Gold Eyes.json>) |
 | Molten Skin | `Molten Skin` | [Molten Skin.json](<Molten Skin.json>) |
-| Monster Hunter Outfit | `Monster Hunter Outfit` | [Monster Hunter Outfit.json](<Monster Hunter Outfit.json>) |
+| Monster Hunter Outfit | `tKH_xYPl` | [tKH_xYPl.json](<tKH_xYPl.json>) |
 | Moonlit Silver Eyes | `Moonlit Silver Eyes` | [Moonlit Silver Eyes.json](<Moonlit Silver Eyes.json>) |
 | Moonlit White Skin | `Moonlit White Skin` | [Moonlit White Skin.json](<Moonlit White Skin.json>) |
 | Moss Green Hair | `Moss Green Hair` | [Moss Green Hair.json](<Moss Green Hair.json>) |
@@ -872,8 +872,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Mullet | `Mullet` | [Mullet.json](<Mullet.json>) |
 | Muscular Build | `Muscular Build` | [Muscular Build.json](<Muscular Build.json>) |
 | Mustache | `Mustache` | [Mustache.json](<Mustache.json>) |
-| Mutant | `Mutant` | [Mutant.json](<Mutant.json>) |
-| Mutant Academy Uniform | `Mutant Academy Uniform` | [Mutant Academy Uniform.json](<Mutant Academy Uniform.json>) |
+| Mutant | `noV3b8X8` | [noV3b8X8.json](<noV3b8X8.json>) |
+| Mutant Academy Uniform | `COXy82g1` | [COXy82g1.json](<COXy82g1.json>) |
 | Mutant Sanctuary Raised | `Mutant Sanctuary Raised` | [Mutant Sanctuary Raised.json](<Mutant Sanctuary Raised.json>) |
 | Mutation: Adaptive | `Mutation: Adaptive` | [Mutation_ Adaptive.json](<Mutation_ Adaptive.json>) |
 | Mutation: Covert | `Mutation: Covert` | [Mutation_ Covert.json](<Mutation_ Covert.json>) |
@@ -902,17 +902,17 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Neon Yellow Hair | `Neon Yellow Hair` | [Neon Yellow Hair.json](<Neon Yellow Hair.json>) |
 | Neutral Tan Skin | `Neutral Tan Skin` | [Neutral Tan Skin.json](<Neutral Tan Skin.json>) |
 | New Genesis Raised | `New Genesis Raised` | [New Genesis Raised.json](<New Genesis Raised.json>) |
-| New God | `New God` | [New God.json](<New God.json>) |
+| New God | `XPLeQCaf` | [XPLeQCaf.json](<XPLeQCaf.json>) |
 | Nightlife Burnout | `Nightlife Burnout` | [Nightlife Burnout.json](<Nightlife Burnout.json>) |
 | Nonlethal Finish | `Nonlethal Finish` | [Nonlethal Finish.json](<Nonlethal Finish.json>) |
 | Notable | `Notable` | [Notable.json](<Notable.json>) |
 | Nova Force | `Nova Force` | [Nova Force.json](<Nova Force.json>) |
-| Nova-Bound | `Nova-Bound` | [Nova-Bound.json](<Nova-Bound.json>) |
+| Nova-Bound | `_ima6ekF` | [_ima6ekF.json](<_ima6ekF.json>) |
 | NPC Dialogue Skipper | `NPC Dialogue Skipper` | [NPC Dialogue Skipper.json](<NPC Dialogue Skipper.json>) |
-| Oan | `Oan` | [Oan.json](<Oan.json>) |
+| Oan | `0XVbFpXX` | [0XVbFpXX.json](<0XVbFpXX.json>) |
 | Obsessive Fixation | `Obsessive Fixation` | [Obsessive Fixation.json](<Obsessive Fixation.json>) |
 | Obsidian Eyes | `Obsidian Eyes` | [Obsidian Eyes.json](<Obsidian Eyes.json>) |
-| Occult Apprentice Outfit | `Occult Apprentice Outfit` | [Occult Apprentice Outfit.json](<Occult Apprentice Outfit.json>) |
+| Occult Apprentice Outfit | `K8UXNiX0` | [K8UXNiX0.json](<K8UXNiX0.json>) |
 | Ocean Blue Eyes | `Ocean Blue Eyes` | [Ocean Blue Eyes.json](<Ocean Blue Eyes.json>) |
 | Off-Grid Survivalist | `Off-Grid Survivalist` | [Off-Grid Survivalist.json](<Off-Grid Survivalist.json>) |
 | Olive Brown Eyes | `Olive Brown Eyes` | [Olive Brown Eyes.json](<Olive Brown Eyes.json>) |
@@ -1216,7 +1216,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Power Proficiency — Novice | `Power Proficiency — Novice` | [Power Proficiency — Novice.json](<Power Proficiency — Novice.json>) |
 | Power Proficiency — Practiced | `Power Proficiency — Practiced` | [Power Proficiency — Practiced.json](<Power Proficiency — Practiced.json>) |
 | Power Scaler | `Power Scaler` | [Power Scaler.json](<Power Scaler.json>) |
-| Powered Armor Undersuit Outfit | `Powered Armor Undersuit Outfit` | [Powered Armor Undersuit Outfit.json](<Powered Armor Undersuit Outfit.json>) |
+| Powered Armor Undersuit Outfit | `uuxg_i7F` | [uuxg_i7F.json](<uuxg_i7F.json>) |
 | Powerful Build | `Powerful Build` | [Powerful Build.json](<Powerful Build.json>) |
 | Precision Targeting | `Precision Targeting` | [Precision Targeting.json](<Precision Targeting.json>) |
 | Predator-Bonded | `Predator-Bonded` | [Predator-Bonded.json](<Predator-Bonded.json>) |
@@ -1313,7 +1313,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Psionics | `Psionics` | [Psionics.json](<Psionics.json>) |
 | Public Reputation Management | `Public Reputation Management` | [Public Reputation Management.json](<Public Reputation Management.json>) |
 | Pumpkin Hair | `Pumpkin Hair` | [Pumpkin Hair.json](<Pumpkin Hair.json>) |
-| Punk Street Outfit | `Punk Street Outfit` | [Punk Street Outfit.json](<Punk Street Outfit.json>) |
+| Punk Street Outfit | `6S02cRRD` | [6S02cRRD.json](<6S02cRRD.json>) |
 | Purple Eyes | `Purple Eyes` | [Purple Eyes.json](<Purple Eyes.json>) |
 | Purple Hair | `Purple Hair` | [Purple Hair.json](<Purple Hair.json>) |
 | Purple Skin | `Purple Skin` | [Purple Skin.json](<Purple Skin.json>) |
@@ -1321,20 +1321,20 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Radar Combat Method | `Radar Combat Method` | [Radar Combat Method.json](<Radar Combat Method.json>) |
 | Rainbow Hair | `Rainbow Hair` | [Rainbow Hair.json](<Rainbow Hair.json>) |
 | Raised as a Weapon | `Raised as a Weapon` | [Raised as a Weapon.json](<Raised as a Weapon.json>) |
-| Rannian | `Rannian` | [Rannian.json](<Rannian.json>) |
+| Rannian | `y2AHjIKH` | [y2AHjIKH.json](<y2AHjIKH.json>) |
 | Ravager Raised | `Ravager Raised` | [Ravager Raised.json](<Ravager Raised.json>) |
 | Raven Black Hair | `Raven Black Hair` | [Raven Black Hair.json](<Raven Black Hair.json>) |
 | Razored Layers | `Razored Layers` | [Razored Layers.json](<Razored Layers.json>) |
-| Reaniman Conversion | `Reaniman Conversion` | [Reaniman Conversion.json](<Reaniman Conversion.json>) |
+| Reaniman Conversion | `JFGVnqva` | [JFGVnqva.json](<JFGVnqva.json>) |
 | Reanimen Augmentation | `Reanimen Augmentation` | [Reanimen Augmentation.json](<Reanimen Augmentation.json>) |
-| Reanimen Combat Harness | `Reanimen Combat Harness` | [Reanimen Combat Harness.json](<Reanimen Combat Harness.json>) |
+| Reanimen Combat Harness | `0TeYx0h1` | [0TeYx0h1.json](<0TeYx0h1.json>) |
 | Reanimen Shock Doctrine | `Reanimen Shock Doctrine` | [Reanimen Shock Doctrine.json](<Reanimen Shock Doctrine.json>) |
 | Rebuilt Metal Plating | `Rebuilt Metal Plating` | [Rebuilt Metal Plating.json](<Rebuilt Metal Plating.json>) |
 | Recognized | `Recognized` | [Recognized.json](<Recognized.json>) |
 | Recovery Discipline | `Recovery Discipline` | [Recovery Discipline.json](<Recovery Discipline.json>) |
 | Red Eyes | `Red Eyes` | [Red Eyes.json](<Red Eyes.json>) |
 | Red Hair | `Red Hair` | [Red Hair.json](<Red Hair.json>) |
-| Red Martian | `Red Martian` | [Red Martian.json](<Red Martian.json>) |
+| Red Martian | `Yr_j2pRq` | [Yr_j2pRq.json](<Yr_j2pRq.json>) |
 | Red Ring Bearer | `Red Ring Bearer` | [Red Ring Bearer.json](<Red Ring Bearer.json>) |
 | Red Room Operative Method | `Red Room Operative Method` | [Red Room Operative Method.json](<Red Room Operative Method.json>) |
 | Red Skin | `Red Skin` | [Red Skin.json](<Red Skin.json>) |
@@ -1342,12 +1342,12 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Refugee Fleet Raised | `Refugee Fleet Raised` | [Refugee Fleet Raised.json](<Refugee Fleet Raised.json>) |
 | Religious Upbringing | `Religious Upbringing` | [Religious Upbringing.json](<Religious Upbringing.json>) |
 | Reply Guy | `Reply Guy` | [Reply Guy.json](<Reply Guy.json>) |
-| Reporter Field Outfit | `Reporter Field Outfit` | [Reporter Field Outfit.json](<Reporter Field Outfit.json>) |
+| Reporter Field Outfit | `c8hiGGrC` | [c8hiGGrC.json](<c8hiGGrC.json>) |
 | Rich Brown Skin | `Rich Brown Skin` | [Rich Brown Skin.json](<Rich Brown Skin.json>) |
 | Rider Unchained | `Rider Unchained` | [Rider Unchained.json](<Rider Unchained.json>) |
-| Riot Gear Outfit | `Riot Gear Outfit` | [Riot Gear Outfit.json](<Riot Gear Outfit.json>) |
+| Riot Gear Outfit | `rpCi_3gw` | [rpCi_3gw.json](<rpCi_3gw.json>) |
 | Ritual Safety | `Ritual Safety` | [Ritual Safety.json](<Ritual Safety.json>) |
-| Rooftop Vigilante Outfit | `Rooftop Vigilante Outfit` | [Rooftop Vigilante Outfit.json](<Rooftop Vigilante Outfit.json>) |
+| Rooftop Vigilante Outfit | `8m4b0IaF` | [8m4b0IaF.json](<8m4b0IaF.json>) |
 | Rope Braid | `Rope Braid` | [Rope Braid.json](<Rope Braid.json>) |
 | Rose Eyes | `Rose Eyes` | [Rose Eyes.json](<Rose Eyes.json>) |
 | Rose Gold Eyes | `Rose Gold Eyes` | [Rose Gold Eyes.json](<Rose Gold Eyes.json>) |
@@ -1396,15 +1396,15 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Sedentary Lifestyle | `Sedentary Lifestyle` | [Sedentary Lifestyle.json](<Sedentary Lifestyle.json>) |
 | Self-Duplication | `Self-Duplication` | [Self-Duplication.json](<Self-Duplication.json>) |
 | Senegalese Twists | `Senegalese Twists` | [Senegalese Twists.json](<Senegalese Twists.json>) |
-| Sequid Containment Suit | `Sequid Containment Suit` | [Sequid Containment Suit.json](<Sequid Containment Suit.json>) |
+| Sequid Containment Suit | `AZNZ9IGp` | [AZNZ9IGp.json](<AZNZ9IGp.json>) |
 | Sequid Hive-Mind | `Sequid Hive-Mind` | [Sequid Hive-Mind.json](<Sequid Hive-Mind.json>) |
-| Sequid Host | `Sequid Host` | [Sequid Host.json](<Sequid Host.json>) |
+| Sequid Host | `7Q4WZz40` | [7Q4WZz40.json](<7Q4WZz40.json>) |
 | Sequid Quarantine Survivor | `Sequid Quarantine Survivor` | [Sequid Quarantine Survivor.json](<Sequid Quarantine Survivor.json>) |
 | Shadow Arts | `Shadow Arts` | [Shadow Arts.json](<Shadow Arts.json>) |
 | Shag Cut | `Shag Cut` | [Shag Cut.json](<Shag Cut.json>) |
 | Shapeshifting | `Shapeshifting` | [Shapeshifting.json](<Shapeshifting.json>) |
 | Shaved Head | `Shaved Head` | [Shaved Head.json](<Shaved Head.json>) |
-| Shi'ar | `Shi'ar` | [Shi'ar.json](<Shi'ar.json>) |
+| Shi'ar | `3PfKN4z8` | [3PfKN4z8.json](<3PfKN4z8.json>) |
 | Shinies Gremlin | `Shinies Gremlin` | [Shinies Gremlin.json](<Shinies Gremlin.json>) |
 | Short Beard | `Short Beard` | [Short Beard.json](<Short Beard.json>) |
 | Short Compact Build | `Short Compact Build` | [Short Compact Build.json](<Short Compact Build.json>) |
@@ -1438,8 +1438,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Silver Hair | `Silver Hair` | [Silver Hair.json](<Silver Hair.json>) |
 | Silver Skin | `Silver Skin` | [Silver Skin.json](<Silver Skin.json>) |
 | Size Manipulation | `Size Manipulation` | [Size Manipulation.json](<Size Manipulation.json>) |
-| Skrull | `Skrull` | [Skrull.json](<Skrull.json>) |
-| Skrull Hybrid | `Skrull Hybrid` | [Skrull Hybrid.json](<Skrull Hybrid.json>) |
+| Skrull | `a0BtkTTz` | [a0BtkTTz.json](<a0BtkTTz.json>) |
+| Skrull Hybrid | `VkcjQB1c` | [VkcjQB1c.json](<VkcjQB1c.json>) |
 | Sky Blue Eyes | `Sky Blue Eyes` | [Sky Blue Eyes.json](<Sky Blue Eyes.json>) |
 | Sky Blue Hair | `Sky Blue Hair` | [Sky Blue Hair.json](<Sky Blue Hair.json>) |
 | Sky Blue Skin | `Sky Blue Skin` | [Sky Blue Skin.json](<Sky Blue Skin.json>) |
@@ -1461,7 +1461,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Soul Patch | `Soul Patch` | [Soul Patch.json](<Soul Patch.json>) |
 | Space Buns | `Space Buns` | [Space Buns.json](<Space Buns.json>) |
 | Spacefarer | `Spacefarer` | [Spacefarer.json](<Spacefarer.json>) |
-| Spacefarer Jumpsuit Outfit | `Spacefarer Jumpsuit Outfit` | [Spacefarer Jumpsuit Outfit.json](<Spacefarer Jumpsuit Outfit.json>) |
+| Spacefarer Jumpsuit Outfit | `DSJJkLqV` | [DSJJkLqV.json](<DSJJkLqV.json>) |
 | Spectre Host | `Spectre Host` | [Spectre Host.json](<Spectre Host.json>) |
 | Speed Force | `Speed Force` | [Speed Force.json](<Speed Force.json>) |
 | Speedrunner Brain | `Speedrunner Brain` | [Speedrunner Brain.json](<Speedrunner Brain.json>) |
@@ -1477,7 +1477,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Starlight Eyes | `Starlight Eyes` | [Starlight Eyes.json](<Starlight Eyes.json>) |
 | Station Born | `Station Born` | [Station Born.json](<Station Born.json>) |
 | Statuesque Build | `Statuesque Build` | [Statuesque Build.json](<Statuesque Build.json>) |
-| Stealth Bodysuit Outfit | `Stealth Bodysuit Outfit` | [Stealth Bodysuit Outfit.json](<Stealth Bodysuit Outfit.json>) |
+| Stealth Bodysuit Outfit | `j5fle3iQ` | [j5fle3iQ.json](<j5fle3iQ.json>) |
 | Steel Blue Eyes | `Steel Blue Eyes` | [Steel Blue Eyes.json](<Steel Blue Eyes.json>) |
 | Steel Blue Hair | `Steel Blue Hair` | [Steel Blue Hair.json](<Steel Blue Hair.json>) |
 | Steel Gray Hair | `Steel Gray Hair` | [Steel Gray Hair.json](<Steel Gray Hair.json>) |
@@ -1502,12 +1502,12 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Symbiote Black Skin | `Symbiote Black Skin` | [Symbiote Black Skin.json](<Symbiote Black Skin.json>) |
 | Symbiote Bond | `Symbiote Bond` | [Symbiote Bond.json](<Symbiote Bond.json>) |
 | Symbiote Unbound | `Symbiote Unbound` | [Symbiote Unbound.json](<Symbiote Unbound.json>) |
-| Synthetic Being | `Synthetic Being` | [Synthetic Being.json](<Synthetic Being.json>) |
+| Synthetic Being | `3cEdDE3J` | [3cEdDE3J.json](<3cEdDE3J.json>) |
 | Synthetic Body Network | `Synthetic Body Network` | [Synthetic Body Network.json](<Synthetic Body Network.json>) |
 | Tactical Outfit | `Tactical Outfit` | [Tactical Outfit.json](<Tactical Outfit.json>) |
 | Tactical Shooting | `Tactical Shooting` | [Tactical Shooting.json](<Tactical Shooting.json>) |
 | Tall Build | `Tall Build` | [Tall Build.json](<Tall Build.json>) |
-| Tamaranean | `Tamaranean` | [Tamaranean.json](<Tamaranean.json>) |
+| Tamaranean | `GtqFjz4n` | [GtqFjz4n.json](<GtqFjz4n.json>) |
 | Tamaranean Aerial War Arts | `Tamaranean Aerial War Arts` | [Tamaranean Aerial War Arts.json](<Tamaranean Aerial War Arts.json>) |
 | Tan Skin | `Tan Skin` | [Tan Skin.json](<Tan Skin.json>) |
 | Tangerine Eyes | `Tangerine Eyes` | [Tangerine Eyes.json](<Tangerine Eyes.json>) |
@@ -1558,7 +1558,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Teleportation | `Teleportation` | [Teleportation.json](<Teleportation.json>) |
 | Terracotta Skin | `Terracotta Skin` | [Terracotta Skin.json](<Terracotta Skin.json>) |
 | Test Subject | `Test Subject` | [Test Subject.json](<Test Subject.json>) |
-| Thanagarian | `Thanagarian` | [Thanagarian.json](<Thanagarian.json>) |
+| Thanagarian | `fPlsRO7x` | [fPlsRO7x.json](<fPlsRO7x.json>) |
 | Thanagarian Mace Doctrine | `Thanagarian Mace Doctrine` | [Thanagarian Mace Doctrine.json](<Thanagarian Mace Doctrine.json>) |
 | The Composite Method | `The Composite Method` | [The Composite Method.json](<The Composite Method.json>) |
 | Themysciran Embassy Raised | `Themysciran Embassy Raised` | [Themysciran Embassy Raised.json](<Themysciran Embassy Raised.json>) |
@@ -1566,8 +1566,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Thick Mustache | `Thick Mustache` | [Thick Mustache.json](<Thick Mustache.json>) |
 | Thin Mustache | `Thin Mustache` | [Thin Mustache.json](<Thin Mustache.json>) |
 | Thokkian Gladiator Arts | `Thokkian Gladiator Arts` | [Thokkian Gladiator Arts.json](<Thokkian Gladiator Arts.json>) |
-| Thraxan | `Thraxan` | [Thraxan.json](<Thraxan.json>) |
-| Thraxan Civilian Attire | `Thraxan Civilian Attire` | [Thraxan Civilian Attire.json](<Thraxan Civilian Attire.json>) |
+| Thraxan | `5Uefr-32` | [5Uefr-32.json](<5Uefr-32.json>) |
+| Thraxan Civilian Attire | `gL9ECE-R` | [gL9ECE-R.json](<gL9ECE-R.json>) |
 | Thraxan Rapid-Maturity Upbringing | `Thraxan Rapid-Maturity Upbringing` | [Thraxan Rapid-Maturity Upbringing.json](<Thraxan Rapid-Maturity Upbringing.json>) |
 | Thrill Seeker | `Thrill Seeker` | [Thrill Seeker.json](<Thrill Seeker.json>) |
 | Titian Red Hair | `Titian Red Hair` | [Titian Red Hair.json](<Titian Red Hair.json>) |
@@ -1596,8 +1596,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Underworld Logistics | `Underworld Logistics` | [Underworld Logistics.json](<Underworld Logistics.json>) |
 | Underworld Reputation | `Underworld Reputation` | [Underworld Reputation.json](<Underworld Reputation.json>) |
 | Underworld Sovereign | `Underworld Sovereign` | [Underworld Sovereign.json](<Underworld Sovereign.json>) |
-| Unopan | `Unopan` | [Unopan.json](<Unopan.json>) |
-| Unopan Flight Suit | `Unopan Flight Suit` | [Unopan Flight Suit.json](<Unopan Flight Suit.json>) |
+| Unopan | `ERkdo0iM` | [ERkdo0iM.json](<ERkdo0iM.json>) |
+| Unopan Flight Suit | `xNOM5esa` | [xNOM5esa.json](<xNOM5esa.json>) |
 | Unopan Heavy Combat | `Unopan Heavy Combat` | [Unopan Heavy Combat.json](<Unopan Heavy Combat.json>) |
 | Unopan Reconstruction Generation | `Unopan Reconstruction Generation` | [Unopan Reconstruction Generation.json](<Unopan Reconstruction Generation.json>) |
 | Vacuum-Habitat Drills | `Vacuum-Habitat Drills` | [Vacuum-Habitat Drills.json](<Vacuum-Habitat Drills.json>) |
@@ -1608,17 +1608,17 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Victory Rolls | `Victory Rolls` | [Victory Rolls.json](<Victory Rolls.json>) |
 | Villain Monologuer | `Villain Monologuer` | [Villain Monologuer.json](<Villain Monologuer.json>) |
 | Villain Operations | `Villain Operations` | [Villain Operations.json](<Villain Operations.json>) |
-| Viltrumite | `Viltrumite` | [Viltrumite.json](<Viltrumite.json>) |
+| Viltrumite | `NiXAhGeX` | [NiXAhGeX.json](<NiXAhGeX.json>) |
 | Viltrumite Campaign Veteran | `Viltrumite Campaign Veteran` | [Viltrumite Campaign Veteran.json](<Viltrumite Campaign Veteran.json>) |
 | Viltrumite Centuries | `Viltrumite Centuries` | [Viltrumite Centuries.json](<Viltrumite Centuries.json>) |
 | Viltrumite Conditioning | `Viltrumite Conditioning` | [Viltrumite Conditioning.json](<Viltrumite Conditioning.json>) |
 | Viltrumite Defector Household | `Viltrumite Defector Household` | [Viltrumite Defector Household.json](<Viltrumite Defector Household.json>) |
-| Viltrumite Hybrid | `Viltrumite Hybrid` | [Viltrumite Hybrid.json](<Viltrumite Hybrid.json>) |
+| Viltrumite Hybrid | `9lPHFaoe` | [9lPHFaoe.json](<9lPHFaoe.json>) |
 | Viltrumite Imperial Cadet | `Viltrumite Imperial Cadet` | [Viltrumite Imperial Cadet.json](<Viltrumite Imperial Cadet.json>) |
-| Viltrumite Imperial Uniform | `Viltrumite Imperial Uniform` | [Viltrumite Imperial Uniform.json](<Viltrumite Imperial Uniform.json>) |
+| Viltrumite Imperial Uniform | `C_lviXSm` | [C_lviXSm.json](<C_lviXSm.json>) |
 | Viltrumite Lineage | `Viltrumite Lineage` | [Viltrumite Lineage.json](<Viltrumite Lineage.json>) |
-| Viltrumite Officer Uniform | `Viltrumite Officer Uniform` | [Viltrumite Officer Uniform.json](<Viltrumite Officer Uniform.json>) |
-| Viltrumite Recovery | `Viltrumite Recovery` | [Viltrumite Recovery.json](<Viltrumite Recovery.json>) |
+| Viltrumite Officer Uniform | `2woSQlof` | [2woSQlof.json](<2woSQlof.json>) |
+| Viltrumite Recovery | `irjQgYPN` | [irjQgYPN.json](<irjQgYPN.json>) |
 | Viltrumite-Human Hybrid | `Viltrumite-Human Hybrid` | [Viltrumite-Human Hybrid.json](<Viltrumite-Human Hybrid.json>) |
 | Viltrumite-Thraxan Hybrid | `Viltrumite-Thraxan Hybrid` | [Viltrumite-Thraxan Hybrid.json](<Viltrumite-Thraxan Hybrid.json>) |
 | Violet Eyes | `Violet Eyes` | [Violet Eyes.json](<Violet Eyes.json>) |
@@ -1627,7 +1627,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Void Black Eyes | `Void Black Eyes` | [Void Black Eyes.json](<Void Black Eyes.json>) |
 | Volcanic Red Skin | `Volcanic Red Skin` | [Volcanic Red Skin.json](<Volcanic Red Skin.json>) |
 | Wakandan Outreach Scholar | `Wakandan Outreach Scholar` | [Wakandan Outreach Scholar.json](<Wakandan Outreach Scholar.json>) |
-| Wakandan Techwear Outfit | `Wakandan Techwear Outfit` | [Wakandan Techwear Outfit.json](<Wakandan Techwear Outfit.json>) |
+| Wakandan Techwear Outfit | `OcXo0iFM` | [OcXo0iFM.json](<OcXo0iFM.json>) |
 | Wall-Crawler Combat Method | `Wall-Crawler Combat Method` | [Wall-Crawler Combat Method.json](<Wall-Crawler Combat Method.json>) |
 | Walnut Brown Eyes | `Walnut Brown Eyes` | [Walnut Brown Eyes.json](<Walnut Brown Eyes.json>) |
 | Walnut Brown Hair | `Walnut Brown Hair` | [Walnut Brown Hair.json](<Walnut Brown Hair.json>) |
@@ -1647,7 +1647,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Web-Slinging | `Web-Slinging` | [Web-Slinging.json](<Web-Slinging.json>) |
 | White Eyes | `White Eyes` | [White Eyes.json](<White Eyes.json>) |
 | White Hair | `White Hair` | [White Hair.json](<White Hair.json>) |
-| White Martian | `White Martian` | [White Martian.json](<White Martian.json>) |
+| White Martian | `LhFHpSyt` | [LhFHpSyt.json](<LhFHpSyt.json>) |
 | White Skin | `White Skin` | [White Skin.json](<White Skin.json>) |
 | Wielder: Bound Relic Weapon | `Wielder: Bound Relic Weapon` | [Wielder_ Bound Relic Weapon.json](<Wielder_ Bound Relic Weapon.json>) |
 | Wielder: Enchanted Blade | `Wielder: Enchanted Blade` | [Wielder_ Enchanted Blade.json](<Wielder_ Enchanted Blade.json>) |

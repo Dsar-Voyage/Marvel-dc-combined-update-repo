@@ -1,20 +1,29 @@
 {
   "Chi Shell": {
-    "name": "Chi Shell",
-    "bonus": 10,
-    "cooldown": 14,
-    "description": "Draw internal energy to the surface and harden it against incoming force for one exchange. Reduced effect against energy-based or supernatural attacks.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Chi Arts"
+    "id": "Chi Shell",
+    "components": {
+      "Ability": {
+        "name": "Chi Shell",
+        "bonus": 10,
+        "cooldown": 14,
+        "description": "Draw internal energy to the surface and harden it against incoming force for one exchange. Reduced effect against energy-based or supernatural attacks.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Chi Arts"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "martial_arts"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 15,
-        "variable": "martial_arts"
+      "Template": {},
+      "Order": {
+        "order": 15
       }
-    ]
+    }
   }
 }

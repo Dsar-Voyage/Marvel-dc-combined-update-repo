@@ -1,35 +1,44 @@
 {
   "Travel: gateway Chicago City Limits": {
-    "name": "Travel: gateway Chicago City Limits",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Chicago City Limits"
+    "id": "Travel: gateway Chicago City Limits",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: gateway Chicago City Limits",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Chicago City Limits"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the party crosses the city limits into Chicago and is now at Chicago; name it, and the city's own districts are a short walk or ride away."
+          },
+          {
+            "type": "party-realm",
+            "operator": "set",
+            "value": "Greater Chicago"
+          },
+          {
+            "type": "party-location",
+            "operator": "set",
+            "value": "Chicago"
+          },
+          {
+            "type": "known-entity",
+            "entity": "Chicago",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 942
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the party crosses the city limits into Chicago and is now at Chicago; name it, and the city's own districts are a short walk or ride away."
-      },
-      {
-        "type": "party-realm",
-        "operator": "set",
-        "value": "Greater Chicago"
-      },
-      {
-        "type": "party-location",
-        "operator": "set",
-        "value": "Chicago"
-      },
-      {
-        "type": "known-entity",
-        "entity": "Chicago",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

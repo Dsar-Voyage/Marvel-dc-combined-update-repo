@@ -1,21 +1,30 @@
 {
   "Travel: way wayOrbit [Portal Walking]": {
-    "name": "Travel: way wayOrbit [Portal Walking]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Portal Walking"
+    "id": "Travel: way wayOrbit [Portal Walking]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayOrbit [Portal Walking]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Portal Walking"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayOrbit",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 913
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayOrbit",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

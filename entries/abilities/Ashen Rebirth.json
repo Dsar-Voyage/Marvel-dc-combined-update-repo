@@ -1,15 +1,24 @@
 {
   "Ashen Rebirth": {
-    "name": "Ashen Rebirth",
-    "bonus": 12,
-    "cooldown": 30,
-    "description": "When the host is defeated or killed, they rise from cosmic fire with 40% of their health, and the rebirth blast deals impact 130 fire damage to everyone next to them. Calling on it gives the Phoenix its head. Damage type: fire.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Dark Phoenix Ascendant"
+    "id": "Ashen Rebirth",
+    "components": {
+      "Ability": {
+        "name": "Ashen Rebirth",
+        "bonus": 12,
+        "cooldown": 30,
+        "description": "When the host is defeated or killed, they rise from cosmic fire with 40% of their health, and the rebirth blast deals impact 130 fire damage to everyone next to them. Calling on it gives the Phoenix its head. Damage type: fire.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Dark Phoenix Ascendant"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 258
       }
-    ]
+    }
   }
 }

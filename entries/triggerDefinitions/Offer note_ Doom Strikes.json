@@ -1,25 +1,34 @@
 {
   "Offer note: Doom Strikes": {
-    "name": "Offer note: Doom Strikes",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Doom Strikes",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Doom Strikes",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Doom Strikes",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Doom Strikes",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A Nova Corps officer shouts across the battle line that Doctor Doom has arrived with a Doombot strike force, turning the fight with the Black Order three-way, and asks the party to choose which front they will push. Doombot fire lights the sky above the officer. The work is at Xandar Prime. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 666
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A Nova Corps officer shouts across the battle line that Doctor Doom has arrived with a Doombot strike force, turning the fight with the Black Order three-way, and asks the party to choose which front they will push. Doombot fire lights the sky above the officer. The work is at Xandar Prime. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

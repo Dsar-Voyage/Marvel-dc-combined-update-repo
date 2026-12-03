@@ -1,40 +1,49 @@
 {
   "Nonlethal Finish": {
-    "name": "Nonlethal Finish",
-    "skills": [
-      {
-        "skill": "brawling",
-        "modifier": 5
+    "id": "Nonlethal Finish",
+    "components": {
+      "Trait": {
+        "name": "Nonlethal Finish",
+        "skills": [
+          {
+            "skill": "brawling",
+            "modifier": 5
+          },
+          {
+            "skill": "melee",
+            "modifier": 5
+          },
+          {
+            "skill": "medicine",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "focus"
+          },
+          {
+            "modifier": 5,
+            "resource": "stamina"
+          }
+        ],
+        "attributes": [],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🪢 Restraint, disarms, pain compliance, knockouts, binding, intimidation or a forced surrender: you have trained ways to end a fight that stop short of lethal force.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Offer nonlethal endpoints when the character has control: joint locks, webs, binders, pressure, disarms, knockout risks, or negotiated surrender. Some enemies, powers, or circumstances will still make clean nonlethal resolution hard."
       },
-      {
-        "skill": "melee",
-        "modifier": 5
-      },
-      {
-        "skill": "medicine",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 563
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "focus"
-      },
-      {
-        "modifier": 5,
-        "resource": "stamina"
-      }
-    ],
-    "attributes": [],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🪢 Restraint, disarms, pain compliance, knockouts, binding, intimidation or a forced surrender: you have trained ways to end a fight that stop short of lethal force.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Offer nonlethal endpoints when the character has control: joint locks, webs, binders, pressure, disarms, knockout risks, or negotiated surrender. Some enemies, powers, or circumstances will still make clean nonlethal resolution hard."
+    }
   }
 }

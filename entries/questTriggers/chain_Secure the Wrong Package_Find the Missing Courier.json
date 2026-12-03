@@ -1,20 +1,29 @@
 {
   "chain/Secure the Wrong Package/Find the Missing Courier": {
-    "name": "chain/Secure the Wrong Package/Find the Missing Courier",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Secure the Wrong Package"
+    "id": "chain/Secure the Wrong Package/Find the Missing Courier",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Secure the Wrong Package/Find the Missing Courier",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Secure the Wrong Package"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Find the Missing Courier"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 358
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Find the Missing Courier"
-      }
-    ]
+    }
   }
 }

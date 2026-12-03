@@ -1,20 +1,29 @@
 {
   "Astral Seal": {
-    "name": "Astral Seal",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Stamp a larger arcane seal into the scene to lock movement, reinforce wards, or turn a contested space into your ritual ground.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Arcane Sorcery"
+    "id": "Astral Seal",
+    "components": {
+      "Ability": {
+        "name": "Astral Seal",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Stamp a larger arcane seal into the scene to lock movement, reinforce wards, or turn a contested space into your ritual ground.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Arcane Sorcery"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "sorcery"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "sorcery"
+      "Template": {},
+      "Order": {
+        "order": 99
       }
-    ]
+    }
   }
 }

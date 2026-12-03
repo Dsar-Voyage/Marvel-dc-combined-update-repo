@@ -1,29 +1,38 @@
 {
   "Travel: go home [Metropolis]": {
-    "name": "Travel: go home [Metropolis]",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Metropolis"
+    "id": "Travel: go home [Metropolis]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: go home [Metropolis]",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Metropolis"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(go(es)?|heads?|walks?|rides?|gets?|returns?|fl(y|ies)|drives?)( \\w+){0,3} home\\b"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "notContains",
+            "value": "Open for Business"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: with no other home on record, the player character rents a flat in New Troy Apartments, Metropolis; going home ends there, named as New Troy Apartments, never at anyone else's house."
+          }
+        ]
       },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "\\b(go(es)?|heads?|walks?|rides?|gets?|returns?|fl(y|ies)|drives?)( \\w+){0,3} home\\b"
-      },
-      {
-        "type": "quests-completed",
-        "operator": "notContains",
-        "value": "Open for Business"
+      "Template": {},
+      "Order": {
+        "order": 202
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: with no other home on record, the player character rents a flat in New Troy Apartments, Metropolis; going home ends there, named as New Troy Apartments, never at anyone else's house."
-      }
-    ]
+    }
   }
 }

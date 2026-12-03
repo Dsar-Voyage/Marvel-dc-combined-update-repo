@@ -1,20 +1,29 @@
 {
   "Totem Surge": {
-    "name": "Totem Surge",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Push every strand of your spider-gift at once for a burst of speed, force, balance, and threat response that overwhelms ordinary timing.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Spider Physiology"
+    "id": "Totem Surge",
+    "components": {
+      "Ability": {
+        "name": "Totem Surge",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Push every strand of your spider-gift at once for a burst of speed, force, balance, and threat response that overwhelms ordinary timing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Spider Physiology"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "athletics"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "athletics"
+      "Template": {},
+      "Order": {
+        "order": 160
       }
-    ]
+    }
   }
 }

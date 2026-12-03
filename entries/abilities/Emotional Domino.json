@@ -1,25 +1,34 @@
 {
   "Emotional Domino": {
-    "name": "Emotional Domino",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Set the first reaction just right and let chance carry it through a room, turning one doubt, laugh, or flinch into a spreading social swing.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Empathic Influence"
+    "id": "Emotional Domino",
+    "components": {
+      "Ability": {
+        "name": "Emotional Domino",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Set the first reaction just right and let chance carry it through a room, turning one doubt, laugh, or flinch into a spreading social swing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Empathic Influence"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Probability Weaving"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "persuasion"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Probability Weaving"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "persuasion"
+      "Template": {},
+      "Order": {
+        "order": 551
       }
-    ]
+    }
   }
 }

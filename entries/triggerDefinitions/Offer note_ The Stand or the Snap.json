@@ -1,25 +1,34 @@
 {
   "Offer note: The Stand or the Snap": {
-    "name": "Offer note: The Stand or the Snap",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "The Stand or the Snap",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: The Stand or the Snap",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: The Stand or the Snap",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "The Stand or the Snap",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: An ally from the Infinity War front brings the party word now, in this scene: a call from Wakanda says Thanos is coming to the final ground, and every plan they built lands there at once. The ask is to stand in the final confrontation with Thanos and settle what the snap costs. The work is in Wakanda. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 709
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: An ally from the Infinity War front brings the party word now, in this scene: a call from Wakanda says Thanos is coming to the final ground, and every plan they built lands there at once. The ask is to stand in the final confrontation with Thanos and settle what the snap costs. The work is in Wakanda. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

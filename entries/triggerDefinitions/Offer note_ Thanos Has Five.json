@@ -1,25 +1,34 @@
 {
   "Offer note: Thanos Has Five": {
-    "name": "Offer note: Thanos Has Five",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Thanos Has Five",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Thanos Has Five",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Thanos Has Five",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Thanos Has Five",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Thanos opens a call to the party: he holds five of the six Stones, the last one stands between the gauntlet and completion, and he asks them to hear his terms and answer. His voice fills every speaker in the room. The work is in Wakanda. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 699
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Thanos opens a call to the party: he holds five of the six Stones, the last one stands between the gauntlet and completion, and he asks them to hear his terms and answer. His voice fills every speaker in the room. The work is in Wakanda. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

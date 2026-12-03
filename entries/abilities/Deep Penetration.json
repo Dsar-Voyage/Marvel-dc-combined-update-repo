@@ -1,15 +1,24 @@
 {
   "Deep Penetration": {
-    "name": "Deep Penetration",
-    "bonus": 9,
-    "cooldown": 18,
-    "description": "Breach hardened, actively monitored, or encrypted systems. Extract data from secured locations, subvert automated defenses, redirect surveillance, or take temporary control of networked infrastructure. Against most civil or corporate security, this is functionally unstoppable.",
-    "requirements": [
-      {
-        "type": "skill",
-        "amount": 30,
-        "variable": "hacking"
+    "id": "Deep Penetration",
+    "components": {
+      "Ability": {
+        "name": "Deep Penetration",
+        "bonus": 9,
+        "cooldown": 18,
+        "description": "Breach hardened, actively monitored, or encrypted systems. Extract data from secured locations, subvert automated defenses, redirect surveillance, or take temporary control of networked infrastructure. Against most civil or corporate security, this is functionally unstoppable.",
+        "requirements": [
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "hacking"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 543
       }
-    ]
+    }
   }
 }

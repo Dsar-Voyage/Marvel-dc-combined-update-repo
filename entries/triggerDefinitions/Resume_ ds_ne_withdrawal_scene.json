@@ -1,54 +1,63 @@
 {
   "Resume: ds_ne_withdrawal_scene": {
-    "name": "Resume: ds_ne_withdrawal_scene",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "ds_ne_withdrawal_scene",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: ds_ne_withdrawal_scene",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: ds_ne_withdrawal_scene",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "ds_ne_withdrawal_scene",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "ds_ne_withdrawal_scene"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_ds_ne_withdrawal_scene",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"He Calculates\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "ds_ne_withdrawal_scene"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_ds_ne_withdrawal_scene",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "ds_ne_withdrawal_scene"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_ds_ne_withdrawal_scene",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 517
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"He Calculates\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "ds_ne_withdrawal_scene"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_ds_ne_withdrawal_scene",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

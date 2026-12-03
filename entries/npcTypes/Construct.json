@@ -1,17 +1,26 @@
 {
   "Construct": {
-    "name": "Construct",
-    "immunities": [],
-    "description": "## Visual Description\nAnatomy below describes the whole body; the portrait frame may crop it. Non-biological — metal, stone, crystal, energy-bound mass, or magical sculpture. May resemble a humanoid shape but the surface is clearly engineered or summoned, not living tissue. Visible seams, rivets, runes, crystalline facets, or energy-conduit lines. Joints mechanical, magical, or modular. Eyes if present are glowing optics, gem-set sockets, or carved voids. No skin, hair, or organic warmth. Light may pass through translucent sections.\n\n## WHO THEY ARE\nConstructs are beings made and sustained by magic, technology or will, not by birth: golems, sentinels, summoned guardians, magical servants. This world's records include Frankenstein (S.H.A.D.E.'s agent, built from the dead) and The Vision. Parademons and ring-made guardians also fall here when generated.\n\n## CONDUCT AND SPEECH\n- They follow purpose: orders, protocols, the site they guard.\n- Literal-minded unless awakened.\n- Awakened constructs struggle toward their own will and speak with odd formality.\n\n## STRANGERS, HEROES, VILLAINS\nBy command: guard the threshold, obey the maker, challenge the trespasser. Awakened ones choose for themselves.\n\n## POWER AND LIMITS\n- Durable materials, strength and endurance.\n- Engine: they resist poison, disease and psychic attack, and are vulnerable to arcane and nullification effects.\n- Break the anchor (the rune, the battery, the command word) and the construct stops.\n\n## SCALE\n- A servant or sentinel: 10-35.\n- A war construct: up to 50.\n- Authored constructs: Frankenstein 46, The Vision 60.\n- HP is engine-derived; never write `hpMax` or `hpCurrent`.\n\n## GENERATING ONE\nDefine what sustains them, who commands them, and the rule they follow.",
-    "resistances": [
-      "poison",
-      "disease",
-      "psychic"
-    ],
-    "vulnerabilities": [
-      "arcane",
-      "nullification"
-    ],
-    "successBonus": 0
+    "id": "Construct",
+    "components": {
+      "NPCType": {
+        "name": "Construct",
+        "immunities": [],
+        "description": "## Visual Description\nAnatomy below describes the whole body; the portrait frame may crop it. Non-biological — metal, stone, crystal, energy-bound mass, or magical sculpture. May resemble a humanoid shape but the surface is clearly engineered or summoned, not living tissue. Visible seams, rivets, runes, crystalline facets, or energy-conduit lines. Joints mechanical, magical, or modular. Eyes if present are glowing optics, gem-set sockets, or carved voids. No skin, hair, or organic warmth. Light may pass through translucent sections.\n\n## WHO THEY ARE\nConstructs are beings made and sustained by magic, technology or will, not by birth: golems, sentinels, summoned guardians, magical servants. This world's records include Frankenstein (S.H.A.D.E.'s agent, built from the dead) and The Vision. Parademons and ring-made guardians also fall here when generated.\n\n## CONDUCT AND SPEECH\n- They follow purpose: orders, protocols, the site they guard.\n- Literal-minded unless awakened.\n- Awakened constructs struggle toward their own will and speak with odd formality.\n\n## STRANGERS, HEROES, VILLAINS\nBy command: guard the threshold, obey the maker, challenge the trespasser. Awakened ones choose for themselves.\n\n## POWER AND LIMITS\n- Durable materials, strength and endurance.\n- Engine: they resist poison, disease and psychic attack, and are vulnerable to arcane and nullification effects.\n- Break the anchor (the rune, the battery, the command word) and the construct stops.\n\n## SCALE\n- A servant or sentinel: 10-35.\n- A war construct: up to 50.\n- Authored constructs: Frankenstein 46, The Vision 60.\n- HP is engine-derived; never write `hpMax` or `hpCurrent`.\n\n## GENERATING ONE\nDefine what sustains them, who commands them, and the rule they follow.",
+        "resistances": [
+          "poison",
+          "disease",
+          "psychic"
+        ],
+        "vulnerabilities": [
+          "arcane",
+          "nullification"
+        ],
+        "successBonus": 0
+      },
+      "Template": {},
+      "Order": {
+        "order": 44
+      }
+    }
   }
 }

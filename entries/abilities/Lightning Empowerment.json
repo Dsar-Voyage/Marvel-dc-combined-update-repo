@@ -1,15 +1,24 @@
 {
   "Lightning Empowerment": {
-    "name": "Lightning Empowerment",
-    "bonus": 10,
-    "cooldown": 20,
-    "description": "Channel living lightning into an ally, weapon, machine, or ward to temporarily strengthen its intended function.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Divine Lightning Channeling"
+    "id": "Lightning Empowerment",
+    "components": {
+      "Ability": {
+        "name": "Lightning Empowerment",
+        "bonus": 10,
+        "cooldown": 20,
+        "description": "Channel living lightning into an ally, weapon, machine, or ward to temporarily strengthen its intended function.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Divine Lightning Channeling"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 942
       }
-    ]
+    }
   }
 }

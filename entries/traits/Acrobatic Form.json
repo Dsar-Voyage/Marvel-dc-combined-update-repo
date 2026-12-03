@@ -1,38 +1,47 @@
 {
   "Acrobatic Form": {
-    "name": "Acrobatic Form",
-    "skills": [
-      {
-        "skill": "acrobatics",
-        "modifier": 5
+    "id": "Acrobatic Form",
+    "components": {
+      "Trait": {
+        "name": "Acrobatic Form",
+        "skills": [
+          {
+            "skill": "acrobatics",
+            "modifier": 5
+          },
+          {
+            "skill": "brawling",
+            "modifier": 5
+          },
+          {
+            "skill": "martial_arts",
+            "modifier": 8
+          }
+        ],
+        "abilities": [
+          "Phantom Strike"
+        ],
+        "resources": [],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "agility"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🤸 Movement as a fighting art, shaped by capoeira and gymnastics. The fighter never stops moving, strikes arrive from angles no one expects, and evasion is woven into every single action.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "The Form reads as geometry refusing to cooperate — attacks arriving from angles training does not cover, momentum recycled through walls and furniture, a target that is mostly afterimage. Show the environment as equipment: rails, ledges, and crowds all load-bearing. Cramped spaces and grabbed limbs are the counter. Opponents describe the fight afterward as losing to architecture."
       },
-      {
-        "skill": "brawling",
-        "modifier": 5
-      },
-      {
-        "skill": "martial_arts",
-        "modifier": 8
+      "Template": {},
+      "Order": {
+        "order": 351
       }
-    ],
-    "abilities": [
-      "Phantom Strike"
-    ],
-    "resources": [],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "agility"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🤸 Movement as a fighting art, shaped by capoeira and gymnastics. The fighter never stops moving, strikes arrive from angles no one expects, and evasion is woven into every single action.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "The Form reads as geometry refusing to cooperate — attacks arriving from angles training does not cover, momentum recycled through walls and furniture, a target that is mostly afterimage. Show the environment as equipment: rails, ledges, and crowds all load-bearing. Cramped spaces and grabbed limbs are the counter. Opponents describe the fight afterward as losing to architecture."
+    }
   }
 }

@@ -1,15 +1,24 @@
 {
   "Penance Stare": {
-    "name": "Penance Stare",
-    "bonus": 13,
-    "cooldown": 16,
-    "description": "Force a target to feel every ounce of pain they have ever caused, all at once.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Spirit of Vengeance"
+    "id": "Penance Stare",
+    "components": {
+      "Ability": {
+        "name": "Penance Stare",
+        "bonus": 13,
+        "cooldown": 16,
+        "description": "Force a target to feel every ounce of pain they have ever caused, all at once.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Spirit of Vengeance"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 314
       }
-    ]
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "Tectonic Body": {
-    "name": "Tectonic Body",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Link a mineralized body to surrounding stone for stronger anchoring and localized terrain shaping without controlling an entire region.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Earth Control"
+    "id": "Tectonic Body",
+    "components": {
+      "Ability": {
+        "name": "Tectonic Body",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Link a mineralized body to surrounding stone for stronger anchoring and localized terrain shaping without controlling an entire region.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Earth Control"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Living Stone Physiology"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Living Stone Physiology"
+      "Template": {},
+      "Order": {
+        "order": 340
       }
-    ]
+    }
   }
 }

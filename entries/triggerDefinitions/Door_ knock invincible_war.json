@@ -1,40 +1,49 @@
 {
   "Door: knock invincible_war": {
-    "name": "Door: knock invincible_war",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "knockInv",
-        "operator": "equals",
-        "value": true
+    "id": "Door: knock invincible_war",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Door: knock invincible_war",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "knockInv",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "activeArc",
+            "operator": "equals",
+            "value": "knock:invincible_war"
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "lessThanOrEqual",
+            "value": 319
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "go:invincible_war"
+          },
+          {
+            "type": "write-boolean",
+            "key": "arcKnock",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "activeArc",
-        "operator": "equals",
-        "value": "knock:invincible_war"
-      },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "lessThanOrEqual",
-        "value": 319
+      "Template": {},
+      "Order": {
+        "order": 265
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "go:invincible_war"
-      },
-      {
-        "type": "write-boolean",
-        "key": "arcKnock",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

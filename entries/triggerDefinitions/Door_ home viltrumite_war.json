@@ -1,39 +1,48 @@
 {
   "Door: home viltrumite_war": {
-    "name": "Door: home viltrumite_war",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-realm",
-        "operator": "equals",
-        "value": "Talescria"
+    "id": "Door: home viltrumite_war",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Door: home viltrumite_war",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-realm",
+            "operator": "equals",
+            "value": "jTlCbl_S"
+          },
+          {
+            "type": "read-string",
+            "key": "activeArc",
+            "operator": "regex",
+            "value": "^(due|knock):viltrumite_war$"
+          },
+          {
+            "type": "read-boolean",
+            "key": "crisisOK",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "lessThanOrEqual",
+            "value": 467
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "go:viltrumite_war"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "activeArc",
-        "operator": "regex",
-        "value": "^(due|knock):viltrumite_war$"
-      },
-      {
-        "type": "read-boolean",
-        "key": "crisisOK",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "lessThanOrEqual",
-        "value": 467
+      "Template": {},
+      "Order": {
+        "order": 275
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "go:viltrumite_war"
-      }
-    ]
+    }
   }
 }

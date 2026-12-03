@@ -1,20 +1,29 @@
 {
   "Colossus Turnover": {
-    "name": "Colossus Turnover",
-    "bonus": 13,
-    "cooldown": 20,
-    "description": "Use tremendous strength through Unopan leverage to rotate a comparably massive opponent and drive them away from a protected area rather than merely trading punches. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Unopan Heavy Combat"
+    "id": "Colossus Turnover",
+    "components": {
+      "Ability": {
+        "name": "Colossus Turnover",
+        "bonus": 13,
+        "cooldown": 20,
+        "description": "Use tremendous strength through Unopan leverage to rotate a comparably massive opponent and drive them away from a protected area rather than merely trading punches. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Unopan Heavy Combat"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Super Strength"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Super Strength"
+      "Template": {},
+      "Order": {
+        "order": 629
       }
-    ]
+    }
   }
 }

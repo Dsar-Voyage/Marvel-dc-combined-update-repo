@@ -1,70 +1,79 @@
 {
   "Black Ring Bearer": {
-    "name": "Black Ring Bearer",
-    "skills": [
-      {
-        "skill": "intimidation",
-        "modifier": 4
+    "id": "Black Ring Bearer",
+    "components": {
+      "Trait": {
+        "name": "Black Ring Bearer",
+        "skills": [
+          {
+            "skill": "intimidation",
+            "modifier": 4
+          },
+          {
+            "skill": "durability",
+            "modifier": 4
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          }
+        ],
+        "abilities": [
+          "Necrotic Grasp",
+          "Grave Shroud"
+        ],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "focus"
+          },
+          {
+            "modifier": 10,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          },
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [
+          "Lantern Ring: Black (Death)"
+        ],
+        "description": "🖤 Your black ring is bound to death, silence, necrotic force, and the weight of endings that ought not to still be walking.\n\n💍 Shown once you pick its light in the Lantern Ring tab. One ring per bearer.",
+        "resistances": [
+          "poison",
+          "disease",
+          "psychic"
+        ],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Black Lantern Ring",
+            "quantity": 1
+          },
+          {
+            "item": "Mourning Ledger Shard",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [
+          "radiant",
+          "divine"
+        ],
+        "traitNarrativeEffects": "Travel rule: the ring flies its bearer through vacuum and across space on its own power from the first day, to its Corps' home or anywhere else, with no clearance, corridor, posting, recall or charge check; a trip between stars takes hours. The black ring narrates in stillness — cold light, patience without pulse, authority over what has ended and what refuses to admit it. Death answers it: the fallen speak, wounds reopen history, and life reads as glare. The cost is warmth by increments; emotion feeds every other light, and the black ring drinks the absence. White light and living will are honest counters. Graveyards behave differently around the bearer, and so do mourners."
       },
-      {
-        "skill": "durability",
-        "modifier": 4
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
+      "Template": {},
+      "Order": {
+        "order": 585
       }
-    ],
-    "abilities": [
-      "Necrotic Grasp",
-      "Grave Shroud"
-    ],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "focus"
-      },
-      {
-        "modifier": 10,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      },
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [
-      "Lantern Ring: Black (Death)"
-    ],
-    "description": "🖤 Your black ring is bound to death, silence, necrotic force, and the weight of endings that ought not to still be walking.\n\n💍 Shown once you pick its light in the Lantern Ring tab. One ring per bearer.",
-    "resistances": [
-      "poison",
-      "disease",
-      "psychic"
-    ],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Black Lantern Ring",
-        "quantity": 1
-      },
-      {
-        "item": "Mourning Ledger Shard",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [
-      "radiant",
-      "divine"
-    ],
-    "traitNarrativeEffects": "Travel rule: the ring flies its bearer through vacuum and across space on its own power from the first day, to its Corps' home or anywhere else, with no clearance, corridor, posting, recall or charge check; a trip between stars takes hours. The black ring narrates in stillness — cold light, patience without pulse, authority over what has ended and what refuses to admit it. Death answers it: the fallen speak, wounds reopen history, and life reads as glare. The cost is warmth by increments; emotion feeds every other light, and the black ring drinks the absence. White light and living will are honest counters. Graveyards behave differently around the bearer, and so do mourners."
+    }
   }
 }

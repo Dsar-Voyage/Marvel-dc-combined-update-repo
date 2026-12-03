@@ -1,35 +1,43 @@
 {
   "Dragon Man": {
-    "name": "Dragon Man",
-    "tier": "strong",
-    "type": "Synthetic Being",
-    "level": 41,
-    "gender": "male",
-    "faction": "Frightful Four",
-    "abilities": [
-      "Fire breath: Melts steel; water douses it.",
-      "Dragon strength: Throws vehicles; slow to turn.",
-      "\nFighting style: Guards the weaker first, uses minimum force, and stops when ordered."
-    ],
-    "basicInfo": "Dragon Man: massive red mechanical dragon, the bearing of an FF-tech creation gone rogue.\nDragon Man is a giant android dragon who lives in Monster Isle's Swamp Basin with the Frightful Four.\nSpeaking Style: Slow, simple words chosen with care; grunts, and roars when frightened.\nOrdinary Day: Wading the swamp, carrying loads for the Wizard, watching birds.",
-    "detailType": "detailed",
-    "hiddenInfo": "Identity: Dragon Man, an android built by Professor Gregson Gilbert and brought to life by alchemy; his mind grew beyond its programming toward gentleness. The Wizard controls him with a device.\nWants now: Return to the kind Future Foundation children at the Baxter Building.\nHides: That the Wizard's control device is failing.\nLeverage: Kindness; the Wizard's device; the Fantastic Four.\nConnections: Wizard, his controller; Thundra, who protects him; Trapster, who feeds him; Mr. Fantastic, whose family he misses.\nAT THE TABLE: Huge strength, flight and fire breath; tough synthetic body. He fights only when ordered or cornered.",
-    "immunities": [],
-    "properName": "Dragon Man",
-    "currentArea": "Swamp Basin",
-    "personality": [
-      "Gentle: Steps around nests in the swamp.",
-      "Loyal: Obeys his controller even when it hurts him.",
-      "Lonely: Asks visitors about the Baxter Building."
-    ],
-    "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/899e5e09-3656-4566-9b35-f73057a2dd96.png",
-    "resistances": [],
-    "currentLocation": "Monster Isle",
-    "vulnerabilities": [],
-    "voiceTag": "male grounded conversational",
-    "initialRelationship": -25,
-    "successBonus": -25,
-    "damageReductionModifier": 11,
-    "healthMultiplier": 0.765
+    "id": "Dragon Man",
+    "components": {
+      "NPC": {
+        "name": "Dragon Man",
+        "tier": "strong",
+        "type": "Synthetic Being",
+        "level": 41,
+        "gender": "male",
+        "faction": "Frightful Four",
+        "abilities": [
+          "Fire breath: Melts steel; water douses it.",
+          "Dragon strength: Throws vehicles; slow to turn.",
+          "\nFighting style: Guards the weaker first, uses minimum force, and stops when ordered."
+        ],
+        "basicInfo": "Dragon Man: massive red mechanical dragon, the bearing of an FF-tech creation gone rogue.\nDragon Man is a giant android dragon who lives in Monster Isle's Swamp Basin with the Frightful Four.\nSpeaking Style: Slow, simple words chosen with care; grunts, and roars when frightened.\nOrdinary Day: Wading the swamp, carrying loads for the Wizard, watching birds.",
+        "detailType": "detailed",
+        "hiddenInfo": "Identity: Dragon Man, an android built by Professor Gregson Gilbert and brought to life by alchemy; his mind grew beyond its programming toward gentleness. The Wizard controls him with a device.\nWants now: Return to the kind Future Foundation children at the Baxter Building.\nHides: That the Wizard's control device is failing.\nLeverage: Kindness; the Wizard's device; the Fantastic Four.\nConnections: Wizard, his controller; Thundra, who protects him; Trapster, who feeds him; Mr. Fantastic, whose family he misses.\nAT THE TABLE: Huge strength, flight and fire breath; tough synthetic body. He fights only when ordered or cornered.",
+        "immunities": [],
+        "properName": "Dragon Man",
+        "currentArea": "Swamp Basin",
+        "personality": [
+          "Gentle: Steps around nests in the swamp.",
+          "Loyal: Obeys his controller even when it hurts him.",
+          "Lonely: Asks visitors about the Baxter Building."
+        ],
+        "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/899e5e09-3656-4566-9b35-f73057a2dd96.png",
+        "resistances": [],
+        "currentLocation": "Monster Isle",
+        "vulnerabilities": [],
+        "voiceTag": "male grounded conversational",
+        "initialRelationship": -25,
+        "successBonus": -25,
+        "damageReductionModifier": 11,
+        "healthMultiplier": 0.765
+      },
+      "Order": {
+        "order": 183
+      }
+    }
   }
 }

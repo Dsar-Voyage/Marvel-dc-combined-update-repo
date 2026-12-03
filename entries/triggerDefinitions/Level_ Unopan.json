@@ -1,26 +1,35 @@
 {
   "Level: Unopan": {
-    "name": "Level: Unopan",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Unopan"
+    "id": "Level: Unopan",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Level: Unopan",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "ERkdo0iM"
+          },
+          {
+            "type": "player-level",
+            "operator": "lessThan",
+            "value": 10
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-level",
+            "operator": "set",
+            "value": 10
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-level",
-        "operator": "lessThan",
-        "value": 10
+      "Template": {},
+      "Order": {
+        "order": 126
       }
-    ],
-    "effects": [
-      {
-        "type": "player-level",
-        "operator": "set",
-        "value": 10
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

@@ -1,54 +1,63 @@
 {
   "Guardians Support Household": {
-    "name": "Guardians Support Household",
-    "skills": [
-      {
-        "skill": "engineering",
-        "modifier": 5
+    "id": "Guardians Support Household",
+    "components": {
+      "Trait": {
+        "name": "Guardians Support Household",
+        "skills": [
+          {
+            "skill": "engineering",
+            "modifier": 5
+          },
+          {
+            "skill": "medicine",
+            "modifier": 5
+          },
+          {
+            "skill": "investigation",
+            "modifier": 5
+          },
+          {
+            "skill": "superhuman_lore",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "focus"
+          },
+          {
+            "modifier": 5,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "intellect"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "📟 A superhero team only works because of the technicians, medics, dispatchers, pilots, lawyers, quartermasters and family members behind it, and those were the people who raised you. Heroism, as you saw it, was less spotlight than maintenance, secrecy and people waiting for someone to come home.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Communicator",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Their household ran on mission clocks—meals delayed by emergencies, uniforms repaired beside homework, bad news delivered by people trained not to show it. Show fluency in the unglamorous side of teams: debrief etiquette, triage priorities, secret-identity boundaries, and the difference between a heroic speech and a workable plan. Contacts may exist among former support staff, but they are people with jobs and limits, not a permanent supply chain. The character knows heroes as coworkers and relatives, not icons."
       },
-      {
-        "skill": "medicine",
-        "modifier": 5
-      },
-      {
-        "skill": "investigation",
-        "modifier": 5
-      },
-      {
-        "skill": "superhuman_lore",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 998
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "focus"
-      },
-      {
-        "modifier": 5,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "intellect"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "📟 A superhero team only works because of the technicians, medics, dispatchers, pilots, lawyers, quartermasters and family members behind it, and those were the people who raised you. Heroism, as you saw it, was less spotlight than maintenance, secrecy and people waiting for someone to come home.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Communicator",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Their household ran on mission clocks—meals delayed by emergencies, uniforms repaired beside homework, bad news delivered by people trained not to show it. Show fluency in the unglamorous side of teams: debrief etiquette, triage priorities, secret-identity boundaries, and the difference between a heroic speech and a workable plan. Contacts may exist among former support staff, but they are people with jobs and limits, not a permanent supply chain. The character knows heroes as coworkers and relatives, not icons."
+    }
   }
 }

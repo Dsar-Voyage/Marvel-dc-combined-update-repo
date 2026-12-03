@@ -1,37 +1,46 @@
 {
   "Meter: Nova white": {
-    "name": "Meter: Nova white",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Nova Force"
+    "id": "Meter: Nova white",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Nova white",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Nova Force"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Vv]ent|ischarg|hrottl|ower(ing)? down|ool (down|off)|[Rr]est|orldmind|old(ing)? back|estrain"
+          },
+          {
+            "type": "read-number",
+            "key": "trkNova",
+            "operator": "greaterThanOrEqual",
+            "value": 10
+          },
+          {
+            "type": "action",
+            "query": "The Nova Force host deliberately bleeds the Force down: venting safely, throttling, powering down, resting, or following the Worldmind's counsel. Not when it is a pause before a bigger burst, or they only say they will power down."
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "trkNova",
+            "operator": "subtract",
+            "value": 10
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "[Vv]ent|ischarg|hrottl|ower(ing)? down|ool (down|off)|[Rr]est|orldmind|old(ing)? back|estrain"
-      },
-      {
-        "type": "read-number",
-        "key": "trkNova",
-        "operator": "greaterThanOrEqual",
-        "value": 10
-      },
-      {
-        "type": "action",
-        "query": "The Nova Force host deliberately bleeds the Force down: venting safely, throttling, powering down, resting, or following the Worldmind's counsel. Not when it is a pause before a bigger burst, or they only say they will power down."
+      "Template": {},
+      "Order": {
+        "order": 806
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "trkNova",
-        "operator": "subtract",
-        "value": 10
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

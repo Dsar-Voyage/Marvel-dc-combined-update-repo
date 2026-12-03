@@ -1,22 +1,30 @@
 {
   "The Trench Abyssal Rift": {
-    "name": "The Trench Abyssal Rift",
-    "basicInfo": "Pitch-black, freezing Pacific water presses down on a jagged abyssal chasm where volcanic vents spew scalding black smoke into the lightless deep.",
-    "realm": "Earth",
-    "x": 9,
-    "y": -1,
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bcb5e964-2a00-41a0-b36e-ff522510fb99.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "The Trench Abyssal Rift",
+    "components": {
+      "Region": {
+        "name": "The Trench Abyssal Rift",
+        "basicInfo": "Pitch-black, freezing Pacific water presses down on a jagged abyssal chasm where volcanic vents spew scalding black smoke into the lightless deep.",
+        "realm": "Earth",
+        "x": 9,
+        "y": -1,
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bcb5e964-2a00-41a0-b36e-ff522510fb99.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 165
       }
-    },
-    "initialKnown": true
+    }
   }
 }

@@ -1,15 +1,24 @@
 {
   "Blitz Surge": {
-    "name": "Blitz Surge",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Briefly push past your normal velocity ceiling for a short-range burst that closes distance, escapes pursuit, or creates a reaction-time gap too short for most opponents to answer. Costs significant stamina and cannot be sustained or immediately repeated.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Speed Force"
+    "id": "Blitz Surge",
+    "components": {
+      "Ability": {
+        "name": "Blitz Surge",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Briefly push past your normal velocity ceiling for a short-range burst that closes distance, escapes pursuit, or creates a reaction-time gap too short for most opponents to answer. Costs significant stamina and cannot be sustained or immediately repeated.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Speed Force"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 100
       }
-    ]
+    }
   }
 }

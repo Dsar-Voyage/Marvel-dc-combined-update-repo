@@ -1,15 +1,24 @@
 {
   "Rage Amplification": {
-    "name": "Rage Amplification",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Channel pure rage into a brief but extreme output amplification across all active abilities. Most effective when genuine story rage fuels it rather than tactical activation. The amplification grows harder to control at peak intensity and costs proportionally.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Red Ring Bearer"
+    "id": "Rage Amplification",
+    "components": {
+      "Ability": {
+        "name": "Rage Amplification",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Channel pure rage into a brief but extreme output amplification across all active abilities. Most effective when genuine story rage fuels it rather than tactical activation. The amplification grows harder to control at peak intensity and costs proportionally.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Red Ring Bearer"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 760
       }
-    ]
+    }
   }
 }

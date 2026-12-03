@@ -1,20 +1,29 @@
 {
   "Stellar Overdrive": {
-    "name": "Stellar Overdrive",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Channel a denser burst of cosmic throughput that makes your next act feel like it came from somewhere much larger than you.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Cosmic Channel"
+    "id": "Stellar Overdrive",
+    "components": {
+      "Ability": {
+        "name": "Stellar Overdrive",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Channel a denser burst of cosmic throughput that makes your next act feel like it came from somewhere much larger than you.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Cosmic Channel"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 693
       }
-    ]
+    }
   }
 }

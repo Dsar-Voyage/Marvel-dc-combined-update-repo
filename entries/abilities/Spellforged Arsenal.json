@@ -1,25 +1,34 @@
 {
   "Spellforged Arsenal": {
-    "name": "Spellforged Arsenal",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Merge conjured force with battle-ready weapons so your armament shifts mid-exchange between spellwork, steel, and summoned purpose.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Arcane Sorcery"
+    "id": "Spellforged Arsenal",
+    "components": {
+      "Ability": {
+        "name": "Spellforged Arsenal",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Merge conjured force with battle-ready weapons so your armament shifts mid-exchange between spellwork, steel, and summoned purpose.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Arcane Sorcery"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Mystic Armory"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "sorcery"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Mystic Armory"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "sorcery"
+      "Template": {},
+      "Order": {
+        "order": 841
       }
-    ]
+    }
   }
 }

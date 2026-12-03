@@ -1,35 +1,44 @@
 {
   "Travel: gateway New York City Limits": {
-    "name": "Travel: gateway New York City Limits",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "New York City Limits"
+    "id": "Travel: gateway New York City Limits",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: gateway New York City Limits",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "New York City Limits"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the party crosses the city limits into New York and is now at New York City; name it, and the city's own districts are a short walk or ride away."
+          },
+          {
+            "type": "party-realm",
+            "operator": "set",
+            "value": "Greater New York"
+          },
+          {
+            "type": "party-location",
+            "operator": "set",
+            "value": "New York City"
+          },
+          {
+            "type": "known-entity",
+            "entity": "New York City",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 939
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the party crosses the city limits into New York and is now at New York City; name it, and the city's own districts are a short walk or ride away."
-      },
-      {
-        "type": "party-realm",
-        "operator": "set",
-        "value": "Greater New York"
-      },
-      {
-        "type": "party-location",
-        "operator": "set",
-        "value": "New York City"
-      },
-      {
-        "type": "known-entity",
-        "entity": "New York City",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

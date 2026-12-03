@@ -1,4 +1,4 @@
-# triggerDefinitions: 967 entries (12.01)
+# triggerDefinitions: 972 entries (12.03)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -56,6 +56,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Clock: native sync | `Clock: native sync` | [Clock_ native sync.json](<Clock_ native sync.json>) |
 | Clock: new day off | `Clock: new day off` | [Clock_ new day off.json](<Clock_ new day off.json>) |
 | Clock: Night Catch-up | `Clock: Night Catch-up` | [Clock_ Night Catch-up.json](<Clock_ Night Catch-up.json>) |
+| Clock: opening time | `A2msXwe8` | [A2msXwe8.json](<A2msXwe8.json>) |
+| Clock: settle in awake | `9vjCvQnu` | [9vjCvQnu.json](<9vjCvQnu.json>) |
 | Clock: Skip | `Clock: Skip` | [Clock_ Skip.json](<Clock_ Skip.json>) |
 | Clock: Skip held | `Clock: Skip held` | [Clock_ Skip held.json](<Clock_ Skip held.json>) |
 | Clock: Skip held [combat] | `Clock: Skip held [combat]` | [Clock_ Skip held [combat].json](<Clock_ Skip held [combat].json>) |
@@ -68,7 +70,9 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Combat: animals stay dead | `Combat: animals stay dead` | [Combat_ animals stay dead.json](<Combat_ animals stay dead.json>) |
 | Combat: Breaking Point aftermath | `Combat: Breaking Point aftermath` | [Combat_ Breaking Point aftermath.json](<Combat_ Breaking Point aftermath.json>) |
 | Combat: Breaking Point surge | `Combat: Breaking Point surge` | [Combat_ Breaking Point surge.json](<Combat_ Breaking Point surge.json>) |
+| Combat: downed watch | `9xmv8p74` | [9xmv8p74.json](<9xmv8p74.json>) |
 | Combat: fight director | `Combat: fight director` | [Combat_ fight director.json](<Combat_ fight director.json>) |
+| Combat: finishing blow | `cZLNCcsA` | [cZLNCcsA.json](<cZLNCcsA.json>) |
 | Combat: the downed stay down | `Combat: the downed stay down` | [Combat_ the downed stay down.json](<Combat_ the downed stay down.json>) |
 | Combat: turning points | `Combat: turning points` | [Combat_ turning points.json](<Combat_ turning points.json>) |
 | Credits: low | `Credits: low` | [Credits_ low.json](<Credits_ low.json>) |
@@ -710,6 +714,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Setup: Handoff: Viltrumite veteran | `Setup: Handoff: Viltrumite veteran` | [Setup_ Handoff_ Viltrumite veteran.json](<Setup_ Handoff_ Viltrumite veteran.json>) |
 | Setup: opening ask | `Setup: opening ask` | [Setup_ opening ask.json](<Setup_ opening ask.json>) |
 | Setup: opening Follow the Grave Signal | `Setup: opening Follow the Grave Signal` | [Setup_ opening Follow the Grave Signal.json](<Setup_ opening Follow the Grave Signal.json>) |
+| Setup: opening place | `a5Jjr7o3` | [a5Jjr7o3.json](<a5Jjr7o3.json>) |
 | Setup: opening Resolve the Heart Claim | `Setup: opening Resolve the Heart Claim` | [Setup_ opening Resolve the Heart Claim.json](<Setup_ opening Resolve the Heart Claim.json>) |
 | Setup: opening Stabilize the Hope Call | `Setup: opening Stabilize the Hope Call` | [Setup_ opening Stabilize the Hope Call.json](<Setup_ opening Stabilize the Hope Call.json>) |
 | Setup: pace ready | `Setup: pace ready` | [Setup_ pace ready.json](<Setup_ pace ready.json>) |
@@ -970,4 +975,4 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Travel: way wayStars [Yellow Ring Bearer] | `Travel: way wayStars [Yellow Ring Bearer]` | [Travel_ way wayStars [Yellow Ring Bearer].json](<Travel_ way wayStars [Yellow Ring Bearer].json>) |
 | Travel: wilderness | `Travel: wilderness` | [Travel_ wilderness.json](<Travel_ wilderness.json>) |
 | Turn: watch | `Turn: watch` | [Turn_ watch.json](<Turn_ watch.json>) |
-| Version check: build 2026-11-16.7b877d | `Version check: build 2026-11-16.7b877d` | [Version check_ build 2026-11-16.7b877d.json](<Version check_ build 2026-11-16.7b877d.json>) |
+| Version check: build 2026-11-16.72b6d1 | `Us3tizDY` | [Us3tizDY.json](<Us3tizDY.json>) |

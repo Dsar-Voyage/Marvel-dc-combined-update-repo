@@ -1,15 +1,24 @@
 {
   "Wisdom Flash": {
-    "name": "Wisdom Flash",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Receive a brief patron-guided insight about danger, history, deception, or the moral cost of a decision.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Divine Lightning Channeling"
+    "id": "Wisdom Flash",
+    "components": {
+      "Ability": {
+        "name": "Wisdom Flash",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Receive a brief patron-guided insight about danger, history, deception, or the moral cost of a decision.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Divine Lightning Channeling"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 250
       }
-    ]
+    }
   }
 }

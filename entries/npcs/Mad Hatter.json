@@ -1,32 +1,40 @@
 {
   "Mad Hatter": {
-    "name": "Mad Hatter",
-    "tier": "strong",
-    "type": "Human",
-    "level": 5,
-    "gender": "male",
-    "abilities": [
-      "Mind-control hat: Puts a device on a target and commands them; removing it frees them.",
-      "\nFighting style: Lets his controlled guests fight; when they fall, he flees."
-    ],
-    "basicInfo": "Mad Hatter: small, bowler-hatted or top-hatted, scarf, the build of a man too short for his own ambitions.\nMad Hatter is Jervis Tetch, a fussy neuroscientist turned criminal who controls minds with circuitry hidden in hats. He has taken over an empty Old Gotham tea shop.\nSpeaking Style: Sing-song and fussy, quoting Lewis Carroll; calls young women \"Alice\".\nOrdinary Day: Building hats, setting tea for guests who never come, hunting for an Alice.",
-    "detailType": "detailed",
-    "hiddenInfo": "Identity: Jervis Tetch; name and record public.\nWants now: Find a woman to be his Alice and fill the tea shop with controlled guests.\nHides: How lonely he is; no Alice ever wanted to be found.\nLeverage: Alice; hats; Lewis Carroll; mockery of his height.\nConnections: Batman, who keeps catching him; Hugo Strange, who covets his research; Clayface, an Old Gotham neighbor; Riddler, a rival in cleverness.\nAT THE TABLE: No powers. His hats and cards make wearers obey; removing the device frees them. A weak fighter.",
-    "immunities": [],
-    "properName": "Jervis Tetch",
-    "currentArea": "Empty Tea Shop",
-    "personality": [
-      "Host: Sets a full tea party for his captives.",
-      "Creepy: Brushes a stranger's hair and calls her Alice.",
-      "Petulant: Throws a tantrum when a guest leaves."
-    ],
-    "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/d5090344-8dfb-4ec1-ad54-3f56099100d2.png",
-    "resistances": [],
-    "currentLocation": "Gotham City",
-    "vulnerabilities": [],
-    "voiceTag": "male grounded conversational",
-    "initialRelationship": 0,
-    "successBonus": -25,
-    "healthMultiplier": 0.85
+    "id": "Mad Hatter",
+    "components": {
+      "NPC": {
+        "name": "Mad Hatter",
+        "tier": "strong",
+        "type": "Human",
+        "level": 5,
+        "gender": "male",
+        "abilities": [
+          "Mind-control hat: Puts a device on a target and commands them; removing it frees them.",
+          "\nFighting style: Lets his controlled guests fight; when they fall, he flees."
+        ],
+        "basicInfo": "Mad Hatter: small, bowler-hatted or top-hatted, scarf, the build of a man too short for his own ambitions.\nMad Hatter is Jervis Tetch, a fussy neuroscientist turned criminal who controls minds with circuitry hidden in hats. He has taken over an empty Old Gotham tea shop.\nSpeaking Style: Sing-song and fussy, quoting Lewis Carroll; calls young women \"Alice\".\nOrdinary Day: Building hats, setting tea for guests who never come, hunting for an Alice.",
+        "detailType": "detailed",
+        "hiddenInfo": "Identity: Jervis Tetch; name and record public.\nWants now: Find a woman to be his Alice and fill the tea shop with controlled guests.\nHides: How lonely he is; no Alice ever wanted to be found.\nLeverage: Alice; hats; Lewis Carroll; mockery of his height.\nConnections: Batman, who keeps catching him; Hugo Strange, who covets his research; Clayface, an Old Gotham neighbor; Riddler, a rival in cleverness.\nAT THE TABLE: No powers. His hats and cards make wearers obey; removing the device frees them. A weak fighter.",
+        "immunities": [],
+        "properName": "Jervis Tetch",
+        "currentArea": "Empty Tea Shop",
+        "personality": [
+          "Host: Sets a full tea party for his captives.",
+          "Creepy: Brushes a stranger's hair and calls her Alice.",
+          "Petulant: Throws a tantrum when a guest leaves."
+        ],
+        "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/d5090344-8dfb-4ec1-ad54-3f56099100d2.png",
+        "resistances": [],
+        "currentLocation": "Gotham City",
+        "vulnerabilities": [],
+        "voiceTag": "male grounded conversational",
+        "initialRelationship": 0,
+        "successBonus": -25,
+        "healthMultiplier": 0.85
+      },
+      "Order": {
+        "order": 382
+      }
+    }
   }
 }

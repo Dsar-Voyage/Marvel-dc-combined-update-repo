@@ -1,15 +1,24 @@
 {
   "Lightning Throw": {
-    "name": "Lightning Throw",
-    "bonus": 9,
-    "cooldown": 16,
-    "description": "Manifest your Speed Force charge as a thrown bolt of kinetic lightning — not pure electrical energy but a projectile that hits with the kinetic and electromagnetic force of someone moving at superhuman speed. Works at range where your body cannot reach in time. Damage type: lightning.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Speed Force"
+    "id": "Lightning Throw",
+    "components": {
+      "Ability": {
+        "name": "Lightning Throw",
+        "bonus": 9,
+        "cooldown": 16,
+        "description": "Manifest your Speed Force charge as a thrown bolt of kinetic lightning — not pure electrical energy but a projectile that hits with the kinetic and electromagnetic force of someone moving at superhuman speed. Works at range where your body cannot reach in time. Damage type: lightning.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Speed Force"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 479
       }
-    ]
+    }
   }
 }

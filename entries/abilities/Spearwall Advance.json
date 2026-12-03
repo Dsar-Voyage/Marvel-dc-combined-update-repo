@@ -1,15 +1,24 @@
 {
   "Spearwall Advance": {
-    "name": "Spearwall Advance",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Establish a moving zone of disciplined reach that forces enemies backward while allies advance behind it. The technique controls approach lanes rather than granting an impenetrable barrier.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Dora Milaje Formation Arts"
+    "id": "Spearwall Advance",
+    "components": {
+      "Ability": {
+        "name": "Spearwall Advance",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Establish a moving zone of disciplined reach that forces enemies backward while allies advance behind it. The technique controls approach lanes rather than granting an impenetrable barrier.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Dora Milaje Formation Arts"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 689
       }
-    ]
+    }
   }
 }

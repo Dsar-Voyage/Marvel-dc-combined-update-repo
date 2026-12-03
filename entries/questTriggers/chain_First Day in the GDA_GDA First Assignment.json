@@ -1,20 +1,29 @@
 {
   "chain/First Day in the GDA/GDA First Assignment": {
-    "name": "chain/First Day in the GDA/GDA First Assignment",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "First Day in the GDA"
+    "id": "chain/First Day in the GDA/GDA First Assignment",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/First Day in the GDA/GDA First Assignment",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "First Day in the GDA"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "GDA First Assignment"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 392
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "GDA First Assignment"
-      }
-    ]
+    }
   }
 }

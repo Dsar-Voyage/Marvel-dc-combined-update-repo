@@ -1,57 +1,66 @@
 {
   "Telekinesis": {
-    "name": "Telekinesis",
-    "skills": [
-      {
-        "skill": "perception",
-        "modifier": 6
+    "id": "Telekinesis",
+    "components": {
+      "Trait": {
+        "name": "Telekinesis",
+        "skills": [
+          {
+            "skill": "perception",
+            "modifier": 6
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          }
+        ],
+        "abilities": [
+          "Unseen Hand",
+          "Manifold Hold"
+        ],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "focus"
+          },
+          {
+            "modifier": 5,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 2,
+            "attribute": "willpower"
+          },
+          {
+            "modifier": 1,
+            "attribute": "intellect"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🪶 Will alone lets you move matter at a distance, lifting, pinning, hurling, and holding things your hands never touch. The force answers to mass, leverage, and footing just as hands would, and it reaches only what you can see and keep hold of in your attention.",
+        "resistances": [
+          "force"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "nullification",
+          "psychic"
+        ],
+        "traitNarrativeEffects": "Telekinesis narrates as physics with no visible cause — a rifle turning aside mid-aim, a fire door folding shut on a wrist, grit lifting a half-second early. The line carries force outward and brings nothing back; whatever this character knows, they learned by looking. Mass is the honest ceiling, and holding costs more than throwing — anything held is attention spent, and dropping the pin drops the pinned. Enemies answer with smoke and corners, with hands on the wielder's body, with more pieces than one attention can carry, and with nullification, which drops everything at once. Nothing here guards the will, and pressure aimed there lands hard. Unattributed force gets filed as a gas leak, and footage of it is evidence institutions keep."
       },
-      {
-        "skill": "athletics",
-        "modifier": 5
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
+      "Template": {},
+      "Order": {
+        "order": 1391
       }
-    ],
-    "abilities": [
-      "Unseen Hand",
-      "Manifold Hold"
-    ],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "focus"
-      },
-      {
-        "modifier": 5,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 2,
-        "attribute": "willpower"
-      },
-      {
-        "modifier": 1,
-        "attribute": "intellect"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🪶 Will alone lets you move matter at a distance, lifting, pinning, hurling, and holding things your hands never touch. The force answers to mass, leverage, and footing just as hands would, and it reaches only what you can see and keep hold of in your attention.",
-    "resistances": [
-      "force"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "nullification",
-      "psychic"
-    ],
-    "traitNarrativeEffects": "Telekinesis narrates as physics with no visible cause — a rifle turning aside mid-aim, a fire door folding shut on a wrist, grit lifting a half-second early. The line carries force outward and brings nothing back; whatever this character knows, they learned by looking. Mass is the honest ceiling, and holding costs more than throwing — anything held is attention spent, and dropping the pin drops the pinned. Enemies answer with smoke and corners, with hands on the wielder's body, with more pieces than one attention can carry, and with nullification, which drops everything at once. Nothing here guards the will, and pressure aimed there lands hard. Unattributed force gets filed as a gas leak, and footage of it is evidence institutions keep."
+    }
   }
 }

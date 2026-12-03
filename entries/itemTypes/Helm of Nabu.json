@@ -1,28 +1,37 @@
 {
   "Helm of Nabu": {
-    "name": "Helm of Nabu",
-    "slot": "head",
-    "bonuses": [
-      {
-        "type": "skill",
-        "value": 8,
-        "variable": "sorcery"
+    "id": "Helm of Nabu",
+    "components": {
+      "ItemDefinition": {
+        "name": "Helm of Nabu",
+        "slot": "head",
+        "bonuses": [
+          {
+            "type": "skill",
+            "value": 8,
+            "variable": "sorcery"
+          },
+          {
+            "type": "skill",
+            "value": 5,
+            "variable": "occult"
+          },
+          {
+            "type": "resource",
+            "value": 12,
+            "variable": "focus"
+          }
+        ],
+        "category": "Armor",
+        "description": "🔴 Mythical · The golden helmet housing Nabu, a Lord of Order who has occupied it since before recorded history. Wearing it grants access to genuine high sorcery — flight, invulnerability to most conventional harm, spellcraft far beyond a mortal practitioner's training, and the accumulated knowledge of every previous host. It also invites Nabu to drive. The degree of possession varies by host and by circumstance, ranging from partnership to total submersion, and the wearer does not choose which. Removing the helm is possible for most hosts and becomes harder the longer it is worn. Nabu's priorities are cosmic order rather than human welfare, and he will sacrifice the host's relationships, career, and life to serve them.",
+        "mediaContent": "",
+        "tier": "mythical",
+        "estimatedValue": 8900000
       },
-      {
-        "type": "skill",
-        "value": 5,
-        "variable": "occult"
-      },
-      {
-        "type": "resource",
-        "value": 12,
-        "variable": "focus"
+      "Template": {},
+      "Order": {
+        "order": 251
       }
-    ],
-    "category": "Armor",
-    "description": "🔴 Mythical · The golden helmet housing Nabu, a Lord of Order who has occupied it since before recorded history. Wearing it grants access to genuine high sorcery — flight, invulnerability to most conventional harm, spellcraft far beyond a mortal practitioner's training, and the accumulated knowledge of every previous host. It also invites Nabu to drive. The degree of possession varies by host and by circumstance, ranging from partnership to total submersion, and the wearer does not choose which. Removing the helm is possible for most hosts and becomes harder the longer it is worn. Nabu's priorities are cosmic order rather than human welfare, and he will sacrifice the host's relationships, career, and life to serve them.",
-    "mediaContent": "",
-    "tier": "mythical",
-    "estimatedValue": 8900000
+    }
   }
 }

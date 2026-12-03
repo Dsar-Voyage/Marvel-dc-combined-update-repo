@@ -1,15 +1,24 @@
 {
   "Escalation Ladder": {
-    "name": "Escalation Ladder",
-    "bonus": 11,
-    "cooldown": 18,
-    "description": "Shift cleanly from verbal control to restraint, disabling force, and emergency lethal response while preserving mission rules and civilian safety. The user chooses the level; doctrine does not authorize unlawful force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "S.H.I.E.L.D. Counter-Superhuman Doctrine"
+    "id": "Escalation Ladder",
+    "components": {
+      "Ability": {
+        "name": "Escalation Ladder",
+        "bonus": 11,
+        "cooldown": 18,
+        "description": "Shift cleanly from verbal control to restraint, disabling force, and emergency lethal response while preserving mission rules and civilian safety. The user chooses the level; doctrine does not authorize unlawful force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "S.H.I.E.L.D. Counter-Superhuman Doctrine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 644
       }
-    ]
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Regulated Strike": {
-    "name": "Regulated Strike",
-    "bonus": 12,
-    "cooldown": 14,
-    "description": "Deliver force through a trained limiter, choosing angle, pressure, and output so the target is affected without unnecessary spillover. Improves a controlled attack, disarm, or restraint attempt when collateral risk matters more than raw force. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Controlled Output"
+    "id": "Regulated Strike",
+    "components": {
+      "Ability": {
+        "name": "Regulated Strike",
+        "bonus": 12,
+        "cooldown": 14,
+        "description": "Deliver force through a trained limiter, choosing angle, pressure, and output so the target is affected without unnecessary spillover. Improves a controlled attack, disarm, or restraint attempt when collateral risk matters more than raw force. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Controlled Output"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 15,
-        "variable": "power_control"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 593
       }
-    ]
+    }
   }
 }

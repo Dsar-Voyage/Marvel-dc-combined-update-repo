@@ -1,15 +1,24 @@
 {
   "Gene Deep": {
-    "name": "Gene Deep",
-    "bonus": 9,
-    "cooldown": 20,
-    "description": "A brief intentional deepening of X-gene access. The mutant temporarily improves one specific aspect of their mutation's expression — sharper perception, more durable physical change, stronger energy output. Requires a moment of focus. Short duration, meaningful cooldown, cannot be chained.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Mutant"
+    "id": "Gene Deep",
+    "components": {
+      "Ability": {
+        "name": "Gene Deep",
+        "bonus": 9,
+        "cooldown": 20,
+        "description": "A brief intentional deepening of X-gene access. The mutant temporarily improves one specific aspect of their mutation's expression — sharper perception, more durable physical change, stronger energy output. Requires a moment of focus. Short duration, meaningful cooldown, cannot be chained.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "noV3b8X8"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 23
       }
-    ]
+    }
   }
 }

@@ -1,18 +1,27 @@
 {
   "__generated_quest_progress__/Something in the Building": {
-    "name": "__generated_quest_progress__/Something in the Building",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story",
-        "query": "At Avengers Tower, the player has found what was wrong in the building and it is contained, fixed or handed to someone who can fix it, before the shift ends. Not when the problem is only identified."
+    "id": "__generated_quest_progress__/Something in the Building",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Something in the Building",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "At Avengers Tower, the player has found what was wrong in the building and it is contained, fixed or handed to someone who can fix it, before the shift ends. Not when the problem is only identified."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Something in the Building"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 428
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-progress",
-        "questId": "Something in the Building"
-      }
-    ]
+    }
   }
 }

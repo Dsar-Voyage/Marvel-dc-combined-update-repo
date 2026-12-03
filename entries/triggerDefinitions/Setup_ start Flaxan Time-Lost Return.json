@@ -1,44 +1,53 @@
 {
   "Setup: start Flaxan Time-Lost Return": {
-    "name": "Setup: start Flaxan Time-Lost Return",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "Flaxan Time-Lost Return"
+    "id": "Setup: start Flaxan Time-Lost Return",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start Flaxan Time-Lost Return",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "Flaxan Time-Lost Return"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "living"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|invincible|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "evening"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 6
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Find a place in the world that continued without you"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 15
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "living"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|invincible|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "evening"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 6
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Find a place in the world that continued without you"
-      }
-    ]
+    }
   }
 }

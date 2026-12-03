@@ -1,17 +1,26 @@
 {
   "The Contract Job": {
-    "name": "The Contract Job",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A third-party client operating through Madripoor's brokerage networks has posted a contract with specific terms and a short window. The brief makes it sound manageable. It is not.",
-    "mainObjective": "Complete the contracted job in Madripoor within the client's terms",
-    "questLocation": "Madripoor",
-    "questStatement": "Execute the contracted job before the window closes and collect what was promised.",
-    "questDesignBrief": "Contract payoff quest. Finishing clean, breaking terms, double-crossing the client, sparing the target, or exposing the hidden second client should each create a future hook: broker access, an owed favor, a price on the player, a target-turned-source, or evidence that can be sold later. The job should pay in leverage as much as credits.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The Madripoor broker's contract is closed: the job is finished within the client's terms, or the broken terms have been answered for to the client."
-    },
-    "status": "hidden"
+    "id": "The Contract Job",
+    "components": {
+      "Quest": {
+        "name": "The Contract Job",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A third-party client operating through Madripoor's brokerage networks has posted a contract with specific terms and a short window. The brief makes it sound manageable. It is not.",
+        "mainObjective": "Complete the contracted job in Madripoor within the client's terms",
+        "questLocation": "Madripoor",
+        "questStatement": "Execute the contracted job before the window closes and collect what was promised.",
+        "questDesignBrief": "Contract payoff quest. Finishing clean, breaking terms, double-crossing the client, sparing the target, or exposing the hidden second client should each create a future hook: broker access, an owed favor, a price on the player, a target-turned-source, or evidence that can be sold later. The job should pay in leverage as much as credits.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Madripoor broker's contract is closed: the job is finished within the client's terms, or the broken terms have been answered for to the client."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 51
+      }
+    }
   }
 }

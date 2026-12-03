@@ -1,20 +1,29 @@
 {
   "chain/Audit the False Disposal Order/Stop the Salvage Raid": {
-    "name": "chain/Audit the False Disposal Order/Stop the Salvage Raid",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Audit the False Disposal Order"
+    "id": "chain/Audit the False Disposal Order/Stop the Salvage Raid",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Audit the False Disposal Order/Stop the Salvage Raid",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Audit the False Disposal Order"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Stop the Salvage Raid"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 348
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Stop the Salvage Raid"
-      }
-    ]
+    }
   }
 }

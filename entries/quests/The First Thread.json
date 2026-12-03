@@ -1,18 +1,27 @@
 {
   "The First Thread": {
-    "name": "The First Thread",
-    "conclusive": false,
-    "detailType": "basic",
-    "questSource": "The opening the host wrote",
-    "mainObjective": "Follow the opening's first concrete lead to its first clear outcome",
-    "questStatement": "The host's opening has put a concrete lead in front of the party: a person, a problem, a place or an object that wants following. Follow it to its first clear outcome, whatever the host's premise makes that outcome.",
-    "questDesignBrief": "First quest for Write Your Own. The lead is whatever the host's text made most concrete; if the host wrote nothing usable, it is the first thing in the opening scene that asks something of the party. Keep it local and finishable in a few scenes. After it completes, the ordinary quest generator takes over.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The first concrete lead the opening set up has reached a clear outcome on screen: the person found or answered, the problem solved or refused, the place reached, or the object dealt with. Not when the lead is only discussed, planned or postponed."
-    },
-    "status": "hidden",
-    "spatialRelationship": "existingLocalArea",
-    "questLocation": ""
+    "id": "The First Thread",
+    "components": {
+      "Quest": {
+        "name": "The First Thread",
+        "conclusive": false,
+        "detailType": "basic",
+        "questSource": "The opening the host wrote",
+        "mainObjective": "Follow the opening's first concrete lead to its first clear outcome",
+        "questStatement": "The host's opening has put a concrete lead in front of the party: a person, a problem, a place or an object that wants following. Follow it to its first clear outcome, whatever the host's premise makes that outcome.",
+        "questDesignBrief": "First quest for Write Your Own. The lead is whatever the host's text made most concrete; if the host wrote nothing usable, it is the first thing in the opening scene that asks something of the party. Keep it local and finishable in a few scenes. After it completes, the ordinary quest generator takes over.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Something came of the opening's first lead on screen: the party met and talked with the person the lead points to (never the one who handed the lead over in the opening scene), found the clue or thing it promised, or handled the problem it raised. Not when the party only asks about the lead, arrives, travels or plans: the meeting, the find or the result must happen in the scene."
+        },
+        "status": "hidden",
+        "spatialRelationship": "existingLocalArea",
+        "questLocation": ""
+      },
+      "Template": {},
+      "Order": {
+        "order": 216
+      }
+    }
   }
 }

@@ -1,207 +1,63 @@
 {
   "Arkham Asylum": {
-    "x": -18,
-    "y": 6,
-    "name": "Arkham Asylum",
-    "areas": {
-      "Front Reception": {
-        "paths": [
-          "Patient Ward A",
-          "Administration Hall",
-          "Security Corridor"
+    "id": "Arkham Asylum",
+    "components": {
+      "Location": {
+        "x": -18,
+        "y": 6,
+        "name": "Arkham Asylum",
+        "radius": 1,
+        "region": "North Gotham and Arkham Island",
+        "factions": [
+          "Black Mask Syndicate",
+          "Penguin Crime Network",
+          "Intergang"
         ],
-        "description": "A grim intake hall of security desks, restrained public access, and institutional calm strained thin by constant risk. The hall keeps its Gothic shell of vaulted ceiling, cracked tile and tall barred windows around a modern security desk behind thick glass. Visitors and new staff sign in at a scuffed counter, empty their pockets into gray trays and wait on bolted benches under fluorescent light. The front doors unlock with a harsh buzz each time someone is let through. The staff photo board behind the desk changes every few weeks as people quit.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/4a1306bc-4ed6-4aee-b595-e343e277bae6.png"
-          }
-        }
-      },
-      "Therapy Wing": {
-        "paths": [
-          "Patient Ward A",
-          "Administration Hall",
-          "Isolation Block"
+        "basicInfo": "A notorious psychiatric institution on the outskirts of Gotham, infamous for unstable inmates, compromised treatment ethics, catastrophic breaches, and the uneasy overlap of medicine, spectacle, and horror. Arkham looks like a decaying Gothic hospital clinging to legitimacy, but inside it functions as a revolving threshold between containment and collapse.\n\n## LAYOUT\nAn institution built in stages across a century, with the seams visible. Treatment wings, secure wings, administrative blocks, and older sections that are sealed rather than repurposed. The building's layout is not fully documented and staff learn it by working here.\n\n## WHO IS HERE\nClinicians of widely varying ethics, orderlies who are underpaid and outmatched, administrators managing a reputation, and inmates whose treatment and containment have never been successfully separated.\n\n## ACCESS\nLegal, clinical, and family visits by appointment. Everything else requires credentials that Arkham is bad at checking. The security has failed repeatedly and the failures are institutional rather than accidental.\n\n## WHAT YOU CAN DO HERE\nInterview an inmate. Access records that show a pattern of releases. Find the sealed section. Watch a breach begin and understand that the schedule was predictable. Be admitted, which is easier than being released.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nArkham turns pathology, spectacle and bureaucracy into one self-perpetuating system. Hugo Strange runs the Administration Hall and treats patients as experiments. Releases follow a schedule that suits donors, not doctors.\n\n## SECRET\nThe Arkham Archive Basement holds release orders signed by Hugo Strange that line up with donations from Court of Owls family trusts. The clue: three discharges in the same week, each followed by a gift to the asylum foundation.\n\n## PEOPLE\n- Administration Hall: Hugo Strange and administrators protecting the asylum's reputation.\n- Patient Ward A and B, Isolation Block: overworked orderlies, inmates who know the building better than the staff.\n- Front Reception: intake nurses during Arkham Night Intake.\n\n## CUSTODY\nPatients run the wards as much as staff do: some orderlies are bought, some are scared, and favors trade for medication, phone time and information. Escape is common but makes a patient a fugitive hunted by the GCPD. Legal release runs through review boards and lawyers and takes months. A contract deal comes from A.R.G.U.S. or Hugo Strange's research. An outside break is bought by a crime boss and comes with a debt.\n\n## REGIONAL MAP PLACEMENT\nArkham Asylum lies in North Gotham and Arkham Island, on the map of Greater Gotham.",
+        "visualTags": [
+          "gothic asylum facade",
+          "storm-lit windows",
+          "reinforced wards",
+          "old stone corridors",
+          "security checkpoints",
+          "institutional gloom",
+          "iron gates",
+          "basement archives"
         ],
-        "description": "A quieter clinical corridor of interview rooms, observation spaces, and treatment chambers that never feel entirely humane. Bolted-down chairs, one-way mirrors and pastel paint sit inside old stone, under fluorescent tubes that flicker in a few rooms. A wall clock ticks in every room. Clinicians keep a panic button within reach and do not mention it.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/16f0ee57-9814-4e45-b8e1-eb2f786f8aa5.png"
-          }
-        }
-      },
-      "Patient Ward A": {
-        "paths": [
-          "Front Reception",
-          "Patient Ward B",
-          "Therapy Wing"
-        ],
-        "description": "A treatment and holding section of reinforced rooms, monitored hallways, and the visible routine of unstable order. Steel doors with wired-glass slots line a long corridor of old stone painted pale green to shoulder height, lit by caged ceiling lights and amber emergency lamps that come on whenever the main power dips. Orderlies push medication carts on a fixed round, locks clank in sequence at each count, and patients call through the slots to anyone passing. The ward is busiest at shift change, when two crews overlap at the nurses' station.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/59051d13-8610-47c0-87f3-c5d0bfa0bc7a.png"
-          }
-        }
-      },
-      "Patient Ward B": {
-        "paths": [
-          "Patient Ward A",
-          "Security Corridor",
-          "Isolation Block"
-        ],
-        "description": "A deeper and more severe detention ward used for higher-risk inmates and the patients most likely to turn treatment into crisis. Two barred gates and a guard booth stand between it and the rest of the asylum, and the cells have solid doors with feed hatches. Caged bulbs burn day and night. Someone is always shouting, and the staff can tell who.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/2abdd6a1-fd7b-49e2-9253-98d43af34aba.png"
-          }
-        }
-      },
-      "Isolation Block": {
-        "paths": [
-          "Patient Ward B",
-          "Therapy Wing",
-          "Security Corridor",
-          "Arkham Archive Basement"
-        ],
-        "description": "A sealed lower-containment area of reinforced chambers, psychological pressure, and inmates too dangerous for ordinary wards. It lies below ground behind a two-key elevator, its cells padded white rooms under constant light, watched from a central booth. The silence is deliberate, broken only by the ventilation. Staff rotate out every few hours.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/b61f7025-7161-4d01-9ba7-e70bed0b35ac.png"
-          }
-        }
-      },
-      "Arkham Archive Basement": {
-        "paths": [
-          "Administration Hall",
-          "Isolation Block"
-        ],
-        "description": "A damp lower level of old records, damaged files, forgotten wings, and the layered memory of all the failures the institution keeps surviving. Metal shelving and warped cabinets crowd low brick vaults under bare bulbs on long cords, and water drips somewhere out of sight. The filing system changes with every administration, and none of them finished the job.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5b5f1c40-3406-4163-8128-a56433bd47ca.png"
-          }
-        }
-      },
-      "Security Corridor": {
-        "paths": [
-          "Front Reception",
-          "Patient Ward B",
-          "Isolation Block"
-        ],
-        "description": "A hardened passage of guard stations, emergency doors, lockdown controls, and the constant preparation for another breach. Steel blast doors break the old stone corridor into sections, each with a guard post, a camera dome and a red lockdown lever under a hinged cover. Monitors glow in banks inside the control booth, and the doors grind slowly along their tracks. Guards and orderlies pass in pairs, badges held to the glass, and newcomers are walked through by someone who knows which doors stick. Every guard can say where the last breach started.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a245450d-28aa-4053-8b60-89d0d3dcc1ec.png"
-          }
-        }
-      },
-      "Administration Hall": {
-        "paths": [
-          "Front Reception",
-          "Therapy Wing",
-          "Arkham Archive Basement"
-        ],
-        "description": "A bureaucratic section of offices, records, legal paperwork, and the uneasy paperwork side of institutionalized fear. Wood-paneled offices from the asylum's grander years line a carpeted hall hung with portraits of past directors, warm under brass desk lamps, and printers clatter behind half-open doors. It is the only wing with flowers on the desks.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ada7cd50-5fb2-4bb2-80f3-9b7402fc19bd.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "North Gotham and Arkham Island",
-    "factions": [
-      "Black Mask Syndicate",
-      "Penguin Crime Network",
-      "Intergang"
-    ],
-    "basicInfo": "A notorious psychiatric institution on the outskirts of Gotham, infamous for unstable inmates, compromised treatment ethics, catastrophic breaches, and the uneasy overlap of medicine, spectacle, and horror. Arkham looks like a decaying Gothic hospital clinging to legitimacy, but inside it functions as a revolving threshold between containment and collapse.\n\n## LAYOUT\nAn institution built in stages across a century, with the seams visible. Treatment wings, secure wings, administrative blocks, and older sections that are sealed rather than repurposed. The building's layout is not fully documented and staff learn it by working here.\n\n## WHO IS HERE\nClinicians of widely varying ethics, orderlies who are underpaid and outmatched, administrators managing a reputation, and inmates whose treatment and containment have never been successfully separated.\n\n## ACCESS\nLegal, clinical, and family visits by appointment. Everything else requires credentials that Arkham is bad at checking. The security has failed repeatedly and the failures are institutional rather than accidental.\n\n## WHAT YOU CAN DO HERE\nInterview an inmate. Access records that show a pattern of releases. Find the sealed section. Watch a breach begin and understand that the schedule was predictable. Be admitted, which is easier than being released.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nArkham turns pathology, spectacle and bureaucracy into one self-perpetuating system. Hugo Strange runs the Administration Hall and treats patients as experiments. Releases follow a schedule that suits donors, not doctors.\n\n## SECRET\nThe Arkham Archive Basement holds release orders signed by Hugo Strange that line up with donations from Court of Owls family trusts. The clue: three discharges in the same week, each followed by a gift to the asylum foundation.\n\n## PEOPLE\n- Administration Hall: Hugo Strange and administrators protecting the asylum's reputation.\n- Patient Ward A and B, Isolation Block: overworked orderlies, inmates who know the building better than the staff.\n- Front Reception: intake nurses during Arkham Night Intake.\n\n## CUSTODY\nPatients run the wards as much as staff do: some orderlies are bought, some are scared, and favors trade for medication, phone time and information. Escape is common but makes a patient a fugitive hunted by the GCPD. Legal release runs through review boards and lawyers and takes months. A contract deal comes from A.R.G.U.S. or Hugo Strange's research. An outside break is bought by a crime boss and comes with a debt.\n\n## REGIONAL MAP PLACEMENT\nArkham Asylum lies in North Gotham and Arkham Island, on the map of Greater Gotham.",
-    "visualTags": [
-      "gothic asylum facade",
-      "storm-lit windows",
-      "reinforced wards",
-      "old stone corridors",
-      "security checkpoints",
-      "institutional gloom",
-      "iron gates",
-      "basement archives"
-    ],
-    "npcLevelRange": {
-      "min": 3,
-      "max": 38
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 3,
+          "max": 38
         },
-        "imageUrl": "legacy/location_images/836693ae-21e4-4bc7-a57b-3f5ef3eddc66.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/836693ae-21e4-4bc7-a57b-3f5ef3eddc66.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Front Reception": true,
+          "Therapy Wing": true,
+          "Patient Ward A": true,
+          "Patient Ward B": true,
+          "Isolation Block": true,
+          "Arkham Archive Basement": true,
+          "Security Corridor": true,
+          "Administration Hall": true
+        }
+      },
+      "Order": {
+        "order": 113
       }
-    },
-    "initialKnown": true
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "Mobile Bastion": {
-    "name": "Mobile Bastion",
-    "bonus": 12,
-    "cooldown": 18,
-    "description": "Move a shaped force barrier as a combat shield, angling it to escort allies, split hostile lines, and redirect incoming attacks. It does not make a full-area invulnerable dome.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Aegis Combat Method"
+    "id": "Mobile Bastion",
+    "components": {
+      "Ability": {
+        "name": "Mobile Bastion",
+        "bonus": 12,
+        "cooldown": 18,
+        "description": "Move a shaped force barrier as a combat shield, angling it to escort allies, split hostile lines, and redirect incoming attacks. It does not make a full-area invulnerable dome.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Aegis Combat Method"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Force Field"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Force Field"
+      "Template": {},
+      "Order": {
+        "order": 395
       }
-    ]
+    }
   }
 }

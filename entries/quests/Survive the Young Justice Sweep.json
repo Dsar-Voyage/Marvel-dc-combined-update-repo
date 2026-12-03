@@ -1,16 +1,25 @@
 {
   "Survive the Young Justice Sweep": {
-    "name": "Survive the Young Justice Sweep",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The crew has made just enough noise for a younger hero team to take them seriously, which is a problem because the party is not ready for a clean takedown attempt.",
-    "mainObjective": "Survive the Young Justice sweep in Happy Harbor",
-    "questLocation": "Happy Harbor",
-    "questStatement": "Handle the sweep in Happy Harbor without losing the score, the crew, or the chance to become a real criminal force.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The Young Justice sweep in Happy Harbor is over and the crew is still at liberty — escaped, hidden, or having fought clear."
-    },
-    "status": "hidden"
+    "id": "Survive the Young Justice Sweep",
+    "components": {
+      "Quest": {
+        "name": "Survive the Young Justice Sweep",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The crew has made just enough noise for a younger hero team to take them seriously, which is a problem because the party is not ready for a clean takedown attempt.",
+        "mainObjective": "Survive the Young Justice sweep in Happy Harbor",
+        "questLocation": "Happy Harbor",
+        "questStatement": "Handle the sweep in Happy Harbor without losing the score, the crew, or the chance to become a real criminal force.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Young Justice sweep in Happy Harbor is over and the crew is still at liberty — escaped, hidden, or having fought clear."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 198
+      }
+    }
   }
 }

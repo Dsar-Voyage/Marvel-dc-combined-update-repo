@@ -1,9 +1,18 @@
 {
   "starship_operations": {
-    "name": "starship_operations",
-    "type": "utility",
-    "attribute": "intellect",
-    "description": "Used to run a starship's systems as working crew: reading sensors, holding shields, keeping comms up, routing power, fighting damage and keeping life support breathing while someone else flies.\nNot: flying the ship (piloting); plotting jumps (astrogation); ship weapons (gunnery).\nSimple: running a routine sensor sweep, balancing power between shields and engines in quiet space, checking life support before a long haul.\nModerate: sealing a hull breach from inside and routing power around it, holding shields steady through an asteroid storm, pulling a faint distress call out of heavy interference.\nHard: keeping life support running for a full crew after the reactor section is slagged, holding shields together through a Shi'ar bombardment while routing power by hand, isolating a spreading fire without venting the bridge.",
-    "startingItems": []
+    "id": "starship_operations",
+    "components": {
+      "Skill": {
+        "name": "starship_operations",
+        "type": "utility",
+        "attribute": "intellect",
+        "description": "Used to run a starship's systems as working crew: reading sensors, holding shields, keeping comms up, routing power, fighting damage and keeping life support breathing while someone else flies.\nNot: flying the ship (piloting); plotting jumps (astrogation); ship weapons (gunnery).\nSimple: running a routine sensor sweep, balancing power between shields and engines in quiet space, checking life support before a long haul.\nModerate: sealing a hull breach from inside and routing power around it, holding shields steady through an asteroid storm, pulling a faint distress call out of heavy interference.\nHard: keeping life support running for a full crew after the reactor section is slagged, holding shields together through a Shi'ar bombardment while routing power by hand, isolating a spreading fire without venting the bridge.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 109
+      }
+    }
   }
 }

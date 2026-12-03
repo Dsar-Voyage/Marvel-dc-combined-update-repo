@@ -1,54 +1,63 @@
 {
   "Resume: zv_ne_first_strike": {
-    "name": "Resume: zv_ne_first_strike",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "zv_ne_first_strike",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: zv_ne_first_strike",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: zv_ne_first_strike",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "zv_ne_first_strike",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "zv_ne_first_strike"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_zv_ne_first_strike",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Zod Invades Viltrum\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "zv_ne_first_strike"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_zv_ne_first_strike",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "zv_ne_first_strike"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_zv_ne_first_strike",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 570
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Zod Invades Viltrum\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "zv_ne_first_strike"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_zv_ne_first_strike",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

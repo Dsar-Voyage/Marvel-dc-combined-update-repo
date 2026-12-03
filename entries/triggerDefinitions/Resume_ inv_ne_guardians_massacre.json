@@ -1,54 +1,63 @@
 {
   "Resume: inv_ne_guardians_massacre": {
-    "name": "Resume: inv_ne_guardians_massacre",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "inv_ne_guardians_massacre",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: inv_ne_guardians_massacre",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: inv_ne_guardians_massacre",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "inv_ne_guardians_massacre",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "inv_ne_guardians_massacre"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_inv_ne_guardians_massacre",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"The Guardians Are Dead\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "inv_ne_guardians_massacre"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_inv_ne_guardians_massacre",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "inv_ne_guardians_massacre"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_inv_ne_guardians_massacre",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 527
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"The Guardians Are Dead\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "inv_ne_guardians_massacre"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_inv_ne_guardians_massacre",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

@@ -1,51 +1,60 @@
 {
   "Energy Absorption": {
-    "name": "Energy Absorption",
-    "skills": [
-      {
-        "skill": "durability",
-        "modifier": 5
+    "id": "Energy Absorption",
+    "components": {
+      "Trait": {
+        "name": "Energy Absorption",
+        "skills": [
+          {
+            "skill": "durability",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          }
+        ],
+        "abilities": [
+          "Energy Intake",
+          "Discharge Burst"
+        ],
+        "resources": [
+          {
+            "modifier": 25,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 2,
+            "attribute": "endurance"
+          },
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🔋 You soak up incoming energy attacks, blunting their impact, banking the charge, and releasing it later. Your body works as a living capacitor that gets more dangerous the more it takes in.",
+        "resistances": [
+          "force",
+          "lightning",
+          "radiation",
+          "cosmic"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "nullification"
+        ],
+        "traitNarrativeEffects": "Absorption turns punishment into fuel: blasts drunk out of the air, the glow under the skin afterward, the grin at the wrong moment. Show intake visibly — heat shimmer, charge crawling along arms, capacity straining like a held breath. Overfill is the cost: leakage, tremors, the need to vent somewhere safe. Smart enemies switch to kinetics, drowning, or attrition; allies learn to aim through them on purpose."
       },
-      {
-        "skill": "power_control",
-        "modifier": 3
+      "Template": {},
+      "Order": {
+        "order": 594
       }
-    ],
-    "abilities": [
-      "Energy Intake",
-      "Discharge Burst"
-    ],
-    "resources": [
-      {
-        "modifier": 25,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 2,
-        "attribute": "endurance"
-      },
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🔋 You soak up incoming energy attacks, blunting their impact, banking the charge, and releasing it later. Your body works as a living capacitor that gets more dangerous the more it takes in.",
-    "resistances": [
-      "force",
-      "lightning",
-      "radiation",
-      "cosmic"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "nullification"
-    ],
-    "traitNarrativeEffects": "Absorption turns punishment into fuel: blasts drunk out of the air, the glow under the skin afterward, the grin at the wrong moment. Show intake visibly — heat shimmer, charge crawling along arms, capacity straining like a held breath. Overfill is the cost: leakage, tremors, the need to vent somewhere safe. Smart enemies switch to kinetics, drowning, or attrition; allies learn to aim through them on purpose."
+    }
   }
 }

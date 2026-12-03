@@ -1,15 +1,24 @@
 {
   "Mass Impact": {
-    "name": "Mass Impact",
-    "bonus": 10,
-    "cooldown": 20,
-    "description": "Use body weight in a leap, charge, or fall to create a localized concussive impact.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Living Stone Physiology"
+    "id": "Mass Impact",
+    "components": {
+      "Ability": {
+        "name": "Mass Impact",
+        "bonus": 10,
+        "cooldown": 20,
+        "description": "Use body weight in a leap, charge, or fall to create a localized concussive impact.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Living Stone Physiology"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 126
       }
-    ]
+    }
   }
 }

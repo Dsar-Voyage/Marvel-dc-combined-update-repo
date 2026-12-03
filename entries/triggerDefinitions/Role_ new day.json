@@ -1,29 +1,38 @@
 {
   "Role: new day": {
-    "name": "Role: new day",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "dayNew",
-        "operator": "equals",
-        "value": true
+    "id": "Role: new day",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Role: new day",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "dayNew",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-boolean",
+            "key": "roleLock",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "roleLock",
+            "operator": "set",
+            "value": false
+          }
+        ],
+        "phase": "planning"
       },
-      {
-        "type": "read-boolean",
-        "key": "roleLock",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 832
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "roleLock",
-        "operator": "set",
-        "value": false
-      }
-    ],
-    "phase": "planning"
+    }
   }
 }

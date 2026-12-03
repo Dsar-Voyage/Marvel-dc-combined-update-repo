@@ -1,39 +1,48 @@
 {
   "Door: home darkseid_invasion": {
-    "name": "Door: home darkseid_invasion",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-region",
-        "operator": "equals",
-        "value": "Great Lakes, Ontario, and Rust Belt Corridor"
+    "id": "Door: home darkseid_invasion",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Door: home darkseid_invasion",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-region",
+            "operator": "equals",
+            "value": "Great Lakes, Ontario, and Rust Belt Corridor"
+          },
+          {
+            "type": "read-string",
+            "key": "activeArc",
+            "operator": "regex",
+            "value": "^(due|knock):darkseid_invasion$"
+          },
+          {
+            "type": "read-boolean",
+            "key": "crisisOK",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "lessThanOrEqual",
+            "value": 231
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "go:darkseid_invasion"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "activeArc",
-        "operator": "regex",
-        "value": "^(due|knock):darkseid_invasion$"
-      },
-      {
-        "type": "read-boolean",
-        "key": "crisisOK",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "lessThanOrEqual",
-        "value": 231
+      "Template": {},
+      "Order": {
+        "order": 245
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "go:darkseid_invasion"
-      }
-    ]
+    }
   }
 }

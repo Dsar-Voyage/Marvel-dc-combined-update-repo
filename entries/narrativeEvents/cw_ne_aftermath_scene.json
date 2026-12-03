@@ -1,30 +1,39 @@
 {
   "cw_ne_aftermath_scene": {
-    "beats": "The day after the Civil War ended, and it is quieter than it should be. Streets that ran hot last week are moving at half tempo; the news has moved on and no one on the block has. Heroes who fought each other are working through it alone in their own registers: some briefing lawyers, some sitting in kitchens, some at funerals nobody could attend because the funeral was in the other camp. In this scene the player characters meet someone from the other side, with no camera present, and the encounter is not another round. It is standing in the same space and feeling the weight of what they did to each other. No resolution is required. No reconciliation. The scene works if it costs something to be in it. Show one specific detail that will not resolve: an apartment with a wall Cap put a hand through, a lawyer's card left on a table, a name in a group chat neither person can type. Unless the player characters change it, the other person says less than they came to say and leaves first.\n\nA hero or team party meets a former teammate from the other side, in a kitchen, a corridor or on a street they both used to patrol. An agency or government party meets someone it arrested or hunted, now released and on the same block. A civilian or street-level party meets the hero who fought on the other side and still lives two doors down. A villain party that profited from the war meets a hero it watched fight, tired and unguarded. The other person seeks the player characters out, at a doorstep, the back of a funeral or a hospital corridor, and the player characters choose whether to receive them.\n\nThe event is complete when the player characters and someone they fought have stood in the same space without another round and parted, and the day after has begun to move on its own timeline again.",
-    "title": "The Cost",
-    "targetTurns": 8,
-    "onCompleteEffects": [
-      {
-        "key": "cw_ne_aftermath_sceneDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
+    "id": "cw_ne_aftermath_scene",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "The day after the Civil War ended, and it is quieter than it should be. Streets that ran hot last week are moving at half tempo; the news has moved on and no one on the block has. Heroes who fought each other are working through it alone in their own registers: some briefing lawyers, some sitting in kitchens, some at funerals nobody could attend because the funeral was in the other camp. In this scene the player characters meet someone from the other side, with no camera present, and the encounter is not another round. It is standing in the same space and feeling the weight of what they did to each other. No resolution is required. No reconciliation. The scene works if it costs something to be in it. Show one specific detail that will not resolve: an apartment with a wall Cap put a hand through, a lawyer's card left on a table, a name in a group chat neither person can type. Unless the player characters change it, the other person says less than they came to say and leaves first.\n\nA hero or team party meets a former teammate from the other side, in a kitchen, a corridor or on a street they both used to patrol. An agency or government party meets someone it arrested or hunted, now released and on the same block. A civilian or street-level party meets the hero who fought on the other side and still lives two doors down. A villain party that profited from the war meets a hero it watched fight, tired and unguarded. The other person seeks the player characters out, at a doorstep, the back of a funeral or a hospital corridor, and the player characters choose whether to receive them.\n\nThe event is complete when the player characters and someone they fought have stood in the same space without another round and parted, and the day after has begun to move on its own timeline again.",
+        "title": "The Cost",
+        "targetTurns": 8,
+        "onCompleteEffects": [
+          {
+            "key": "cw_ne_aftermath_sceneDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "The Civil War is over. Repair what you can with who you fought.",
+            "source": "objective"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Civil War",
+            "objectiveId": "cost"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Civil War",
+            "objectiveId": "cost"
+          }
+        ]
       },
-      {
-        "type": "party-next-step-set",
-        "text": "The Civil War is over. Repair what you can with who you fought.",
-        "source": "objective"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Civil War",
-        "objectiveId": "cost"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Civil War",
-        "objectiveId": "cost"
+      "Template": {},
+      "Order": {
+        "order": 29
       }
-    ]
+    }
   }
 }

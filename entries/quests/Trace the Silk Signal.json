@@ -1,16 +1,25 @@
 {
   "Trace the Silk Signal": {
-    "name": "Trace the Silk Signal",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A repeating silk-pattern signal keeps surfacing around the player, suggesting a hidden network is trying to be found before a worse anomaly is.",
-    "mainObjective": "Reach the Great Loom and identify the source of the silk signal",
-    "questLocation": "Great Loom",
-    "questStatement": "Follow the signal into the hidden nexus and identify who is sending it.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player has arrived at the Great Loom and the source of the silk signal is identified."
-    },
-    "status": "hidden"
+    "id": "Trace the Silk Signal",
+    "components": {
+      "Quest": {
+        "name": "Trace the Silk Signal",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A repeating silk-pattern signal keeps surfacing around the player, suggesting a hidden network is trying to be found before a worse anomaly is.",
+        "mainObjective": "Reach the Great Loom and identify the source of the silk signal",
+        "questLocation": "Great Loom",
+        "questStatement": "Follow the signal into the hidden nexus and identify who is sending it.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has arrived at the Great Loom and the source of the silk signal is identified."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 123
+      }
+    }
   }
 }

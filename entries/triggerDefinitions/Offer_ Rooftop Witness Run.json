@@ -1,54 +1,63 @@
 {
   "Offer: Rooftop Witness Run": {
-    "name": "Offer: Rooftop Witness Run",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Gotham City"
+    "id": "Offer: Rooftop Witness Run",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: Rooftop Witness Run",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Gotham City"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Rooftop Witness Run",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "offerTok",
+            "operator": "regex",
+            "value": "^(4)$"
+          },
+          {
+            "type": "read-boolean",
+            "key": "crisisOK",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "lanes",
+            "operator": "regex",
+            "value": "\\|(street|hero)\\|"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A frightened witness calls the party from a Gotham rooftop, having seen the exchange everyone is denying, and asks them to get there before the pursuers close every exit. Footsteps echo on the line. The work is in Gotham City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Rooftop Witness Run"
+          },
+          {
+            "type": "write-string",
+            "key": "offerTok",
+            "operator": "set",
+            "value": ""
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Rooftop Witness Run",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "read-string",
-        "key": "offerTok",
-        "operator": "regex",
-        "value": "^(4)$"
-      },
-      {
-        "type": "read-boolean",
-        "key": "crisisOK",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "lanes",
-        "operator": "regex",
-        "value": "\\|(street|hero)\\|"
+      "Template": {},
+      "Order": {
+        "order": 602
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A frightened witness calls the party from a Gotham rooftop, having seen the exchange everyone is denying, and asks them to get there before the pursuers close every exit. Footsteps echo on the line. The work is in Gotham City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Rooftop Witness Run"
-      },
-      {
-        "type": "write-string",
-        "key": "offerTok",
-        "operator": "set",
-        "value": ""
-      }
-    ]
+    }
   }
 }

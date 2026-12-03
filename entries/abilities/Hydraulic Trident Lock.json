@@ -1,20 +1,29 @@
 {
   "Hydraulic Trident Lock": {
-    "name": "Hydraulic Trident Lock",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Shape water around a spear, staff, or open hand into a pressurized restraint that pins movement along multiple axes. Strong targets can still break it.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Atlantean Depth Combat"
+    "id": "Hydraulic Trident Lock",
+    "components": {
+      "Ability": {
+        "name": "Hydraulic Trident Lock",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Shape water around a spear, staff, or open hand into a pressurized restraint that pins movement along multiple axes. Strong targets can still break it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Atlantean Depth Combat"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Water Control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Water Control"
+      "Template": {},
+      "Order": {
+        "order": 991
       }
-    ]
+    }
   }
 }

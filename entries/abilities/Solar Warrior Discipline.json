@@ -1,25 +1,34 @@
 {
   "Solar Warrior Discipline": {
-    "name": "Solar Warrior Discipline",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Combat methodology applied to solar physiology that already has overwhelming output but gains real tactical value from structured targeting and efficiency. The training provides direction; the sun provides force. Useful for situations requiring restraint and precision. Less effective when lead exposure or suppression has already compromised the solar baseline.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Daxamite"
+    "id": "Solar Warrior Discipline",
+    "components": {
+      "Ability": {
+        "name": "Solar Warrior Discipline",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Combat methodology applied to solar physiology that already has overwhelming output but gains real tactical value from structured targeting and efficiency. The training provides direction; the sun provides force. Useful for situations requiring restraint and precision. Less effective when lead exposure or suppression has already compromised the solar baseline.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "t6yXWN1g"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Super-Soldier Training"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "athletics"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Super-Soldier Training"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "athletics"
+      "Template": {},
+      "Order": {
+        "order": 1062
       }
-    ]
+    }
   }
 }

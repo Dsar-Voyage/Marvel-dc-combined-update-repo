@@ -1,41 +1,50 @@
 {
   "Power: Heat onset [Frost Giant]": {
-    "name": "Power: Heat onset [Frost Giant]",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Frost Giant"
+    "id": "Power: Heat onset [Frost Giant]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Power: Heat onset [Frost Giant]",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "0n3OQf11"
+          },
+          {
+            "type": "read-boolean",
+            "key": "weakHeat",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Hh]eat|[Ff]ire|[Ff]lame|[Ll]ava|[Dd]esert|[Bb]urn"
+          },
+          {
+            "type": "story",
+            "query": "A Frost Giant player character is exposed to sustained intense heat, flame or a hot climate now. Not when heat is only mentioned."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the heat is weakening the Frost Giant character: strength and endurance drain while they stay in it."
+          },
+          {
+            "type": "write-boolean",
+            "key": "weakHeat",
+            "operator": "set",
+            "value": true
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "read-boolean",
-        "key": "weakHeat",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "[Hh]eat|[Ff]ire|[Ff]lame|[Ll]ava|[Dd]esert|[Bb]urn"
-      },
-      {
-        "type": "story",
-        "query": "A Frost Giant player character is exposed to sustained intense heat, flame or a hot climate now. Not when heat is only mentioned."
+      "Template": {},
+      "Order": {
+        "order": 770
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the heat is weakening the Frost Giant character: strength and endurance drain while they stay in it."
-      },
-      {
-        "type": "write-boolean",
-        "key": "weakHeat",
-        "operator": "set",
-        "value": true
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

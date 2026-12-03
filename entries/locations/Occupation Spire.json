@@ -1,156 +1,58 @@
 {
   "Occupation Spire": {
-    "x": 19.1,
-    "y": -11,
-    "name": "Occupation Spire",
-    "areas": {
-      "Searchlight Deck": {
-        "paths": [
-          "Interrogation Levels",
-          "Supply Elevator"
+    "id": "Occupation Spire",
+    "components": {
+      "Location": {
+        "x": 19.1,
+        "y": -11,
+        "name": "Occupation Spire",
+        "radius": 1,
+        "region": "Badoon Front",
+        "factions": [],
+        "basicInfo": "A tall command tower used to oversee subjugated territory, relay orders, and project dominion visibly. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Outer Gate, Command Hall, Armory Vault, Lower Works.\n\n## LAYOUT\nSweeping searchlight decks keeping the settlement in permanent partial daylight, interrogation levels, garrison quarters rotated frequently, and grim parapets used for displays visible from the whole settlement.\n\n## WHO IS HERE\nBadoon garrison troops rotated before they see the locals as people, interrogators whose reputation does the work, and administrators processing a population.\n\n## ACCESS\nAssault, infiltration, or being brought in. There is no civil access.\n\n## WHAT YOU CAN DO HERE\nExtract someone from interrogation. Kill the searchlights and give the settlement one night. Recover occupation records. Discover which garrison troops have been here too long.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Badoon command tower keeps the settlement in permanent partial daylight. Administrators process the population by quota, and the garrison is rotated before it learns local faces.\n\n## SECRET\nThe Collaborator Offices hold a running file on a resistance quartermaster who trades convoy schedules for his family's safety. The file is kept in the Supply Elevator office, not upstairs, because the clerks expect a raid.\n\n## PEOPLE\nSearchlight Deck: gun crews and spotters. Interrogation Levels: interrogators whose reputation does most of the work. Collaborator Offices: local collaborators who decide who is spared at each assembly. Garrison Quarters: soldiers counting days to rotation.\n\n## HOOKS\n- A collaborator offers to open the Supply Elevator for one night if her name comes off the resistance's list.\n\n## REGIONAL MAP PLACEMENT\nOccupation Spire lies in Badoon Front, on the star map of the Cosmos.",
+        "visualTags": [
+          "occupation tower",
+          "searchlights",
+          "command antennae",
+          "grim parapets",
+          "captured skyline",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Sweeping lamps that keep the occupied settlement below in permanent partial daylight. The deck rings the spire near its top, open to the wind, where operators in harness tend great lamps that turn on grinding motors. Sleep is a casualty and that is understood. The beams follow a fixed sweep, and the settlement has learned its timing.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/0f380e6c-1063-4b39-99d1-defc4f883295.png"
-          }
-        }
-      },
-      "Interrogation Levels": {
-        "paths": [
-          "Searchlight Deck",
-          "Garrison Quarters"
-        ],
-        "description": "Where the Badoon question the local population. Ribbed alloy corridors run past heavy doors, each opening on a bare room with a bolted chair under green-white strip lights, and every door seals with a pneumatic thud. Prisoners are walked in through the main entrance, in view of the settlement. The building's reputation does most of the work.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c76ffac8-106e-4f60-ac25-fd2c8e3aebb4.png"
-          }
-        }
-      },
-      "Garrison Quarters": {
-        "paths": [
-          "Interrogation Levels",
-          "Grim Parapets"
-        ],
-        "description": "Housing for occupation troops rotated out often, because troops who stay too long start to see the locals as people. Long alloy halls hold tiered bunks, arms racks and kit lockers under dim red lighting. A klaxon marks each change of watch. Bunks are stripped bare at every rotation, so nothing personal ever builds up.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/05df5d92-1ce3-48a8-bd4c-f1ec9890347d.png"
-          }
-        }
-      },
-      "Grim Parapets": {
-        "paths": [
-          "Garrison Quarters",
-          "Collaborator Offices"
-        ],
-        "description": "Exposed upper walls used for displays intended to be visible from the whole settlement. Jagged alloy battlements carry hooks, frames and poles flying occupation banners that crack in the wind, lit after dark by floodlights mounted below. A work detail changes the displays at first light. People in the settlement have learned not to look up.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/d968eaeb-ceaa-482a-8055-3f461890830b.png"
-          }
-        }
-      },
-      "Collaborator Offices": {
-        "paths": [
-          "Grim Parapets",
-          "Supply Elevator"
-        ],
-        "description": "Rooms where local administrators process the occupation's paperwork for their own neighbours. Mismatched desks and filing cabinets salvaged from the town sit under fluorescent tubes wired into alien fittings, and rubber stamps thump all day. The occupants are hated, necessary, and mostly coerced. Records here are more complete than the garrison's.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Supply Elevator": {
-        "paths": [
-          "Collaborator Offices",
-          "Searchlight Deck"
-        ],
-        "description": "The spire's freight lift, running from the loading dock to the upper levels, monitored and the only route for anything heavy. An open cage rides a shaft of exposed girders, amber lamps flashing and cables whining whenever it moves. Dock crews load it by hand under guard. Its schedule is published and its schedule is a weakness.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Badoon Front",
-    "factions": [],
-    "basicInfo": "A tall command tower used to oversee subjugated territory, relay orders, and project dominion visibly. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Outer Gate, Command Hall, Armory Vault, Lower Works.\n\n## LAYOUT\nSweeping searchlight decks keeping the settlement in permanent partial daylight, interrogation levels, garrison quarters rotated frequently, and grim parapets used for displays visible from the whole settlement.\n\n## WHO IS HERE\nBadoon garrison troops rotated before they see the locals as people, interrogators whose reputation does the work, and administrators processing a population.\n\n## ACCESS\nAssault, infiltration, or being brought in. There is no civil access.\n\n## WHAT YOU CAN DO HERE\nExtract someone from interrogation. Kill the searchlights and give the settlement one night. Recover occupation records. Discover which garrison troops have been here too long.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Badoon command tower keeps the settlement in permanent partial daylight. Administrators process the population by quota, and the garrison is rotated before it learns local faces.\n\n## SECRET\nThe Collaborator Offices hold a running file on a resistance quartermaster who trades convoy schedules for his family's safety. The file is kept in the Supply Elevator office, not upstairs, because the clerks expect a raid.\n\n## PEOPLE\nSearchlight Deck: gun crews and spotters. Interrogation Levels: interrogators whose reputation does most of the work. Collaborator Offices: local collaborators who decide who is spared at each assembly. Garrison Quarters: soldiers counting days to rotation.\n\n## HOOKS\n- A collaborator offers to open the Supply Elevator for one night if her name comes off the resistance's list.\n\n## REGIONAL MAP PLACEMENT\nOccupation Spire lies in Badoon Front, on the star map of the Cosmos.",
-    "visualTags": [
-      "occupation tower",
-      "searchlights",
-      "command antennae",
-      "grim parapets",
-      "captured skyline",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 7,
-      "max": 43
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 7,
+          "max": 43
         },
-        "imageUrl": "legacy/location_images/48d0579a-ea87-436c-8fcf-edfbcad7ef80.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/48d0579a-ea87-436c-8fcf-edfbcad7ef80.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Searchlight Deck": true,
+          "Interrogation Levels": true,
+          "Garrison Quarters": true,
+          "Grim Parapets": true,
+          "Collaborator Offices": true,
+          "Supply Elevator": true
+        }
+      },
+      "Order": {
+        "order": 159
       }
-    },
-    "initialKnown": false
+    }
   }
 }

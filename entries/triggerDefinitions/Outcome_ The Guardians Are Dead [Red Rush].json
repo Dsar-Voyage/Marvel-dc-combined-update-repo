@@ -1,33 +1,42 @@
 {
   "Outcome: The Guardians Are Dead [Red Rush]": {
-    "name": "Outcome: The Guardians Are Dead [Red Rush]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "guardiansMassacre",
-        "operator": "equals",
-        "value": true
+    "id": "Outcome: The Guardians Are Dead [Red Rush]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Outcome: The Guardians Are Dead [Red Rush]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "guardiansMassacre",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-boolean",
+            "key": "gdnOutcomeDone",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "npc-in-party",
+            "npc": "Red Rush",
+            "operator": "equals",
+            "value": false
+          }
+        ],
+        "effects": [
+          {
+            "type": "npc-placement",
+            "npc": "Red Rush",
+            "operation": "moveAway"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "gdnOutcomeDone",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "npc-in-party",
-        "npc": "Red Rush",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 854
       }
-    ],
-    "effects": [
-      {
-        "type": "npc-placement",
-        "npc": "Red Rush",
-        "operation": "moveAway"
-      }
-    ]
+    }
   }
 }

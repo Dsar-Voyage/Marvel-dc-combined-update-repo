@@ -1,22 +1,31 @@
 {
   "Item: one Reality Stone": {
-    "name": "Item: one Reality Stone",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-item",
-        "item": "Reality Stone",
-        "operator": "greaterThanOrEqual",
-        "value": 2
+    "id": "Item: one Reality Stone",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Item: one Reality Stone",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-item",
+            "item": "Reality Stone",
+            "operator": "greaterThanOrEqual",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "type": "item-remove",
+            "item": "Reality Stone",
+            "quantity": 1
+          }
+        ],
+        "scope": "player"
+      },
+      "Template": {},
+      "Order": {
+        "order": 838
       }
-    ],
-    "effects": [
-      {
-        "type": "item-remove",
-        "item": "Reality Stone",
-        "quantity": 1
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

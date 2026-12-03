@@ -1,47 +1,56 @@
 {
   "Offer: Profit in Chaos": {
-    "name": "Offer: Profit in Chaos",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Gotham City"
+    "id": "Offer: Profit in Chaos",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: Profit in Chaos",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Gotham City"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Profit in Chaos",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "offerTok",
+            "operator": "regex",
+            "value": "^(1|7)$"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Squeeze the Protection Route"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A fixer the party trusts calls with the read that enforcement is stretched by the crisis and rivals are distracted, and asks them to turn the window into territory, assets or recruits before it closes. The fixer lists three blocks left unguarded tonight. The work is in Gotham City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Profit in Chaos"
+          },
+          {
+            "type": "write-string",
+            "key": "offerTok",
+            "operator": "set",
+            "value": ""
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Profit in Chaos",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "read-string",
-        "key": "offerTok",
-        "operator": "regex",
-        "value": "^(1|7)$"
-      },
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Squeeze the Protection Route"
+      "Template": {},
+      "Order": {
+        "order": 599
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A fixer the party trusts calls with the read that enforcement is stretched by the crisis and rivals are distracted, and asks them to turn the window into territory, assets or recruits before it closes. The fixer lists three blocks left unguarded tonight. The work is in Gotham City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Profit in Chaos"
-      },
-      {
-        "type": "write-string",
-        "key": "offerTok",
-        "operator": "set",
-        "value": ""
-      }
-    ]
+    }
   }
 }

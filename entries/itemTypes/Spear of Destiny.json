@@ -1,28 +1,37 @@
 {
   "Spear of Destiny": {
-    "name": "Spear of Destiny",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "skill",
-        "value": 7,
-        "variable": "melee"
+    "id": "Spear of Destiny",
+    "components": {
+      "ItemDefinition": {
+        "name": "Spear of Destiny",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "skill",
+            "value": 7,
+            "variable": "melee"
+          },
+          {
+            "type": "skill",
+            "value": 6,
+            "variable": "occult"
+          },
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 6
+          }
+        ],
+        "category": "Weapon",
+        "description": "🔴 Mythical · A broken Roman lance carrying the accumulated significance of what it was used for. In the hand of a wielder with genuine conviction it can wound beings that conventional weapons cannot touch, turn magic aside, and bind supernatural entities to its holder's word. Its power scales with the wielder's faith in their own cause rather than with any objective righteousness, which has made it catastrophic in the hands of the sincerely wrong. It has been used to hold back divine intervention on a continental scale. Every major mystic order knows where it was last seen and none of them agree on who should have it.\n\nDamage type: divine.",
+        "mediaContent": "",
+        "tier": "mythical",
+        "estimatedValue": 8900000
       },
-      {
-        "type": "skill",
-        "value": 6,
-        "variable": "occult"
-      },
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 6
+      "Template": {},
+      "Order": {
+        "order": 258
       }
-    ],
-    "category": "Weapon",
-    "description": "🔴 Mythical · A broken Roman lance carrying the accumulated significance of what it was used for. In the hand of a wielder with genuine conviction it can wound beings that conventional weapons cannot touch, turn magic aside, and bind supernatural entities to its holder's word. Its power scales with the wielder's faith in their own cause rather than with any objective righteousness, which has made it catastrophic in the hands of the sincerely wrong. It has been used to hold back divine intervention on a continental scale. Every major mystic order knows where it was last seen and none of them agree on who should have it.\n\nDamage type: divine.",
-    "mediaContent": "",
-    "tier": "mythical",
-    "estimatedValue": 8900000
+    }
   }
 }

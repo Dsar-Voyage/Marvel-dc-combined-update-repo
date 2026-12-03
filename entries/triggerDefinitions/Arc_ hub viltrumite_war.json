@@ -1,36 +1,45 @@
 {
   "Arc: hub viltrumite_war": {
-    "name": "Arc: hub viltrumite_war",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "viltrumiteWarActive",
-        "operator": "equals",
-        "value": true
+    "id": "Arc: hub viltrumite_war",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Arc: hub viltrumite_war",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "viltrumiteWarActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Viltrumite War",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A Coalition of Planets recruiter brings the party a call to service now, in this scene: an encrypted message says the Coalition is going to war with the Viltrum Empire and needs people who can reach the front. The ask is to see the war through to the settlement. The work is run from the Coalition Command Station. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Viltrumite War"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "The Viltrumite War",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 273
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A Coalition of Planets recruiter brings the party a call to service now, in this scene: an encrypted message says the Coalition is going to war with the Viltrum Empire and needs people who can reach the front. The ask is to see the war through to the settlement. The work is run from the Coalition Command Station. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Viltrumite War"
-      }
-    ]
+    }
   }
 }

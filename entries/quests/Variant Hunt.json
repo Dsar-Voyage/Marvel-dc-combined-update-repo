@@ -1,16 +1,25 @@
 {
   "Variant Hunt": {
-    "name": "Variant Hunt",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The first assault has fragmented and principal variants are operating beyond Angstrom’s original plan.",
-    "mainObjective": "Resolve the active principal variant threats",
-    "questLocation": "Chicago",
-    "questStatement": "Track, capture, defeat, or redirect the principal variants.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player has confronted the principal variants still active on Earth and discovered Angstrom’s plan to strand survivors. Not when the player is only told about the variants or the plan, or while the confrontation is still under way."
-    },
-    "status": "hidden"
+    "id": "Variant Hunt",
+    "components": {
+      "Quest": {
+        "name": "Variant Hunt",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The first assault has fragmented and principal variants are operating beyond Angstrom’s original plan.",
+        "mainObjective": "Resolve the active principal variant threats",
+        "questLocation": "Chicago",
+        "questStatement": "Track, capture, defeat, or redirect the principal variants.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has confronted the principal variants still active on Earth and discovered Angstrom’s plan to strand survivors. Not when the player is only told about the variants or the plan, or while the confrontation is still under way."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 10
+      }
+    }
   }
 }

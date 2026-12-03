@@ -1,185 +1,61 @@
 {
   "Midway City": {
-    "x": -34,
-    "y": -37,
-    "name": "Midway City",
-    "areas": {
-      "Rail Spine": {
-        "paths": [
-          "Aero District",
-          "Midway City Museum Quarter",
-          "North Residential Rows"
+    "id": "Midway City",
+    "components": {
+      "Location": {
+        "x": -34,
+        "y": -37,
+        "name": "Midway City",
+        "radius": 1,
+        "region": "Great Lakes, Ontario, and Rust Belt Corridor",
+        "factions": [
+          "Justice League",
+          "S.T.A.R. Labs"
         ],
-        "description": "Freight yards, commuter platforms, switching tracks and equipment corridors bind the city together along a transport-heavy axis. Truss bridges carry the lines over the streets, and an iron train shed roofs six platforms in grimy glass. Switch motors clack and trains sound two-tone horns. Crowds peak twice a day, and freight fills the hours between.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/82e4a286-60f6-491f-993a-c8dd33e7c8f7.png"
-          }
-        }
-      },
-      "River Edge": {
-        "paths": [
-          "South Works",
-          "North Residential Rows"
+        "basicInfo": "A broad industrial-aeronautical city of museums, rail corridors, aviation history, recovered districts, and a civic identity built around engineering, grit, and reinvention. Midway City feels practical and stubborn, less glamorous than the coastal giants but more structurally honest, with a skyline shaped by machine-era confidence and the persistent shadow of strange aerial and archaeological incidents.\n\n## LAYOUT\nA broad industrial-aeronautical city with museums, rail corridors, and aviation heritage. The museum district holds recovered artefacts with unclear provenance. Rail yards run through the center.\n\n## WHO IS HERE\nMuseum and archive staff, rail and aviation workers, municipal employees, and researchers working on collections nobody has fully cataloged.\n\n## ACCESS\nFully open. Museum collections and archives require staff sponsorship, which is usually forthcoming.\n\n## WHAT YOU CAN DO HERE\nResearch artefacts with Thanagarian or older origins. Use rail infrastructure. Find something in a museum basement that has been misfiled for decades. Meet a curator who knows exactly what they have.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nMidway City's practical culture makes it resilient and also willing to treat dangerous science and relic incidents as civic life. The Midway City Museum Quarter holds Thanagarian and older artifacts, and Hawkgirl (Shayera Hol) works there as a curator. The Doom Patrol spends its days here: Elasti-Woman (Rita Farr) in the Midway City Museum Quarter, Negative Man (Larry Trainor) at the Aero District hangars, Robotman (Cliff Steele) at the South Works, Crazy Jane by the River Edge.\n\n## SECRET\nA Thanagarian relic in a Midway City Museum Quarter basement has started warming at night and transmitting a signal Hawkgirl recognizes as a call home. She has told nobody. The clue is a basement thermometer log showing the same spike at the same hour.\n\n## HOOKS\n- A museum night guard quits after seeing wings in the basement.\n- A Rail Spine freight car shows up carrying crates addressed to the museum from a dealer who does not exist.\n\n## REGIONAL MAP PLACEMENT\nMidway City lies in Great Lakes, Ontario, and Rust Belt Corridor, on the world map of Earth.",
+        "visualTags": [
+          "aviation hangars",
+          "brick towers",
+          "rail corridors",
+          "river industry",
+          "museum domes",
+          "machine sheds",
+          "broad midwestern streets",
+          "factory lights"
         ],
-        "description": "A mixed waterfront belt of service roads, levees, older factories and open spaces where industry and neighborhood life press against each other. Factories line one bank of a brown river and ballfields the other, behind grassed levees. Barges thrum past, and sunset turns the water copper. Flood marks on the factory walls sit higher than anyone likes.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/3cf3187e-0e45-4e5f-b3c4-c075903308c3.png"
-          }
-        }
-      },
-      "South Works": {
-        "paths": [
-          "Downtown Midway",
-          "Aero District",
-          "River Edge"
-        ],
-        "description": "Foundries, machine lines, fabrication sheds and labor routes carry the city's working identity through this hard industrial sector. Blackened brick sheds stand beside foundries whose open doors glow orange during a pour. Drop hammers thud steadily. Shift workers fill the lunch counters at every changeover. The union hall's lights stay on latest.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/f25d9f66-9f85-4ff8-b0c0-828edcd3deb4.png"
-          }
-        }
-      },
-      "Aero District": {
-        "paths": [
-          "Downtown Midway",
-          "South Works",
-          "Rail Spine"
-        ],
-        "description": "A major aeronautics and engineering corridor of hangars, test yards, research sheds and legacy flight infrastructure. Curved propeller-age hangars stand beside composite sheds and a green-glass control tower. Test engines whine loud enough to rattle windows a mile away. Retired aircraft along the fence are kept polished, though none will fly again.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/f9e2fc8c-55bc-4027-8776-9fef87e9aa63.png"
-          }
-        }
-      },
-      "Midway City Museum Quarter": {
-        "paths": [
-          "Downtown Midway",
-          "North Residential Rows",
-          "Rail Spine"
-        ],
-        "description": "Historical institutions, science halls, archive collections and civic pride preserved through public memory are concentrated in this district. Limestone museums line a lawn, and aircraft hang under skylights above cases of artifacts of uncertain origin. School groups clatter through the echoing halls. Curators catalogue basement collections nobody has fully counted.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/8bff000e-564a-45d8-b16b-0ae1ddbcd47b.png"
-          }
-        }
-      },
-      "Downtown Midway": {
-        "paths": [
-          "Aero District",
-          "Midway City Museum Quarter",
-          "South Works"
-        ],
-        "description": "The commercial and municipal heart of the city, with broad blocks, old towers, transit loops and a strong sense of civic continuity. Art Deco towers carved with aircraft line wide avenues, and streetcars loop the central square. City hall's clock tower, lit at night, chimes the hours. The square's shops are run by third-generation families.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/53e9df0f-c1e2-4b64-bf43-ae0e44f1b875.png"
-          }
-        }
-      },
-      "North Residential Rows": {
-        "paths": [
-          "Midway City Museum Quarter",
-          "River Edge",
-          "Rail Spine"
-        ],
-        "description": "A practical district of row homes, schools, parks and multi-generation neighborhoods tied to old industrial families and city workers. Brick rows with small gardens line shaded streets around a park where a retired propeller plane stands on a plinth. School bells ring and planes drone overhead. Neighbors fix each other's gutters without being asked.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5181a919-1f56-4609-b2e3-8464286d239d.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Great Lakes, Ontario, and Rust Belt Corridor",
-    "factions": [
-      "Justice League",
-      "S.T.A.R. Labs"
-    ],
-    "basicInfo": "A broad industrial-aeronautical city of museums, rail corridors, aviation history, recovered districts, and a civic identity built around engineering, grit, and reinvention. Midway City feels practical and stubborn, less glamorous than the coastal giants but more structurally honest, with a skyline shaped by machine-era confidence and the persistent shadow of strange aerial and archaeological incidents.\n\n## LAYOUT\nA broad industrial-aeronautical city with museums, rail corridors, and aviation heritage. The museum district holds recovered artefacts with unclear provenance. Rail yards run through the center.\n\n## WHO IS HERE\nMuseum and archive staff, rail and aviation workers, municipal employees, and researchers working on collections nobody has fully cataloged.\n\n## ACCESS\nFully open. Museum collections and archives require staff sponsorship, which is usually forthcoming.\n\n## WHAT YOU CAN DO HERE\nResearch artefacts with Thanagarian or older origins. Use rail infrastructure. Find something in a museum basement that has been misfiled for decades. Meet a curator who knows exactly what they have.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nMidway City's practical culture makes it resilient and also willing to treat dangerous science and relic incidents as civic life. The Midway City Museum Quarter holds Thanagarian and older artifacts, and Hawkgirl (Shayera Hol) works there as a curator. The Doom Patrol spends its days here: Elasti-Woman (Rita Farr) in the Midway City Museum Quarter, Negative Man (Larry Trainor) at the Aero District hangars, Robotman (Cliff Steele) at the South Works, Crazy Jane by the River Edge.\n\n## SECRET\nA Thanagarian relic in a Midway City Museum Quarter basement has started warming at night and transmitting a signal Hawkgirl recognizes as a call home. She has told nobody. The clue is a basement thermometer log showing the same spike at the same hour.\n\n## HOOKS\n- A museum night guard quits after seeing wings in the basement.\n- A Rail Spine freight car shows up carrying crates addressed to the museum from a dealer who does not exist.\n\n## REGIONAL MAP PLACEMENT\nMidway City lies in Great Lakes, Ontario, and Rust Belt Corridor, on the world map of Earth.",
-    "visualTags": [
-      "aviation hangars",
-      "brick towers",
-      "rail corridors",
-      "river industry",
-      "museum domes",
-      "machine sheds",
-      "broad midwestern streets",
-      "factory lights"
-    ],
-    "npcLevelRange": {
-      "min": 2,
-      "max": 42
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 2,
+          "max": 42
         },
-        "imageUrl": "legacy/location_images/8bba42c5-c330-484d-a7f5-47bbcf7b8594.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/8bba42c5-c330-484d-a7f5-47bbcf7b8594.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Rail Spine": true,
+          "River Edge": true,
+          "South Works": true,
+          "Aero District": true,
+          "Midway City Museum Quarter": true,
+          "Downtown Midway": true,
+          "North Residential Rows": true
+        }
+      },
+      "Order": {
+        "order": 77
       }
-    },
-    "initialKnown": true
+    }
   }
 }

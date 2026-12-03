@@ -1,15 +1,24 @@
 {
   "Self-Repair Cycle": {
-    "name": "Self-Repair Cycle",
-    "bonus": 9,
-    "cooldown": 20,
-    "description": "Redirect power into damaged armor systems after immediate pressure eases, restoring function over meaningful time.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Tech Jacket Bond"
+    "id": "Self-Repair Cycle",
+    "components": {
+      "Ability": {
+        "name": "Self-Repair Cycle",
+        "bonus": 9,
+        "cooldown": 20,
+        "description": "Redirect power into damaged armor systems after immediate pressure eases, restoring function over meaningful time.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Tech Jacket Bond"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 685
       }
-    ]
+    }
   }
 }

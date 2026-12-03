@@ -1,41 +1,50 @@
 {
   "Backlash Management": {
-    "name": "Backlash Management",
-    "skills": [
-      {
-        "skill": "durability",
-        "modifier": 8
+    "id": "Backlash Management",
+    "components": {
+      "Trait": {
+        "name": "Backlash Management",
+        "skills": [
+          {
+            "skill": "durability",
+            "modifier": 8
+          },
+          {
+            "skill": "occult",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "health"
+          },
+          {
+            "modifier": 5,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🌀 Recoil, feedback, failed casts, psychic pushback, damaged armor systems and unstable power discharges are all things you have practiced surviving.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "When a risky move misfires, this supports controlled venting, bracing, grounding, emergency shutdown, or partial containment. It should soften consequences, not make reckless overchanneling free."
       },
-      {
-        "skill": "occult",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 682
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "health"
-      },
-      {
-        "modifier": 5,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🌀 Recoil, feedback, failed casts, psychic pushback, damaged armor systems and unstable power discharges are all things you have practiced surviving.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "When a risky move misfires, this supports controlled venting, bracing, grounding, emergency shutdown, or partial containment. It should soften consequences, not make reckless overchanneling free."
+    }
   }
 }

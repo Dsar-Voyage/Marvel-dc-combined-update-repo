@@ -1,15 +1,24 @@
 {
   "Threat Read": {
-    "name": "Threat Read",
-    "bonus": 13,
-    "cooldown": 18,
-    "description": "Detect hostile intent, elevated stress, concealed weapons, and tactical positioning before full visual confirmation — through walls, in low visibility, and under misdirection. Dense crowds and active electronic interference create filtering pressure.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Enhanced Senses"
+    "id": "Threat Read",
+    "components": {
+      "Ability": {
+        "name": "Threat Read",
+        "bonus": 13,
+        "cooldown": 18,
+        "description": "Detect hostile intent, elevated stress, concealed weapons, and tactical positioning before full visual confirmation — through walls, in low visibility, and under misdirection. Dense crowds and active electronic interference create filtering pressure.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Enhanced Senses"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 158
       }
-    ]
+    }
   }
 }

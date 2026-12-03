@@ -1,25 +1,34 @@
 {
   "Offer note: Whispers of the Soul": {
-    "name": "Offer note: Whispers of the Soul",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Whispers of the Soul",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Whispers of the Soul",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Whispers of the Soul",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Whispers of the Soul",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Doctor Strange brings the party a hard request now, in this scene: he describes a vision of a cliff under a red sky and asks them to find where Vormir lies, through Gamora, his visions or worse channels, and to accept what that knowledge costs. The work starts at the Sanctum Sanctorum, New York City. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 722
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Doctor Strange brings the party a hard request now, in this scene: he describes a vision of a cliff under a red sky and asks them to find where Vormir lies, through Gamora, his visions or worse channels, and to accept what that knowledge costs. The work starts at the Sanctum Sanctorum, New York City. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

@@ -1,17 +1,26 @@
 {
   "First Bout in the Warrior Courts": {
-    "name": "First Bout in the Warrior Courts",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The wardens of the Jade Gate",
-    "mainObjective": "Win or survive the first match to earn another day inside the gate",
-    "questStatement": "Outsiders stay in K'un-Lun only by earning it in the Warrior Courts. The first trial is at first light, and the player's opponent is hiding an injury.",
-    "questDesignBrief": "The Gate of K'un-Lun opener. The masters judge how the player fights, not only whether they win. Exploiting the injury, calling it out, or refusing until it is treated are all legitimate. Chi powers come only from selected traits.",
-    "completionCondition": {
-      "type": "story",
-      "query": "In K'un-Lun, the player's first trial in the Warrior Courts is over and the masters have ruled whether the player earns another day inside the gate. Not while the bout is still being fought."
-    },
-    "status": "hidden",
-    "questLocation": "K'un-Lun"
+    "id": "First Bout in the Warrior Courts",
+    "components": {
+      "Quest": {
+        "name": "First Bout in the Warrior Courts",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The wardens of the Jade Gate",
+        "mainObjective": "Win or survive the first match to earn another day inside the gate",
+        "questStatement": "Outsiders stay in K'un-Lun only by earning it in the Warrior Courts. The first trial is at first light, and the player's opponent is hiding an injury.",
+        "questDesignBrief": "The Gate of K'un-Lun opener. The masters judge how the player fights, not only whether they win. Exploiting the injury, calling it out, or refusing until it is treated are all legitimate. Chi powers come only from selected traits.",
+        "completionCondition": {
+          "type": "story",
+          "query": "In K'un-Lun, the player's first trial in the Warrior Courts is over and the masters have ruled whether the player earns another day inside the gate. Not while the bout is still being fought."
+        },
+        "status": "hidden",
+        "questLocation": "K'un-Lun"
+      },
+      "Template": {},
+      "Order": {
+        "order": 234
+      }
+    }
   }
 }

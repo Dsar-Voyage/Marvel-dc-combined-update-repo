@@ -1,37 +1,46 @@
 {
   "Meter: Rider white": {
-    "name": "Meter: Rider white",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Spirit of Vengeance"
+    "id": "Meter: Rider white",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Rider white",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Spirit of Vengeance"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Mm]erc(y|if)|[Ss]par(e|ing)|estrain|old(ing)? back|orgiv|nnocent|rotect|[Cc]alm|[Rr]est|uman"
+          },
+          {
+            "type": "read-number",
+            "key": "trkRider",
+            "operator": "greaterThanOrEqual",
+            "value": 10
+          },
+          {
+            "type": "action",
+            "query": "The Spirit of Vengeance host deliberately keeps the human in charge: mercy, sparing someone, a proportionate answer, protecting an innocent, or rest away from the hunt. Not when the mercy is a trick, or they only say they are in control."
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "trkRider",
+            "operator": "subtract",
+            "value": 10
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "[Mm]erc(y|if)|[Ss]par(e|ing)|estrain|old(ing)? back|orgiv|nnocent|rotect|[Cc]alm|[Rr]est|uman"
-      },
-      {
-        "type": "read-number",
-        "key": "trkRider",
-        "operator": "greaterThanOrEqual",
-        "value": 10
-      },
-      {
-        "type": "action",
-        "query": "The Spirit of Vengeance host deliberately keeps the human in charge: mercy, sparing someone, a proportionate answer, protecting an innocent, or rest away from the hunt. Not when the mercy is a trick, or they only say they are in control."
+      "Template": {},
+      "Order": {
+        "order": 796
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "trkRider",
-        "operator": "subtract",
-        "value": 10
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

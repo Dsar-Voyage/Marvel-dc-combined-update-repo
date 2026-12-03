@@ -1,30 +1,39 @@
 {
   "hub/The Reign of Doom/Doom's Engine": {
-    "name": "hub/The Reign of Doom/Doom's Engine",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Doom's Engine"
-      }
-    ],
-    "effects": [
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Reign of Doom",
-        "objectiveId": "engine"
+    "id": "hub/The Reign of Doom/Doom's Engine",
+    "components": {
+      "QuestTrigger": {
+        "name": "hub/The Reign of Doom/Doom's Engine",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Doom's Engine"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Reign of Doom",
+            "objectiveId": "engine"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Reign of Doom",
+            "objectiveId": "engine"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Reign of Doom",
+            "objectiveId": "b3punC36"
+          }
+        ]
       },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Reign of Doom",
-        "objectiveId": "engine"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Reign of Doom",
-        "objectiveId": "after"
+      "Template": {},
+      "Order": {
+        "order": 426
       }
-    ]
+    }
   }
 }

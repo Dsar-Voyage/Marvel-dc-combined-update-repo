@@ -1,17 +1,26 @@
 {
   "A Pact with the Trickster": {
-    "name": "A Pact with the Trickster",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Loki is in the room. The Tesseract is in his hand. Thanos's forces are approaching. The player has minutes, not hours.",
-    "mainObjective": "Resolve Loki's status and secure the Space Stone outcome through one of three paths",
-    "questLocation": "City of Asgard",
-    "questStatement": "Resolve the Loki situation — negotiate, fight, or recruit — and secure the Space Stone or deny it to Thanos.",
-    "questDesignBrief": "Second real branch: Loki ends allied, defeated or escaped. Allied Loki becomes a wildcard companion for the rest of the arc, and he WILL test the player at least once. Defeated Loki is no longer a factor. Escaped Loki creates a third recovery problem later. All three advance the arc.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The Space Stone fate has resolved as one of: Loki allied (temporary companion, Tesseract held by alliance), Loki defeated (Tesseract secured, Loki imprisoned or in hiding), or Loki escaped (Tesseract lost, Loki at large with it)."
-    },
-    "status": "hidden"
+    "id": "A Pact with the Trickster",
+    "components": {
+      "Quest": {
+        "name": "A Pact with the Trickster",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Loki is in the room. The Tesseract is in his hand. Thanos's forces are approaching. The player has minutes, not hours.",
+        "mainObjective": "Resolve Loki's status and secure the Space Stone outcome through one of three paths",
+        "questLocation": "City of Asgard",
+        "questStatement": "Resolve the Loki situation — negotiate, fight, or recruit — and secure the Space Stone or deny it to Thanos.",
+        "questDesignBrief": "Second real branch: Loki ends allied, defeated or escaped. Allied Loki becomes a wildcard companion for the rest of the arc, and he WILL test the player at least once. Defeated Loki is no longer a factor. Escaped Loki creates a third recovery problem later. All three advance the arc.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Space Stone fate has resolved as one of: Loki allied (temporary companion, Tesseract held by alliance), Loki defeated (Tesseract secured, Loki imprisoned or in hiding), or Loki escaped (Tesseract lost, Loki at large with it)."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 166
+      }
+    }
   }
 }

@@ -1,182 +1,64 @@
 {
   "San Francisco": {
-    "x": -32.2,
-    "y": -31.7,
-    "name": "San Francisco",
-    "areas": {
-      "Downtown SF": {
-        "paths": [
-          "Bay Tech Corridor",
-          "Mission Blocks",
-          "Embarcadero Front"
+    "id": "San Francisco",
+    "components": {
+      "Location": {
+        "x": -32.2,
+        "y": -31.7,
+        "name": "San Francisco",
+        "radius": 1,
+        "region": "Pacific Coast Hero Corridor",
+        "factions": [
+          "Champions",
+          "X-Men",
+          "A.I.M.",
+          "Agents of Atlas"
         ],
-        "description": "A dense commercial center of towers, transit lines, civic offices and constant movement under shifting fog and market pressure. Glass towers crowd steep streets that drop toward the bay, their tops lost in fog until it lifts and the light turns hard and cool. Cable car bells clang on the hills, and buses and streetcars stack up at every major corner. Office workers, couriers, vendors and people asking for change share the same crowded sidewalks. Rallies form on the plazas at short notice, and police barriers wait folded against the lamp posts.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/29143e7e-2788-467c-bfe4-fe60cb9eba72.png"
-          }
-        }
-      },
-      "Mission Blocks": {
-        "paths": [
-          "Downtown SF",
-          "Hill Residentials",
-          "Old Wharf Yards"
+        "basicInfo": "A steep bay city of glass towers, colorful row houses, cable lines, crowded hills, fog banks, bridges, piers, technology campuses, and neighborhoods compressed between water and rising ground. Cool marine light, wind, layered transit, and dramatic elevation changes make the city visually distinct even before superhero towers and advanced laboratories enter the skyline.\n\n## LAYOUT\nSteep hills, row houses, glass towers downtown, and fog that arrives on a schedule. Cable lines and bridges are the structure. Elevation changes are a real tactical factor and a real accessibility problem.\n\n## WHO IS HERE\nTech workers, students, service staff, activists, and long-term residents being priced out. The city argues with itself constantly and publicly.\n\n## ACCESS\nFully open, walkable in parts, and vertically difficult. Corporate campuses gate by credential.\n\n## WHAT YOU CAN DO HERE\nUse elevation and fog. Work a case through a tech sector that documents everything. Move between wealth and precarity within a few blocks. Find a community organization that knows the neighborhood better than any agency.\n\n## PRESSURE\nThe city argues with itself constantly and publicly. Elevation and fog are real tactical factors, and the gap between wealth and precarity is walkable within a block, which makes every case social before it is anything else.\n\n## ORDINARY LIFE\nNeighbourhood coffee culture taken seriously, dim sum on weekends, hill walks with views that stop conversation, bookshops, and parks full of people not working. Mission murals and taquerias, Ocean Beach bonfires, and a mutual aid network that predates the tech money. Fog rolls in and everyone comments anyway. A character can be a barista, a nurse, a student, or a driver and have a complete life here, with community organizing as the natural social spine.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nSan Francisco is good at building new futures and vulnerable to people who want to own them. A.I.M. is buying startups in the Bay Tech Corridor through a venture fund, and M.O.D.O.K. (George Tarleton) sits behind the board. The Agents of Atlas watch from the waterfront: Jimmy Woo in Downtown SF, Aero (Lei Ling) on the Embarcadero Front, Sword Master (Lin Lie) in the Bay Tech Corridor and Wave (Pearl Pangan) at the Old Wharf Yards.\n\n## SECRET\nThe Super-Adaptoid is hidden in an A.I.M. shed at the Old Wharf Yards and copies the powers of anyone who comes near. Venom (Eddie Brock), who sleeps rough in the same yards, has smelled it and is hunting it alone. The clue is a dockworker who wakes up with someone else's powers for an hour.\n\n## PEOPLE\nTech workers, students, nurses and drivers; mutual aid organizers in the Mission Blocks who know every family; Champions volunteers on community days.\n\n## HOOKS\n- A startup in the Bay Tech Corridor offers a teen with new powers a paid internship.\n- A Champions community day on the Embarcadero needs extra hands, and an A.I.M. drone films it.\n\n## REGIONAL MAP PLACEMENT\nSan Francisco lies in Pacific Coast Hero Corridor, on the world map of Earth.",
+        "visualTags": [
+          "fog banks",
+          "steep streets",
+          "bay waterfront",
+          "painted row houses",
+          "tech towers",
+          "murals",
+          "bridge silhouettes",
+          "old piers"
         ],
-        "description": "A layered neighborhood of murals, apartments, cafes, activist spaces and communities fighting not to be priced out of their own streets. Painted walk-ups and stucco apartment blocks stand over taquerias, laundromats and corner stores, and murals cover whole alley walls in bright colour. The sun breaks through here more often than downtown, warm on the stucco. Music from car windows mixes with church bells and the hiss of espresso machines. Community groups run food distributions and tenant meetings from storefront offices, and their flyers cover every pole.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/8a07f8db-a797-41fe-a21d-b7e60edc2971.png"
-          }
-        }
-      },
-      "Old Wharf Yards": {
-        "paths": [
-          "Mission Blocks",
-          "Embarcadero Front",
-          "Hill Residentials",
-          "Old Wharf Warehouse"
-        ],
-        "description": "A rougher maritime edge of warehouses, service roads, old piers, and hidden operations beneath the city's more polished image. Weathered timber piers and corrugated warehouses line a potholed service road, many with roll-up doors chained shut and new locks on old hasps. Foghorns sound from the bay, and forklifts work the few active sheds late into the night.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/80dd8914-4af1-4c77-8c47-9f6925d69930.png"
-          }
-        }
-      },
-      "Bay Tech Corridor": {
-        "paths": [
-          "Downtown SF",
-          "Hill Residentials",
-          "Embarcadero Front",
-          "A.I.M. Lab Campus"
-        ],
-        "description": "A high-value district of biotech firms, venture offices, labs, and new-money towers trying to reengineer the future quickly. Glass-fronted campuses with landscaped courtyards and badge gates line wide new streets, and white shuttle buses idle at the curbs in long rows. Lab windows stay lit late over the steady drone of rooftop air handlers.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ceb1ed3a-c3ba-4620-909f-169d90e56e67.png"
-          }
-        }
-      },
-      "Embarcadero Front": {
-        "paths": [
-          "Downtown SF",
-          "Bay Tech Corridor",
-          "Old Wharf Yards"
-        ],
-        "description": "A polished waterfront of ferries, piers, public space, tourism and valuable access to the bay. A wide promenade runs past a clock-towered ferry terminal and numbered pier sheds, with palms along the curb and the bay bright beyond. Ferry horns carry along the whole front as boats come and go. Food trucks, street performers and market stalls draw crowds, and the plazas often host community days with booths and volunteer tables. The bay wind is constant, and anything not weighted down ends up in the water.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/8ec20d59-960c-475f-86b1-97b1bf23447f.png"
-          }
-        }
-      },
-      "Hill Residentials": {
-        "paths": [
-          "Bay Tech Corridor",
-          "Mission Blocks",
-          "Old Wharf Yards"
-        ],
-        "description": "A steep district of painted homes, schools, corner stores, and the constant vertical geography that defines daily movement here. Pastel Victorian row houses climb streets so steep the sidewalks turn to stairs, with cars parked wheels-to-curb. Fog pours over the ridgelines most evenings, and neighbours haul groceries uphill in rattling folding carts.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/db1ae322-852a-4fb9-858a-0381022b5101.png"
-          }
-        }
-      },
-      "Old Wharf Warehouse": {
-        "paths": [
-          "Old Wharf Yards"
-        ],
-        "description": "A rotting wharf warehouse with a hidden lower level, behind rusted doors and a faded shipping company name. Beneath the floor, a sealed vault of humming machinery and dim green light waits behind a reinforced hatch. The tide slaps against the pilings. Workers avoid this building after dark."
-      },
-      "A.I.M. Lab Campus": {
-        "paths": [
-          "Bay Tech Corridor"
-        ],
-        "description": "A modern laboratory campus bought through a shell company, all glass, steel and biometric locks. Behind a bland corporate logo, scientists in yellow hazmat suits work on dangerous projects in sealed labs. Security is tight and armed. The campus never sleeps."
-      }
-    },
-    "radius": 1,
-    "region": "Pacific Coast Hero Corridor",
-    "factions": [
-      "Champions",
-      "X-Men",
-      "A.I.M.",
-      "Agents of Atlas"
-    ],
-    "basicInfo": "A steep bay city of glass towers, colorful row houses, cable lines, crowded hills, fog banks, bridges, piers, technology campuses, and neighborhoods compressed between water and rising ground. Cool marine light, wind, layered transit, and dramatic elevation changes make the city visually distinct even before superhero towers and advanced laboratories enter the skyline.\n\n## LAYOUT\nSteep hills, row houses, glass towers downtown, and fog that arrives on a schedule. Cable lines and bridges are the structure. Elevation changes are a real tactical factor and a real accessibility problem.\n\n## WHO IS HERE\nTech workers, students, service staff, activists, and long-term residents being priced out. The city argues with itself constantly and publicly.\n\n## ACCESS\nFully open, walkable in parts, and vertically difficult. Corporate campuses gate by credential.\n\n## WHAT YOU CAN DO HERE\nUse elevation and fog. Work a case through a tech sector that documents everything. Move between wealth and precarity within a few blocks. Find a community organization that knows the neighborhood better than any agency.\n\n## PRESSURE\nThe city argues with itself constantly and publicly. Elevation and fog are real tactical factors, and the gap between wealth and precarity is walkable within a block, which makes every case social before it is anything else.\n\n## ORDINARY LIFE\nNeighbourhood coffee culture taken seriously, dim sum on weekends, hill walks with views that stop conversation, bookshops, and parks full of people not working. Mission murals and taquerias, Ocean Beach bonfires, and a mutual aid network that predates the tech money. Fog rolls in and everyone comments anyway. A character can be a barista, a nurse, a student, or a driver and have a complete life here, with community organizing as the natural social spine.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nSan Francisco is good at building new futures and vulnerable to people who want to own them. A.I.M. is buying startups in the Bay Tech Corridor through a venture fund, and M.O.D.O.K. (George Tarleton) sits behind the board. The Agents of Atlas watch from the waterfront: Jimmy Woo in Downtown SF, Aero (Lei Ling) on the Embarcadero Front, Sword Master (Lin Lie) in the Bay Tech Corridor and Wave (Pearl Pangan) at the Old Wharf Yards.\n\n## SECRET\nThe Super-Adaptoid is hidden in an A.I.M. shed at the Old Wharf Yards and copies the powers of anyone who comes near. Venom (Eddie Brock), who sleeps rough in the same yards, has smelled it and is hunting it alone. The clue is a dockworker who wakes up with someone else's powers for an hour.\n\n## PEOPLE\nTech workers, students, nurses and drivers; mutual aid organizers in the Mission Blocks who know every family; Champions volunteers on community days.\n\n## HOOKS\n- A startup in the Bay Tech Corridor offers a teen with new powers a paid internship.\n- A Champions community day on the Embarcadero needs extra hands, and an A.I.M. drone films it.\n\n## REGIONAL MAP PLACEMENT\nSan Francisco lies in Pacific Coast Hero Corridor, on the world map of Earth.",
-    "visualTags": [
-      "fog banks",
-      "steep streets",
-      "bay waterfront",
-      "painted row houses",
-      "tech towers",
-      "murals",
-      "bridge silhouettes",
-      "old piers"
-    ],
-    "npcLevelRange": {
-      "min": 2,
-      "max": 40
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 2,
+          "max": 40
         },
-        "imageUrl": "legacy/location_images/d89d05e0-1cbd-490d-9bf1-222e447d7f3f.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/d89d05e0-1cbd-490d-9bf1-222e447d7f3f.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Downtown SF": true,
+          "Mission Blocks": true,
+          "Old Wharf Yards": true,
+          "Bay Tech Corridor": true,
+          "Embarcadero Front": true,
+          "Hill Residentials": true,
+          "Old Wharf Warehouse": true,
+          "A.I.M. Lab Campus": true
+        }
+      },
+      "Order": {
+        "order": 123
       }
-    },
-    "initialKnown": true
+    }
   }
 }

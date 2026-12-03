@@ -1,25 +1,34 @@
 {
   "Mass Dominion": {
-    "name": "Mass Dominion",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Size change alters mass significantly; Gravity Control gives that mass change a command structure. Expanded form with reduced gravity produces near-flight mobility at giant scale. Compressed form with gravitational intensification creates crushing force disproportionate to the visible size. Maximum density at minimum scale with amplified gravity becomes a controlled impact event. Neither system alone treats mass as a targeted weapon — this combination does, turning the physics of size into a tunable tool rather than a fixed consequence of the chosen form. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Size Manipulation"
+    "id": "Mass Dominion",
+    "components": {
+      "Ability": {
+        "name": "Mass Dominion",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Size change alters mass significantly; Gravity Control gives that mass change a command structure. Expanded form with reduced gravity produces near-flight mobility at giant scale. Compressed form with gravitational intensification creates crushing force disproportionate to the visible size. Maximum density at minimum scale with amplified gravity becomes a controlled impact event. Neither system alone treats mass as a targeted weapon — this combination does, turning the physics of size into a tunable tool rather than a fixed consequence of the chosen form. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Size Manipulation"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gravity Control"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gravity Control"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 305
       }
-    ]
+    }
   }
 }

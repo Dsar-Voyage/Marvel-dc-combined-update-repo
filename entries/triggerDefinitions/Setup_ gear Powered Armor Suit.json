@@ -1,41 +1,50 @@
 {
   "Setup: gear Powered Armor Suit": {
-    "name": "Setup: gear Powered Armor Suit",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Signature Gear — Powered Armor Suit"
+    "id": "Setup: gear Powered Armor Suit",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: gear Powered Armor Suit",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Signature Gear — Powered Armor Suit"
+          },
+          {
+            "type": "player-item",
+            "item": "Powered Armor Suit",
+            "operator": "lessThan",
+            "value": 1
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "game-tick",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Powered Armor Suit is with the character from the start; it is theirs."
+          },
+          {
+            "type": "item-add",
+            "item": "Powered Armor Suit",
+            "quantity": 1
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-item",
-        "item": "Powered Armor Suit",
-        "operator": "lessThan",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "lessThanOrEqual",
-        "value": 2
+      "Template": {},
+      "Order": {
+        "order": 182
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Powered Armor Suit is with the character from the start; it is theirs."
-      },
-      {
-        "type": "item-add",
-        "item": "Powered Armor Suit",
-        "quantity": 1
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

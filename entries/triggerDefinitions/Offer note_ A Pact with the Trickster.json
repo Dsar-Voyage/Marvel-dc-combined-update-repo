@@ -1,25 +1,34 @@
 {
   "Offer note: A Pact with the Trickster": {
-    "name": "Offer note: A Pact with the Trickster",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "A Pact with the Trickster",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: A Pact with the Trickster",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: A Pact with the Trickster",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "A Pact with the Trickster",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Loki brings the party his terms now, in this scene: he turns the Tesseract in his hand while Thanos's forces close on the city, and the minutes run short. The ask is to resolve Loki, by talk, fight or recruitment, and secure the Space Stone or keep it from Thanos. The work is in the City of Asgard, Asgard. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 645
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Loki brings the party his terms now, in this scene: he turns the Tesseract in his hand while Thanos's forces close on the city, and the minutes run short. The ask is to resolve Loki, by talk, fight or recruitment, and secure the Space Stone or keep it from Thanos. The work is in the City of Asgard, Asgard. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

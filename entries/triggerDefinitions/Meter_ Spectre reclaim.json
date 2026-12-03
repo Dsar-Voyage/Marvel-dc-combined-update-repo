@@ -1,38 +1,47 @@
 {
   "Meter: Spectre reclaim": {
-    "name": "Meter: Spectre reclaim",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "trkSpectre",
-        "operator": "lessThan",
-        "value": 30
+    "id": "Meter: Spectre reclaim",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Spectre reclaim",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "trkSpectre",
+            "operator": "lessThan",
+            "value": 30
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkSpectreUp",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the host's conscience takes charge again now. Wrath of the Spectre ends: the Spirit withdraws, what was punished stays punished, and the host remembers every sentence."
+          },
+          {
+            "type": "player-traits",
+            "operator": "remove",
+            "value": "Wrath of the Spectre"
+          },
+          {
+            "type": "write-boolean",
+            "key": "trkSpectreUp",
+            "operator": "set",
+            "value": false
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "read-boolean",
-        "key": "trkSpectreUp",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 792
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the host's conscience takes charge again now. Wrath of the Spectre ends: the Spirit withdraws, what was punished stays punished, and the host remembers every sentence."
-      },
-      {
-        "type": "player-traits",
-        "operator": "remove",
-        "value": "Wrath of the Spectre"
-      },
-      {
-        "type": "write-boolean",
-        "key": "trkSpectreUp",
-        "operator": "set",
-        "value": false
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

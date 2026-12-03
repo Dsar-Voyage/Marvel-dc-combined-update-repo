@@ -1,24 +1,33 @@
 {
   "Evacuation Medicine": {
-    "name": "Evacuation Medicine",
-    "bonus": 24,
-    "cooldown": 18,
-    "description": "Move the injured through danger while protecting breathing, bleeding control, and spinal risk instead of dragging them carelessly. Improves medical evacuation under fire, collapse, smoke, flooding, or crowd pressure.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Crisis Medic"
+    "id": "Evacuation Medicine",
+    "components": {
+      "Ability": {
+        "name": "Evacuation Medicine",
+        "bonus": 24,
+        "cooldown": 18,
+        "description": "Move the injured through danger while protecting breathing, bleeding control, and spinal risk instead of dragging them carelessly. Improves medical evacuation under fire, collapse, smoke, flooding, or crowd pressure.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Crisis Medic"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "medicine"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 30
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 45,
-        "variable": "medicine"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 30
+      "Template": {},
+      "Order": {
+        "order": 803
       }
-    ]
+    }
   }
 }

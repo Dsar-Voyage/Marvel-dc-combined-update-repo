@@ -1,15 +1,24 @@
 {
   "Medical Mastery": {
-    "name": "Medical Mastery",
-    "bonus": 12,
-    "cooldown": 22,
-    "description": "Execute a high-skill medical action in field conditions that would normally require a full operating room — complex repair, full stabilization of multiple patients, or identification and treatment of a condition most would miss. The difference between survival and loss.",
-    "requirements": [
-      {
-        "type": "skill",
-        "amount": 40,
-        "variable": "medicine"
+    "id": "Medical Mastery",
+    "components": {
+      "Ability": {
+        "name": "Medical Mastery",
+        "bonus": 12,
+        "cooldown": 22,
+        "description": "Execute a high-skill medical action in field conditions that would normally require a full operating room — complex repair, full stabilization of multiple patients, or identification and treatment of a condition most would miss. The difference between survival and loss.",
+        "requirements": [
+          {
+            "type": "skill",
+            "amount": 40,
+            "variable": "medicine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 483
       }
-    ]
+    }
   }
 }

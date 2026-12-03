@@ -1,20 +1,29 @@
 {
   "Umbral Execution Line": {
-    "name": "Umbral Execution Line",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Move a precise disabling or lethal line through supernatural shadow, preserving target selection and player intent rather than allowing darkness to attack indiscriminately. Damage type: slashing.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Assassin's Doctrine"
+    "id": "Umbral Execution Line",
+    "components": {
+      "Ability": {
+        "name": "Umbral Execution Line",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Move a precise disabling or lethal line through supernatural shadow, preserving target selection and player intent rather than allowing darkness to attack indiscriminately. Damage type: slashing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Assassin's Doctrine"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Shadow Arts"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Shadow Arts"
+      "Template": {},
+      "Order": {
+        "order": 966
       }
-    ]
+    }
   }
 }

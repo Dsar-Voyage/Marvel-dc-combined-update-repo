@@ -1,14 +1,23 @@
 {
   "inv_ne_titan_territory": {
-    "beats": "In Chicago, Titan publicly claims a section of the city as his territory, not through violence but through providing services the city government will not: private security that responds in minutes, infrastructure repair that fixes rather than schedules, dispute resolution that closes cases the courts have queued for eighteen months. The neighbourhood improves visibly under his control; residents notice, and some of them are saying so on record. The catch is that it is run by a criminal, funded by criminal enterprise elsewhere in the city, and the moment anyone challenges it, Titan's willingness to use force becomes the foundation the improvement is built on. His control shows itself in the scene: a beat cop with an unusual answer for why he is not writing a citation, a small-business owner who has stopped paying two separate protection tariffs and started paying one, a community meeting where the questions being asked are about zoning rather than about the person running the meeting. Unless someone changes it, the meeting closes in Titan's favour and one of his people marks who in the room did not go along.\n\nA hero or team party answers a call that Titan's people have already answered. A villain party is offered work inside the territory. A civilian or street-level party lives on the block and pays the one tariff. An agency or government party is the one asking the beat cop why he is not writing citations. A party elsewhere in Chicago hears of the territory on the street and enters it by choosing to.\n\nThe event is complete when a stance on Titan's rule, welcome, suspicion or challenge, has been voiced or acted on inside the territory, and someone there has noticed it and is taking word to Titan.",
-    "title": "Titan Claims Territory",
-    "targetTurns": 20,
-    "onCompleteEffects": [
-      {
-        "type": "quest-init",
-        "value": "Titan's Proposition",
-        "operator": "set"
+    "id": "inv_ne_titan_territory",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "In Chicago, Titan publicly claims a section of the city as his territory, not through violence but through providing services the city government will not: private security that responds in minutes, infrastructure repair that fixes rather than schedules, dispute resolution that closes cases the courts have queued for eighteen months. The neighbourhood improves visibly under his control; residents notice, and some of them are saying so on record. The catch is that it is run by a criminal, funded by criminal enterprise elsewhere in the city, and the moment anyone challenges it, Titan's willingness to use force becomes the foundation the improvement is built on. His control shows itself in the scene: a beat cop with an unusual answer for why he is not writing a citation, a small-business owner who has stopped paying two separate protection tariffs and started paying one, a community meeting where the questions being asked are about zoning rather than about the person running the meeting. Unless someone changes it, the meeting closes in Titan's favour and one of his people marks who in the room did not go along.\n\nA hero or team party answers a call that Titan's people have already answered. A villain party is offered work inside the territory. A civilian or street-level party lives on the block and pays the one tariff. An agency or government party is the one asking the beat cop why he is not writing citations. A party elsewhere in Chicago hears of the territory on the street and enters it by choosing to.\n\nThe event is complete when a stance on Titan's rule, welcome, suspicion or challenge, has been voiced or acted on inside the territory, and someone there has noticed it and is taking word to Titan.",
+        "title": "Titan Claims Territory",
+        "targetTurns": 20,
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "value": "Titan's Proposition",
+            "operator": "set"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 37
       }
-    ]
+    }
   }
 }

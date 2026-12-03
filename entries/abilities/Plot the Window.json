@@ -1,24 +1,33 @@
 {
   "Plot the Window": {
-    "name": "Plot the Window",
-    "bonus": 12,
-    "cooldown": 14,
-    "description": "Read traffic, patrol timing, jump windows, fuel margins, customs rhythm, or stellar hazard shifts before committing to a route. Improves cosmic travel planning and escape timing without granting a ship or clearance.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Star-Route Sense"
+    "id": "Plot the Window",
+    "components": {
+      "Ability": {
+        "name": "Plot the Window",
+        "bonus": 12,
+        "cooldown": 14,
+        "description": "Read traffic, patrol timing, jump windows, fuel margins, customs rhythm, or stellar hazard shifts before committing to a route. Improves cosmic travel planning and escape timing without granting a ship or clearance.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Star-Route Sense"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "piloting"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 15,
-        "variable": "piloting"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 492
       }
-    ]
+    }
   }
 }

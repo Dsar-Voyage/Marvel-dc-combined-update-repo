@@ -1,23 +1,32 @@
 {
   "Offer: turn 5": {
-    "name": "Offer: turn 5",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "offerTok",
-        "operator": "equals",
-        "value": "5"
+    "id": "Offer: turn 5",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: turn 5",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "offerTok",
+            "operator": "equals",
+            "value": "5"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "offerTok",
+            "operator": "set",
+            "value": "6"
+          }
+        ],
+        "phase": "planning"
+      },
+      "Template": {},
+      "Order": {
+        "order": 637
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "offerTok",
-        "operator": "set",
-        "value": "6"
-      }
-    ],
-    "phase": "planning"
+    }
   }
 }

@@ -1,26 +1,35 @@
 {
   "Clock: Advance Band": {
-    "name": "Clock: Advance Band",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "Clock: Advance Band",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Clock: Advance Band",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-number",
+            "key": "cBand",
+            "operator": "lessThanOrEqual",
+            "value": 8
+          },
+          {
+            "type": "story",
+            "query": "A time-consuming activity has just finished: a fight, a mission or patrol, a training session, travel between places, or a long outing (an hour or more of story time); a meal, a bath, a chat or a change of scene does not count"
+          }
+        ],
+        "effects": [],
+        "script": "(function(){var TOD='morning|morning|morning|noon|afternoon|afternoon|evening|evening|night|midnight'.split('|');var tk=check({type:'game-tick'})||0;if(storage.skipTick===tk||storage.sleepTick===tk){skip=true;return;}if(typeof storage.advTick==='number'&&tk-storage.advTick<3){skip=true;return;}var A=check({type:'action-text'})||[];if(/kip/.test(String(Array.isArray(A)?(A[A.length-1]||''):A))){skip=true;return;}var b=check({type:'read-number',key:'cBand'})||0;if(b>=9){skip=true;return;}storage.advTick=tk;storage.cBand=b+1;effects.push({type:'write-number',key:'cBand',operator:'set',value:b+1},{type:'time-of-day',operator:'set',value:TOD[b+1]});})();"
       },
-      {
-        "type": "read-number",
-        "key": "cBand",
-        "operator": "lessThanOrEqual",
-        "value": 8
-      },
-      {
-        "type": "story",
-        "query": "A time-consuming activity has just finished: a fight, a mission or patrol, a training session, travel between places, or a long outing (an hour or more of story time); a meal, a bath, a chat or a change of scene does not count"
+      "Template": {},
+      "Order": {
+        "order": 211
       }
-    ],
-    "effects": [],
-    "script": "(function(){var TOD='morning|morning|morning|noon|afternoon|afternoon|evening|evening|night|midnight'.split('|');var tk=check({type:'game-tick'})||0;if(storage.skipTick===tk||storage.sleepTick===tk){skip=true;return;}if(typeof storage.advTick==='number'&&tk-storage.advTick<3){skip=true;return;}var A=check({type:'action-text'})||[];if(/kip/.test(String(Array.isArray(A)?(A[A.length-1]||''):A))){skip=true;return;}var b=check({type:'read-number',key:'cBand'})||0;if(b>=9){skip=true;return;}storage.advTick=tk;storage.cBand=b+1;effects.push({type:'write-number',key:'cBand',operator:'set',value:b+1},{type:'time-of-day',operator:'set',value:TOD[b+1]});})();"
+    }
   }
 }

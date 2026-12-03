@@ -1,44 +1,53 @@
 {
   "Setup: start Guardians of the Globe Tryouts": {
-    "name": "Setup: start Guardians of the Globe Tryouts",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "Guardians of the Globe Tryouts"
+    "id": "Setup: start Guardians of the Globe Tryouts",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start Guardians of the Globe Tryouts",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "Guardians of the Globe Tryouts"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "living"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|invincible|hero|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "morning"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Finish the Guardians tryout"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 64
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "living"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|invincible|hero|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "morning"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Finish the Guardians tryout"
-      }
-    ]
+    }
   }
 }

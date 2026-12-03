@@ -1,0 +1,27 @@
+{
+  "VMz2dsPF": {
+    "id": "VMz2dsPF",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Coalition Assignment",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has completed a meaningful Coalition assignment and decided whether they serve as operative, ally, resident, or critic."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Coalition Assignment"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 200
+      }
+    }
+  }
+}

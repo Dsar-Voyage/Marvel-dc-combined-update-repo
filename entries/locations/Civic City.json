@@ -1,162 +1,59 @@
 {
   "Civic City": {
-    "x": 29,
-    "y": -23,
-    "name": "Civic City",
-    "areas": {
-      "Civic Plaza": {
-        "paths": [
-          "Legacy Museum Row",
-          "Civic City Old Town Blocks",
-          "River Terrace",
-          "Historical Society"
+    "id": "Civic City",
+    "components": {
+      "Location": {
+        "x": 29,
+        "y": -23,
+        "name": "Civic City",
+        "radius": 1,
+        "region": "Central United States Hero Belt",
+        "factions": [
+          "Justice Society of America"
         ],
-        "description": "Memorial columns, city offices and museum steps frame this broad ceremonial center of visible public pride. Bronze plaques for masked heroes cover the granite columns beneath a city hall dome long overdue for regilding, and a carillon plays on the hour. Flowers left at the columns are cleared every Monday, never sooner.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/363abdd6-e6a1-4b9e-8e5e-0dcd3f4b0d01.png"
-          }
-        }
-      },
-      "River Terrace": {
-        "paths": [
-          "Civic Plaza",
-          "Civic City Old Town Blocks",
-          "University Green"
+        "basicInfo": "A legacy-minded American city of civic monuments, museums, old neighborhoods, and historical pride shaped by earlier eras of organized heroism. Civic City feels older in spirit than many modern super-cities, with a strong attachment to institutions, memory, and the idea that public virtue should look visible and durable.\n\n## LAYOUT\nA legacy-minded American city of monuments, museums, and old neighborhoods laid out around a civic core. The architecture is proud and the maintenance budget is not. Historical pride is a functioning civic force.\n\n## WHO IS HERE\nLongtime residents, municipal staff, museum and historical society people, and a population that takes the city's past seriously. Legacy hero history is local heritage here rather than trivia.\n\n## ACCESS\nFully open. Historical collections and civic archives require staff sponsorship, which is freely given to anyone who seems respectful.\n\n## WHAT YOU CAN DO HERE\nResearch legacy hero history from primary sources. Find a monument that commemorates something inaccurately. Work with a historical society that knows more than any agency. Inherit a legacy and discover what the city expects of it.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nCivic City's strength is continuity, which can turn into rigidity. Some of those who defend its legacy are really defending their right to define it alone. The Justice Society keeps its institutional memory here.\n\n## SECRET\nThe Historical Society holds wartime JSA files that are still politically dangerous, including an operation that ended badly for civilians. The clue: a gap in the archive index for 1944.\n\n## PEOPLE\n- Legacy Museum Row: Mister Terrific (Michael Holt), helping the museum with a JSA exhibit.\n- University Green: Stargirl (Courtney Whitmore), student and active hero.\n\n## HOOKS\n- A monument unveiling on Civic Plaza is disrupted by someone claiming the honored hero was a fraud.\n\n## REGIONAL MAP PLACEMENT\nCivic City lies in Central United States Hero Belt, on the world map of Earth.",
+        "visualTags": [
+          "civic monuments",
+          "museum district",
+          "brick main streets",
+          "hero memorials",
+          "river promenade",
+          "old american towers",
+          "public statuary",
+          "legacy city atmosphere"
         ],
-        "description": "A polished waterfront of promenades, statues and open public space designed to make history feel physically present. Bronze figures in old-fashioned costumes line a stone balustrade, and riverboat horns carry up from the landing as tour groups move from statue to statue. One statue's boots have been rubbed bright gold for luck.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/d28a74f8-bea1-4987-96ee-13e12c017f01.png"
-          }
-        }
-      },
-      "Civic City Old Town Blocks": {
-        "paths": [
-          "Civic Plaza",
-          "Legacy Museum Row",
-          "River Terrace"
-        ],
-        "description": "Brick buildings, shops and civic architecture carry generations of local continuity through this preserved central neighborhood. Corniced storefronts with faded painted signs line streets of worn red brick, and the courthouse clock strikes a few minutes behind every phone in town. Shopkeepers know their customers by their parents' names.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/d67ec425-db93-4f30-818c-39e0728a887f.png"
-          }
-        }
-      },
-      "University Green": {
-        "paths": [
-          "Legacy Museum Row",
-          "River Terrace"
-        ],
-        "description": "An academic district of lecture halls, libraries and civic-minded scholarship tied to the city's sense of identity. Grey limestone halls face a quadrangle of old elms, bells marking the change of classes, and the library reading room keeps green-shaded lamps over oak tables. Theses on the city's legacy heroes fill a whole bay of the stacks.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/571a3784-4af9-4b4d-aa93-0eb5bf01aa3d.png"
-          }
-        }
-      },
-      "Legacy Museum Row": {
-        "paths": [
-          "Civic Plaza",
-          "University Green",
-          "Civic City Old Town Blocks"
-        ],
-        "description": "Archives, heroic history exhibits and old institutions dedicated to preserving public memory fill this cultural district. Beaux-Arts fronts stand shoulder to shoulder, restored costumes lit in their windows, and docents lead tours over echoing marble on the half hour. Donation boxes fill faster than the repair budget, and the roofs show it.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/552520a3-bd05-4348-a3fb-d9949ea7fc5f.png"
-          }
-        }
-      },
-      "Historical Society": {
-        "paths": [
-          "Civic Plaza"
-        ],
-        "description": "A civic archive maintained by volunteers holding primary records of the city's legacy heroes. The collection is better than any federal file and is open to anyone who asks politely. Map drawers and scrapbooks fill a narrow brick townhouse under a skylight and brass reading lamps, and a kettle clicks off in the back room every hour.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Central United States Hero Belt",
-    "factions": [
-      "Justice Society of America"
-    ],
-    "basicInfo": "A legacy-minded American city of civic monuments, museums, old neighborhoods, and historical pride shaped by earlier eras of organized heroism. Civic City feels older in spirit than many modern super-cities, with a strong attachment to institutions, memory, and the idea that public virtue should look visible and durable.\n\n## LAYOUT\nA legacy-minded American city of monuments, museums, and old neighborhoods laid out around a civic core. The architecture is proud and the maintenance budget is not. Historical pride is a functioning civic force.\n\n## WHO IS HERE\nLongtime residents, municipal staff, museum and historical society people, and a population that takes the city's past seriously. Legacy hero history is local heritage here rather than trivia.\n\n## ACCESS\nFully open. Historical collections and civic archives require staff sponsorship, which is freely given to anyone who seems respectful.\n\n## WHAT YOU CAN DO HERE\nResearch legacy hero history from primary sources. Find a monument that commemorates something inaccurately. Work with a historical society that knows more than any agency. Inherit a legacy and discover what the city expects of it.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nCivic City's strength is continuity, which can turn into rigidity. Some of those who defend its legacy are really defending their right to define it alone. The Justice Society keeps its institutional memory here.\n\n## SECRET\nThe Historical Society holds wartime JSA files that are still politically dangerous, including an operation that ended badly for civilians. The clue: a gap in the archive index for 1944.\n\n## PEOPLE\n- Legacy Museum Row: Mister Terrific (Michael Holt), helping the museum with a JSA exhibit.\n- University Green: Stargirl (Courtney Whitmore), student and active hero.\n\n## HOOKS\n- A monument unveiling on Civic Plaza is disrupted by someone claiming the honored hero was a fraud.\n\n## REGIONAL MAP PLACEMENT\nCivic City lies in Central United States Hero Belt, on the world map of Earth.",
-    "visualTags": [
-      "civic monuments",
-      "museum district",
-      "brick main streets",
-      "hero memorials",
-      "river promenade",
-      "old american towers",
-      "public statuary",
-      "legacy city atmosphere"
-    ],
-    "npcLevelRange": {
-      "min": 1,
-      "max": 43
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 1,
+          "max": 43
         },
-        "imageUrl": "legacy/location_images/5de644b5-9546-4512-a912-9d530a5f252b.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/5de644b5-9546-4512-a912-9d530a5f252b.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Civic Plaza": true,
+          "River Terrace": true,
+          "Civic City Old Town Blocks": true,
+          "University Green": true,
+          "Legacy Museum Row": true,
+          "Historical Society": true
+        }
+      },
+      "Order": {
+        "order": 45
       }
-    },
-    "initialKnown": true
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "chain/Chase the Midtown Sighting/Beat the Rival Stringers": {
-    "name": "chain/Chase the Midtown Sighting/Beat the Rival Stringers",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Chase the Midtown Sighting"
+    "id": "chain/Chase the Midtown Sighting/Beat the Rival Stringers",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Chase the Midtown Sighting/Beat the Rival Stringers",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Chase the Midtown Sighting"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Beat the Rival Stringers"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 341
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Beat the Rival Stringers"
-      }
-    ]
+    }
   }
 }

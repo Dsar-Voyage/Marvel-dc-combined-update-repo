@@ -1,190 +1,64 @@
 {
   "The Moon": {
-    "x": 20.9,
-    "y": 6.8,
-    "name": "The Moon",
-    "areas": {
-      "Silent Trench": {
-        "paths": [
-          "Blue Area Ridge",
-          "Terrigen Vault Annex",
-          "Observation Scar"
+    "id": "The Moon",
+    "components": {
+      "Location": {
+        "x": 20.9,
+        "y": 6.8,
+        "name": "The Moon",
+        "radius": 1,
+        "region": "Sol Sector",
+        "factions": [
+          "Inhumans"
         ],
-        "description": "A deep and isolated lunar fracture of shadow, old stone and unsettling quiet where forgotten remnants and buried secrets are easiest to hide. Its walls drop into darkness the sun never reaches, gray under suit lamps. The only sound is breathing inside the helmet. Survey teams descend on cables, marking the way with blinking beacons.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c70c7255-42e2-4b7b-9597-e6850ee92dd9.png"
-          }
-        }
-      },
-      "Blue Area Ridge": {
-        "paths": [
-          "Crater Landing Zone",
-          "Attilan Lunar Enclave",
-          "Silent Trench"
+        "basicInfo": "Earth's moon is a stark and silent frontier of crater fields, old stone, hidden chambers, and isolated enclaves where the distance from Earth becomes both protection and vulnerability. Though lifeless to most eyes, the Moon holds strategic, political, and symbolic importance for those who need separation from Earth without fully leaving its sphere.\n\n## LAYOUT\nLunar surface installations, low-gravity terrain, and sealed habitats connected by pressurized transit. Sight of Earth from everywhere on the near side. Older structures predate any current occupant.\n\n## WHO IS HERE\nInhuman presence, research staff, and whoever else has established a foothold. Populations are small and aware of each other.\n\n## ACCESS\nSpaceflight or teleportation, plus pressure protection outside habitats.\n\n## WHAT YOU CAN DO HERE\nReach an Inhuman settlement. Investigate structures older than any current claim. Use one-sixth gravity deliberately. Discover a foothold nobody on Earth knows about.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Moon gives the Inhumans strategic distance, and that distance hardens their isolation: survival and separation have become the same political instinct. The Attilan Lunar Enclave sits in the Blue Area, where old Kree structures make the air breathable. Black Beetle works from the Observation Scar for the Reach.\n\n## SECRET\nBlack Beetle is building a Reach relay in the Silent Trench to monitor Earth and the Inhuman enclave. The clue: a scarab-shaped device buried in lunar dust with a faint signal.\n\n## PEOPLE\n- Royal Transit Hall: Inhuman guards and court officials.\n- Observation Scar: Black Beetle, posing as a lone alien scientist.\n\n## HOOKS\n- An Inhuman patrol finds the relay and blames Earth.\n\n## REGIONAL MAP PLACEMENT\nThe Moon lies in Sol Sector, on the star map of the Cosmos.",
+        "visualTags": [
+          "crater fields",
+          "gray regolith",
+          "earth on horizon",
+          "sealed lunar structures",
+          "vacuum silence",
+          "thin blue atmosphere pocket",
+          "angular moon architecture",
+          "deep shadowed trench",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "A strange and historically significant stretch of lunar terrain where old structures, unusual atmosphere pockets and ancient remnants complicate the emptiness. Broken walls of pale blue-gray stone run along the ridge, older than anything built here since. Inside the pockets, dust hangs in a faint blue haze and footsteps can be heard again. Researchers mark each pocket's edge with flags.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/459eb2da-979d-4248-b756-5592a8e8ef12.png"
-          }
-        }
-      },
-      "Observation Scar": {
-        "paths": [
-          "Crater Landing Zone",
-          "Royal Transit Hall",
-          "Silent Trench"
-        ],
-        "description": "A high-rim lookout zone of sensor towers, signal masts and stark views of both Earth and the empty black beyond. Lattice masts line the crater rim, dishes turned toward Earth hanging blue and white above the horizon. Sunlight falls hard and white, and every shadow is black. Technicians service the towers in short suited shifts, radios hissing with telemetry.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ab265de4-f2b3-414d-bfc4-f86dcd7d24a0.png"
-          }
-        }
-      },
-      "Royal Transit Hall": {
-        "paths": [
-          "Attilan Lunar Enclave",
-          "Terrigen Vault Annex",
-          "Observation Scar"
-        ],
-        "description": "A formal interior route of guarded thresholds, civic checkpoints and regulated movement between the enclave's most sensitive spaces. The long vault is smooth pale stone with bronze fittings, lit by an even glow from the ceiling. Guards in ceremonial armor stand at each arch, and footsteps ring on the polished floor. Traffic moves one way at a time, by rule.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c185a9d5-62f6-42c6-afc1-2770a9e3f347.png"
-          }
-        }
-      },
-      "Crater Landing Zone": {
-        "paths": [
-          "Blue Area Ridge",
-          "Attilan Lunar Enclave",
-          "Observation Scar"
-        ],
-        "description": "A hard, open descent field of dust, landing markers, sealed support structures and the exposed vulnerability of arriving on the lunar surface. Lit rings mark the pads on the crater floor, and engine wash has scoured the dust into fans around each one. Suited ground crews guide craft in by radio and hand signal. Every landing arrives through the boots as a deep shudder.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/0851d556-79c2-442a-abde-3e8a7e72743c.png"
-          }
-        }
-      },
-      "Terrigen Vault Annex": {
-        "paths": [
-          "Attilan Lunar Enclave",
-          "Royal Transit Hall",
-          "Silent Trench"
-        ],
-        "description": "A restricted chamber complex tied to Terrigen security, controlled transformation and one of the most dangerous resources in Inhuman civilization. Heavy doors open onto chambers of sealed containers that glow a faint violet-white. A soft chime sounds whenever a seal is checked. Appointed keepers count every crystal at every change of watch.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/bde7b2a7-6522-43e9-8a9b-2174cd2504ea.png"
-          }
-        }
-      },
-      "Attilan Lunar Enclave": {
-        "paths": [
-          "Crater Landing Zone",
-          "Blue Area Ridge",
-          "Royal Transit Hall",
-          "Terrigen Vault Annex"
-        ],
-        "description": "A hidden Inhuman settlement zone of sealed architecture, guarded transit routes and strictly controlled civic space built for distance and security. White and gold towers rise under a pressurized dome, with Earth hanging overhead. The light inside is kept warm and constant, and fountains run in the plazas. Residents of very different shapes keep to marked routes.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/71e0923e-72f6-426d-b445-2391d9702523.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Sol Sector",
-    "factions": [
-      "Inhumans"
-    ],
-    "basicInfo": "Earth's moon is a stark and silent frontier of crater fields, old stone, hidden chambers, and isolated enclaves where the distance from Earth becomes both protection and vulnerability. Though lifeless to most eyes, the Moon holds strategic, political, and symbolic importance for those who need separation from Earth without fully leaving its sphere.\n\n## LAYOUT\nLunar surface installations, low-gravity terrain, and sealed habitats connected by pressurized transit. Sight of Earth from everywhere on the near side. Older structures predate any current occupant.\n\n## WHO IS HERE\nInhuman presence, research staff, and whoever else has established a foothold. Populations are small and aware of each other.\n\n## ACCESS\nSpaceflight or teleportation, plus pressure protection outside habitats.\n\n## WHAT YOU CAN DO HERE\nReach an Inhuman settlement. Investigate structures older than any current claim. Use one-sixth gravity deliberately. Discover a foothold nobody on Earth knows about.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Moon gives the Inhumans strategic distance, and that distance hardens their isolation: survival and separation have become the same political instinct. The Attilan Lunar Enclave sits in the Blue Area, where old Kree structures make the air breathable. Black Beetle works from the Observation Scar for the Reach.\n\n## SECRET\nBlack Beetle is building a Reach relay in the Silent Trench to monitor Earth and the Inhuman enclave. The clue: a scarab-shaped device buried in lunar dust with a faint signal.\n\n## PEOPLE\n- Royal Transit Hall: Inhuman guards and court officials.\n- Observation Scar: Black Beetle, posing as a lone alien scientist.\n\n## HOOKS\n- An Inhuman patrol finds the relay and blames Earth.\n\n## REGIONAL MAP PLACEMENT\nThe Moon lies in Sol Sector, on the star map of the Cosmos.",
-    "visualTags": [
-      "crater fields",
-      "gray regolith",
-      "earth on horizon",
-      "sealed lunar structures",
-      "vacuum silence",
-      "thin blue atmosphere pocket",
-      "angular moon architecture",
-      "deep shadowed trench",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 6,
-      "max": 44
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 6,
+          "max": 44
         },
-        "imageUrl": "legacy/location_images/a726393d-0889-4f06-bf2c-76c1ec247b75.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/a726393d-0889-4f06-bf2c-76c1ec247b75.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Silent Trench": true,
+          "Blue Area Ridge": true,
+          "Observation Scar": true,
+          "Royal Transit Hall": true,
+          "Crater Landing Zone": true,
+          "Terrigen Vault Annex": true,
+          "Attilan Lunar Enclave": true
+        }
+      },
+      "Order": {
+        "order": 31
       }
-    },
-    "initialKnown": false
+    }
   }
 }

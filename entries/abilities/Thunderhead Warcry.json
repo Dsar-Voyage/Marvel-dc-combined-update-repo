@@ -1,20 +1,29 @@
 {
   "Thunderhead Warcry": {
-    "name": "Thunderhead Warcry",
-    "bonus": 13,
-    "cooldown": 20,
-    "description": "Drive a weapon strike or shield impact through a controlled lightning burst that staggers clustered enemies and marks the user’s challenge. Conductive hazards and collateral remain relevant. Damage type: lightning.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Asgardian War Arts"
+    "id": "Thunderhead Warcry",
+    "components": {
+      "Ability": {
+        "name": "Thunderhead Warcry",
+        "bonus": 13,
+        "cooldown": 20,
+        "description": "Drive a weapon strike or shield impact through a controlled lightning burst that staggers clustered enemies and marks the user’s challenge. Conductive hazards and collateral remain relevant. Damage type: lightning.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Asgardian War Arts"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Lightning Control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Lightning Control"
+      "Template": {},
+      "Order": {
+        "order": 779
       }
-    ]
+    }
   }
 }

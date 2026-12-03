@@ -1,30 +1,39 @@
 {
   "Lapse: Night Harvest": {
-    "name": "Lapse: Night Harvest",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "schismStage",
-        "operator": "equals",
-        "value": "lapsed"
+    "id": "Lapse: Night Harvest",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lapse: Night Harvest",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "schismStage",
+            "operator": "equals",
+            "value": "lapsed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Night Harvest",
+            "operator": "equals",
+            "value": "accepted"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Night Harvest\" is over: the Krakoan Schism ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+          },
+          {
+            "type": "quest-complete",
+            "questId": "Night Harvest"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Night Harvest",
-        "operator": "equals",
-        "value": "accepted"
+      "Template": {},
+      "Order": {
+        "order": 427
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Night Harvest\" is over: the Krakoan Schism ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
-      },
-      {
-        "type": "quest-complete",
-        "questId": "Night Harvest"
-      }
-    ]
+    }
   }
 }

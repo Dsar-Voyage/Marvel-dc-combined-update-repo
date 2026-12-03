@@ -1,40 +1,49 @@
 {
   "Detect: extinction_mastermind_revealed": {
-    "name": "Detect: extinction_mastermind_revealed",
-    "recurring": false,
-    "conditions": [
-      {
-        "key": "extinctionProtocolActive",
-        "type": "read-boolean",
-        "value": true,
-        "operator": "equals"
+    "id": "Detect: extinction_mastermind_revealed",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Detect: extinction_mastermind_revealed",
+        "recurring": false,
+        "conditions": [
+          {
+            "key": "extinctionProtocolActive",
+            "type": "read-boolean",
+            "value": true,
+            "operator": "equals"
+          },
+          {
+            "type": "story",
+            "query": "Bastion's role as the coordinating intelligence behind the Extinction Protocol has been confirmed in scene — the predictive archive, Orchis command links, and cross-program control are established. Not when Bastion is only suspected, accused or rumoured, or named in a theory nobody has proved."
+          },
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "Bastion"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Bastion is confirmed as the Extinction Protocol's architect. Orchis, Weapon Plus, Purifier networks, and political actors believed they were advancing separate agendas; Bastion aligned them into one extermination machine. He treats discovery as a transition to the endgame, not a setback. His response is measured and mechanical because identifying him was already included in the predictive model."
+          },
+          {
+            "key": "mastermindsIdentityRevealed",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Bastion is confirmed as the coordinator. Reach the X-Men or an allied faction before he moves the endgame in — everyone who was opposing separate agendas is fighting one enemy now.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "Bastion's role as the coordinating intelligence behind the Extinction Protocol has been confirmed in scene — the predictive archive, Orchis command links, and cross-program control are established. Not when Bastion is only suspected, accused or rumoured, or named in a theory nobody has proved."
-      },
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "Bastion"
+      "Template": {},
+      "Order": {
+        "order": 315
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Bastion is confirmed as the Extinction Protocol's architect. Orchis, Weapon Plus, Purifier networks, and political actors believed they were advancing separate agendas; Bastion aligned them into one extermination machine. He treats discovery as a transition to the endgame, not a setback. His response is measured and mechanical because identifying him was already included in the predictive model."
-      },
-      {
-        "key": "mastermindsIdentityRevealed",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Bastion is confirmed as the coordinator. Reach the X-Men or an allied faction before he moves the endgame in — everyone who was opposing separate agendas is fighting one enemy now.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

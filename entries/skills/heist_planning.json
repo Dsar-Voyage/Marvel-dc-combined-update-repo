@@ -1,9 +1,18 @@
 {
   "heist_planning": {
-    "name": "heist_planning",
-    "type": "utility",
-    "attribute": "intellect",
-    "description": "Used to plan a job before anyone breaks in: casing the target, learning guard rotations, building timelines, assigning crew roles, mapping exits and preparing contingencies for when it goes wrong.\nNot: breaking in on the night (larceny); battlefield plans (tactics).\nSimple: casing a small shop over a week, timing a guard's rounds, mapping two exits from a building.\nModerate: planning a bank job for a four-person crew, building a timeline that absorbs a late guard, planning around a hero who patrols the district.\nHard: planning a job against a target guarded by a telepath who may read the plan, building a timeline that survives a Kryptonian flying over, planning a Wakandan vault job with no second attempt.",
-    "startingItems": []
+    "id": "heist_planning",
+    "components": {
+      "Skill": {
+        "name": "heist_planning",
+        "type": "utility",
+        "attribute": "intellect",
+        "description": "Used to plan a job before anyone breaks in: casing the target, learning guard rotations, building timelines, assigning crew roles, mapping exits and preparing contingencies for when it goes wrong.\nNot: breaking in on the night (larceny); battlefield plans (tactics).\nSimple: casing a small shop over a week, timing a guard's rounds, mapping two exits from a building.\nModerate: planning a bank job for a four-person crew, building a timeline that absorbs a late guard, planning around a hero who patrols the district.\nHard: planning a job against a target guarded by a telepath who may read the plan, building a timeline that survives a Kryptonian flying over, planning a Wakandan vault job with no second attempt.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 125
+      }
+    }
   }
 }

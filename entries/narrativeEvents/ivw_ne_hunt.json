@@ -1,14 +1,23 @@
 {
   "ivw_ne_hunt": {
-    "beats": "In Chicago, hours after the breaches, the coordinated assault fragments. Some Mark-variants are dead, some captured, some missing, and some are ignoring Angstrom entirely and setting up on their own; each is tracked as an individual outcome, never as a pool. Angstrom starts changing extraction portals and preparing to discard survivors as evidence, and the surviving variants are working that out at different speeds. The default course, as pressure that can be changed: specific evidence is on the ground now, pointing to one principal variant whose profile matters — the one with a plan, the one negotiating with an Earth faction, the one who has already killed a civilian, the one who wants to defect — and to one control site whose neutralisation shortens the war. Cecil offers a shortlist that is not quite honest; a Titans-adjacent contact offers a different one for different reasons. Both have room to be right, and the choice is made at the scene, not in a later meeting. Unless someone moves first, Angstrom reroutes the portals and the trail goes cold.\n\nA hero or team party is still on the street from the breaches when the evidence surfaces. An agency party gets Cecil's shortlist in person, at the site. A civilian or street-level party has seen the variant who killed a civilian, or met the one who wants to defect. A villain party may be the Earth faction the variant is negotiating with. A party that is not on the trail hears of the hunt through the GDA or the news and joins it by choosing to come; the scene opens where it arrives.\n\nThe event is complete when a specific hunt for a named variant or control site has begun, and in that moment it is learned that some survivors may be stranded and reachable only through Angstrom himself.",
-    "title": "Variant Hunt",
-    "targetTurns": 24,
-    "onCompleteEffects": [
-      {
-        "type": "quest-init",
-        "value": "Variant Hunt",
-        "operator": "set"
+    "id": "ivw_ne_hunt",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "In Chicago, hours after the breaches, the coordinated assault fragments. Some Mark-variants are dead, some captured, some missing, and some are ignoring Angstrom entirely and setting up on their own; each is tracked as an individual outcome, never as a pool. Angstrom starts changing extraction portals and preparing to discard survivors as evidence, and the surviving variants are working that out at different speeds. The default course, as pressure that can be changed: specific evidence is on the ground now, pointing to one principal variant whose profile matters — the one with a plan, the one negotiating with an Earth faction, the one who has already killed a civilian, the one who wants to defect — and to one control site whose neutralisation shortens the war. Cecil offers a shortlist that is not quite honest; a Titans-adjacent contact offers a different one for different reasons. Both have room to be right, and the choice is made at the scene, not in a later meeting. Unless someone moves first, Angstrom reroutes the portals and the trail goes cold.\n\nA hero or team party is still on the street from the breaches when the evidence surfaces. An agency party gets Cecil's shortlist in person, at the site. A civilian or street-level party has seen the variant who killed a civilian, or met the one who wants to defect. A villain party may be the Earth faction the variant is negotiating with. A party that is not on the trail hears of the hunt through the GDA or the news and joins it by choosing to come; the scene opens where it arrives.\n\nThe event is complete when a specific hunt for a named variant or control site has begun, and in that moment it is learned that some survivors may be stranded and reachable only through Angstrom himself.",
+        "title": "Variant Hunt",
+        "targetTurns": 24,
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "value": "Variant Hunt",
+            "operator": "set"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 0
       }
-    ]
+    }
   }
 }

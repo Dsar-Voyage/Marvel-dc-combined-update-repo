@@ -1,35 +1,44 @@
 {
   "Ring: yellow conversion": {
-    "name": "Ring: yellow conversion",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Earn the Yellow Ring"
+    "id": "Ring: yellow conversion",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Ring: yellow conversion",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Earn the Yellow Ring"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the induction is done and the Sinestro Corps offers the Yellow Ring to the character who embraced fear as a weapon. It takes them only if they accept it, and it replaces any ring they wore."
+          },
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "Yellow Ring Bearer"
+          },
+          {
+            "type": "player-traits",
+            "operator": "remove",
+            "value": "Green Lantern Bearer"
+          },
+          {
+            "type": "player-traits",
+            "operator": "remove",
+            "value": "Red Ring Bearer"
+          }
+        ],
+        "scope": "player"
+      },
+      "Template": {},
+      "Order": {
+        "order": 848
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the induction is done and the Sinestro Corps offers the Yellow Ring to the character who embraced fear as a weapon. It takes them only if they accept it, and it replaces any ring they wore."
-      },
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "Yellow Ring Bearer"
-      },
-      {
-        "type": "player-traits",
-        "operator": "remove",
-        "value": "Green Lantern Bearer"
-      },
-      {
-        "type": "player-traits",
-        "operator": "remove",
-        "value": "Red Ring Bearer"
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

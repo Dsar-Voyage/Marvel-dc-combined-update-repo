@@ -1,17 +1,26 @@
 {
   "Sector Duty": {
-    "name": "Sector Duty",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The senior Lantern at the Sector Assignment Board",
-    "mainObjective": "Complete the first sector assignment and prove your will before your training officer",
-    "questStatement": "The player's first sector assignment comes off the board on Oa. It tests will and judgment, not firepower, and a training officer will judge it.",
-    "questDesignBrief": "Green Lantern Sector Assignment opener. A character without the Green Lantern Bearer trait takes the assignment as a candidate, specialist or envoy and gets no ring. The Guardians of the Universe stay offstage.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player's first sector assignment from the Lantern Barracks is resolved and the training officer has given a verdict on it. Not while the assignment is still under way."
-    },
-    "status": "hidden",
-    "questLocation": "Lantern Barracks"
+    "id": "Sector Duty",
+    "components": {
+      "Quest": {
+        "name": "Sector Duty",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The senior Lantern at the Sector Assignment Board",
+        "mainObjective": "Complete the first sector assignment and prove your will before your training officer",
+        "questStatement": "The player's first sector assignment comes off the board on Oa. It tests will and judgment, not firepower, and a training officer will judge it.",
+        "questDesignBrief": "Green Lantern Sector Assignment opener. A character without the Green Lantern Bearer trait takes the assignment as a candidate, specialist or envoy and gets no ring. The Guardians of the Universe stay offstage.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player's first sector assignment from the Lantern Barracks is resolved and the training officer has given a verdict on it. Not while the assignment is still under way."
+        },
+        "status": "hidden",
+        "questLocation": "Lantern Barracks"
+      },
+      "Template": {},
+      "Order": {
+        "order": 240
+      }
+    }
   }
 }

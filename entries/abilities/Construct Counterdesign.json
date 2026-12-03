@@ -1,20 +1,29 @@
 {
   "Construct Counterdesign": {
-    "name": "Construct Counterdesign",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Combine hard-light intent with scarab analysis to build a specialized construct after observing the threat.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Green Lantern Bearer"
+    "id": "Construct Counterdesign",
+    "components": {
+      "Ability": {
+        "name": "Construct Counterdesign",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Combine hard-light intent with scarab analysis to build a specialized construct after observing the threat.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Green Lantern Bearer"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Scarab Bond"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Scarab Bond"
+      "Template": {},
+      "Order": {
+        "order": 1016
       }
-    ]
+    }
   }
 }

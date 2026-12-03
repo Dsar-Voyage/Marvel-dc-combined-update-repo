@@ -1,20 +1,29 @@
 {
   "Thunder-Lasso Intercept": {
-    "name": "Thunder-Lasso Intercept",
-    "bonus": 13,
-    "cooldown": 20,
-    "description": "Run living lightning through a held binding line or weapon to interrupt a powerful charge and pull the attacker off their chosen path. The lightning remains magical and energy costs apply.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Themysciran War Arts"
+    "id": "Thunder-Lasso Intercept",
+    "components": {
+      "Ability": {
+        "name": "Thunder-Lasso Intercept",
+        "bonus": 13,
+        "cooldown": 20,
+        "description": "Run living lightning through a held binding line or weapon to interrupt a powerful charge and pull the attacker off their chosen path. The lightning remains magical and energy costs apply.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Themysciran War Arts"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Divine Lightning Channeling"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Divine Lightning Channeling"
+      "Template": {},
+      "Order": {
+        "order": 1043
       }
-    ]
+    }
   }
 }

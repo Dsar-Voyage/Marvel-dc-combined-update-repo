@@ -1,33 +1,41 @@
 {
   "Riddler": {
-    "name": "Riddler",
-    "tier": "elite",
-    "type": "Human",
-    "level": 6,
-    "gender": "male",
-    "abilities": [
-      "Deathtraps: Puzzles that kill if unsolved; a smart solver beats them.",
-      "Detective: Deduces secrets from small clues; boredom makes him sloppy.",
-      "\nConflict style: Fights with puzzles and traps, never fists; runs if they fail."
-    ],
-    "basicInfo": "Riddler: green suit covered in question marks, derby hat or domino mask, cane with a question-mark head. Posture of a man who needs you to acknowledge how clever he is.\nRiddler is Edward Nygma, a criminal genius who cannot commit a crime without leaving a clue. Lately he advertises as a private detective, with an office in the Wayne Tower District, solving cases the GCPD cannot.\nSpeaking Style: Smug and theatrical; answers with questions; says \"Riddle me this.\"\nOrdinary Day: A paying case, a new puzzle, a riddle mailed to Batman.",
-    "detailType": "detailed",
-    "hiddenInfo": "Identity: Edward Nygma; name and record public.\nWants now: Prove he is smarter than Batman, ideally by solving a case first.\nHides: The clue compulsion is an illness he cannot stop.\nLeverage: Praise; a good puzzle; being called stupid.\nConnections: Batman, his rival; Hush, his former partner; Penguin, who launders his money; Kite Man, whom he hired and never paid.\nAT THE TABLE: No powers. A trick cane; weak in a fight.",
-    "immunities": [],
-    "properName": "Edward Nygma",
-    "currentArea": "Private Detective Office",
-    "personality": [
-      "Smug: Explains every clue at length.",
-      "Compulsive: Leaves a riddle even when it ruins the plan.",
-      "Insecure: Sulks when nobody solves his puzzle."
-    ],
-    "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/a41c7ede-3424-49c5-a7bc-246c3ef99862.png",
-    "resistances": [],
-    "currentLocation": "Gotham City",
-    "vulnerabilities": [],
-    "voiceTag": "male deep calculating",
-    "initialRelationship": -20,
-    "successBonus": -25,
-    "healthMultiplier": 0.85
+    "id": "Riddler",
+    "components": {
+      "NPC": {
+        "name": "Riddler",
+        "tier": "elite",
+        "type": "Human",
+        "level": 6,
+        "gender": "male",
+        "abilities": [
+          "Deathtraps: Puzzles that kill if unsolved; a smart solver beats them.",
+          "Detective: Deduces secrets from small clues; boredom makes him sloppy.",
+          "\nConflict style: Fights with puzzles and traps, never fists; runs if they fail."
+        ],
+        "basicInfo": "Riddler: green suit covered in question marks, derby hat or domino mask, cane with a question-mark head. Posture of a man who needs you to acknowledge how clever he is.\nRiddler is Edward Nygma, a criminal genius who cannot commit a crime without leaving a clue. Lately he advertises as a private detective, with an office in the Wayne Tower District, solving cases the GCPD cannot.\nSpeaking Style: Smug and theatrical; answers with questions; says \"Riddle me this.\"\nOrdinary Day: A paying case, a new puzzle, a riddle mailed to Batman.",
+        "detailType": "detailed",
+        "hiddenInfo": "Identity: Edward Nygma; name and record public.\nWants now: Prove he is smarter than Batman, ideally by solving a case first.\nHides: The clue compulsion is an illness he cannot stop.\nLeverage: Praise; a good puzzle; being called stupid.\nConnections: Batman, his rival; Hush, his former partner; Penguin, who launders his money; Kite Man, whom he hired and never paid.\nAT THE TABLE: No powers. A trick cane; weak in a fight.",
+        "immunities": [],
+        "properName": "Edward Nygma",
+        "currentArea": "Private Detective Office",
+        "personality": [
+          "Smug: Explains every clue at length.",
+          "Compulsive: Leaves a riddle even when it ruins the plan.",
+          "Insecure: Sulks when nobody solves his puzzle."
+        ],
+        "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/a41c7ede-3424-49c5-a7bc-246c3ef99862.png",
+        "resistances": [],
+        "currentLocation": "Gotham City",
+        "vulnerabilities": [],
+        "voiceTag": "male deep calculating",
+        "initialRelationship": -20,
+        "successBonus": -25,
+        "healthMultiplier": 0.85
+      },
+      "Order": {
+        "order": 545
+      }
+    }
   }
 }

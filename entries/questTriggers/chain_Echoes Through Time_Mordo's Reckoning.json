@@ -1,20 +1,29 @@
 {
   "chain/Echoes Through Time/Mordo's Reckoning": {
-    "name": "chain/Echoes Through Time/Mordo's Reckoning",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Echoes Through Time"
+    "id": "chain/Echoes Through Time/Mordo's Reckoning",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Echoes Through Time/Mordo's Reckoning",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Echoes Through Time"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Mordo's Reckoning"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 374
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Mordo's Reckoning"
-      }
-    ]
+    }
   }
 }

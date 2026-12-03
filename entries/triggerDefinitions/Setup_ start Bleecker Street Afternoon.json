@@ -1,50 +1,59 @@
 {
   "Setup: start Bleecker Street Afternoon": {
-    "name": "Setup: start Bleecker Street Afternoon",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "Bleecker Street Afternoon"
+    "id": "Setup: start Bleecker Street Afternoon",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start Bleecker Street Afternoon",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "Bleecker Street Afternoon"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "action"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|street|mystic|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "afternoon"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 4
+          },
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "go:infinity_war"
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Survive the Sanctum siege and either help Wong, observe, or escape with information"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 10
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "action"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|street|mystic|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "afternoon"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 4
-      },
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "go:infinity_war"
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Survive the Sanctum siege and either help Wong, observe, or escape with information"
-      }
-    ]
+    }
   }
 }

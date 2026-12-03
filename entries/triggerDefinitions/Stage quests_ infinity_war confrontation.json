@@ -1,46 +1,55 @@
 {
   "Stage quests: infinity_war confrontation": {
-    "name": "Stage quests: infinity_war confrontation",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "thanosArcStage",
-        "operator": "equals",
-        "value": "confrontation"
+    "id": "Stage quests: infinity_war confrontation",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage quests: infinity_war confrontation",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "thanosArcStage",
+            "operator": "equals",
+            "value": "confrontation"
+          },
+          {
+            "type": "read-boolean",
+            "key": "infinityWarActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "Alliance",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A Wakandan envoy reaches the party with word that Thanos holds all or nearly all of the Stones, and asks them to help form and hold an emergency alliance of everyone who can still fight, old enemies included. The message arrives as a coded call with meeting coordinates. The work is in Wakanda. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "story",
+            "instruction": "Narrator only: An alliance field commander signals the party that the full engagement against Thanos is underway, and asks them to execute the final approach and push the confrontation to its end. The commander's position flares on the line ahead. The work is in Wakanda. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Alliance"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Final Approach"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "infinityWarActive",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "quest-status",
-        "questId": "Alliance",
-        "operator": "equals",
-        "value": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 366
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A Wakandan envoy reaches the party with word that Thanos holds all or nearly all of the Stones, and asks them to help form and hold an emergency alliance of everyone who can still fight, old enemies included. The message arrives as a coded call with meeting coordinates. The work is in Wakanda. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "story",
-        "instruction": "Narrator only: An alliance field commander signals the party that the full engagement against Thanos is underway, and asks them to execute the final approach and push the confrontation to its end. The commander's position flares on the line ahead. The work is in Wakanda. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Alliance"
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Final Approach"
-      }
-    ]
+    }
   }
 }

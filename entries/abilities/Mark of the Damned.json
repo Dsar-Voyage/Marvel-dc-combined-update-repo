@@ -1,20 +1,29 @@
 {
   "Mark of the Damned": {
-    "name": "Mark of the Damned",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Brand a target so the Rider can always find them and their defenses falter near it.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Spirit of Vengeance"
+    "id": "Mark of the Damned",
+    "components": {
+      "Ability": {
+        "name": "Mark of the Damned",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Brand a target so the Rider can always find them and their defenses falter near it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Spirit of Vengeance"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 747
       }
-    ]
+    }
   }
 }

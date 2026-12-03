@@ -1,0 +1,22 @@
+{
+  "stamina": {
+    "id": "stamina",
+    "components": {
+      "Resource": {
+        "name": "stamina",
+        "color": "#22c55e",
+        "isHealth": false,
+        "maxValue": 45,
+        "gainPerLevel": 5,
+        "initialValue": 45,
+        "rechargeRate": 4,
+        "usageInstructions": "Stamina is consumed by physical effort, body strain, combat exertion, chase pressure, bracing, dodging, grappling, endurance, and non-penetrating impacts.\n\n--- STAMINA COST RANGES ---\nNo Cost (0): Standing, talking, walking normally, watching, careful low-pressure movement, or passive durability.\nMinor Exertion (2-4): Quick dodge, short sprint, light attack, vaulting cover, brief climb, quick recovery, minor shove, short burst of flight.\nModerate Exertion (5-8): Normal melee exchange, repeated dodges, extended sprint, climbing under pressure, carrying someone, swimming, parkour route, blocking a hard hit.\nHeavy Exertion (9-14): Grappling a strong foe, holding a collapsing object, sustained super-speed movement, aerial maneuvering under fire, lifting debris, desperate defense, prolonged combat.\nExtreme Exertion (15-22+): Holding up a vehicle or structure, resisting crushing force, pushing past bodily limits, sustained powerhouse struggle, fighting while badly injured.\n\n--- WHAT COSTS STAMINA ---\nWeapon-based combat when powered output is not the main source.\nDodging, blocking, bracing, leaping, climbing, swimming, sprinting, grappling, parkour, carrying civilians, forcing doors, and physical rescue work.\nNon-penetrating impacts that do not injure the body but still knock the air out, strain muscles, or force the character back.\nNatural movement powers when used hard: wings, web-swinging, acrobatics, wall-crawling, speed bursts, or flight that relies on bodily exertion.\n\n--- WHAT DOES NOT COST STAMINA ---\nNormal conversation, calm observation, slow walking, resting, ordinary eating, or low-pressure investigation.\nPassive traits such as being naturally durable, breathing underwater, having claws, having wings folded, or being alien do not cost stamina unless actively stressed.\n\n--- STAMINA RECOVERY ---\nPassive recovery: restore 4 stamina per turn when not under heavy physical pressure.\nA quiet scene, brief pause, or catching breath can restore a small amount if danger allows it.\nEating a meal in a peaceful situation restores about 50% of maximum stamina.\nShort rest or downtime restores 50-100% depending on safety.\nLong rest restores full stamina.\n\n--- FAIRNESS RULE ---\nDo not drain stamina just because the player acts.\nCosts should reflect effort, scale, duration, repetition, pressure, injury, or opposition.\nIf the action is easy, in-lane, and low pressure, the cost can be 0 or very small.\n\nValue must be integer.",
+        "restRechargeMultiplier": 3
+      },
+      "Template": {},
+      "Order": {
+        "order": 3
+      }
+    }
+  }
+}

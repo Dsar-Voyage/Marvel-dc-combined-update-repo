@@ -1,16 +1,25 @@
 {
   "Damage Claim That Walks": {
-    "name": "Damage Claim That Walks",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A damage claim filed after a super-fight lists property that was never destroyed, but the claimant is still receiving protection to keep asking for it.",
-    "mainObjective": "Break the staged damage-claim scheme",
-    "questLocation": "New York City",
-    "questStatement": "Untangle the false damage claim before the fraud turns violent.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The staged damage-claim scheme is broken: the false claim is exposed and whoever was protecting it has lost that protection."
-    },
-    "status": "hidden"
+    "id": "Damage Claim That Walks",
+    "components": {
+      "Quest": {
+        "name": "Damage Claim That Walks",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A damage claim filed after a super-fight lists property that was never destroyed, but the claimant is still receiving protection to keep asking for it.",
+        "mainObjective": "Break the staged damage-claim scheme",
+        "questLocation": "New York City",
+        "questStatement": "Untangle the false damage claim before the fraud turns violent.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The staged damage-claim scheme is broken: the false claim is exposed and whoever was protecting it has lost that protection."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 141
+      }
+    }
   }
 }

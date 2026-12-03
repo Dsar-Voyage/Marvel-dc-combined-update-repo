@@ -1,20 +1,29 @@
 {
   "chain/The Procurement/The Dark Compact": {
-    "name": "chain/The Procurement/The Dark Compact",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "The Procurement"
+    "id": "chain/The Procurement/The Dark Compact",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/The Procurement/The Dark Compact",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Procurement"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Dark Compact"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 395
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Dark Compact"
-      }
-    ]
+    }
   }
 }

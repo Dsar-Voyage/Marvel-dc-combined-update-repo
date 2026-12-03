@@ -1,25 +1,34 @@
 {
   "Offer note: Battle for Viltrum": {
-    "name": "Offer note: Battle for Viltrum",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Battle for Viltrum",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Battle for Viltrum",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Battle for Viltrum",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Battle for Viltrum",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Coalition command contacts the party: the war has reached the Viltrum system, and command asks them to join the decisive campaign and help determine its outcome. Fleet assignments scroll across the transmission. The work is at Viltrum. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 650
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Coalition command contacts the party: the war has reached the Viltrum system, and command asks them to join the decisive campaign and help determine its outcome. Fleet assignments scroll across the transmission. The work is at Viltrum. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

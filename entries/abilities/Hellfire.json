@@ -1,15 +1,24 @@
 {
   "Hellfire": {
-    "name": "Hellfire",
-    "bonus": 14,
-    "cooldown": 14,
-    "description": "Conjure supernatural fire that burns conscience and soul as much as flesh.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Spirit of Vengeance"
+    "id": "Hellfire",
+    "components": {
+      "Ability": {
+        "name": "Hellfire",
+        "bonus": 14,
+        "cooldown": 14,
+        "description": "Conjure supernatural fire that burns conscience and soul as much as flesh.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Spirit of Vengeance"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 7
       }
-    ]
+    }
   }
 }

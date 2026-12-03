@@ -1,22 +1,31 @@
 {
   "Travel: way wayStars [Black Lantern Ring]": {
-    "name": "Travel: way wayStars [Black Lantern Ring]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-item",
-        "item": "Black Lantern Ring",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "Travel: way wayStars [Black Lantern Ring]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Black Lantern Ring]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-item",
+            "item": "Black Lantern Ring",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 903
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

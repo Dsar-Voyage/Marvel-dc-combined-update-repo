@@ -1,37 +1,46 @@
 {
   "Door: engage dinosaurus_crisis": {
-    "name": "Door: engage dinosaurus_crisis",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "Dinosaurus|catastrophe|his (plan|numbers)|collapse"
+    "id": "Door: engage dinosaurus_crisis",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Door: engage dinosaurus_crisis",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "Dinosaurus|catastrophe|his (plan|numbers)|collapse"
+          },
+          {
+            "type": "read-string",
+            "key": "activeArc",
+            "operator": "regex",
+            "value": "^(due|knock):dinosaurus_crisis$"
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "lessThanOrEqual",
+            "value": 356
+          },
+          {
+            "type": "action",
+            "query": "The player chooses, in this action, to confront Dinosaurus or act on his plan now. Not when the player only hears about it on the news, as a rumor, or plans to act later."
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "go:dinosaurus_crisis"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "activeArc",
-        "operator": "regex",
-        "value": "^(due|knock):dinosaurus_crisis$"
-      },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "lessThanOrEqual",
-        "value": 356
-      },
-      {
-        "type": "action",
-        "query": "The player chooses, in this action, to confront Dinosaurus or act on his plan now. Not when the player only hears about it on the news, as a rumor, or plans to act later."
+      "Template": {},
+      "Order": {
+        "order": 270
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "go:dinosaurus_crisis"
-      }
-    ]
+    }
   }
 }

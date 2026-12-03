@@ -1,25 +1,34 @@
 {
   "Foreseen Collapse": {
-    "name": "Foreseen Collapse",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Read the next few beats of chaos just far enough ahead to collapse the enemy plan before they realize it was possible.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Psionics"
+    "id": "Foreseen Collapse",
+    "components": {
+      "Ability": {
+        "name": "Foreseen Collapse",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Read the next few beats of chaos just far enough ahead to collapse the enemy plan before they realize it was possible.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Psionics"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Probability Weaving"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "psionics"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Probability Weaving"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "psionics"
+      "Template": {},
+      "Order": {
+        "order": 648
       }
-    ]
+    }
   }
 }

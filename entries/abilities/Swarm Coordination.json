@@ -1,15 +1,24 @@
 {
   "Swarm Coordination": {
-    "name": "Swarm Coordination",
-    "bonus": 13,
-    "cooldown": 18,
-    "description": "Direct linked organisms through a synchronized movement, search, defense, or containment pattern.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Sequid Hive-Mind"
+    "id": "Swarm Coordination",
+    "components": {
+      "Ability": {
+        "name": "Swarm Coordination",
+        "bonus": 13,
+        "cooldown": 18,
+        "description": "Direct linked organisms through a synchronized movement, search, defense, or containment pattern.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Sequid Hive-Mind"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 772
       }
-    ]
+    }
   }
 }

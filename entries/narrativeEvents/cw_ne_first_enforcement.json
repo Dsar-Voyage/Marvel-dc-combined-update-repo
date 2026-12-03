@@ -1,30 +1,39 @@
 {
   "cw_ne_first_enforcement": {
-    "beats": "Mid-afternoon, and the Superhuman Registration Act is no longer theoretical: its first enforcement is on television and happening in public view, within reach. One named, clearly individualised person, someone with a face, a name, a spouse, a story, is being detained, exposed, pressured to register in front of witnesses, or used as the government's example. The official justification is in the frame and it is competent, well-briefed and not obviously villainous; so is the immediate human cost: a family stood in a lobby, a support network told to keep out of it, a colleague deciding what they are willing to say on the record. Registration is presented as a service by people who believe that; resistance is presented as endangerment by people who also believe that. The default course, as pressure the player characters can change: the detention or exposure goes through on camera and the enforcement side watches every face for who objects. Cooperating, observing, intervening physically, documenting for later, negotiating an outcome or helping the target escape are all open, and each is a public act with consequences the enforcement side is watching for. Cecil Stedman is not calling. Nick Fury is not calling. The choice belongs to whoever is standing there.\n\nA hero or team party is in the crowd, or is the next name on the list. An agency or government party is on the operation, holding the line or carrying the paperwork. A civilian or street-level party knows the target: a neighbour, a coworker, the person from the next seat. A villain party sees heroes distracted and a law that can be turned on its enemies. A party elsewhere sees the coverage break, or is asked for help by the target's family, and enters this scene when it chooses to go.\n\nThe event is complete when the player characters have made their first practical response to the enforcement, in public, and both the Act's supporters and its opponents have taken note of it.",
-    "title": "The First Enforcement",
-    "targetTurns": 24,
-    "onCompleteEffects": [
-      {
-        "key": "cw_ne_first_enforcementDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
+    "id": "cw_ne_first_enforcement",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "Mid-afternoon, and the Superhuman Registration Act is no longer theoretical: its first enforcement is on television and happening in public view, within reach. One named, clearly individualised person, someone with a face, a name, a spouse, a story, is being detained, exposed, pressured to register in front of witnesses, or used as the government's example. The official justification is in the frame and it is competent, well-briefed and not obviously villainous; so is the immediate human cost: a family stood in a lobby, a support network told to keep out of it, a colleague deciding what they are willing to say on the record. Registration is presented as a service by people who believe that; resistance is presented as endangerment by people who also believe that. The default course, as pressure the player characters can change: the detention or exposure goes through on camera and the enforcement side watches every face for who objects. Cooperating, observing, intervening physically, documenting for later, negotiating an outcome or helping the target escape are all open, and each is a public act with consequences the enforcement side is watching for. Cecil Stedman is not calling. Nick Fury is not calling. The choice belongs to whoever is standing there.\n\nA hero or team party is in the crowd, or is the next name on the list. An agency or government party is on the operation, holding the line or carrying the paperwork. A civilian or street-level party knows the target: a neighbour, a coworker, the person from the next seat. A villain party sees heroes distracted and a law that can be turned on its enemies. A party elsewhere sees the coverage break, or is asked for help by the target's family, and enters this scene when it chooses to go.\n\nThe event is complete when the player characters have made their first practical response to the enforcement, in public, and both the Act's supporters and its opponents have taken note of it.",
+        "title": "The First Enforcement",
+        "targetTurns": 24,
+        "onCompleteEffects": [
+          {
+            "key": "cw_ne_first_enforcementDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Civil War",
+            "objectiveId": "enforcement"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Civil War",
+            "objectiveId": "enforcement"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Civil War",
+            "objectiveId": "climax"
+          }
+        ]
       },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Civil War",
-        "objectiveId": "enforcement"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Civil War",
-        "objectiveId": "enforcement"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Civil War",
-        "objectiveId": "climax"
+      "Template": {},
+      "Order": {
+        "order": 41
       }
-    ]
+    }
   }
 }

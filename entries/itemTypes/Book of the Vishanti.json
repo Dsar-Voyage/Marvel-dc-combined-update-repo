@@ -1,28 +1,37 @@
 {
   "Book of the Vishanti": {
-    "name": "Book of the Vishanti",
-    "slot": "Tool",
-    "bonuses": [
-      {
-        "type": "skill",
-        "value": 9,
-        "variable": "sorcery"
+    "id": "Book of the Vishanti",
+    "components": {
+      "ItemDefinition": {
+        "name": "Book of the Vishanti",
+        "slot": "Tool",
+        "bonuses": [
+          {
+            "type": "skill",
+            "value": 9,
+            "variable": "sorcery"
+          },
+          {
+            "type": "skill",
+            "value": 6,
+            "variable": "occult"
+          },
+          {
+            "type": "resource",
+            "value": 10,
+            "variable": "focus"
+          }
+        ],
+        "category": "Tool",
+        "description": "🔴 Mythical · The definitive compendium of white magic and protective sorcery, counterpart and opposite to the Darkhold. It contains no offensive magic whatsoever — every working in it defends, wards, binds, banishes, or heals. The Book cannot be destroyed, cannot be read by anyone unprepared for what it contains, and will not open for a reader whose intent is corrupt. Its counterspells are effective against nearly any dark working, but locating the right one takes time the caster rarely has. It is not portable in any convenient sense and tends to be where it is needed rather than where it was left.",
+        "mediaContent": "",
+        "tier": "mythical",
+        "estimatedValue": 7100000
       },
-      {
-        "type": "skill",
-        "value": 6,
-        "variable": "occult"
-      },
-      {
-        "type": "resource",
-        "value": 10,
-        "variable": "focus"
+      "Template": {},
+      "Order": {
+        "order": 253
       }
-    ],
-    "category": "Tool",
-    "description": "🔴 Mythical · The definitive compendium of white magic and protective sorcery, counterpart and opposite to the Darkhold. It contains no offensive magic whatsoever — every working in it defends, wards, binds, banishes, or heals. The Book cannot be destroyed, cannot be read by anyone unprepared for what it contains, and will not open for a reader whose intent is corrupt. Its counterspells are effective against nearly any dark working, but locating the right one takes time the caster rarely has. It is not portable in any convenient sense and tends to be where it is needed rather than where it was left.",
-    "mediaContent": "",
-    "tier": "mythical",
-    "estimatedValue": 7100000
+    }
   }
 }

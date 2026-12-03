@@ -1,46 +1,55 @@
 {
   "Stage quests: infinity_war gathering": {
-    "name": "Stage quests: infinity_war gathering",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "thanosArcStage",
-        "operator": "equals",
-        "value": "gathering"
+    "id": "Stage quests: infinity_war gathering",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage quests: infinity_war gathering",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "thanosArcStage",
+            "operator": "equals",
+            "value": "gathering"
+          },
+          {
+            "type": "read-boolean",
+            "key": "infinityWarActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "Black Order Contact",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A frantic call reaches the party: a Black Order operative is in the city hunting something specific, and the caller asks them to confront the operative and find out what they came for. Sirens wail behind the caller's voice. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "story",
+            "instruction": "Narrator only: A Wakandan messenger brings the party word that Thanos knows roughly where one of the Infinity Stones is held, and asks them to move, hide or defend it before the Black Order traces it. The messenger carries a sealed tracking report. The work is in Wakanda. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Black Order Contact"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Stone Keeper"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "infinityWarActive",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "quest-status",
-        "questId": "Black Order Contact",
-        "operator": "equals",
-        "value": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 365
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A frantic call reaches the party: a Black Order operative is in the city hunting something specific, and the caller asks them to confront the operative and find out what they came for. Sirens wail behind the caller's voice. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "story",
-        "instruction": "Narrator only: A Wakandan messenger brings the party word that Thanos knows roughly where one of the Infinity Stones is held, and asks them to move, hide or defend it before the Black Order traces it. The messenger carries a sealed tracking report. The work is in Wakanda. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Black Order Contact"
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Stone Keeper"
-      }
-    ]
+    }
   }
 }

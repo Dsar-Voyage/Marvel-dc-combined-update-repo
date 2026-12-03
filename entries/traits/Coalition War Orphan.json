@@ -1,54 +1,63 @@
 {
   "Coalition War Orphan": {
-    "name": "Coalition War Orphan",
-    "skills": [
-      {
-        "skill": "survival",
-        "modifier": 5
+    "id": "Coalition War Orphan",
+    "components": {
+      "Trait": {
+        "name": "Coalition War Orphan",
+        "skills": [
+          {
+            "skill": "survival",
+            "modifier": 5
+          },
+          {
+            "skill": "persuasion",
+            "modifier": 5
+          },
+          {
+            "skill": "investigation",
+            "modifier": 5
+          },
+          {
+            "skill": "cultures",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "stamina"
+          },
+          {
+            "modifier": 5,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🕯️ The war against the Viltrumite Empire took your family, your home or your whole community. Coalition shelters, transports and military corridors raised you, among displaced species who survived by making family across cultural lines.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Cultural Token",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "They learned grief in several languages and family by function rather than blood. Show Coalition life from below the command deck: ration lines, memorial walls, species customs shared imperfectly, and soldiers who became temporary guardians between deployments. They are alert to imperial symbols and civilian costs, but should not be reduced to automatic hatred. Coalition officials may know their file, surviving community members may expect loyalty, and old losses can complicate diplomacy without dictating every decision."
       },
-      {
-        "skill": "persuasion",
-        "modifier": 5
-      },
-      {
-        "skill": "investigation",
-        "modifier": 5
-      },
-      {
-        "skill": "cultures",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 730
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "stamina"
-      },
-      {
-        "modifier": 5,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🕯️ The war against the Viltrumite Empire took your family, your home or your whole community. Coalition shelters, transports and military corridors raised you, among displaced species who survived by making family across cultural lines.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Cultural Token",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "They learned grief in several languages and family by function rather than blood. Show Coalition life from below the command deck: ration lines, memorial walls, species customs shared imperfectly, and soldiers who became temporary guardians between deployments. They are alert to imperial symbols and civilian costs, but should not be reduced to automatic hatred. Coalition officials may know their file, surviving community members may expect loyalty, and old losses can complicate diplomacy without dictating every decision."
+    }
   }
 }

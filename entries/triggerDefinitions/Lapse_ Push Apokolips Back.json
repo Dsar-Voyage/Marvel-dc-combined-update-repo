@@ -1,30 +1,39 @@
 {
   "Lapse: Push Apokolips Back": {
-    "name": "Lapse: Push Apokolips Back",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "darkseidArcStage",
-        "operator": "equals",
-        "value": "lapsed"
+    "id": "Lapse: Push Apokolips Back",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lapse: Push Apokolips Back",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "darkseidArcStage",
+            "operator": "equals",
+            "value": "lapsed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Push Apokolips Back",
+            "operator": "equals",
+            "value": "accepted"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Push Apokolips Back\" is over: the Darkseid Invasion ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+          },
+          {
+            "type": "quest-complete",
+            "questId": "Push Apokolips Back"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Push Apokolips Back",
-        "operator": "equals",
-        "value": "accepted"
+      "Template": {},
+      "Order": {
+        "order": 418
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Push Apokolips Back\" is over: the Darkseid Invasion ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
-      },
-      {
-        "type": "quest-complete",
-        "questId": "Push Apokolips Back"
-      }
-    ]
+    }
   }
 }

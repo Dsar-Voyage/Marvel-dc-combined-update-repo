@@ -1,25 +1,34 @@
 {
   "Venombloom": {
-    "name": "Venombloom",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Command plant growth to serve as a precision toxin delivery network: vines seek contact, spores carry chosen chemical compounds, and organic barriers introduce toxin on touch. The toxin gives botanical growth purpose and direction; the plant gives the toxin autonomous reach, coverage, and a delivery mechanism that survives beyond the moment of release. What contact venom alone cannot achieve at range, Venombloom reaches with living infrastructure. Effective only where plant matter can be established — barren terrain, sealed spaces, and anti-toxin systems specifically calibrated for botanical-chemical delivery cut both axes simultaneously.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Nature Control"
+    "id": "Venombloom",
+    "components": {
+      "Ability": {
+        "name": "Venombloom",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Command plant growth to serve as a precision toxin delivery network: vines seek contact, spores carry chosen chemical compounds, and organic barriers introduce toxin on touch. The toxin gives botanical growth purpose and direction; the plant gives the toxin autonomous reach, coverage, and a delivery mechanism that survives beyond the moment of release. What contact venom alone cannot achieve at range, Venombloom reaches with living infrastructure. Effective only where plant matter can be established — barren terrain, sealed spaces, and anti-toxin systems specifically calibrated for botanical-chemical delivery cut both axes simultaneously.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Nature Control"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Toxin Mastery"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "survival"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Toxin Mastery"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "survival"
+      "Template": {},
+      "Order": {
+        "order": 94
       }
-    ]
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "Fame: controversy": {
-    "name": "Fame: controversy",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "controversy",
-        "operator": "greaterThanOrEqual",
-        "value": 30
+    "id": "Fame: controversy",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Fame: controversy",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "controversy",
+            "operator": "greaterThanOrEqual",
+            "value": 30
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: public damage is now attached to the player's name. Some coverage turns hostile, insurers and officials ask questions, and people who were cheering now hesitate."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 746
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: public damage is now attached to the player's name. Some coverage turns hostile, insurers and officials ask questions, and people who were cheering now hesitate."
-      }
-    ]
+    }
   }
 }

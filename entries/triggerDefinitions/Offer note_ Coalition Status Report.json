@@ -1,25 +1,34 @@
 {
   "Offer note: Coalition Status Report": {
-    "name": "Offer note: Coalition Status Report",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Coalition Status Report",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Coalition Status Report",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Coalition Status Report",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Coalition Status Report",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A Coalition embassy officer brings the party a request now, in this scene: a formal transmission asks for a report on Earth's superhuman factions and how each would meet interstellar contact. The ask is to gather that intelligence. The report goes to the Coalition Command Station, in the Talescria System. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 662
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A Coalition embassy officer brings the party a request now, in this scene: a formal transmission asks for a report on Earth's superhuman factions and how each would meet interstellar contact. The ask is to gather that intelligence. The report goes to the Coalition Command Station, in the Talescria System. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

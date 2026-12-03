@@ -1,20 +1,29 @@
 {
   "Judgment Bolt": {
-    "name": "Judgment Bolt",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Channel divine lightning through supernatural judgment, requiring proportionality and a valid target.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Spectre Host"
+    "id": "Judgment Bolt",
+    "components": {
+      "Ability": {
+        "name": "Judgment Bolt",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Channel divine lightning through supernatural judgment, requiring proportionality and a valid target.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Spectre Host"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Divine Lightning Channeling"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Divine Lightning Channeling"
+      "Template": {},
+      "Order": {
+        "order": 302
       }
-    ]
+    }
   }
 }

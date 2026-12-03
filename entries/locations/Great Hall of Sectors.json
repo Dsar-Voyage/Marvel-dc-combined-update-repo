@@ -1,158 +1,60 @@
 {
   "Great Hall of Sectors": {
-    "x": 0,
-    "y": 0,
-    "name": "Great Hall of Sectors",
-    "areas": {
-      "Sector Assembly": {
-        "paths": [
-          "Grievance Floor",
-          "Delegate Lounge"
+    "id": "Great Hall of Sectors",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Great Hall of Sectors",
+        "radius": 1,
+        "region": "Hall of Sectors Concourse",
+        "factions": [
+          "Green Lantern Corps"
         ],
-        "description": "Where representatives of Guardian-overseen space convene. Attendance is expected and the Guardians rarely attend themselves. Tiered benches rise under a pale green dome around a speaking floor, each delegation beneath its own numbered marker. Translators murmur in dozens of languages at once. The highest row of seats stays empty and is never reassigned.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/afd41bb7-5a45-4ef2-a58e-fd8fc841255d.png"
-          }
-        }
-      },
-      "Grievance Floor": {
-        "paths": [
-          "Sector Assembly",
-          "Charter Vault"
+        "basicInfo": "A ceremonial and strategic gathering space where Lanterns report, confer, and measure the state of the universe one sector at a time. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Arrival Concourse, Embassy Hall, Council Chamber, Security Ring.\n\n## LAYOUT\nA sector assembly floor for representatives of Guardian-overseen space, a grievance floor where complaints about the Corps are heard, a charter vault of unpublished amendments, and an envoy concourse.\n\n## WHO IS HERE\nSector representatives, grievance petitioners, charter archivists, and delegations left standing as a signal.\n\n## ACCESS\nSector representation or accreditation. Attendance is expected and the Guardians rarely attend.\n\n## WHAT YOU CAN DO HERE\nBring a grievance against the Corps and be heard and not acted on. Read the charter. Represent a sector. Discover how long a world has been waiting.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Hall is built for unity, and the tensions between sectors show up here before they explode elsewhere. Delegations are more numerous than usual because coverage gaps have left worlds without a Lantern, and the Grievance Floor is full. The Guardians rarely attend; their absence is itself read as a ruling.\n\n## SECRET\nIn the Petition Registry, one world's grievance has been pending for millennia because its sector was reclassified as uninhabited. The world is inhabited and still sends a delegate, who sits in the Delegate Lounge every session. The reclassification order sits in the Charter Vault among the unpublished amendments.\n\n## PEOPLE\n- Sector Assembly and Envoy Concourse: sector representatives, interpreters, protocol officers.\n- Grievance Floor: petitioners, many of them angry at a specific Lantern.\n- Charter Vault: charter archivists who know which amendments were never published.\n\n## HOOKS\n- A delegation demands compensation for damage a Lantern caused in a fight, and the Lantern is in the Hall.\n- A protocol officer asks a visitor to deliver a sealed petition to the Guardians' Citadel because no Lantern will carry it.\n\n## REGIONAL MAP PLACEMENT\nGreat Hall of Sectors lies in Hall of Sectors Concourse, on the map of Oa.",
+        "visualTags": [
+          "sector map floor",
+          "emerald columns",
+          "briefing tiers",
+          "vigil chamber",
+          "cosmic observatory",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Where worlds bring complaints about the Green Lantern Corps. The complaints are heard, recorded, and seldom acted on. Petitioners speak from a lectern on a sunken floor, facing a bench of clerks and a single empty chair. Recording crystals brighten while they listen. Some delegations bring documents older than their governments.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/b07ed045-8296-4bfe-908d-1e4c13ed91a8.png"
-          }
-        }
-      },
-      "Charter Vault": {
-        "paths": [
-          "Grievance Floor",
-          "Envoy Concourse"
-        ],
-        "description": "The founding documents of the sector system, amended over millennia by a body that does not publish its amendments. The originals rest in sealed cases of green crystal around a circular vault, lit from beneath so the script seems to float. Archivists turn pages with instruments, and the only sound is the click of case locks. No page is marked as amended.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/819d6876-4acf-40b6-830c-0b28ecb9063e.png"
-          }
-        }
-      },
-      "Envoy Concourse": {
-        "paths": [
-          "Charter Vault",
-          "Petition Registry"
-        ],
-        "description": "Arrival and waiting space for delegations, where precedence is signalled by how long a world is left standing. A long, high hall of green-veined stone runs from the arrival gates, with no seating at all. Delegations in ceremonial dress stand in clusters while ushers call worlds in strict order. Footsteps echo the length of the hall.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/e06c1032-ee4d-4258-ad59-afef1eca17f1.png"
-          }
-        }
-      },
-      "Petition Registry": {
-        "paths": [
-          "Envoy Concourse",
-          "Delegate Lounge"
-        ],
-        "description": "Where sector grievances are formally filed, numbered, and scheduled. The registry is meticulous and the backlog is measured in centuries. Clerks of a dozen species sit at long counters before walls of numbered data slots, each lit faint green while its case stays open. Registry seals come down with a soft chime all day. Few slots are dark.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Delegate Lounge": {
-        "paths": [
-          "Petition Registry",
-          "Sector Assembly"
-        ],
-        "description": "Informal space where sector representatives talk without the floor's formality. Alliances between sectors form here and the Guardians do not attend. Low couches built for many body shapes face a long window over the city's green towers. Conversation stays low and constant around a curved serving counter. The corner seats are always taken first.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Hall of Sectors Concourse",
-    "factions": [
-      "Green Lantern Corps"
-    ],
-    "basicInfo": "A ceremonial and strategic gathering space where Lanterns report, confer, and measure the state of the universe one sector at a time. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Arrival Concourse, Embassy Hall, Council Chamber, Security Ring.\n\n## LAYOUT\nA sector assembly floor for representatives of Guardian-overseen space, a grievance floor where complaints about the Corps are heard, a charter vault of unpublished amendments, and an envoy concourse.\n\n## WHO IS HERE\nSector representatives, grievance petitioners, charter archivists, and delegations left standing as a signal.\n\n## ACCESS\nSector representation or accreditation. Attendance is expected and the Guardians rarely attend.\n\n## WHAT YOU CAN DO HERE\nBring a grievance against the Corps and be heard and not acted on. Read the charter. Represent a sector. Discover how long a world has been waiting.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Hall is built for unity, and the tensions between sectors show up here before they explode elsewhere. Delegations are more numerous than usual because coverage gaps have left worlds without a Lantern, and the Grievance Floor is full. The Guardians rarely attend; their absence is itself read as a ruling.\n\n## SECRET\nIn the Petition Registry, one world's grievance has been pending for millennia because its sector was reclassified as uninhabited. The world is inhabited and still sends a delegate, who sits in the Delegate Lounge every session. The reclassification order sits in the Charter Vault among the unpublished amendments.\n\n## PEOPLE\n- Sector Assembly and Envoy Concourse: sector representatives, interpreters, protocol officers.\n- Grievance Floor: petitioners, many of them angry at a specific Lantern.\n- Charter Vault: charter archivists who know which amendments were never published.\n\n## HOOKS\n- A delegation demands compensation for damage a Lantern caused in a fight, and the Lantern is in the Hall.\n- A protocol officer asks a visitor to deliver a sealed petition to the Guardians' Citadel because no Lantern will carry it.\n\n## REGIONAL MAP PLACEMENT\nGreat Hall of Sectors lies in Hall of Sectors Concourse, on the map of Oa.",
-    "visualTags": [
-      "sector map floor",
-      "emerald columns",
-      "briefing tiers",
-      "vigil chamber",
-      "cosmic observatory",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 9,
-      "max": 54
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 9,
+          "max": 54
         },
-        "imageUrl": "legacy/location_images/62c3f4bf-ff8c-4b77-8515-b5e86ea8ed81.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/62c3f4bf-ff8c-4b77-8515-b5e86ea8ed81.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Sector Assembly": true,
+          "Grievance Floor": true,
+          "Charter Vault": true,
+          "Envoy Concourse": true,
+          "Petition Registry": true,
+          "Delegate Lounge": true
+        }
+      },
+      "Order": {
+        "order": 207
       }
-    },
-    "initialKnown": false
+    }
   }
 }

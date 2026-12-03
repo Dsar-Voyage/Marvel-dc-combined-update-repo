@@ -1,0 +1,27 @@
+{
+  "XplDbVrt": {
+    "id": "XplDbVrt",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Viltrumite War Reconnaissance",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has gathered actionable intelligence on Viltrumite activity in the target sector and delivered it to their commanding authority."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Viltrumite War Reconnaissance"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 297
+      }
+    }
+  }
+}

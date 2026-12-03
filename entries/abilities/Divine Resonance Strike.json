@@ -1,25 +1,34 @@
 {
   "Divine Resonance Strike": {
-    "name": "Divine Resonance Strike",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Your diluted divine heritage aligns with magical training, briefly channeling something close to what a full Amazon draws on at Themyscira. The hit carries divine weight — opponents with supernatural defenses feel it register differently than ordinary physical force. Damage type: divine.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Human-Amazonian Hybrid"
+    "id": "Divine Resonance Strike",
+    "components": {
+      "Ability": {
+        "name": "Divine Resonance Strike",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Your diluted divine heritage aligns with magical training, briefly channeling something close to what a full Amazon draws on at Themyscira. The hit carries divine weight — opponents with supernatural defenses feel it register differently than ordinary physical force. Damage type: divine.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "aP6VqLnN"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Arcane Sorcery"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "sorcery"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Arcane Sorcery"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "sorcery"
+      "Template": {},
+      "Order": {
+        "order": 1021
       }
-    ]
+    }
   }
 }

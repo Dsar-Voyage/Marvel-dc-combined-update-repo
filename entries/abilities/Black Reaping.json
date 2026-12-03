@@ -1,20 +1,29 @@
 {
   "Black Reaping": {
-    "name": "Black Reaping",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Draw a broader pulse of death-charged force that weakens the living, chills the field, and makes the recently dead feel too close.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Black Ring Bearer"
+    "id": "Black Reaping",
+    "components": {
+      "Ability": {
+        "name": "Black Reaping",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Draw a broader pulse of death-charged force that weakens the living, chills the field, and makes the recently dead feel too close.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Black Ring Bearer"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "intimidation"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "intimidation"
+      "Template": {},
+      "Order": {
+        "order": 263
       }
-    ]
+    }
   }
 }

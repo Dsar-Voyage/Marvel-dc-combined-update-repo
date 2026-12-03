@@ -1,263 +1,71 @@
 {
   "Metropolis": {
-    "x": 0,
-    "y": 5,
-    "name": "Metropolis",
-    "areas": {
-      "New Troy": {
-        "paths": [
-          "Daily Planet Plaza",
-          "Suicide Slum",
-          "Hob's Bay",
-          "New Troy Apartments"
+    "id": "Metropolis",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 5,
+        "name": "Metropolis",
+        "radius": 1,
+        "region": "New Troy Tomorrow District",
+        "factions": [
+          "Justice League",
+          "LexCorp",
+          "S.T.A.R. Labs",
+          "Intergang",
+          "Project Cadmus"
         ],
-        "description": "A dense urban district of apartments, small businesses, old city blocks, public transit lines and the everyday life that gives Metropolis its human center. Brownstones with deco trim stand over delis, laundromats and diners. The elevated train rattles past every few minutes, its shadow sliding down the street. The diners fill at the same hours every day.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/6e1954c8-4953-4f87-b8d5-2b82b27e7ee1.png"
-          }
-        }
-      },
-      "Hob's Bay": {
-        "paths": [
-          "New Troy",
-          "S.T.A.R. Labs Campus",
-          "Stryker's Island",
-          "Intergang Warehouse Office"
+        "basicInfo": "A bright Atlantic metropolis of clean monumental towers, art-deco crowns, broad civic plazas, elevated transit, waterfront infrastructure, green public parks, and polished neighborhoods designed to look toward the future. Warm daylight reflects from steel and glass while the Daily Planet globe, LexCorp's severe skyline presence, S.T.A.R. Labs campuses, working docks, and older brick districts keep the city from feeling uniform.\n\n## LAYOUT\nWide avenues on a grid, elevated transit that runs on time, and a waterfront redeveloped rather than abandoned. Corporate campuses occupy whole blocks. Civic buildings are open to the public and act like it. Everything is well-lit at night, which is a budget decision the city defends.\n\n## WHO IS HERE\nCommuters, corporate employees, journalists, municipal staff, and a population noticeably less braced than New York's. LexCorp employs a substantial share of them directly or through subsidiaries. Everyone has an opinion about Superman and most are positive in a way outsiders find naive.\n\n## ACCESS\nFully open, well-served by transit, and easy to move around. Corporate campuses and research facilities are the restricted layer and are gated by credentials rather than force.\n\n## WHAT YOU CAN DO HERE\nInvestigate a corporation whose legality is the actual obstacle. Use the Planet to make something public. Move quickly on clean infrastructure. Discover that municipal services trace back to private ownership. Have an ordinary day, which the city supports better than most.\n\n## PRESSURE\nThe city trusts its hero, and that trust is a lever that can be exploited, betrayed, or weaponized, and Luthor has tried all three. Journalism functions as actual power here, so what gets printed changes outcomes and everyone involved knows it.\n\n## ORDINARY LIFE\nClean transit that runs on time, riverfront parks, a genuinely good library system, and civic events people actually attend. Coffee shops near the Planet where reporters argue. Farmers markets, sports leagues, museum evenings, and a downtown that stays busy after work. LexCorp employs a huge share of the population and their families, which makes company picnics and staff nights out a real social layer. Metropolis is a nice place to live and residents say so without irony. A character can be an ordinary professional here and never touch the superhuman layer.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nMetropolis hides its rot behind competence. Labor disputes, rebuilding money, LexCorp influence, black-project research and media warfare matter as much as the skyline. Permits, shipping, union talk and who gets denied access tell a player more than capes do. Every superhuman fight ends with a LexCorp cleanup crew, and the debris does not all go to landfill.\n\n## SECRET\nThe cleanup contractor's trucks stop at a Hob's Bay depot before the dump. Kryptonian residue and tissue are bagged there and shipped on to Project Cadmus and LexCorp Tower's Containment Lab. The clue: a truck's weight on leaving the site is higher than its weight at the dump.\n\n## PEOPLE\n- Daily Planet Plaza: Superman (Clark Kent). Centennial Park: Supergirl (Kara Zor-El).\n- S.T.A.R. Labs Campus: Emil Hamilton, Silas Stone, Will Magnus, Steel (John Henry Irons).\n- Suicide Slum: Bibbo Bibbowski at his bar, Black Lightning (Jefferson Pierce), Tobias Whale, Parasite (Rudy Jones).\n- Hob's Bay: Bruno Mannheim, Silver Banshee, Livewire (Leslie Willis), Syonide, Cyborg Superman (Hank Henshaw) hiding in plain sight.\n- LexCorp Tower District: Lex Luthor, Metallo (John Corben). Downtown Metropolis: Maggie Sawyer and the Special Crimes Unit.\n- Stryker's Island: the city prison, guards and superhuman inmates.\n\n## HOOKS\n- A Daily Planet editor wants copy now, a source retracts, a rival reporter gets there first, or one witness refuses to speak to anyone but the player.\n- After a rescue, someone needs transport, a cleanup crew finds something impossible, or a grateful crowd will not let the player leave.\n\n## REGIONAL MAP PLACEMENT\nMetropolis lies in New Troy Tomorrow District, on the map of Greater Metropolis.",
+        "visualTags": [
+          "silver skyline",
+          "glass towers",
+          "sunlit avenues",
+          "art deco giants",
+          "daily planet globe",
+          "elevated transit",
+          "riverfront industry",
+          "heroic civic spaces"
         ],
-        "description": "A waterfront-industrial district of docks, shipping lanes, warehouses and older infrastructure where legal transport and criminal smuggling overlap. Container stacks, rail spurs and brick warehouses line the bay, with cheap walk-up apartments over the bars and shipping offices. The quays are floodlit all night, and gantry cranes clank over the horns of passing tugs. Dockworkers, truckers and dispatchers run on the freight schedules, and the cafes open before dawn to feed them. Rent is cheap here, and the people who pay it watch each other's backs.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5291480d-4b04-4ce1-80f9-4d4c304ebd2c.png"
-          }
-        }
-      },
-      "Suicide Slum": {
-        "paths": [
-          "New Troy",
-          "LexCorp Tower District",
-          "Stryker's Island",
-          "Ace o' Clubs",
-          "Steelworks",
-          "Towing Yard Office"
-        ],
-        "description": "A rough and underfunded district where labor struggles, gang pressure, exploitative landlords and economic neglect sit beneath Metropolis's bright image. Tenements with fire escapes and patched windows crowd narrow streets, and union flyers and eviction notices layer the lamp posts. Corner stores and check-cashing counters stay busy all day, and stoop talk carries from window to window. The streetlights work here as they do across the city, but the boarded lots between them stay dark. People here keep track of each other, because nobody else will.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c0dc9f35-55e0-4180-a563-52b0538dcf1c.png"
-          }
-        }
-      },
-      "Centennial Park": {
-        "paths": [
-          "Downtown Metropolis",
-          "Daily Planet Plaza",
-          "S.T.A.R. Labs Campus"
-        ],
-        "description": "A broad urban green space of monuments, fountains, walkways, museums and rare breathing room amid the city's upward momentum. Tree-lined paths circle a central fountain and a plaza of bronze monuments. Fountain spray catches the sun, and children's voices carry across the lawns. Joggers own the early hours, office workers the lunch hour and families the weekends.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a56eec34-0c64-41fc-a6d2-a47db5e265cf.png"
-          }
-        }
-      },
-      "Stryker's Island": {
-        "paths": [
-          "Suicide Slum",
-          "Hob's Bay"
-        ],
-        "description": "A fortified island prison and containment site used for some of the city's most dangerous inmates and crisis-level security failures. Gray concrete blocks and guard towers rise behind sea walls, reached by one bridge and a ferry dock. Searchlights sweep the water after dark, and gulls cry over the walls. Families wait on the ferry dock with practiced patience.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/2ac8c7eb-c7a9-488a-a46e-6e75dd754459.png"
-          }
-        }
-      },
-      "Daily Planet Plaza": {
-        "paths": [
-          "Downtown Metropolis",
-          "New Troy",
-          "Centennial Park"
-        ],
-        "description": "A busy media and newsroom district anchored by the Daily Planet building, public steps, news vans and the fast-moving pulse of public opinion. News vans idle two deep with masts raised, and reporters film stand-ups on the sunlit steps. Food carts and coffee shops serve the newsroom crowd. A crowd gathers on the steps within minutes of any big story.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/de4a1349-e5d8-4379-b151-24ebc3eee67f.png"
-          }
-        }
-      },
-      "Downtown Metropolis": {
-        "paths": [
-          "Daily Planet Plaza",
-          "LexCorp Tower District",
-          "Centennial Park"
-        ],
-        "description": "The commercial and civic center of the city, filled with skyscrapers, transit arteries, financial towers, government plazas and constant media presence. Art-deco crowns and steel-and-glass towers catch the daylight over wide avenues, and the elevated line runs on time above the traffic. Commuters, clerks, couriers and tourists fill the sidewalks from the morning rush to late evening, under news tickers wrapped around the corners. Horns and sirens mix with the clatter of the trains. Public offices keep their doors open, and their lobbies are rarely empty.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ceeb2bb4-7602-48a9-a1c3-1b031d353196.png"
-          }
-        }
-      },
-      "S.T.A.R. Labs Campus": {
-        "paths": [
-          "LexCorp Tower District",
-          "Centennial Park",
-          "Hob's Bay"
-        ],
-        "description": "A sprawling advanced research complex of testing chambers, experimental towers, clean rooms and tightly monitored innovation. White buildings with blue glass sit in landscaped grounds behind a gated perimeter. Researchers ride shuttle carts that hum along the covered walkways. Visitors stop at the front gate, because the campus takes no walk-ins.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/91c260a4-b525-4880-9e70-1072cd365567.png"
-          }
-        }
-      },
-      "LexCorp Tower District": {
-        "paths": [
-          "Downtown Metropolis",
-          "Suicide Slum",
-          "S.T.A.R. Labs Campus"
-        ],
-        "description": "A sterile and powerful corporate zone of mirrored towers, private security, elite research access and executive influence over much of the city's economy. Mirrored towers reflect one another across clean plazas, and guards in matching uniforms stand at every entrance. Fountains and piped music cover the street noise. Employees badge in at the same hour every morning.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/aaa625d7-b9fb-4dc0-890c-a6d722e1823f.png"
-          }
-        }
-      },
-      "Ace o' Clubs": {
-        "paths": [
-          "Suicide Slum"
-        ],
-        "description": "A dockworkers' bar of scarred tables, cheap beer, a jukebox and boxing photographs on the walls. Longshoremen, cabbies and neighbors crowd the stools after shifts, and a framed newspaper photo of the city's hero hangs over the register. Fights are rare and short. Everyone gets the same welcome, including the people who can fly."
-      },
-      "Intergang Warehouse Office": {
-        "paths": [
-          "Hob's Bay"
-        ],
-        "description": "A warehouse office above a Hob's Bay loading floor, crowded with crates of smuggled weapons and alien hardware. A steel desk, a wall of shipping manifests and a small altar sit behind windows overlooking the forklifts. Soldiers climb the stairs to report and to pray. Deliveries arrive at night with their lights off."
-      },
-      "Steelworks": {
-        "paths": [
-          "Suicide Slum"
-        ],
-        "description": "A converted steel mill of forges, workbenches and armor frames under a high riveted roof. Hammers, welding rigs and half-finished shelter panels fill the floor, and a loading door opens onto the street. Local kids come in to learn the trade. The forge burns late into the night."
-      },
-      "Towing Yard Office": {
-        "paths": [
-          "Suicide Slum"
-        ],
-        "description": "A towing yard office behind a chain-link fence lined with impounded cars and tow trucks. The office is wood-paneled and oddly elegant, with a large desk, leather chairs and a window over the yard. Visitors come to pay debts they did not know they had. Nothing in the yard is towed by accident."
-      },
-      "New Troy Apartments": {
-        "paths": [
-          "New Troy"
-        ],
-        "description": "Mid-rise apartment blocks a short subway ride from the Daily Planet, where reporters, nurses, cops and students rent one-bedroom flats with radiator heat and a view of somebody else's fire escape. Mail piles up in the lobby, the super fixes things eventually, and the corner bodega stays open all night. This is where an ordinary Metropolitan with no other home on record lives."
-      }
-    },
-    "radius": 1,
-    "region": "New Troy Tomorrow District",
-    "factions": [
-      "Justice League",
-      "LexCorp",
-      "S.T.A.R. Labs",
-      "Intergang",
-      "Project Cadmus"
-    ],
-    "basicInfo": "A bright Atlantic metropolis of clean monumental towers, art-deco crowns, broad civic plazas, elevated transit, waterfront infrastructure, green public parks, and polished neighborhoods designed to look toward the future. Warm daylight reflects from steel and glass while the Daily Planet globe, LexCorp's severe skyline presence, S.T.A.R. Labs campuses, working docks, and older brick districts keep the city from feeling uniform.\n\n## LAYOUT\nWide avenues on a grid, elevated transit that runs on time, and a waterfront redeveloped rather than abandoned. Corporate campuses occupy whole blocks. Civic buildings are open to the public and act like it. Everything is well-lit at night, which is a budget decision the city defends.\n\n## WHO IS HERE\nCommuters, corporate employees, journalists, municipal staff, and a population noticeably less braced than New York's. LexCorp employs a substantial share of them directly or through subsidiaries. Everyone has an opinion about Superman and most are positive in a way outsiders find naive.\n\n## ACCESS\nFully open, well-served by transit, and easy to move around. Corporate campuses and research facilities are the restricted layer and are gated by credentials rather than force.\n\n## WHAT YOU CAN DO HERE\nInvestigate a corporation whose legality is the actual obstacle. Use the Planet to make something public. Move quickly on clean infrastructure. Discover that municipal services trace back to private ownership. Have an ordinary day, which the city supports better than most.\n\n## PRESSURE\nThe city trusts its hero, and that trust is a lever that can be exploited, betrayed, or weaponized, and Luthor has tried all three. Journalism functions as actual power here, so what gets printed changes outcomes and everyone involved knows it.\n\n## ORDINARY LIFE\nClean transit that runs on time, riverfront parks, a genuinely good library system, and civic events people actually attend. Coffee shops near the Planet where reporters argue. Farmers markets, sports leagues, museum evenings, and a downtown that stays busy after work. LexCorp employs a huge share of the population and their families, which makes company picnics and staff nights out a real social layer. Metropolis is a nice place to live and residents say so without irony. A character can be an ordinary professional here and never touch the superhuman layer.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nMetropolis hides its rot behind competence. Labor disputes, rebuilding money, LexCorp influence, black-project research and media warfare matter as much as the skyline. Permits, shipping, union talk and who gets denied access tell a player more than capes do. Every superhuman fight ends with a LexCorp cleanup crew, and the debris does not all go to landfill.\n\n## SECRET\nThe cleanup contractor's trucks stop at a Hob's Bay depot before the dump. Kryptonian residue and tissue are bagged there and shipped on to Project Cadmus and LexCorp Tower's Containment Lab. The clue: a truck's weight on leaving the site is higher than its weight at the dump.\n\n## PEOPLE\n- Daily Planet Plaza: Superman (Clark Kent). Centennial Park: Supergirl (Kara Zor-El).\n- S.T.A.R. Labs Campus: Emil Hamilton, Silas Stone, Will Magnus, Steel (John Henry Irons).\n- Suicide Slum: Bibbo Bibbowski at his bar, Black Lightning (Jefferson Pierce), Tobias Whale, Parasite (Rudy Jones).\n- Hob's Bay: Bruno Mannheim, Silver Banshee, Livewire (Leslie Willis), Syonide, Cyborg Superman (Hank Henshaw) hiding in plain sight.\n- LexCorp Tower District: Lex Luthor, Metallo (John Corben). Downtown Metropolis: Maggie Sawyer and the Special Crimes Unit.\n- Stryker's Island: the city prison, guards and superhuman inmates.\n\n## HOOKS\n- A Daily Planet editor wants copy now, a source retracts, a rival reporter gets there first, or one witness refuses to speak to anyone but the player.\n- After a rescue, someone needs transport, a cleanup crew finds something impossible, or a grateful crowd will not let the player leave.\n\n## REGIONAL MAP PLACEMENT\nMetropolis lies in New Troy Tomorrow District, on the map of Greater Metropolis.",
-    "visualTags": [
-      "silver skyline",
-      "glass towers",
-      "sunlit avenues",
-      "art deco giants",
-      "daily planet globe",
-      "elevated transit",
-      "riverfront industry",
-      "heroic civic spaces"
-    ],
-    "npcLevelRange": {
-      "min": 2,
-      "max": 41
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 2,
+          "max": 41
         },
-        "imageUrl": "legacy/location_images/ef640307-3019-4ed8-b880-9b172c793589.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/ef640307-3019-4ed8-b880-9b172c793589.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "New Troy": true,
+          "Hob's Bay": true,
+          "Suicide Slum": true,
+          "Centennial Park": true,
+          "Stryker's Island": true,
+          "Daily Planet Plaza": true,
+          "Downtown Metropolis": true,
+          "S.T.A.R. Labs Campus": true,
+          "LexCorp Tower District": true,
+          "Ace o' Clubs": true,
+          "Intergang Warehouse Office": true,
+          "Steelworks": true,
+          "Towing Yard Office": true,
+          "New Troy Apartments": true
+        }
+      },
+      "Order": {
+        "order": 53
       }
-    },
-    "initialKnown": true
+    }
   }
 }

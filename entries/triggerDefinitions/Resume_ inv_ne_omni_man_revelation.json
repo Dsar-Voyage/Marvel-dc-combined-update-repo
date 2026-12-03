@@ -1,54 +1,63 @@
 {
   "Resume: inv_ne_omni_man_revelation": {
-    "name": "Resume: inv_ne_omni_man_revelation",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "inv_ne_omni_man_revelation",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: inv_ne_omni_man_revelation",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: inv_ne_omni_man_revelation",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "inv_ne_omni_man_revelation",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "inv_ne_omni_man_revelation"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_inv_ne_omni_man_revelation",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"The Omni-Man Revelation\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "inv_ne_omni_man_revelation"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_inv_ne_omni_man_revelation",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "inv_ne_omni_man_revelation"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_inv_ne_omni_man_revelation",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 530
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"The Omni-Man Revelation\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "inv_ne_omni_man_revelation"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_inv_ne_omni_man_revelation",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

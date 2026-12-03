@@ -1,30 +1,39 @@
 {
   "extinction_ne_krakoa_siege": {
-    "beats": "The Extinction Protocol has reached its endgame, and Krakoa is under siege now. The island's gate network is under coordinated attack at every node at once. Krakoa, which has always felt like the one place mutants were safe, is being treated as a target and may be cut off. Gateway Grove is where it shows first: gate flowers fail mid-transit, alarms are active, and the Krakoan flora is reacting to the threat; the island itself is agitated. The mutants present are fighting on multiple fronts at once and the numbers are wrong. Someone reports that the Genosha protocols are active. Every available resource is committed, there is no more preparation time, and the outcome of the arc turns on the next decisions. The default course, as pressure any party present can change: node after node goes dark, and unless one gate the island cannot lose is held or the intelligence coordinating the strike is broken, the network isolates Krakoa.\n\nA party arriving for the fight comes through a gate that is failing while it is in it. A mutant hero or X-Men party on the island is handed a front by whoever is still giving orders. A villain or Brotherhood party fights for its own ground beside people it does not like. A civilian, student or human envoy party is caught in the Habitat Ring as the attack closes in, with people to move.\n\nThe event is complete when the immediate threat on the island has been assessed and a specific defensive or offensive action that decides whether the gate network holds has been committed to and begun.",
-    "title": "The Island Falls",
-    "targetTurns": 16,
-    "onCompleteEffects": [
-      {
-        "key": "extinction_ne_krakoa_siegeDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
+    "id": "extinction_ne_krakoa_siege",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "The Extinction Protocol has reached its endgame, and Krakoa is under siege now. The island's gate network is under coordinated attack at every node at once. Krakoa, which has always felt like the one place mutants were safe, is being treated as a target and may be cut off. Gateway Grove is where it shows first: gate flowers fail mid-transit, alarms are active, and the Krakoan flora is reacting to the threat; the island itself is agitated. The mutants present are fighting on multiple fronts at once and the numbers are wrong. Someone reports that the Genosha protocols are active. Every available resource is committed, there is no more preparation time, and the outcome of the arc turns on the next decisions. The default course, as pressure any party present can change: node after node goes dark, and unless one gate the island cannot lose is held or the intelligence coordinating the strike is broken, the network isolates Krakoa.\n\nA party arriving for the fight comes through a gate that is failing while it is in it. A mutant hero or X-Men party on the island is handed a front by whoever is still giving orders. A villain or Brotherhood party fights for its own ground beside people it does not like. A civilian, student or human envoy party is caught in the Habitat Ring as the attack closes in, with people to move.\n\nThe event is complete when the immediate threat on the island has been assessed and a specific defensive or offensive action that decides whether the gate network holds has been committed to and begun.",
+        "title": "The Island Falls",
+        "targetTurns": 16,
+        "onCompleteEffects": [
+          {
+            "key": "extinction_ne_krakoa_siegeDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Extinction Protocol",
+            "objectiveId": "siege"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Extinction Protocol",
+            "objectiveId": "siege"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Extinction Protocol",
+            "objectiveId": "numbers"
+          }
+        ]
       },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Extinction Protocol",
-        "objectiveId": "siege"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Extinction Protocol",
-        "objectiveId": "siege"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Extinction Protocol",
-        "objectiveId": "numbers"
+      "Template": {},
+      "Order": {
+        "order": 60
       }
-    ]
+    }
   }
 }

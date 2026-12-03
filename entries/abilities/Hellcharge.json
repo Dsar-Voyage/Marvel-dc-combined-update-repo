@@ -1,20 +1,29 @@
 {
   "Hellcharge": {
-    "name": "Hellcharge",
-    "bonus": 12,
-    "cooldown": 18,
-    "description": "Tear into the fight in a devastating flaming charge, on foot or mount or machine.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Spirit of Vengeance"
+    "id": "Hellcharge",
+    "components": {
+      "Ability": {
+        "name": "Hellcharge",
+        "bonus": 12,
+        "cooldown": 18,
+        "description": "Tear into the fight in a devastating flaming charge, on foot or mount or machine.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Spirit of Vengeance"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 62
       }
-    ]
+    }
   }
 }

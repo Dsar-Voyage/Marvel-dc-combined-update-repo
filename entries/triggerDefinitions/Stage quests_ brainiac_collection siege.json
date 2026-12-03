@@ -1,55 +1,64 @@
 {
   "Stage quests: brainiac_collection siege": {
-    "name": "Stage quests: brainiac_collection siege",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "brainiacArcStage",
-        "operator": "equals",
-        "value": "siege"
+    "id": "Stage quests: brainiac_collection siege",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage quests: brainiac_collection siege",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "brainiacArcStage",
+            "operator": "equals",
+            "value": "siege"
+          },
+          {
+            "type": "read-boolean",
+            "key": "brainiacInvasionActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "Under the Beam",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A rescue worker at the edge of a Brainiac collection beam waves the party down: the isolation field has not sealed and people are still inside, and the worker asks them to disrupt the beam or get those people out within minutes. The field's edge shimmers behind the worker. The work is in Metropolis. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "story",
+            "instruction": "Narrator only: A siege briefer brings the party a narrow window: the relay node feeding one bottled zone can still be reached, the people inside are alive in stasis, and the relay holds Brainiac's collection queue. The briefer asks them to try for it and slides over a marked map. The work is in Metropolis. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "story",
+            "instruction": "Narrator only: A field coordinator breaks through on a backup frequency: Brainiac has severed the grid between response teams and relay nodes, and the coordinator asks the party to restore the cut or build a working channel around it. The signal fades in and out. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Under the Beam"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Recovery Run"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Signal Lost"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "brainiacInvasionActive",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "quest-status",
-        "questId": "Under the Beam",
-        "operator": "equals",
-        "value": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 361
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A rescue worker at the edge of a Brainiac collection beam waves the party down: the isolation field has not sealed and people are still inside, and the worker asks them to disrupt the beam or get those people out within minutes. The field's edge shimmers behind the worker. The work is in Metropolis. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "story",
-        "instruction": "Narrator only: A siege briefer brings the party a narrow window: the relay node feeding one bottled zone can still be reached, the people inside are alive in stasis, and the relay holds Brainiac's collection queue. The briefer asks them to try for it and slides over a marked map. The work is in Metropolis. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "story",
-        "instruction": "Narrator only: A field coordinator breaks through on a backup frequency: Brainiac has severed the grid between response teams and relay nodes, and the coordinator asks the party to restore the cut or build a working channel around it. The signal fades in and out. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Under the Beam"
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Recovery Run"
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Signal Lost"
-      }
-    ]
+    }
   }
 }

@@ -1,15 +1,24 @@
 {
   "Echo-Step Counter": {
-    "name": "Echo-Step Counter",
-    "bonus": 13,
-    "cooldown": 14,
-    "description": "Locate a moving opponent through sound, floor vibration, or displaced air and answer from the shortest safe angle even when visibility is poor.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Radar Combat Method"
+    "id": "Echo-Step Counter",
+    "components": {
+      "Ability": {
+        "name": "Echo-Step Counter",
+        "bonus": 13,
+        "cooldown": 14,
+        "description": "Locate a moving opponent through sound, floor vibration, or displaced air and answer from the shortest safe angle even when visibility is poor.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Radar Combat Method"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 640
       }
-    ]
+    }
   }
 }

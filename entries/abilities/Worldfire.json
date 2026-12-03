@@ -1,15 +1,24 @@
 {
   "Worldfire": {
-    "name": "Worldfire",
-    "bonus": 14,
-    "cooldown": 22,
-    "description": "Phoenix fire at full cosmic scale floods the battlefield: every enemy within about a city block takes impact 175 cosmic damage, and anything else in the blaze burns too, allies and bystanders included unless the host shields them on purpose. Calling on it feeds the Phoenix. Damage type: cosmic.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Dark Phoenix Ascendant"
+    "id": "Worldfire",
+    "components": {
+      "Ability": {
+        "name": "Worldfire",
+        "bonus": 14,
+        "cooldown": 22,
+        "description": "Phoenix fire at full cosmic scale floods the battlefield: every enemy within about a city block takes impact 175 cosmic damage, and anything else in the blaze burns too, allies and bystanders included unless the host shields them on purpose. Calling on it feeds the Phoenix. Damage type: cosmic.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Dark Phoenix Ascendant"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 44
       }
-    ]
+    }
   }
 }

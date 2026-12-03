@@ -1,15 +1,24 @@
 {
   "Cybernetic Strength": {
-    "name": "Cybernetic Strength",
-    "bonus": 14,
-    "cooldown": 16,
-    "description": "Use reinforced musculature and powered joints for heavy lifting, grappling, and brutal close-range force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Reanimen Augmentation"
+    "id": "Cybernetic Strength",
+    "components": {
+      "Ability": {
+        "name": "Cybernetic Strength",
+        "bonus": 14,
+        "cooldown": 16,
+        "description": "Use reinforced musculature and powered joints for heavy lifting, grappling, and brutal close-range force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Reanimen Augmentation"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 795
       }
-    ]
+    }
   }
 }

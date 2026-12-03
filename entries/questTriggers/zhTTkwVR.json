@@ -1,0 +1,27 @@
+{
+  "zhTTkwVR": {
+    "id": "zhTTkwVR",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Wrong Place Right Time",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Sanctum incident has resolved one way or another and the player has either engaged with Wong, witnessed Strange's defense, or escaped with what they saw."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Wrong Place Right Time"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 241
+      }
+    }
+  }
+}

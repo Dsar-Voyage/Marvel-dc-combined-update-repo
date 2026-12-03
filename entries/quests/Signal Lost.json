@@ -1,16 +1,25 @@
 {
   "Signal Lost": {
-    "name": "Signal Lost",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Brainiac has made a precise surgical cut to the communications grid — not a full blackout but a targeted severance that separates response teams from relay nodes and each other. Hero units in the field have lost coordination. The intelligence pipeline is dark. The next phase of response requires either restoring the cut or building something that bypasses the interference.",
-    "mainObjective": "Restore communications or establish an alternative coordination channel during the Brainiac siege",
-    "questLocation": "New York City",
-    "questStatement": "Restore the severed communications grid or establish a working alternative channel to support coordinated siege response.",
-    "completionCondition": {
-      "type": "story",
-      "query": "Coordination in New York City is restored during the Brainiac siege: communications are back or a named alternative channel is carrying traffic, and the separated field teams are connected again."
-    },
-    "status": "hidden"
+    "id": "Signal Lost",
+    "components": {
+      "Quest": {
+        "name": "Signal Lost",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Brainiac has made a precise surgical cut to the communications grid — not a full blackout but a targeted severance that separates response teams from relay nodes and each other. Hero units in the field have lost coordination. The intelligence pipeline is dark. The next phase of response requires either restoring the cut or building something that bypasses the interference.",
+        "mainObjective": "Restore communications or establish an alternative coordination channel during the Brainiac siege",
+        "questLocation": "New York City",
+        "questStatement": "Restore the severed communications grid or establish a working alternative channel to support coordinated siege response.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Coordination in New York City is restored during the Brainiac siege: communications are back or a named alternative channel is carrying traffic, and the separated field teams are connected again."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 6
+      }
+    }
   }
 }

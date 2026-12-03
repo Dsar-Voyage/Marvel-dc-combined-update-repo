@@ -1,85 +1,42 @@
 {
   "The Infinity War": {
-    "name": "The Infinity War",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The siege on Bleecker Street was the first move, not the last. Thanos is coming for the Infinity Stones, and each one is somewhere a person in the player's position can reach.",
-    "mainObjective": "See the Infinity War through, Stone by Stone, to whatever is left standing",
-    "questLocation": "New York City",
-    "questStatement": "Follow the Infinity War from the first Stone move to the accounting afterwards. Each Stone is its own fight, and how many of them the player touches is up to them.",
-    "questDesignBrief": "Campaign tracker for the Infinity War arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the arc's final accounting.",
-    "completionCondition": {
-      "type": "narrative-event-completed",
-      "eventId": "iw_ne_after_the_war"
-    },
-    "objectives": {
-      "sanctum": {
-        "id": "sanctum",
-        "text": "Survive the first Stone move at the Sanctum on Bleecker Street",
-        "status": "active"
+    "id": "The Infinity War",
+    "components": {
+      "Quest": {
+        "name": "The Infinity War",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The siege on Bleecker Street was the first move, not the last. Thanos is coming for the Infinity Stones, and each one is somewhere a person in the player's position can reach.",
+        "mainObjective": "See the Infinity War through, Stone by Stone, to whatever is left standing",
+        "questLocation": "New York City",
+        "questStatement": "Follow the Infinity War from the first Stone move to the accounting afterwards. Each Stone is its own fight, and how many of them the player touches is up to them.",
+        "questDesignBrief": "Campaign tracker for the Infinity War arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the arc's final accounting.",
+        "completionCondition": {
+          "type": "narrative-event-completed",
+          "eventId": "iw_ne_after_the_war"
+        },
+        "activeObjectiveId": "sanctum",
+        "status": "hidden",
+        "objectives": {
+          "sanctum": true,
+          "mind": true,
+          "time": true,
+          "space": true,
+          "reality": true,
+          "power": true,
+          "soul": true,
+          "wakanda": true,
+          "gauntlet": true,
+          "five_years": true,
+          "long_road": true,
+          "final": true,
+          "accounting": true
+        }
       },
-      "mind": {
-        "id": "mind",
-        "text": "The Mind Stone: find Vision and decide where the Stone is safest",
-        "status": "hidden"
-      },
-      "time": {
-        "id": "time",
-        "text": "The Time Stone: settle who keeps the Eye of Agamotto",
-        "status": "hidden"
-      },
-      "space": {
-        "id": "space",
-        "text": "The Space Stone: reach Loki before the Tesseract changes hands",
-        "status": "hidden"
-      },
-      "reality": {
-        "id": "reality",
-        "text": "The Reality Stone: get to the Collector on Knowhere before Thanos does",
-        "status": "hidden"
-      },
-      "power": {
-        "id": "power",
-        "text": "The Power Stone: stand with the Nova Corps on Xandar",
-        "status": "hidden"
-      },
-      "soul": {
-        "id": "soul",
-        "text": "The Soul Stone: find Vormir and learn what it costs",
-        "status": "hidden"
-      },
-      "wakanda": {
-        "id": "wakanda",
-        "text": "Hold the line in Wakanda",
-        "status": "hidden"
-      },
-      "gauntlet": {
-        "id": "gauntlet",
-        "text": "Face Thanos before the Gauntlet closes",
-        "status": "hidden"
-      },
-      "five_years": {
-        "id": "five_years",
-        "text": "Come back from five years gone",
-        "status": "hidden"
-      },
-      "long_road": {
-        "id": "long_road",
-        "text": "Carry the five years until everyone comes home",
-        "status": "hidden"
-      },
-      "final": {
-        "id": "final",
-        "text": "Win the last battle",
-        "status": "hidden"
-      },
-      "accounting": {
-        "id": "accounting",
-        "text": "Be there for the accounting",
-        "status": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 200
       }
-    },
-    "activeObjectiveId": "sanctum",
-    "status": "hidden"
+    }
   }
 }

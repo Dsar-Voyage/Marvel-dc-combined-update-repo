@@ -1,17 +1,26 @@
 {
   "Quiet Council": {
-    "name": "Quiet Council",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Strange has convened a small private meeting of people who need to know what is coming. The player is invited because they were there.",
-    "mainObjective": "Sit through the council, absorb the intelligence, and emerge with at least one named contact for what follows",
-    "questLocation": "Sanctum Sanctorum",
-    "questStatement": "Attend the council and learn the shape of the threat before deciding what role the player will take in what comes next.",
-    "questDesignBrief": "Small, private, dangerous. Strange convenes Wong, Tony Stark (or remote), Bruce Wayne (or remote via Batman channel), T'Challa (representative if not personal), and Carol Danvers if available. The player is the youngest person in the room and everyone knows it. The council does not assign the player a stone — it offers them a tier of work they can choose. Do not let famous heroes do everything; leave space for the player's contribution to matter. End with a named contact and an opening for Act 1.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The council has met, the threat has been mapped at a high level, and the player has formed at least one working relationship with a council member they did not have before."
-    },
-    "status": "hidden"
+    "id": "Quiet Council",
+    "components": {
+      "Quest": {
+        "name": "Quiet Council",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Strange has convened a small private meeting of people who need to know what is coming. The player is invited because they were there.",
+        "mainObjective": "Sit through the council, absorb the intelligence, and emerge with at least one named contact for what follows",
+        "questLocation": "Sanctum Sanctorum",
+        "questStatement": "Attend the council and learn the shape of the threat before deciding what role the player will take in what comes next.",
+        "questDesignBrief": "Small, private, dangerous. Strange convenes Wong, Tony Stark (or remote), Bruce Wayne (or remote via Batman channel), T'Challa (representative if not personal), and Carol Danvers if available. The player is the youngest person in the room and everyone knows it. The council does not assign the player a stone — it offers them a tier of work they can choose. Do not let famous heroes do everything; leave space for the player's contribution to matter. End with a named contact and an opening for Act 1.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The council has met, the threat has been mapped at a high level, and the player has formed at least one working relationship with a council member they did not have before."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 18
+      }
+    }
   }
 }

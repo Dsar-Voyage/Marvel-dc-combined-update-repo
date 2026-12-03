@@ -1,46 +1,55 @@
 {
   "Stage quests: civil_war climax": {
-    "name": "Stage quests: civil_war climax",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "civilWarStage",
-        "operator": "equals",
-        "value": "climax"
+    "id": "Stage quests: civil_war climax",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage quests: civil_war climax",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "civilWarStage",
+            "operator": "equals",
+            "value": "climax"
+          },
+          {
+            "type": "read-boolean",
+            "key": "civilWarActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "Unmasked",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: An urgent call reaches the party: someone's secret identity is hours from being broadcast, and the caller asks them to find out whose it is and contain the exposure before it goes public. The first lead arrives by text as the line drops. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "story",
+            "instruction": "Narrator only: A go-between reaches the party with word that registration and resistance leaders have agreed to one last direct conversation, and asks them to attend or shape it. The invitation gives a room, a time and no guarantees. The work is in Washington, D.C. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Unmasked"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Last Argument"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "civilWarActive",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "quest-status",
-        "questId": "Unmasked",
-        "operator": "equals",
-        "value": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 358
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: An urgent call reaches the party: someone's secret identity is hours from being broadcast, and the caller asks them to find out whose it is and contain the exposure before it goes public. The first lead arrives by text as the line drops. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "story",
-        "instruction": "Narrator only: A go-between reaches the party with word that registration and resistance leaders have agreed to one last direct conversation, and asks them to attend or shape it. The invitation gives a room, a time and no guarantees. The work is in Washington, D.C. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Unmasked"
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Last Argument"
-      }
-    ]
+    }
   }
 }

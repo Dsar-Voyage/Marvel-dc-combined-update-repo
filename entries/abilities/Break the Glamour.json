@@ -1,24 +1,33 @@
 {
   "Break the Glamour": {
-    "name": "Break the Glamour",
-    "bonus": 18,
-    "cooldown": 16,
-    "description": "Test a false sensory layer with names, thresholds, mirrored details, ritual logic, and emotional mismatch. Improves attempts to pierce or disrupt illusions, charms, and occult misdirection when evidence of deception exists.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Mystic Grounding"
+    "id": "Break the Glamour",
+    "components": {
+      "Ability": {
+        "name": "Break the Glamour",
+        "bonus": 18,
+        "cooldown": 16,
+        "description": "Test a false sensory layer with names, thresholds, mirrored details, ritual logic, and emotional mismatch. Improves attempts to pierce or disrupt illusions, charms, and occult misdirection when evidence of deception exists.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Mystic Grounding"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "occult"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 30,
-        "variable": "occult"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 20
+      "Template": {},
+      "Order": {
+        "order": 622
       }
-    ]
+    }
   }
 }

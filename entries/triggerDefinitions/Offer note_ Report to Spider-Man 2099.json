@@ -1,25 +1,34 @@
 {
   "Offer note: Report to Spider-Man 2099": {
-    "name": "Offer note: Report to Spider-Man 2099",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Report to Spider-Man 2099",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Report to Spider-Man 2099",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Report to Spider-Man 2099",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Report to Spider-Man 2099",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Spider-Man 2099 brings the party a summons now, in this scene: a Spider Society message lights a borrowed wrist device, telling them to report to the Mission Forum and account for themselves. The work is at the Mission Forum of the Great Loom, in the Web of Life Nexus. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 690
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Spider-Man 2099 brings the party a summons now, in this scene: a Spider Society message lights a borrowed wrist device, telling them to report to the Mission Forum and account for themselves. The work is at the Mission Forum of the Great Loom, in the Web of Life Nexus. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

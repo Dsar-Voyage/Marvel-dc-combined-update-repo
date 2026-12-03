@@ -1,42 +1,51 @@
 {
   "Snap: survived": {
-    "name": "Snap: survived",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "infinityWarActive",
-        "operator": "equals",
-        "value": true
+    "id": "Snap: survived",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Snap: survived",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "infinityWarActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-boolean",
+            "key": "snapClimaxReached",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "snapState",
+            "operator": "equals",
+            "value": "none"
+          },
+          {
+            "type": "story",
+            "query": "Thanos has snapped his fingers with the Gauntlet and the player character is still alive afterward. Not when the snap is only threatened or still being fought over."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the snap happened and the player survived. Half of all life is gone. Show the silence first, then the work: survivors to protect and coordinate, and a long road toward reversing it."
+          },
+          {
+            "type": "write-string",
+            "key": "snapState",
+            "operator": "set",
+            "value": "survived"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "snapClimaxReached",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "snapState",
-        "operator": "equals",
-        "value": "none"
-      },
-      {
-        "type": "story",
-        "query": "Thanos has snapped his fingers with the Gauntlet and the player character is still alive afterward. Not when the snap is only threatened or still being fought over."
+      "Template": {},
+      "Order": {
+        "order": 343
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the snap happened and the player survived. Half of all life is gone. Show the silence first, then the work: survivors to protect and coordinate, and a long road toward reversing it."
-      },
-      {
-        "type": "write-string",
-        "key": "snapState",
-        "operator": "set",
-        "value": "survived"
-      }
-    ]
+    }
   }
 }

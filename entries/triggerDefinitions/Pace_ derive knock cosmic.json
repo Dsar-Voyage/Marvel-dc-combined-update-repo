@@ -1,34 +1,43 @@
 {
   "Pace: derive knock cosmic": {
-    "name": "Pace: derive knock cosmic",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "paceReady",
-        "operator": "equals",
-        "value": true
+    "id": "Pace: derive knock cosmic",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Pace: derive knock cosmic",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "paceReady",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "equals",
+            "value": "action"
+          },
+          {
+            "type": "read-string",
+            "key": "lanes",
+            "operator": "regex",
+            "value": "\\|(cosmic|invincible)\\|"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "knockCos",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "equals",
-        "value": "action"
-      },
-      {
-        "type": "read-string",
-        "key": "lanes",
-        "operator": "regex",
-        "value": "\\|(cosmic|invincible)\\|"
+      "Template": {},
+      "Order": {
+        "order": 98
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "knockCos",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

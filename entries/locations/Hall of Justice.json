@@ -1,184 +1,60 @@
 {
   "Hall of Justice": {
-    "x": -34,
-    "y": 8,
-    "name": "Hall of Justice",
-    "areas": {
-      "Embassy Hall": {
-        "paths": [
-          "Grand Atrium",
-          "Hall of Justice Archive Vault",
-          "Medical Response Wing"
+    "id": "Hall of Justice",
+    "components": {
+      "Location": {
+        "x": -34,
+        "y": 8,
+        "name": "Hall of Justice",
+        "radius": 1,
+        "region": "Washington and Mid-Atlantic Federal Corridor",
+        "factions": [
+          "Justice League"
         ],
-        "description": "A diplomatic corridor of meeting chambers, reception suites, guarded conference rooms and carefully managed intergovernmental access. The corridor runs long and high-ceilinged, pale marble with a blue runner down its center and national flags hung along the walls. Liaison staff with tablets guide delegations between rooms past security officers at the doors. Daylight falls through tall clerestory windows, and footsteps and lowered voices carry along the marble. A reception table near the entrance holds name cards for the day's visitors.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/b8ce15e5-54b1-4242-97cd-0540ebdcad07.png"
-          }
-        }
-      },
-      "Grand Atrium": {
-        "paths": [
-          "Hall of Justice Operations Floor",
-          "Embassy Hall",
-          "Hall of Justice Training Annex"
+        "basicInfo": "The Justice League's public headquarters in Washington, D.C. (from New York about three hours by train or an hour by jet or plane, never a short ride across a park), a major Earthside coordination center that serves as both public symbol and practical hub for heroic briefings, diplomacy, and rapid response. The building has to handle heroics, diplomacy, public reassurance, and bureaucratic friction in the same day without dropping the mask of competence.\n\n## LAYOUT\nA public-facing coordination center with a grand atrium, exhibition space, and briefing rooms above — plus operational levels the tour does not include. The building is deliberately welcoming and deliberately layered.\n\n## WHO IS HERE\nLeague members rotating through, liaison staff from several agencies, visiting delegations, and members of the public on tours. The public presence is the point rather than a compromise.\n\n## ACCESS\nThe atrium and exhibits are genuinely open. Briefing levels require standing or invitation. Operational access is by membership or formal request, and requests are answered.\n\n## WHAT YOU CAN DO HERE\nMake a formal request for assistance and receive a real answer. Attend a diplomatic reception. Meet a League member in a professional capacity. Use the coordination infrastructure. Be the public the building was designed to reassure.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Hall is where logistics and theater meet. School tours, embassy visits, emergency launches and evidence handling share one roof, so small administrative failures become political ones. Wonder Woman receives delegations in the Grand Atrium; Martian Manhunter (J'onn J'onzz), Cyborg (Victor Stone) and John Stewart run the Hall of Justice Operations Floor.\n\n## SECRET\nThe Hall of Justice Archive Vault stores evidence from League cases, and one A.R.G.U.S. liaison has been copying it for Amanda Waller. The clue: an evidence box sealed with a different tape than the Hall uses.\n\n## PEOPLE\n- Grand Atrium: Wonder Woman, Booster Gold, Elongated Man, Plastic Man with tour groups.\n- Hall of Justice Training Annex: Firestorm, Metamorpho, Katana. Embassy Hall: Animal Man, Blue Devil.\n\n## HOOKS\n- At the Hall of Justice Open House a visitor recognizes something they should not, a family asks for help, a donor wants a private word, or a false alarm becomes real.\n\n## REGIONAL MAP PLACEMENT\nHall of Justice lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth.",
+        "visualTags": [
+          "heroic monument",
+          "broad marble hall",
+          "public atrium",
+          "secure command floor",
+          "hangar access",
+          "diplomatic chamber",
+          "hero statuary",
+          "earthside headquarters"
         ],
-        "description": "A broad public-facing central hall of memorial displays, mission boards, statuary and ceremonial space meant to inspire confidence. Light pours through a high glass dome onto white stone and a ring of statues larger than life. Tour groups gather around docents by the memorial displays, children press against the exhibit glass, and visitors photograph each other beneath the figures. Voices rise into the dome and come back softened. Screening at the doors is quick and friendly, and the floor is rarely empty.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c0f63c59-db1d-4cee-b837-f79e00f46a91.png"
-          }
-        }
-      },
-      "Hall of Justice Archive Vault": {
-        "paths": [
-          "Embassy Hall",
-          "Hall of Justice Training Annex"
-        ],
-        "description": "A protected record chamber containing mission data, historical files, threat profiles and sensitive operational memory. Server cabinets and fireproof file drawers share a low, cool room behind a vault door. Archivists work at terminals in soft white light to the whir of cooling fans. Requests are answered, though rarely on the same day.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ee98df0d-f85a-449a-a5e8-43db8b789173.png"
-          }
-        }
-      },
-      "Secure Hangar": {
-        "paths": [
-          "Hall of Justice Operations Floor",
-          "Hall of Justice Training Annex",
-          "Medical Response Wing"
-        ],
-        "description": "A reinforced vehicle bay and launch access point used for ground response, atmospheric craft and high-speed deployment. Aircraft and armored vehicles stand on painted pads under hanging lamps. Ground crew in coveralls run checks from rolling stairs. When the blast door opens, the launch alarm rings through the hangar.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/3cde68fe-4df9-46e9-926b-06ea62c28c6c.png"
-          }
-        }
-      },
-      "Hall of Justice Training Annex": {
-        "paths": [
-          "Grand Atrium",
-          "Secure Hangar",
-          "Hall of Justice Archive Vault"
-        ],
-        "description": "A groundside training and readiness zone of sparring halls, simulation systems, equipment rooms and mission rehearsal spaces. The main hall is a high box of reinforced panels, scuffed and dented. Simulation projectors throw blue grids across the floor, and impacts boom against the padding. Damage is repaired weekly and never completely.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a8f0d07c-1c60-46e6-a5d5-18fca8651bcc.png"
-          }
-        }
-      },
-      "Hall of Justice Operations Floor": {
-        "paths": [
-          "Grand Atrium",
-          "Secure Hangar",
-          "Medical Response Wing"
-        ],
-        "description": "A secure tactical level of communications stations, live feeds, crisis mapping and coordinated field command. Curved rows of consoles face a wall map of the world dotted with incident markers, and the screens give the room a steady blue light. Coordinators and liaison officers from several agencies work side by side in headsets, relaying calls in clipped voices. League members pass through between assignments to read the board. Escorted guests come in through one security door and stand behind a yellow line.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a12c89f6-f5c9-4fc6-9d4f-b5c2ba9dd174.png"
-          }
-        }
-      },
-      "Medical Response Wing": {
-        "paths": [
-          "Hall of Justice Operations Floor",
-          "Embassy Hall",
-          "Secure Hangar"
-        ],
-        "description": "A rapid-care and stabilization unit for field injuries, decontamination and emergency rescue intake. Wide doors open from an ambulance bay onto triage bays curtained in pale blue. Medics and nurses work under bright overhead panels while monitors chirp. The wing keeps beds free even on quiet days, and it rarely needs all of them.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/d5b9f8c8-627a-44aa-b207-1367fb495255.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Washington and Mid-Atlantic Federal Corridor",
-    "factions": [
-      "Justice League"
-    ],
-    "basicInfo": "A major Earthside coordination center that serves as both public symbol and practical hub for heroic briefings, diplomacy, and rapid response. The building has to handle heroics, diplomacy, public reassurance, and bureaucratic friction in the same day without dropping the mask of competence.\n\n## LAYOUT\nA public-facing coordination center with a grand atrium, exhibition space, and briefing rooms above — plus operational levels the tour does not include. The building is deliberately welcoming and deliberately layered.\n\n## WHO IS HERE\nLeague members rotating through, liaison staff from several agencies, visiting delegations, and members of the public on tours. The public presence is the point rather than a compromise.\n\n## ACCESS\nThe atrium and exhibits are genuinely open. Briefing levels require standing or invitation. Operational access is by membership or formal request, and requests are answered.\n\n## WHAT YOU CAN DO HERE\nMake a formal request for assistance and receive a real answer. Attend a diplomatic reception. Meet a League member in a professional capacity. Use the coordination infrastructure. Be the public the building was designed to reassure.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Hall is where logistics and theater meet. School tours, embassy visits, emergency launches and evidence handling share one roof, so small administrative failures become political ones. Wonder Woman receives delegations in the Grand Atrium; Martian Manhunter (J'onn J'onzz), Cyborg (Victor Stone) and John Stewart run the Hall of Justice Operations Floor.\n\n## SECRET\nThe Hall of Justice Archive Vault stores evidence from League cases, and one A.R.G.U.S. liaison has been copying it for Amanda Waller. The clue: an evidence box sealed with a different tape than the Hall uses.\n\n## PEOPLE\n- Grand Atrium: Wonder Woman, Booster Gold, Elongated Man, Plastic Man with tour groups.\n- Hall of Justice Training Annex: Firestorm, Metamorpho, Katana. Embassy Hall: Animal Man, Blue Devil.\n\n## HOOKS\n- At the Hall of Justice Open House a visitor recognizes something they should not, a family asks for help, a donor wants a private word, or a false alarm becomes real.\n\n## REGIONAL MAP PLACEMENT\nHall of Justice lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth.",
-    "visualTags": [
-      "heroic monument",
-      "broad marble hall",
-      "public atrium",
-      "secure command floor",
-      "hangar access",
-      "diplomatic chamber",
-      "hero statuary",
-      "earthside headquarters"
-    ],
-    "npcLevelRange": {
-      "min": 6,
-      "max": 44
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 6,
+          "max": 44
         },
-        "imageUrl": "legacy/location_images/20bc619c-51e5-49bc-a237-3f935719a9dc.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/20bc619c-51e5-49bc-a237-3f935719a9dc.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Embassy Hall": true,
+          "Grand Atrium": true,
+          "Hall of Justice Archive Vault": true,
+          "Secure Hangar": true,
+          "Hall of Justice Training Annex": true,
+          "Hall of Justice Operations Floor": true,
+          "Medical Response Wing": true
+        }
+      },
+      "Order": {
+        "order": 145
       }
-    },
-    "initialKnown": true
+    }
   }
 }

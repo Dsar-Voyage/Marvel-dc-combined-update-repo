@@ -1,18 +1,27 @@
 {
   "__generated_quest_progress__/A Place of Our Own": {
-    "name": "__generated_quest_progress__/A Place of Our Own",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story",
-        "query": "The party has secured a specific site as their own base, lair or hideout on screen: a deal paid or agreed, a lease or claim settled, or a squat made safe, and the place is named. Not when they are only looking, comparing sites or planning to come back."
+    "id": "__generated_quest_progress__/A Place of Our Own",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/A Place of Our Own",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The party has secured a specific site as their own base, lair or hideout on screen: a deal paid or agreed, a lease or claim settled, or a squat made safe, and the place is named. Not when they are only looking, comparing sites or planning to come back."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Place of Our Own"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 434
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-progress",
-        "questId": "A Place of Our Own"
-      }
-    ]
+    }
   }
 }

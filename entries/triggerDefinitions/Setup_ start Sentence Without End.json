@@ -1,44 +1,53 @@
 {
   "Setup: start Sentence Without End": {
-    "name": "Setup: start Sentence Without End",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "Sentence Without End"
+    "id": "Setup: start Sentence Without End",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start Sentence Without End",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "Sentence Without End"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "living"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|cosmic|prison|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "noon"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 3
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Secure a place among the Phantom Zone prisoners before someone claims you"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 25
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "living"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|cosmic|prison|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "noon"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 3
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Secure a place among the Phantom Zone prisoners before someone claims you"
-      }
-    ]
+    }
   }
 }

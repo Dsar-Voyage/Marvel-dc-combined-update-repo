@@ -1,20 +1,29 @@
 {
   "Doubt Seed": {
-    "name": "Doubt Seed",
-    "bonus": 11,
-    "cooldown": 18,
-    "description": "Slip a precise emotional fracture into a target's certainty so plans wobble, trust cracks, and nerve starts to go.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Empathic Influence"
+    "id": "Doubt Seed",
+    "components": {
+      "Ability": {
+        "name": "Doubt Seed",
+        "bonus": 11,
+        "cooldown": 18,
+        "description": "Slip a precise emotional fracture into a target's certainty so plans wobble, trust cracks, and nerve starts to go.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Empathic Influence"
+          },
+          {
+            "type": "skill",
+            "amount": 35,
+            "variable": "deception"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 35,
-        "variable": "deception"
+      "Template": {},
+      "Order": {
+        "order": 54
       }
-    ]
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "Undying Surge": {
-    "name": "Undying Surge",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Force a frightening regenerative spike that keeps you present through trauma, blood loss, and punishment that should drop you.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Healing Factor"
+    "id": "Undying Surge",
+    "components": {
+      "Ability": {
+        "name": "Undying Surge",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Force a frightening regenerative spike that keeps you present through trauma, blood loss, and punishment that should drop you.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Healing Factor"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "survival"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "survival"
+      "Template": {},
+      "Order": {
+        "order": 346
       }
-    ]
+    }
   }
 }

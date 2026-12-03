@@ -1,15 +1,24 @@
 {
   "Duplicate Shield": {
-    "name": "Duplicate Shield",
-    "bonus": 9,
-    "cooldown": 18,
-    "description": "Use one body to intercept, carry, or protect another without treating that duplicate as disposable or consequence-free.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Self-Duplication"
+    "id": "Duplicate Shield",
+    "components": {
+      "Ability": {
+        "name": "Duplicate Shield",
+        "bonus": 9,
+        "cooldown": 18,
+        "description": "Use one body to intercept, carry, or protect another without treating that duplicate as disposable or consequence-free.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Self-Duplication"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 546
       }
-    ]
+    }
   }
 }

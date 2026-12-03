@@ -1,20 +1,29 @@
 {
   "Webline Ricochet Assault": {
-    "name": "Webline Ricochet Assault",
-    "bonus": 13,
-    "cooldown": 18,
-    "description": "Anchor multiple web lines and redirect through them in a rapid sequence of changing attack vectors. Each impact carries movement momentum, but poor anchor points or severed lines can break the chain. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Wall-Crawler Combat Method"
+    "id": "Webline Ricochet Assault",
+    "components": {
+      "Ability": {
+        "name": "Webline Ricochet Assault",
+        "bonus": 13,
+        "cooldown": 18,
+        "description": "Anchor multiple web lines and redirect through them in a rapid sequence of changing attack vectors. Each impact carries movement momentum, but poor anchor points or severed lines can break the chain. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Wall-Crawler Combat Method"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Web-Slinging"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Web-Slinging"
+      "Template": {},
+      "Order": {
+        "order": 1070
       }
-    ]
+    }
   }
 }

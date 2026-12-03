@@ -1,20 +1,29 @@
 {
   "chain/Aftermath of Xandar/Whispers of the Soul": {
-    "name": "chain/Aftermath of Xandar/Whispers of the Soul",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Aftermath of Xandar"
+    "id": "chain/Aftermath of Xandar/Whispers of the Soul",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Aftermath of Xandar/Whispers of the Soul",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Aftermath of Xandar"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Whispers of the Soul"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 385
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Whispers of the Soul"
-      }
-    ]
+    }
   }
 }

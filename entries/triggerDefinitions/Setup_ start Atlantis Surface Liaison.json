@@ -1,44 +1,53 @@
 {
   "Setup: start Atlantis Surface Liaison": {
-    "name": "Setup: start Atlantis Surface Liaison",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "Atlantis Surface Liaison"
+    "id": "Setup: start Atlantis Surface Liaison",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start Atlantis Surface Liaison",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "Atlantis Surface Liaison"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "calm"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|diplomacy|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "evening"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 6
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Solve the Atlantis diplomatic leak"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 34
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "calm"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|diplomacy|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "evening"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 6
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Solve the Atlantis diplomatic leak"
-      }
-    ]
+    }
   }
 }

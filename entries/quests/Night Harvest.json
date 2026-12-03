@@ -1,16 +1,25 @@
 {
   "Night Harvest": {
-    "name": "Night Harvest",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The splinter faction has conducted an unauthorized strike against a human intelligence target. The X-Men have hours before this becomes international.",
-    "mainObjective": "Contain the fallout from the splinter faction's unauthorized strike",
-    "questLocation": "Krakoa",
-    "questStatement": "Respond to the splinter faction's unauthorized operation before it triggers an international incident.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The fallout from the Krakoan splinter faction's unauthorized strike on the human intelligence target is resolved — contained, escalated, or owned — and the X-Men know where they stand on it."
-    },
-    "status": "hidden"
+    "id": "Night Harvest",
+    "components": {
+      "Quest": {
+        "name": "Night Harvest",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The splinter faction has conducted an unauthorized strike against a human intelligence target. The X-Men have hours before this becomes international.",
+        "mainObjective": "Contain the fallout from the splinter faction's unauthorized strike",
+        "questLocation": "Krakoa",
+        "questStatement": "Respond to the splinter faction's unauthorized operation before it triggers an international incident.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The fallout from the Krakoan splinter faction's unauthorized strike on the human intelligence target is resolved — contained, escalated, or owned — and the X-Men know where they stand on it."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 17
+      }
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "Combat Positioning": {
-    "name": "Combat Positioning",
-    "bonus": 10,
-    "cooldown": 14,
-    "description": "Break from a target's firing line with disciplined lateral movement and immediately re-establish from a better angle. Deny a clean shot by not being where you were.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Tactical Shooting"
+    "id": "Combat Positioning",
+    "components": {
+      "Ability": {
+        "name": "Combat Positioning",
+        "bonus": 10,
+        "cooldown": 14,
+        "description": "Break from a target's firing line with disciplined lateral movement and immediately re-establish from a better angle. Deny a clean shot by not being where you were.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Tactical Shooting"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "martial_arts"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "martial_arts"
+      "Template": {},
+      "Order": {
+        "order": 719
       }
-    ]
+    }
   }
 }

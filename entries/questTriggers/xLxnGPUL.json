@@ -1,0 +1,27 @@
+{
+  "xLxnGPUL": {
+    "id": "xLxnGPUL",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Thanos Has Five",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has refused, stalled, or accepted Thanos's offer, and the position is locked for the final battle. Not while the conversation is still going or when the player is only weighing an answer."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Thanos Has Five"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 143
+      }
+    }
+  }
+}

@@ -1,20 +1,29 @@
 {
   "Panic Cascade": {
-    "name": "Panic Cascade",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Turn one crack in morale into a spreading chain reaction of fear, distrust, or social collapse.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Empathic Influence"
+    "id": "Panic Cascade",
+    "components": {
+      "Ability": {
+        "name": "Panic Cascade",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Turn one crack in morale into a spreading chain reaction of fear, distrust, or social collapse.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Empathic Influence"
+          },
+          {
+            "type": "skill",
+            "amount": 60,
+            "variable": "deception"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 60,
-        "variable": "deception"
+      "Template": {},
+      "Order": {
+        "order": 311
       }
-    ]
+    }
   }
 }

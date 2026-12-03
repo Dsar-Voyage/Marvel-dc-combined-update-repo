@@ -1,21 +1,30 @@
 {
   "Travel: way wayStars [Red Ring Bearer]": {
-    "name": "Travel: way wayStars [Red Ring Bearer]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Red Ring Bearer"
+    "id": "Travel: way wayStars [Red Ring Bearer]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Red Ring Bearer]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Red Ring Bearer"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 875
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

@@ -1,51 +1,60 @@
 {
   "Sedentary Lifestyle": {
-    "name": "Sedentary Lifestyle",
-    "skills": [
-      {
-        "skill": "investigation",
-        "modifier": 5
+    "id": "Sedentary Lifestyle",
+    "components": {
+      "Trait": {
+        "name": "Sedentary Lifestyle",
+        "skills": [
+          {
+            "skill": "investigation",
+            "modifier": 5
+          },
+          {
+            "skill": "gaming",
+            "modifier": 5
+          },
+          {
+            "skill": "pop_culture",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "focus"
+          },
+          {
+            "modifier": -5,
+            "resource": "stamina"
+          },
+          {
+            "modifier": 5,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [],
+        "excludedBy": [
+          "Athletic Routine"
+        ],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🛋️ Most of your hours go to sitting, resting, studying, gaming, desk work or anything else that asks little of your body. You can be plenty sharp, but your body is less prepared for strain.\n\n🚫 Not with Athletic Routine.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Data Pad",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "The body keeps honest books — stairs are a negotiation, sprints are a crisis, and chairs are home terrain. Show the trade: whatever they were doing while sitting still built real skills, and those skills are the character. Physical scenes should cost them visibly without humiliating them; adrenaline covers the first minute, and the second minute is where the story is.\n\nIf this character also holds Athletic Routine, read one as what they were and the other as what they are now."
       },
-      {
-        "skill": "gaming",
-        "modifier": 5
-      },
-      {
-        "skill": "pop_culture",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 713
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "focus"
-      },
-      {
-        "modifier": -5,
-        "resource": "stamina"
-      },
-      {
-        "modifier": 5,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [],
-    "excludedBy": [
-      "Athletic Routine"
-    ],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🛋️ Most of your hours go to sitting, resting, studying, gaming, desk work or anything else that asks little of your body. You can be plenty sharp, but your body is less prepared for strain.\n\n🚫 Not with Athletic Routine.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Data Pad",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "The body keeps honest books — stairs are a negotiation, sprints are a crisis, and chairs are home terrain. Show the trade: whatever they were doing while sitting still built real skills, and those skills are the character. Physical scenes should cost them visibly without humiliating them; adrenaline covers the first minute, and the second minute is where the story is.\n\nIf this character also holds Athletic Routine, read one as what they were and the other as what they are now."
+    }
   }
 }

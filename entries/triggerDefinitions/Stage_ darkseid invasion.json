@@ -1,65 +1,74 @@
 {
   "Stage: darkseid invasion": {
-    "name": "Stage: darkseid invasion",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "darkseidInvasionActive",
-        "operator": "equals",
-        "value": true
+    "id": "Stage: darkseid invasion",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: darkseid invasion",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "darkseidInvasionActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "darkseidArcStage",
+            "operator": "equals",
+            "value": "approach"
+          },
+          {
+            "type": "narrative-event-status",
+            "eventId": "ds_ne_first_signal",
+            "operator": "regex",
+            "value": "^(completed|stopped)$"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "4"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Apokolips attacks Earth openly. Boom Tubes punch through cities, Parademons are in the streets, and heroes scramble to more fronts than they can hold."
+          },
+          {
+            "type": "write-string",
+            "key": "darkseidArcStage",
+            "operator": "set",
+            "value": "invasion"
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "ds_ne_open_invasion"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "ds_ne_open_invasion"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Hold a front against the Boom Tube invasion.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "darkseidArcStage",
-        "operator": "equals",
-        "value": "approach"
-      },
-      {
-        "type": "narrative-event-status",
-        "eventId": "ds_ne_first_signal",
-        "operator": "regex",
-        "value": "^(completed|stopped)$"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "4"
+      "Template": {},
+      "Order": {
+        "order": 322
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Apokolips attacks Earth openly. Boom Tubes punch through cities, Parademons are in the streets, and heroes scramble to more fronts than they can hold."
-      },
-      {
-        "type": "write-string",
-        "key": "darkseidArcStage",
-        "operator": "set",
-        "value": "invasion"
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "ds_ne_open_invasion"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "ds_ne_open_invasion"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Hold a front against the Boom Tube invasion.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

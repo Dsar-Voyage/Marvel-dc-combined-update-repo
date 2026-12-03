@@ -1,0 +1,27 @@
+{
+  "pox2Yiku": {
+    "id": "pox2Yiku",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/GDA First Assignment",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has identified the source of the signal and reported back to the GDA with actionable intelligence."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "GDA First Assignment"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 204
+      }
+    }
+  }
+}

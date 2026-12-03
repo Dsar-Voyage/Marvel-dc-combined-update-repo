@@ -1,48 +1,57 @@
 {
   "Offer: Silence the Source": {
-    "name": "Offer: Silence the Source",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Latveria"
+    "id": "Offer: Silence the Source",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: Silence the Source",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Latveria"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Silence the Source",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "offerTok",
+            "operator": "regex",
+            "value": "^(0|1|2|3|4|5|6|7)$"
+          },
+          {
+            "type": "read-string",
+            "key": "lanes",
+            "operator": "regex",
+            "value": "\\|(intrigue|villain|agency)\\|"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A contact in the party's own network reports that operational information is leaking out of Latveria, a source Doom's intelligence has also traced, and asks them to find and stop the leak before it becomes Doom's problem. The report arrives encrypted with a short expiry. The work is in Latveria. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Silence the Source"
+          },
+          {
+            "type": "write-string",
+            "key": "offerTok",
+            "operator": "set",
+            "value": ""
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Silence the Source",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "read-string",
-        "key": "offerTok",
-        "operator": "regex",
-        "value": "^(0|1|2|3|4|5|6|7)$"
-      },
-      {
-        "type": "read-string",
-        "key": "lanes",
-        "operator": "regex",
-        "value": "\\|(intrigue|villain|agency)\\|"
+      "Template": {},
+      "Order": {
+        "order": 614
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A contact in the party's own network reports that operational information is leaking out of Latveria, a source Doom's intelligence has also traced, and asks them to find and stop the leak before it becomes Doom's problem. The report arrives encrypted with a short expiry. The work is in Latveria. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Silence the Source"
-      },
-      {
-        "type": "write-string",
-        "key": "offerTok",
-        "operator": "set",
-        "value": ""
-      }
-    ]
+    }
   }
 }

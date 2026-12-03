@@ -1,30 +1,39 @@
 {
   "Lapse: Final Approach": {
-    "name": "Lapse: Final Approach",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "thanosArcStage",
-        "operator": "equals",
-        "value": "lapsed"
+    "id": "Lapse: Final Approach",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lapse: Final Approach",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "thanosArcStage",
+            "operator": "equals",
+            "value": "lapsed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Final Approach",
+            "operator": "equals",
+            "value": "accepted"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Final Approach\" is over: the Infinity War ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+          },
+          {
+            "type": "quest-complete",
+            "questId": "Final Approach"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Final Approach",
-        "operator": "equals",
-        "value": "accepted"
+      "Template": {},
+      "Order": {
+        "order": 423
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Final Approach\" is over: the Infinity War ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
-      },
-      {
-        "type": "quest-complete",
-        "questId": "Final Approach"
-      }
-    ]
+    }
   }
 }

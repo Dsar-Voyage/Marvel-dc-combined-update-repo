@@ -1,21 +1,30 @@
 {
   "Travel: way wayOrbit [Spectre Host]": {
-    "name": "Travel: way wayOrbit [Spectre Host]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Spectre Host"
+    "id": "Travel: way wayOrbit [Spectre Host]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayOrbit [Spectre Host]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Spectre Host"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayOrbit",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 917
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayOrbit",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

@@ -1,15 +1,24 @@
 {
   "Adrenal Overdrive": {
-    "name": "Adrenal Overdrive",
-    "bonus": 15,
-    "cooldown": 18,
-    "description": "Force your enhanced conditioning into a short burst of power, speed, and impact that can swing a close exchange.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Super-Soldier Training"
+    "id": "Adrenal Overdrive",
+    "components": {
+      "Ability": {
+        "name": "Adrenal Overdrive",
+        "bonus": 15,
+        "cooldown": 18,
+        "description": "Force your enhanced conditioning into a short burst of power, speed, and impact that can swing a close exchange.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Super-Soldier Training"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 615
       }
-    ]
+    }
   }
 }

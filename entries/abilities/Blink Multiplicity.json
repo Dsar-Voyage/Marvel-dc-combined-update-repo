@@ -1,20 +1,29 @@
 {
   "Blink Multiplicity": {
-    "name": "Blink Multiplicity",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Teleport several duplicates through a coordinated sequence without merging positions or bypassing individual risk.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Teleportation"
+    "id": "Blink Multiplicity",
+    "components": {
+      "Ability": {
+        "name": "Blink Multiplicity",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Teleport several duplicates through a coordinated sequence without merging positions or bypassing individual risk.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Teleportation"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Self-Duplication"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Self-Duplication"
+      "Template": {},
+      "Order": {
+        "order": 715
       }
-    ]
+    }
   }
 }

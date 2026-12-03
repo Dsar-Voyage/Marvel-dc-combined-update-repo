@@ -1,14 +1,23 @@
 {
   "vin_ne_frontline": {
-    "beats": "Hours after the Coalition's intelligence run pays off, the war reaches one specific front, the one that intelligence pointed at: an occupied world's underground clinic, a Coalition convoy running under a threatened corridor, a medical ship with wounded and no escort, an intelligence station about to be swept, or a reinforcement route where the enemy has just changed a variable. The war's heavy hitters are fighting elsewhere; the local objective cannot be solved by waiting for them, and no rescue is coming in time. The default course, as pressure the people on this front can change: a Viltrumite strike arrives now, and its advantages have to be worked around rather than through — raw speed that shortens every clock, discipline that closes the tactical gaps humans would leave open, acceleration and recovery that punish long fights, and infrastructure targeting that turns civilian systems into hostages. Ordinary hits do nothing without a counter, and the counter has a cost. Unless someone breaks it, the Empire's line holds and the clinic, the convoy, the ship or the station is lost.\n\nA hero or team party is on this front as the Coalition's assigned operators. A cosmic or alien party may be the convoy's crew, the medical ship's escort or the occupied world's own resistance. A lower-power or street-level party has real leverage in what the Viltrumites overlook: logistics, locks, people and routes. A party away from the front gets the Coalition's call for help and joins by choosing to; the scene opens as it reaches the convoy, the clinic, the station or the route.\n\nThe event is complete when the decision to break one Viltrumite line — the convoy, the clinic, the station or the route — has been made and acted on, and the Empire has had to reassign someone to notice it happened.",
-    "title": "Viltrumite War Front",
-    "targetTurns": 24,
-    "onCompleteEffects": [
-      {
-        "type": "quest-init",
-        "value": "Break the Supply Line",
-        "operator": "set"
+    "id": "vin_ne_frontline",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "Hours after the Coalition's intelligence run pays off, the war reaches one specific front, the one that intelligence pointed at: an occupied world's underground clinic, a Coalition convoy running under a threatened corridor, a medical ship with wounded and no escort, an intelligence station about to be swept, or a reinforcement route where the enemy has just changed a variable. The war's heavy hitters are fighting elsewhere; the local objective cannot be solved by waiting for them, and no rescue is coming in time. The default course, as pressure the people on this front can change: a Viltrumite strike arrives now, and its advantages have to be worked around rather than through — raw speed that shortens every clock, discipline that closes the tactical gaps humans would leave open, acceleration and recovery that punish long fights, and infrastructure targeting that turns civilian systems into hostages. Ordinary hits do nothing without a counter, and the counter has a cost. Unless someone breaks it, the Empire's line holds and the clinic, the convoy, the ship or the station is lost.\n\nA hero or team party is on this front as the Coalition's assigned operators. A cosmic or alien party may be the convoy's crew, the medical ship's escort or the occupied world's own resistance. A lower-power or street-level party has real leverage in what the Viltrumites overlook: logistics, locks, people and routes. A party away from the front gets the Coalition's call for help and joins by choosing to; the scene opens as it reaches the convoy, the clinic, the station or the route.\n\nThe event is complete when the decision to break one Viltrumite line — the convoy, the clinic, the station or the route — has been made and acted on, and the Empire has had to reassign someone to notice it happened.",
+        "title": "Viltrumite War Front",
+        "targetTurns": 24,
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "value": "Break the Supply Line",
+            "operator": "set"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 15
       }
-    ]
+    }
   }
 }

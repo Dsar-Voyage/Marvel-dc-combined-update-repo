@@ -1,20 +1,29 @@
 {
   "Killshot Combination": {
-    "name": "Killshot Combination",
-    "bonus": 11,
-    "cooldown": 20,
-    "description": "A full-power combination targeting head, body, and structural balance in rapid succession. Overwhelming output. Disrupts rhythm and depletes guard even against durable targets.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Striking Arts"
+    "id": "Killshot Combination",
+    "components": {
+      "Ability": {
+        "name": "Killshot Combination",
+        "bonus": 11,
+        "cooldown": 20,
+        "description": "A full-power combination targeting head, body, and structural balance in rapid succession. Overwhelming output. Disrupts rhythm and depletes guard even against durable targets.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Striking Arts"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "martial_arts"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "martial_arts"
+      "Template": {},
+      "Order": {
+        "order": 880
       }
-    ]
+    }
   }
 }

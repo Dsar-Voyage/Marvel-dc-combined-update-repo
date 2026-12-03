@@ -1,21 +1,30 @@
 {
   "Travel: way wayOrbit [Synthetic Body Network]": {
-    "name": "Travel: way wayOrbit [Synthetic Body Network]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Synthetic Body Network"
+    "id": "Travel: way wayOrbit [Synthetic Body Network]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayOrbit [Synthetic Body Network]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Synthetic Body Network"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayOrbit",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 928
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayOrbit",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

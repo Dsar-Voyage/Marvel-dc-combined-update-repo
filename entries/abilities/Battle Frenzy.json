@@ -1,25 +1,34 @@
 {
   "Battle Frenzy": {
-    "name": "Battle Frenzy",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Khund blood-glory drive and feral mutation feed the same aggression loop, a state that escalates with contact rather than slowing down. Injury, pressure, and proximity all increase commitment rather than triggering retreat. Difficult to end gracefully once entered. Enemies learn not to let this combination close the distance. Costs significant recovery time per activation.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Khund"
+    "id": "Battle Frenzy",
+    "components": {
+      "Ability": {
+        "name": "Battle Frenzy",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Khund blood-glory drive and feral mutation feed the same aggression loop, a state that escalates with contact rather than slowing down. Injury, pressure, and proximity all increase commitment rather than triggering retreat. Difficult to end gracefully once entered. Enemies learn not to let this combination close the distance. Costs significant recovery time per activation.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "1zNAfyxY"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Feral Mutation"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "brawling"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Feral Mutation"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "brawling"
+      "Template": {},
+      "Order": {
+        "order": 260
       }
-    ]
+    }
   }
 }

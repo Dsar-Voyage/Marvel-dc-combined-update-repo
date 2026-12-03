@@ -1,48 +1,57 @@
 {
   "Stage: iw_ne_start_final_battle_snapped": {
-    "name": "Stage: iw_ne_start_final_battle_snapped",
-    "recurring": false,
-    "conditions": [
-      {
-        "key": "snapState",
-        "type": "read-string",
-        "value": "snapped",
-        "operator": "equals"
+    "id": "Stage: iw_ne_start_final_battle_snapped",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: iw_ne_start_final_battle_snapped",
+        "recurring": false,
+        "conditions": [
+          {
+            "key": "snapState",
+            "type": "read-string",
+            "value": "snapped",
+            "operator": "equals"
+          },
+          {
+            "type": "quests-completed",
+            "value": "Five Years Gone",
+            "operator": "contains"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "3"
+          }
+        ],
+        "effects": [
+          {
+            "type": "narrative-event-start",
+            "eventId": "iw_final_battle_snapped"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "iw_final_battle_snapped"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Get back into the fight on the Wakanda battlefield.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "quests-completed",
-        "value": "Five Years Gone",
-        "operator": "contains"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "3"
+      "Template": {},
+      "Order": {
+        "order": 308
       }
-    ],
-    "effects": [
-      {
-        "type": "narrative-event-start",
-        "eventId": "iw_final_battle_snapped"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "iw_final_battle_snapped"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Get back into the fight on the Wakanda battlefield.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

@@ -1,43 +1,52 @@
 {
   "Stage: urt_test_resolve": {
-    "name": "Stage: urt_test_resolve",
-    "recurring": false,
-    "conditions": [
-      {
-        "key": "allenUrathTestActive",
-        "type": "read-boolean",
-        "value": true,
-        "operator": "equals"
+    "id": "Stage: urt_test_resolve",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: urt_test_resolve",
+        "recurring": false,
+        "conditions": [
+          {
+            "key": "allenUrathTestActive",
+            "type": "read-boolean",
+            "value": true,
+            "operator": "equals"
+          },
+          {
+            "type": "quests-completed",
+            "value": "Urath Champion Evaluation",
+            "operator": "contains"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Allen’s Urath evaluation is complete and cannot restart. Preserve the result as Coalition and Urathian reputation history."
+          },
+          {
+            "key": "allenUrathTestActive",
+            "type": "write-boolean",
+            "value": false,
+            "operator": "set"
+          },
+          {
+            "key": "allenUrathTestComplete",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "none"
+          }
+        ]
       },
-      {
-        "type": "quests-completed",
-        "value": "Urath Champion Evaluation",
-        "operator": "contains"
+      "Template": {},
+      "Order": {
+        "order": 284
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Allen’s Urath evaluation is complete and cannot restart. Preserve the result as Coalition and Urathian reputation history."
-      },
-      {
-        "key": "allenUrathTestActive",
-        "type": "write-boolean",
-        "value": false,
-        "operator": "set"
-      },
-      {
-        "key": "allenUrathTestComplete",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
-      },
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "none"
-      }
-    ]
+    }
   }
 }

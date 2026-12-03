@@ -1,20 +1,29 @@
 {
   "Plague of Conscience": {
-    "name": "Plague of Conscience",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Flood targets with guilt and dread, breaking nerve and will across an area.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Spectre Host"
+    "id": "Plague of Conscience",
+    "components": {
+      "Ability": {
+        "name": "Plague of Conscience",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Flood targets with guilt and dread, breaking nerve and will across an area.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Spectre Host"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 893
       }
-    ]
+    }
   }
 }

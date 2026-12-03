@@ -1,20 +1,29 @@
 {
   "chain/Mordo's Reckoning/The Eye's Keeper": {
-    "name": "chain/Mordo's Reckoning/The Eye's Keeper",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Mordo's Reckoning"
+    "id": "chain/Mordo's Reckoning/The Eye's Keeper",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Mordo's Reckoning/The Eye's Keeper",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Mordo's Reckoning"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Eye's Keeper"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 375
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Eye's Keeper"
-      }
-    ]
+    }
   }
 }

@@ -1,4 +1,4 @@
-# npcs: 735 entries (12.01)
+# npcs: 735 entries (12.03)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -144,7 +144,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Crush | `Crush` | [Crush.json](<Crush.json>) |
 | Crystal | `Crystal` | [Crystal.json](<Crystal.json>) |
 | Cull Obsidian | `Cull Obsidian` | [Cull Obsidian.json](<Cull Obsidian.json>) |
-| Cyborg | `Cyborg` | [Cyborg.json](<Cyborg.json>) |
+| Cyborg | `AxgxzInu` | [AxgxzInu.json](<AxgxzInu.json>) |
 | Cyborg Superman | `Cyborg Superman` | [Cyborg Superman.json](<Cyborg Superman.json>) |
 | Cyclops | `Cyclops` | [Cyclops.json](<Cyclops.json>) |
 | D.A. Sinclair | `D.A. Sinclair` | [D.A. Sinclair.json](<D.A. Sinclair.json>) |
@@ -656,7 +656,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Talon | `Talon` | [Talon.json](<Talon.json>) |
 | Talos | `Talos` | [Talos.json](<Talos.json>) |
 | Taskmaster | `Taskmaster` | [Taskmaster.json](<Taskmaster.json>) |
-| Tech Jacket | `Tech Jacket` | [Tech Jacket.json](<Tech Jacket.json>) |
+| Tech Jacket | `LZOZnYSV` | [LZOZnYSV.json](<LZOZnYSV.json>) |
 | Tekik | `Tekik` | [Tekik.json](<Tekik.json>) |
 | Telia | `Telia` | [Telia.json](<Telia.json>) |
 | Tempest | `Tempest` | [Tempest.json](<Tempest.json>) |

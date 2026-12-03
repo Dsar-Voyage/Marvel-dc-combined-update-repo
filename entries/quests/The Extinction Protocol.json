@@ -1,50 +1,35 @@
 {
   "The Extinction Protocol": {
-    "name": "The Extinction Protocol",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Three activation signals at once, Weapon X, the Sentinel network and something built from Celestial technology, all pointed at mutantkind.",
-    "mainObjective": "Break the Extinction Protocol before it breaks Krakoa",
-    "questLocation": "New York City",
-    "questStatement": "Follow the Extinction Protocol from the first signals to the count afterwards. Which front the player takes, and with whom, is up to them.",
-    "questDesignBrief": "Campaign tracker for the Extinction Protocol arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the arc's final count.",
-    "completionCondition": {
-      "type": "narrative-event-completed",
-      "eventId": "extinction_ne_the_numbers"
-    },
-    "objectives": {
-      "signals": {
-        "id": "signals",
-        "text": "Trace the three simultaneous activation signals",
-        "status": "active"
+    "id": "The Extinction Protocol",
+    "components": {
+      "Quest": {
+        "name": "The Extinction Protocol",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Three activation signals at once, Weapon X, the Sentinel network and something built from Celestial technology, all pointed at mutantkind.",
+        "mainObjective": "Break the Extinction Protocol before it breaks Krakoa",
+        "questLocation": "New York City",
+        "questStatement": "Follow the Extinction Protocol from the first signals to the count afterwards. Which front the player takes, and with whom, is up to them.",
+        "questDesignBrief": "Campaign tracker for the Extinction Protocol arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the arc's final count.",
+        "completionCondition": {
+          "type": "narrative-event-completed",
+          "eventId": "extinction_ne_the_numbers"
+        },
+        "activeObjectiveId": "signals",
+        "status": "hidden",
+        "objectives": {
+          "signals": true,
+          "activation": true,
+          "fronts": true,
+          "mastermind": true,
+          "siege": true,
+          "numbers": true
+        }
       },
-      "activation": {
-        "id": "activation",
-        "text": "Expose the fronts the public cannot see",
-        "status": "hidden"
-      },
-      "fronts": {
-        "id": "fronts",
-        "text": "Pick a front and weigh the Brotherhood's offer",
-        "status": "hidden"
-      },
-      "mastermind": {
-        "id": "mastermind",
-        "text": "Name the intelligence coordinating the Protocol",
-        "status": "hidden"
-      },
-      "siege": {
-        "id": "siege",
-        "text": "Defend Krakoa's gates as the island comes under attack",
-        "status": "hidden"
-      },
-      "numbers": {
-        "id": "numbers",
-        "text": "Sit with the count and decide what comes next for Krakoa",
-        "status": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 203
       }
-    },
-    "activeObjectiveId": "signals",
-    "status": "hidden"
+    }
   }
 }

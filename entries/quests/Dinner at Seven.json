@@ -1,17 +1,26 @@
 {
   "Dinner at Seven": {
-    "name": "Dinner at Seven",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The residents of Doom Manor",
-    "mainObjective": "Get through the first dinner at Doom Manor and find a room that stays put",
-    "questStatement": "Dinner at Doom Manor is at seven, and the residents come home one by one. The player has to get through the first dinner and find a room in the house that stays where it is.",
-    "questDesignBrief": "The Manor Takes Residents opener, domestic and odd. Robotman, Negative Man, Elasti-Woman and Crazy Jane are people with routines. Nobody gives the player a mission. The house has opinions.",
-    "completionCondition": {
-      "type": "story",
-      "query": "At Doom Manor, the first dinner has ended and the player has a room of their own that stays in place, or has chosen to leave the house. Not before dinner is over."
-    },
-    "status": "hidden",
-    "questLocation": "Doom Manor"
+    "id": "Dinner at Seven",
+    "components": {
+      "Quest": {
+        "name": "Dinner at Seven",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The residents of Doom Manor",
+        "mainObjective": "Get through the first dinner at Doom Manor and find a room that stays put",
+        "questStatement": "Dinner at Doom Manor is at seven, and the residents come home one by one. The player has to get through the first dinner and find a room in the house that stays where it is.",
+        "questDesignBrief": "The Manor Takes Residents opener, domestic and odd. Robotman, Negative Man, Elasti-Woman and Crazy Jane are people with routines. Nobody gives the player a mission. The house has opinions.",
+        "completionCondition": {
+          "type": "story",
+          "query": "At Doom Manor, the first dinner has ended and the player has a room of their own that stays in place, or has chosen to leave the house. Not before dinner is over."
+        },
+        "status": "hidden",
+        "questLocation": "Doom Manor"
+      },
+      "Template": {},
+      "Order": {
+        "order": 236
+      }
+    }
   }
 }

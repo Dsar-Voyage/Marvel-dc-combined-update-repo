@@ -1,31 +1,40 @@
 {
   "Level: Coluan": {
-    "name": "Level: Coluan",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Coluan"
+    "id": "Level: Coluan",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Level: Coluan",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "qiBZmnoW"
+          },
+          {
+            "type": "player-level",
+            "operator": "lessThan",
+            "value": 5
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Seasoned Start — Level 10"
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-level",
+            "operator": "set",
+            "value": 5
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-level",
-        "operator": "lessThan",
-        "value": 5
-      },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Seasoned Start — Level 10"
+      "Template": {},
+      "Order": {
+        "order": 142
       }
-    ],
-    "effects": [
-      {
-        "type": "player-level",
-        "operator": "set",
-        "value": 5
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

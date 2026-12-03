@@ -1,25 +1,33 @@
 {
   "Foundry Canyons": {
-    "name": "Foundry Canyons",
-    "realm": "Thanagar",
-    "x": 0,
-    "y": 0,
-    "basicInfo": "Deep, scorched gorges of red rock glow day and night with the orange glare of blast furnaces and molten metal channels. Thick industrial haze and sulfurous smoke billow up from the Nth Metal Foundries, filling the hot canyon air with the deafening clang of drop-hammers and anti-gravity smelters.",
-    "hiddenInfo": "Overworked foundry laborers are secretly smuggling slivers of pure Nth metal out in their boots to forge improvised anti-gravity bombs.",
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7a8a710c-aa90-4cb0-8b31-343d44704162.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "Foundry Canyons",
+    "components": {
+      "Region": {
+        "name": "Foundry Canyons",
+        "realm": "Thanagar",
+        "x": 0,
+        "y": 0,
+        "basicInfo": "Deep, scorched gorges of red rock glow day and night with the orange glare of blast furnaces and molten metal channels. Thick industrial haze and sulfurous smoke billow up from the Nth Metal Foundries, filling the hot canyon air with the deafening clang of drop-hammers and anti-gravity smelters.",
+        "hiddenInfo": "Overworked foundry laborers are secretly smuggling slivers of pure Nth metal out in their boots to forge improvised anti-gravity bombs.",
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/7a8a710c-aa90-4cb0-8b31-343d44704162.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "factions": [
+          "Thanagarian Empire"
+        ]
+      },
+      "Order": {
+        "order": 425
       }
-    },
-    "factions": [
-      "Thanagarian Empire"
-    ]
+    }
   }
 }

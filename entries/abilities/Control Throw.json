@@ -1,15 +1,24 @@
 {
   "Control Throw": {
-    "name": "Control Throw",
-    "bonus": 13,
-    "cooldown": 16,
-    "description": "Take an opponent off their feet and control where they land, using their momentum and body weight against them. Puts them in a significantly worse position than before.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Grappling Arts"
+    "id": "Control Throw",
+    "components": {
+      "Ability": {
+        "name": "Control Throw",
+        "bonus": 13,
+        "cooldown": 16,
+        "description": "Take an opponent off their feet and control where they land, using their momentum and body weight against them. Puts them in a significantly worse position than before.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Grappling Arts"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 271
       }
-    ]
+    }
   }
 }

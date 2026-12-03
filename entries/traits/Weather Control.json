@@ -1,57 +1,66 @@
 {
   "Weather Control": {
-    "name": "Weather Control",
-    "skills": [
-      {
-        "skill": "survival",
-        "modifier": 5
+    "id": "Weather Control",
+    "components": {
+      "Trait": {
+        "name": "Weather Control",
+        "skills": [
+          {
+            "skill": "survival",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          },
+          {
+            "skill": "meteorology",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Storm Call",
+          "Sky Strike"
+        ],
+        "resources": [
+          {
+            "modifier": 15,
+            "resource": "energy"
+          },
+          {
+            "modifier": 5,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 2,
+            "attribute": "willpower"
+          },
+          {
+            "modifier": 1,
+            "attribute": "presence"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "⛈️ You command the atmosphere as one system, summoning storms, steering precipitation, shifting temperature, and dragging lightning down from the sky. It reaches wider than Lightning Control because it rules the weather as a whole.",
+        "resistances": [
+          "lightning",
+          "cold"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "nullification"
+        ],
+        "traitNarrativeEffects": "Weather narrates at civic scale — pressure dropping before the argument ends, a private storm parked over one block, sunlight granted like a pardon. The sky is slow to summon and slower to apologize; fronts have momentum and farmers have losses. Show mood bleeding into the barometer as the constant tell. Indoor venues shrink the throne; ecological and economic consequence is the tax collectors always come for."
       },
-      {
-        "skill": "power_control",
-        "modifier": 3
-      },
-      {
-        "skill": "meteorology",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 521
       }
-    ],
-    "abilities": [
-      "Storm Call",
-      "Sky Strike"
-    ],
-    "resources": [
-      {
-        "modifier": 15,
-        "resource": "energy"
-      },
-      {
-        "modifier": 5,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 2,
-        "attribute": "willpower"
-      },
-      {
-        "modifier": 1,
-        "attribute": "presence"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "⛈️ You command the atmosphere as one system, summoning storms, steering precipitation, shifting temperature, and dragging lightning down from the sky. It reaches wider than Lightning Control because it rules the weather as a whole.",
-    "resistances": [
-      "lightning",
-      "cold"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "nullification"
-    ],
-    "traitNarrativeEffects": "Weather narrates at civic scale — pressure dropping before the argument ends, a private storm parked over one block, sunlight granted like a pardon. The sky is slow to summon and slower to apologize; fronts have momentum and farmers have losses. Show mood bleeding into the barometer as the constant tell. Indoor venues shrink the throne; ecological and economic consequence is the tax collectors always come for."
+    }
   }
 }

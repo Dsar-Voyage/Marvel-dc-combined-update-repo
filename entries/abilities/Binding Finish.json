@@ -1,24 +1,33 @@
 {
   "Binding Finish": {
-    "name": "Binding Finish",
-    "bonus": 18,
-    "cooldown": 16,
-    "description": "End a fight by securing hands, movement, weapon access, power posture, or escape route instead of causing more injury. Improves a restraint-focused finish using gear, powers, webbing, magic, terrain, or trained control.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Nonlethal Finish"
+    "id": "Binding Finish",
+    "components": {
+      "Ability": {
+        "name": "Binding Finish",
+        "bonus": 18,
+        "cooldown": 16,
+        "description": "End a fight by securing hands, movement, weapon access, power posture, or escape route instead of causing more injury. Improves a restraint-focused finish using gear, powers, webbing, magic, terrain, or trained control.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Nonlethal Finish"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "brawling"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 30,
-        "variable": "brawling"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 20
+      "Template": {},
+      "Order": {
+        "order": 360
       }
-    ]
+    }
   }
 }

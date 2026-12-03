@@ -1,26 +1,35 @@
 {
   "Level: Eternal": {
-    "name": "Level: Eternal",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Eternal"
+    "id": "Level: Eternal",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Level: Eternal",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "RUof9jeO"
+          },
+          {
+            "type": "player-level",
+            "operator": "lessThan",
+            "value": 10
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-level",
+            "operator": "set",
+            "value": 10
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-level",
-        "operator": "lessThan",
-        "value": 10
+      "Template": {},
+      "Order": {
+        "order": 119
       }
-    ],
-    "effects": [
-      {
-        "type": "player-level",
-        "operator": "set",
-        "value": 10
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

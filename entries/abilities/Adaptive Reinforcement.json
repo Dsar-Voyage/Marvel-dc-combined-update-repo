@@ -1,15 +1,24 @@
 {
   "Adaptive Reinforcement": {
-    "name": "Adaptive Reinforcement",
-    "bonus": 10,
-    "cooldown": 20,
-    "description": "Shift armor density and power toward the section facing a known attack pattern.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Tech Jacket Bond"
+    "id": "Adaptive Reinforcement",
+    "components": {
+      "Ability": {
+        "name": "Adaptive Reinforcement",
+        "bonus": 10,
+        "cooldown": 20,
+        "description": "Shift armor density and power toward the section facing a known attack pattern.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Tech Jacket Bond"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 971
       }
-    ]
+    }
   }
 }

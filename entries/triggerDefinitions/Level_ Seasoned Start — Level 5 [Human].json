@@ -1,31 +1,40 @@
 {
   "Level: Seasoned Start — Level 5 [Human]": {
-    "name": "Level: Seasoned Start — Level 5 [Human]",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Seasoned Start — Level 5"
+    "id": "Level: Seasoned Start — Level 5 [Human]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Level: Seasoned Start — Level 5 [Human]",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Seasoned Start — Level 5"
+          },
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "1FXmiHhG"
+          },
+          {
+            "type": "player-level",
+            "operator": "lessThan",
+            "value": 5
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-level",
+            "operator": "set",
+            "value": 5
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Human"
-      },
-      {
-        "type": "player-level",
-        "operator": "lessThan",
-        "value": 5
+      "Template": {},
+      "Order": {
+        "order": 109
       }
-    ],
-    "effects": [
-      {
-        "type": "player-level",
-        "operator": "set",
-        "value": 5
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

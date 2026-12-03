@@ -1,61 +1,70 @@
 {
   "Psionics": {
-    "name": "Psionics",
-    "skills": [
-      {
-        "skill": "psionics",
-        "modifier": 6
+    "id": "Psionics",
+    "components": {
+      "Trait": {
+        "name": "Psionics",
+        "skills": [
+          {
+            "skill": "psionics",
+            "modifier": 6
+          },
+          {
+            "skill": "investigation",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          }
+        ],
+        "abilities": [
+          "Mind Thrust",
+          "Telekinetic Redirect"
+        ],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "focus"
+          },
+          {
+            "modifier": 5,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          },
+          {
+            "modifier": 1,
+            "attribute": "intellect"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🧠 Your mind breaks past ordinary limits into telepathy, raw mental force, and psychic defense, and carries enough telekinetic control to turn aside whatever is already in motion. Raw lifting and holding belong to Telekinesis.",
+        "resistances": [
+          "psychic"
+        ],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Psi Amplifier Headset",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [
+          "nullification"
+        ],
+        "traitNarrativeEffects": "Psionics reads as trespass done quietly — surface thoughts arriving like overheard radio, objects moving with a glance and a nosebleed, the migraine economy of minds pushed too far. Show ethics as texture: every read is a door tried, every push a signature. Static, discipline, and psychic defenses blunt it; other telepaths feel the touch and remember it. Secrets stop being load-bearing around them, and institutions notice."
       },
-      {
-        "skill": "investigation",
-        "modifier": 5
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
+      "Template": {},
+      "Order": {
+        "order": 30
       }
-    ],
-    "abilities": [
-      "Mind Thrust",
-      "Telekinetic Redirect"
-    ],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "focus"
-      },
-      {
-        "modifier": 5,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      },
-      {
-        "modifier": 1,
-        "attribute": "intellect"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🧠 Your mind breaks past ordinary limits into telepathy, raw mental force, and psychic defense, and carries enough telekinetic control to turn aside whatever is already in motion. Raw lifting and holding belong to Telekinesis.",
-    "resistances": [
-      "psychic"
-    ],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Psi Amplifier Headset",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [
-      "nullification"
-    ],
-    "traitNarrativeEffects": "Psionics reads as trespass done quietly — surface thoughts arriving like overheard radio, objects moving with a glance and a nosebleed, the migraine economy of minds pushed too far. Show ethics as texture: every read is a door tried, every push a signature. Static, discipline, and psychic defenses blunt it; other telepaths feel the touch and remember it. Secrets stop being load-bearing around them, and institutions notice."
+    }
   }
 }

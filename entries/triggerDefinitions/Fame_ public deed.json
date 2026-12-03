@@ -1,32 +1,41 @@
 {
   "Fame: public deed": {
-    "name": "Fame: public deed",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "\\b([Ss]av|[Rr]escu|protec|evac|[Ss]top(?! by| at| in)|defea|pull|carr|shiel|catch(?! u)|lift)"
+    "id": "Fame: public deed",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Fame: public deed",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b([Ss]av|[Rr]escu|protec|evac|[Ss]top(?! by| at| in)|defea|pull|carr|shiel|catch(?! u)|lift)"
+          },
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "\\b([Cc]ameras?|[Cc]rowd|[Ff]ilming|[Rr]eporter|[Nn]ews (crew|van)|[Vv]iral|[Bb]ystander)"
+          },
+          {
+            "type": "read-number",
+            "key": "fame",
+            "operator": "lessThan",
+            "value": 100
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "fame",
+            "operator": "add",
+            "value": 3
+          }
+        ]
       },
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "\\b([Cc]ameras?|[Cc]rowd|[Ff]ilming|[Rr]eporter|[Nn]ews (crew|van)|[Vv]iral|[Bb]ystander)"
-      },
-      {
-        "type": "read-number",
-        "key": "fame",
-        "operator": "lessThan",
-        "value": 100
+      "Template": {},
+      "Order": {
+        "order": 734
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "fame",
-        "operator": "add",
-        "value": 3
-      }
-    ]
+    }
   }
 }

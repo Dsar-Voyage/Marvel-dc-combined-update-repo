@@ -1,26 +1,35 @@
 {
   "Level: Frost Giant": {
-    "name": "Level: Frost Giant",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Frost Giant"
+    "id": "Level: Frost Giant",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Level: Frost Giant",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "0n3OQf11"
+          },
+          {
+            "type": "player-level",
+            "operator": "lessThan",
+            "value": 10
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-level",
+            "operator": "set",
+            "value": 10
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-level",
-        "operator": "lessThan",
-        "value": 10
+      "Template": {},
+      "Order": {
+        "order": 118
       }
-    ],
-    "effects": [
-      {
-        "type": "player-level",
-        "operator": "set",
-        "value": 10
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

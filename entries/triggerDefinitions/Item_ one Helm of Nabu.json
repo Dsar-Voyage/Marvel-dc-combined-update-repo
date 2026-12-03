@@ -1,22 +1,31 @@
 {
   "Item: one Helm of Nabu": {
-    "name": "Item: one Helm of Nabu",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-item",
-        "item": "Helm of Nabu",
-        "operator": "greaterThanOrEqual",
-        "value": 2
+    "id": "Item: one Helm of Nabu",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Item: one Helm of Nabu",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-item",
+            "item": "Helm of Nabu",
+            "operator": "greaterThanOrEqual",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "type": "item-remove",
+            "item": "Helm of Nabu",
+            "quantity": 1
+          }
+        ],
+        "scope": "player"
+      },
+      "Template": {},
+      "Order": {
+        "order": 843
       }
-    ],
-    "effects": [
-      {
-        "type": "item-remove",
-        "item": "Helm of Nabu",
-        "quantity": 1
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

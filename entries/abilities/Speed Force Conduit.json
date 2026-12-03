@@ -1,15 +1,24 @@
 {
   "Speed Force Conduit": {
-    "name": "Speed Force Conduit",
-    "bonus": 12,
-    "cooldown": 30,
-    "description": "Throw raw Speed Force lightning at one target in sight for impact 150 lightning damage, or touch one person to lend them speed or strip theirs for the rest of the scene. Damage type: lightning.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Drawn Into the Speed Force"
+    "id": "Speed Force Conduit",
+    "components": {
+      "Ability": {
+        "name": "Speed Force Conduit",
+        "bonus": 12,
+        "cooldown": 30,
+        "description": "Throw raw Speed Force lightning at one target in sight for impact 150 lightning damage, or touch one person to lend them speed or strip theirs for the rest of the scene. Damage type: lightning.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Drawn Into the Speed Force"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 840
       }
-    ]
+    }
   }
 }

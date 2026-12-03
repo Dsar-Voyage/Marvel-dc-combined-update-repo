@@ -1,163 +1,63 @@
 {
   "Canopy Commons": {
-    "x": 0,
-    "y": 0,
-    "name": "Canopy Commons",
-    "areas": {
-      "Suitworks": {
-        "paths": [
-          "Vendor Span",
-          "Courier Ramps",
-          "Strandee Quarter"
+    "id": "Canopy Commons",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Canopy Commons",
+        "radius": 1,
+        "region": "Canopy of Worlds",
+        "factions": [
+          "Spider Society"
         ],
-        "description": "A compact fabrication lane where torn fabric, busted web gear, fresh masks and improvised upgrades cycle through skilled hands all day. Benches hang from the strands under clip lamps, piled with stretch fabric, lens blanks and stripped web-shooters. Sewing machines rattle in bursts between fittings. Most customers wait in half a suit.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5c75ee93-6187-4875-85db-ce5c722f495a.png"
-          }
-        }
-      },
-      "Vendor Span": {
-        "paths": [
-          "Rooftop Cafe",
-          "Suitworks",
-          "Courier Ramps"
+        "basicInfo": "A lived-in market and social quarter where spider operatives buy gear, patch suits, trade rumors, and try to feel normal between breach calls. Its visible life is shaped by strand traffic, anomaly triage, webway repair, identity confusion, mission routing, and the fear that one loose thread becomes many crises, especially around Vendor Span, Rooftop Cafe, Suitworks, Courier Ramps.\n\n## LAYOUT\nLiving quarters and shared spaces grown along the strands, with walkways between them and open drops beneath that are not railed because the residents can catch themselves.\n\n## WHO IS HERE\nSociety members living between assignments, strandees absorbed into the community, and visitors from realities the residents can name and you cannot.\n\n## ACCESS\nSociety transport. The drops are a genuine hazard for anyone without the relevant capability.\n\n## WHAT YOU CAN DO HERE\nLive among versions of people you know. Meet a strandee who cannot be returned. Move along walkways built for someone who can fall safely. Discover you are recognized by someone who has met a different you.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nWhere Society members live between assignments: suits patched, rumors traded, and drops left unrailed because residents can catch themselves.\n\n## SECRET\nA strandee in the Strandee Quarter was sent on purpose by hunters who feed on spider-totems, to map the Nexus. She asks too many questions about the Loom Core and never visits the Rooftop Cafe when the keepers are there.\n\n## PEOPLE\nSuitworks: Ben Reilly, patching suits and trying to be his own man, and Peni Parker, tuning her SP//dr mecha. Rooftop Cafe: Ghost-Spider (Gwen Stacy), between gigs and missions. Vendor Span: vendors selling gear from many strands. Strandee Quarter: people who arrived by accident and stayed.\n\n## HOOKS\n- A strandee asks a party to carry a message through a sealed strand.\n\n## REGIONAL MAP PLACEMENT\nCanopy Commons lies in Canopy of Worlds, on the map of Web of Life.",
+        "visualTags": [
+          "hanging awnings",
+          "stitched market stalls",
+          "roofline walkways",
+          "dispatch rails",
+          "suit mannequins",
+          "cartridge bins",
+          "neon lunch signs",
+          "salvage tables",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "A layered market bridge of food stalls, salvage tables, cartridge bins and vendors who know exactly what patrol teams forget to replace. Stalls hang off both sides of a broad woven deck, strung with paper lanterns and lit by the glow of the strands. Hawkers call prices in accents from all over. Customers pay in favors as often as coin.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/f1842789-8597-46f7-95bf-97d7674c792c.png"
-          }
-        }
-      },
-      "Rooftop Cafe": {
-        "paths": [
-          "Vendor Span",
-          "Courier Ramps"
-        ],
-        "description": "A high open perch for fast meals, quiet gossip and tense debriefs disguised as people trying not to talk shop for five minutes. Mismatched tables crowd a flat platform, an espresso machine hissing behind a counter of patched sheet metal. Strand light falls from every side, so nobody casts much of a shadow. Masks come off here, mostly.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a8540852-85af-4f04-87e7-d13ae2c30e98.png"
-          }
-        }
-      },
-      "Courier Ramps": {
-        "paths": [
-          "Vendor Span",
-          "Rooftop Cafe",
-          "Suitworks"
-        ],
-        "description": "A launch-ready run of sloped platforms, tether points and dispatch markings for messengers and responders moving hard and leaving fast. The ramps tilt out over the open drop, scuffed pale by takeoffs and ringed with steel tethers. Dispatchers shout routes under amber strobes, and lines snap taut with a twang. The foot of each ramp is kept clear by habit.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ec693b05-4799-4d42-89b1-20ae84afe6ba.png"
-          }
-        }
-      },
-      "Strandee Quarter": {
-        "paths": [
-          "Assembly Bough",
-          "Suitworks"
-        ],
-        "description": "Housing for those who arrived by accident and cannot be returned. The quarter is welcoming and permanent, which its residents have varying feelings about. Pod homes of woven fiber hang in clusters along a sheltered strand, linked by walkways that, unusually here, have railings. Windows glow warm at all hours, and radios play songs nobody else knows.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Assembly Bough": {
-        "paths": [
-          "Strandee Quarter"
-        ],
-        "description": "Where Society members from many strands meet to coordinate, which is difficult because their assumptions differ at the root. Agreement takes a long time. A thick limb of woven cable is flattened into a long floor under pale strand light, benches circling a speaker's disc. Debate runs in overlapping voices until someone taps the disc for quiet.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Canopy of Worlds",
-    "factions": [
-      "Spider Society"
-    ],
-    "basicInfo": "A lived-in market and social quarter where spider operatives buy gear, patch suits, trade rumors, and try to feel normal between breach calls. Its visible life is shaped by strand traffic, anomaly triage, webway repair, identity confusion, mission routing, and the fear that one loose thread becomes many crises, especially around Vendor Span, Rooftop Cafe, Suitworks, Courier Ramps.\n\n## LAYOUT\nLiving quarters and shared spaces grown along the strands, with walkways between them and open drops beneath that are not railed because the residents can catch themselves.\n\n## WHO IS HERE\nSociety members living between assignments, strandees absorbed into the community, and visitors from realities the residents can name and you cannot.\n\n## ACCESS\nSociety transport. The drops are a genuine hazard for anyone without the relevant capability.\n\n## WHAT YOU CAN DO HERE\nLive among versions of people you know. Meet a strandee who cannot be returned. Move along walkways built for someone who can fall safely. Discover you are recognized by someone who has met a different you.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nWhere Society members live between assignments: suits patched, rumors traded, and drops left unrailed because residents can catch themselves.\n\n## SECRET\nA strandee in the Strandee Quarter was sent on purpose by hunters who feed on spider-totems, to map the Nexus. She asks too many questions about the Loom Core and never visits the Rooftop Cafe when the keepers are there.\n\n## PEOPLE\nSuitworks: Ben Reilly, patching suits and trying to be his own man, and Peni Parker, tuning her SP//dr mecha. Rooftop Cafe: Ghost-Spider (Gwen Stacy), between gigs and missions. Vendor Span: vendors selling gear from many strands. Strandee Quarter: people who arrived by accident and stayed.\n\n## HOOKS\n- A strandee asks a party to carry a message through a sealed strand.\n\n## REGIONAL MAP PLACEMENT\nCanopy Commons lies in Canopy of Worlds, on the map of Web of Life.",
-    "visualTags": [
-      "hanging awnings",
-      "stitched market stalls",
-      "roofline walkways",
-      "dispatch rails",
-      "suit mannequins",
-      "cartridge bins",
-      "neon lunch signs",
-      "salvage tables",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 1,
-      "max": 42
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 1,
+          "max": 42
         },
-        "imageUrl": "legacy/location_images/ff27338b-d7b7-4904-8f77-27204858412e.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/ff27338b-d7b7-4904-8f77-27204858412e.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Suitworks": true,
+          "Vendor Span": true,
+          "Rooftop Cafe": true,
+          "Courier Ramps": true,
+          "Strandee Quarter": true,
+          "Assembly Bough": true
+        }
+      },
+      "Order": {
+        "order": 128
       }
-    },
-    "initialKnown": false
+    }
   }
 }

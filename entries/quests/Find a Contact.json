@@ -1,17 +1,26 @@
 {
   "Find a Contact": {
-    "name": "Find a Contact",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Arriving in a new city without connections means finding someone who knows how things work — and that usually means someone operating outside official channels.",
-    "mainObjective": "Establish a useful contact in the city",
-    "questLocation": "New York City",
-    "questStatement": "Locate a reliable contact in the city's underworld or independent hero community.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player has made meaningful contact with someone who can provide information, resources, or access in the city, and the initial terms of the relationship are established."
-    },
-    "questDesignBrief": "The city's power structure is layered: Titan's network controls certain territories, the Lizard League operates in others, and independent operators fill the gaps. Finding a contact means choosing which layer to engage with, and that choice has consequences for who trusts the player and who considers them a threat.",
-    "status": "hidden"
+    "id": "Find a Contact",
+    "components": {
+      "Quest": {
+        "name": "Find a Contact",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Arriving in a new city without connections means finding someone who knows how things work — and that usually means someone operating outside official channels.",
+        "mainObjective": "Establish a useful contact in the city",
+        "questLocation": "New York City",
+        "questStatement": "Locate a reliable contact in the city's underworld or independent hero community.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has made meaningful contact with someone who can provide information, resources, or access in the city, and the initial terms of the relationship are established."
+        },
+        "questDesignBrief": "The city's power structure is layered: Titan's network controls certain territories, the Lizard League operates in others, and independent operators fill the gaps. Finding a contact means choosing which layer to engage with, and that choice has consequences for who trusts the player and who considers them a threat.",
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 25
+      }
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Crushing Domain": {
-    "name": "Crushing Domain",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Maximize your own physical density while directing magnetic force outward, compressing metal and mass around a target through both your gravitational presence at maximum weight and electromagnetic pressure simultaneously. Maximum density amplifies your magnetic field's effective force center. Targets in range face physical and electromagnetic restriction on both axes at once, making escape through either physical movement or magnetic resistance significantly harder than either alone. Effective only where metal is present in the environment — non-metallic spaces collapse the magnetic layer and leave only the density state.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Density Control"
+    "id": "Crushing Domain",
+    "components": {
+      "Ability": {
+        "name": "Crushing Domain",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Maximize your own physical density while directing magnetic force outward, compressing metal and mass around a target through both your gravitational presence at maximum weight and electromagnetic pressure simultaneously. Maximum density amplifies your magnetic field's effective force center. Targets in range face physical and electromagnetic restriction on both axes at once, making escape through either physical movement or magnetic resistance significantly harder than either alone. Effective only where metal is present in the environment — non-metallic spaces collapse the magnetic layer and leave only the density state.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Density Control"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Magnetic Control"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Magnetic Control"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 458
       }
-    ]
+    }
   }
 }

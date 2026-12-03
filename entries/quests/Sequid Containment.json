@@ -1,17 +1,26 @@
 {
   "Sequid Containment": {
-    "name": "Sequid Containment",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A Sequid specimen has escaped GDA containment. The parasitic organism can take control of a human host within seconds of physical contact.",
-    "mainObjective": "Locate and contain the escaped Sequid organism",
-    "questLocation": "GDA Headquarters — Pentagon Complex",
-    "questStatement": "Track and contain the escaped Sequid before it finds a host.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The Sequid has been contained or destroyed, and any hosts it managed to take have been identified and treated."
-    },
-    "questDesignBrief": "The Sequid is small, fast, and desperate. It will seek the most capable host available, which in a world full of superhumans means the containment failure could create a threat far beyond a single parasite. Time pressure is real — every hour increases the chance of successful bonding and the host becoming difficult to separate without lethal force.",
-    "status": "hidden"
+    "id": "Sequid Containment",
+    "components": {
+      "Quest": {
+        "name": "Sequid Containment",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A Sequid specimen has escaped GDA containment. The parasitic organism can take control of a human host within seconds of physical contact.",
+        "mainObjective": "Locate and contain the escaped Sequid organism",
+        "questLocation": "GDA Headquarters — Pentagon Complex",
+        "questStatement": "Track and contain the escaped Sequid before it finds a host.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Sequid has been contained or destroyed, and any hosts it managed to take have been identified and treated."
+        },
+        "questDesignBrief": "The Sequid is small, fast, and desperate. It will seek the most capable host available, which in a world full of superhumans means the containment failure could create a threat far beyond a single parasite. Time pressure is real — every hour increases the chance of successful bonding and the host becoming difficult to separate without lethal force.",
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 72
+      }
+    }
   }
 }

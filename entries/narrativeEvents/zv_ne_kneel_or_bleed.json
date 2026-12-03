@@ -1,30 +1,39 @@
 {
   "zv_ne_kneel_or_bleed": {
-    "beats": "Zod's submission terms reach the Imperial Citadel on Viltrum from a position of undeniable orbital superiority. He does not call the Viltrumites worthless. He names their empire an achievement produced by inferior blood and primitive purpose, then offers survival, rank and continued conquest beneath Kryptonian command; he intends to preserve their military machine, seize its routes and make its warriors the expansion arm of his restored Krypton. Thragg refuses the premise completely: Viltrumites do not serve. He accepts that Kryptonians possess greater individual raw power and treats that fact as a military problem to solve through attrition, intelligence, countermeasures, dispersed command, and the willingness to spend occupied worlds before spending scarce Viltrumite lives. The default course, as pressure that can be changed: in the pause the terms create, Thragg's refusal turns into orders, someone is marked for execution, and the solar emitters become targets.\n\nAny party present stays active. It may carry or intercept the terms, rescue someone marked for execution, choose what evidence leaves the system, open a channel to Earth or the Coalition, help destroy or protect a solar emitter, or exploit the pause for escape. Allegiance is never forced, and famous leaders do not stop the war to consult anyone. A party away from the Citadel hears the broadcast terms across the system and chooses what to do in the scramble that follows.\n\nThe event is complete when Thragg's rejection has become operational: surviving Viltrumite forces have scattered, hidden defenses have activated and attacks have begun against Zod's solar support and supply lines.",
-    "title": "Kneel or Bleed",
-    "targetTurns": 24,
-    "onCompleteEffects": [
-      {
-        "key": "zodViltrumWarStage",
-        "type": "write-string",
-        "value": "resistance",
-        "operator": "set"
+    "id": "zv_ne_kneel_or_bleed",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "Zod's submission terms reach the Imperial Citadel on Viltrum from a position of undeniable orbital superiority. He does not call the Viltrumites worthless. He names their empire an achievement produced by inferior blood and primitive purpose, then offers survival, rank and continued conquest beneath Kryptonian command; he intends to preserve their military machine, seize its routes and make its warriors the expansion arm of his restored Krypton. Thragg refuses the premise completely: Viltrumites do not serve. He accepts that Kryptonians possess greater individual raw power and treats that fact as a military problem to solve through attrition, intelligence, countermeasures, dispersed command, and the willingness to spend occupied worlds before spending scarce Viltrumite lives. The default course, as pressure that can be changed: in the pause the terms create, Thragg's refusal turns into orders, someone is marked for execution, and the solar emitters become targets.\n\nAny party present stays active. It may carry or intercept the terms, rescue someone marked for execution, choose what evidence leaves the system, open a channel to Earth or the Coalition, help destroy or protect a solar emitter, or exploit the pause for escape. Allegiance is never forced, and famous leaders do not stop the war to consult anyone. A party away from the Citadel hears the broadcast terms across the system and chooses what to do in the scramble that follows.\n\nThe event is complete when Thragg's rejection has become operational: surviving Viltrumite forces have scattered, hidden defenses have activated and attacks have begun against Zod's solar support and supply lines.",
+        "title": "Kneel or Bleed",
+        "targetTurns": 24,
+        "onCompleteEffects": [
+          {
+            "key": "zodViltrumWarStage",
+            "type": "write-string",
+            "value": "resistance",
+            "operator": "set"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "War of the Two Empires",
+            "objectiveId": "4jeVSiZO"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "War of the Two Empires",
+            "objectiveId": "4jeVSiZO"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "War of the Two Empires",
+            "objectiveId": "war"
+          }
+        ]
       },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "War of the Two Empires",
-        "objectiveId": "terms"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "War of the Two Empires",
-        "objectiveId": "terms"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "War of the Two Empires",
-        "objectiveId": "war"
+      "Template": {},
+      "Order": {
+        "order": 28
       }
-    ]
+    }
   }
 }

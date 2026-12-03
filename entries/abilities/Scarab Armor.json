@@ -1,15 +1,24 @@
 {
   "Scarab Armor": {
-    "name": "Scarab Armor",
-    "bonus": 14,
-    "cooldown": 16,
-    "description": "Form alien armor around the host to provide protection, strength assistance, sensors, and sealed environmental support.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Scarab Bond"
+    "id": "Scarab Armor",
+    "components": {
+      "Ability": {
+        "name": "Scarab Armor",
+        "bonus": 14,
+        "cooldown": 16,
+        "description": "Form alien armor around the host to provide protection, strength assistance, sensors, and sealed environmental support.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Scarab Bond"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 226
       }
-    ]
+    }
   }
 }

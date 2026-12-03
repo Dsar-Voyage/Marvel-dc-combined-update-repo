@@ -1,40 +1,49 @@
 {
   "Door: knock viltrumite_war": {
-    "name": "Door: knock viltrumite_war",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "knockCos",
-        "operator": "equals",
-        "value": true
+    "id": "Door: knock viltrumite_war",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Door: knock viltrumite_war",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "knockCos",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "activeArc",
+            "operator": "equals",
+            "value": "knock:viltrumite_war"
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "lessThanOrEqual",
+            "value": 467
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "go:viltrumite_war"
+          },
+          {
+            "type": "write-boolean",
+            "key": "arcKnock",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "activeArc",
-        "operator": "equals",
-        "value": "knock:viltrumite_war"
-      },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "lessThanOrEqual",
-        "value": 467
+      "Template": {},
+      "Order": {
+        "order": 277
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "go:viltrumite_war"
-      },
-      {
-        "type": "write-boolean",
-        "key": "arcKnock",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

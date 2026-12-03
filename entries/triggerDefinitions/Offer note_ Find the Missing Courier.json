@@ -1,25 +1,34 @@
 {
   "Offer note: Find the Missing Courier": {
-    "name": "Offer note: Find the Missing Courier",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Find the Missing Courier",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Find the Missing Courier",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Find the Missing Courier",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Find the Missing Courier",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A name scrawled inside the package wrapping brings the party a lead now, in this scene: it belongs to the contact the missing courier was trying to reach, someone who may know why the item matters. The ask is to find that contact before the people following them do. The work is in Hell's Kitchen, New York City. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 671
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A name scrawled inside the package wrapping brings the party a lead now, in this scene: it belongs to the contact the missing courier was trying to reach, someone who may know why the item matters. The ask is to find that contact before the people following them do. The work is in Hell's Kitchen, New York City. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

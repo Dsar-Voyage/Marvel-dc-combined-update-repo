@@ -1,61 +1,70 @@
 {
   "Shadow Arts": {
-    "name": "Shadow Arts",
-    "skills": [
-      {
-        "skill": "stealth",
-        "modifier": 5
+    "id": "Shadow Arts",
+    "components": {
+      "Trait": {
+        "name": "Shadow Arts",
+        "skills": [
+          {
+            "skill": "stealth",
+            "modifier": 5
+          },
+          {
+            "skill": "larceny",
+            "modifier": 6
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          }
+        ],
+        "abilities": [
+          "Shadow Step",
+          "Umbral Bind"
+        ],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "focus"
+          },
+          {
+            "modifier": 5,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "agility"
+          },
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🌑 You turn darkness, concealment, and broken lines of sight into ways to move, apply pressure, and take control.",
+        "resistances": [
+          "shadow"
+        ],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Smoke Pellet Bandolier",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [
+          "radiant"
+        ],
+        "traitNarrativeEffects": "Shadow reads as geography others cannot use — darkness thickening into cover, steps that surface a room away, the cold-water feel of the dark between places. Light is the honest enemy; a floodlit yard is a closed border. Show the toll of the deep dark: cold, whispers, things that notice traffic. Umbral travel with passengers costs more. Night is home turf; dawn is a landlord with opinions."
       },
-      {
-        "skill": "larceny",
-        "modifier": 6
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
+      "Template": {},
+      "Order": {
+        "order": 199
       }
-    ],
-    "abilities": [
-      "Shadow Step",
-      "Umbral Bind"
-    ],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "focus"
-      },
-      {
-        "modifier": 5,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "agility"
-      },
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🌑 You turn darkness, concealment, and broken lines of sight into ways to move, apply pressure, and take control.",
-    "resistances": [
-      "shadow"
-    ],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Smoke Pellet Bandolier",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [
-      "radiant"
-    ],
-    "traitNarrativeEffects": "Shadow reads as geography others cannot use — darkness thickening into cover, steps that surface a room away, the cold-water feel of the dark between places. Light is the honest enemy; a floodlit yard is a closed border. Show the toll of the deep dark: cold, whispers, things that notice traffic. Umbral travel with passengers costs more. Night is home turf; dawn is a landlord with opinions."
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "Divine Arsenal Sequence": {
-    "name": "Divine Arsenal Sequence",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Cycle between mastered weapon forms in a continuous Amazon combination, preserving defense while changing reach and damage profile. It does not summon weapons. Damage type: slashing.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Themysciran War Arts"
+    "id": "Divine Arsenal Sequence",
+    "components": {
+      "Ability": {
+        "name": "Divine Arsenal Sequence",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Cycle between mastered weapon forms in a continuous Amazon combination, preserving defense while changing reach and damage profile. It does not summon weapons. Damage type: slashing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Themysciran War Arts"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Martial Weapon Master"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Martial Weapon Master"
+      "Template": {},
+      "Order": {
+        "order": 1020
       }
-    ]
+    }
   }
 }

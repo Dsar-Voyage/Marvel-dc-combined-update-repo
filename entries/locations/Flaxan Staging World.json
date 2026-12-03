@@ -1,150 +1,50 @@
 {
   "Flaxan Staging World": {
-    "x": 0,
-    "y": 0,
-    "name": "Flaxan Staging World",
-    "areas": {
-      "Armory Fields": {
-        "paths": [
-          "Command Spire",
-          "Temporal Gate Array",
-          "Observation Post",
-          "Chronal Infirmary"
+    "id": "Flaxan Staging World",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Flaxan Staging World",
+        "radius": 1,
+        "region": "Flaxan Staging Grounds",
+        "factions": [
+          "Flaxan Empire"
         ],
-        "description": "Vast open-air storage and staging grounds for Flaxan military equipment, vehicles, and troops. Walkers, hover tanks and racks of energy weapons stand in rows that run to the horizon across plated ground, under a sky that changes color on its own cycle. Loader engines never fall quiet. The technology is visibly more advanced than Earth's.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/df4301fe-e56f-4fe3-b823-25572bda51d2.png"
-          }
-        }
-      },
-      "Command Spire": {
-        "paths": [
-          "Temporal Gate Array",
-          "Armory Fields",
-          "Observation Post"
-        ],
-        "description": "A towering military command structure where Flaxan warlords plan dimensional incursions. The spire rises in sharp tiers of dark alloy, its upper floors ringed with windows that face the gates. Tactical displays show target dimensions and invasion timetables. Orders go out in rapid Flaxan speech no outside translator has mastered.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/3fdbca4c-77b8-4fab-943a-4ab6ac44c128.png"
-          }
-        }
-      },
-      "Observation Post": {
-        "paths": [
-          "Command Spire",
-          "Armory Fields"
-        ],
-        "description": "A forward monitoring station where Flaxan scouts observe Earth's dimension through stabilized viewing portals, gathering intelligence for the next incursion. The post is a low armored bunker facing the gates rather than the horizon, its long wall set with oval portals showing Earth streets and coastlines. Through them Earth looks almost frozen, traffic crawling and crowds caught mid-step, because time runs far faster on this side. Scouts on high stools log what they see while the relief crew waits by the door, and the portals crackle as they hold focus.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ec54774d-f5fa-45ba-848a-7b60382e888d.png"
-          }
-        }
-      },
-      "Temporal Gate Array": {
-        "paths": [
-          "Command Spire",
-          "Armory Fields"
-        ],
-        "description": "The dimensional transit machinery that opens portals to Earth's reality. Massive rings of alien technology crackling with temporal energy stand in a line across a plated plain, taller than anything near them and fed by cables thick as tree trunks. When a ring charges, its center fills with churning blue-white light and the ground hums underfoot. Technicians in sealed suits work the control platforms at the base while soldiers wait in formation at painted lines. A countdown in Flaxan repeats over the speakers, and every crew moves to it.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ddf7f335-b752-48a6-bac3-4f46c2d301f4.png"
-          }
-        }
-      },
-      "Chronal Infirmary": {
-        "paths": [
-          "Muster Fields",
-          "Armory Fields"
-        ],
-        "description": "Where Flaxans returning from Earth's temporal conditions are stabilised, which works partially and not for everyone. Long rows of cots stand inside field frames that hum and flicker pale violet as they adjust, and medics move between them reading curves that track each patient's time differential. New returns wait on benches by the entrance, some still moving a beat slower than everyone around them. The ward is busy and the staff are efficient and unhurried. Every return is logged, including the ones that did not go well.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Muster Fields": {
-        "paths": [
-          "Chronal Infirmary"
-        ],
-        "description": "Open ground where invasion forces assemble before a gate cycle. Soldiers in plated armor fill marked squares on scorched ground under the shifting sky, weapons angled toward the gates, while officers shout over the rising whine of the array. Formations are enormous, briefings are brief, and departures happen on a schedule the temporal array dictates.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Flaxan Staging Grounds",
-    "factions": [
-      "Flaxan Empire"
-    ],
-    "basicInfo": "A Flaxan industrial world of armory fields, command spires, and temporal gate arrays under a sky that shifts on a cycle the local population tracks and visitors do not. Everything is built around the machinery of leaving. Pressure and atmospheric composition change without warning. Observation posts face the gates rather than the horizon, because nothing on the horizon has ever mattered here.\n\n## LAYOUT\nArmory fields, a command spire coordinating invasion timing, temporal gate arrays, and observation posts facing the gates rather than the horizon.\n\n## WHO IS HERE\nFlaxan soldiers, temporal technicians, and staging officers. Generate additional Flaxans rather than substituting another species.\n\n## ACCESS\nTemporal gate transit and stabilization, which is Flaxan technology.\n\n## WHAT YOU CAN DO HERE\nReach the gate array, which is the objective in almost every scenario here. Sabotage staging. Attempt communication and fail as language. Return and find the temporal differential has cost you something.",
-    "detailType": "basic",
-    "hiddenInfo": "## SITUATION\nTime is the whole location. Extended time here may pass while comparatively little passes on Earth, and Flaxans in Earth's temporal conditions age rapidly without stabilization. Plans made on one side of a gate expire on the other, and the direction of the difference is not reliably predictable. The Flaxan Time-Lost Return story opens here.\n\nFlaxans speak only Flaxan and do not speak, read, or understand English or any Earth language. Their speech is untranslated: tone, volume, cadence, gesture, and what a listener can infer from behavior, never the literal meaning. Comprehension needs an in-world route: a working translator device, a telepath with access, shared technical notation, or long documented contact. Without one, negotiation, interrogation, surrender, and warning fail as language and resolve through action or demonstration. Additional personnel are Flaxans; no other galactic-empire species is here.\n\n## SECRET\nOne small gate in the Temporal Gate Array opens on a rhythm that never matches an invasion schedule. It is a trade gate with an A.I.M. cell on Earth, and the components that come through bear A.I.M. part numbers.\n\n## PEOPLE\nCommand Spire: the Flaxan Warlord, scarred, patient, carrying a grudge older than himself. Temporal Gate Array: technicians whose timing outranks officers. Chronal Infirmary: abducted Earth specialists who have written their trials on the walls. Observation Post: watchers logging every return.\n\n## HOOKS\n- A crate comes through the trade gate with an Earth shipping label.\n\n## REGIONAL MAP PLACEMENT\nFlaxan Staging World lies in Flaxan Staging Grounds, on the map of Flaxan Dimension.",
-    "visualTags": [],
-    "npcLevelRange": {
-      "min": 8,
-      "max": 45
-    },
-    "complexityType": "simple",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "basicInfo": "A Flaxan industrial world of armory fields, command spires, and temporal gate arrays under a sky that shifts on a cycle the local population tracks and visitors do not. Everything is built around the machinery of leaving. Pressure and atmospheric composition change without warning. Observation posts face the gates rather than the horizon, because nothing on the horizon has ever mattered here.\n\n## LAYOUT\nArmory fields, a command spire coordinating invasion timing, temporal gate arrays, and observation posts facing the gates rather than the horizon.\n\n## WHO IS HERE\nFlaxan soldiers, temporal technicians, and staging officers. Generate additional Flaxans rather than substituting another species.\n\n## ACCESS\nTemporal gate transit and stabilization, which is Flaxan technology.\n\n## WHAT YOU CAN DO HERE\nReach the gate array, which is the objective in almost every scenario here. Sabotage staging. Attempt communication and fail as language. Return and find the temporal differential has cost you something.",
+        "detailType": "basic",
+        "hiddenInfo": "## SITUATION\nTime is the whole location. Extended time here may pass while comparatively little passes on Earth, and Flaxans in Earth's temporal conditions age rapidly without stabilization. Plans made on one side of a gate expire on the other, and the direction of the difference is not reliably predictable. The Flaxan Time-Lost Return story opens here.\n\nFlaxans speak only Flaxan and do not speak, read, or understand English or any Earth language. Their speech is untranslated: tone, volume, cadence, gesture, and what a listener can infer from behavior, never the literal meaning. Comprehension needs an in-world route: a working translator device, a telepath with access, shared technical notation, or long documented contact. Without one, negotiation, interrogation, surrender, and warning fail as language and resolve through action or demonstration. Additional personnel are Flaxans; no other galactic-empire species is here.\n\n## SECRET\nOne small gate in the Temporal Gate Array opens on a rhythm that never matches an invasion schedule. It is a trade gate with an A.I.M. cell on Earth, and the components that come through bear A.I.M. part numbers.\n\n## PEOPLE\nCommand Spire: the Flaxan Warlord, scarred, patient, carrying a grudge older than himself. Temporal Gate Array: technicians whose timing outranks officers. Chronal Infirmary: abducted Earth specialists who have written their trials on the walls. Observation Post: watchers logging every return.\n\n## HOOKS\n- A crate comes through the trade gate with an Earth shipping label.\n\n## REGIONAL MAP PLACEMENT\nFlaxan Staging World lies in Flaxan Staging Grounds, on the map of Flaxan Dimension.",
+        "visualTags": [],
+        "npcLevelRange": {
+          "min": 8,
+          "max": 45
         },
-        "imageUrl": "legacy/location_images/960a4204-bbf8-4bda-9e4c-652c6de322df.png"
+        "complexityType": "simple",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/960a4204-bbf8-4bda-9e4c-652c6de322df.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Armory Fields": true,
+          "Command Spire": true,
+          "Observation Post": true,
+          "Temporal Gate Array": true,
+          "Chronal Infirmary": true,
+          "Muster Fields": true
+        }
+      },
+      "Order": {
+        "order": 199
       }
-    },
-    "initialKnown": false
+    }
   }
 }

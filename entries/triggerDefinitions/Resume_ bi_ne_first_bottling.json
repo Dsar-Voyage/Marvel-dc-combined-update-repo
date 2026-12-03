@@ -1,54 +1,63 @@
 {
   "Resume: bi_ne_first_bottling": {
-    "name": "Resume: bi_ne_first_bottling",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "bi_ne_first_bottling",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: bi_ne_first_bottling",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: bi_ne_first_bottling",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "bi_ne_first_bottling",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "bi_ne_first_bottling"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_bi_ne_first_bottling",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Bottle One\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "bi_ne_first_bottling"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_bi_ne_first_bottling",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "bi_ne_first_bottling"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_bi_ne_first_bottling",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 500
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Bottle One\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "bi_ne_first_bottling"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_bi_ne_first_bottling",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "hub/The Brainiac Collection/Drone Pattern": {
-    "name": "hub/The Brainiac Collection/Drone Pattern",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Drone Pattern"
+    "id": "hub/The Brainiac Collection/Drone Pattern",
+    "components": {
+      "QuestTrigger": {
+        "name": "hub/The Brainiac Collection/Drone Pattern",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Drone Pattern"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Brainiac Collection",
+            "objectiveId": "kara"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 412
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Brainiac Collection",
-        "objectiveId": "kara"
-      }
-    ]
+    }
   }
 }

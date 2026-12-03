@@ -1,25 +1,34 @@
 {
   "Offer note: Refuse the Syndicate Tax": {
-    "name": "Offer note: Refuse the Syndicate Tax",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Refuse the Syndicate Tax",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Refuse the Syndicate Tax",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Refuse the Syndicate Tax",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Refuse the Syndicate Tax",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A syndicate collection team brings the party a demand now, in this scene: their message names a sum and a meeting point, tribute or else. The choice is whether the crew pays to exist or stands its ground and makes the city learn its name. The work is in Blüdhaven. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 689
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A syndicate collection team brings the party a demand now, in this scene: their message names a sum and a meeting point, tribute or else. The choice is whether the crew pays to exist or stands its ground and makes the city learn its name. The work is in Blüdhaven. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

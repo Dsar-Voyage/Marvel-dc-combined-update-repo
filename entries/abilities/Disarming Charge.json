@@ -1,15 +1,24 @@
 {
   "Disarming Charge": {
-    "name": "Disarming Charge",
-    "bonus": 9,
-    "cooldown": 18,
-    "description": "Destabilize a weapon or machine at a chosen joint so it breaks apart without maximizing blast damage. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Kinetic Charge"
+    "id": "Disarming Charge",
+    "components": {
+      "Ability": {
+        "name": "Disarming Charge",
+        "bonus": 9,
+        "cooldown": 18,
+        "description": "Destabilize a weapon or machine at a chosen joint so it breaks apart without maximizing blast damage. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Kinetic Charge"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 544
       }
-    ]
+    }
   }
 }

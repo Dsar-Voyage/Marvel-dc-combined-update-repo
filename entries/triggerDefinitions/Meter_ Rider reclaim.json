@@ -1,38 +1,47 @@
 {
   "Meter: Rider reclaim": {
-    "name": "Meter: Rider reclaim",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "trkRider",
-        "operator": "lessThan",
-        "value": 30
+    "id": "Meter: Rider reclaim",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Rider reclaim",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "trkRider",
+            "operator": "lessThan",
+            "value": 30
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkRiderUp",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the human resurfaces now. Rider Unchained ends: the hellfire gutters out, the host is spent, and the punishments it delivered stay delivered."
+          },
+          {
+            "type": "player-traits",
+            "operator": "remove",
+            "value": "Rider Unchained"
+          },
+          {
+            "type": "write-boolean",
+            "key": "trkRiderUp",
+            "operator": "set",
+            "value": false
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "read-boolean",
-        "key": "trkRiderUp",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 797
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the human resurfaces now. Rider Unchained ends: the hellfire gutters out, the host is spent, and the punishments it delivered stay delivered."
-      },
-      {
-        "type": "player-traits",
-        "operator": "remove",
-        "value": "Rider Unchained"
-      },
-      {
-        "type": "write-boolean",
-        "key": "trkRiderUp",
-        "operator": "set",
-        "value": false
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

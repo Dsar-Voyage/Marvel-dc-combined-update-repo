@@ -1,20 +1,29 @@
 {
   "Infernal Hex": {
-    "name": "Infernal Hex",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Fuse a chaos curse with infernal power, gaining force at the cost of debt, corruption pressure, and stronger counters.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Demonic Sorcery"
+    "id": "Infernal Hex",
+    "components": {
+      "Ability": {
+        "name": "Infernal Hex",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Fuse a chaos curse with infernal power, gaining force at the cost of debt, corruption pressure, and stronger counters.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Demonic Sorcery"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Chaos Hexcraft"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Chaos Hexcraft"
+      "Template": {},
+      "Order": {
+        "order": 208
       }
-    ]
+    }
   }
 }

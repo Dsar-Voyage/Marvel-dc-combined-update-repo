@@ -1,15 +1,24 @@
 {
   "Steadying Cadence": {
-    "name": "Steadying Cadence",
-    "bonus": 12,
-    "cooldown": 14,
-    "description": "Use controlled tone and presence to steady allies, cut through panic, and restore cohesion under pressure.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Command Voice"
+    "id": "Steadying Cadence",
+    "components": {
+      "Ability": {
+        "name": "Steadying Cadence",
+        "bonus": 12,
+        "cooldown": 14,
+        "description": "Use controlled tone and presence to steady allies, cut through panic, and restore cohesion under pressure.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Command Voice"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 691
       }
-    ]
+    }
   }
 }

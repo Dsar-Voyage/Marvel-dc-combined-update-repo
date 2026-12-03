@@ -1,20 +1,29 @@
 {
   "Elastic Spiderform": {
-    "name": "Elastic Spiderform",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Blend spider balance and danger sense with elastic movement to evade, cling, and counter from impossible body angles.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Spider Physiology"
+    "id": "Elastic Spiderform",
+    "components": {
+      "Ability": {
+        "name": "Elastic Spiderform",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Blend spider balance and danger sense with elastic movement to evade, cling, and counter from impossible body angles.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Spider Physiology"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Elastic Physiology"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Elastic Physiology"
+      "Template": {},
+      "Order": {
+        "order": 732
       }
-    ]
+    }
   }
 }

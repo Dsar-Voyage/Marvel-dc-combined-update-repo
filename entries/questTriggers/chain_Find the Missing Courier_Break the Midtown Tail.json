@@ -1,20 +1,29 @@
 {
   "chain/Find the Missing Courier/Break the Midtown Tail": {
-    "name": "chain/Find the Missing Courier/Break the Midtown Tail",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Find the Missing Courier"
+    "id": "chain/Find the Missing Courier/Break the Midtown Tail",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Find the Missing Courier/Break the Midtown Tail",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Find the Missing Courier"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Break the Midtown Tail"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 359
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Break the Midtown Tail"
-      }
-    ]
+    }
   }
 }

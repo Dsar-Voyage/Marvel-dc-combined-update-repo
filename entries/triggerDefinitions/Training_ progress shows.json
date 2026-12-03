@@ -1,22 +1,31 @@
 {
   "Training: progress shows": {
-    "name": "Training: progress shows",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "Training: progress shows",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Training: progress shows",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Tt]rain(ing|s? (with|for|my|hard))|[Pp]ractic(e|ing)\\b|[Dd]rill|[Ss]par|[Ww]ork ?out|[Kk]ata"
+          }
+        ],
+        "effects": [],
+        "script": "(function(k){var P={\"DkOf2JEs\":\"stamina\"};var check=function(q){var r=k(q);return r&&r.map?r.map(function(x){return P[x]||x}):P[r]||r};\n(function(){var A=check({type:'action-text'});var T=String(Array.isArray(A)?(A[A.length-1]||''):(A||'')).toLowerCase();if(!/\\b(train(ing|s)?(?= (with|for|my|hard))|training|drills?|drilling|practic(e|es|ed|ing)|spar(s|red|ring)?|work(ing)? ?out|workout|laps?|reps|push-?ups?|sit-?ups?|squats?|weights|sprints?|kata|shadowbox\\w*|conditioning|heavy bag|punching bag|bag work|target practice|danger room)\\b/.test(T))return;if(/\\bfire drill|\\bdrill\\w* (a|an|through|into)\\b/.test(T))return;if(/\\b(talk\\w*|ask\\w*|tell\\w*|plan\\w*|watch\\w*|skip\\w*|sleep\\w*|tomorrow)\\b[^.!?]{0,25}\\b(train|drill|practi|spar|work ?out)/.test(T))return;if(/\\b(skip\\w*|sleep\\w*|nap\\w*|go(es)? to bed|turn(s)? in|wait\\w* (until|till)|watch\\w*|observ\\w*|spectat\\w*)\\b/.test(T))return;if(String(storage.evLive||''))return;var cb=check({type:'npc-in-combat',npc:'anySceneNPC'});if(cb===true||cb&&typeof cb==='object'&&Object.keys(cb).some(function(k){return cb[k]===true;}))return;var d=check({type:'read-number',key:'cDay'})||0;var SK=[[\"\\\\b(power|blast|beam|telekine\\\\w*|fly|flight|energy)\\\\b\",\"power_control\"],[\"\\\\b(kata|martial|kung fu|karate|judo|jiu|aikido|krav|muay)\\\\b\",\"martial_arts\"],[\"\\\\b(sword|staff|baton|blade|knife|escrima|nunchaku)\\\\b\",\"melee\"],[\"\\\\bshield\\\\b\",\"shield_combat\"],[\"\\\\b(target practice|shooting|marksman\\\\w*|rifle|pistol|firing range)\\\\b\",\"firearms\"],[\"\\\\b(throw\\\\w*|knives at|shuriken|batarang)\\\\b\",\"thrown_weapons\"],[\"\\\\b(flip\\\\w*|acrobat\\\\w*|tumbl\\\\w*|parkour|gymnast\\\\w*)\\\\b\",\"acrobatics\"],[\"\\\\b(swing\\\\w*|web-?sling\\\\w*)\\\\b\",\"swinging\"],[\"\\\\bclimb\\\\w*\\\\b\",\"climbing\"],[\"\\\\bswim\\\\w*\\\\b\",\"swimming\"],[\"\\\\b(stealth|sneak\\\\w*)\\\\b\",\"stealth\"],[\"\\\\bmeditat\\\\w*\\\\b\",\"meditation\"],[\"\\\\b(spell\\\\w*|sorcer\\\\w*|magic|ward\\\\w*)\\\\b\",\"sorcery\"],[\"\\\\b(run\\\\w*|sprint\\\\w*|laps?|jog\\\\w*)\\\\b\",\"athletics\"],[\"\\\\b(push-?ups?|sit-?ups?|squats?|weights|lift\\\\w*|planks?|conditioning|endurance)\\\\b\",\"stamina\"],[\"\\\\bfirst aid\\\\b\",\"first_aid\"],[\"\\\\b(dodg\\\\w*|evad\\\\w*|footwork|block\\\\w*|parry|grappl\\\\w*|wrestl\\\\w*|punch\\\\w*|kick\\\\w*|strik\\\\w*|heavy bag|shadowbox\\\\w*|combo|jab|spar\\\\w*|danger room)\\\\b\",\"brawling\"]],sk=\"athletics\",i;for(i=0;i<SK.length;i++)if(new RegExp(SK[i][0]).test(T)){sk=SK[i][1];break;}var P={};String(storage.trP||'').split('|').forEach(function(e){var p=e.split('~');if(p.length===3)P[p[0]]=[Number(p[1]),Number(p[2])];});var R='Narrator only: end this drill with one concrete, measurable result (a time, a count, a distance, a held stance, a cleaner hit), compared with the last session if there was one; progress builds across days of practice. No game terms.';var cur=P[sk]||[-1,0];if(cur[0]===d){effects.push({type:'story',instruction:R});return;}P[sk]=[d,cur[1]+1];storage.trP=Object.keys(P).map(function(k){return k+'~'+P[k][0]+'~'+P[k][1];}).join('|');if(P[sk][1]%3===0){effects.push({type:'player-skill',skill:sk,operator:'add',value:1,target:'satisfyingPlayers'},{type:'story',instruction:'Narrator only: this session marks real progress after days of practice: end the drill with a result clearly better than the early sessions (a faster time, more reps, a longer hold, cleaner control), and let someone present notice it in one line, or let the player character feel it. No game terms, no levels or skill names.'});log('training milestone '+sk+' '+P[sk][1]);return;}effects.push({type:'story',instruction:R});log('training session '+sk+' '+P[sk][1]);})();\n})(check);",
+        "phase": "planning"
       },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "[Tt]rain(ing|s? (with|for|my|hard))|[Pp]ractic(e|ing)\\b|[Dd]rill|[Ss]par|[Ww]ork ?out|[Kk]ata"
+      "Template": {},
+      "Order": {
+        "order": 833
       }
-    ],
-    "effects": [],
-    "script": "(function(){var A=check({type:'action-text'});var T=String(Array.isArray(A)?(A[A.length-1]||''):(A||'')).toLowerCase();if(!/\\b(train(ing|s)?(?= (with|for|my|hard))|training|drills?|drilling|practic(e|es|ed|ing)|spar(s|red|ring)?|work(ing)? ?out|workout|laps?|reps|push-?ups?|sit-?ups?|squats?|weights|sprints?|kata|shadowbox\\w*|conditioning|heavy bag|punching bag|bag work|target practice|danger room)\\b/.test(T))return;if(/\\bfire drill|\\bdrill\\w* (a|an|through|into)\\b/.test(T))return;if(/\\b(talk\\w*|ask\\w*|tell\\w*|plan\\w*|watch\\w*|skip\\w*|sleep\\w*|tomorrow)\\b[^.!?]{0,25}\\b(train|drill|practi|spar|work ?out)/.test(T))return;if(/\\b(skip\\w*|sleep\\w*|nap\\w*|go(es)? to bed|turn(s)? in|wait\\w* (until|till)|watch\\w*|observ\\w*|spectat\\w*)\\b/.test(T))return;if(String(storage.evLive||''))return;var cb=check({type:'npc-in-combat',npc:'anySceneNPC'});if(cb===true||cb&&typeof cb==='object'&&Object.keys(cb).some(function(k){return cb[k]===true;}))return;var d=check({type:'read-number',key:'cDay'})||0;var SK=[[\"\\\\b(power|blast|beam|telekine\\\\w*|fly|flight|energy)\\\\b\",\"power_control\"],[\"\\\\b(kata|martial|kung fu|karate|judo|jiu|aikido|krav|muay)\\\\b\",\"martial_arts\"],[\"\\\\b(sword|staff|baton|blade|knife|escrima|nunchaku)\\\\b\",\"melee\"],[\"\\\\bshield\\\\b\",\"shield_combat\"],[\"\\\\b(target practice|shooting|marksman\\\\w*|rifle|pistol|firing range)\\\\b\",\"firearms\"],[\"\\\\b(throw\\\\w*|knives at|shuriken|batarang)\\\\b\",\"thrown_weapons\"],[\"\\\\b(flip\\\\w*|acrobat\\\\w*|tumbl\\\\w*|parkour|gymnast\\\\w*)\\\\b\",\"acrobatics\"],[\"\\\\b(swing\\\\w*|web-?sling\\\\w*)\\\\b\",\"swinging\"],[\"\\\\bclimb\\\\w*\\\\b\",\"climbing\"],[\"\\\\bswim\\\\w*\\\\b\",\"swimming\"],[\"\\\\b(stealth|sneak\\\\w*)\\\\b\",\"stealth\"],[\"\\\\bmeditat\\\\w*\\\\b\",\"meditation\"],[\"\\\\b(spell\\\\w*|sorcer\\\\w*|magic|ward\\\\w*)\\\\b\",\"sorcery\"],[\"\\\\b(run\\\\w*|sprint\\\\w*|laps?|jog\\\\w*)\\\\b\",\"athletics\"],[\"\\\\b(push-?ups?|sit-?ups?|squats?|weights|lift\\\\w*|planks?|conditioning|endurance)\\\\b\",\"stamina\"],[\"\\\\bfirst aid\\\\b\",\"first_aid\"],[\"\\\\b(dodg\\\\w*|evad\\\\w*|footwork|block\\\\w*|parry|grappl\\\\w*|wrestl\\\\w*|punch\\\\w*|kick\\\\w*|strik\\\\w*|heavy bag|shadowbox\\\\w*|combo|jab|spar\\\\w*|danger room)\\\\b\",\"brawling\"]],sk=\"athletics\",i;for(i=0;i<SK.length;i++)if(new RegExp(SK[i][0]).test(T)){sk=SK[i][1];break;}var P={};String(storage.trP||'').split('|').forEach(function(e){var p=e.split('~');if(p.length===3)P[p[0]]=[Number(p[1]),Number(p[2])];});var R='Narrator only: end this drill with one concrete, measurable result (a time, a count, a distance, a held stance, a cleaner hit), compared with the last session if there was one; progress builds across days of practice. No game terms.';var cur=P[sk]||[-1,0];if(cur[0]===d){effects.push({type:'story',instruction:R});return;}P[sk]=[d,cur[1]+1];storage.trP=Object.keys(P).map(function(k){return k+'~'+P[k][0]+'~'+P[k][1];}).join('|');if(P[sk][1]%3===0){effects.push({type:'player-skill',skill:sk,operator:'add',value:1,target:'satisfyingPlayers'},{type:'story',instruction:'Narrator only: this session marks real progress after days of practice: end the drill with a result clearly better than the early sessions (a faster time, more reps, a longer hold, cleaner control), and let someone present notice it in one line, or let the player character feel it. No game terms, no levels or skill names.'});log('training milestone '+sk+' '+P[sk][1]);return;}effects.push({type:'story',instruction:R});log('training session '+sk+' '+P[sk][1]);})();",
-    "phase": "planning"
+    }
   }
 }

@@ -1,30 +1,39 @@
 {
   "Lapse: Recovery Run": {
-    "name": "Lapse: Recovery Run",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "brainiacArcStage",
-        "operator": "equals",
-        "value": "lapsed"
+    "id": "Lapse: Recovery Run",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lapse: Recovery Run",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "brainiacArcStage",
+            "operator": "equals",
+            "value": "lapsed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Recovery Run",
+            "operator": "equals",
+            "value": "accepted"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Recovery Run\" is over: the Brainiac Collection ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+          },
+          {
+            "type": "quest-complete",
+            "questId": "Recovery Run"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Recovery Run",
-        "operator": "equals",
-        "value": "accepted"
+      "Template": {},
+      "Order": {
+        "order": 412
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Recovery Run\" is over: the Brainiac Collection ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
-      },
-      {
-        "type": "quest-complete",
-        "questId": "Recovery Run"
-      }
-    ]
+    }
   }
 }

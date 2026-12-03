@@ -1,25 +1,34 @@
 {
   "Psychic Combat Read": {
-    "name": "Psychic Combat Read",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Your psionic access to surface thought and unconscious motor signal gives you combat foreknowledge that no training alone produces. You do not just react — you respond to intent before it completes. The combination of mental access and martial training makes this a combat system, not just detection.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Psionics"
+    "id": "Psychic Combat Read",
+    "components": {
+      "Ability": {
+        "name": "Psychic Combat Read",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Your psionic access to surface thought and unconscious motor signal gives you combat foreknowledge that no training alone produces. You do not just react — you respond to intent before it completes. The combination of mental access and martial training makes this a combat system, not just detection.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Psionics"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Striking Arts"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "psionics"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Striking Arts"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "psionics"
+      "Template": {},
+      "Order": {
+        "order": 832
       }
-    ]
+    }
   }
 }

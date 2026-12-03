@@ -1,15 +1,24 @@
 {
   "Star Pulse": {
-    "name": "Star Pulse",
-    "bonus": 15,
-    "cooldown": 18,
-    "description": "Emit a more controlled stellar burst for ranged pressure, anti-formation disruption, and heavy supernatural impact.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Cosmic Channel"
+    "id": "Star Pulse",
+    "components": {
+      "Ability": {
+        "name": "Star Pulse",
+        "bonus": 15,
+        "cooldown": 18,
+        "description": "Emit a more controlled stellar burst for ranged pressure, anti-formation disruption, and heavy supernatural impact.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Cosmic Channel"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 86
       }
-    ]
+    }
   }
 }

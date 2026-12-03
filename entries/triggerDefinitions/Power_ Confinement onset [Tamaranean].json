@@ -1,41 +1,50 @@
 {
   "Power: Confinement onset [Tamaranean]": {
-    "name": "Power: Confinement onset [Tamaranean]",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Tamaranean"
+    "id": "Power: Confinement onset [Tamaranean]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Power: Confinement onset [Tamaranean]",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "GtqFjz4n"
+          },
+          {
+            "type": "read-boolean",
+            "key": "weakConfine",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Cc]ell|[Cc]age|[Cc]onfin|[Ll]ocked|[Cc]aptiv|[Pp]rison"
+          },
+          {
+            "type": "story",
+            "query": "A Tamaranean player character is held in sustained confinement now: caged, imprisoned or kept from the sky. Not when it is only threatened."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: confinement wears on the Tamaranean character: emotions run hot and their power, which flows from feeling free, dims."
+          },
+          {
+            "type": "write-boolean",
+            "key": "weakConfine",
+            "operator": "set",
+            "value": true
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "read-boolean",
-        "key": "weakConfine",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "[Cc]ell|[Cc]age|[Cc]onfin|[Ll]ocked|[Cc]aptiv|[Pp]rison"
-      },
-      {
-        "type": "story",
-        "query": "A Tamaranean player character is held in sustained confinement now: caged, imprisoned or kept from the sky. Not when it is only threatened."
+      "Template": {},
+      "Order": {
+        "order": 772
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: confinement wears on the Tamaranean character: emotions run hot and their power, which flows from feeling free, dims."
-      },
-      {
-        "type": "write-boolean",
-        "key": "weakConfine",
-        "operator": "set",
-        "value": true
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

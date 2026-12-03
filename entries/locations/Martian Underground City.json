@@ -1,160 +1,58 @@
 {
   "Martian Underground City": {
-    "x": 0,
-    "y": 0,
-    "name": "Martian Underground City",
-    "areas": {
-      "Shape Commons": {
-        "paths": [
-          "Quarantine Gate",
-          "Telepathic Forum",
-          "Subsurface Transit"
+    "id": "Martian Underground City",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Martian Underground City",
+        "radius": 3,
+        "region": "Underground City Basin",
+        "factions": [
+          "Coalition of Planets",
+          "Global Defense Agency"
         ],
-        "description": "A broad civic plaza whose walls, seating and doorways subtly reshape for different bodies. Green-white material, soft bioluminescence and communal movement make the space feel alive. Benches widen or lift as residents settle into them. Most greetings pass mind to mind, so the only sounds are footsteps and the soft creak of flexing walls.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/0c064f80-c0a5-4531-9859-47c63235b8f3.png"
-          }
-        }
-      },
-      "Quarantine Gate": {
-        "paths": [
-          "Shape Commons",
-          "Containment Vault",
-          "Surface Observatory"
+        "basicInfo": "A sealed subsurface habitat network beneath the Martian regolith, connected by pressurized transit and lit warm against the cold above. Shape commons accommodate residents who do not hold fixed forms. A telepathic forum carries most civic business without speech. The surface observatory looks out over red dust and week-long storms, and the quarantine gate is the only way in.\n\n## LAYOUT\nA quarantine gate screening for more than pathogens, shape commons accommodating residents without fixed forms, a telepathic forum carrying civic business without speech, a containment vault, subsurface transit, and a surface observatory.\n\n## WHO IS HERE\nSurviving Martians of three distinct peoples, Coalition observers, and GDA personnel under supervision.\n\n## ACCESS\nThe quarantine gate. The city admits visitors reluctantly and remembers each one.\n\n## WHAT YOU CAN DO HERE\nConduct business telepathically, or be functionally illiterate. Reach the containment vault holding what ended the Martians. Be screened for more than illness. Distinguish Green, White, and Red correctly and be noticed for it.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe surviving Martian population is small and guards its history closely. What ended the Martians the first time, the Sequid colony that rode Martian bodies, is documented here, is not shared with outsiders, and is still contained rather than destroyed. The containment is failing slowly. The Mars Quarantine Mission story opens at the Quarantine Gate.\n\nGreen, White, and Red Martians are distinct peoples with distinct histories and unresolved grievances. Treating them as one species is a mistake outsiders make constantly and residents correct coldly. Telepathic contact is ordinary courtesy; a visitor who shields is understood and judged for it.\n\n## SECRET\nSequid strands have slipped from the Containment Vault into the Subsurface Transit lines. Crews hear a wrong note in the tunnel hum where the strands have settled, and the strands move toward body heat.\n\n## PEOPLE\nQuarantine Gate: screeners who look for riders as well as disease. Telepathic Forum: elders, including a White Martian elder who shields her thoughts and argues for bargaining with the Sequids. Containment Vault: keepers who answer to nobody. Surface Observatory: Coalition observers and a supervised GDA research team that wants samples.\n\n## HOOKS\n- A transit car arrives with its crew moving in step.\n- The GDA team asks a party to carry a sealed sample case through the Quarantine Gate.\n\n## REGIONAL MAP PLACEMENT\nMartian Underground City lies in Underground City Basin, on the map of Mars.",
+        "visualTags": [
+          "subterranean Martian city",
+          "shape-adaptive architecture",
+          "telepathic civic chamber",
+          "sealed quarantine gate",
+          "red surface observatory",
+          "Sequid containment vault"
         ],
-        "description": "A layered arrival chamber of transparent barriers, sterilization mist, telepathic screening stations and sealed red warning lights. Every visitor is observed before entering the city. Arrivals pass through three chambers in turn, and each seal closes behind them with a deep pneumatic thump. Gate staff watch from raised alcoves behind curved glass, and a clock beside the inner seal keeps Earth-standard time for visitors. The mist falls cold and leaves a sheen on skin. Screening always runs longer than newcomers expect.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/58900c54-b3ac-4114-a290-b14d5d4abbb7.png"
-          }
-        }
-      },
-      "Telepathic Forum": {
-        "paths": [
-          "Shape Commons",
-          "Containment Vault"
-        ],
-        "description": "A quiet circular chamber with concentric platforms and privacy fields where civic decisions are discussed through spoken and telepathic channels. Warm light falls from a ribbed dome onto the stepped platforms. Debate can run for hours in near silence, broken by the odd spoken word for guests. Residents turn toward a speaker as a thought lands.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/9f7ad5cd-b435-43c7-8a9e-34aa52863a3f.png"
-          }
-        }
-      },
-      "Containment Vault": {
-        "paths": [
-          "Quarantine Gate",
-          "Telepathic Forum"
-        ],
-        "description": "A hardened biosecurity complex of isolated cells, fire systems, sonic disruptors and independent airlocks built for suspected Sequid organisms and compromised hosts. Red-lit corridors link cells lined against fire. Disruptor emitters tick through their tests on a fixed cycle. Staff enter in pairs and leave through decontamination, every time.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ac7e98b1-25e7-49bd-bec2-936a03fa3f0d.png"
-          }
-        }
-      },
-      "Subsurface Transit": {
-        "paths": [
-          "Shape Commons",
-          "Surface Observatory"
-        ],
-        "description": "Flexible pressure tunnels and magnetic platforms connect residential caverns, agricultural chambers and remote shelters beneath the Martian crust. The tunnels are ribbed and slightly translucent, warm to the touch, and lit low in amber along the floor. Pods glide in on magnetic rails with a rising whine and a soft chime. Each district line ends at a heavy pressure seal that can be closed from either side. Commuters, crop tenders and maintenance crews ride in silence, though the carriages are rarely quiet in the mind.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/7d7daf85-3347-4a9c-89b2-2189f82f9316.png"
-          }
-        }
-      },
-      "Surface Observatory": {
-        "paths": [
-          "Quarantine Gate",
-          "Subsurface Transit"
-        ],
-        "description": "A sealed dome beneath a retractable rock shield overlooks red plains, dust storms, orbital traffic and distant scientific arrays. With the shield drawn back, a butterscotch sky and red ground fill the curved glass, and windblown grit ticks against it. Instrument consoles and star charts ring the floor, worked by a small rotating crew of watchers. The city's vent stacks stand in a line across the plain. The shield comes down for the week-long storms, and then the dome is lit only by its screens.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/0e7031b2-1c5a-4aec-af1c-e7668ded6ed9.png"
-          }
-        }
-      }
-    },
-    "radius": 3,
-    "region": "Underground City Basin",
-    "factions": [
-      "Coalition of Planets",
-      "Global Defense Agency"
-    ],
-    "basicInfo": "A sealed subsurface habitat network beneath the Martian regolith, connected by pressurized transit and lit warm against the cold above. Shape commons accommodate residents who do not hold fixed forms. A telepathic forum carries most civic business without speech. The surface observatory looks out over red dust and week-long storms, and the quarantine gate is the only way in.\n\n## LAYOUT\nA quarantine gate screening for more than pathogens, shape commons accommodating residents without fixed forms, a telepathic forum carrying civic business without speech, a containment vault, subsurface transit, and a surface observatory.\n\n## WHO IS HERE\nSurviving Martians of three distinct peoples, Coalition observers, and GDA personnel under supervision.\n\n## ACCESS\nThe quarantine gate. The city admits visitors reluctantly and remembers each one.\n\n## WHAT YOU CAN DO HERE\nConduct business telepathically, or be functionally illiterate. Reach the containment vault holding what ended the Martians. Be screened for more than illness. Distinguish Green, White, and Red correctly and be noticed for it.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe surviving Martian population is small and guards its history closely. What ended the Martians the first time, the Sequid colony that rode Martian bodies, is documented here, is not shared with outsiders, and is still contained rather than destroyed. The containment is failing slowly. The Mars Quarantine Mission story opens at the Quarantine Gate.\n\nGreen, White, and Red Martians are distinct peoples with distinct histories and unresolved grievances. Treating them as one species is a mistake outsiders make constantly and residents correct coldly. Telepathic contact is ordinary courtesy; a visitor who shields is understood and judged for it.\n\n## SECRET\nSequid strands have slipped from the Containment Vault into the Subsurface Transit lines. Crews hear a wrong note in the tunnel hum where the strands have settled, and the strands move toward body heat.\n\n## PEOPLE\nQuarantine Gate: screeners who look for riders as well as disease. Telepathic Forum: elders, including a White Martian elder who shields her thoughts and argues for bargaining with the Sequids. Containment Vault: keepers who answer to nobody. Surface Observatory: Coalition observers and a supervised GDA research team that wants samples.\n\n## HOOKS\n- A transit car arrives with its crew moving in step.\n- The GDA team asks a party to carry a sealed sample case through the Quarantine Gate.\n\n## REGIONAL MAP PLACEMENT\nMartian Underground City lies in Underground City Basin, on the map of Mars.",
-    "visualTags": [
-      "subterranean Martian city",
-      "shape-adaptive architecture",
-      "telepathic civic chamber",
-      "sealed quarantine gate",
-      "red surface observatory",
-      "Sequid containment vault"
-    ],
-    "npcLevelRange": {
-      "min": 5,
-      "max": 70
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 5,
+          "max": 70
         },
-        "imageUrl": "legacy/location_images/d1c83ef3-2941-47f8-8e77-dc3e23b043c8.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/d1c83ef3-2941-47f8-8e77-dc3e23b043c8.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Shape Commons": true,
+          "Quarantine Gate": true,
+          "Telepathic Forum": true,
+          "Containment Vault": true,
+          "Subsurface Transit": true,
+          "Surface Observatory": true
+        }
+      },
+      "Order": {
+        "order": 222
       }
-    },
-    "initialKnown": false
+    }
   }
 }

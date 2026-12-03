@@ -1,22 +1,31 @@
 {
   "Travel: way wayStars [Green Lantern Ring]": {
-    "name": "Travel: way wayStars [Green Lantern Ring]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-item",
-        "item": "Green Lantern Ring",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "Travel: way wayStars [Green Lantern Ring]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Green Lantern Ring]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-item",
+            "item": "Green Lantern Ring",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 898
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

@@ -1,16 +1,25 @@
 {
   "Audit the False Disposal Order": {
-    "name": "Audit the False Disposal Order",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The containment mess leaves behind paperwork that does not add up. Somebody inside Damage Control tried to route a live hazard through the wrong hands on purpose.",
-    "mainObjective": "Identify who issued the false disposal order at Damage Control Headquarters",
-    "questLocation": "Damage Control Headquarters",
-    "questStatement": "Follow the paper trail through headquarters, identify who issued the false disposal order, and decide who can be trusted with the answer.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The person who issued the false disposal order is identified and the inside job at Damage Control is exposed or confirmed."
-    },
-    "status": "hidden"
+    "id": "Audit the False Disposal Order",
+    "components": {
+      "Quest": {
+        "name": "Audit the False Disposal Order",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The containment mess leaves behind paperwork that does not add up. Somebody inside Damage Control tried to route a live hazard through the wrong hands on purpose.",
+        "mainObjective": "Identify who issued the false disposal order at Damage Control Headquarters",
+        "questLocation": "Damage Control Headquarters",
+        "questStatement": "Follow the paper trail through headquarters, identify who issued the false disposal order, and decide who can be trusted with the answer.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The person who issued the false disposal order is identified and the inside job at Damage Control is exposed or confirmed."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 194
+      }
+    }
   }
 }

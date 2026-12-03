@@ -1,25 +1,34 @@
 {
   "Cosmic Lance": {
-    "name": "Cosmic Lance",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Direct cosmic channel through precision energy projection for focused output that carries genuine universal scale rather than personal power behind it. Narrower than raw cosmic burst: you are choosing range and accuracy over area effect. Requires sustained concentration on both channels; losing either drops output back to whichever system you were running independently.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Cosmic Channel"
+    "id": "Cosmic Lance",
+    "components": {
+      "Ability": {
+        "name": "Cosmic Lance",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Direct cosmic channel through precision energy projection for focused output that carries genuine universal scale rather than personal power behind it. Narrower than raw cosmic burst: you are choosing range and accuracy over area effect. Requires sustained concentration on both channels; losing either drops output back to whichever system you were running independently.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Cosmic Channel"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Energy Projection"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Energy Projection"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 185
       }
-    ]
+    }
   }
 }

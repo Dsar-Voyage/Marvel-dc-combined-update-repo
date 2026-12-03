@@ -1,45 +1,54 @@
 {
   "Arc: hub civil_war": {
-    "name": "Arc: hub civil_war",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "civilWarActive",
-        "operator": "equals",
-        "value": true
+    "id": "Arc: hub civil_war",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Arc: hub civil_war",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "civilWarActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Civil War",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A news alert brings the party the Superhuman Registration Act now, in this scene: every screen in reach announces its passage, and every masked hero has to decide what it means. The ask is to follow the Civil War through registration, resistance or neither. The work centers on Washington, D.C. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "story",
+            "instruction": "Narrator only: An encrypted message reaches the party from someone on the other side of the Registration Act who wants to talk before the standoff hardens, and asks for a meeting in a parking structure. The message gives a level number and a time. The work is in Washington, D.C. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Civil War"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "First Contact"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "The Civil War",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 219
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A news alert brings the party the Superhuman Registration Act now, in this scene: every screen in reach announces its passage, and every masked hero has to decide what it means. The ask is to follow the Civil War through registration, resistance or neither. The work centers on Washington, D.C. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "story",
-        "instruction": "Narrator only: An encrypted message reaches the party from someone on the other side of the Registration Act who wants to talk before the standoff hardens, and asks for a meeting in a parking structure. The message gives a level number and a time. The work is in Washington, D.C. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Civil War"
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "First Contact"
-      }
-    ]
+    }
   }
 }

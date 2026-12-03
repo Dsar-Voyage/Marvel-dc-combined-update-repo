@@ -1,80 +1,89 @@
 {
   "Immortal Physiology": {
-    "name": "Immortal Physiology",
-    "skills": [
-      {
-        "skill": "durability",
-        "modifier": 6
+    "id": "Immortal Physiology",
+    "components": {
+      "Trait": {
+        "name": "Immortal Physiology",
+        "skills": [
+          {
+            "skill": "durability",
+            "modifier": 6
+          },
+          {
+            "skill": "survival",
+            "modifier": 5
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          },
+          {
+            "skill": "insight",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          },
+          {
+            "skill": "history",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Immortal Might",
+          "Ageless Endurance",
+          "Accelerated Healing"
+        ],
+        "resources": [
+          {
+            "modifier": 60,
+            "resource": "health"
+          },
+          {
+            "modifier": 10,
+            "resource": "stamina"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "strength"
+          },
+          {
+            "modifier": 2,
+            "attribute": "endurance"
+          },
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [
+          "Sanguine Sovereignty"
+        ],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "♾️ Your ageless, superhuman body pairs great strength, durability, and healing with the chance to return after injuries that would otherwise kill you.\n\n🚫 Not with Sanguine Sovereignty.",
+        "resistances": [
+          "bludgeoning",
+          "piercing",
+          "slashing",
+          "poison",
+          "disease"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "nullification",
+          "divine"
+        ],
+        "traitNarrativeEffects": "Immortality does not prevent defeat or make death meaningless. Catastrophic damage, decapitation, dismemberment, containment, and destruction of vital tissue can end a scene and delay return. Resurrection requires time, a recoverable body or explicit mechanism, and a meaningful cooldown. Returning does not restore every resource, undo captivity, erase trauma, or cancel the consequences of dying.\n\nIf this character also holds Sanguine Sovereignty, the healing closes wounds but never makes new blood, so Sanguine Sovereignty's blood supply stays finite."
       },
-      {
-        "skill": "survival",
-        "modifier": 5
-      },
-      {
-        "skill": "athletics",
-        "modifier": 5
-      },
-      {
-        "skill": "insight",
-        "modifier": 5
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
-      },
-      {
-        "skill": "history",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 699
       }
-    ],
-    "abilities": [
-      "Immortal Might",
-      "Ageless Endurance",
-      "Accelerated Healing"
-    ],
-    "resources": [
-      {
-        "modifier": 60,
-        "resource": "health"
-      },
-      {
-        "modifier": 10,
-        "resource": "stamina"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "strength"
-      },
-      {
-        "modifier": 2,
-        "attribute": "endurance"
-      },
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [
-      "Sanguine Sovereignty"
-    ],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "♾️ Your ageless, superhuman body pairs great strength, durability, and healing with the chance to return after injuries that would otherwise kill you.\n\n🚫 Not with Sanguine Sovereignty.",
-    "resistances": [
-      "bludgeoning",
-      "piercing",
-      "slashing",
-      "poison",
-      "disease"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "nullification",
-      "divine"
-    ],
-    "traitNarrativeEffects": "Immortality does not prevent defeat or make death meaningless. Catastrophic damage, decapitation, dismemberment, containment, and destruction of vital tissue can end a scene and delay return. Resurrection requires time, a recoverable body or explicit mechanism, and a meaningful cooldown. Returning does not restore every resource, undo captivity, erase trauma, or cancel the consequences of dying.\n\nIf this character also holds Sanguine Sovereignty, the healing closes wounds but never makes new blood, so Sanguine Sovereignty's blood supply stays finite."
+    }
   }
 }

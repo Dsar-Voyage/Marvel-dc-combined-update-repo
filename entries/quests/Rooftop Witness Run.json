@@ -1,16 +1,25 @@
 {
   "Rooftop Witness Run": {
-    "name": "Rooftop Witness Run",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A frightened witness in Gotham saw the exchange everyone is denying and now needs to survive long enough to say it twice.",
-    "mainObjective": "Secure the Gotham witness and learn what they saw",
-    "questLocation": "Gotham City",
-    "questStatement": "Reach the witness route across Gotham before the people chasing them close every exit.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The Gotham witness is secured and has told the player what they saw."
-    },
-    "status": "hidden"
+    "id": "Rooftop Witness Run",
+    "components": {
+      "Quest": {
+        "name": "Rooftop Witness Run",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A frightened witness in Gotham saw the exchange everyone is denying and now needs to survive long enough to say it twice.",
+        "mainObjective": "Secure the Gotham witness and learn what they saw",
+        "questLocation": "Gotham City",
+        "questStatement": "Reach the witness route across Gotham before the people chasing them close every exit.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Gotham witness is secured and has told the player what they saw."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 90
+      }
+    }
   }
 }

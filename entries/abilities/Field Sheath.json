@@ -1,15 +1,24 @@
 {
   "Field Sheath": {
-    "name": "Field Sheath",
-    "bonus": 14,
-    "cooldown": 16,
-    "description": "Wrap yourself in a shifting magnetic field that blunts fragments, skews metal attacks, and reinforces your footing.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Magnetic Control"
+    "id": "Field Sheath",
+    "components": {
+      "Ability": {
+        "name": "Field Sheath",
+        "bonus": 14,
+        "cooldown": 16,
+        "description": "Wrap yourself in a shifting magnetic field that blunts fragments, skews metal attacks, and reinforces your footing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Magnetic Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 196
       }
-    ]
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "Diamond-Mass State": {
-    "name": "Diamond-Mass State",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Increase mineral density into an exceptionally hard state that sacrifices speed and risks sonic or internal fracture.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Density Control"
+    "id": "Diamond-Mass State",
+    "components": {
+      "Ability": {
+        "name": "Diamond-Mass State",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Increase mineral density into an exceptionally hard state that sacrifices speed and risks sonic or internal fracture.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Density Control"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Living Stone Physiology"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Living Stone Physiology"
+      "Template": {},
+      "Order": {
+        "order": 728
       }
-    ]
+    }
   }
 }

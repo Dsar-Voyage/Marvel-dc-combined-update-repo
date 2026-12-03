@@ -1,17 +1,26 @@
 {
   "Teen Team Callout": {
-    "name": "Teen Team Callout",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Robot has identified unusual activity that requires Teen Team investigation.",
-    "mainObjective": "Investigate and resolve the Teen Team alert",
-    "questLocation": "Guardians of the Globe Headquarters",
-    "questStatement": "Respond to the Teen Team alert and handle the situation.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The situation flagged by Robot has been resolved or escalated to an adult team, and the player has returned to their civilian obligations."
-    },
-    "questDesignBrief": "The alert involves a minor threat that reveals a larger pattern — something connecting to Viltrumite or Flaxan activity that the adult teams should know about but that the Teen Team discovered first. The player must decide whether to escalate immediately or investigate further.",
-    "status": "hidden"
+    "id": "Teen Team Callout",
+    "components": {
+      "Quest": {
+        "name": "Teen Team Callout",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Robot has identified unusual activity that requires Teen Team investigation.",
+        "mainObjective": "Investigate and resolve the Teen Team alert",
+        "questLocation": "Guardians of the Globe Headquarters",
+        "questStatement": "Respond to the Teen Team alert and handle the situation.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The situation flagged by Robot has been resolved or escalated to an adult team, and the player has returned to their civilian obligations."
+        },
+        "questDesignBrief": "The alert involves a minor threat that reveals a larger pattern — something connecting to Viltrumite or Flaxan activity that the adult teams should know about but that the Teen Team discovered first. The player must decide whether to escalate immediately or investigate further.",
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 61
+      }
+    }
   }
 }

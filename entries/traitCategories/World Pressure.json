@@ -1,12 +1,21 @@
 {
   "World Pressure": {
-    "name": "World Pressure",
-    "description": "🌍 How hard the world pushes on you. Optional: pick one, or skip it and your story start decides. Quiet: crises stay in the news unless you go looking. Living: the world's big events run on their own calendar and reach you if you are where they happen. Action: crises come and find you.",
-    "maxSelections": 1,
-    "traits": [
-      "World Pressure: Quiet",
-      "World Pressure: Living",
-      "World Pressure: Action"
-    ]
+    "id": "World Pressure",
+    "components": {
+      "TraitCategory": {
+        "name": "World Pressure",
+        "description": "🌍 How hard the world pushes on you. Optional: pick one, or skip it and your story start decides. Quiet: crises stay in the news unless you go looking. Living: the world's big events run on their own calendar and reach you if you are where they happen. Action: crises come and find you.",
+        "maxSelections": 1,
+        "traits": [
+          "World Pressure: Quiet",
+          "World Pressure: Living",
+          "World Pressure: Action"
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 3
+      }
+    }
   }
 }

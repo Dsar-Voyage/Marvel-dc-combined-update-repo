@@ -1,38 +1,47 @@
 {
   "Meter: Speed reclaim": {
-    "name": "Meter: Speed reclaim",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "trkSpeed",
-        "operator": "lessThan",
-        "value": 30
+    "id": "Meter: Speed reclaim",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Speed reclaim",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "trkSpeed",
+            "operator": "lessThan",
+            "value": 30
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkSpeedUp",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the runner is anchored again now. Drawn Into the Speed Force ends: the lightning lets go, the runner is starving and wrung out, and the missing seconds stay missing."
+          },
+          {
+            "type": "player-traits",
+            "operator": "remove",
+            "value": "Drawn Into the Speed Force"
+          },
+          {
+            "type": "write-boolean",
+            "key": "trkSpeedUp",
+            "operator": "set",
+            "value": false
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "read-boolean",
-        "key": "trkSpeedUp",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 802
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the runner is anchored again now. Drawn Into the Speed Force ends: the lightning lets go, the runner is starving and wrung out, and the missing seconds stay missing."
-      },
-      {
-        "type": "player-traits",
-        "operator": "remove",
-        "value": "Drawn Into the Speed Force"
-      },
-      {
-        "type": "write-boolean",
-        "key": "trkSpeedUp",
-        "operator": "set",
-        "value": false
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

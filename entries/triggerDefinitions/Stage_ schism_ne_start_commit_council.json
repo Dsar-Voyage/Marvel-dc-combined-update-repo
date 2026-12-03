@@ -1,49 +1,58 @@
 {
   "Stage: schism_ne_start_commit_council": {
-    "name": "Stage: schism_ne_start_commit_council",
-    "recurring": false,
-    "conditions": [
-      {
-        "key": "krakoanSchismActive",
-        "type": "read-boolean",
-        "value": true,
-        "operator": "equals"
+    "id": "Stage: schism_ne_start_commit_council",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: schism_ne_start_commit_council",
+        "recurring": false,
+        "conditions": [
+          {
+            "key": "krakoanSchismActive",
+            "type": "read-boolean",
+            "value": true,
+            "operator": "equals"
+          },
+          {
+            "key": "playerKrakoanAlignment",
+            "type": "read-string",
+            "value": "council",
+            "operator": "equals"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "4"
+          }
+        ],
+        "effects": [
+          {
+            "type": "narrative-event-start",
+            "eventId": "schism_ne_commit_council"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "schism_ne_commit_council"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Take your place with the Quiet Council.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "key": "playerKrakoanAlignment",
-        "type": "read-string",
-        "value": "council",
-        "operator": "equals"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "4"
+      "Template": {},
+      "Order": {
+        "order": 304
       }
-    ],
-    "effects": [
-      {
-        "type": "narrative-event-start",
-        "eventId": "schism_ne_commit_council"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "schism_ne_commit_council"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Take your place with the Quiet Council.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

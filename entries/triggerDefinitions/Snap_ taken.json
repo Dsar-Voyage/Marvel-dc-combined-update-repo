@@ -1,42 +1,51 @@
 {
   "Snap: taken": {
-    "name": "Snap: taken",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "infinityWarActive",
-        "operator": "equals",
-        "value": true
+    "id": "Snap: taken",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Snap: taken",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "infinityWarActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-boolean",
+            "key": "snapClimaxReached",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "snapState",
+            "operator": "equals",
+            "value": "none"
+          },
+          {
+            "type": "story",
+            "query": "Thanos has snapped his fingers with the Gauntlet and the player character is among those who turned to dust. Not when the snap is only threatened, or someone else was taken."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the snap took the player. Five years pass. The player is among the few brought back early through coordinated Stone use; everyone else taken is still gone. Open at the moment of return: five lost years pressing in, and a world that moved on."
+          },
+          {
+            "type": "write-string",
+            "key": "snapState",
+            "operator": "set",
+            "value": "snapped"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "snapClimaxReached",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "snapState",
-        "operator": "equals",
-        "value": "none"
-      },
-      {
-        "type": "story",
-        "query": "Thanos has snapped his fingers with the Gauntlet and the player character is among those who turned to dust. Not when the snap is only threatened, or someone else was taken."
+      "Template": {},
+      "Order": {
+        "order": 342
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the snap took the player. Five years pass. The player is among the few brought back early through coordinated Stone use; everyone else taken is still gone. Open at the moment of return: five lost years pressing in, and a world that moved on."
-      },
-      {
-        "type": "write-string",
-        "key": "snapState",
-        "operator": "set",
-        "value": "snapped"
-      }
-    ]
+    }
   }
 }

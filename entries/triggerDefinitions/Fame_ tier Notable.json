@@ -1,40 +1,49 @@
 {
   "Fame: tier Notable": {
-    "name": "Fame: tier Notable",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "fame",
-        "operator": "greaterThanOrEqual",
-        "value": 50
+    "id": "Fame: tier Notable",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Fame: tier Notable",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "fame",
+            "operator": "greaterThanOrEqual",
+            "value": 50
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Notable"
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Prominent"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the player is now a known public figure. Media ask for comment, admirers and critics both find them, and their choices are reported."
+          },
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "Notable"
+          },
+          {
+            "type": "player-traits",
+            "operator": "remove",
+            "value": "Recognized"
+          }
+        ]
       },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Notable"
-      },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Prominent"
+      "Template": {},
+      "Order": {
+        "order": 744
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the player is now a known public figure. Media ask for comment, admirers and critics both find them, and their choices are reported."
-      },
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "Notable"
-      },
-      {
-        "type": "player-traits",
-        "operator": "remove",
-        "value": "Recognized"
-      }
-    ]
+    }
   }
 }

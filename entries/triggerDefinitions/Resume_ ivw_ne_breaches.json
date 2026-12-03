@@ -1,54 +1,63 @@
 {
   "Resume: ivw_ne_breaches": {
-    "name": "Resume: ivw_ne_breaches",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "ivw_ne_breaches",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: ivw_ne_breaches",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: ivw_ne_breaches",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "ivw_ne_breaches",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "ivw_ne_breaches"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_ivw_ne_breaches",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Five Breaches\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "ivw_ne_breaches"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_ivw_ne_breaches",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "ivw_ne_breaches"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_ivw_ne_breaches",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 536
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Five Breaches\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "ivw_ne_breaches"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_ivw_ne_breaches",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

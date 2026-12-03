@@ -1,16 +1,25 @@
 {
   "Break the Midtown Tail": {
-    "name": "Break the Midtown Tail",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The crew shadowing the player has stopped being subtle and is moving to reclaim the package before it can be opened, exposed, or sold.",
-    "mainObjective": "Break the crew tailing you through Midtown Manhattan",
-    "questLocation": "New York City",
-    "questStatement": "Defeat, evade, or outplay the people tailing you through Manhattan.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The crew tailing the player through Midtown Manhattan has been broken — beaten, lost, or turned back — and the pursuit is over."
-    },
-    "status": "hidden"
+    "id": "Break the Midtown Tail",
+    "components": {
+      "Quest": {
+        "name": "Break the Midtown Tail",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The crew shadowing the player has stopped being subtle and is moving to reclaim the package before it can be opened, exposed, or sold.",
+        "mainObjective": "Break the crew tailing you through Midtown Manhattan",
+        "questLocation": "New York City",
+        "questStatement": "Defeat, evade, or outplay the people tailing you through Manhattan.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The crew tailing the player through Midtown Manhattan has been broken — beaten, lost, or turned back — and the pursuit is over."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 128
+      }
+    }
   }
 }

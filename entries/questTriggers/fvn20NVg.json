@@ -1,0 +1,27 @@
+{
+  "fvn20NVg": {
+    "id": "fvn20NVg",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Break the Supply Line",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "A major Viltrumite supply, reinforcement, occupation, or communications line has been decisively disrupted by the player's own operation. Not when the disruption is only planned or still under way, or is reported from a front the player had no part in."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Break the Supply Line"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 215
+      }
+    }
+  }
+}

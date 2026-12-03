@@ -1,15 +1,24 @@
 {
   "Static Discharge": {
-    "name": "Static Discharge",
-    "bonus": 13,
-    "cooldown": 18,
-    "description": "Release a close-range electrical burst from your body that shocks a target in direct contact or within immediate reach. Water and metal in the local environment amplify and spread this unpredictably — always check conductivity near allies before committing.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Bio-Electric"
+    "id": "Static Discharge",
+    "components": {
+      "Ability": {
+        "name": "Static Discharge",
+        "bonus": 13,
+        "cooldown": 18,
+        "description": "Release a close-range electrical burst from your body that shocks a target in direct contact or within immediate reach. Water and metal in the local environment amplify and spread this unpredictably — always check conductivity near allies before committing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Bio-Electric"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 599
       }
-    ]
+    }
   }
 }

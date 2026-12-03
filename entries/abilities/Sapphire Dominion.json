@@ -1,20 +1,29 @@
 {
   "Sapphire Dominion": {
-    "name": "Sapphire Dominion",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Flood the scene with radiant violet pressure that turns attachment, obsession, and loyalty into battlefield leverage.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Star Sapphire Bearer"
+    "id": "Sapphire Dominion",
+    "components": {
+      "Ability": {
+        "name": "Sapphire Dominion",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Flood the scene with radiant violet pressure that turns attachment, obsession, and loyalty into battlefield leverage.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Star Sapphire Bearer"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "persuasion"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "persuasion"
+      "Template": {},
+      "Order": {
+        "order": 684
       }
-    ]
+    }
   }
 }

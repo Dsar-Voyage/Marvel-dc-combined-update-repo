@@ -1,20 +1,29 @@
 {
   "Worldbreaker Stance": {
-    "name": "Worldbreaker Stance",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Root yourself through stone and force so completely that your next movement feels like the ground itself chose violence.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Earth Control"
+    "id": "Worldbreaker Stance",
+    "components": {
+      "Ability": {
+        "name": "Worldbreaker Stance",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Root yourself through stone and force so completely that your next movement feels like the ground itself chose violence.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Earth Control"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 852
       }
-    ]
+    }
   }
 }

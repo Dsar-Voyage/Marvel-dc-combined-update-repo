@@ -1,0 +1,27 @@
+{
+  "R1dJekGh": {
+    "id": "R1dJekGh",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Guardians Evaluation",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Guardians of the Globe tryout has concluded and the player has been given their outcome — full, provisional, reserve, referral, or rejection."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Guardians Evaluation"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 205
+      }
+    }
+  }
+}

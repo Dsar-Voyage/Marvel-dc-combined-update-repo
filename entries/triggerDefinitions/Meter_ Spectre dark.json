@@ -1,53 +1,62 @@
 {
   "Meter: Spectre dark": {
-    "name": "Meter: Spectre dark",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Spectre Host"
+    "id": "Meter: Spectre dark",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Spectre dark",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Spectre Host"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Jj]udg|ondemn|unish|[Ss]mite|entenc|[Ww]rath|nmake|xecut|o mercy|[Kk]ill|engeance|[Ee]rase"
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkSpectreDk",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-number",
+            "key": "trkSpectre",
+            "operator": "lessThanOrEqual",
+            "value": 80
+          },
+          {
+            "type": "action",
+            "query": "The Spectre's host, by their own choice, passes merciless or disproportionate judgment: punishing far past the wrong, refusing mercy that was asked for, sentencing without hearing, or letting the Spirit decide. Not when they stop a real threat in proportion, judge fairly, show mercy, or only talk about guilt."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Spectre's hold on its host grows with this verdict. Show it at the edges (guilt shining on people like stain, the room going quiet, proportion slipping), never as a number."
+          },
+          {
+            "type": "write-number",
+            "key": "trkSpectre",
+            "operator": "add",
+            "value": 20
+          },
+          {
+            "type": "write-boolean",
+            "key": "trkSpectreDk",
+            "operator": "set",
+            "value": true
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "[Jj]udg|ondemn|unish|[Ss]mite|entenc|[Ww]rath|nmake|xecut|o mercy|[Kk]ill|engeance|[Ee]rase"
-      },
-      {
-        "type": "read-boolean",
-        "key": "trkSpectreDk",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-number",
-        "key": "trkSpectre",
-        "operator": "lessThanOrEqual",
-        "value": 80
-      },
-      {
-        "type": "action",
-        "query": "The Spectre's host, by their own choice, passes merciless or disproportionate judgment: punishing far past the wrong, refusing mercy that was asked for, sentencing without hearing, or letting the Spirit decide. Not when they stop a real threat in proportion, judge fairly, show mercy, or only talk about guilt."
+      "Template": {},
+      "Order": {
+        "order": 789
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Spectre's hold on its host grows with this verdict. Show it at the edges (guilt shining on people like stain, the room going quiet, proportion slipping), never as a number."
-      },
-      {
-        "type": "write-number",
-        "key": "trkSpectre",
-        "operator": "add",
-        "value": 20
-      },
-      {
-        "type": "write-boolean",
-        "key": "trkSpectreDk",
-        "operator": "set",
-        "value": true
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

@@ -1,159 +1,57 @@
 {
   "Starrware Tower": {
-    "x": 34.5,
-    "y": -23.2,
-    "name": "Starrware Tower",
-    "areas": {
-      "Starrware Public Atrium": {
-        "paths": [
-          "Starrware Executive Floors",
-          "Research Labs",
-          "Emergency Response Center"
+    "id": "Starrware Tower",
+    "components": {
+      "Location": {
+        "x": 34.5,
+        "y": -23.2,
+        "name": "Starrware Tower",
+        "radius": 4,
+        "region": "Southern California Superhuman Coast",
+        "factions": [],
+        "basicInfo": "A bright National City technology tower of white structural frames, blue glass, clean terraces, visible fabrication floors, and a rooftop flight deck designed around emergency response as much as corporate prestige. Starrware presents advanced engineering as civic infrastructure, with public demonstration spaces, resilient energy systems, rescue technology, and laboratories built to function during the same superhuman disasters that test the city.\n\n## LAYOUT\nA bright technology tower of white structural framing and blue glass, with open terraces, visible fabrication floors, and research levels above. The building is designed to be looked into, which is a deliberate contrast with its competitors.\n\n## WHO IS HERE\nEngineers, researchers, and executives running a company whose founder is unusual. Staff are proud of the work and reasonably well informed about it. Security is competent and unobtrusive.\n\n## ACCESS\nPublic lobby and tour access; research floors by credential. The company cooperates with reasonable requests and documents everything.\n\n## WHAT YOU CAN DO HERE\nConsult on advanced technology. Commission or repair equipment. Access research that is genuinely open. Recruit an engineer. Discover a project the founder has not told the board about.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nPower Girl (Kara Zor-L) runs Starrware as Karen Starr and uses the tower both as a real company headquarters and as a rapid-response node for her own rescues. Several systems in the Emergency Response Center are built to help ordinary emergency services without revealing their Kryptonian design assumptions.\n\n## SECRET\nThe Fabrication Hall builds a line of rescue suits rated for crush loads no human could survive; the specification assumes a Kryptonian wearer. The board thinks the product is a moonshot, and a LexCorp competitor has bought a prototype through a supplier. The clue is a missing serial number in the Fabrication Hall inventory.\n\n## PEOPLE\nEngineers in the Research Labs who are proud of open research; executives on the Starrware Executive Floors who wish the founder took fewer days off; a dispatcher in the Emergency Response Center who works directly with Power Girl.\n\n## HOOKS\n- An engineer is offered triple salary by a rival and wants to know why.\n\n## REGIONAL MAP PLACEMENT\nStarrware Tower lies in Southern California Superhuman Coast, on the world map of Earth.",
+        "visualTags": [
+          "white and blue technology tower",
+          "National City skyline",
+          "open public atrium",
+          "visible fabrication floors",
+          "clean research laboratories",
+          "resilient energy systems",
+          "rooftop flight deck",
+          "civic rescue technology"
         ],
-        "description": "A high white atrium with blue glass walls, suspended prototypes, interactive displays, trees and broad stairs welcomes visitors beneath visible research floors. Sunlight falls on pale stone, and the prototypes turn slowly on their cables. School groups crowd the displays, their voices carrying up the stairwell. Passing staff stop to answer questions.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/b7b7f203-742c-46f7-a470-5653d81b9166.png"
-          }
-        }
-      },
-      "Research Labs": {
-        "paths": [
-          "Starrware Public Atrium",
-          "Fabrication Hall"
-        ],
-        "description": "Bright modular laboratories contain materials testing rigs, clean benches, sensor arrays and transparent safety partitions. Every wall that can be glass is, so researchers work in full view under even white light. A press cracks samples with a sharp report every few minutes. Whiteboards stay uncleaned for days, because someone always wants the working.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c14a6bd4-d963-4ee5-8669-73f9fa42cf4d.png"
-          }
-        }
-      },
-      "Starrware Executive Floors": {
-        "paths": [
-          "Starrware Public Atrium",
-          "Rooftop Flight Deck"
-        ],
-        "description": "Clear offices, conference rooms, project walls and city views reflect Karen Starr's direct, functional corporate culture. Sunlit glass rooms ring the floor with the coast beyond, and the furniture is plain enough to push aside. Markers squeak on glass in the quiet. Doors stay open, meetings stay short, and visitors are walked through rather than around.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/910fefba-44a7-4693-8993-e87b22569fec.png"
-          }
-        }
-      },
-      "Fabrication Hall": {
-        "paths": [
-          "Research Labs",
-          "Emergency Response Center"
-        ],
-        "description": "Robotic arms, additive manufacturing bays, rescue drones, structural prototypes and yellow safety markings fill a tall industrial floor. Through the glass street wall, passers-by watch drone frames take shape under white light. Servo whine and air hisses run through every shift. The yellow lines are repainted every few months, worn through by traffic.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/b1ccd922-0e64-4515-a53e-f928799b1582.png"
-          }
-        }
-      },
-      "Rooftop Flight Deck": {
-        "paths": [
-          "Starrware Executive Floors",
-          "Emergency Response Center"
-        ],
-        "description": "A reinforced open deck uses landing lights, weather sensors, equipment lifts and unobstructed views across National City's coast. Low railings and gear lockers ring a painted landing circle on matte grey. Wind gusts across the roof, and lifts clank up with rescue gear during drills. The circle is scuffed most at its centre, where things land without a runway.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/f34d55a0-22b7-424b-87c3-44e7be1d636b.png"
-          }
-        }
-      },
-      "Emergency Response Center": {
-        "paths": [
-          "Starrware Public Atrium",
-          "Fabrication Hall",
-          "Rooftop Flight Deck"
-        ],
-        "description": "City maps, disaster feeds, communications stations, equipment lockers and dispatch tables turn the tower into a civilian crisis hub. Wall screens show traffic, weather and seismic data above a large map table. Radio traffic murmurs even on quiet days. City volunteers drill here monthly, and every system in the room has a backup.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ed0b8290-b962-4787-af90-09bbcab2356f.png"
-          }
-        }
-      }
-    },
-    "radius": 4,
-    "region": "Southern California Superhuman Coast",
-    "factions": [],
-    "basicInfo": "A bright National City technology tower of white structural frames, blue glass, clean terraces, visible fabrication floors, and a rooftop flight deck designed around emergency response as much as corporate prestige. Starrware presents advanced engineering as civic infrastructure, with public demonstration spaces, resilient energy systems, rescue technology, and laboratories built to function during the same superhuman disasters that test the city.\n\n## LAYOUT\nA bright technology tower of white structural framing and blue glass, with open terraces, visible fabrication floors, and research levels above. The building is designed to be looked into, which is a deliberate contrast with its competitors.\n\n## WHO IS HERE\nEngineers, researchers, and executives running a company whose founder is unusual. Staff are proud of the work and reasonably well informed about it. Security is competent and unobtrusive.\n\n## ACCESS\nPublic lobby and tour access; research floors by credential. The company cooperates with reasonable requests and documents everything.\n\n## WHAT YOU CAN DO HERE\nConsult on advanced technology. Commission or repair equipment. Access research that is genuinely open. Recruit an engineer. Discover a project the founder has not told the board about.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nPower Girl (Kara Zor-L) runs Starrware as Karen Starr and uses the tower both as a real company headquarters and as a rapid-response node for her own rescues. Several systems in the Emergency Response Center are built to help ordinary emergency services without revealing their Kryptonian design assumptions.\n\n## SECRET\nThe Fabrication Hall builds a line of rescue suits rated for crush loads no human could survive; the specification assumes a Kryptonian wearer. The board thinks the product is a moonshot, and a LexCorp competitor has bought a prototype through a supplier. The clue is a missing serial number in the Fabrication Hall inventory.\n\n## PEOPLE\nEngineers in the Research Labs who are proud of open research; executives on the Starrware Executive Floors who wish the founder took fewer days off; a dispatcher in the Emergency Response Center who works directly with Power Girl.\n\n## HOOKS\n- An engineer is offered triple salary by a rival and wants to know why.\n\n## REGIONAL MAP PLACEMENT\nStarrware Tower lies in Southern California Superhuman Coast, on the world map of Earth.",
-    "visualTags": [
-      "white and blue technology tower",
-      "National City skyline",
-      "open public atrium",
-      "visible fabrication floors",
-      "clean research laboratories",
-      "resilient energy systems",
-      "rooftop flight deck",
-      "civic rescue technology"
-    ],
-    "npcLevelRange": {
-      "min": 1,
-      "max": 38
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 1,
+          "max": 38
         },
-        "imageUrl": "legacy/location_images/be4037f5-c37c-4d8f-9edd-18ab1ace2ee0.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/be4037f5-c37c-4d8f-9edd-18ab1ace2ee0.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Starrware Public Atrium": true,
+          "Research Labs": true,
+          "Starrware Executive Floors": true,
+          "Fabrication Hall": true,
+          "Rooftop Flight Deck": true,
+          "Emergency Response Center": true
+        }
+      },
+      "Order": {
+        "order": 148
       }
-    },
-    "initialKnown": true
+    }
   }
 }

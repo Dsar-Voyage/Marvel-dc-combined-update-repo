@@ -1,54 +1,63 @@
 {
   "Resume: inv_ne_invincible_fight": {
-    "name": "Resume: inv_ne_invincible_fight",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "inv_ne_invincible_fight",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: inv_ne_invincible_fight",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: inv_ne_invincible_fight",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "inv_ne_invincible_fight",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "inv_ne_invincible_fight"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_inv_ne_invincible_fight",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Invincible Overhead\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "inv_ne_invincible_fight"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_inv_ne_invincible_fight",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "inv_ne_invincible_fight"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_inv_ne_invincible_fight",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 528
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Invincible Overhead\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "inv_ne_invincible_fight"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_inv_ne_invincible_fight",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

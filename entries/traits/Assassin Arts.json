@@ -1,69 +1,78 @@
 {
   "Assassin Arts": {
-    "name": "Assassin Arts",
-    "skills": [
-      {
-        "skill": "stealth",
-        "modifier": 5
+    "id": "Assassin Arts",
+    "components": {
+      "Trait": {
+        "name": "Assassin Arts",
+        "skills": [
+          {
+            "skill": "stealth",
+            "modifier": 5
+          },
+          {
+            "skill": "melee",
+            "modifier": 5
+          },
+          {
+            "skill": "acrobatics",
+            "modifier": 5
+          },
+          {
+            "skill": "larceny",
+            "modifier": 6
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          },
+          {
+            "skill": "poisons",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Vanishing Entry",
+          "Silent Takedown"
+        ],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "stamina"
+          },
+          {
+            "modifier": 5,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "agility"
+          },
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🎯 Your specialty is infiltration, precise violence, isolating a target, and landing the blow before the fight has truly started.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Lockpick Set",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "The art is absence: entries nobody logged, sightlines chosen in advance, the pause that means a room has already been solved. In prose, let silence and positioning carry menace — the kill that almost happened is often heavier than one that does. Costs are moral weight, paranoia, and a past with names in it. Witnesses, cameras, and honest daylight are the natural enemies; former employers are worse."
       },
-      {
-        "skill": "melee",
-        "modifier": 5
-      },
-      {
-        "skill": "acrobatics",
-        "modifier": 5
-      },
-      {
-        "skill": "larceny",
-        "modifier": 6
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
-      },
-      {
-        "skill": "poisons",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 275
       }
-    ],
-    "abilities": [
-      "Vanishing Entry",
-      "Silent Takedown"
-    ],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "stamina"
-      },
-      {
-        "modifier": 5,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "agility"
-      },
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🎯 Your specialty is infiltration, precise violence, isolating a target, and landing the blow before the fight has truly started.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Lockpick Set",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "The art is absence: entries nobody logged, sightlines chosen in advance, the pause that means a room has already been solved. In prose, let silence and positioning carry menace — the kill that almost happened is often heavier than one that does. Costs are moral weight, paranoia, and a past with names in it. Witnesses, cameras, and honest daylight are the natural enemies; former employers are worse."
+    }
   }
 }

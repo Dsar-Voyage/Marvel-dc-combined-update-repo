@@ -1,25 +1,34 @@
 {
   "Themysciran Rite": {
-    "name": "Themysciran Rite",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Draw on the magical tradition of your people: prayer-infused spellwork with Olympian backing rather than purely scholarly casting. The divine connection changes how binding effects land and how wards carry weight in supernatural confrontations. Requires genuine invocation; mechanical shortcuts or emotional disconnection reduce effectiveness noticeably.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Amazon"
+    "id": "Themysciran Rite",
+    "components": {
+      "Ability": {
+        "name": "Themysciran Rite",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Draw on the magical tradition of your people: prayer-infused spellwork with Olympian backing rather than purely scholarly casting. The divine connection changes how binding effects land and how wards carry weight in supernatural confrontations. Requires genuine invocation; mechanical shortcuts or emotional disconnection reduce effectiveness noticeably.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "q1Bp6sS7"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Arcane Sorcery"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "sorcery"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Arcane Sorcery"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "sorcery"
+      "Template": {},
+      "Order": {
+        "order": 605
       }
-    ]
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Tag-Team Opening": {
-    "name": "Tag-Team Opening",
-    "bonus": 24,
-    "cooldown": 18,
-    "description": "Use an ally's movement, attack, power, or social beat to expose a clean follow-up that neither of you could create alone. Improves a teamwork exploit or setup action when both characters have scene position to contribute.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Team Tactician"
+    "id": "Tag-Team Opening",
+    "components": {
+      "Ability": {
+        "name": "Tag-Team Opening",
+        "bonus": 24,
+        "cooldown": 18,
+        "description": "Use an ally's movement, attack, power, or social beat to expose a clean follow-up that neither of you could create alone. Improves a teamwork exploit or setup action when both characters have scene position to contribute.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Team Tactician"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "leadership"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 30
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 45,
-        "variable": "leadership"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 30
+      "Template": {},
+      "Order": {
+        "order": 604
       }
-    ]
+    }
   }
 }

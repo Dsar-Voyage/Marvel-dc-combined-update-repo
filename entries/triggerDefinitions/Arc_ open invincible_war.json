@@ -1,88 +1,97 @@
 {
   "Arc: open invincible_war": {
-    "name": "Arc: open invincible_war",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "activeArc",
-        "operator": "equals",
-        "value": "go:invincible_war"
+    "id": "Arc: open invincible_war",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Arc: open invincible_war",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "activeArc",
+            "operator": "equals",
+            "value": "go:invincible_war"
+          },
+          {
+            "type": "read-string",
+            "key": "invincibleWarStage",
+            "operator": "regex",
+            "value": "^(due)?$"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-boolean",
+            "key": "dayTurn",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "1"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: five synchronized breaches open across Earth and one of them reaches the party now, in this scene, with a hostile alternate Invincible coming through. Let the player choose how to answer."
+          },
+          {
+            "key": "invincibleWarActive",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "key": "invincibleWarStage",
+            "type": "write-string",
+            "value": "breaches",
+            "operator": "set"
+          },
+          {
+            "key": "invincibleVariantOutcomes",
+            "type": "write-string",
+            "value": "Mohawk=active;Sinister=active;Omni=active;Viltrumite=active;Flaxan=active",
+            "operator": "set"
+          },
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "Invincible War"
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "ivw_ne_breaches"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "ivw_ne_breaches"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Answer the five breaches and find out what Angstrom wants.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "invincibleWarStage",
-        "operator": "regex",
-        "value": "^(due)?$"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "read-boolean",
-        "key": "dayTurn",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "1"
+      "Template": {},
+      "Order": {
+        "order": 260
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: five synchronized breaches open across Earth and one of them reaches the party now, in this scene, with a hostile alternate Invincible coming through. Let the player choose how to answer."
-      },
-      {
-        "key": "invincibleWarActive",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
-      },
-      {
-        "key": "invincibleWarStage",
-        "type": "write-string",
-        "value": "breaches",
-        "operator": "set"
-      },
-      {
-        "key": "invincibleVariantOutcomes",
-        "type": "write-string",
-        "value": "Mohawk=active;Sinister=active;Omni=active;Viltrumite=active;Flaxan=active",
-        "operator": "set"
-      },
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "Invincible War"
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "ivw_ne_breaches"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "ivw_ne_breaches"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Answer the five breaches and find out what Angstrom wants.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

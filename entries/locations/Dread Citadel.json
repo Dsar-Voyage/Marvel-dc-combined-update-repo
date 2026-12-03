@@ -1,158 +1,60 @@
 {
   "Dread Citadel": {
-    "x": 0,
-    "y": 0,
-    "name": "Dread Citadel",
-    "areas": {
-      "Floating Masonry": {
-        "paths": [
-          "Corrupt Flame Hall",
-          "Trophy Gallery"
+    "id": "Dread Citadel",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Dread Citadel",
+        "radius": 1,
+        "region": "Dread Citadel Wastes",
+        "factions": [
+          "Dark Dimension Cults"
         ],
-        "description": "Stonework that hangs in violated geometry, walkable only where the resident magic permits. Black blocks and broken stairways drift against a violet-black sky, some of them upside down, joined by bridges that were not there a moment earlier. Stone grinds on stone somewhere out of sight. Routes change and are not announced.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/20632b67-db83-4b7f-9f02-a2c0114a7f23.png"
-          }
-        }
-      },
-      "Corrupt Flame Hall": {
-        "paths": [
-          "Floating Masonry",
-          "Bound Servant Levels"
+        "basicInfo": "A towering seat of predatory power, warped law, and magical corruption holding dominion over surrounding nightmare space. Its visible life is shaped by wards, thresholds, ritual rules, names, relic custody, old debts, and consequences normal law cannot hold, especially around Outer Gate, Command Hall, Armory Vault, Lower Works.\n\n## LAYOUT\nFloating masonry in violated geometry with routes that change unannounced, a corrupt flame hall lit by fire that consumes without heat, bound servant levels, and a guarded reality breach.\n\n## WHO IS HERE\nBound servants who are not prisoners in any sense they would recognize, and whatever holds the citadel.\n\n## ACCESS\nThe citadel permits passage or does not. The breach is its greatest asset and only real vulnerability.\n\n## WHAT YOU CAN DO HERE\nPetition the realm's ruler. Free a bound servant and learn they do not want it. Reach the breach. Navigate architecture that rearranges while you are inside it.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Dread Citadel is Dormammu's seat. Dormammu stands at the Reality Breach and is widening it toward Earth's dimension.\n\n## SECRET\nThe breach is being widened from both sides. On the Earth side it is anchored by a sigil a cult cell keeps, and the Trophy Gallery holds a map of where that cell meets.\n\n## PEOPLE\n- Reality Breach: Dormammu.\n- Bound Servant Levels: bound servants.\n- Petitioner Landing: petitioners.\n\n## HOOKS\n- Dormammu receives a visitor and offers a bargain.\n- A bound servant asks a visitor not to free them.\n\n## REGIONAL MAP PLACEMENT\nDread Citadel lies in Dread Citadel Wastes, on the map of Dark Dimension.",
+        "visualTags": [
+          "warped citadel",
+          "violet-black sky",
+          "floating masonry",
+          "corrupt flame",
+          "twisted battlements",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "A throne approach lit by fire that consumes without heat. Flames in orange and violet climb the pillars on both sides of a long black floor, eating slowly into the stone and giving off no warmth at all, with a low, steady roar. Visitors are advised not to look into it and generally do.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/32965e38-8c25-4c55-9a45-56836f3f0e5c.png"
-          }
-        }
-      },
-      "Bound Servant Levels": {
-        "paths": [
-          "Corrupt Flame Hall",
-          "Reality Breach"
-        ],
-        "description": "Working quarters for those Dormammu has claimed, cut into the underside of the citadel in low halls of black stone. Servants move between tasks without being told, by the cold glow of flame-sigils set into the walls, and the levels are full of footsteps and almost no voices. They are not prisoners in any sense they would recognise.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/2724d9e4-330f-426c-8a3d-09f51ffae3f0.png"
-          }
-        }
-      },
-      "Reality Breach": {
-        "paths": [
-          "Bound Servant Levels",
-          "Petitioner Landing"
-        ],
-        "description": "A guarded fracture where the Dark Dimension abuts elsewhere, a jagged split in the air ringed by ward-cut stone. Pale light from beyond it crawls along the edges, the wrong colour for the realm, and the breach gives off a thin, rising whine. Guards stand at the rim facing it. It is the citadel's greatest asset and its only real vulnerability.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/14cfc85d-37f1-4662-aa2d-819a880262e7.png"
-          }
-        }
-      },
-      "Petitioner Landing": {
-        "paths": [
-          "Reality Breach",
-          "Trophy Gallery"
-        ],
-        "description": "Where those seeking audience arrive and wait, sometimes for a very long time. The landing is a wide floating platform of cracked black stone with benches cut into its rim and a sheer drop beyond, lit by distant violet flame. A low wind moans across the drop. The architecture rearranges around anyone who waits too long, which is not accidental.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Trophy Gallery": {
-        "paths": [
-          "Petitioner Landing",
-          "Floating Masonry"
-        ],
-        "description": "A hall of what previous challengers brought and did not leave with, arranged by era. Swords, staffs, armour and stranger objects rest on black plinths down a long nave, each lit by a single tongue of cold flame. Footsteps echo for a long time after they stop. The gallery is honest about its own history and that is the point of it.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Dread Citadel Wastes",
-    "factions": [
-      "Dark Dimension Cults"
-    ],
-    "basicInfo": "A towering seat of predatory power, warped law, and magical corruption holding dominion over surrounding nightmare space. Its visible life is shaped by wards, thresholds, ritual rules, names, relic custody, old debts, and consequences normal law cannot hold, especially around Outer Gate, Command Hall, Armory Vault, Lower Works.\n\n## LAYOUT\nFloating masonry in violated geometry with routes that change unannounced, a corrupt flame hall lit by fire that consumes without heat, bound servant levels, and a guarded reality breach.\n\n## WHO IS HERE\nBound servants who are not prisoners in any sense they would recognize, and whatever holds the citadel.\n\n## ACCESS\nThe citadel permits passage or does not. The breach is its greatest asset and only real vulnerability.\n\n## WHAT YOU CAN DO HERE\nPetition the realm's ruler. Free a bound servant and learn they do not want it. Reach the breach. Navigate architecture that rearranges while you are inside it.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Dread Citadel is Dormammu's seat. Dormammu stands at the Reality Breach and is widening it toward Earth's dimension.\n\n## SECRET\nThe breach is being widened from both sides. On the Earth side it is anchored by a sigil a cult cell keeps, and the Trophy Gallery holds a map of where that cell meets.\n\n## PEOPLE\n- Reality Breach: Dormammu.\n- Bound Servant Levels: bound servants.\n- Petitioner Landing: petitioners.\n\n## HOOKS\n- Dormammu receives a visitor and offers a bargain.\n- A bound servant asks a visitor not to free them.\n\n## REGIONAL MAP PLACEMENT\nDread Citadel lies in Dread Citadel Wastes, on the map of Dark Dimension.",
-    "visualTags": [
-      "warped citadel",
-      "violet-black sky",
-      "floating masonry",
-      "corrupt flame",
-      "twisted battlements",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 12,
-      "max": 65
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 12,
+          "max": 65
         },
-        "imageUrl": "legacy/location_images/bf80aa28-efde-4f86-988b-0b6c4c938504.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/bf80aa28-efde-4f86-988b-0b6c4c938504.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Floating Masonry": true,
+          "Corrupt Flame Hall": true,
+          "Bound Servant Levels": true,
+          "Reality Breach": true,
+          "Petitioner Landing": true,
+          "Trophy Gallery": true
+        }
+      },
+      "Order": {
+        "order": 114
       }
-    },
-    "initialKnown": false
+    }
   }
 }

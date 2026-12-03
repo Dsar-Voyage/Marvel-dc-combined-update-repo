@@ -1,43 +1,52 @@
 {
   "Meter: Nova ascend": {
-    "name": "Meter: Nova ascend",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "trkNova",
-        "operator": "greaterThanOrEqual",
-        "value": 60
+    "id": "Meter: Nova ascend",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Nova ascend",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "trkNova",
+            "operator": "greaterThanOrEqual",
+            "value": 60
+          },
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Nova Force"
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkNovaUp",
+            "operator": "notEquals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Nova Force exceeds its vessel now. The host is Going Nova: play the state by its trait text from this scene on, with its danger visible, and show in this scene one concrete way back the player could take (restraint, grounding, someone they trust)."
+          },
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "Going Nova"
+          },
+          {
+            "type": "write-boolean",
+            "key": "trkNovaUp",
+            "operator": "set",
+            "value": true
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Nova Force"
-      },
-      {
-        "type": "read-boolean",
-        "key": "trkNovaUp",
-        "operator": "notEquals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 805
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Nova Force exceeds its vessel now. The host is Going Nova: play the state by its trait text from this scene on, with its danger visible, and show in this scene one concrete way back the player could take (restraint, grounding, someone they trust)."
-      },
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "Going Nova"
-      },
-      {
-        "type": "write-boolean",
-        "key": "trkNovaUp",
-        "operator": "set",
-        "value": true
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

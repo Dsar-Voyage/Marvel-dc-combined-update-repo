@@ -1,159 +1,61 @@
 {
   "Starjammer Docks": {
-    "x": 0,
-    "y": 0,
-    "name": "Starjammer Docks",
-    "areas": {
-      "Outer Berths": {
-        "paths": [
-          "Grey Market Deck",
-          "Broker Den"
+    "id": "Starjammer Docks",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Starjammer Docks",
+        "radius": 1,
+        "region": "Starjammer Docklands",
+        "factions": [
+          "Starjammers",
+          "Shi'ar Empire"
         ],
-        "description": "Slips at the far edge of imperial traffic control, where paperwork is thinner and questions are fewer. Officially a convenience, practically a policy. Ships from a dozen species sit in docking clamps behind shimmering atmosphere curtains, under amber ring lights, with coolant hoses and fuel lines snaking across the deck between them. The clamps clank, the lines hiss, and dock crews shout over the gaps between hulls. Arriving crews step down with their papers ready and are seldom asked for them. A single customs booth stands at the near end, usually empty.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/05d7c181-b5e0-4950-8386-625235738277.png"
-          }
-        }
-      },
-      "Grey Market Deck": {
-        "paths": [
-          "Outer Berths",
-          "Repair Gantries"
+        "basicInfo": "A busy outer dock belt used by imperial logistics, tolerated outsiders, and the thin line between sanctioned travel and defection. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Dock Ring, Trade Deck, Crew Quarter, Signal Spire.\n\n## LAYOUT\nOuter berths where paperwork is thinner, a gray market deck of legal and nearly legal goods, independent repair gantries servicing ships the imperial docks would report, and crowded spacer quarters.\n\n## WHO IS HERE\nStarjammer crews, independent traders, mechanics who are excellent and incurious, and Shi'ar customs patrolling visibly and slowly.\n\n## ACCESS\nArrive and negotiate. Enforcement here is deliberately slack and everyone knows it is policy.\n\n## WHAT YOU CAN DO HERE\nRepair or refit without a report. Trade in the gray market. Hire a crew. Learn that reputation travels faster than any ship and lasts longer.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nImperial certainty weakens here just enough for other possibilities to survive. Enforcement is slack by policy, and the Starjammers berth openly. The Crew Wanted at Starjammer Docks story opens here.\n\n## SECRET\nA broker in the Broker Den sells the Starjammers' route plans to Imperial customs and sells the customs schedule back to Corsair. Both sides know there is a leak; neither has found it.\n\n## PEOPLE\nOuter Berths: Corsair (Christopher Summers), captain, charming and evasive. Repair Gantries: Ch'od and Hepzibah, keeping the ship flying. Spacer Quarters: Raza, who checks every new face. Grey Market Deck: traders. Salvage Yard: mechanics who are excellent and incurious.\n\n## HOOKS\n- Corsair needs a pilot for a run he will not explain.\n\n## REGIONAL MAP PLACEMENT\nStarjammer Docks lies in Starjammer Docklands, on the map of Chandilar.",
+        "visualTags": [
+          "outer docks",
+          "smuggler berths",
+          "imperial traffic",
+          "repair gantries",
+          "outer ring lights",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "A trading floor for goods that are legal, goods that are nearly legal, and goods that are neither. Shi'ar customs patrol it visibly and slowly. Stalls built from cargo crates and tarps run the length of a long deck under an arched roof of girders strung with work lamps. Loaded sledges push through the crowd, fryer stalls hiss, and brokers call rates in several languages, loudest at the turn of a dock shift. When a patrol passes, the nearly legal goods slide to the back of the tables, and they come forward again once it has gone.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ad5903fb-b57e-4742-85d0-94fc51d04e1e.png"
-          }
-        }
-      },
-      "Repair Gantries": {
-        "paths": [
-          "Grey Market Deck",
-          "Spacer Quarters"
-        ],
-        "description": "Independent yards servicing ships the imperial docks would report. The mechanics are excellent and incurious. Scaffold gantries climb around hulls in every state of repair, stacked with salvaged plating and lit by the blue-white flare of welders. Rivet guns stutter from one shift to the next. Work orders list the job and the price, never the ship's name.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5294f7df-eed7-44ac-ac5a-79b01d276637.png"
-          }
-        }
-      },
-      "Spacer Quarters": {
-        "paths": [
-          "Repair Gantries",
-          "Salvage Yard"
-        ],
-        "description": "Crowded bunk levels for crews between contracts, where reputation travels faster than any ship and lasts longer. Curtained capsule bunks stack three high along corridors strung with cables and laundry, under flickering strips. Card games and arguments carry through the partitions at all hours. Old notices on the board by the lifts are never taken down.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a9e8af60-f27c-49a6-bac5-895fc34649a8.png"
-          }
-        }
-      },
-      "Salvage Yard": {
-        "paths": [
-          "Spacer Quarters",
-          "Broker Den"
-        ],
-        "description": "Where hulls too damaged for the imperial docks are broken or rebuilt, worked by crews who are excellent at making a ship untraceable. Gutted hulls lie open under magnetic cranes, parts heaped by type. Cutting discs shriek, and sparks fall in orange sheets. Transponder plates are pried off first and kept in a locked cage of their own.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Broker Den": {
-        "paths": [
-          "Salvage Yard",
-          "Outer Berths"
-        ],
-        "description": "A back room where cargo, contracts, and identities are arranged. Shi'ar customs know where it is and have never raided it, which everyone understands as policy. It lies behind a freight office: curtained booths along a counter of scratched ledger screens, with sealed crates waiting in an alcove. Amber lamps hang low over each booth, and a counting machine clacks under the murmur of deals. Clients wait on a bench by the entrance until a broker nods them over. Nobody keeps their back to the door except the brokers.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Starjammer Docklands",
-    "factions": [
-      "Starjammers",
-      "Shi'ar Empire"
-    ],
-    "basicInfo": "A busy outer dock belt used by imperial logistics, tolerated outsiders, and the thin line between sanctioned travel and defection. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Dock Ring, Trade Deck, Crew Quarter, Signal Spire.\n\n## LAYOUT\nOuter berths where paperwork is thinner, a gray market deck of legal and nearly legal goods, independent repair gantries servicing ships the imperial docks would report, and crowded spacer quarters.\n\n## WHO IS HERE\nStarjammer crews, independent traders, mechanics who are excellent and incurious, and Shi'ar customs patrolling visibly and slowly.\n\n## ACCESS\nArrive and negotiate. Enforcement here is deliberately slack and everyone knows it is policy.\n\n## WHAT YOU CAN DO HERE\nRepair or refit without a report. Trade in the gray market. Hire a crew. Learn that reputation travels faster than any ship and lasts longer.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nImperial certainty weakens here just enough for other possibilities to survive. Enforcement is slack by policy, and the Starjammers berth openly. The Crew Wanted at Starjammer Docks story opens here.\n\n## SECRET\nA broker in the Broker Den sells the Starjammers' route plans to Imperial customs and sells the customs schedule back to Corsair. Both sides know there is a leak; neither has found it.\n\n## PEOPLE\nOuter Berths: Corsair (Christopher Summers), captain, charming and evasive. Repair Gantries: Ch'od and Hepzibah, keeping the ship flying. Spacer Quarters: Raza, who checks every new face. Grey Market Deck: traders. Salvage Yard: mechanics who are excellent and incurious.\n\n## HOOKS\n- Corsair needs a pilot for a run he will not explain.\n\n## REGIONAL MAP PLACEMENT\nStarjammer Docks lies in Starjammer Docklands, on the map of Chandilar.",
-    "visualTags": [
-      "outer docks",
-      "smuggler berths",
-      "imperial traffic",
-      "repair gantries",
-      "outer ring lights",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 6,
-      "max": 38
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 6,
+          "max": 38
         },
-        "imageUrl": "legacy/location_images/969f1c89-219e-4aa2-bf4f-ed9f06bc669d.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/969f1c89-219e-4aa2-bf4f-ed9f06bc669d.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Outer Berths": true,
+          "Grey Market Deck": true,
+          "Repair Gantries": true,
+          "Spacer Quarters": true,
+          "Salvage Yard": true,
+          "Broker Den": true
+        }
+      },
+      "Order": {
+        "order": 164
       }
-    },
-    "initialKnown": false
+    }
   }
 }

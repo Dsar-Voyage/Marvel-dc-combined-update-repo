@@ -1,25 +1,34 @@
 {
   "Offer note: Consult Madame Web": {
-    "name": "Offer note: Consult Madame Web",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Consult Madame Web",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Consult Madame Web",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Consult Madame Web",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Consult Madame Web",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A message from Madame Web reaches the party: the missing tracers line up with a pattern she can read, and she asks them to bring it to her Vision Chamber. A thread of light hangs in the air where the message arrived. The work is at Oracle Bower. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 663
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A message from Madame Web reaches the party: the missing tracers line up with a pattern she can read, and she asks them to bring it to her Vision Chamber. A thread of light hangs in the air where the message arrived. The work is at Oracle Bower. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

@@ -1,158 +1,60 @@
 {
   "Nova Command": {
-    "x": 0,
-    "y": 0,
-    "name": "Nova Command",
-    "areas": {
-      "Centurion Briefing": {
-        "paths": [
-          "Defense Grid Core",
-          "Force Calibration"
+    "id": "Nova Command",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Nova Command",
+        "radius": 1,
+        "region": "Nova Command Heights",
+        "factions": [
+          "Nova Corps"
         ],
-        "description": "Where Nova Corps assignments are issued to officers who will operate alone in a sector for months. The briefings are thorough because nobody will be available to clarify. Tiered white benches face a star chart across the curved wall, sectors outlined in gold, and the chart gives most of the light. Officers in blue and gold sit with helmets on their knees while a briefing officer walks them through it. A duty desk at the door checks arrivals against the roster with a soft chime. Questions are expected, and nobody is mocked for asking one.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/42d84801-11fb-47b3-ab52-7ac78819e0bb.png"
-          }
-        }
-      },
-      "Defense Grid Core": {
-        "paths": [
-          "Centurion Briefing",
-          "Casualty Archive"
+        "basicInfo": "A strategic command complex for Nova Corps deployments, sector coordination, and planetary defense response. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Reception Hall, Operations Core, Archive Vault, Transit Bay.\n\n## LAYOUT\nA centurion briefing room preparing officers for months of solo sector work, a defense grid core staffed by people who remember the last failure, a casualty archive kept accessible, and a helmet vault of uncommissioned helmets awaiting bearers.\n\n## WHO IS HERE\nCorps officers, grid technicians, archivists, and recruits walked through the casualty archive before being issued anything.\n\n## ACCESS\nCorps standing or formal request. Xandar cooperates readily.\n\n## WHAT YOU CAN DO HERE\nTake a sector briefing. Access the defense grid. Read the casualty archive. Enter the helmet vault and find that some have waited a very long time.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nNova Command is efficient because it assumes the next emergency is already on the way. It is also short of empowered Centurions: the Worldmind is holding back new bearers while Nova Force reserves recover, so cadets are filling patrols meant for full officers. The Nova Corps Cadet Check In story opens here.\n\n## SECRET\nThe Force Calibration logs show reserves well below the posted figures. A junior calibration technician keeps a private copy and is looking for someone outside the chain of command to show it to.\n\n## PEOPLE\nCenturion Briefing: Rhomann Dey, steady and overworked; Nova (Richard Rider), who takes the assignments nobody else can. Cadet Quarters: recruits fresh from the Casualty Archive walk. Helmet Vault: a quartermaster who counts the helmets every shift.\n\n## HOOKS\n- A superior changes a cadet's patrol twice in one morning and will not say why.\n- A cadet needs quiet help: her helmet's Force link drops out in flight.\n- A detainee in the holding cells starts talking to the party about a Kree ship nobody has logged.\n\n## REGIONAL MAP PLACEMENT\nNova Command lies in Nova Command Heights, on the map of Xandar.",
+        "visualTags": [
+          "nova command",
+          "helmet sigils",
+          "operations theater",
+          "defense grid",
+          "rapid launch bays",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "The control room for Xandar's planetary shielding, staffed continuously by people who remember the last time it failed. Technicians sit at a ring of consoles around a slowly turning globe of the planet wrapped in a lattice of gold light. Status tones chime in a steady rotation, one per shield sector. Jokes about the shield are not made on shift.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/9490141b-791e-4fd5-bfdb-ab2a43e2e13c.png"
-          }
-        }
-      },
-      "Casualty Archive": {
-        "paths": [
-          "Defense Grid Core",
-          "Helmet Vault"
-        ],
-        "description": "Records of Corps dead, kept accessible rather than sealed. Recruits are walked through it before they are issued a helmet. Long walls of pale stone carry rows of small glowing plaques, one per officer. The hall is silent apart from footsteps and an archivist's low voice. Visitors touch the plaques, and the stone below each one is worn smooth.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/f927bfe5-ff72-4c3c-98e2-097db16044af.png"
-          }
-        }
-      },
-      "Helmet Vault": {
-        "paths": [
-          "Casualty Archive",
-          "Cadet Quarters"
-        ],
-        "description": "Storage for uncommissioned Nova helmets, each awaiting a bearer the Worldmind will accept. Some have waited a very long time. The helmets rest on individual pedestals in long rows beneath a vaulted ceiling, gold fins catching a low blue light. The vault is cool and silent apart from the whir of its climate system. Keepers dust each helmet by hand.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a67803a0-6ec4-4f0d-a0f7-1f4c261845b3.png"
-          }
-        }
-      },
-      "Cadet Quarters": {
-        "paths": [
-          "Helmet Vault",
-          "Force Calibration"
-        ],
-        "description": "Housing for recruits during training, shared and deliberately uncomfortable. Washout rates are posted where the cadets can see them from their bunks. Narrow steel bunks stand three high along a long white dormitory, each with a footlocker and a folded uniform squared on top. Cold white light snaps on at a fixed hour with a wake tone through the whole floor. New arrivals are handed bedding at the door and shown an empty bunk. Cadets of many species learn to sleep through each other's snoring, breathing and humming.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Force Calibration": {
-        "paths": [
-          "Cadet Quarters",
-          "Centurion Briefing"
-        ],
-        "description": "Where a Nova's connection to the Worldmind is tuned and monitored. Overdraw is detected here first and the intervention is not gentle. The chamber is a tall white cylinder with a raised disc at its center, ringed by technicians at monitoring stations behind clear shielding. An officer on the disc stands wrapped in rising columns of gold light while readouts climb on every screen. The air crackles faintly during a session, and a warning tone cuts in the moment a reading spikes. Cadets queue on a bench outside, waiting to be called by number.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Nova Command Heights",
-    "factions": [
-      "Nova Corps"
-    ],
-    "basicInfo": "A strategic command complex for Nova Corps deployments, sector coordination, and planetary defense response. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Reception Hall, Operations Core, Archive Vault, Transit Bay.\n\n## LAYOUT\nA centurion briefing room preparing officers for months of solo sector work, a defense grid core staffed by people who remember the last failure, a casualty archive kept accessible, and a helmet vault of uncommissioned helmets awaiting bearers.\n\n## WHO IS HERE\nCorps officers, grid technicians, archivists, and recruits walked through the casualty archive before being issued anything.\n\n## ACCESS\nCorps standing or formal request. Xandar cooperates readily.\n\n## WHAT YOU CAN DO HERE\nTake a sector briefing. Access the defense grid. Read the casualty archive. Enter the helmet vault and find that some have waited a very long time.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nNova Command is efficient because it assumes the next emergency is already on the way. It is also short of empowered Centurions: the Worldmind is holding back new bearers while Nova Force reserves recover, so cadets are filling patrols meant for full officers. The Nova Corps Cadet Check In story opens here.\n\n## SECRET\nThe Force Calibration logs show reserves well below the posted figures. A junior calibration technician keeps a private copy and is looking for someone outside the chain of command to show it to.\n\n## PEOPLE\nCenturion Briefing: Rhomann Dey, steady and overworked; Nova (Richard Rider), who takes the assignments nobody else can. Cadet Quarters: recruits fresh from the Casualty Archive walk. Helmet Vault: a quartermaster who counts the helmets every shift.\n\n## HOOKS\n- A superior changes a cadet's patrol twice in one morning and will not say why.\n- A cadet needs quiet help: her helmet's Force link drops out in flight.\n- A detainee in the holding cells starts talking to the party about a Kree ship nobody has logged.\n\n## REGIONAL MAP PLACEMENT\nNova Command lies in Nova Command Heights, on the map of Xandar.",
-    "visualTags": [
-      "nova command",
-      "helmet sigils",
-      "operations theater",
-      "defense grid",
-      "rapid launch bays",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 7,
-      "max": 45
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 7,
+          "max": 45
         },
-        "imageUrl": "legacy/location_images/102eb72b-d507-4ed2-95dd-6ae64521e6ea.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/102eb72b-d507-4ed2-95dd-6ae64521e6ea.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Centurion Briefing": true,
+          "Defense Grid Core": true,
+          "Casualty Archive": true,
+          "Helmet Vault": true,
+          "Cadet Quarters": true,
+          "Force Calibration": true
+        }
+      },
+      "Order": {
+        "order": 104
       }
-    },
-    "initialKnown": false
+    }
   }
 }

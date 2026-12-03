@@ -1,29 +1,38 @@
 {
   "Meter: Phoenix new day": {
-    "name": "Meter: Phoenix new day",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "dayNew",
-        "operator": "equals",
-        "value": true
+    "id": "Meter: Phoenix new day",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Phoenix new day",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "dayNew",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkPhoenixDk",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "trkPhoenixDk",
+            "operator": "set",
+            "value": false
+          }
+        ],
+        "phase": "planning"
       },
-      {
-        "type": "read-boolean",
-        "key": "trkPhoenixDk",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 781
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "trkPhoenixDk",
-        "operator": "set",
-        "value": false
-      }
-    ],
-    "phase": "planning"
+    }
   }
 }

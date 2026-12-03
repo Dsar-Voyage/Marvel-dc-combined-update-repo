@@ -1,25 +1,33 @@
 {
   "Darkstar Expanse": {
-    "name": "Darkstar Expanse",
-    "realm": "The Cosmos",
-    "x": 5,
-    "y": 2,
-    "basicInfo": "Cold steel-blue vacuum stretches across scattered star clusters and dark dust lanes, lit by distant violet and teal nebulae. The Darkstars patrol this vast territory from Darkstar Bastion, an armored fortress suspended in the void with glowing sensor galleries and exosuit bays.",
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2c0e58d5-dcf1-4735-a445-f302e67eb856.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "Darkstar Expanse",
+    "components": {
+      "Region": {
+        "name": "Darkstar Expanse",
+        "realm": "The Cosmos",
+        "x": 5,
+        "y": 2,
+        "basicInfo": "Cold steel-blue vacuum stretches across scattered star clusters and dark dust lanes, lit by distant violet and teal nebulae. The Darkstars patrol this vast territory from Darkstar Bastion, an armored fortress suspended in the void with glowing sensor galleries and exosuit bays.",
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2c0e58d5-dcf1-4735-a445-f302e67eb856.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "factions": [
+          "Darkstars"
+        ],
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 352
       }
-    },
-    "factions": [
-      "Darkstars"
-    ],
-    "initialKnown": true
+    }
   }
 }

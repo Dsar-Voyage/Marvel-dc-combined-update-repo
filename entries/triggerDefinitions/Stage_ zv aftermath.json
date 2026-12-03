@@ -1,55 +1,64 @@
 {
   "Stage: zv aftermath": {
-    "name": "Stage: zv aftermath",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "zodViltrumWarActive",
-        "operator": "equals",
-        "value": true
+    "id": "Stage: zv aftermath",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: zv aftermath",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "zodViltrumWarActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "zodViltrumWarStage",
+            "operator": "equals",
+            "value": "campaign"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "4"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "zodViltrumWarStage",
+            "operator": "set",
+            "value": "aftermath"
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "zv_ne_aftermath"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "zv_ne_aftermath"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Find your footing in what the war left behind.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "zodViltrumWarStage",
-        "operator": "equals",
-        "value": "campaign"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "4"
+      "Template": {},
+      "Order": {
+        "order": 347
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "zodViltrumWarStage",
-        "operator": "set",
-        "value": "aftermath"
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "zv_ne_aftermath"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "zv_ne_aftermath"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Find your footing in what the war left behind.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Feedback Vent": {
-    "name": "Feedback Vent",
-    "bonus": 18,
-    "cooldown": 16,
-    "description": "Route dangerous recoil into a controlled outlet such as a heat sink, spare battery, ward line, empty space, or safe impact surface. Improves mitigation of power, tech, psychic, or magic feedback without erasing all cost.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Backlash Management"
+    "id": "Feedback Vent",
+    "components": {
+      "Ability": {
+        "name": "Feedback Vent",
+        "bonus": 18,
+        "cooldown": 16,
+        "description": "Route dangerous recoil into a controlled outlet such as a heat sink, spare battery, ward line, empty space, or safe impact surface. Improves mitigation of power, tech, psychic, or magic feedback without erasing all cost.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Backlash Management"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 30,
-        "variable": "power_control"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 20
+      "Template": {},
+      "Order": {
+        "order": 284
       }
-    ]
+    }
   }
 }

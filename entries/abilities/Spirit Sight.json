@@ -1,15 +1,24 @@
 {
   "Spirit Sight": {
-    "name": "Spirit Sight",
-    "bonus": 12,
-    "cooldown": 14,
-    "description": "Perceive guilt, hidden sin, lies, and the lingering dead that ordinary senses miss.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Spectre Host"
+    "id": "Spirit Sight",
+    "components": {
+      "Ability": {
+        "name": "Spirit Sight",
+        "bonus": 12,
+        "cooldown": 14,
+        "description": "Perceive guilt, hidden sin, lies, and the lingering dead that ordinary senses miss.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Spectre Host"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 238
       }
-    ]
+    }
   }
 }

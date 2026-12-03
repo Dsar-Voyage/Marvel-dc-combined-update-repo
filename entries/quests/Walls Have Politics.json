@@ -1,16 +1,25 @@
 {
   "Walls Have Politics": {
-    "name": "Walls Have Politics",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Outside reputation does not transfer cleanly inside. The facility has its own factions, its own economy, and its own ladder - and a new face gets tested by all three. Standing must be established before anything else inside becomes possible.",
-    "mainObjective": "Earn recognized standing among the facility's inmate factions through respect, fear, or alliance",
-    "questLocation": "The Raft",
-    "questStatement": "Establish real standing within the facility's inmate ecosystem.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player holds recognized standing among the facility’s inmate factions — through respect, fear, or alliance — and is treated accordingly."
-    },
-    "status": "hidden"
+    "id": "Walls Have Politics",
+    "components": {
+      "Quest": {
+        "name": "Walls Have Politics",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Outside reputation does not transfer cleanly inside. The facility has its own factions, its own economy, and its own ladder - and a new face gets tested by all three. Standing must be established before anything else inside becomes possible.",
+        "mainObjective": "Earn recognized standing among the facility's inmate factions through respect, fear, or alliance",
+        "questLocation": "The Raft",
+        "questStatement": "Establish real standing within the facility's inmate ecosystem.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player holds recognized standing among the facility’s inmate factions — through respect, fear, or alliance — and is treated accordingly."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 94
+      }
+    }
   }
 }

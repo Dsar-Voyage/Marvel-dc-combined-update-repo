@@ -1,23 +1,32 @@
 {
   "Nth Metal Weapon": {
-    "name": "Nth Metal Weapon",
-    "slot": "Weapon",
-    "bonuses": [
-      {
-        "type": "skill",
-        "value": 4,
-        "variable": "melee"
+    "id": "Nth Metal Weapon",
+    "components": {
+      "ItemDefinition": {
+        "name": "Nth Metal Weapon",
+        "slot": "Weapon",
+        "bonuses": [
+          {
+            "type": "skill",
+            "value": 4,
+            "variable": "melee"
+          },
+          {
+            "type": "stat",
+            "variable": "damage",
+            "value": 4
+          }
+        ],
+        "category": "Weapon",
+        "description": "🟣 Epic · A weapon forged from or edged with Nth metal, the dense Thanagarian alloy with natural anti-magical and anti-supernatural properties. It can strike and damage targets that would ignore ordinary physical weapons, including magical constructs, undead, demons, and entities protected by supernatural invulnerability. Nth metal negates or bypasses many passive mystical defenses and disrupts concentration-based magical effects on contact. The metal does not amplify raw striking force — its value is in reaching targets that conventional weapons cannot.\n\nDamage type: force.",
+        "mediaContent": "",
+        "tier": "epic",
+        "estimatedValue": 34000
       },
-      {
-        "type": "stat",
-        "variable": "damage",
-        "value": 4
+      "Template": {},
+      "Order": {
+        "order": 133
       }
-    ],
-    "category": "Weapon",
-    "description": "🟣 Epic · A weapon forged from or edged with Nth metal, the dense Thanagarian alloy with natural anti-magical and anti-supernatural properties. It can strike and damage targets that would ignore ordinary physical weapons, including magical constructs, undead, demons, and entities protected by supernatural invulnerability. Nth metal negates or bypasses many passive mystical defenses and disrupts concentration-based magical effects on contact. The metal does not amplify raw striking force — its value is in reaching targets that conventional weapons cannot.\n\nDamage type: force.",
-    "mediaContent": "",
-    "tier": "epic",
-    "estimatedValue": 34000
+    }
   }
 }

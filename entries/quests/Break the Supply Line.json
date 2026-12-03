@@ -1,16 +1,25 @@
 {
   "Break the Supply Line": {
-    "name": "Break the Supply Line",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The Viltrumite war effort depends on protected routes, occupied systems, and commanders who believe nobody can reach them.",
-    "mainObjective": "Break one strategic supply or reinforcement line",
-    "questLocation": "Viltrumite Warship Dominion",
-    "questStatement": "Disrupt a major Viltrumite logistical or occupation network.",
-    "completionCondition": {
-      "type": "story",
-      "query": "A major Viltrumite supply, reinforcement, occupation, or communications line has been decisively disrupted by the player's own operation. Not when the disruption is only planned or still under way, or is reported from a front the player had no part in."
-    },
-    "status": "hidden"
+    "id": "Break the Supply Line",
+    "components": {
+      "Quest": {
+        "name": "Break the Supply Line",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The Viltrumite war effort depends on protected routes, occupied systems, and commanders who believe nobody can reach them.",
+        "mainObjective": "Break one strategic supply or reinforcement line",
+        "questLocation": "Viltrumite Warship Dominion",
+        "questStatement": "Disrupt a major Viltrumite logistical or occupation network.",
+        "completionCondition": {
+          "type": "story",
+          "query": "A major Viltrumite supply, reinforcement, occupation, or communications line has been decisively disrupted by the player's own operation. Not when the disruption is only planned or still under way, or is reported from a front the player had no part in."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 111
+      }
+    }
   }
 }

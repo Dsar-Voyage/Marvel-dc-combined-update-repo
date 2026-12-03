@@ -1,20 +1,29 @@
 {
   "Judgment Bind": {
-    "name": "Judgment Bind",
-    "bonus": 11,
-    "cooldown": 16,
-    "description": "Pin a guilty target in place and drag their crimes into the open where all can see.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Spectre Host"
+    "id": "Judgment Bind",
+    "components": {
+      "Ability": {
+        "name": "Judgment Bind",
+        "bonus": 11,
+        "cooldown": 16,
+        "description": "Pin a guilty target in place and drag their crimes into the open where all can see.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Spectre Host"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 301
       }
-    ]
+    }
   }
 }

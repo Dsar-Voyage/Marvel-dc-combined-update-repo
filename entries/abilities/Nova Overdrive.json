@@ -1,25 +1,34 @@
 {
   "Nova Overdrive": {
-    "name": "Nova Overdrive",
-    "bonus": 15,
-    "cooldown": 30,
-    "description": "Pull Nova Force and cosmic channel to peak output simultaneously for a brief astronomical-scale window. The body cannot sustain both at this pitch for long. Requires preparation and controlled conditions. Using this without adequate preparation risks structural damage to the environment and to yourself beyond the normal resource drain.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Nova-Bound"
+    "id": "Nova Overdrive",
+    "components": {
+      "Ability": {
+        "name": "Nova Overdrive",
+        "bonus": 15,
+        "cooldown": 30,
+        "description": "Pull Nova Force and cosmic channel to peak output simultaneously for a brief astronomical-scale window. The body cannot sustain both at this pitch for long. Requires preparation and controlled conditions. Using this without adequate preparation risks structural damage to the environment and to yourself beyond the normal resource drain.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "_ima6ekF"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Cosmic Channel"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Cosmic Channel"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 400
       }
-    ]
+    }
   }
 }

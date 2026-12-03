@@ -1,57 +1,66 @@
 {
   "Cosmic Channel": {
-    "name": "Cosmic Channel",
-    "skills": [
-      {
-        "skill": "investigation",
-        "modifier": 5
+    "id": "Cosmic Channel",
+    "components": {
+      "Trait": {
+        "name": "Cosmic Channel",
+        "skills": [
+          {
+            "skill": "investigation",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          },
+          {
+            "skill": "cosmic_lore",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Cosmic Flare",
+          "Star Pulse"
+        ],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "energy"
+          },
+          {
+            "modifier": 5,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          },
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🌌 Vast external force pours through you as its conduit, and the power you channel feels stellar, dimensional, or cosmic at its source.",
+        "resistances": [
+          "cosmic",
+          "radiation"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "nullification"
+        ],
+        "traitNarrativeEffects": "Channeling narrates as scale borrowed — starlight under the skin, a voice briefly carrying harmonics that belong to something else, power that arrives like a tide answering a bucket. The conduit is the weak point: bodies burn out, minds stretch, and the source has opinions about usage. Show every major draw attracting attention upstream and down. Small uses are safe and dull; the big ones are prayers something might answer."
       },
-      {
-        "skill": "power_control",
-        "modifier": 3
-      },
-      {
-        "skill": "cosmic_lore",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 365
       }
-    ],
-    "abilities": [
-      "Cosmic Flare",
-      "Star Pulse"
-    ],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "energy"
-      },
-      {
-        "modifier": 5,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      },
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🌌 Vast external force pours through you as its conduit, and the power you channel feels stellar, dimensional, or cosmic at its source.",
-    "resistances": [
-      "cosmic",
-      "radiation"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "nullification"
-    ],
-    "traitNarrativeEffects": "Channeling narrates as scale borrowed — starlight under the skin, a voice briefly carrying harmonics that belong to something else, power that arrives like a tide answering a bucket. The conduit is the weak point: bodies burn out, minds stretch, and the source has opinions about usage. Show every major draw attracting attention upstream and down. Small uses are safe and dull; the big ones are prayers something might answer."
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Lock Whisper": {
-    "name": "Lock Whisper",
-    "bonus": 18,
-    "cooldown": 16,
-    "description": "Open a mundane lock, latch, keypad housing, restraint, or simple bypass point with patient pressure and minimal noise. Improves quiet entry work but does not defeat high-end magic, alien encryption, or elite security without matching tools.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Quiet Entry"
+    "id": "Lock Whisper",
+    "components": {
+      "Ability": {
+        "name": "Lock Whisper",
+        "bonus": 18,
+        "cooldown": 16,
+        "description": "Open a mundane lock, latch, keypad housing, restraint, or simple bypass point with patient pressure and minimal noise. Improves quiet entry work but does not defeat high-end magic, alien encryption, or elite security without matching tools.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Quiet Entry"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "larceny"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 30,
-        "variable": "larceny"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 20
+      "Template": {},
+      "Order": {
+        "order": 211
       }
-    ]
+    }
   }
 }

@@ -1,19 +1,28 @@
 {
   "Note: after Stop the Salvage Raid": {
-    "name": "Note: after Stop the Salvage Raid",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Stop the Salvage Raid"
+    "id": "Note: after Stop the Salvage Raid",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Note: after Stop the Salvage Raid",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Stop the Salvage Raid"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Damage Control night shift's run is over. The crew's choices now have lasting consequences with contractors, heroes, insurers, city officials, scavengers and anyone who wanted the cleaned-up truth to stay buried."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 725
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Damage Control night shift's run is over. The crew's choices now have lasting consequences with contractors, heroes, insurers, city officials, scavengers and anyone who wanted the cleaned-up truth to stay buried."
-      }
-    ]
+    }
   }
 }

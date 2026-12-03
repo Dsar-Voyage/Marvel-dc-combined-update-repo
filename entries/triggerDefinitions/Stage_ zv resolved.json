@@ -1,64 +1,73 @@
 {
   "Stage: zv resolved": {
-    "name": "Stage: zv resolved",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "zodViltrumWarActive",
-        "operator": "equals",
-        "value": true
+    "id": "Stage: zv resolved",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: zv resolved",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "zodViltrumWarActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "zodViltrumWarStage",
+            "operator": "equals",
+            "value": "aftermath"
+          },
+          {
+            "type": "narrative-event-status",
+            "eventId": "zv_ne_aftermath",
+            "operator": "regex",
+            "value": "^(completed|stopped)$"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": ""
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "zodViltrumWarStage",
+            "operator": "set",
+            "value": "resolved"
+          },
+          {
+            "type": "write-boolean",
+            "key": "zodViltrumWarActive",
+            "operator": "set",
+            "value": false
+          },
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "none"
+          },
+          {
+            "type": "write-string",
+            "key": "lastArcResolved",
+            "operator": "set",
+            "value": "War of the Two Empires"
+          },
+          {
+            "type": "write-number",
+            "key": "crisesResolved",
+            "operator": "add",
+            "value": 1
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "zodViltrumWarStage",
-        "operator": "equals",
-        "value": "aftermath"
-      },
-      {
-        "type": "narrative-event-status",
-        "eventId": "zv_ne_aftermath",
-        "operator": "regex",
-        "value": "^(completed|stopped)$"
-      },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": ""
+      "Template": {},
+      "Order": {
+        "order": 348
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "zodViltrumWarStage",
-        "operator": "set",
-        "value": "resolved"
-      },
-      {
-        "type": "write-boolean",
-        "key": "zodViltrumWarActive",
-        "operator": "set",
-        "value": false
-      },
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "none"
-      },
-      {
-        "type": "write-string",
-        "key": "lastArcResolved",
-        "operator": "set",
-        "value": "War of the Two Empires"
-      },
-      {
-        "type": "write-number",
-        "key": "crisesResolved",
-        "operator": "add",
-        "value": 1
-      }
-    ]
+    }
   }
 }

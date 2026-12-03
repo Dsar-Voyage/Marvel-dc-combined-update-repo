@@ -1,17 +1,26 @@
 {
   "The Terms of Sanctuary": {
-    "name": "The Terms of Sanctuary",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The monks of Nanda Parbat",
-    "mainObjective": "Earn the monks' leave to stay while your pursuers wait below",
-    "questStatement": "Nanda Parbat grants sanctuary on one condition: no life is taken within its bounds. The player's pursuers wait below. To stay, the player has to earn the monks' leave on the monastery's terms.",
-    "questDesignBrief": "Sanctuary at Nanda Parbat opener. The rule is enforced by the place, not by guards. Talia al Ghul and the other guest are bound by it too. Earning leave means setting something down, literally or otherwise.",
-    "completionCondition": {
-      "type": "story",
-      "query": "At Nanda Parbat, the monks have granted the player leave to stay on the monastery's terms and the player has accepted them, or the player has left of their own will. Not when sanctuary is only requested or the terms are still being explained."
-    },
-    "status": "hidden",
-    "questLocation": "Nanda Parbat"
+    "id": "The Terms of Sanctuary",
+    "components": {
+      "Quest": {
+        "name": "The Terms of Sanctuary",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The monks of Nanda Parbat",
+        "mainObjective": "Earn the monks' leave to stay while your pursuers wait below",
+        "questStatement": "Nanda Parbat grants sanctuary on one condition: no life is taken within its bounds. The player's pursuers wait below. To stay, the player has to earn the monks' leave on the monastery's terms.",
+        "questDesignBrief": "Sanctuary at Nanda Parbat opener. The rule is enforced by the place, not by guards. Talia al Ghul and the other guest are bound by it too. Earning leave means setting something down, literally or otherwise.",
+        "completionCondition": {
+          "type": "story",
+          "query": "At Nanda Parbat, the monks have granted the player leave to stay on the monastery's terms and the player has accepted them, or the player has left of their own will. Not when sanctuary is only requested or the terms are still being explained."
+        },
+        "status": "hidden",
+        "questLocation": "Nanda Parbat"
+      },
+      "Template": {},
+      "Order": {
+        "order": 229
+      }
+    }
   }
 }

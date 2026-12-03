@@ -1,25 +1,33 @@
 {
   "Reach Border Zone": {
-    "name": "Reach Border Zone",
-    "realm": "The Cosmos",
-    "x": 7,
-    "y": 6,
-    "basicInfo": "Teal gas clouds and cold starlight bathe a frontier bristling with bio-engineered pylons pointed both outward and inward. Living chitinous structures form Reach Embassy Hive and Scarab Foundries beside the thrumming aperture of Black Star Gate.",
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9836f2dd-79a0-477e-8ce9-461e0a78c060.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "Reach Border Zone",
+    "components": {
+      "Region": {
+        "name": "Reach Border Zone",
+        "realm": "The Cosmos",
+        "x": 7,
+        "y": 6,
+        "basicInfo": "Teal gas clouds and cold starlight bathe a frontier bristling with bio-engineered pylons pointed both outward and inward. Living chitinous structures form Reach Embassy Hive and Scarab Foundries beside the thrumming aperture of Black Star Gate.",
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/9836f2dd-79a0-477e-8ce9-461e0a78c060.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "factions": [
+          "Reach"
+        ],
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 306
       }
-    },
-    "factions": [
-      "Reach"
-    ],
-    "initialKnown": true
+    }
   }
 }

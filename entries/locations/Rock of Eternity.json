@@ -1,165 +1,59 @@
 {
   "Rock of Eternity": {
-    "x": 0,
-    "y": 0,
-    "name": "Rock of Eternity",
-    "areas": {
-      "Trial Gate": {
-        "paths": [
-          "Council Hall",
-          "Lightning Causeway",
-          "Sealed Vaults"
+    "id": "Rock of Eternity",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Rock of Eternity",
+        "radius": 1,
+        "region": "Rock of Eternity Peak",
+        "factions": [
+          "Justice Society of America"
         ],
-        "description": "A monumental entrance of carved stone, thunder-marked pillars, and the pressure of being weighed before entry. Two pillars taller than trees flank a doorway cut into black rock, scorched in branching lightning patterns. White-flamed braziers burn to either side. Thunder rolls overhead with no storm to cause it, and arrivals wait for it to stop.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/fbdf5773-c09a-4c15-a906-e13a95648b47.png"
-          }
-        }
-      },
-      "Council Hall": {
-        "paths": [
-          "Trial Gate",
-          "Archive of Names",
-          "Lightning Causeway"
+        "basicInfo": "A mythic nexus of ancient power, divine judgment, magical trial, and sealed cosmic danger connected to Earth through sacred access rather than ordinary geography. The Rock feels vast, solemn, and older than most civilizations, with every hall suggesting that power here was meant to be earned, not merely used.\n\n## LAYOUT\nA mythic nexus outside ordinary space — chambers of judgment, sealed containments, and connections to many places at once. Ancient power is structural rather than stored here.\n\n## WHO IS HERE\nThe wizard's office, whoever currently holds it, and the sealed things the Rock exists to contain. There is no population.\n\n## ACCESS\nBy magical transit or summons. The Rock does not accommodate visitors and is not a destination.\n\n## WHAT YOU CAN DO HERE\nUndergo trial or judgment. Access power with conditions attached. Discover what is sealed here. Be summoned and learn why you specifically.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Rock contains power on the assumption that a worthy guardian will always stand watch. The wizard's office holds it; the Justice Society of America keeps watch by old agreement, with Stargirl, Power Girl and Mister Terrific taking turns at the Guardian Steps. One of the Sealed Vaults has cracked.\n\n## SECRET\nThrough the crack, one of the seven bound sins is whispering, and Black Adam in Kahndaq has heard it. The Archive of Names shows a new name burned in beside his.\n\n## PEOPLE\n- Council Hall: the wizard, old and tired.\n- Guardian Steps: whoever from the Justice Society is on watch.\n- Sealed Vaults: the statues of the bound sins, one of them cracked.\n- Trial Gate: the summoned, waiting to learn why.\n\n## HOOKS\n- A lightning bolt brings a stranger here, alone.\n- The Justice Society needs someone to stand one watch.\n\n## REGIONAL MAP PLACEMENT\nRock of Eternity lies in Rock of Eternity Peak, on the map of The Crossroads.",
+        "visualTags": [
+          "mythic stone halls",
+          "storm-lit causeway",
+          "ancient glyphs",
+          "thunder columns",
+          "sacred archive",
+          "immense stairs",
+          "sealed magical vaults",
+          "divine citadel"
         ],
-        "description": "A vast chamber of judgment, old authority, and the echo of voices tied to ancient magical law. Tall stone seats stand in a wide semicircle around a floor of polished granite, most of them empty and grey with dust. Pale light falls in shafts from openings high in the walls. Words spoken on the floor come back from the seats a moment later, in more than one voice.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/023fd473-292e-46db-a22b-d829e28e3522.png"
-          }
-        }
-      },
-      "Sealed Vaults": {
-        "paths": [
-          "Trial Gate",
-          "Lightning Causeway",
-          "Archive of Names",
-          "Guardian Steps"
-        ],
-        "description": "A deeply warded lower zone of imprisoned entities, forbidden relics, and things too dangerous to let history forget. Iron-bound doors line a long descending corridor, each sealed with a band of faintly glowing script. Torches burn low and blue. Muffled sounds come through a few of them, and the script on those seals brightens.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/861029d5-a689-4672-bec5-6183f832ebd7.png"
-          }
-        }
-      },
-      "Guardian Steps": {
-        "paths": [
-          "Archive of Names",
-          "Sealed Vaults"
-        ],
-        "description": "A rising interior route of immense stairs, statues, and the physical scale of myth made architectural. Each step is knee-high and worn into a shallow dip at the centre, climbing between robed statues whose faces time has smoothed away. Torches in iron brackets are set far apart, so the climb passes from glow to dark and back. Climbers rest on the landings, and most need to.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/6d4d882f-e25e-45b7-bd9a-ac11218bc24d.png"
-          }
-        }
-      },
-      "Archive of Names": {
-        "paths": [
-          "Council Hall",
-          "Guardian Steps",
-          "Sealed Vaults"
-        ],
-        "description": "A sacred record chamber of chosen champions, lost eras, and the memory of power passed down across ages. Names are cut into the walls in dozens of scripts, the oldest worn almost smooth and the newest still sharp. A brazier in a low stone basin lights the room, and its crackle is the only sound. The wall below the last name is kept clear.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/6f7ab3be-4314-49d6-9c38-5932a8baa348.png"
-          }
-        }
-      },
-      "Lightning Causeway": {
-        "paths": [
-          "Trial Gate",
-          "Council Hall",
-          "Sealed Vaults"
-        ],
-        "description": "A radiant passage of suspended power, storm energy, and pathways that feel part bridge and part weapon. A narrow span of fused stone crosses a dark void, held in place by arcs of lightning that crackle along its edges. The light is white and violet and never steady. Hair lifts and metal buzzes on anyone crossing, and travellers keep to a walk.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/16582adf-b1b7-4c70-8e4d-0e9aefa7a281.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Rock of Eternity Peak",
-    "factions": [
-      "Justice Society of America"
-    ],
-    "basicInfo": "A mythic nexus of ancient power, divine judgment, magical trial, and sealed cosmic danger connected to Earth through sacred access rather than ordinary geography. The Rock feels vast, solemn, and older than most civilizations, with every hall suggesting that power here was meant to be earned, not merely used.\n\n## LAYOUT\nA mythic nexus outside ordinary space — chambers of judgment, sealed containments, and connections to many places at once. Ancient power is structural rather than stored here.\n\n## WHO IS HERE\nThe wizard's office, whoever currently holds it, and the sealed things the Rock exists to contain. There is no population.\n\n## ACCESS\nBy magical transit or summons. The Rock does not accommodate visitors and is not a destination.\n\n## WHAT YOU CAN DO HERE\nUndergo trial or judgment. Access power with conditions attached. Discover what is sealed here. Be summoned and learn why you specifically.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Rock contains power on the assumption that a worthy guardian will always stand watch. The wizard's office holds it; the Justice Society of America keeps watch by old agreement, with Stargirl, Power Girl and Mister Terrific taking turns at the Guardian Steps. One of the Sealed Vaults has cracked.\n\n## SECRET\nThrough the crack, one of the seven bound sins is whispering, and Black Adam in Kahndaq has heard it. The Archive of Names shows a new name burned in beside his.\n\n## PEOPLE\n- Council Hall: the wizard, old and tired.\n- Guardian Steps: whoever from the Justice Society is on watch.\n- Sealed Vaults: the statues of the bound sins, one of them cracked.\n- Trial Gate: the summoned, waiting to learn why.\n\n## HOOKS\n- A lightning bolt brings a stranger here, alone.\n- The Justice Society needs someone to stand one watch.\n\n## REGIONAL MAP PLACEMENT\nRock of Eternity lies in Rock of Eternity Peak, on the map of The Crossroads.",
-    "visualTags": [
-      "mythic stone halls",
-      "storm-lit causeway",
-      "ancient glyphs",
-      "thunder columns",
-      "sacred archive",
-      "immense stairs",
-      "sealed magical vaults",
-      "divine citadel"
-    ],
-    "npcLevelRange": {
-      "min": 8,
-      "max": 48
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 8,
+          "max": 48
         },
-        "imageUrl": "legacy/location_images/505902c1-91c4-4569-866c-da4e8ac117b4.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/505902c1-91c4-4569-866c-da4e8ac117b4.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Trial Gate": true,
+          "Council Hall": true,
+          "Sealed Vaults": true,
+          "Guardian Steps": true,
+          "Archive of Names": true,
+          "Lightning Causeway": true
+        }
+      },
+      "Order": {
+        "order": 161
       }
-    },
-    "initialKnown": true
+    }
   }
 }

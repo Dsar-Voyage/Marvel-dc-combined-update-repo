@@ -1,20 +1,29 @@
 {
   "Unbreakable Edict": {
-    "name": "Unbreakable Edict",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Deliver an order with enough supernatural conviction that weaker wills treat refusal like stepping into a wall.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Command Voice"
+    "id": "Unbreakable Edict",
+    "components": {
+      "Ability": {
+        "name": "Unbreakable Edict",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Deliver an order with enough supernatural conviction that weaker wills treat refusal like stepping into a wall.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Command Voice"
+          },
+          {
+            "type": "skill",
+            "amount": 60,
+            "variable": "leadership"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 60,
-        "variable": "leadership"
+      "Template": {},
+      "Order": {
+        "order": 704
       }
-    ]
+    }
   }
 }

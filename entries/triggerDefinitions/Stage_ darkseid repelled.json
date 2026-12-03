@@ -1,61 +1,70 @@
 {
   "Stage: darkseid repelled": {
-    "name": "Stage: darkseid repelled",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "darkseidInvasionActive",
-        "operator": "equals",
-        "value": true
+    "id": "Stage: darkseid repelled",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: darkseid repelled",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "darkseidInvasionActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "darkseidArcStage",
+            "operator": "equals",
+            "value": "antilife"
+          },
+          {
+            "type": "read-boolean",
+            "key": "ds_ne_antilife_broadcastDone",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "4"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "darkseidArcStage",
+            "operator": "set",
+            "value": "repelled"
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "ds_ne_withdrawal_scene"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "ds_ne_withdrawal_scene"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Learn why Darkseid chose to stop.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "darkseidArcStage",
-        "operator": "equals",
-        "value": "antilife"
-      },
-      {
-        "type": "read-boolean",
-        "key": "ds_ne_antilife_broadcastDone",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "4"
+      "Template": {},
+      "Order": {
+        "order": 324
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "darkseidArcStage",
-        "operator": "set",
-        "value": "repelled"
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "ds_ne_withdrawal_scene"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "ds_ne_withdrawal_scene"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Learn why Darkseid chose to stop.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

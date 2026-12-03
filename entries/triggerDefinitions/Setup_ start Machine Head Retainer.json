@@ -1,44 +1,53 @@
 {
   "Setup: start Machine Head Retainer": {
-    "name": "Setup: start Machine Head Retainer",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "Machine Head Retainer"
+    "id": "Setup: start Machine Head Retainer",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start Machine Head Retainer",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "Machine Head Retainer"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "action"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|villain|invincible|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "evening"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 6
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Finish Machine Head’s first contract"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 18
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "action"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|villain|invincible|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "evening"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 6
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Finish Machine Head’s first contract"
-      }
-    ]
+    }
   }
 }

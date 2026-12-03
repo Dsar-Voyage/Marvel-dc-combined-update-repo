@@ -1,15 +1,24 @@
 {
   "Terrain Strike": {
-    "name": "Terrain Strike",
-    "bonus": 13,
-    "cooldown": 16,
-    "description": "Use the available environment in the opening exchange — a wall push-off, a drop from elevation, floor grip for explosive rotation. The fight uses the whole space from the first move. Damage type: bludgeoning.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Panther's Way"
+    "id": "Terrain Strike",
+    "components": {
+      "Ability": {
+        "name": "Terrain Strike",
+        "bonus": 13,
+        "cooldown": 16,
+        "description": "Use the available environment in the opening exchange — a wall push-off, a drop from elevation, floor grip for explosive rotation. The fight uses the whole space from the first move. Damage type: bludgeoning.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Panther's Way"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 430
       }
-    ]
+    }
   }
 }

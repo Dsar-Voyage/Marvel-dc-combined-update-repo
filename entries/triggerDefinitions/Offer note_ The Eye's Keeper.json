@@ -1,25 +1,34 @@
 {
   "Offer note: The Eye's Keeper": {
-    "name": "Offer note: The Eye's Keeper",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "The Eye's Keeper",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: The Eye's Keeper",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: The Eye's Keeper",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "The Eye's Keeper",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Doctor Strange sends word asking the party to help decide where the Eye goes next, now that the Sanctum is too obvious a target, and to take on whatever role that choice places on them. His note arrives folded around a single sigil. The work is at the Sanctum Sanctorum, New York City. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 703
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Doctor Strange sends word asking the party to help decide where the Eye goes next, now that the Sanctum is too obvious a target, and to take on whatever role that choice places on them. His note arrives folded around a single sigil. The work is at the Sanctum Sanctorum, New York City. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Primal Mass": {
-    "name": "Primal Mass",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Klyntar organism and feral biology push each other into a fully predatory state neither reaches alone. Claws extend through biomass, sensory drives merge with alien chemistry, and both systems run aggression at the same pitch. The result strips away the civilized layer. Useful, dangerous, and difficult to de-escalate once active. Expect recovery time afterward. Damage type: slashing.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Klyntar"
+    "id": "Primal Mass",
+    "components": {
+      "Ability": {
+        "name": "Primal Mass",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Klyntar organism and feral biology push each other into a fully predatory state neither reaches alone. Claws extend through biomass, sensory drives merge with alien chemistry, and both systems run aggression at the same pitch. The result strips away the civilized layer. Useful, dangerous, and difficult to de-escalate once active. Expect recovery time afterward. Damage type: slashing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "CkDAqszs"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Feral Mutation"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "brawling"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Feral Mutation"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "brawling"
+      "Template": {},
+      "Order": {
+        "order": 137
       }
-    ]
+    }
   }
 }

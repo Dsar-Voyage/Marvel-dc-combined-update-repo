@@ -1,20 +1,29 @@
 {
   "inv_ne_invincible_fight": {
-    "beats": "Mark Grayson, Invincible, is fighting something in the sky above the block where the event begins. The battle is visible: two figures moving at speeds that create sonic booms, trading blows that send shockwaves through the air. Debris falls. Car alarms trigger in waves. The opponent could be a Viltrumite, a rogue superhuman, or something from off-world. Mark is still new at this: his raw power is frightening, but his flight control, restraint and judgment are a beginner's, so his misses land on the street as surely as his opponent's. The ground below is the collateral reality of a fight between beings who operate at a scale that makes street-level safety meaningless. Unless someone changes it, a falling piece of the fight comes down on a crowded corner and the next shockwave takes out the windows above it.\n\nOn the ground the work is survival, civilian protection and the decision of whether to try to join a fight happening hundreds of feet above. A hero or team party that can fly can rise into it; one that cannot works the street. A civilian or street-level party is under the debris. An agency or government party is asked for eyes on the fight. A party elsewhere hears the booms roll across the skyline and chooses whether to go toward the fight.\n\nThe event is complete when the aerial battle overhead has concluded or moved away.",
-    "title": "Invincible Overhead",
-    "targetTurns": 24,
-    "onCompleteEffects": [
-      {
-        "key": "inv_ne_invincible_fightDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
+    "id": "inv_ne_invincible_fight",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "Mark Grayson, Invincible, is fighting something in the sky above the block where the event begins. The battle is visible: two figures moving at speeds that create sonic booms, trading blows that send shockwaves through the air. Debris falls. Car alarms trigger in waves. The opponent could be a Viltrumite, a rogue superhuman, or something from off-world. Mark is still new at this: his raw power is frightening, but his flight control, restraint and judgment are a beginner's, so his misses land on the street as surely as his opponent's. The ground below is the collateral reality of a fight between beings who operate at a scale that makes street-level safety meaningless. Unless someone changes it, a falling piece of the fight comes down on a crowded corner and the next shockwave takes out the windows above it.\n\nOn the ground the work is survival, civilian protection and the decision of whether to try to join a fight happening hundreds of feet above. A hero or team party that can fly can rise into it; one that cannot works the street. A civilian or street-level party is under the debris. An agency or government party is asked for eyes on the fight. A party elsewhere hears the booms roll across the skyline and chooses whether to go toward the fight.\n\nThe event is complete when the aerial battle overhead has concluded or moved away.",
+        "title": "Invincible Overhead",
+        "targetTurns": 24,
+        "onCompleteEffects": [
+          {
+            "key": "inv_ne_invincible_fightDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "The sky fight is over. Learn what Invincible was fighting and why.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "party-next-step-set",
-        "text": "The sky fight is over. Learn what Invincible was fighting and why.",
-        "source": "objective"
+      "Template": {},
+      "Order": {
+        "order": 42
       }
-    ]
+    }
   }
 }

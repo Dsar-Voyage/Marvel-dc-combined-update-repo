@@ -1,158 +1,60 @@
 {
   "Throne Spires": {
-    "x": 0,
-    "y": 0,
-    "name": "Throne Spires",
-    "areas": {
-      "Mirror Hall": {
-        "paths": [
-          "Verification Chamber",
-          "Lineage Hall"
+    "id": "Throne Spires",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Throne Spires",
+        "radius": 1,
+        "region": "Throne Spire Heights",
+        "factions": [
+          "Skrull Empire"
         ],
-        "description": "An approach of reflective surfaces from every angle, built so no shapeshifter can pass unseen from every side at once. Skrull court security is architecture rather than guards. Faceted mirrors in a green-black frame cover walls, floor and vault, repeating every step a hundred times. Polishers work it every shift; a smudge is a security fault.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/7079a757-3832-492d-9d36-7414ff881f5a.png"
-          }
-        }
-      },
-      "Verification Chamber": {
-        "paths": [
-          "Mirror Hall",
-          "Succession Vault"
+        "basicInfo": "A shape-shifting royal complex of dynastic politics, adaptive architecture, and imperial identity under constant recalculation. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Outer Stair, Throne Hall, Inner Vault, Sky Terrace.\n\n## LAYOUT\nA mirror hall showing every angle at once, a sealed verification chamber everyone submits to including the Empress, a succession vault of disputed lineages and confirmed impostures, and a green court where true form is law.\n\n## WHO IS HERE\nSkrull nobility holding true form, verification officers whose authority cuts across rank, and succession archivists.\n\n## ACCESS\nVerification before any audience. Refusal is the only real offense.\n\n## WHAT YOU CAN DO HERE\nSubmit to verification. Contest a succession claim with archive evidence. Hold true form in court. Discover someone passed verification who should not have.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Spires are built to change because Skrull power assumes flexibility is survival. Everyone submits to verification, the Empress included, and true form is law in the Green Court.\n\n## SECRET\nThe chief verifier is Veranke's loyalist and passes her operatives without full checks. Chamber logs show identical verification times for different people, and a junior officer has noticed.\n\n## PEOPLE\nGreen Court: Veranke, Empress-prophet, sincere and certain about Earth. Verification Chamber: verifiers whose authority cuts across rank. Succession Vault and Lineage Hall: archivists who keep old copies out of habit. Ambassadorial Wing: foreign envoys waiting to be verified.\n\n## HOOKS\n- A rival claimant's agent asks a party to retrieve one old lineage copy.\n\n## REGIONAL MAP PLACEMENT\nThrone Spires lies in Throne Spire Heights, on the map of Tarnax.",
+        "visualTags": [
+          "shape-shifting palace",
+          "green-black towers",
+          "royal spires",
+          "mirror halls",
+          "imperial silhouettes",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "A sealed room where identity is confirmed before any audience. Everyone submits, including the Empress, because the day an exception is made is the day the throne falls. It is small and round, with a green scanning column at its centre and officers behind dark glass. The seals close with a long hiss, and the door opens only from outside, after the result.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c923a763-1df9-490f-a756-879cd75d159a.png"
-          }
-        }
-      },
-      "Succession Vault": {
-        "paths": [
-          "Verification Chamber",
-          "Green Court"
-        ],
-        "description": "Records of Skrull bloodline claims, disputed lineages, and confirmed impostures. The archive is longer than the dynasty and is consulted constantly. Data crystals and old scrolls fill green-black cases around tables under low green lamps, where archivists murmur lineages as they search. Impostures are filed beside the claims they imitated.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/9db1752d-aae9-4070-b8f1-1b2244da5322.png"
-          }
-        }
-      },
-      "Green Court": {
-        "paths": [
-          "Succession Vault",
-          "Ambassadorial Wing"
-        ],
-        "description": "The audience floor itself, where Skrull nobles hold their true forms by law. Wearing another face here is treason, which is precisely why it is occasionally attempted. Nobles in violet and black stand by rank on polished green stone under crystal lamps, and a herald's voice carries over them. Verification officers wait among them, not at the doors.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/83cfc82e-657b-4145-b88e-2dfc86da6d25.png"
-          }
-        }
-      },
-      "Ambassadorial Wing": {
-        "paths": [
-          "Green Court",
-          "Lineage Hall"
-        ],
-        "description": "Quarters for foreign envoys, who are verified on arrival and at every threshold thereafter. The procedure is explained courteously each time. Guest suites are furnished for many species under warm amber lamps, and every doorway holds a slim scanning frame that chimes as someone passes. Envoys who stay long learn to pause in doorways without thinking.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Lineage Hall": {
-        "paths": [
-          "Ambassadorial Wing",
-          "Mirror Hall"
-        ],
-        "description": "Portraits and records of the imperial line in true form, maintained precisely because the Empire's greatest vulnerability is identity. Alterations here would be treason of the highest order. The portraits hang down a long gallery under green lamps, each above a record plinth that chimes softly when checked. The checks run at fixed intervals and are logged.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Throne Spire Heights",
-    "factions": [
-      "Skrull Empire"
-    ],
-    "basicInfo": "A shape-shifting royal complex of dynastic politics, adaptive architecture, and imperial identity under constant recalculation. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Outer Stair, Throne Hall, Inner Vault, Sky Terrace.\n\n## LAYOUT\nA mirror hall showing every angle at once, a sealed verification chamber everyone submits to including the Empress, a succession vault of disputed lineages and confirmed impostures, and a green court where true form is law.\n\n## WHO IS HERE\nSkrull nobility holding true form, verification officers whose authority cuts across rank, and succession archivists.\n\n## ACCESS\nVerification before any audience. Refusal is the only real offense.\n\n## WHAT YOU CAN DO HERE\nSubmit to verification. Contest a succession claim with archive evidence. Hold true form in court. Discover someone passed verification who should not have.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Spires are built to change because Skrull power assumes flexibility is survival. Everyone submits to verification, the Empress included, and true form is law in the Green Court.\n\n## SECRET\nThe chief verifier is Veranke's loyalist and passes her operatives without full checks. Chamber logs show identical verification times for different people, and a junior officer has noticed.\n\n## PEOPLE\nGreen Court: Veranke, Empress-prophet, sincere and certain about Earth. Verification Chamber: verifiers whose authority cuts across rank. Succession Vault and Lineage Hall: archivists who keep old copies out of habit. Ambassadorial Wing: foreign envoys waiting to be verified.\n\n## HOOKS\n- A rival claimant's agent asks a party to retrieve one old lineage copy.\n\n## REGIONAL MAP PLACEMENT\nThrone Spires lies in Throne Spire Heights, on the map of Tarnax.",
-    "visualTags": [
-      "shape-shifting palace",
-      "green-black towers",
-      "royal spires",
-      "mirror halls",
-      "imperial silhouettes",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 9,
-      "max": 50
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 9,
+          "max": 50
         },
-        "imageUrl": "legacy/location_images/28d87651-a1f2-460e-82c9-036b943cf848.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/28d87651-a1f2-460e-82c9-036b943cf848.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Mirror Hall": true,
+          "Verification Chamber": true,
+          "Succession Vault": true,
+          "Green Court": true,
+          "Ambassadorial Wing": true,
+          "Lineage Hall": true
+        }
+      },
+      "Order": {
+        "order": 125
       }
-    },
-    "initialKnown": false
+    }
   }
 }

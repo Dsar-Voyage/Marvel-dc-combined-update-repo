@@ -1,9 +1,18 @@
 {
   "firearms": {
-    "name": "firearms",
-    "type": "combat",
-    "attribute": "agility",
-    "description": "Used for aiming, firing, and managing ranged weapons under pressure — pistols, rifles, energy weapons, bows, crossbows. Covers marksmanship and combat-conditions handling.\nSimple: hitting a stationary target at moderate range, clearing a jam, drawing and firing in under a second.\nModerate: accurately engaging a moving target, shooting through cover gaps, maintaining fire discipline during a chaotic firefight.\nHard: placing shots on a target protected by speed or energy shielding, sustaining accuracy through physical injury, hitting aerial targets at extended range.",
-    "startingItems": []
+    "id": "firearms",
+    "components": {
+      "Skill": {
+        "name": "firearms",
+        "type": "combat",
+        "attribute": "agility",
+        "description": "Used for aiming, firing, and managing ranged weapons under pressure — pistols, rifles, energy weapons, bows, crossbows. Covers marksmanship and combat-conditions handling.\nSimple: hitting a stationary target at moderate range, clearing a jam, drawing and firing in under a second.\nModerate: accurately engaging a moving target, shooting through cover gaps, maintaining fire discipline during a chaotic firefight.\nHard: placing shots on a target protected by speed or energy shielding, sustaining accuracy through physical injury, hitting aerial targets at extended range.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 16
+      }
+    }
   }
 }

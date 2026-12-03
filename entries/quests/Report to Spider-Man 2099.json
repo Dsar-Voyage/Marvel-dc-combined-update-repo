@@ -1,16 +1,25 @@
 {
   "Report to Spider-Man 2099": {
-    "name": "Report to Spider-Man 2099",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Spider Society wants answers before it decides whether the player is a recruit, witness, or problem.",
-    "mainObjective": "Meet Spider-Man 2099 in the Mission Forum of the Great Loom",
-    "questLocation": "Great Loom",
-    "questStatement": "Report to Spider-Man 2099 at the Great Loom and account for yourself.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The meeting with Spider-Man 2099 in the Mission Forum has happened and Spider Society has decided what the player is to them — recruit, witness, or problem."
-    },
-    "status": "hidden"
+    "id": "Report to Spider-Man 2099",
+    "components": {
+      "Quest": {
+        "name": "Report to Spider-Man 2099",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Spider Society wants answers before it decides whether the player is a recruit, witness, or problem.",
+        "mainObjective": "Meet Spider-Man 2099 in the Mission Forum of the Great Loom",
+        "questLocation": "Great Loom",
+        "questStatement": "Report to Spider-Man 2099 at the Great Loom and account for yourself.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The meeting with Spider-Man 2099 in the Mission Forum has happened and Spider Society has decided what the player is to them — recruit, witness, or problem."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 170
+      }
+    }
   }
 }

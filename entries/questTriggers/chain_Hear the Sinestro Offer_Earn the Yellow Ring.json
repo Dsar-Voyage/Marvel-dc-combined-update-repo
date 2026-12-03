@@ -1,20 +1,29 @@
 {
   "chain/Hear the Sinestro Offer/Earn the Yellow Ring": {
-    "name": "chain/Hear the Sinestro Offer/Earn the Yellow Ring",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Hear the Sinestro Offer"
+    "id": "chain/Hear the Sinestro Offer/Earn the Yellow Ring",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Hear the Sinestro Offer/Earn the Yellow Ring",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Hear the Sinestro Offer"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Earn the Yellow Ring"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 367
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Earn the Yellow Ring"
-      }
-    ]
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Offer note: The Sorcerer's Question": {
-    "name": "Offer note: The Sorcerer's Question",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "The Sorcerer's Question",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: The Sorcerer's Question",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: The Sorcerer's Question",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "The Sorcerer's Question",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Wong brings the party a summons now, in this scene: he finds them with a short note that is not quite an invitation, asking what they saw on Bleecker Street and why they could see it. The ask is to meet with Wong or Doctor Strange and answer their questions. The work is at the Sanctum Sanctorum, New York City. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 708
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Wong brings the party a summons now, in this scene: he finds them with a short note that is not quite an invitation, asking what they saw on Bleecker Street and why they could see it. The ask is to meet with Wong or Doctor Strange and answer their questions. The work is at the Sanctum Sanctorum, New York City. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

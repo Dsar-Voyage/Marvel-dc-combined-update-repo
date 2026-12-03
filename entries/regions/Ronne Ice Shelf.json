@@ -1,22 +1,30 @@
 {
   "Ronne Ice Shelf": {
-    "name": "Ronne Ice Shelf",
-    "basicInfo": "An immense, level table of floating white ice stretches to every horizon, broken only by wind-carved sastrugi ridges and the distant blue shadow of coastal mountains.",
-    "realm": "Earth",
-    "x": -5,
-    "y": -5,
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cbba90f9-142b-4d8e-94fa-4cfaf73453d7.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "Ronne Ice Shelf",
+    "components": {
+      "Region": {
+        "name": "Ronne Ice Shelf",
+        "basicInfo": "An immense, level table of floating white ice stretches to every horizon, broken only by wind-carved sastrugi ridges and the distant blue shadow of coastal mountains.",
+        "realm": "Earth",
+        "x": -5,
+        "y": -5,
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/cbba90f9-142b-4d8e-94fa-4cfaf73453d7.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 246
       }
-    },
-    "initialKnown": true
+    }
   }
 }

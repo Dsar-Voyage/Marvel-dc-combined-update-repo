@@ -1,15 +1,24 @@
 {
   "Environmental Adaptation": {
-    "name": "Environmental Adaptation",
-    "bonus": 9,
-    "cooldown": 30,
-    "description": "Develop a bounded improvement for pressure, atmosphere, temperature, radiation, gravity, or another sustained environment after exposure and recovery.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Adaptive Evolution"
+    "id": "Environmental Adaptation",
+    "components": {
+      "Ability": {
+        "name": "Environmental Adaptation",
+        "bonus": 9,
+        "cooldown": 30,
+        "description": "Develop a bounded improvement for pressure, atmosphere, temperature, radiation, gravity, or another sustained environment after exposure and recovery.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Adaptive Evolution"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1054
       }
-    ]
+    }
   }
 }

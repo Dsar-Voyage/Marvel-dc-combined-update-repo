@@ -1,16 +1,25 @@
 {
   "The Informant Problem": {
-    "name": "The Informant Problem",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The GCPD knows something they should not. The detail is too specific to be a guess — someone inside the operation is talking. Find them before they say something that cannot be taken back.",
-    "mainObjective": "Identify who is feeding information to law enforcement",
-    "questLocation": "Gotham City",
-    "questStatement": "Identify the informant inside your organization before they make contact with law enforcement again.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The informant inside the player's Gotham City operation is identified and dealt with, and the flow of information to the GCPD has stopped."
-    },
-    "status": "hidden"
+    "id": "The Informant Problem",
+    "components": {
+      "Quest": {
+        "name": "The Informant Problem",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The GCPD knows something they should not. The detail is too specific to be a guess — someone inside the operation is talking. Find them before they say something that cannot be taken back.",
+        "mainObjective": "Identify who is feeding information to law enforcement",
+        "questLocation": "Gotham City",
+        "questStatement": "Identify the informant inside your organization before they make contact with law enforcement again.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The informant inside the player's Gotham City operation is identified and dealt with, and the flow of information to the GCPD has stopped."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 120
+      }
+    }
   }
 }

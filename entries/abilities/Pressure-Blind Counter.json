@@ -1,15 +1,24 @@
 {
   "Pressure-Blind Counter": {
-    "name": "Pressure-Blind Counter",
-    "bonus": 11,
-    "cooldown": 18,
-    "description": "Read motion through water displacement and strike through low visibility, turbulence, or suspended debris. It is less reliable in air or vacuum. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Atlantean Depth Combat"
+    "id": "Pressure-Blind Counter",
+    "components": {
+      "Ability": {
+        "name": "Pressure-Blind Counter",
+        "bonus": 11,
+        "cooldown": 18,
+        "description": "Read motion through water displacement and strike through low visibility, turbulence, or suspended debris. It is less reliable in air or vacuum. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Atlantean Depth Combat"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1003
       }
-    ]
+    }
   }
 }

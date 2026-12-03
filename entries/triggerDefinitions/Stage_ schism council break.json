@@ -1,71 +1,80 @@
 {
   "Stage: schism council break": {
-    "name": "Stage: schism council break",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "krakoanSchismActive",
-        "operator": "equals",
-        "value": true
+    "id": "Stage: schism council break",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: schism council break",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "krakoanSchismActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "schismStage",
+            "operator": "equals",
+            "value": "fracture"
+          },
+          {
+            "type": "read-boolean",
+            "key": "schismDeclared",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "5"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Splinter has acted without the Council's sanction. Gate access is restricted and the Council's authority is no longer undisputed."
+          },
+          {
+            "type": "write-string",
+            "key": "schismStage",
+            "operator": "set",
+            "value": "council_break"
+          },
+          {
+            "type": "write-boolean",
+            "key": "splinterOperationActive",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "schism_ne_council_break"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "schism_ne_council_break"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Hold your ground as the Council's authority breaks.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "schismStage",
-        "operator": "equals",
-        "value": "fracture"
-      },
-      {
-        "type": "read-boolean",
-        "key": "schismDeclared",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "5"
+      "Template": {},
+      "Order": {
+        "order": 326
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Splinter has acted without the Council's sanction. Gate access is restricted and the Council's authority is no longer undisputed."
-      },
-      {
-        "type": "write-string",
-        "key": "schismStage",
-        "operator": "set",
-        "value": "council_break"
-      },
-      {
-        "type": "write-boolean",
-        "key": "splinterOperationActive",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "schism_ne_council_break"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "schism_ne_council_break"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Hold your ground as the Council's authority breaks.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

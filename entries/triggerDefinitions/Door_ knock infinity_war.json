@@ -1,40 +1,49 @@
 {
   "Door: knock infinity_war": {
-    "name": "Door: knock infinity_war",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "knockOK",
-        "operator": "equals",
-        "value": true
+    "id": "Door: knock infinity_war",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Door: knock infinity_war",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "knockOK",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "activeArc",
+            "operator": "equals",
+            "value": "knock:infinity_war"
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "lessThanOrEqual",
+            "value": 136
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "go:infinity_war"
+          },
+          {
+            "type": "write-boolean",
+            "key": "arcKnock",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "activeArc",
-        "operator": "equals",
-        "value": "knock:infinity_war"
-      },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "lessThanOrEqual",
-        "value": 136
+      "Template": {},
+      "Order": {
+        "order": 235
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "go:infinity_war"
-      },
-      {
-        "type": "write-boolean",
-        "key": "arcKnock",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

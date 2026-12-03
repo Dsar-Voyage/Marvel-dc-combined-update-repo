@@ -1,25 +1,34 @@
 {
   "Dark Web Body": {
-    "name": "Dark Web Body",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "When symbiote and spider-body synchronize, wall-crawl angles feed the alien's ambush potential, danger-sense prewarns targets the biomass is already shaping toward, and the alien reinforces your most predatory positioning. The combination is fast, silence-default, and deeply unsettling to witness. Holding this dual-locked state costs extra focus as both systems compete for control.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Symbiote Bond"
+    "id": "Dark Web Body",
+    "components": {
+      "Ability": {
+        "name": "Dark Web Body",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "When symbiote and spider-body synchronize, wall-crawl angles feed the alien's ambush potential, danger-sense prewarns targets the biomass is already shaping toward, and the alien reinforces your most predatory positioning. The combination is fast, silence-default, and deeply unsettling to witness. Holding this dual-locked state costs extra focus as both systems compete for control.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Symbiote Bond"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Spider Physiology"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "stealth"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Spider Physiology"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "stealth"
+      "Template": {},
+      "Order": {
+        "order": 273
       }
-    ]
+    }
   }
 }

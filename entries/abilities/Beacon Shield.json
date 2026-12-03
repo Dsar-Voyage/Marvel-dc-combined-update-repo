@@ -1,15 +1,24 @@
 {
   "Beacon Shield": {
-    "name": "Beacon Shield",
-    "bonus": 15,
-    "cooldown": 16,
-    "description": "Raise a blue construct barrier that softens incoming force and gives everyone behind it a reason not to break.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Blue Lantern Bearer"
+    "id": "Beacon Shield",
+    "components": {
+      "Ability": {
+        "name": "Beacon Shield",
+        "bonus": 15,
+        "cooldown": 16,
+        "description": "Raise a blue construct barrier that softens incoming force and gives everyone behind it a reason not to break.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Blue Lantern Bearer"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 261
       }
-    ]
+    }
   }
 }

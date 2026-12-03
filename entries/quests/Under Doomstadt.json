@@ -1,17 +1,26 @@
 {
   "Under Doomstadt": {
-    "name": "Under Doomstadt",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A Latverian family whose son's name vanished from an Industrial Ward roster asks, carefully, where he went.",
-    "mainObjective": "Get into the Catacomb Vaults under Doomstadt Center, find the missing workers and learn what they are building",
-    "questLocation": "Latveria",
-    "questStatement": "Workers vanish from Latveria's rosters, and supply wagons enter the Catacomb Vaults at night with machine parts and no food. Find the workers and the machine they are building for Doctor Doom.",
-    "questDesignBrief": "First act of the Reign of Doom. The vaults hold the missing workers, alive, fed and sworn to silence, finishing a machine with no public budget line: an engine of science and sorcery that rewrites matter and law across a whole region, tuned to one power on Earth, the Molecule Man's. Doom is courteous until a guest is caught where guests may not go; then the Doombots come, and his law, not his temper, decides what happens to the intruder. The workers can be freed, found or accounted for; the evidence can leave Latveria or stay. Doom himself never explains the machine in this act.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player has been inside the Catacomb Vaults under Doomstadt Center and has seen Doom's machine there with the missing workers at it. Not when the player has only heard rumors about the vaults, is still getting in, or has not yet seen the machine with their own eyes."
-    },
-    "status": "hidden"
+    "id": "Under Doomstadt",
+    "components": {
+      "Quest": {
+        "name": "Under Doomstadt",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A Latverian family whose son's name vanished from an Industrial Ward roster asks, carefully, where he went.",
+        "mainObjective": "Get into the Catacomb Vaults under Doomstadt Center, find the missing workers and learn what they are building",
+        "questLocation": "Latveria",
+        "questStatement": "Workers vanish from Latveria's rosters, and supply wagons enter the Catacomb Vaults at night with machine parts and no food. Find the workers and the machine they are building for Doctor Doom.",
+        "questDesignBrief": "First act of the Reign of Doom. The vaults hold the missing workers, alive, fed and sworn to silence, finishing a machine with no public budget line: an engine of science and sorcery that rewrites matter and law across a whole region, tuned to one power on Earth, the Molecule Man's. Doom is courteous until a guest is caught where guests may not go; then the Doombots come, and his law, not his temper, decides what happens to the intruder. The workers can be freed, found or accounted for; the evidence can leave Latveria or stay. Doom himself never explains the machine in this act.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has been inside the Catacomb Vaults under Doomstadt Center and has seen Doom's machine there with the missing workers at it. Not when the player has only heard rumors about the vaults, is still getting in, or has not yet seen the machine with their own eyes."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 211
+      }
+    }
   }
 }

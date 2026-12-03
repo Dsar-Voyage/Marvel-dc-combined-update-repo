@@ -1,25 +1,34 @@
 {
   "Living Capacitor": {
-    "name": "Living Capacitor",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Symbiote biology is conductive at the molecular level and adapts to host chemistry over time. Bonded, the alien mass becomes an external conductor and charge reservoir, extending bio-electric range significantly beyond body-surface contact and storing excess charge rather than forcing immediate discharge to prevent overload. The symbiote delivers charge through tendrils without requiring the host to touch the target, and absorbs the surge-and-discharge timing pressure the body alone cannot manage gracefully. Disrupting the symbiote bond disconnects the external reservoir and reverts Bio-Electric to standard close-range direct contact behavior.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Bio-Electric"
+    "id": "Living Capacitor",
+    "components": {
+      "Ability": {
+        "name": "Living Capacitor",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Symbiote biology is conductive at the molecular level and adapts to host chemistry over time. Bonded, the alien mass becomes an external conductor and charge reservoir, extending bio-electric range significantly beyond body-surface contact and storing excess charge rather than forcing immediate discharge to prevent overload. The symbiote delivers charge through tendrils without requiring the host to touch the target, and absorbs the surge-and-discharge timing pressure the body alone cannot manage gracefully. Disrupting the symbiote bond disconnects the external reservoir and reverts Bio-Electric to standard close-range direct contact behavior.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Bio-Electric"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Symbiote Bond"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Symbiote Bond"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 570
       }
-    ]
+    }
   }
 }

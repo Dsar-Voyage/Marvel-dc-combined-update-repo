@@ -1,20 +1,29 @@
 {
   "Crushing Rebuke": {
-    "name": "Crushing Rebuke",
-    "bonus": 11,
-    "cooldown": 18,
-    "description": "Drop a verbal strike so severe it stalls weaker opposition, strips confidence, and makes hesitation feel physically dangerous. Damage type: sonic.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Command Voice"
+    "id": "Crushing Rebuke",
+    "components": {
+      "Ability": {
+        "name": "Crushing Rebuke",
+        "bonus": 11,
+        "cooldown": 18,
+        "description": "Drop a verbal strike so severe it stalls weaker opposition, strips confidence, and makes hesitation feel physically dangerous. Damage type: sonic.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Command Voice"
+          },
+          {
+            "type": "skill",
+            "amount": 35,
+            "variable": "intimidation"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 35,
-        "variable": "intimidation"
+      "Template": {},
+      "Order": {
+        "order": 459
       }
-    ]
+    }
   }
 }

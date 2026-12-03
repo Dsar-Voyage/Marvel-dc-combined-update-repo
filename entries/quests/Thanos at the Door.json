@@ -1,17 +1,26 @@
 {
   "Thanos at the Door": {
-    "name": "Thanos at the Door",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Thanos has arrived personally. The Black Order is with him. The Collector's defenses will not hold and the Stone is going to change hands in the next ten minutes whether anyone wants it to or not.",
-    "mainObjective": "Survive the Thanos arrival on Knowhere and rescue at least one priority before the Stone is lost",
-    "questLocation": "Knowhere Port",
-    "questStatement": "Decide what to save during the Knowhere collapse and execute that choice under direct cosmic threat.",
-    "questDesignBrief": "FIRST DIRECT THANOS ENCOUNTER. The player cannot win this fight and the quest should not pretend they can. The quest is about WHAT THEY SAVE, not whether they beat Thanos. Options: rescue Tivan, rescue Gamora or Drax, save the Aether itself (impossible without help), preserve cosmic intelligence. During this beat Brainiac probes intercept the Aether from Thanos mid-grab; the player witnesses it but cannot identify the third party. The Aether ends with Thanos, with Brainiac, split between them, or destroyed.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The Knowhere encounter has resolved with the Reality Stone outcome locked in (Thanos / Brainiac / split / destroyed) and the player escaped with whatever they prioritized."
-    },
-    "status": "hidden"
+    "id": "Thanos at the Door",
+    "components": {
+      "Quest": {
+        "name": "Thanos at the Door",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Thanos has arrived personally. The Black Order is with him. The Collector's defenses will not hold and the Stone is going to change hands in the next ten minutes whether anyone wants it to or not.",
+        "mainObjective": "Survive the Thanos arrival on Knowhere and rescue at least one priority before the Stone is lost",
+        "questLocation": "Knowhere Port",
+        "questStatement": "Decide what to save during the Knowhere collapse and execute that choice under direct cosmic threat.",
+        "questDesignBrief": "FIRST DIRECT THANOS ENCOUNTER. The player cannot win this fight and the quest should not pretend they can. The quest is about WHAT THEY SAVE, not whether they beat Thanos. Options: rescue Tivan, rescue Gamora or Drax, save the Aether itself (impossible without help), preserve cosmic intelligence. During this beat Brainiac probes intercept the Aether from Thanos mid-grab; the player witnesses it but cannot identify the third party. The Aether ends with Thanos, with Brainiac, split between them, or destroyed.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Knowhere encounter has resolved with the Reality Stone outcome locked in (Thanos / Brainiac / split / destroyed) and the player escaped with whatever they prioritized."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 74
+      }
+    }
   }
 }

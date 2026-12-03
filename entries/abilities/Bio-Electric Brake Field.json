@@ -1,20 +1,29 @@
 {
   "Bio-Electric Brake Field": {
-    "name": "Bio-Electric Brake Field",
-    "bonus": 12,
-    "cooldown": 18,
-    "description": "Spread controlled bio-electric force through the contact zone of a high-speed interception, helping both bodies decelerate without converting all momentum into impact damage. Damage type: lightning.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Speedster Restraint Method"
+    "id": "Bio-Electric Brake Field",
+    "components": {
+      "Ability": {
+        "name": "Bio-Electric Brake Field",
+        "bonus": 12,
+        "cooldown": 18,
+        "description": "Spread controlled bio-electric force through the contact zone of a high-speed interception, helping both bodies decelerate without converting all momentum into impact damage. Damage type: lightning.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Speedster Restraint Method"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Bio-Electric"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Bio-Electric"
+      "Template": {},
+      "Order": {
+        "order": 1048
       }
-    ]
+    }
   }
 }

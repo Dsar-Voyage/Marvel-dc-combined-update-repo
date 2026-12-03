@@ -1,56 +1,65 @@
 {
   "Disciplined Routine": {
-    "name": "Disciplined Routine",
-    "skills": [
-      {
-        "skill": "survival",
-        "modifier": 5
+    "id": "Disciplined Routine",
+    "components": {
+      "Trait": {
+        "name": "Disciplined Routine",
+        "skills": [
+          {
+            "skill": "survival",
+            "modifier": 5
+          },
+          {
+            "skill": "leadership",
+            "modifier": 4
+          },
+          {
+            "skill": "resolve",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "focus"
+          },
+          {
+            "modifier": 5,
+            "resource": "stamina"
+          },
+          {
+            "modifier": 5,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [
+          "Nightlife Burnout"
+        ],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "📋 Your life runs on strict habits: regular sleep, structured effort and firm self-control. Flash is not your thing, but little rattles you, and you are easy to keep on mission.\n\n🚫 Not with Nightlife Burnout.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Daily Planner",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "The routine is architecture — wake times, checklists, maintenance done before it is needed. Show the compounding: gear that never fails from neglect, skills kept sharp by calendar, calm built from predictability. Disruption is the cost; chaos hits them harder because order was the plan. Allies rely on their consistency and tease them about it in the same breath.\n\nIf this character also holds Nightlife Burnout, read one as what they were and the other as what they are now."
       },
-      {
-        "skill": "leadership",
-        "modifier": 4
-      },
-      {
-        "skill": "resolve",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 691
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "focus"
-      },
-      {
-        "modifier": 5,
-        "resource": "stamina"
-      },
-      {
-        "modifier": 5,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [
-      "Nightlife Burnout"
-    ],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "📋 Your life runs on strict habits: regular sleep, structured effort and firm self-control. Flash is not your thing, but little rattles you, and you are easy to keep on mission.\n\n🚫 Not with Nightlife Burnout.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Daily Planner",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "The routine is architecture — wake times, checklists, maintenance done before it is needed. Show the compounding: gear that never fails from neglect, skills kept sharp by calendar, calm built from predictability. Disruption is the cost; chaos hits them harder because order was the plan. Allies rely on their consistency and tease them about it in the same breath.\n\nIf this character also holds Nightlife Burnout, read one as what they were and the other as what they are now."
+    }
   }
 }

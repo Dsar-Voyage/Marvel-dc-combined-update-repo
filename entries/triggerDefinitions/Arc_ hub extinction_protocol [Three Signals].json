@@ -1,36 +1,45 @@
 {
   "Arc: hub extinction_protocol [Three Signals]": {
-    "name": "Arc: hub extinction_protocol [Three Signals]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "extinctionProtocolActive",
-        "operator": "equals",
-        "value": true
+    "id": "Arc: hub extinction_protocol [Three Signals]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Arc: hub extinction_protocol [Three Signals]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "extinctionProtocolActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "Three Signals",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: An X-Men analyst brings the party readings showing Weapon X, Sentinel production and Celestial-derived targeting tech all activated within 48 hours, and asks them to find out whether the three are coordinated. The analyst lays the readouts side by side. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Three Signals"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Three Signals",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 256
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: An X-Men analyst brings the party readings showing Weapon X, Sentinel production and Celestial-derived targeting tech all activated within 48 hours, and asks them to find out whether the three are coordinated. The analyst lays the readouts side by side. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Three Signals"
-      }
-    ]
+    }
   }
 }

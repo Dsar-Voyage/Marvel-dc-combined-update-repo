@@ -1,16 +1,25 @@
 {
   "Cult Cells": {
-    "name": "Cult Cells",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Anti-Life cult cells have been operating in three cities ahead of the Apokolips breach, preaching in public and recruiting in ways that passed for fringe until the invasion made them visibly useful. At least two cells are now providing active logistical support to Parademon units — shelter, local communications, and city layout knowledge. They are infrastructure. They need to be shut down.",
-    "mainObjective": "Locate and shut down the Anti-Life cult support network providing logistical aid to Apokolips forces",
-    "questLocation": "New York City",
-    "questStatement": "Locate and dismantle the Anti-Life cult cells operating as ground support for the Apokolips invasion before they become load-bearing.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The Anti-Life cult support network is shut down — its cells located and dismantled or scattered — and the logistical aid to Apokolips forces has stopped."
-    },
-    "status": "hidden"
+    "id": "Cult Cells",
+    "components": {
+      "Quest": {
+        "name": "Cult Cells",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Anti-Life cult cells have been operating in three cities ahead of the Apokolips breach, preaching in public and recruiting in ways that passed for fringe until the invasion made them visibly useful. At least two cells are now providing active logistical support to Parademon units — shelter, local communications, and city layout knowledge. They are infrastructure. They need to be shut down.",
+        "mainObjective": "Locate and shut down the Anti-Life cult support network providing logistical aid to Apokolips forces",
+        "questLocation": "New York City",
+        "questStatement": "Locate and dismantle the Anti-Life cult cells operating as ground support for the Apokolips invasion before they become load-bearing.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Anti-Life cult support network is shut down — its cells located and dismantled or scattered — and the logistical aid to Apokolips forces has stopped."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 4
+      }
+    }
   }
 }

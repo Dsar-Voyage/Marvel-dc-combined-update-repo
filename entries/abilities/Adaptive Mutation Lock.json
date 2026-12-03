@@ -1,25 +1,34 @@
 {
   "Adaptive Mutation Lock": {
-    "name": "Adaptive Mutation Lock",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Deviant biological instability and active shapeshifting combine into a form that keeps adapting rather than committing. Each exchange informs the next reconfiguration; the body reads what worked and what was hit, then shifts. The process is unpredictable to opponents but also somewhat unpredictable to you; rapid changes can produce uncomfortable intermediate forms.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Deviant"
+    "id": "Adaptive Mutation Lock",
+    "components": {
+      "Ability": {
+        "name": "Adaptive Mutation Lock",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Deviant biological instability and active shapeshifting combine into a form that keeps adapting rather than committing. Each exchange informs the next reconfiguration; the body reads what worked and what was hit, then shifts. The process is unpredictable to opponents but also somewhat unpredictable to you; rapid changes can produce uncomfortable intermediate forms.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "OBPsqxS8"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Shapeshifting"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Shapeshifting"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 970
       }
-    ]
+    }
   }
 }

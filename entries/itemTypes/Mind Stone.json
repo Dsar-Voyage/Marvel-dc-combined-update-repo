@@ -1,23 +1,32 @@
 {
   "Mind Stone": {
-    "name": "Mind Stone",
-    "slot": "Accessory",
-    "bonuses": [
-      {
-        "type": "resource",
-        "value": 18,
-        "variable": "focus"
+    "id": "Mind Stone",
+    "components": {
+      "ItemDefinition": {
+        "name": "Mind Stone",
+        "slot": "Accessory",
+        "bonuses": [
+          {
+            "type": "resource",
+            "value": 18,
+            "variable": "focus"
+          },
+          {
+            "type": "resource",
+            "value": 8,
+            "variable": "energy"
+          }
+        ],
+        "category": "Accessory",
+        "description": "🔴 Mythical · One of the six Infinity Stones. The Mind Stone governs thought, will, and consciousness, enabling telepathic domination of other minds, amplification of the wielder's own intelligence and processing, direct override of volition, and interaction with psychic and psionic phenomena at a scale that dwarfs conventional telepathy. Extended use without protection degrades the wielder's own mental boundaries — the line between their thoughts and the thoughts of others begins to dissolve. Using it for domination leaves traces in the dominated minds that skilled psychics can read. The stone cannot be acquired through ordinary play. Its use affects all nearby telepaths and psionic entities regardless of intent.",
+        "mediaContent": "",
+        "tier": "mythical",
+        "estimatedValue": 5400000
       },
-      {
-        "type": "resource",
-        "value": 8,
-        "variable": "energy"
+      "Template": {},
+      "Order": {
+        "order": 13
       }
-    ],
-    "category": "Accessory",
-    "description": "🔴 Mythical · One of the six Infinity Stones. The Mind Stone governs thought, will, and consciousness, enabling telepathic domination of other minds, amplification of the wielder's own intelligence and processing, direct override of volition, and interaction with psychic and psionic phenomena at a scale that dwarfs conventional telepathy. Extended use without protection degrades the wielder's own mental boundaries — the line between their thoughts and the thoughts of others begins to dissolve. Using it for domination leaves traces in the dominated minds that skilled psychics can read. The stone cannot be acquired through ordinary play. Its use affects all nearby telepaths and psionic entities regardless of intent.",
-    "mediaContent": "",
-    "tier": "mythical",
-    "estimatedValue": 5400000
+    }
   }
 }

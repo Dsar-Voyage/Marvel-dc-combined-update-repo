@@ -1,15 +1,24 @@
 {
   "Gamma Roar": {
-    "name": "Gamma Roar",
-    "bonus": 9,
-    "cooldown": 18,
-    "description": "Release a close-range bellow backed by superhuman lung power to intimidate, disrupt concentration, and scatter loose debris.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gamma-Enhanced Physiology"
+    "id": "Gamma Roar",
+    "components": {
+      "Ability": {
+        "name": "Gamma Roar",
+        "bonus": 9,
+        "cooldown": 18,
+        "description": "Release a close-range bellow backed by superhuman lung power to intimidate, disrupt concentration, and scatter loose debris.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gamma-Enhanced Physiology"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 60
       }
-    ]
+    }
   }
 }

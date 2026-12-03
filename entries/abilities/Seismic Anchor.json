@@ -1,15 +1,24 @@
 {
   "Seismic Anchor": {
-    "name": "Seismic Anchor",
-    "bonus": 10,
-    "cooldown": 20,
-    "description": "Transfer incoming force into the ground while accepting damage to the surrounding surface.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Living Stone Physiology"
+    "id": "Seismic Anchor",
+    "components": {
+      "Ability": {
+        "name": "Seismic Anchor",
+        "bonus": 10,
+        "cooldown": 20,
+        "description": "Transfer incoming force into the ground while accepting damage to the surrounding surface.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Living Stone Physiology"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 416
       }
-    ]
+    }
   }
 }

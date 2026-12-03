@@ -1,82 +1,91 @@
 {
   "Stage: ivw_arc_resolve": {
-    "name": "Stage: ivw_arc_resolve",
-    "recurring": false,
-    "conditions": [
-      {
-        "key": "invincibleWarActive",
-        "type": "read-boolean",
-        "value": true,
-        "operator": "equals"
+    "id": "Stage: ivw_arc_resolve",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: ivw_arc_resolve",
+        "recurring": false,
+        "conditions": [
+          {
+            "key": "invincibleWarActive",
+            "type": "read-boolean",
+            "value": true,
+            "operator": "equals"
+          },
+          {
+            "type": "quests-completed",
+            "value": "Angstrom Reckoning",
+            "operator": "contains"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "4"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "The Invincible War cannot recur. Preserve city damage, public fear, variant outcomes, GDA countermeasures, Mark’s guilt, and dimensional-security politics."
+          },
+          {
+            "key": "invincibleWarStage",
+            "type": "write-string",
+            "value": "resolved",
+            "operator": "set"
+          },
+          {
+            "key": "invincibleWarActive",
+            "type": "write-boolean",
+            "value": false,
+            "operator": "set"
+          },
+          {
+            "key": "lastArcResolved",
+            "type": "write-string",
+            "value": "Invincible War",
+            "operator": "set"
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "ivw_ne_aftermath"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "ivw_ne_aftermath"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "key": "activeArc",
+            "type": "write-string",
+            "value": "none",
+            "operator": "set"
+          },
+          {
+            "key": "crisesResolved",
+            "type": "write-number",
+            "value": 1,
+            "operator": "add"
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Help the world reckon with the Invincible War's aftermath.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "quests-completed",
-        "value": "Angstrom Reckoning",
-        "operator": "contains"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "4"
+      "Template": {},
+      "Order": {
+        "order": 292
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "The Invincible War cannot recur. Preserve city damage, public fear, variant outcomes, GDA countermeasures, Mark’s guilt, and dimensional-security politics."
-      },
-      {
-        "key": "invincibleWarStage",
-        "type": "write-string",
-        "value": "resolved",
-        "operator": "set"
-      },
-      {
-        "key": "invincibleWarActive",
-        "type": "write-boolean",
-        "value": false,
-        "operator": "set"
-      },
-      {
-        "key": "lastArcResolved",
-        "type": "write-string",
-        "value": "Invincible War",
-        "operator": "set"
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "ivw_ne_aftermath"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "ivw_ne_aftermath"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "key": "activeArc",
-        "type": "write-string",
-        "value": "none",
-        "operator": "set"
-      },
-      {
-        "key": "crisesResolved",
-        "type": "write-number",
-        "value": 1,
-        "operator": "add"
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Help the world reckon with the Invincible War's aftermath.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

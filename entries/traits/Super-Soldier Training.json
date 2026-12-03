@@ -1,67 +1,76 @@
 {
   "Super-Soldier Training": {
-    "name": "Super-Soldier Training",
-    "skills": [
-      {
-        "skill": "brawling",
-        "modifier": 5
+    "id": "Super-Soldier Training",
+    "components": {
+      "Trait": {
+        "name": "Super-Soldier Training",
+        "skills": [
+          {
+            "skill": "brawling",
+            "modifier": 5
+          },
+          {
+            "skill": "firearms",
+            "modifier": 5
+          },
+          {
+            "skill": "athletics",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          },
+          {
+            "skill": "tactics",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Combat Rush",
+          "Adrenal Overdrive"
+        ],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "health"
+          },
+          {
+            "modifier": 10,
+            "resource": "stamina"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "strength"
+          },
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🎖️ Elite conditioning, combat doctrine, and a body drilled for relentless action have made you a peak combatant.",
+        "resistances": [
+          "bludgeoning"
+        ],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Combat Harness",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "The training shows before the power does: room-reading, economy of motion, the calm of someone who has already counted the exits and the hostiles. Physical superiority is real but human-shaped — peak, not limitless. In prose, favor precision over spectacle: shots grouped tight, throws that end fights, recovery discipline. The failure modes are scale and attrition; the reputation invites both recruitment and target packages."
       },
-      {
-        "skill": "firearms",
-        "modifier": 5
-      },
-      {
-        "skill": "athletics",
-        "modifier": 5
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
-      },
-      {
-        "skill": "tactics",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 824
       }
-    ],
-    "abilities": [
-      "Combat Rush",
-      "Adrenal Overdrive"
-    ],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "health"
-      },
-      {
-        "modifier": 10,
-        "resource": "stamina"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "strength"
-      },
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🎖️ Elite conditioning, combat doctrine, and a body drilled for relentless action have made you a peak combatant.",
-    "resistances": [
-      "bludgeoning"
-    ],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Combat Harness",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "The training shows before the power does: room-reading, economy of motion, the calm of someone who has already counted the exits and the hostiles. Physical superiority is real but human-shaped — peak, not limitless. In prose, favor precision over spectacle: shots grouped tight, throws that end fights, recovery discipline. The failure modes are scale and attrition; the reputation invites both recruitment and target packages."
+    }
   }
 }

@@ -1,158 +1,60 @@
 {
   "Soul Forge": {
-    "x": 0,
-    "y": 0,
-    "name": "Soul Forge",
-    "areas": {
-      "Occult Furnaces": {
-        "paths": [
-          "Chain Anvils",
-          "Materials Pen"
+    "id": "Soul Forge",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Soul Forge",
+        "radius": 1,
+        "region": "Soul Forge Crags",
+        "factions": [
+          "Dark Dimension Cults"
         ],
-        "description": "Ritual fires that burn something other than fuel, in a row of tall black-iron furnaces whose open mouths glow a deep violet-white. Molten sigils crawl across the furnace doors, and a low, uneven moan rises from the fires when they are fed. Smiths tend them from behind shields. What is fed in is not always material and never volunteers.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a3e60063-f4a2-4e2d-9b64-9462a5ae1492.png"
-          }
-        }
-      },
-      "Chain Anvils": {
-        "paths": [
-          "Occult Furnaces",
-          "Binding Circle"
+        "basicInfo": "A grotesque magical foundry where essence, artifact-work, and infernal craft are fused into weaponized output. Its visible life is shaped by wards, thresholds, ritual rules, names, relic custody, old debts, and consequences normal law cannot hold, especially around Arrival Yard, Forge Line, Command Platform, Slag Works.\n\n## LAYOUT\nOccult furnaces burning something other than fuel, chain anvils bound with restraint sigils, a binding circle where work is fixed to purpose or bearer, and smoke vaults containing residue that has weight and intent.\n\n## WHO IS HERE\nSmiths who work in pairs and never turn their backs, and whatever is currently being shaped.\n\n## ACCESS\nCommission, capture, or trespass. The forge does not distinguish between visitor and material.\n\n## WHAT YOU CAN DO HERE\nHave something made or bound. Free what is on the anvil. Recover residue from the vaults. Discover the price was stated and you did not hear all of it.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Soul Forge makes and binds objects for Dormammu's realm. Smiths work in pairs and never turn their backs. The forge is running at full output.\n\n## SECRET\nThe forge is making anchor-stones in the Binding Circle for the Reality Breach. The anchor-stones are cooled in the Cooling Vault and shipped to Earth through Bazaar brokers.\n\n## PEOPLE\n- Occult Furnaces and Chain Anvils: smiths in pairs.\n- Materials Pen: captives waiting to be used as material.\n\n## HOOKS\n- A captive asks to be freed.\n- A smith offers to make a visitor something in exchange for one hour's work.\n\n## REGIONAL MAP PLACEMENT\nSoul Forge lies in Soul Forge Crags, on the map of Dark Dimension.",
+        "visualTags": [
+          "soul forge",
+          "occult furnaces",
+          "chain anvils",
+          "ritual smoke",
+          "molten sigils",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Working surfaces bound with restraint sigils, because what is being shaped resists. Each anvil is chained to the floor at four points, its sigils burning red while a piece is on it, and the clang of hammers alternates with the rattle of chains pulling taut. The smiths work in pairs and never turn their backs.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/037d0231-2268-47f6-8177-b49e476dbd1c.png"
-          }
-        }
-      },
-      "Binding Circle": {
-        "paths": [
-          "Chain Anvils",
-          "Smoke Vaults"
-        ],
-        "description": "Where finished pieces are bound to purpose or to a bearer. The circle is a ring of molten script set flush into a bare floor, black and cooled at the edge and white-hot at the centre. During a binding the only sound is a single held note. Mistakes here are permanent for everyone in the room.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/cfaf01c4-3208-4cb6-87f3-26e4938afac4.png"
-          }
-        }
-      },
-      "Smoke Vaults": {
-        "paths": [
-          "Binding Circle",
-          "Cooling Vault"
-        ],
-        "description": "Storage where the residue of the work is contained, in sealed stone chambers behind sigil-barred doors. The smoke inside is dark and heavy, lit only by the sigils, and it presses at small glass panes and drifts against the draught. The doors creak under it. It has weight, it has intent, and it is not disposed of.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/8de2a325-0e7f-4ce6-8861-fc216b2cc764.png"
-          }
-        }
-      },
-      "Cooling Vault": {
-        "paths": [
-          "Smoke Vaults",
-          "Materials Pen"
-        ],
-        "description": "Where finished work is left to settle, which takes longer than the forging did. Blades, rings and stranger shapes rest on black stone racks, still glowing at the edges, ticking and creaking as they cool. Pieces sometimes change during cooling and the smiths do not always know why. Each one is checked against its commission before it leaves.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Materials Pen": {
-        "paths": [
-          "Cooling Vault",
-          "Occult Furnaces"
-        ],
-        "description": "Storage for what will be fed into the furnaces, a low vault of iron cages and warded jars under a dull red glow. Some of what is held here moves, and some of it makes noise. The contents are not always material and are never volunteers. Smiths do not linger here, and the door is kept shut.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Soul Forge Crags",
-    "factions": [
-      "Dark Dimension Cults"
-    ],
-    "basicInfo": "A grotesque magical foundry where essence, artifact-work, and infernal craft are fused into weaponized output. Its visible life is shaped by wards, thresholds, ritual rules, names, relic custody, old debts, and consequences normal law cannot hold, especially around Arrival Yard, Forge Line, Command Platform, Slag Works.\n\n## LAYOUT\nOccult furnaces burning something other than fuel, chain anvils bound with restraint sigils, a binding circle where work is fixed to purpose or bearer, and smoke vaults containing residue that has weight and intent.\n\n## WHO IS HERE\nSmiths who work in pairs and never turn their backs, and whatever is currently being shaped.\n\n## ACCESS\nCommission, capture, or trespass. The forge does not distinguish between visitor and material.\n\n## WHAT YOU CAN DO HERE\nHave something made or bound. Free what is on the anvil. Recover residue from the vaults. Discover the price was stated and you did not hear all of it.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Soul Forge makes and binds objects for Dormammu's realm. Smiths work in pairs and never turn their backs. The forge is running at full output.\n\n## SECRET\nThe forge is making anchor-stones in the Binding Circle for the Reality Breach. The anchor-stones are cooled in the Cooling Vault and shipped to Earth through Bazaar brokers.\n\n## PEOPLE\n- Occult Furnaces and Chain Anvils: smiths in pairs.\n- Materials Pen: captives waiting to be used as material.\n\n## HOOKS\n- A captive asks to be freed.\n- A smith offers to make a visitor something in exchange for one hour's work.\n\n## REGIONAL MAP PLACEMENT\nSoul Forge lies in Soul Forge Crags, on the map of Dark Dimension.",
-    "visualTags": [
-      "soul forge",
-      "occult furnaces",
-      "chain anvils",
-      "ritual smoke",
-      "molten sigils",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 10,
-      "max": 65
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 10,
+          "max": 65
         },
-        "imageUrl": "legacy/location_images/0cb77df7-ffde-4d3e-b374-fc5e0287b977.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/0cb77df7-ffde-4d3e-b374-fc5e0287b977.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Occult Furnaces": true,
+          "Chain Anvils": true,
+          "Binding Circle": true,
+          "Smoke Vaults": true,
+          "Cooling Vault": true,
+          "Materials Pen": true
+        }
+      },
+      "Order": {
+        "order": 58
       }
-    },
-    "initialKnown": false
+    }
   }
 }

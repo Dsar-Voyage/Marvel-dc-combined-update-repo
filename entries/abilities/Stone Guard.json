@@ -1,15 +1,24 @@
 {
   "Stone Guard": {
-    "name": "Stone Guard",
-    "bonus": 13,
-    "cooldown": 14,
-    "description": "Raise earth and stone around yourself as immediate cover, footing support, or a hard response to incoming force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Earth Control"
+    "id": "Stone Guard",
+    "components": {
+      "Ability": {
+        "name": "Stone Guard",
+        "bonus": 13,
+        "cooldown": 14,
+        "description": "Raise earth and stone around yourself as immediate cover, footing support, or a hard response to incoming force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Earth Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 156
       }
-    ]
+    }
   }
 }

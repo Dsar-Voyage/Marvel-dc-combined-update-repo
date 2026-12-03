@@ -1,15 +1,24 @@
 {
   "Physical Mastery": {
-    "name": "Physical Mastery",
-    "bonus": 12,
-    "cooldown": 22,
-    "description": "Full expression of peak physical training. In a moment of total effort, every system your body has — strength, speed, endurance, coordination, recovery — fires simultaneously at maximum. The result starts to blur the line between trained human and superhuman.",
-    "requirements": [
-      {
-        "type": "skill",
-        "amount": 40,
-        "variable": "athletics"
+    "id": "Physical Mastery",
+    "components": {
+      "Ability": {
+        "name": "Physical Mastery",
+        "bonus": 12,
+        "cooldown": 22,
+        "description": "Full expression of peak physical training. In a moment of total effort, every system your body has — strength, speed, endurance, coordination, recovery — fires simultaneously at maximum. The result starts to blur the line between trained human and superhuman.",
+        "requirements": [
+          {
+            "type": "skill",
+            "amount": 40,
+            "variable": "athletics"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 583
       }
-    ]
+    }
   }
 }

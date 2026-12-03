@@ -1,15 +1,24 @@
 {
   "Capability Probe": {
-    "name": "Capability Probe",
-    "bonus": 13,
-    "cooldown": 16,
-    "description": "Use controlled pressure, feints, sensors, or expendable tools to identify a target’s defenses, movement pattern, and likely counter before committing the team’s main response.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "S.H.I.E.L.D. Counter-Superhuman Doctrine"
+    "id": "Capability Probe",
+    "components": {
+      "Ability": {
+        "name": "Capability Probe",
+        "bonus": 13,
+        "cooldown": 16,
+        "description": "Use controlled pressure, feints, sensors, or expendable tools to identify a target’s defenses, movement pattern, and likely counter before committing the team’s main response.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "S.H.I.E.L.D. Counter-Superhuman Doctrine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 531
       }
-    ]
+    }
   }
 }

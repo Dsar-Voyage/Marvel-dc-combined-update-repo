@@ -1,15 +1,24 @@
 {
   "Rebound Guard": {
-    "name": "Rebound Guard",
-    "bonus": 10,
-    "cooldown": 20,
-    "description": "Redirect a physical strike or projectile by bending around the impact and snapping force away from an ally.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Elastic Physiology"
+    "id": "Rebound Guard",
+    "components": {
+      "Ability": {
+        "name": "Rebound Guard",
+        "bonus": 10,
+        "cooldown": 20,
+        "description": "Redirect a physical strike or projectile by bending around the impact and snapping force away from an ally.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Elastic Physiology"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 328
       }
-    ]
+    }
   }
 }

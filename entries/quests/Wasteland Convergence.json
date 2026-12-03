@@ -1,16 +1,25 @@
 {
   "Wasteland Convergence": {
-    "name": "Wasteland Convergence",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Angstrom has stranded surviving variants in a ruined alternate Earth.",
-    "mainObjective": "Reach the dimensional scar and escape",
-    "questLocation": "Levy Wasteland",
-    "questStatement": "Enter or investigate the Levy Wasteland and survive the stranded variants.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player has survived the wasteland, reached the dimensional scar, and escaped or secured a route home."
-    },
-    "status": "hidden"
+    "id": "Wasteland Convergence",
+    "components": {
+      "Quest": {
+        "name": "Wasteland Convergence",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Angstrom has stranded surviving variants in a ruined alternate Earth.",
+        "mainObjective": "Reach the dimensional scar and escape",
+        "questLocation": "Levy Wasteland",
+        "questStatement": "Enter or investigate the Levy Wasteland and survive the stranded variants.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has survived the wasteland, reached the dimensional scar, and escaped or secured a route home."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 124
+      }
+    }
   }
 }

@@ -1,21 +1,30 @@
 {
   "Travel: way wayRealms [New God]": {
-    "name": "Travel: way wayRealms [New God]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "New God"
+    "id": "Travel: way wayRealms [New God]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayRealms [New God]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "XPLeQCaf"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayRealms",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 932
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayRealms",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

@@ -1,54 +1,63 @@
 {
   "Probability Weaving": {
-    "name": "Probability Weaving",
-    "skills": [
-      {
-        "skill": "investigation",
-        "modifier": 5
+    "id": "Probability Weaving",
+    "components": {
+      "Trait": {
+        "name": "Probability Weaving",
+        "skills": [
+          {
+            "skill": "investigation",
+            "modifier": 5
+          },
+          {
+            "skill": "deception",
+            "modifier": 4
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          },
+          {
+            "skill": "gambling",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Lucky Tilt",
+          "Jinx Thread"
+        ],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          },
+          {
+            "modifier": 1,
+            "attribute": "presence"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🎲 Luck, timing, and the fragile chains linking cause to effect bend under your touch, just enough that reality behaves badly for other people.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "nullification"
+        ],
+        "traitNarrativeEffects": "Probability reads as coincidence with fingerprints — trips, jams, ricochets, the enemy’s one bad day arriving on schedule. Show the craft in small nudges, not miracles: luck is borrowed, and the ledger balances somewhere. Backlash is the signature cost — improbability splashing on allies and furniture. Fate-adjacent beings notice the weave and take it personally; casinos and actuaries develop instincts about the wielder."
       },
-      {
-        "skill": "deception",
-        "modifier": 4
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
-      },
-      {
-        "skill": "gambling",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 710
       }
-    ],
-    "abilities": [
-      "Lucky Tilt",
-      "Jinx Thread"
-    ],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      },
-      {
-        "modifier": 1,
-        "attribute": "presence"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🎲 Luck, timing, and the fragile chains linking cause to effect bend under your touch, just enough that reality behaves badly for other people.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "nullification"
-    ],
-    "traitNarrativeEffects": "Probability reads as coincidence with fingerprints — trips, jams, ricochets, the enemy’s one bad day arriving on schedule. Show the craft in small nudges, not miracles: luck is borrowed, and the ledger balances somewhere. Backlash is the signature cost — improbability splashing on allies and furniture. Fate-adjacent beings notice the weave and take it personally; casinos and actuaries develop instincts about the wielder."
+    }
   }
 }

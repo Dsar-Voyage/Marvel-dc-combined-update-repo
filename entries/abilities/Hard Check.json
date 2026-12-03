@@ -1,20 +1,29 @@
 {
   "Hard Check": {
-    "name": "Hard Check",
-    "bonus": 10,
-    "cooldown": 14,
-    "description": "Absorb an incoming strike in a conditioned position rather than evading. Convert the absorbed force into reset posture and maintain forward pressure rather than retreating.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Striking Arts"
+    "id": "Hard Check",
+    "components": {
+      "Ability": {
+        "name": "Hard Check",
+        "bonus": 10,
+        "cooldown": 14,
+        "description": "Absorb an incoming strike in a conditioned position rather than evading. Convert the absorbed force into reset posture and maintain forward pressure rather than retreating.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Striking Arts"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "martial_arts"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 15,
-        "variable": "martial_arts"
+      "Template": {},
+      "Order": {
+        "order": 61
       }
-    ]
+    }
   }
 }

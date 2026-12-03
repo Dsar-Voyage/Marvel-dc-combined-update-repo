@@ -1,28 +1,37 @@
 {
   "Power: adaptive evolution resets": {
-    "name": "Power: adaptive evolution resets",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "adaptTick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "Power: adaptive evolution resets",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Power: adaptive evolution resets",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "adaptTick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "read-boolean",
+            "key": "dayTurn",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "adaptTick",
+            "operator": "set",
+            "value": 0
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "dayTurn",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 776
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "adaptTick",
-        "operator": "set",
-        "value": 0
-      }
-    ]
+    }
   }
 }

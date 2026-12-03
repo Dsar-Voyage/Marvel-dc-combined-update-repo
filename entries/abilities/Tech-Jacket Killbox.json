@@ -1,20 +1,29 @@
 {
   "Tech-Jacket Killbox": {
-    "name": "Tech-Jacket Killbox",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Use adaptive armor, remote targeting, and Coalition formation doctrine to create a concentrated anti-brick attack lane. Armor energy, ammunition, and integrity limits remain real. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Coalition Anti-Viltrumite Doctrine"
+    "id": "Tech-Jacket Killbox",
+    "components": {
+      "Ability": {
+        "name": "Tech-Jacket Killbox",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Use adaptive armor, remote targeting, and Coalition formation doctrine to create a concentrated anti-brick attack lane. Armor energy, ammunition, and integrity limits remain real. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Coalition Anti-Viltrumite Doctrine"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Tech Jacket Bond"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Tech Jacket Bond"
+      "Template": {},
+      "Order": {
+        "order": 844
       }
-    ]
+    }
   }
 }

@@ -1,15 +1,24 @@
 {
   "Mirage Veil": {
-    "name": "Mirage Veil",
-    "bonus": 13,
-    "cooldown": 16,
-    "description": "Throw a convincing visual distortion over yourself or nearby space, blurring identity, masking movement, or making an opening look harmless.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Illusion Weaving"
+    "id": "Mirage Veil",
+    "components": {
+      "Ability": {
+        "name": "Mirage Veil",
+        "bonus": 13,
+        "cooldown": 16,
+        "description": "Throw a convincing visual distortion over yourself or nearby space, blurring identity, masking movement, or making an opening look harmless.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Illusion Weaving"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 129
       }
-    ]
+    }
   }
 }

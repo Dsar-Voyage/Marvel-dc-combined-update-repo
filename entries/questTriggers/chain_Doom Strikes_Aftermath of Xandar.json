@@ -1,20 +1,29 @@
 {
   "chain/Doom Strikes/Aftermath of Xandar": {
-    "name": "chain/Doom Strikes/Aftermath of Xandar",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Doom Strikes"
+    "id": "chain/Doom Strikes/Aftermath of Xandar",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Doom Strikes/Aftermath of Xandar",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Doom Strikes"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Aftermath of Xandar"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 384
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Aftermath of Xandar"
-      }
-    ]
+    }
   }
 }

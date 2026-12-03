@@ -1,15 +1,24 @@
 {
   "Terror Dive": {
-    "name": "Terror Dive",
-    "bonus": 11,
-    "cooldown": 18,
-    "description": "Launch yourself or a crushing yellow construct into the fight with fear-fed momentum meant to break nerve as much as bone. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Yellow Ring Bearer"
+    "id": "Terror Dive",
+    "components": {
+      "Ability": {
+        "name": "Terror Dive",
+        "bonus": 11,
+        "cooldown": 18,
+        "description": "Launch yourself or a crushing yellow construct into the fight with fear-fed momentum meant to break nerve as much as bone. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Yellow Ring Bearer"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 157
       }
-    ]
+    }
   }
 }

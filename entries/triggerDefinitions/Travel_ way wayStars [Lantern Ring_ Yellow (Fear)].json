@@ -1,21 +1,30 @@
 {
   "Travel: way wayStars [Lantern Ring: Yellow (Fear)]": {
-    "name": "Travel: way wayStars [Lantern Ring: Yellow (Fear)]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Lantern Ring: Yellow (Fear)"
+    "id": "Travel: way wayStars [Lantern Ring: Yellow (Fear)]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Lantern Ring: Yellow (Fear)]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Lantern Ring: Yellow (Fear)"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 881
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

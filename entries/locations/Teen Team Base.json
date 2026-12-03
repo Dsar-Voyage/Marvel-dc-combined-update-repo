@@ -1,180 +1,60 @@
 {
   "Teen Team Base": {
-    "x": -22,
-    "y": 12,
-    "name": "Teen Team Base",
-    "areas": {
-      "Workshop": {
-        "paths": [
-          "Teen Team Operations Floor",
-          "Storage Vault"
+    "id": "Teen Team Base",
+    "components": {
+      "Location": {
+        "x": -22,
+        "y": 12,
+        "name": "Teen Team Base",
+        "radius": 4,
+        "region": "Streeterville and Navy Pier Harbor",
+        "factions": [
+          "Teen Team"
         ],
-        "description": "Salvaged electronics, half-finished armor parts, tool benches, cable racks and diagnostic displays crowd a functional engineering bay. Parts bins are labelled in three different hands from three eras of the team, and soldering irons tick under the traffic overhead. Nothing gets thrown out, in case it fits something later.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a46200cd-0db0-4eeb-a161-0b0be3e655a5.png"
-          }
-        }
-      },
-      "Bridge Access": {
-        "paths": [
-          "Teen Team Operations Floor",
-          "Emergency Exit"
+        "basicInfo": "A concealed young-hero headquarters built beneath and inside the support structure of a massive Chicago steel bridge. Weathered concrete, riveted beams, maintenance tunnels, reinforced glass partitions, salvaged technology, training equipment, and glowing tactical screens give the base an improvised industrial character while traffic rumbles overhead and river light flickers through narrow exterior openings.\n\n## LAYOUT\nA concealed headquarters built into the support structure of a steel bridge — operations floor, a workshop, bunks that were never meant to be permanent, and access through a maintenance route. The river is audible constantly and covers a lot of noise.\n\n## WHO IS HERE\nCurrent members and whoever has not quite left. Equipment from three different eras of the team. Occasionally a former member who still has access and has not been told to stop.\n\n## ACCESS\nMaintenance access and a code. Security is concealment plus the assumption nobody looks at bridge infrastructure. Former members' access is rarely revoked, which is an unexamined policy.\n\n## WHAT YOU CAN DO HERE\nPlan an operation without adult oversight. Repair gear from parts. Have the argument about who is actually running this. Discover a former member has been here recently. Get called out on something the team has been avoiding.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe base was built for fast deployment, not long-term secrecy. The GDA funds its equipment and quietly records everything that happens in it. Former members' codes are never revoked, so old mission data and personal storage stay reachable to anyone who knows a code.\n\n## SECRET\nThe Storage Vault holds partly archived mission files from the team's early years, including a GDA medical assessment of each member's power limits. The clue: a GDA serial number on a \"personal\" locker.\n\n## PEOPLE\n- Teen Team Operations Floor: whoever is on duty; Atom Eve and Dropkick have the run of it.\n\n## HOOKS\n- In Teen Team Veteran a former teammate asks for help retrieving their file before the GDA moves it.\n\n## REGIONAL MAP PLACEMENT\nTeen Team Base lies in Streeterville and Navy Pier Harbor, on the map of Greater Chicago.",
+        "visualTags": [
+          "Chicago steel bridge",
+          "riveted support beams",
+          "hidden maintenance access",
+          "river reflections",
+          "salvaged hero technology",
+          "glowing tactical screens",
+          "industrial concrete",
+          "improvised youth headquarters"
         ],
-        "description": "A disguised maintenance door opens into a narrow steel-and-concrete passage vibrating with traffic from the bridge above. Outside it looks like any rusty city utility door, keypad hidden behind a junction-box cover, and inside caged lights run along a catwalk over the river. Former members' codes still work.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ce7d61b6-a213-4276-9e74-57a7ed690128.png"
-          }
-        }
-      },
-      "Storage Vault": {
-        "paths": [
-          "Teen Team Training Chamber",
-          "Workshop"
-        ],
-        "description": "Spare uniforms, confiscated devices, emergency supplies and equipment too dangerous to leave in the open workshop fill this secured steel room. Old costumes from every version of the team hang in plastic covers under one bright bulb, some far too small for anyone now. The door seals with a heavy clunk. Nobody is sure who keeps the inventory.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5aaca34d-dd71-4cee-903e-70b46b5ec1a7.png"
-          }
-        }
-      },
-      "Emergency Exit": {
-        "paths": [
-          "Bridge Access",
-          "Residential Level"
-        ],
-        "description": "A steep service stair and concealed river-side hatch provide a fast escape route beneath the bridge, exposed to spray, wind and industrial noise. The stair is open steel grating bolted to a pier, and barge horns echo off the water below. The grime on the handrail is rubbed clean in two places.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/8c478c64-76f5-49fe-82ae-b994870deafe.png"
-          }
-        }
-      },
-      "Teen Team Operations Floor": {
-        "paths": [
-          "Bridge Access",
-          "Teen Team Training Chamber",
-          "Workshop",
-          "Residential Level"
-        ],
-        "description": "Tactical screens, a battered briefing table, city maps, communications gear and reinforced windows overlooking bridge structure and river light fill a broad central room. Riveted girders cross the ceiling, and the table is scarred with coffee rings, carved initials and marker notes. Consoles from three eras of the team sit side by side, each with its owner's stickers. Screens throw blue light across the concrete, and traffic rumbles overhead. Members drift in and out between calls, and someone is always on monitor duty.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/4843487d-560f-491c-9919-f8cbd9a50e66.png"
-          }
-        }
-      },
-      "Teen Team Training Chamber": {
-        "paths": [
-          "Teen Team Operations Floor",
-          "Storage Vault"
-        ],
-        "description": "A reinforced practice room contains impact panels, retractable targets, padded flooring and repair scars from powers stronger than the original design anticipated. It fills the hollow of a bridge pier, a tall concrete box lit by floodlights clamped to the beams. Welded patches, scorch marks and one steel panel bent almost double record past sessions, and nobody has painted over them. Members off duty spar here to a rota on the whiteboard by the door, rewritten whenever someone comes or goes. Every impact echoes up into the steelwork.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/6dc49877-72f2-49e0-a70d-dae09ebf74cf.png"
-          }
-        }
-      },
-      "Residential Level": {
-        "paths": [
-          "Teen Team Operations Floor",
-          "Emergency Exit"
-        ],
-        "description": "Compact bunks, lockers, a shared kitchenette, mismatched furniture and personal clutter reveal the base's teenage occupants more clearly than the mission systems do. The bunks sit in curtained alcoves along a concrete corridor, meant to be temporary and decorated as if they were not. A sagging couch faces a TV and a console, and the kitchenette fridge is covered in photos and notes. River light flickers through a narrow slot window. Some alcoves still hold the belongings of members who stopped sleeping here.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/e666f9d5-1b15-453e-a0b0-e8fd24cabb02.png"
-          }
-        }
-      }
-    },
-    "radius": 4,
-    "region": "Streeterville and Navy Pier Harbor",
-    "factions": [
-      "Teen Team"
-    ],
-    "basicInfo": "A concealed young-hero headquarters built beneath and inside the support structure of a massive Chicago steel bridge. Weathered concrete, riveted beams, maintenance tunnels, reinforced glass partitions, salvaged technology, training equipment, and glowing tactical screens give the base an improvised industrial character while traffic rumbles overhead and river light flickers through narrow exterior openings.\n\n## LAYOUT\nA concealed headquarters built into the support structure of a steel bridge — operations floor, a workshop, bunks that were never meant to be permanent, and access through a maintenance route. The river is audible constantly and covers a lot of noise.\n\n## WHO IS HERE\nCurrent members and whoever has not quite left. Equipment from three different eras of the team. Occasionally a former member who still has access and has not been told to stop.\n\n## ACCESS\nMaintenance access and a code. Security is concealment plus the assumption nobody looks at bridge infrastructure. Former members' access is rarely revoked, which is an unexamined policy.\n\n## WHAT YOU CAN DO HERE\nPlan an operation without adult oversight. Repair gear from parts. Have the argument about who is actually running this. Discover a former member has been here recently. Get called out on something the team has been avoiding.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe base was built for fast deployment, not long-term secrecy. The GDA funds its equipment and quietly records everything that happens in it. Former members' codes are never revoked, so old mission data and personal storage stay reachable to anyone who knows a code.\n\n## SECRET\nThe Storage Vault holds partly archived mission files from the team's early years, including a GDA medical assessment of each member's power limits. The clue: a GDA serial number on a \"personal\" locker.\n\n## PEOPLE\n- Teen Team Operations Floor: whoever is on duty; Atom Eve and Dropkick have the run of it.\n\n## HOOKS\n- In Teen Team Veteran a former teammate asks for help retrieving their file before the GDA moves it.\n\n## REGIONAL MAP PLACEMENT\nTeen Team Base lies in Streeterville and Navy Pier Harbor, on the map of Greater Chicago.",
-    "visualTags": [
-      "Chicago steel bridge",
-      "riveted support beams",
-      "hidden maintenance access",
-      "river reflections",
-      "salvaged hero technology",
-      "glowing tactical screens",
-      "industrial concrete",
-      "improvised youth headquarters"
-    ],
-    "npcLevelRange": {
-      "min": 1,
-      "max": 29
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 1,
+          "max": 29
         },
-        "imageUrl": "legacy/location_images/1e83b1a2-44f3-4e66-af06-3dd91cdf48b0.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/1e83b1a2-44f3-4e66-af06-3dd91cdf48b0.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Workshop": true,
+          "Bridge Access": true,
+          "Storage Vault": true,
+          "Emergency Exit": true,
+          "Teen Team Operations Floor": true,
+          "Teen Team Training Chamber": true,
+          "Residential Level": true
+        }
+      },
+      "Order": {
+        "order": 137
       }
-    },
-    "initialKnown": true
+    }
   }
 }

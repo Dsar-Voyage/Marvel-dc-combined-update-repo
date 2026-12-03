@@ -1,37 +1,46 @@
 {
   "Door: engage krakoan_schism": {
-    "name": "Door: engage krakoan_schism",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "Krakoa|Quiet Council|Exodus|[Ss]plinter|the gate|[Ss]chism"
+    "id": "Door: engage krakoan_schism",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Door: engage krakoan_schism",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "Krakoa|Quiet Council|Exodus|[Ss]plinter|the gate|[Ss]chism"
+          },
+          {
+            "type": "read-string",
+            "key": "activeArc",
+            "operator": "regex",
+            "value": "^(due|knock):krakoan_schism$"
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "lessThanOrEqual",
+            "value": 277
+          },
+          {
+            "type": "action",
+            "query": "The player chooses, in this action, to go to Krakoa or take a hand in the Quiet Council's crisis now. Not when the player only hears about it on the news, as a rumor, or plans to go later."
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "go:krakoan_schism"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "activeArc",
-        "operator": "regex",
-        "value": "^(due|knock):krakoan_schism$"
-      },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "lessThanOrEqual",
-        "value": 277
-      },
-      {
-        "type": "action",
-        "query": "The player chooses, in this action, to go to Krakoa or take a hand in the Quiet Council's crisis now. Not when the player only hears about it on the news, as a rumor, or plans to go later."
+      "Template": {},
+      "Order": {
+        "order": 252
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "go:krakoan_schism"
-      }
-    ]
+    }
   }
 }

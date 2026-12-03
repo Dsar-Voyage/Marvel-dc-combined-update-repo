@@ -1,16 +1,25 @@
 {
   "Consult Madame Web": {
-    "name": "Consult Madame Web",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The missing tracers line up with a pattern only Madame Web seems able to read cleanly.",
-    "mainObjective": "Consult Madame Web in the Vision Chamber of Oracle Bower",
-    "questLocation": "Oracle Bower",
-    "questStatement": "Bring the anomaly pattern to Oracle Bower and hear Madame Web's read on it.",
-    "completionCondition": {
-      "type": "story",
-      "query": "Madame Web has been consulted in the Vision Chamber and has read the pattern behind the missing tracers; the player leaves knowing what she saw."
-    },
-    "status": "hidden"
+    "id": "Consult Madame Web",
+    "components": {
+      "Quest": {
+        "name": "Consult Madame Web",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The missing tracers line up with a pattern only Madame Web seems able to read cleanly.",
+        "mainObjective": "Consult Madame Web in the Vision Chamber of Oracle Bower",
+        "questLocation": "Oracle Bower",
+        "questStatement": "Bring the anomaly pattern to Oracle Bower and hear Madame Web's read on it.",
+        "completionCondition": {
+          "type": "story",
+          "query": "Madame Web has been consulted in the Vision Chamber and has read the pattern behind the missing tracers; the player leaves knowing what she saw."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 69
+      }
+    }
   }
 }

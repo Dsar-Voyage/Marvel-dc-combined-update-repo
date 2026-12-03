@@ -1,15 +1,24 @@
 {
   "Evolving Resistance": {
-    "name": "Evolving Resistance",
-    "bonus": 10,
-    "cooldown": 30,
-    "description": "Gain partial resistance to a broad damage category previously survived, never immediate immunity.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Adaptive Evolution"
+    "id": "Evolving Resistance",
+    "components": {
+      "Ability": {
+        "name": "Evolving Resistance",
+        "bonus": 10,
+        "cooldown": 30,
+        "description": "Gain partial resistance to a broad damage category previously survived, never immediate immunity.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Adaptive Evolution"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 804
       }
-    ]
+    }
   }
 }

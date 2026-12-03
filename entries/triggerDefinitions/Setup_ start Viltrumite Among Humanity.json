@@ -1,44 +1,53 @@
 {
   "Setup: start Viltrumite Among Humanity": {
-    "name": "Setup: start Viltrumite Among Humanity",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "Viltrumite Among Humanity"
+    "id": "Setup: start Viltrumite Among Humanity",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start Viltrumite Among Humanity",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "Viltrumite Among Humanity"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "living"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|invincible|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "evening"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 6
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Complete the first integration report"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 31
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "living"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|invincible|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "evening"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 6
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Complete the first integration report"
-      }
-    ]
+    }
   }
 }

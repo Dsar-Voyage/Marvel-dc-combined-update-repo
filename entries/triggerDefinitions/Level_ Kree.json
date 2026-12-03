@@ -1,31 +1,40 @@
 {
   "Level: Kree": {
-    "name": "Level: Kree",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Kree"
+    "id": "Level: Kree",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Level: Kree",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "2h0Yb0J-"
+          },
+          {
+            "type": "player-level",
+            "operator": "lessThan",
+            "value": 5
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Seasoned Start — Level 10"
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-level",
+            "operator": "set",
+            "value": 5
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-level",
-        "operator": "lessThan",
-        "value": 5
-      },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Seasoned Start — Level 10"
+      "Template": {},
+      "Order": {
+        "order": 139
       }
-    ],
-    "effects": [
-      {
-        "type": "player-level",
-        "operator": "set",
-        "value": 5
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

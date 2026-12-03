@@ -1,156 +1,58 @@
 {
   "Machine Cathedral": {
-    "x": -19.1,
-    "y": -11,
-    "name": "Machine Cathedral",
-    "areas": {
-      "Choir Assembly": {
-        "paths": [
-          "Techno-Organic Nave",
-          "Growth Buttress"
+    "id": "Machine Cathedral",
+    "components": {
+      "Location": {
+        "x": -19.1,
+        "y": -11,
+        "name": "Machine Cathedral",
+        "radius": 1,
+        "region": "Phalanx Network",
+        "factions": [],
+        "basicInfo": "A towering ritual-data structure where collective purpose, signal unity, and the theology of assimilation converge. Its visible life is shaped by assimilation logic, infection paths, machine liturgy, network pressure, corrupted maintenance, and the loss of individual agency, especially around Entry Court, Inner Sanctuary, Living Grove, Outer Verge.\n\n## LAYOUT\nA choir assembly where assimilated voices resolve into worship, a techno-organic nave that responds to occupancy, relic machinery preserved as evidence of improvement, and a conversion sanctum at the center.\n\n## WHO IS HERE\nThe collective in its most audible form, and preserved pre-assimilation technology that someone once built.\n\n## ACCESS\nOpen, and standing still too long in the nave invites integration.\n\n## WHAT YOU CAN DO HERE\nHear the collective. Recover relic machinery and recognize its maker. Reach the sanctum. Understand that the worship is genuine and the participants did not volunteer.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe collective is loudest here. Choices made in the Network Core are announced in the Choir Assembly as hymn, and standing still in the Techno-Organic Nave invites integration.\n\n## SECRET\nRelic Machinery includes a device from a vanished species that once reversed assimilation for a few minutes. Its maker's notes survive in the Voice Archive, in that species' own voice.\n\n## PEOPLE\nChoir Assembly: assimilated voices. Voice Archive: the retained memory of absorbed peoples, browsable and courteous.\n\n## HOOKS\n- The choir sings a name the party knows.\n\n## REGIONAL MAP PLACEMENT\nMachine Cathedral lies in Phalanx Network, on the star map of the Cosmos.",
+        "visualTags": [
+          "machine cathedral",
+          "network light",
+          "iron nave",
+          "signal altar",
+          "living metal arches",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Where the Phalanx's assimilated voices resolve into something like worship. The harmony is genuine and the participants are not volunteers. They fill curved iron galleries facing a signal altar, and network light pulses through the arches in time with one long, shifting chord. New voices come in slightly off pitch and are corrected within a bar.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/7c03a0cb-eab3-4b7e-a892-616b6fbcfac8.png"
-          }
-        }
-      },
-      "Techno-Organic Nave": {
-        "paths": [
-          "Choir Assembly",
-          "Relic Machinery"
-        ],
-        "description": "A grown hall of living circuitry that responds to occupancy. Standing still too long invites integration. Paired arches of iron-dark metal run its length, and the floor brightens white-green under each step, chiming where anyone pauses. Interfaces cross it in slow procession. Visitors learn to keep walking; the nave is long enough to tire them.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/84fe797d-64b6-4593-880c-1e4a75f6ebd8.png"
-          }
-        }
-      },
-      "Relic Machinery": {
-        "paths": [
-          "Techno-Organic Nave",
-          "Conversion Sanctum"
-        ],
-        "description": "Preserved pre-assimilation technology, kept as evidence of what the Phalanx improved upon. A printing press, a reactor housing and a hand loom stand in alcoves, each lit from below by a disc of pale network light. An old relay still clicks as it holds charge. Interfaces add a piece after each absorption, and none has been switched on since it arrived.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/cdf53dc4-b646-4360-a544-c849dacd3c14.png"
-          }
-        }
-      },
-      "Conversion Sanctum": {
-        "paths": [
-          "Relic Machinery",
-          "Voice Archive"
-        ],
-        "description": "The inner chamber where assimilation is completed. It is quiet, clean, and the most feared room in the network. A round shell of polished silver holds a single cradle under a cone of white light that throws no shadows. The choir outside reaches it only as a tremor in the floor. Handlers bring subjects in one at a time and wait at the threshold.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/6be65552-5a0f-4164-b5ea-cc39c43ad6db.png"
-          }
-        }
-      },
-      "Voice Archive": {
-        "paths": [
-          "Conversion Sanctum",
-          "Growth Buttress"
-        ],
-        "description": "Recordings of the assimilated as they were before, retained because the collective found the data worth keeping. The archive is browsable and profoundly difficult to listen to. Tiers of niches line the living metal, each with a pale node that plays a voice at a touch; many languages overlap. Niches near the entrance are rubbed bright by hands.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Growth Buttress": {
-        "paths": [
-          "Voice Archive",
-          "Choir Assembly"
-        ],
-        "description": "Structural sections still extending outward, adding cathedral as the network expands. The building is not finished and the design does not anticipate finishing. Buttresses of dark living metal arch from the flank, trailing silver filament that glows green at the tips, and the whole structure creaks as it grows. Measurements taken a day apart never agree.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Phalanx Network",
-    "factions": [],
-    "basicInfo": "A towering ritual-data structure where collective purpose, signal unity, and the theology of assimilation converge. Its visible life is shaped by assimilation logic, infection paths, machine liturgy, network pressure, corrupted maintenance, and the loss of individual agency, especially around Entry Court, Inner Sanctuary, Living Grove, Outer Verge.\n\n## LAYOUT\nA choir assembly where assimilated voices resolve into worship, a techno-organic nave that responds to occupancy, relic machinery preserved as evidence of improvement, and a conversion sanctum at the center.\n\n## WHO IS HERE\nThe collective in its most audible form, and preserved pre-assimilation technology that someone once built.\n\n## ACCESS\nOpen, and standing still too long in the nave invites integration.\n\n## WHAT YOU CAN DO HERE\nHear the collective. Recover relic machinery and recognize its maker. Reach the sanctum. Understand that the worship is genuine and the participants did not volunteer.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe collective is loudest here. Choices made in the Network Core are announced in the Choir Assembly as hymn, and standing still in the Techno-Organic Nave invites integration.\n\n## SECRET\nRelic Machinery includes a device from a vanished species that once reversed assimilation for a few minutes. Its maker's notes survive in the Voice Archive, in that species' own voice.\n\n## PEOPLE\nChoir Assembly: assimilated voices. Voice Archive: the retained memory of absorbed peoples, browsable and courteous.\n\n## HOOKS\n- The choir sings a name the party knows.\n\n## REGIONAL MAP PLACEMENT\nMachine Cathedral lies in Phalanx Network, on the star map of the Cosmos.",
-    "visualTags": [
-      "machine cathedral",
-      "network light",
-      "iron nave",
-      "signal altar",
-      "living metal arches",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 9,
-      "max": 54
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 9,
+          "max": 54
         },
-        "imageUrl": "legacy/location_images/abfe0ec1-f544-4320-987a-38332f1720a7.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/abfe0ec1-f544-4320-987a-38332f1720a7.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Choir Assembly": true,
+          "Techno-Organic Nave": true,
+          "Relic Machinery": true,
+          "Conversion Sanctum": true,
+          "Voice Archive": true,
+          "Growth Buttress": true
+        }
+      },
+      "Order": {
+        "order": 173
       }
-    },
-    "initialKnown": false
+    }
   }
 }

@@ -1,30 +1,39 @@
 {
   "Lapse: The Man in the Sweater": {
-    "name": "Lapse: The Man in the Sweater",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "doomReignStage",
-        "operator": "equals",
-        "value": "lapsed"
+    "id": "Lapse: The Man in the Sweater",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lapse: The Man in the Sweater",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "doomReignStage",
+            "operator": "equals",
+            "value": "lapsed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Man in the Sweater",
+            "operator": "equals",
+            "value": "accepted"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"The Man in the Sweater\" is over: the Reign of Doom ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+          },
+          {
+            "type": "quest-complete",
+            "questId": "The Man in the Sweater"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "The Man in the Sweater",
-        "operator": "equals",
-        "value": "accepted"
+      "Template": {},
+      "Order": {
+        "order": 440
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"The Man in the Sweater\" is over: the Reign of Doom ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
-      },
-      {
-        "type": "quest-complete",
-        "questId": "The Man in the Sweater"
-      }
-    ]
+    }
   }
 }

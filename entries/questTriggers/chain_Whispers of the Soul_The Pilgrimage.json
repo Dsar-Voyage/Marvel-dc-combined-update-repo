@@ -1,20 +1,29 @@
 {
   "chain/Whispers of the Soul/The Pilgrimage": {
-    "name": "chain/Whispers of the Soul/The Pilgrimage",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Whispers of the Soul"
+    "id": "chain/Whispers of the Soul/The Pilgrimage",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Whispers of the Soul/The Pilgrimage",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Whispers of the Soul"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Pilgrimage"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 386
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Pilgrimage"
-      }
-    ]
+    }
   }
 }

@@ -1,31 +1,40 @@
 {
   "Setup: Handoff: Viltrumite lineage [Viltrumite-Thraxan Hybrid]": {
-    "name": "Setup: Handoff: Viltrumite lineage [Viltrumite-Thraxan Hybrid]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Viltrumite-Thraxan Hybrid"
+    "id": "Setup: Handoff: Viltrumite lineage [Viltrumite-Thraxan Hybrid]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: Handoff: Viltrumite lineage [Viltrumite-Thraxan Hybrid]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Viltrumite-Thraxan Hybrid"
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Viltrumite Lineage"
+          },
+          {
+            "type": "game-tick",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "Viltrumite Lineage"
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Viltrumite Lineage"
-      },
-      {
-        "type": "game-tick",
-        "operator": "lessThanOrEqual",
-        "value": 2
+      "Template": {},
+      "Order": {
+        "order": 165
       }
-    ],
-    "effects": [
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "Viltrumite Lineage"
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

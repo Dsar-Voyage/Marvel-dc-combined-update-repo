@@ -1,21 +1,30 @@
 {
   "Travel: way wayOrbit [Smart Atom Affinity]": {
-    "name": "Travel: way wayOrbit [Smart Atom Affinity]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Smart Atom Affinity"
+    "id": "Travel: way wayOrbit [Smart Atom Affinity]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayOrbit [Smart Atom Affinity]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Smart Atom Affinity"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayOrbit",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 924
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayOrbit",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

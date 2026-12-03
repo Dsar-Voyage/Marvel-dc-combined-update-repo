@@ -1,43 +1,52 @@
 {
   "Meter: Phoenix ascend": {
-    "name": "Meter: Phoenix ascend",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "trkPhoenix",
-        "operator": "greaterThanOrEqual",
-        "value": 60
+    "id": "Meter: Phoenix ascend",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Phoenix ascend",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "trkPhoenix",
+            "operator": "greaterThanOrEqual",
+            "value": 60
+          },
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Phoenix Force"
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkPhoenixUp",
+            "operator": "notEquals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Phoenix takes the wheel now. Its host is Dark Phoenix Ascendant: play the state by its trait text from this scene on, with its danger visible, and show in this scene one concrete way back the player could take (restraint, grounding, someone they trust)."
+          },
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "Dark Phoenix Ascendant"
+          },
+          {
+            "type": "write-boolean",
+            "key": "trkPhoenixUp",
+            "operator": "set",
+            "value": true
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Phoenix Force"
-      },
-      {
-        "type": "read-boolean",
-        "key": "trkPhoenixUp",
-        "operator": "notEquals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 778
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Phoenix takes the wheel now. Its host is Dark Phoenix Ascendant: play the state by its trait text from this scene on, with its danger visible, and show in this scene one concrete way back the player could take (restraint, grounding, someone they trust)."
-      },
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "Dark Phoenix Ascendant"
-      },
-      {
-        "type": "write-boolean",
-        "key": "trkPhoenixUp",
-        "operator": "set",
-        "value": true
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

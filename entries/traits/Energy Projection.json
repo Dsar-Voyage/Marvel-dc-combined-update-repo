@@ -1,53 +1,62 @@
 {
   "Energy Projection": {
-    "name": "Energy Projection",
-    "skills": [
-      {
-        "skill": "athletics",
-        "modifier": 5
+    "id": "Energy Projection",
+    "components": {
+      "Trait": {
+        "name": "Energy Projection",
+        "skills": [
+          {
+            "skill": "athletics",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          }
+        ],
+        "abilities": [
+          "Force Bolt",
+          "Arc Lash"
+        ],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          },
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "💥 You unleash overt power in blasts, force effects, and visible output instead of relying on subtle control alone.",
+        "resistances": [
+          "force"
+        ],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Power Cell Pack",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [
+          "nullification"
+        ],
+        "traitNarrativeEffects": "Projection reads as light with an argument — charge-up glow, beams that rearrange architecture, afterimages burned into walls and reputations. Output is a budget of stamina and control; wide means shallow, focused means fragile flanks. Show collateral as the constant tax and aim under stress as the skill. Reflective, absorptive, and hostage-shaped problems are the counters; every discharge is visible from blocks away."
       },
-      {
-        "skill": "power_control",
-        "modifier": 3
+      "Template": {},
+      "Order": {
+        "order": 595
       }
-    ],
-    "abilities": [
-      "Force Bolt",
-      "Arc Lash"
-    ],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      },
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "💥 You unleash overt power in blasts, force effects, and visible output instead of relying on subtle control alone.",
-    "resistances": [
-      "force"
-    ],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Power Cell Pack",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [
-      "nullification"
-    ],
-    "traitNarrativeEffects": "Projection reads as light with an argument — charge-up glow, beams that rearrange architecture, afterimages burned into walls and reputations. Output is a budget of stamina and control; wide means shallow, focused means fragile flanks. Show collateral as the constant tax and aim under stress as the skill. Reflective, absorptive, and hostage-shaped problems are the counters; every discharge is visible from blocks away."
+    }
   }
 }

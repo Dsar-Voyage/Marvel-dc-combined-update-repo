@@ -1,43 +1,52 @@
 {
   "Stage: extinction endgame": {
-    "name": "Stage: extinction endgame",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "extinctionProtocolActive",
-        "operator": "equals",
-        "value": true
+    "id": "Stage: extinction endgame",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: extinction endgame",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "extinctionProtocolActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "extinctionStage",
+            "operator": "equals",
+            "value": "three_front"
+          },
+          {
+            "type": "read-boolean",
+            "key": "extinction_ne_three_frontDone",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Genosha Protocol begins. Krakoa's gate network is under coordinated attack and the island may be cut off."
+          },
+          {
+            "type": "write-string",
+            "key": "extinctionStage",
+            "operator": "set",
+            "value": "endgame"
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Defend Krakoa's gates as the island comes under attack.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "extinctionStage",
-        "operator": "equals",
-        "value": "three_front"
-      },
-      {
-        "type": "read-boolean",
-        "key": "extinction_ne_three_frontDone",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 332
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Genosha Protocol begins. Krakoa's gate network is under coordinated attack and the island may be cut off."
-      },
-      {
-        "type": "write-string",
-        "key": "extinctionStage",
-        "operator": "set",
-        "value": "endgame"
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Defend Krakoa's gates as the island comes under attack.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

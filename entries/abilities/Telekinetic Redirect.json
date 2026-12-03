@@ -1,15 +1,24 @@
 {
   "Telekinetic Redirect": {
-    "name": "Telekinetic Redirect",
-    "bonus": 14,
-    "cooldown": 16,
-    "description": "Catch and reroute momentum with psychic force, pushing bodies, turning projectiles, or throwing a target off line.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Psionics"
+    "id": "Telekinetic Redirect",
+    "components": {
+      "Ability": {
+        "name": "Telekinetic Redirect",
+        "bonus": 14,
+        "cooldown": 16,
+        "description": "Catch and reroute momentum with psychic force, pushing bodies, turning projectiles, or throwing a target off line.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Psionics"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 907
       }
-    ]
+    }
   }
 }

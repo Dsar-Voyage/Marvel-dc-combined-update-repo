@@ -1,21 +1,30 @@
 {
   "Travel: way wayStars [Nova-Bound]": {
-    "name": "Travel: way wayStars [Nova-Bound]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Nova-Bound"
+    "id": "Travel: way wayStars [Nova-Bound]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Nova-Bound]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "_ima6ekF"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 896
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

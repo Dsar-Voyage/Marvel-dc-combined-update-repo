@@ -1,25 +1,34 @@
 {
   "Verdant Ward": {
-    "name": "Verdant Ward",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Magical structure enchanted into living plant matter creates botanical constructs that persist in environments where normal Nature Control cannot reach. The arcane layer supplements the biology — wards that spread without sunlight, constructs directed by sigil rather than proximity, barriers that renew through stored magical charge instead of soil contact. This combination breaks Nature Control primary limitation: the requirement that viable plant matter be present. Verdant constructs still require initial seed material, but once established and enchanted they sustain themselves magically past the point where bare Nature Control would fail.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Nature Control"
+    "id": "Verdant Ward",
+    "components": {
+      "Ability": {
+        "name": "Verdant Ward",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Magical structure enchanted into living plant matter creates botanical constructs that persist in environments where normal Nature Control cannot reach. The arcane layer supplements the biology — wards that spread without sunlight, constructs directed by sigil rather than proximity, barriers that renew through stored magical charge instead of soil contact. This combination breaks Nature Control primary limitation: the requirement that viable plant matter be present. Verdant constructs still require initial seed material, but once established and enchanted they sustain themselves magically past the point where bare Nature Control would fail.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Nature Control"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Arcane Sorcery"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "sorcery"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Arcane Sorcery"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "sorcery"
+      "Template": {},
+      "Order": {
+        "order": 248
       }
-    ]
+    }
   }
 }

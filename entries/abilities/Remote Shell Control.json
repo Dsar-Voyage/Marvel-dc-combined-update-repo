@@ -1,15 +1,24 @@
 {
   "Remote Shell Control": {
-    "name": "Remote Shell Control",
-    "bonus": 13,
-    "cooldown": 16,
-    "description": "Operate one artificial body as the primary physical presence while the controlling mind remains elsewhere or distributed.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Synthetic Body Network"
+    "id": "Remote Shell Control",
+    "components": {
+      "Ability": {
+        "name": "Remote Shell Control",
+        "bonus": 13,
+        "cooldown": 16,
+        "description": "Operate one artificial body as the primary physical presence while the controlling mind remains elsewhere or distributed.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Synthetic Body Network"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 898
       }
-    ]
+    }
   }
 }

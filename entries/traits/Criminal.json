@@ -1,39 +1,48 @@
 {
   "Criminal": {
-    "name": "Criminal",
-    "skills": [
-      {
-        "skill": "deception",
-        "modifier": 5
+    "id": "Criminal",
+    "components": {
+      "Trait": {
+        "name": "Criminal",
+        "skills": [
+          {
+            "skill": "deception",
+            "modifier": 5
+          },
+          {
+            "skill": "streetwise",
+            "modifier": 6
+          }
+        ],
+        "abilities": [
+          "Technique Training"
+        ],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "agility"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "💰 Whether by trade, habit, desperation, or conviction, you work outside the law. You know leverage, you know risk, and you know how quickly trust can turn into a setup.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Criminal identity is operational — warrants with their name, contacts who work in cash, an instinct for cameras and exits that never switches off. Show the parallel city: fences, fixers, safehouses, etiquette with consequences. Police files and hero attention are weather; other criminals are colleagues, rivals, and audit risk simultaneously. Respect in this economy is specific, earned, and always collectable."
       },
-      {
-        "skill": "streetwise",
-        "modifier": 6
+      "Template": {},
+      "Order": {
+        "order": 21
       }
-    ],
-    "abilities": [
-      "Technique Training"
-    ],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "agility"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "💰 Whether by trade, habit, desperation, or conviction, you work outside the law. You know leverage, you know risk, and you know how quickly trust can turn into a setup.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Criminal identity is operational — warrants with their name, contacts who work in cash, an instinct for cameras and exits that never switches off. Show the parallel city: fences, fixers, safehouses, etiquette with consequences. Police files and hero attention are weather; other criminals are colleagues, rivals, and audit risk simultaneously. Respect in this economy is specific, earned, and always collectable."
+    }
   }
 }

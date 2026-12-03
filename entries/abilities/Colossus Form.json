@@ -1,15 +1,24 @@
 {
   "Colossus Form": {
-    "name": "Colossus Form",
-    "bonus": 13,
-    "cooldown": 18,
-    "description": "Expand to building scale for devastating physical presence and structural force. Dense or enclosed environments become active hazards at this size, stealth becomes impossible, and precision on smaller targets drops substantially.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Size Manipulation"
+    "id": "Colossus Form",
+    "components": {
+      "Ability": {
+        "name": "Colossus Form",
+        "bonus": 13,
+        "cooldown": 18,
+        "description": "Expand to building scale for devastating physical presence and structural force. Dense or enclosed environments become active hazards at this size, stealth becomes impossible, and precision on smaller targets drops substantially.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Size Manipulation"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 269
       }
-    ]
+    }
   }
 }

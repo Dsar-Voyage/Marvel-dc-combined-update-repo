@@ -1,15 +1,24 @@
 {
   "Morphic Disguise": {
-    "name": "Morphic Disguise",
-    "bonus": 14,
-    "cooldown": 16,
-    "description": "Reshape your appearance for infiltration, social deception, concealment, or tactical confusion in public spaces.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Shapeshifting"
+    "id": "Morphic Disguise",
+    "components": {
+      "Ability": {
+        "name": "Morphic Disguise",
+        "bonus": 14,
+        "cooldown": 16,
+        "description": "Reshape your appearance for infiltration, social deception, concealment, or tactical confusion in public spaces.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Shapeshifting"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 575
       }
-    ]
+    }
   }
 }

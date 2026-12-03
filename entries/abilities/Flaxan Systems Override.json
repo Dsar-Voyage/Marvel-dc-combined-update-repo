@@ -1,20 +1,29 @@
 {
   "Flaxan Systems Override": {
-    "name": "Flaxan Systems Override",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Interface with dimensional machinery, occupation drones, and unstable control systems long enough to redirect a battlefield function. Alien security and hostile intelligence can resist.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Flaxan Dimensional War Doctrine"
+    "id": "Flaxan Systems Override",
+    "components": {
+      "Ability": {
+        "name": "Flaxan Systems Override",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Interface with dimensional machinery, occupation drones, and unstable control systems long enough to redirect a battlefield function. Alien security and hostile intelligence can resist.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Flaxan Dimensional War Doctrine"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Technopathy"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Technopathy"
+      "Template": {},
+      "Order": {
+        "order": 1026
       }
-    ]
+    }
   }
 }

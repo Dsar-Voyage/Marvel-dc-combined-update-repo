@@ -1,197 +1,59 @@
 {
   "Upstate University": {
-    "x": 16,
-    "y": 14,
-    "name": "Upstate University",
-    "areas": {
-      "Campus Green": {
-        "paths": [
-          "Lecture Halls",
-          "Student Dormitories",
-          "Memorial Square",
-          "Campus Restaurant"
+    "id": "Upstate University",
+    "components": {
+      "Location": {
+        "x": 16,
+        "y": 14,
+        "name": "Upstate University",
+        "radius": 5,
+        "region": "North Shore Campus District",
+        "factions": [],
+        "basicInfo": "A spacious university campus outside central Chicago, combining mature trees, open lawns, red-brick academic halls, modern glass research wings, dormitory blocks, sports facilities, and busy student plazas. Bicycles, food carts, campus buses, banners, and outdoor seating create a relaxed collegiate surface, while older utility tunnels and sealed concrete sublevels descend into spaces never intended for public access.\n\n## LAYOUT\nA spacious campus of red-brick halls, open lawns, and a sports complex, with student housing at the perimeter. The architecture building has studio spaces that run late. Beneath one wing, sublevels that appear on no student map.\n\n## WHO IS HERE\nStudents carrying full course loads and part-time work, faculty with research obligations, and campus staff. Nobody takes attendance at lectures, which shapes everything about student life here.\n\n## ACCESS\nOpen campus. Buildings lock overnight. Labs and studios require enrollment. The sublevels require credentials that the university's own administration cannot issue.\n\n## WHAT YOU CAN DO HERE\nDisappear into a large student body. Miss weeks and discover the consequence arrives all at once. Use university facilities and expertise. Find what is under the Sinclair wing. Be a student with a double life and learn how much of a degree depends on turning up.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nD.A. Sinclair's old research rooms lie under ordinary university systems. The Sinclair Sublevels hold evidence of Reaniman experiments, sealed equipment and routes that someone with the right access or obsession can reopen.\n\n## SECRET\nSome Reaniman bodies were never removed from the Sinclair Sublevels. The clue: a utility tunnel door under the Architecture Building that is warm to the touch.\n\n## HOOKS\n- A student working late in the Architecture Building hears footsteps beneath the floor.\n\n## SCHEDULE\nThis location runs a fixed timetable. See the world lore entry \"Upstate University — Weekly Schedule\" for the full weekly structure and apply it consistently: scheduled blocks happen whether or not the player attends, absence is noticed by the people whose job it is to notice, and the administrative consequence arrives later rather than immediately.\n\n## REGIONAL MAP PLACEMENT\nUpstate University lies in North Shore Campus District, on the map of Greater Chicago.",
+        "visualTags": [
+          "Midwestern university campus",
+          "red brick academic halls",
+          "glass research wings",
+          "mature trees",
+          "open campus lawn",
+          "student bicycles",
+          "dormitory blocks",
+          "sealed concrete sublevels"
         ],
-        "description": "A broad lawn crossed by stone paths, shade trees, benches, banners, bicycles and students moving between brick and glass academic buildings. Food carts line the main path at lunch, and someone is usually playing guitar under the oaks. Desire paths cut the lawn where students actually walk, and the grounds crew has stopped reseeding them.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5dd4d571-c35a-4459-a75f-16d2254ea6e7.png"
-          }
-        }
-      },
-      "Lecture Halls": {
-        "paths": [
-          "Campus Green",
-          "Architecture Building"
-        ],
-        "description": "Tiered classrooms, polished corridors, faculty offices and glass-fronted common spaces form the academic heart of the campus. The largest hall seats three hundred under twin projection screens, and its folding seats bang up as each lecture ends. Nobody takes attendance, so most rooms are never full. The back rows fill first and empty first.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/fd79ee0b-e65f-4659-8755-ce4586261427.png"
-          }
-        }
-      },
-      "Sports Complex": {
-        "paths": [
-          "Student Dormitories",
-          "Memorial Square",
-          "Sinclair Sublevels"
-        ],
-        "description": "Athletic fields, training rooms, a field house, bright stadium lamps and service corridors occupy the campus edge. The field house is a long brick shed with a curved roof, and whistles carry from the practice fields until the lamps go off. Varsity squads train mornings; intramural teams take over at night.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/513f388c-c3ba-40d4-b5e0-1f5b05cd0a26.png"
-          }
-        }
-      },
-      "Memorial Square": {
-        "paths": [
-          "Campus Green",
-          "Sports Complex"
-        ],
-        "description": "Stone paving, a restrained memorial wall, planted trees and quiet seating create a reflective civic space amid the moving campus. Visitors leave flowers on a ledge below the carved granite, lit after dark by lamps set low in the paving. Conversations drop as people cross, and most students walk around it instead.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/b251f01a-b8af-486d-8c82-d7d750596b11.png"
-          }
-        }
-      },
-      "Campus Restaurant": {
-        "paths": [
-          "Campus Green"
-        ],
-        "description": "A casual student restaurant uses warm pendant lights, crowded tables, open kitchen counters and large windows facing the green. Students hunch over laptops at communal tables while the kitchen calls order numbers over the noise. The window booths turn over slowest, because nobody gives up a good seat.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/b7940bf2-1c5d-4d1c-9380-f852d3fd66f4.png"
-          }
-        }
-      },
-      "Sinclair Sublevels": {
-        "paths": [
-          "Architecture Building",
-          "Sports Complex"
-        ],
-        "description": "Harsh concrete laboratories, rusted restraints, sealed operating rooms, drainage channels and dormant machinery survive beneath newer campus construction. Flickering tubes light low, damp corridors, water drips into the floor channels, and the door windows are painted over. Equipment tags on the machinery predate most of the campus above.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/2763f3df-7fc8-4305-b121-929b5ec9cfee.png"
-          }
-        }
-      },
-      "Student Dormitories": {
-        "paths": [
-          "Campus Green",
-          "Sports Complex"
-        ],
-        "description": "Mid-rise brick residence halls surround courtyards filled with bicycles, laundry-room light, delivery carts and the lived-in clutter of student housing. Flags and string lights fill the windows, and music leaks from a different room on every floor. The courtyards go quiet only for a few hours before dawn.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/eca28a1e-835a-4c68-9a8f-0a5fbf937c95.png"
-          }
-        }
-      },
-      "Architecture Building": {
-        "paths": [
-          "Lecture Halls",
-          "Sinclair Sublevels"
-        ],
-        "description": "A modern studio building contains drafting tables, model workshops, exposed structural systems, pinned design boards and late-night task lighting. Students work among foam and balsa models while laser cutters whine in the model shop. The studios stay lit long after the rest of campus goes dark, and sleeping bags under desks are common before reviews.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/83405049-fcc2-4052-b8f9-555e3dc09f96.png"
-          }
-        }
-      }
-    },
-    "radius": 5,
-    "region": "North Shore Campus District",
-    "factions": [],
-    "basicInfo": "A spacious university campus outside central Chicago, combining mature trees, open lawns, red-brick academic halls, modern glass research wings, dormitory blocks, sports facilities, and busy student plazas. Bicycles, food carts, campus buses, banners, and outdoor seating create a relaxed collegiate surface, while older utility tunnels and sealed concrete sublevels descend into spaces never intended for public access.\n\n## LAYOUT\nA spacious campus of red-brick halls, open lawns, and a sports complex, with student housing at the perimeter. The architecture building has studio spaces that run late. Beneath one wing, sublevels that appear on no student map.\n\n## WHO IS HERE\nStudents carrying full course loads and part-time work, faculty with research obligations, and campus staff. Nobody takes attendance at lectures, which shapes everything about student life here.\n\n## ACCESS\nOpen campus. Buildings lock overnight. Labs and studios require enrollment. The sublevels require credentials that the university's own administration cannot issue.\n\n## WHAT YOU CAN DO HERE\nDisappear into a large student body. Miss weeks and discover the consequence arrives all at once. Use university facilities and expertise. Find what is under the Sinclair wing. Be a student with a double life and learn how much of a degree depends on turning up.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nD.A. Sinclair's old research rooms lie under ordinary university systems. The Sinclair Sublevels hold evidence of Reaniman experiments, sealed equipment and routes that someone with the right access or obsession can reopen.\n\n## SECRET\nSome Reaniman bodies were never removed from the Sinclair Sublevels. The clue: a utility tunnel door under the Architecture Building that is warm to the touch.\n\n## HOOKS\n- A student working late in the Architecture Building hears footsteps beneath the floor.\n\n## SCHEDULE\nThis location runs a fixed timetable. See the world lore entry \"Upstate University — Weekly Schedule\" for the full weekly structure and apply it consistently: scheduled blocks happen whether or not the player attends, absence is noticed by the people whose job it is to notice, and the administrative consequence arrives later rather than immediately.\n\n## REGIONAL MAP PLACEMENT\nUpstate University lies in North Shore Campus District, on the map of Greater Chicago.",
-    "visualTags": [
-      "Midwestern university campus",
-      "red brick academic halls",
-      "glass research wings",
-      "mature trees",
-      "open campus lawn",
-      "student bicycles",
-      "dormitory blocks",
-      "sealed concrete sublevels"
-    ],
-    "npcLevelRange": {
-      "min": 1,
-      "max": 29
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 1,
+          "max": 29
         },
-        "imageUrl": "legacy/location_images/8471abd1-0377-49c4-a511-15e13576a76f.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/8471abd1-0377-49c4-a511-15e13576a76f.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Campus Green": true,
+          "Lecture Halls": true,
+          "Sports Complex": true,
+          "Memorial Square": true,
+          "Campus Restaurant": true,
+          "Sinclair Sublevels": true,
+          "Student Dormitories": true,
+          "Architecture Building": true
+        }
+      },
+      "Order": {
+        "order": 189
       }
-    },
-    "initialKnown": true
+    }
   }
 }

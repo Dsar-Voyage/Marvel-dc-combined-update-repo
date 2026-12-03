@@ -1,54 +1,63 @@
 {
   "Resume: bi_ne_specimen_archive": {
-    "name": "Resume: bi_ne_specimen_archive",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "bi_ne_specimen_archive",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: bi_ne_specimen_archive",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: bi_ne_specimen_archive",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "bi_ne_specimen_archive",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "bi_ne_specimen_archive"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_bi_ne_specimen_archive",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Inside the Collection\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "bi_ne_specimen_archive"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_bi_ne_specimen_archive",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "bi_ne_specimen_archive"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_bi_ne_specimen_archive",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 503
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Inside the Collection\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "bi_ne_specimen_archive"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_bi_ne_specimen_archive",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

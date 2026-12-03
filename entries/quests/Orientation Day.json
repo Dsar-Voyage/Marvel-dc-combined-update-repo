@@ -1,17 +1,26 @@
 {
   "Orientation Day": {
-    "name": "Orientation Day",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Nightwing and the Titans",
-    "mainObjective": "Get through the Titans' training day and earn a second day in the Tower",
-    "questStatement": "The Titans' orientation is a tour and a controlled training day that tests judgment before power. Get through it and earn a second day in the Tower.",
-    "questDesignBrief": "Titans Recruit Orientation opener. The team is a found family, not a hierarchy. The scenario punishes the strong solo move. The debrief is honest either way.",
-    "completionCondition": {
-      "type": "story",
-      "query": "At Titans Tower, the training day and its debrief are over and the Titans have asked the player back for a second day or told them why not. Not before the debrief."
-    },
-    "status": "hidden",
-    "questLocation": "Titans Tower"
+    "id": "Orientation Day",
+    "components": {
+      "Quest": {
+        "name": "Orientation Day",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Nightwing and the Titans",
+        "mainObjective": "Get through the Titans' training day and earn a second day in the Tower",
+        "questStatement": "The Titans' orientation is a tour and a controlled training day that tests judgment before power. Get through it and earn a second day in the Tower.",
+        "questDesignBrief": "Titans Recruit Orientation opener. The team is a found family, not a hierarchy. The scenario punishes the strong solo move. The debrief is honest either way.",
+        "completionCondition": {
+          "type": "story",
+          "query": "At Titans Tower, the training day and its debrief are over and the Titans have asked the player back for a second day or told them why not. Not before the debrief."
+        },
+        "status": "hidden",
+        "questLocation": "Titans Tower"
+      },
+      "Template": {},
+      "Order": {
+        "order": 245
+      }
+    }
   }
 }

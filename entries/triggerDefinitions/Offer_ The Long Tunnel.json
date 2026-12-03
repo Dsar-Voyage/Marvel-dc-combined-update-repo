@@ -1,47 +1,56 @@
 {
   "Offer: The Long Tunnel": {
-    "name": "Offer: The Long Tunnel",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Belle Reve Penitentiary"
+    "id": "Offer: The Long Tunnel",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: The Long Tunnel",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Belle Reve Penitentiary"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Long Tunnel",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "offerTok",
+            "operator": "regex",
+            "value": "^(2|6)$"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Terms of Service"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A fellow inmate passes the party a smuggled scrap listing dampener schedules and guard rotations, and asks if they want to plan an escape together, from the route out to the first 48 hours outside. The scrap is folded into a meal tray. The work is at Belle Reve Penitentiary, Louisiana. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Long Tunnel"
+          },
+          {
+            "type": "write-string",
+            "key": "offerTok",
+            "operator": "set",
+            "value": ""
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "The Long Tunnel",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "read-string",
-        "key": "offerTok",
-        "operator": "regex",
-        "value": "^(2|6)$"
-      },
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Terms of Service"
+      "Template": {},
+      "Order": {
+        "order": 606
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A fellow inmate passes the party a smuggled scrap listing dampener schedules and guard rotations, and asks if they want to plan an escape together, from the route out to the first 48 hours outside. The scrap is folded into a meal tray. The work is at Belle Reve Penitentiary, Louisiana. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Long Tunnel"
-      },
-      {
-        "type": "write-string",
-        "key": "offerTok",
-        "operator": "set",
-        "value": ""
-      }
-    ]
+    }
   }
 }

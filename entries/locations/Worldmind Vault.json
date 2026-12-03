@@ -1,158 +1,60 @@
 {
   "Worldmind Vault": {
-    "x": 0,
-    "y": 0,
-    "name": "Worldmind Vault",
-    "areas": {
-      "Cognition Core": {
-        "paths": [
-          "Nova Force Regulation",
-          "Failsafe Chamber"
+    "id": "Worldmind Vault",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Worldmind Vault",
+        "radius": 1,
+        "region": "Worldmind Plateau",
+        "factions": [
+          "Nova Corps"
         ],
-        "description": "The physical housing of Xandar's planetary intelligence, maintained by a staff that describes the work as care. Crystalline columns rise in rings through a deep circular hall, pulsing with slow waves of green light. A low tone rises and falls through the room like breathing. Technicians speak to the columns as they work, and nobody finds it odd.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/15e80793-870f-4510-a87b-161beeb22f85.png"
-          }
-        }
-      },
-      "Nova Force Regulation": {
-        "paths": [
-          "Cognition Core",
-          "Memory Stacks"
+        "basicInfo": "A secure archive and systems chamber where planetary memory, tactical data, and strategic intelligence are centralized. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Intake Dock, Main Lab, Archive Wing, Containment Shell.\n\n## LAYOUT\nA cognition core housed and maintained by staff who describe the work as care, Nova Force regulation controls, memory stacks holding Xandarian civilization in full, and a sealed interface for direct communion.\n\n## WHO IS HERE\nTechnicians, archivists, and the Worldmind itself, which remembers every conversation it has had.\n\n## ACCESS\nHigh Xandarian authorization. Few request direct communion twice.\n\n## WHAT YOU CAN DO HERE\nQuery the full record of a civilization. Investigate a Nova Force overdraw. Commune directly. Discover the memory stacks include periods Xandar would rather not revisit.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Worldmind Vault stores more than information. It stores the assumptions Xandar has about how the universe can still be governed. The Worldmind, a living computer holding Xandarian civilization in full, regulates the Nova Force and has begun refusing requests it judges reckless.\n\n## SECRET\nThe Failsafe Chamber can withdraw the Nova Force from every helmet at once. It needs two Centurion codes; one code on file belongs to a Centurion listed as dead in Nova Command's Casualty Archive, so either the record or the death is false.\n\n## PEOPLE\nCognition Core and Technician Quarters: technicians who describe the work as care. Memory Stacks: archivists. Restricted Interface: the Worldmind itself, courteous and exact, which remembers every conversation it has had.\n\n## HOOKS\n- The Worldmind asks a visitor, not the Corps, to find out whether the dead Centurion is dead.\n\n## REGIONAL MAP PLACEMENT\nWorldmind Vault lies in Worldmind Plateau, on the map of Xandar.",
+        "visualTags": [
+          "vaulted data core",
+          "living interface",
+          "memory sphere",
+          "secure chamber",
+          "light lattice",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Where distribution of the Nova Force is governed. Overdraw is possible, has happened, and is why the controls exist. Banks of gauges and heavy manual levers sit beside modern consoles, all reading the flow of gold energy through conduits overhead. The conduits crackle when the load shifts. Operators log every adjustment by hand as well as by system.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/3e5f1945-f54c-4801-9526-a774634376fa.png"
-          }
-        }
-      },
-      "Memory Stacks": {
-        "paths": [
-          "Nova Force Regulation",
-          "Restricted Interface"
-        ],
-        "description": "Xandarian civilisation recorded in full, including the periods the planet would rather not revisit. Stacks of glassy data cores stand in endless aisles, glowing faintly blue and ticking softly as they index. Archivists glide along them on silent sleds, fetching records for the reading gallery above. Some aisles are visited far less often than others.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/e4884f81-c8cb-4fa3-9417-91238c0819a5.png"
-          }
-        }
-      },
-      "Restricted Interface": {
-        "paths": [
-          "Memory Stacks",
-          "Technician Quarters"
-        ],
-        "description": "A sealed access point for direct communion with the Worldmind. Few are authorised and fewer request it twice. A heavy circular door seals with a deep thud on a small domed room, one reclined seat beneath a lattice of green light. Two technicians watch through glass for every session. The seat is reset after each use, and nobody sits in it casually.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/4d2b80ec-c2ae-4b21-ad92-d046b2359895.png"
-          }
-        }
-      },
-      "Technician Quarters": {
-        "paths": [
-          "Restricted Interface",
-          "Failsafe Chamber"
-        ],
-        "description": "Housing for the small staff who maintain the cognition core, all of whom volunteered and none of whom rotate out. Their loyalty is to the Worldmind rather than the Corps. Tidy rooms and a shared kitchen line a short amber-lit corridor a minute's walk from the core. Each room carries the core's status tone, even at night. Doors are rarely closed.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Failsafe Chamber": {
-        "paths": [
-          "Technician Quarters",
-          "Cognition Core"
-        ],
-        "description": "Where the Worldmind can be isolated from the Nova Force in an emergency, installed after an overdraw and never used. Two staff must act together to engage it. Keyed stations stand at opposite ends of a bare white room, too far apart for one person. Green lamps glow above each in total silence. It is inspected weekly and otherwise left alone.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Worldmind Plateau",
-    "factions": [
-      "Nova Corps"
-    ],
-    "basicInfo": "A secure archive and systems chamber where planetary memory, tactical data, and strategic intelligence are centralized. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Intake Dock, Main Lab, Archive Wing, Containment Shell.\n\n## LAYOUT\nA cognition core housed and maintained by staff who describe the work as care, Nova Force regulation controls, memory stacks holding Xandarian civilization in full, and a sealed interface for direct communion.\n\n## WHO IS HERE\nTechnicians, archivists, and the Worldmind itself, which remembers every conversation it has had.\n\n## ACCESS\nHigh Xandarian authorization. Few request direct communion twice.\n\n## WHAT YOU CAN DO HERE\nQuery the full record of a civilization. Investigate a Nova Force overdraw. Commune directly. Discover the memory stacks include periods Xandar would rather not revisit.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Worldmind Vault stores more than information. It stores the assumptions Xandar has about how the universe can still be governed. The Worldmind, a living computer holding Xandarian civilization in full, regulates the Nova Force and has begun refusing requests it judges reckless.\n\n## SECRET\nThe Failsafe Chamber can withdraw the Nova Force from every helmet at once. It needs two Centurion codes; one code on file belongs to a Centurion listed as dead in Nova Command's Casualty Archive, so either the record or the death is false.\n\n## PEOPLE\nCognition Core and Technician Quarters: technicians who describe the work as care. Memory Stacks: archivists. Restricted Interface: the Worldmind itself, courteous and exact, which remembers every conversation it has had.\n\n## HOOKS\n- The Worldmind asks a visitor, not the Corps, to find out whether the dead Centurion is dead.\n\n## REGIONAL MAP PLACEMENT\nWorldmind Vault lies in Worldmind Plateau, on the map of Xandar.",
-    "visualTags": [
-      "vaulted data core",
-      "living interface",
-      "memory sphere",
-      "secure chamber",
-      "light lattice",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 8,
-      "max": 45
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 8,
+          "max": 45
         },
-        "imageUrl": "legacy/location_images/4a8e1270-77bc-4b31-a66a-1ac511f2a1af.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/4a8e1270-77bc-4b31-a66a-1ac511f2a1af.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Cognition Core": true,
+          "Nova Force Regulation": true,
+          "Memory Stacks": true,
+          "Restricted Interface": true,
+          "Technician Quarters": true,
+          "Failsafe Chamber": true
+        }
+      },
+      "Order": {
+        "order": 149
       }
-    },
-    "initialKnown": false
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "Thunderforged Armament": {
-    "name": "Thunderforged Armament",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Charge a mystical weapon with living lightning for a bounded sacred strike or protective function. Damage type: arcane.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Mystic Armory"
+    "id": "Thunderforged Armament",
+    "components": {
+      "Ability": {
+        "name": "Thunderforged Armament",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Charge a mystical weapon with living lightning for a bounded sacred strike or protective function. Damage type: arcane.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Mystic Armory"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Divine Lightning Channeling"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Divine Lightning Channeling"
+      "Template": {},
+      "Order": {
+        "order": 1009
       }
-    ]
+    }
   }
 }

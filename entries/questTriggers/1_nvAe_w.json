@@ -1,0 +1,27 @@
+{
+  "1_nvAe_w": {
+    "id": "1_nvAe_w",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Something came of the opening's first lead on screen: the party met and talked with the person the lead points to (never the one who handed the lead over in the opening scene), found the clue or thing it promised, or handled the problem it raised. Not when the party only asks about the lead, arrives, travels or plans: the meeting, the find or the result must happen in the scene."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The First Thread"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 437
+      }
+    }
+  }
+}

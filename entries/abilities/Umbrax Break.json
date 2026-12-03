@@ -1,20 +1,29 @@
 {
   "Umbrax Break": {
-    "name": "Umbrax Break",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Rip hidden bitterness into the open and weaponize it as invisible-spectrum pressure that fractures control and clouds judgment.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Ultraviolet Ring Bearer"
+    "id": "Umbrax Break",
+    "components": {
+      "Ability": {
+        "name": "Umbrax Break",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Rip hidden bitterness into the open and weaponize it as invisible-spectrum pressure that fractures control and clouds judgment.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Ultraviolet Ring Bearer"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "deception"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "deception"
+      "Template": {},
+      "Order": {
+        "order": 246
       }
-    ]
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Offer note: Recover the Missing Salvage": {
-    "name": "Offer note: Recover the Missing Salvage",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Recover the Missing Salvage",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Recover the Missing Salvage",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Recover the Missing Salvage",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Recover the Missing Salvage",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A Damage Control dispatcher brings the party a recovery job now, in this scene: the dispatch sheet shows something dangerous logged out of one cleanup site and missing from the next. The ask is to track the salvage through Metropolis and recover it before it is sold or weaponized. The work is in Metropolis. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 687
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A Damage Control dispatcher brings the party a recovery job now, in this scene: the dispatch sheet shows something dangerous logged out of one cleanup site and missing from the next. The ask is to track the salvage through Metropolis and recover it before it is sold or weaponized. The work is in Metropolis. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

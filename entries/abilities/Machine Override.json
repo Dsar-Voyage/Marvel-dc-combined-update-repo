@@ -1,15 +1,24 @@
 {
   "Machine Override": {
-    "name": "Machine Override",
-    "bonus": 13,
-    "cooldown": 18,
-    "description": "Seize temporary control of one mechanical or electronic system and redirect its function for a short window. Hardened military systems, EMP shielding, mystic architecture, and fully analog mechanisms resist or block the connection entirely.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Technopathy"
+    "id": "Machine Override",
+    "components": {
+      "Ability": {
+        "name": "Machine Override",
+        "bonus": 13,
+        "cooldown": 18,
+        "description": "Seize temporary control of one mechanical or electronic system and redirect its function for a short window. Hardened military systems, EMP shielding, mystic architecture, and fully analog mechanisms resist or block the connection entirely.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Technopathy"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 573
       }
-    ]
+    }
   }
 }

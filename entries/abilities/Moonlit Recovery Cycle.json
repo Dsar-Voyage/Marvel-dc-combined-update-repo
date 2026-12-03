@@ -1,20 +1,29 @@
 {
   "Moonlit Recovery Cycle": {
-    "name": "Moonlit Recovery Cycle",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Use trained breath, pain compartmentalization, and accelerated healing to regain combat function without pretending severe wounds vanished. Recovery remains visible and costly.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Midnight Attrition Method"
+    "id": "Moonlit Recovery Cycle",
+    "components": {
+      "Ability": {
+        "name": "Moonlit Recovery Cycle",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Use trained breath, pain compartmentalization, and accelerated healing to regain combat function without pretending severe wounds vanished. Recovery remains visible and costly.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Midnight Attrition Method"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Healing Factor"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Healing Factor"
+      "Template": {},
+      "Order": {
+        "order": 999
       }
-    ]
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "Chaos Cascade": {
-    "name": "Chaos Cascade",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Stack a deliberate probability shift onto a chaos hex, increasing effect and backlash in equal measure.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Probability Weaving"
+    "id": "Chaos Cascade",
+    "components": {
+      "Ability": {
+        "name": "Chaos Cascade",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Stack a deliberate probability shift onto a chaos hex, increasing effect and backlash in equal measure.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Probability Weaving"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Chaos Hexcraft"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Chaos Hexcraft"
+      "Template": {},
+      "Order": {
+        "order": 268
       }
-    ]
+    }
   }
 }

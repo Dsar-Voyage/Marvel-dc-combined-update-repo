@@ -1,34 +1,43 @@
 {
   "Reader: identity slip": {
-    "name": "Reader: identity slip",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Displaced Reader"
+    "id": "Reader: identity slip",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Reader: identity slip",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Displaced Reader"
+          },
+          {
+            "type": "read-boolean",
+            "key": "displacedReaderActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Rr]eal name|ecret identit|under the mask|[Ii] know (who|what) you|[A-Z][a-z]+ is [A-Z][a-z]+"
+          },
+          {
+            "type": "action",
+            "query": "The player says a hero or villain's secret civilian identity out loud, or otherwise reveals to someone that they know who is behind a mask."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "The player has just demonstrated knowledge of a protected identity in front of someone. React in proportion to who heard it. The person unmasked, or anyone loyal to them, treats this as a threat to be understood before it is trusted: detained, followed, questioned, or quietly investigated. A civilian may not grasp what they heard, but they remember it, and it can travel. Agencies with a file on impossible people are exactly the wrong audience. Do not kill or permanently remove the player for this, and do not let it pass unnoticed either. Reuse the existing authored NPC record for anyone who responds."
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "displacedReaderActive",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "[Rr]eal name|ecret identit|under the mask|[Ii] know (who|what) you|[A-Z][a-z]+ is [A-Z][a-z]+"
-      },
-      {
-        "type": "action",
-        "query": "The player says a hero or villain's secret civilian identity out loud, or otherwise reveals to someone that they know who is behind a mask."
+      "Template": {},
+      "Order": {
+        "order": 177
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "The player has just demonstrated knowledge of a protected identity in front of someone. React in proportion to who heard it. The person unmasked, or anyone loyal to them, treats this as a threat to be understood before it is trusted: detained, followed, questioned, or quietly investigated. A civilian may not grasp what they heard, but they remember it, and it can travel. Agencies with a file on impossible people are exactly the wrong audience. Do not kill or permanently remove the player for this, and do not let it pass unnoticed either. Reuse the existing authored NPC record for anyone who responds."
-      }
-    ]
+    }
   }
 }

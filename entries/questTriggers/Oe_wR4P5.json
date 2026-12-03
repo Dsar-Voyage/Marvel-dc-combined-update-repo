@@ -1,0 +1,27 @@
+{
+  "Oe_wR4P5": {
+    "id": "Oe_wR4P5",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Open House Duty",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "At the Hall of Justice, the open house has closed and the liaison has invited the player back or declined to. Not while the event is still running."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Open House Duty"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 312
+      }
+    }
+  }
+}

@@ -1,20 +1,29 @@
 {
   "Travel: wilderness": {
-    "name": "Travel: wilderness",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "regex",
-        "value": "^[Ww]ilderness$"
+    "id": "Travel: wilderness",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: wilderness",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "regex",
+            "value": "^[Ww]ilderness$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Travel: \"Wilderness\" is the engine's label for open country between named places. If the party was on its way somewhere, the trip carries on to that destination; show the region's real terrain on the way, never a settlement, base or ruin that is not on the map."
+          }
+        ],
+        "phase": "planning"
+      },
+      "Template": {},
+      "Order": {
+        "order": 937
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Travel: \"Wilderness\" is the engine's label for open country between named places. If the party was on its way somewhere, the trip carries on to that destination; show the region's real terrain on the way, never a settlement, base or ruin that is not on the map."
-      }
-    ],
-    "phase": "planning"
+    }
   }
 }

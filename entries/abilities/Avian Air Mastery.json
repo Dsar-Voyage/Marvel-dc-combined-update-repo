@@ -1,25 +1,34 @@
 {
   "Avian Air Mastery": {
-    "name": "Avian Air Mastery",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Shi'ar avian descent and natural air awareness combine with active air control, treating atmosphere as home domain rather than foreign medium. Your body reads pressure changes and wind shifts faster than most; adding air control lets you act on that information in real time. Strongest in open sky; confined spaces significantly reduce the environmental advantage.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Shi'ar"
+    "id": "Avian Air Mastery",
+    "components": {
+      "Ability": {
+        "name": "Avian Air Mastery",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Shi'ar avian descent and natural air awareness combine with active air control, treating atmosphere as home domain rather than foreign medium. Your body reads pressure changes and wind shifts faster than most; adding air control lets you act on that information in real time. Strongest in open sky; confined spaces significantly reduce the environmental advantage.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "3PfKN4z8"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Air Control"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Air Control"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 620
       }
-    ]
+    }
   }
 }

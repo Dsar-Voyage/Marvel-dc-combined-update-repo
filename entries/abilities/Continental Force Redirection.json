@@ -1,20 +1,29 @@
 {
   "Continental Force Redirection": {
-    "name": "Continental Force Redirection",
-    "bonus": 13,
-    "cooldown": 20,
-    "description": "Receive a massive physical charge on an angle, rotate its vector, and send the attacker into a safer path rather than meeting force head-on. The user must be strong enough to influence the momentum.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Kryptonian Combat Forms"
+    "id": "Continental Force Redirection",
+    "components": {
+      "Ability": {
+        "name": "Continental Force Redirection",
+        "bonus": 13,
+        "cooldown": 20,
+        "description": "Receive a massive physical charge on an angle, rotate its vector, and send the attacker into a safer path rather than meeting force head-on. The user must be strong enough to influence the momentum.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Kryptonian Combat Forms"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Super Strength"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Super Strength"
+      "Template": {},
+      "Order": {
+        "order": 1104
       }
-    ]
+    }
   }
 }

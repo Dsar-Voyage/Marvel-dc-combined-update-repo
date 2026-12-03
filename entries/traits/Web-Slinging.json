@@ -1,61 +1,70 @@
 {
   "Web-Slinging": {
-    "name": "Web-Slinging",
-    "skills": [
-      {
-        "skill": "acrobatics",
-        "modifier": 5
+    "id": "Web-Slinging",
+    "components": {
+      "Trait": {
+        "name": "Web-Slinging",
+        "skills": [
+          {
+            "skill": "acrobatics",
+            "modifier": 5
+          },
+          {
+            "skill": "stealth",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          },
+          {
+            "skill": "swinging",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Web Shot",
+          "Swing Line"
+        ],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "stamina"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "agility"
+          },
+          {
+            "modifier": 1,
+            "attribute": "intellect"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🕸️ You fight and travel on adhesive lines, setting anchored traps, swinging at speed, and improvising control with your webs.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Web Shooters",
+            "quantity": 1
+          },
+          {
+            "item": "Spider Tracer Pack",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Webs turn the city vertical — anchor points read at a glance, momentum banked and spent like currency, exits that go up. In prose, keep the physics honest: swings need height and attachment, lines snap, cartridges or organic reserves run dry at dramatic cost. Tight ceilings, open plains, and rain change the whole fight. Civilians look up smiling; snipers look up aiming."
       },
-      {
-        "skill": "stealth",
-        "modifier": 5
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
-      },
-      {
-        "skill": "swinging",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 271
       }
-    ],
-    "abilities": [
-      "Web Shot",
-      "Swing Line"
-    ],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "stamina"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "agility"
-      },
-      {
-        "modifier": 1,
-        "attribute": "intellect"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🕸️ You fight and travel on adhesive lines, setting anchored traps, swinging at speed, and improvising control with your webs.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Web Shooters",
-        "quantity": 1
-      },
-      {
-        "item": "Spider Tracer Pack",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Webs turn the city vertical — anchor points read at a glance, momentum banked and spent like currency, exits that go up. In prose, keep the physics honest: swings need height and attachment, lines snap, cartridges or organic reserves run dry at dramatic cost. Tight ceilings, open plains, and rain change the whole fight. Civilians look up smiling; snipers look up aiming."
+    }
   }
 }

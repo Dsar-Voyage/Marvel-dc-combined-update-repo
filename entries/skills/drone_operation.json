@@ -1,9 +1,18 @@
 {
   "drone_operation": {
-    "name": "drone_operation",
-    "type": "utility",
-    "attribute": "agility",
-    "description": "Used to operate remote-piloted drones, drone swarms, robotic scouts, and bomb-disposal and telepresence robots — steering them through tight spaces and keeping the control link alive.\nNot: flying a crewed craft (piloting); building or programming the drone (robotics); firing a drone's weapons (gunnery).\nSimple: flying a quadcopter over a rooftop, driving a bomb-disposal robot up to a suspicious package, holding a telepresence unit steady during a call.\nModerate: flying a scout drone through the ducts of a Hydra base, keeping a robot's link alive through thick concrete and interference, steering a small swarm in formation over a crowd.\nHard: keeping a scout drone ahead of a speedster through a chase, steering a telepresence robot through a Negative Zone portal on a lagging link, holding a bomb robot's gripper steady over an alien device.",
-    "startingItems": []
+    "id": "drone_operation",
+    "components": {
+      "Skill": {
+        "name": "drone_operation",
+        "type": "utility",
+        "attribute": "agility",
+        "description": "Used to operate remote-piloted drones, drone swarms, robotic scouts, and bomb-disposal and telepresence robots — steering them through tight spaces and keeping the control link alive.\nNot: flying a crewed craft (piloting); building or programming the drone (robotics); firing a drone's weapons (gunnery).\nSimple: flying a quadcopter over a rooftop, driving a bomb-disposal robot up to a suspicious package, holding a telepresence unit steady during a call.\nModerate: flying a scout drone through the ducts of a Hydra base, keeping a robot's link alive through thick concrete and interference, steering a small swarm in formation over a crowd.\nHard: keeping a scout drone ahead of a speedster through a chase, steering a telepresence robot through a Negative Zone portal on a lagging link, holding a bomb robot's gripper steady over an alien device.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 62
+      }
+    }
   }
 }

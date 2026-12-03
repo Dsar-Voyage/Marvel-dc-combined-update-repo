@@ -1,25 +1,34 @@
 {
   "Offer note: The Dark Compact": {
-    "name": "Offer note: The Dark Compact",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "The Dark Compact",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: The Dark Compact",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: The Dark Compact",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "The Dark Compact",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A message in an unfamiliar hand reaches the party: an ancient power wants something from them in exchange for what they have been seeking, and invites them to negotiate on neutral ground. The paper smells of smoke and old incense. The work is at the Oblivion Bar. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 702
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A message in an unfamiliar hand reaches the party: an ancient power wants something from them in exchange for what they have been seeking, and invites them to negotiate on neutral ground. The paper smells of smoke and old incense. The work is at the Oblivion Bar. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

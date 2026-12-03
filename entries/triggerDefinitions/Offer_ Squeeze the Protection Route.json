@@ -1,48 +1,57 @@
 {
   "Offer: Squeeze the Protection Route": {
-    "name": "Offer: Squeeze the Protection Route",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Gotham City"
+    "id": "Offer: Squeeze the Protection Route",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: Squeeze the Protection Route",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Gotham City"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Squeeze the Protection Route",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "offerTok",
+            "operator": "regex",
+            "value": "^(2)$"
+          },
+          {
+            "type": "read-string",
+            "key": "lanes",
+            "operator": "regex",
+            "value": "\\|(villain)\\|"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A shopkeeper on the party's route brings them word now, in this scene: a rival crew collected from the shop this morning, as if the block were theirs. The ask is to find who gave the order and end the dispute before it spreads down the route. The work is in Gotham City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Squeeze the Protection Route"
+          },
+          {
+            "type": "write-string",
+            "key": "offerTok",
+            "operator": "set",
+            "value": ""
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Squeeze the Protection Route",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "read-string",
-        "key": "offerTok",
-        "operator": "regex",
-        "value": "^(2)$"
-      },
-      {
-        "type": "read-string",
-        "key": "lanes",
-        "operator": "regex",
-        "value": "\\|(villain)\\|"
+      "Template": {},
+      "Order": {
+        "order": 600
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A shopkeeper on the party's route brings them word now, in this scene: a rival crew collected from the shop this morning, as if the block were theirs. The ask is to find who gave the order and end the dispute before it spreads down the route. The work is in Gotham City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Squeeze the Protection Route"
-      },
-      {
-        "type": "write-string",
-        "key": "offerTok",
-        "operator": "set",
-        "value": ""
-      }
-    ]
+    }
   }
 }

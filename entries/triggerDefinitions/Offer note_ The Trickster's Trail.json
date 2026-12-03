@@ -1,25 +1,34 @@
 {
   "Offer note: The Trickster's Trail": {
-    "name": "Offer note: The Trickster's Trail",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "The Trickster's Trail",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: The Trickster's Trail",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: The Trickster's Trail",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "The Trickster's Trail",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: An Asgardian ally brings the party an urgent lead now, in this scene: word arrives that Loki has gone to ground with something Thanos wants and means to trade it. The ask is to find Loki before he makes the trade and before Thanos's forces close on him. The work is in the City of Asgard, Asgard. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 710
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: An Asgardian ally brings the party an urgent lead now, in this scene: word arrives that Loki has gone to ground with something Thanos wants and means to trade it. The ask is to find Loki before he makes the trade and before Thanos's forces close on him. The work is in the City of Asgard, Asgard. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

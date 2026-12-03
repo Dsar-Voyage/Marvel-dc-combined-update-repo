@@ -1,25 +1,34 @@
 {
   "Direct Impression": {
-    "name": "Direct Impression",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Bypass the eyes entirely: implant illusion directly into a target's perception through psychic contact rather than projecting a visual that needs line of sight to land. The target sees, hears, and feels what you decide is happening regardless of what their physical senses report. Requires sustained concentration; breaking psychic contact collapses the fabrication immediately.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Illusion Weaving"
+    "id": "Direct Impression",
+    "components": {
+      "Ability": {
+        "name": "Direct Impression",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Bypass the eyes entirely: implant illusion directly into a target's perception through psychic contact rather than projecting a visual that needs line of sight to land. The target sees, hears, and feels what you decide is happening regardless of what their physical senses report. Requires sustained concentration; breaking psychic contact collapses the fabrication immediately.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Illusion Weaving"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Psionics"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "psionics"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Psionics"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "psionics"
+      "Template": {},
+      "Order": {
+        "order": 636
       }
-    ]
+    }
   }
 }

@@ -1,21 +1,30 @@
 {
   "Travel: way wayOrbit [Molecular Transmutation]": {
-    "name": "Travel: way wayOrbit [Molecular Transmutation]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Molecular Transmutation"
+    "id": "Travel: way wayOrbit [Molecular Transmutation]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayOrbit [Molecular Transmutation]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Molecular Transmutation"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayOrbit",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 923
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayOrbit",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

@@ -1,24 +1,33 @@
 {
   "Brace the Structure": {
-    "name": "Brace the Structure",
-    "bonus": 24,
-    "cooldown": 18,
-    "description": "Identify what is about to fail and act on the load path, support point, ward edge, vehicle angle, or debris line before collapse spreads. Improves a stabilization action for buildings, bridges, ships, tunnels, or damaged interiors.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Collateral Awareness"
+    "id": "Brace the Structure",
+    "components": {
+      "Ability": {
+        "name": "Brace the Structure",
+        "bonus": 24,
+        "cooldown": 18,
+        "description": "Identify what is about to fail and act on the load path, support point, ward edge, vehicle angle, or debris line before collapse spreads. Improves a stabilization action for buildings, bridges, ships, tunnels, or damaged interiors.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Collateral Awareness"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "investigation"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 30
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 45,
-        "variable": "investigation"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 30
+      "Template": {},
+      "Order": {
+        "order": 789
       }
-    ]
+    }
   }
 }

@@ -1,41 +1,50 @@
 {
   "Setup: gear Helm of Nabu": {
-    "name": "Setup: gear Helm of Nabu",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Signature Gear — Helm of Nabu"
+    "id": "Setup: gear Helm of Nabu",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: gear Helm of Nabu",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Signature Gear — Helm of Nabu"
+          },
+          {
+            "type": "player-item",
+            "item": "Helm of Nabu",
+            "operator": "lessThan",
+            "value": 1
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "game-tick",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Helm of Nabu is with the character from the start; it is theirs."
+          },
+          {
+            "type": "item-add",
+            "item": "Helm of Nabu",
+            "quantity": 1
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-item",
-        "item": "Helm of Nabu",
-        "operator": "lessThan",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "lessThanOrEqual",
-        "value": 2
+      "Template": {},
+      "Order": {
+        "order": 188
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Helm of Nabu is with the character from the start; it is theirs."
-      },
-      {
-        "type": "item-add",
-        "item": "Helm of Nabu",
-        "quantity": 1
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

@@ -1,48 +1,57 @@
 {
   "Offer: The Kingpin Audit": {
-    "name": "Offer: The Kingpin Audit",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Fisk Tower"
+    "id": "Offer: The Kingpin Audit",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: The Kingpin Audit",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Fisk Tower"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Kingpin Audit",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "offerTok",
+            "operator": "regex",
+            "value": "^(0|1|2|3|4|5|6|7)$"
+          },
+          {
+            "type": "read-string",
+            "key": "lanes",
+            "operator": "regex",
+            "value": "\\|(villain|street|gray\\-market)\\|"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A senior contact from Kingpin's Network calls the party in for a review of their methods and margins, and makes clear the Network expects them to attend. A car is already idling at the curb. The work is at Fisk Tower, New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Kingpin Audit"
+          },
+          {
+            "type": "write-string",
+            "key": "offerTok",
+            "operator": "set",
+            "value": ""
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "The Kingpin Audit",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "read-string",
-        "key": "offerTok",
-        "operator": "regex",
-        "value": "^(0|1|2|3|4|5|6|7)$"
-      },
-      {
-        "type": "read-string",
-        "key": "lanes",
-        "operator": "regex",
-        "value": "\\|(villain|street|gray\\-market)\\|"
+      "Template": {},
+      "Order": {
+        "order": 592
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A senior contact from Kingpin's Network calls the party in for a review of their methods and margins, and makes clear the Network expects them to attend. A car is already idling at the curb. The work is at Fisk Tower, New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Kingpin Audit"
-      },
-      {
-        "type": "write-string",
-        "key": "offerTok",
-        "operator": "set",
-        "value": ""
-      }
-    ]
+    }
   }
 }

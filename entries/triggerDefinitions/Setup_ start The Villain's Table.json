@@ -1,44 +1,53 @@
 {
   "Setup: start The Villain's Table": {
-    "name": "Setup: start The Villain's Table",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "The Villain's Table"
+    "id": "Setup: start The Villain's Table",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start The Villain's Table",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "The Villain's Table"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "action"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|villain|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "evening"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 6
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Complete the Legion of Doom's assigned objective on their terms"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 28
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "action"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|villain|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "evening"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 6
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Complete the Legion of Doom's assigned objective on their terms"
-      }
-    ]
+    }
   }
 }

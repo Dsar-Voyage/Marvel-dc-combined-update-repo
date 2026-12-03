@@ -1,50 +1,59 @@
 {
   "Setup: start H.I.V.E. Academy Intake": {
-    "name": "Setup: start H.I.V.E. Academy Intake",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "H.I.V.E. Academy Intake"
+    "id": "Setup: start H.I.V.E. Academy Intake",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start H.I.V.E. Academy Intake",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "H.I.V.E. Academy Intake"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "school"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|school|villain|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "morning"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "write-boolean",
+            "key": "schoolWeek",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Pass Brother Blood's first assessment without losing yourself to it"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 65
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "school"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|school|villain|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "morning"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "write-boolean",
-        "key": "schoolWeek",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Pass Brother Blood's first assessment without losing yourself to it"
-      }
-    ]
+    }
   }
 }

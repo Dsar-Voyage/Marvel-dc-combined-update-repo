@@ -1,22 +1,30 @@
 {
   "Ural Mountains": {
-    "name": "Ural Mountains",
-    "basicInfo": "Ancient, weathered peaks of granite and quartz form a jagged spine through the cold heart of Eurasia, dividing the green European plains from the vast expanse of Siberia. Dense taiga forests of pine, spruce, and birch cloak the lower slopes under heavy gray skies and biting winds.",
-    "realm": "Earth",
-    "x": 4,
-    "y": 4,
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2f7b3106-176e-437d-8190-e0e5ec5d1414.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "Ural Mountains",
+    "components": {
+      "Region": {
+        "name": "Ural Mountains",
+        "basicInfo": "Ancient, weathered peaks of granite and quartz form a jagged spine through the cold heart of Eurasia, dividing the green European plains from the vast expanse of Siberia. Dense taiga forests of pine, spruce, and birch cloak the lower slopes under heavy gray skies and biting winds.",
+        "realm": "Earth",
+        "x": 4,
+        "y": 4,
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/2f7b3106-176e-437d-8190-e0e5ec5d1414.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 40
       }
-    },
-    "initialKnown": true
+    }
   }
 }

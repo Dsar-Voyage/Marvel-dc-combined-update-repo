@@ -1,197 +1,59 @@
 {
   "Reginald Vel Johnson High School": {
-    "x": -20,
-    "y": 22,
-    "name": "Reginald Vel Johnson High School",
-    "areas": {
-      "Cafeteria": {
-        "paths": [
-          "Central Hall",
-          "Athletic Field"
+    "id": "Reginald Vel Johnson High School",
+    "components": {
+      "Location": {
+        "x": -20,
+        "y": 22,
+        "name": "Reginald Vel Johnson High School",
+        "radius": 3,
+        "region": "Northwestern Suburban Corridor",
+        "factions": [],
+        "basicInfo": "A large Chicago public high school built from red brick, pale concrete, broad classroom wings, and tall rectangular windows around a busy central entrance. Asphalt parking lots, a football field, a practical gymnasium, buses, security staff, trophy cases, student posters, and crowded passing periods keep the campus grounded in ordinary teenage life even when superhuman secrets pass through its halls.\n\n## LAYOUT\nA large public high school — red brick, classroom wings, gymnasium, cafeteria, athletic field, and a parking lot where most of the social business happens. Bells govern the day absolutely. The principal's office is at the front and everyone knows the route.\n\n## WHO IS HERE\nStudents, teachers on a bell schedule, administrative staff who record attendance automatically, and coaches who notice absence faster than anyone. A small number of students have secrets and none of them are as good at hiding them as they think.\n\n## ACCESS\nStudents, staff, and signed-in visitors. Security is a front desk and a sign-in sheet. Leaving mid-period is noticed by a teacher, logged, and asked about the next day.\n\n## WHAT YOU CAN DO HERE\nLive a normal school day that costs something. Miss class and generate an automated call home. Watch a friend come apart in public. Use the school's rhythms as cover, or be caught by them. The administrative friction here is the primary cost of a secret identity.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nPrincipal Winslow tracks patterns of unexplained absences and damage, but does not start out knowing any student's secret identity. The school is vulnerable because it is public, predictable and important to several young heroes.\n\n## PEOPLE\n- Principal's Office: Principal Winslow.\n- Central Hall: William Clockwell, a student who notices too much.\n- Cafeteria: Amber Bennett and the lunch crowd.\n\n## HOOKS\n- A fight near the Athletic Field leaves a crater and a crowd of witnesses with phones.\n\n## SCHEDULE\nThis location runs a fixed timetable. See the world lore entry \"Reginald Vel Johnson High School — Weekly Schedule\" for the full weekly structure and apply it consistently: scheduled blocks happen whether or not the player attends, absence is noticed by the people whose job it is to notice, and the administrative consequence arrives later rather than immediately.\n\n## REGIONAL MAP PLACEMENT\nReginald Vel Johnson High School lies in Northwestern Suburban Corridor, on the map of Greater Chicago.",
+        "visualTags": [
+          "Chicago public school",
+          "red brick classroom wings",
+          "broad concrete entrance",
+          "yellow school buses",
+          "athletic field",
+          "crowded hallways",
+          "student posters",
+          "institutional fluorescent lighting"
         ],
-        "description": "A noisy cafeteria of long tables, serving counters, vending machines, bright ceiling panels and windows facing the athletic grounds. Every table belongs to a group that claimed it long ago, and sitting at the wrong one is noticed at once. Lunch monitors walk the aisles with radios while chairs scrape and trays clatter. Before the first bell the room fills with breakfast-program regulars, early bus riders and kids finishing homework due within the hour. The vending machine by the windows only takes a coin on the second try.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ea69b954-a49c-4689-8b66-ea9d8114b3f7.png"
-          }
-        }
-      },
-      "Gymnasium": {
-        "paths": [
-          "Central Hall",
-          "Athletic Field"
-        ],
-        "description": "Steel roof trusses, retractable bleachers, scoreboards, equipment cages and school-color banners rise over a polished basketball court. Faint old court lines show through the refinished floor, and sneakers squeak all day under the high ceiling. The coach's office window looks straight down the court, and absences are noticed there first.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/065ed0d6-37f8-4318-890f-86fec5e7c768.png"
-          }
-        }
-      },
-      "Classrooms": {
-        "paths": [
-          "Central Hall"
-        ],
-        "description": "Rows of practical classrooms hold whiteboards, aging desks, projector carts, tall windows and the accumulated clutter of active teachers and distracted students. Radiators clank under the windows. Attendance is taken every period, and an absence sets off an automated call home. The back row and the window seats fill first.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a736a606-ce0a-4d2f-8448-b4d607526508.png"
-          }
-        }
-      },
-      "Parking Lot": {
-        "paths": [
-          "Main Entrance",
-          "Athletic Field"
-        ],
-        "description": "An asphalt lot filled with staff cars, student vehicles, buses, painted lanes, security cameras and the exposed sightlines of a public campus. Yellow buses unload along the front loop while students gather around car hoods with stereos playing. Most of the school's social business happens out here. Every space has an unofficial owner.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/55a46d0d-57e1-4392-8d39-15cdcc3dfe20.png"
-          }
-        }
-      },
-      "Central Hall": {
-        "paths": [
-          "Main Entrance",
-          "Classrooms",
-          "Cafeteria",
-          "Gymnasium",
-          "Principal's Office"
-        ],
-        "description": "A broad fluorescent corridor lined with lockers, trophy cases, bulletin boards, classroom doors and intersecting streams of students between periods. Dented, stickered lockers run the length of both walls, and the trophy cases glow by the front doors. When the bell rings the hall fills in seconds: slamming locker doors, sneakers on waxed tile, a teacher in each doorway counting heads. It is the one place where nearly the whole school is visible at once. Four minutes later it is empty except for a hall monitor and someone running late.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/91a7847b-a4c8-4ca5-80b2-c73189214456.png"
-          }
-        }
-      },
-      "Main Entrance": {
-        "paths": [
-          "Central Hall",
-          "Parking Lot"
-        ],
-        "description": "Wide concrete steps rise to glass doors beneath the school name, framed by red brick, flagpoles, bicycle racks and a steady flow of buses and students. Flag ropes clank against the poles in the wind. Inside, a security desk with a sign-in sheet sees everyone who leaves mid-period, and notes it.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/551e79e1-0fce-4a0a-a16b-aa6d0e599ced.png"
-          }
-        }
-      },
-      "Athletic Field": {
-        "paths": [
-          "Cafeteria",
-          "Gymnasium",
-          "Parking Lot"
-        ],
-        "description": "Behind the school, a fenced football field and running track stretch under stadium lights, with aluminum bleachers, maintenance sheds and open Chicago sky. The rubber track has faded to a dull red, the turf is worn bare at each goal, and the press box is a plywood booth atop the home stands. After school, football, track and the marching band share it, each to a corner, whistles and drum cadences carrying over the lot. The far end by the sheds is out of sight of every school window, which is why students drift there.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5ed5642e-7adf-4230-993c-0b571b80d3ff.png"
-          }
-        }
-      },
-      "Principal's Office": {
-        "paths": [
-          "Central Hall"
-        ],
-        "description": "A compact administrative suite contains reception desks, attendance files, school photographs, security monitors and Principal Winslow's orderly private office. Students wait on plastic chairs across the counter while phones ring and the printer feeds out late passes. The chair nearest the inner door is always the last taken.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/d8a4fc1a-e787-47da-ba99-c7d8a2e6c940.png"
-          }
-        }
-      }
-    },
-    "radius": 3,
-    "region": "Northwestern Suburban Corridor",
-    "factions": [],
-    "basicInfo": "A large Chicago public high school built from red brick, pale concrete, broad classroom wings, and tall rectangular windows around a busy central entrance. Asphalt parking lots, a football field, a practical gymnasium, buses, security staff, trophy cases, student posters, and crowded passing periods keep the campus grounded in ordinary teenage life even when superhuman secrets pass through its halls.\n\n## LAYOUT\nA large public high school — red brick, classroom wings, gymnasium, cafeteria, athletic field, and a parking lot where most of the social business happens. Bells govern the day absolutely. The principal's office is at the front and everyone knows the route.\n\n## WHO IS HERE\nStudents, teachers on a bell schedule, administrative staff who record attendance automatically, and coaches who notice absence faster than anyone. A small number of students have secrets and none of them are as good at hiding them as they think.\n\n## ACCESS\nStudents, staff, and signed-in visitors. Security is a front desk and a sign-in sheet. Leaving mid-period is noticed by a teacher, logged, and asked about the next day.\n\n## WHAT YOU CAN DO HERE\nLive a normal school day that costs something. Miss class and generate an automated call home. Watch a friend come apart in public. Use the school's rhythms as cover, or be caught by them. The administrative friction here is the primary cost of a secret identity.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nPrincipal Winslow tracks patterns of unexplained absences and damage, but does not start out knowing any student's secret identity. The school is vulnerable because it is public, predictable and important to several young heroes.\n\n## PEOPLE\n- Principal's Office: Principal Winslow.\n- Central Hall: William Clockwell, a student who notices too much.\n- Cafeteria: Amber Bennett and the lunch crowd.\n\n## HOOKS\n- A fight near the Athletic Field leaves a crater and a crowd of witnesses with phones.\n\n## SCHEDULE\nThis location runs a fixed timetable. See the world lore entry \"Reginald Vel Johnson High School — Weekly Schedule\" for the full weekly structure and apply it consistently: scheduled blocks happen whether or not the player attends, absence is noticed by the people whose job it is to notice, and the administrative consequence arrives later rather than immediately.\n\n## REGIONAL MAP PLACEMENT\nReginald Vel Johnson High School lies in Northwestern Suburban Corridor, on the map of Greater Chicago.",
-    "visualTags": [
-      "Chicago public school",
-      "red brick classroom wings",
-      "broad concrete entrance",
-      "yellow school buses",
-      "athletic field",
-      "crowded hallways",
-      "student posters",
-      "institutional fluorescent lighting"
-    ],
-    "npcLevelRange": {
-      "min": 1,
-      "max": 15
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 1,
+          "max": 15
         },
-        "imageUrl": "legacy/location_images/4c0d8c70-f235-4c4c-8953-979e5c7b4ed2.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/4c0d8c70-f235-4c4c-8953-979e5c7b4ed2.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Cafeteria": true,
+          "Gymnasium": true,
+          "Classrooms": true,
+          "Parking Lot": true,
+          "Central Hall": true,
+          "Main Entrance": true,
+          "Athletic Field": true,
+          "Principal's Office": true
+        }
+      },
+      "Order": {
+        "order": 243
       }
-    },
-    "initialKnown": true
+    }
   }
 }

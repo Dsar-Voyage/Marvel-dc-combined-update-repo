@@ -1,15 +1,24 @@
 {
   "Gate Toss": {
-    "name": "Gate Toss",
-    "bonus": 14,
-    "cooldown": 16,
-    "description": "Use a portal edge to redirect a thrown object, attack line, or moving target from one angle into another. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Portal Walking"
+    "id": "Gate Toss",
+    "components": {
+      "Ability": {
+        "name": "Gate Toss",
+        "bonus": 14,
+        "cooldown": 16,
+        "description": "Use a portal edge to redirect a thrown object, attack line, or moving target from one angle into another. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Portal Walking"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 22
       }
-    ]
+    }
   }
 }

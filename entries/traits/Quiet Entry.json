@@ -1,40 +1,49 @@
 {
   "Quiet Entry": {
-    "name": "Quiet Entry",
-    "skills": [
-      {
-        "skill": "stealth",
-        "modifier": 8
+    "id": "Quiet Entry",
+    "components": {
+      "Trait": {
+        "name": "Quiet Entry",
+        "skills": [
+          {
+            "skill": "stealth",
+            "modifier": 8
+          },
+          {
+            "skill": "larceny",
+            "modifier": 5
+          },
+          {
+            "skill": "investigation",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "stamina"
+          },
+          {
+            "modifier": 5,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🤫 Practice has taught you to get into hostile places unannounced, whether the way in is stealth, a lock, a blind spot or plain patient timing.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "This supports stealth approaches for heroes, spies, thieves, investigators, and fugitives. It helps the character find quiet paths and avoid careless noise; it does not grant invisibility, teleportation, or automatic bypass of serious security."
       },
-      {
-        "skill": "larceny",
-        "modifier": 5
-      },
-      {
-        "skill": "investigation",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 195
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "stamina"
-      },
-      {
-        "modifier": 5,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🤫 Practice has taught you to get into hostile places unannounced, whether the way in is stealth, a lock, a blind spot or plain patient timing.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "This supports stealth approaches for heroes, spies, thieves, investigators, and fugitives. It helps the character find quiet paths and avoid careless noise; it does not grant invisibility, teleportation, or automatic bypass of serious security."
+    }
   }
 }

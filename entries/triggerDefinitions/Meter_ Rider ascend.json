@@ -1,43 +1,52 @@
 {
   "Meter: Rider ascend": {
-    "name": "Meter: Rider ascend",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "trkRider",
-        "operator": "greaterThanOrEqual",
-        "value": 60
+    "id": "Meter: Rider ascend",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Rider ascend",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "trkRider",
+            "operator": "greaterThanOrEqual",
+            "value": 60
+          },
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Spirit of Vengeance"
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkRiderUp",
+            "operator": "notEquals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Rider hunts alone now. Its host is Rider Unchained: play the state by its trait text from this scene on, with its danger visible, and show in this scene one concrete way back the player could take (restraint, grounding, someone they trust)."
+          },
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "Rider Unchained"
+          },
+          {
+            "type": "write-boolean",
+            "key": "trkRiderUp",
+            "operator": "set",
+            "value": true
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Spirit of Vengeance"
-      },
-      {
-        "type": "read-boolean",
-        "key": "trkRiderUp",
-        "operator": "notEquals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 795
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Rider hunts alone now. Its host is Rider Unchained: play the state by its trait text from this scene on, with its danger visible, and show in this scene one concrete way back the player could take (restraint, grounding, someone they trust)."
-      },
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "Rider Unchained"
-      },
-      {
-        "type": "write-boolean",
-        "key": "trkRiderUp",
-        "operator": "set",
-        "value": true
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

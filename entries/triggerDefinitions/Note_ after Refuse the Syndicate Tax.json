@@ -1,19 +1,28 @@
 {
   "Note: after Refuse the Syndicate Tax": {
-    "name": "Note: after Refuse the Syndicate Tax",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Refuse the Syndicate Tax"
+    "id": "Note: after Refuse the Syndicate Tax",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Note: after Refuse the Syndicate Tax",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Refuse the Syndicate Tax"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the crew's first run is over. Street crews know their name, bigger villains may pressure or recruit them, and hero teams have stopped treating them as background noise."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 727
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the crew's first run is over. Street crews know their name, bigger villains may pressure or recruit them, and hero teams have stopped treating them as background noise."
-      }
-    ]
+    }
   }
 }

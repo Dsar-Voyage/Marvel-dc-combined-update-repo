@@ -1,15 +1,24 @@
 {
   "Energy Intake": {
-    "name": "Energy Intake",
-    "bonus": 13,
-    "cooldown": 18,
-    "description": "Absorb incoming energy — beam, blast, electrical, plasma, or projected force — reducing its damage by drawing it into your reserves. Physical, magical, and kinetic-concussive attacks cannot be absorbed and hit with full effect.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Energy Absorption"
+    "id": "Energy Intake",
+    "components": {
+      "Ability": {
+        "name": "Energy Intake",
+        "bonus": 13,
+        "cooldown": 18,
+        "description": "Absorb incoming energy — beam, blast, electrical, plasma, or projected force — reducing its damage by drawing it into your reserves. Physical, magical, and kinetic-concussive attacks cannot be absorbed and hit with full effect.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Energy Absorption"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 282
       }
-    ]
+    }
   }
 }

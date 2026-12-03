@@ -1,0 +1,27 @@
+{
+  "mu_Sczy2": {
+    "id": "mu_Sczy2",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Necessary Catastrophe",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The major catastrophe network has been stopped, redirected, contained, or partially completed through the player’s deliberate choice. Not when the systems are still running and the player’s choice is still being weighed, or when the catastrophe is only threatened."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Necessary Catastrophe"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 216
+      }
+    }
+  }
+}

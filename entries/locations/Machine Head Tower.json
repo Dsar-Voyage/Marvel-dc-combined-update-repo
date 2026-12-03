@@ -1,181 +1,61 @@
 {
   "Machine Head Tower": {
-    "x": -12,
-    "y": 24,
-    "name": "Machine Head Tower",
-    "areas": {
-      "Street Lobby": {
-        "paths": [
-          "Executive Elevators",
-          "Security Center"
+    "id": "Machine Head Tower",
+    "components": {
+      "Location": {
+        "x": -12,
+        "y": 24,
+        "name": "Machine Head Tower",
+        "radius": 4,
+        "region": "Chicago Loop Core",
+        "factions": [
+          "Maggia",
+          "Intergang"
         ],
-        "description": "Black stone, mirrored glass, chrome security gates and a silent reception desk create the polished public face of the tower. Recessed white light falls three storeys onto a floor polished enough to reflect the guards, and turnstiles beep as staff badge through. The receptionists remember every face.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/7c4af8e9-463b-4c16-821b-bffd685230bb.png"
-          }
-        }
-      },
-      "Security Center": {
-        "paths": [
-          "Street Lobby",
-          "Criminal Operations Floor"
+        "basicInfo": "A black-glass Chicago skyscraper that projects legitimate executive wealth while functioning as the command center of a superhuman criminal empire. A polished lobby, private elevators, layered surveillance, armored offices, hidden transit systems, and a severe penthouse rise above the surrounding business district; after Titan's takeover, the tower remains the clearest symbol of who currently controls the city's organized underworld.\n\n## LAYOUT\nBlack glass, executive floors with genuine corporate function, and upper levels that are the operational center of Chicago's underworld. Sightlines from the top cover most of the city. Security is discreet and extensive.\n\n## WHO IS HERE\nCorporate staff who work for a holding company, security professionals, and Machine Head's own people. Retainers come and go. Everyone above a certain floor understands the actual business.\n\n## ACCESS\nCorporate reception for the legitimate side. Upper floors by invitation, and the invitation is a business decision. Machine Head receives anyone who might be useful and is precise about terms.\n\n## WHAT YOU CAN DO HERE\nTake a retainer. Negotiate with someone who honors agreements exactly as stated. Learn the shape of Chicago's criminal economy in one conversation. Refuse a job and find out that refusal is survivable and expensive.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe tower was built around Machine Head's predictive systems and Isotope's teleportation routes. Titan controls the operation now, but he works from the South Industrial Reach and needs Machine Head to keep the money and predictions running, so Machine Head still holds the Penthouse Office.\n\n## SECRET\nMachine Head keeps a ledger of every Chicago official he ever paid inside the Security Center's backup servers, as insurance against Titan. The clue: a server room that draws power but appears on no network diagram.\n\n## PEOPLE\n- Penthouse Office: Machine Head, precise about terms.\n- Isotope Transit Chamber: Isotope, who can move anyone anywhere in the city.\n\n## HOOKS\n- In Machine Head Retainer the first job is to deliver a package to Titan without opening it.\n\n## REGIONAL MAP PLACEMENT\nMachine Head Tower lies in Chicago Loop Core, on the map of Greater Chicago.",
+        "visualTags": [
+          "black glass skyscraper",
+          "Chicago financial district",
+          "armored executive floors",
+          "private elevators",
+          "criminal surveillance hub",
+          "severe penthouse office",
+          "teleportation chamber",
+          "rooftop landing zone"
         ],
-        "description": "Rows of monitors, armored doors, server racks and response-team stations coordinate surveillance across the building and surrounding blocks. The room is kept cold for the servers and dim for the screens, and operators speak in short codes over headsets. No feed is deleted without a signature from upstairs.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/f0e33404-402f-44c0-b74c-5a29a1e2c934.png"
-          }
-        }
-      },
-      "Penthouse Office": {
-        "paths": [
-          "Executive Elevators",
-          "Rooftop Landing Zone"
-        ],
-        "description": "A vast minimalist office overlooks Chicago through full-height glass, centered on a heavy desk, private bar, hidden defenses and the view of territory below. The floor is dark polished stone and the walls bare apart from a bank of screens showing markets and city feeds. Two chairs face the desk at a measured distance. Visitors arrive by private elevator, walked in by security. The light is the city itself, steel-blue by day and a field of streetlights after dark. The air vents are audible, and nobody sits until invited.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/1ceaa243-e2aa-44ae-8b1e-79dfda41048b.png"
-          }
-        }
-      },
-      "Executive Elevators": {
-        "paths": [
-          "Street Lobby",
-          "Criminal Operations Floor",
-          "Penthouse Office"
-        ],
-        "description": "This bank of restricted high-speed elevators uses biometric locks, hidden cameras and sealed service access to separate public floors from criminal operations. The cars are black lacquer under a thin strip of white light, with a palm reader instead of buttons. Security rides with every visitor and says nothing all the way up.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5597beb4-22c6-4c8b-8aeb-27f19a68bcc0.png"
-          }
-        }
-      },
-      "Rooftop Landing Zone": {
-        "paths": [
-          "Penthouse Office",
-          "Isotope Transit Chamber"
-        ],
-        "description": "A wind-lashed rooftop pad sits among antenna arrays, aircraft lights and the hard geometry of Chicago's skyline. A windsock that never hangs still snaps beside the faded yellow helipad markings, and beacons blink red all night. Ground crew use hand signals, because the wind swallows speech.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/6cab894d-4988-4d32-83cf-b165310adf5d.png"
-          }
-        }
-      },
-      "Isotope Transit Chamber": {
-        "paths": [
-          "Criminal Operations Floor",
-          "Rooftop Landing Zone"
-        ],
-        "description": "Inside this circular reinforced chamber are marked arrival zones, sensor arrays and scorched surfaces left by repeated teleportation traffic. Numbered circles are painted on the steel floor, and pallets and rolling crates wait at their edges for transfer. A glassed control booth overlooks the room, where a technician logs every arrival and departure. Overhead floods light it white, and the sensors chirp a rising tone before anything appears. Staff keep outside the painted lines without being told, and new hires learn the reason quickly.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/61af5550-1629-4936-a3cc-8fcb465ad7e1.png"
-          }
-        }
-      },
-      "Criminal Operations Floor": {
-        "paths": [
-          "Executive Elevators",
-          "Security Center",
-          "Isotope Transit Chamber"
-        ],
-        "description": "Dark offices, tactical screens, financial terminals, city maps, weapons storage and soundproof meeting rooms support the tower's underworld network. The open floor sits behind smoked-glass walls, with analysts at terminals under low blue light and a wall map of the city marked with coloured pins. Retainers wait on leather benches outside the meeting rooms, watched by cameras and by one another. Phones are answered on the first ring and in low voices. Some pins on the map have been moved recently, and the holes they left still show.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/b453394a-d31c-4f92-9387-c65d0cce68b6.png"
-          }
-        }
-      }
-    },
-    "radius": 4,
-    "region": "Chicago Loop Core",
-    "factions": [
-      "Maggia",
-      "Intergang"
-    ],
-    "basicInfo": "A black-glass Chicago skyscraper that projects legitimate executive wealth while functioning as the command center of a superhuman criminal empire. A polished lobby, private elevators, layered surveillance, armored offices, hidden transit systems, and a severe penthouse rise above the surrounding business district; after Titan's takeover, the tower remains the clearest symbol of who currently controls the city's organized underworld.\n\n## LAYOUT\nBlack glass, executive floors with genuine corporate function, and upper levels that are the operational center of Chicago's underworld. Sightlines from the top cover most of the city. Security is discreet and extensive.\n\n## WHO IS HERE\nCorporate staff who work for a holding company, security professionals, and Machine Head's own people. Retainers come and go. Everyone above a certain floor understands the actual business.\n\n## ACCESS\nCorporate reception for the legitimate side. Upper floors by invitation, and the invitation is a business decision. Machine Head receives anyone who might be useful and is precise about terms.\n\n## WHAT YOU CAN DO HERE\nTake a retainer. Negotiate with someone who honors agreements exactly as stated. Learn the shape of Chicago's criminal economy in one conversation. Refuse a job and find out that refusal is survivable and expensive.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe tower was built around Machine Head's predictive systems and Isotope's teleportation routes. Titan controls the operation now, but he works from the South Industrial Reach and needs Machine Head to keep the money and predictions running, so Machine Head still holds the Penthouse Office.\n\n## SECRET\nMachine Head keeps a ledger of every Chicago official he ever paid inside the Security Center's backup servers, as insurance against Titan. The clue: a server room that draws power but appears on no network diagram.\n\n## PEOPLE\n- Penthouse Office: Machine Head, precise about terms.\n- Isotope Transit Chamber: Isotope, who can move anyone anywhere in the city.\n\n## HOOKS\n- In Machine Head Retainer the first job is to deliver a package to Titan without opening it.\n\n## REGIONAL MAP PLACEMENT\nMachine Head Tower lies in Chicago Loop Core, on the map of Greater Chicago.",
-    "visualTags": [
-      "black glass skyscraper",
-      "Chicago financial district",
-      "armored executive floors",
-      "private elevators",
-      "criminal surveillance hub",
-      "severe penthouse office",
-      "teleportation chamber",
-      "rooftop landing zone"
-    ],
-    "npcLevelRange": {
-      "min": 1,
-      "max": 36
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 1,
+          "max": 36
         },
-        "imageUrl": "legacy/location_images/cf602b81-32af-460d-b0bd-fe26e1d9e682.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/cf602b81-32af-460d-b0bd-fe26e1d9e682.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Street Lobby": true,
+          "Security Center": true,
+          "Penthouse Office": true,
+          "Executive Elevators": true,
+          "Rooftop Landing Zone": true,
+          "Isotope Transit Chamber": true,
+          "Criminal Operations Floor": true
+        }
+      },
+      "Order": {
+        "order": 186
       }
-    },
-    "initialKnown": true
+    }
   }
 }

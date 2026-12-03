@@ -1,20 +1,29 @@
 {
   "chain/Xandarian Distress/The Orb's Vault": {
-    "name": "chain/Xandarian Distress/The Orb's Vault",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Xandarian Distress"
+    "id": "chain/Xandarian Distress/The Orb's Vault",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Xandarian Distress/The Orb's Vault",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Xandarian Distress"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Orb's Vault"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 383
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Orb's Vault"
-      }
-    ]
+    }
   }
 }

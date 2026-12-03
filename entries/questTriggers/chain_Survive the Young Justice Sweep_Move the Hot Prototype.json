@@ -1,20 +1,29 @@
 {
   "chain/Survive the Young Justice Sweep/Move the Hot Prototype": {
-    "name": "chain/Survive the Young Justice Sweep/Move the Hot Prototype",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Survive the Young Justice Sweep"
+    "id": "chain/Survive the Young Justice Sweep/Move the Hot Prototype",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Survive the Young Justice Sweep/Move the Hot Prototype",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Survive the Young Justice Sweep"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Move the Hot Prototype"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 355
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Move the Hot Prototype"
-      }
-    ]
+    }
   }
 }

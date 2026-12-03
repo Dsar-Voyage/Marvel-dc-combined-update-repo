@@ -1,20 +1,29 @@
 {
   "chain/Thanos Has Five/The Other Vultures": {
-    "name": "chain/Thanos Has Five/The Other Vultures",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Thanos Has Five"
+    "id": "chain/Thanos Has Five/The Other Vultures",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Thanos Has Five/The Other Vultures",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Thanos Has Five"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Other Vultures"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 389
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Other Vultures"
-      }
-    ]
+    }
   }
 }

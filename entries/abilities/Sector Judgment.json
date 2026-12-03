@@ -1,20 +1,29 @@
 {
   "Sector Judgment": {
-    "name": "Sector Judgment",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Shape a larger emerald construct sequence for pursuit, restraint, and decisive intervention the way a seasoned Lantern would.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Green Lantern Bearer"
+    "id": "Sector Judgment",
+    "components": {
+      "Ability": {
+        "name": "Sector Judgment",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Shape a larger emerald construct sequence for pursuit, restraint, and decisive intervention the way a seasoned Lantern would.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Green Lantern Bearer"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 506
       }
-    ]
+    }
   }
 }

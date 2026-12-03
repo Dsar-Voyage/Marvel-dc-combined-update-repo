@@ -1,22 +1,30 @@
 {
   "Arabian Empty Quarter": {
-    "name": "Arabian Empty Quarter",
-    "basicInfo": "Crescent dunes of red-gold sand, salt flats crusted in white brine, and bare limestone escarpments bake under a relentless desert sun and shimmering heat mirages. Pipeline corridors and guarded highway convoys cut straight across the gravel corridors between isolated gas rigs and oasis airfields. At night the sky turns freezing and crystalline while regional air patrols sweep the dunes with infrared sensors.",
-    "realm": "Earth",
-    "x": 2,
-    "y": 1,
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6f730a45-279a-4eec-8e3a-d541ed05e620.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "Arabian Empty Quarter",
+    "components": {
+      "Region": {
+        "name": "Arabian Empty Quarter",
+        "basicInfo": "Crescent dunes of red-gold sand, salt flats crusted in white brine, and bare limestone escarpments bake under a relentless desert sun and shimmering heat mirages. Pipeline corridors and guarded highway convoys cut straight across the gravel corridors between isolated gas rigs and oasis airfields. At night the sky turns freezing and crystalline while regional air patrols sweep the dunes with infrared sensors.",
+        "realm": "Earth",
+        "x": 2,
+        "y": 1,
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/6f730a45-279a-4eec-8e3a-d541ed05e620.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 110
       }
-    },
-    "initialKnown": true
+    }
   }
 }

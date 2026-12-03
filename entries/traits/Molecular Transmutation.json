@@ -1,62 +1,71 @@
 {
   "Molecular Transmutation": {
-    "name": "Molecular Transmutation",
-    "skills": [
-      {
-        "skill": "science",
-        "modifier": 5
+    "id": "Molecular Transmutation",
+    "components": {
+      "Trait": {
+        "name": "Molecular Transmutation",
+        "skills": [
+          {
+            "skill": "science",
+            "modifier": 5
+          },
+          {
+            "skill": "engineering",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          },
+          {
+            "skill": "chemistry",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Molecular Analysis",
+          "Inorganic Transmutation",
+          "Containment Field"
+        ],
+        "resources": [
+          {
+            "modifier": 12,
+            "resource": "focus"
+          },
+          {
+            "modifier": 15,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 3,
+            "attribute": "intellect"
+          },
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🔬 With scientific precision you analyze and rebuild inorganic matter directly, reconstructing materials, changing their composition, and releasing controlled nuclear energy.",
+        "resistances": [
+          "radiation"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "nullification",
+          "psychic"
+        ],
+        "traitNarrativeEffects": "Molecular Transmutation is powerful engineering at the smallest scale. Direct transmutation of living beings is prohibited without an explicitly earned, tightly gated ability. Complex materials require understanding, concentration, and time; unfamiliar biology, alien technology, unstable isotopes, and large volumes increase danger. Mistakes create contamination, collapse, radiation, or incomplete reconstruction rather than effortless miracles."
       },
-      {
-        "skill": "engineering",
-        "modifier": 5
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
-      },
-      {
-        "skill": "chemistry",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 852
       }
-    ],
-    "abilities": [
-      "Molecular Analysis",
-      "Inorganic Transmutation",
-      "Containment Field"
-    ],
-    "resources": [
-      {
-        "modifier": 12,
-        "resource": "focus"
-      },
-      {
-        "modifier": 15,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 3,
-        "attribute": "intellect"
-      },
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🔬 With scientific precision you analyze and rebuild inorganic matter directly, reconstructing materials, changing their composition, and releasing controlled nuclear energy.",
-    "resistances": [
-      "radiation"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "nullification",
-      "psychic"
-    ],
-    "traitNarrativeEffects": "Molecular Transmutation is powerful engineering at the smallest scale. Direct transmutation of living beings is prohibited without an explicitly earned, tightly gated ability. Complex materials require understanding, concentration, and time; unfamiliar biology, alien technology, unstable isotopes, and large volumes increase danger. Mistakes create contamination, collapse, radiation, or incomplete reconstruction rather than effortless miracles."
+    }
   }
 }

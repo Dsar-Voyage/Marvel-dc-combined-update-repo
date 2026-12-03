@@ -1,15 +1,24 @@
 {
   "Patron's Insight": {
-    "name": "Patron's Insight",
-    "bonus": 9,
-    "cooldown": 22,
-    "description": "Invoke deeper knowledge from the empowering source, accepting that the answer may carry obligation or judgment.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Divine Lightning Channeling"
+    "id": "Patron's Insight",
+    "components": {
+      "Ability": {
+        "name": "Patron's Insight",
+        "bonus": 9,
+        "cooldown": 22,
+        "description": "Invoke deeper knowledge from the empowering source, accepting that the answer may carry obligation or judgment.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Divine Lightning Channeling"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 580
       }
-    ]
+    }
   }
 }

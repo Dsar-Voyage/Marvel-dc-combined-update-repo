@@ -1,18 +1,27 @@
 {
   "__generated_quest_progress__/The Man in the Sweater": {
-    "name": "__generated_quest_progress__/The Man in the Sweater",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story",
-        "query": "Owen Reece, the Molecule Man, is safe from Doom's people, has gone with them by his own choice, or has been taken, and the player was there for it. Not while he is still behind his door or the Latverians are still only watching his street."
+    "id": "__generated_quest_progress__/The Man in the Sweater",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Man in the Sweater",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Owen Reece, the Molecule Man, is safe from Doom's people, has gone with them by his own choice, or has been taken, and the player was there for it. Not while he is still behind his door or the Latverians are still only watching his street."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Man in the Sweater"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 432
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-progress",
-        "questId": "The Man in the Sweater"
-      }
-    ]
+    }
   }
 }

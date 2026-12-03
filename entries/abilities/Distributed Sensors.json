@@ -1,15 +1,24 @@
 {
   "Distributed Sensors": {
-    "name": "Distributed Sensors",
-    "bonus": 13,
-    "cooldown": 16,
-    "description": "Combine cameras, microphones, scanners, and remote feeds into a unified situational picture.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Synthetic Body Network"
+    "id": "Distributed Sensors",
+    "components": {
+      "Ability": {
+        "name": "Distributed Sensors",
+        "bonus": 13,
+        "cooldown": 16,
+        "description": "Combine cameras, microphones, scanners, and remote feeds into a unified situational picture.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Synthetic Body Network"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 797
       }
-    ]
+    }
   }
 }

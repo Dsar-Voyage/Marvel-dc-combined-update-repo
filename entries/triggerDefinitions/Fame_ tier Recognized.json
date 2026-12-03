@@ -1,40 +1,49 @@
 {
   "Fame: tier Recognized": {
-    "name": "Fame: tier Recognized",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "fame",
-        "operator": "greaterThanOrEqual",
-        "value": 25
+    "id": "Fame: tier Recognized",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Fame: tier Recognized",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "fame",
+            "operator": "greaterThanOrEqual",
+            "value": 25
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Recognized"
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Notable"
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Prominent"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the player's name or look is now recognized in public. Strangers who follow the news may know them on sight and react to what they have heard."
+          },
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "Recognized"
+          }
+        ]
       },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Recognized"
-      },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Notable"
-      },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Prominent"
+      "Template": {},
+      "Order": {
+        "order": 743
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the player's name or look is now recognized in public. Strangers who follow the news may know them on sight and react to what they have heard."
-      },
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "Recognized"
-      }
-    ]
+    }
   }
 }

@@ -1,0 +1,27 @@
+{
+  "gbPlU66D": {
+    "id": "gbPlU66D",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Wakanda Stands",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Wakanda battle has resolved and the player has either held their assigned line or lost it, with consequences either way."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Wakanda Stands"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 135
+      }
+    }
+  }
+}

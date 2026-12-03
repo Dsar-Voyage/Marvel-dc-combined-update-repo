@@ -1,15 +1,24 @@
 {
   "Gravity Tug": {
-    "name": "Gravity Tug",
-    "bonus": 13,
-    "cooldown": 14,
-    "description": "Briefly alter local pull to drag, stumble, lift, or shift a target's balance out of its comfort zone.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gravity Control"
+    "id": "Gravity Tug",
+    "components": {
+      "Ability": {
+        "name": "Gravity Tug",
+        "bonus": 13,
+        "cooldown": 14,
+        "description": "Briefly alter local pull to drag, stumble, lift, or shift a target's balance out of its comfort zone.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gravity Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 120
       }
-    ]
+    }
   }
 }

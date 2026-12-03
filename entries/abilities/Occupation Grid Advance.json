@@ -1,15 +1,24 @@
 {
   "Occupation Grid Advance": {
-    "name": "Occupation Grid Advance",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Secure streets, portals, rooftops, and infrastructure in a systematic progression that supports supply and reinforcement rather than chasing isolated enemies.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Flaxan Dimensional War Doctrine"
+    "id": "Occupation Grid Advance",
+    "components": {
+      "Ability": {
+        "name": "Occupation Grid Advance",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Secure streets, portals, rooftops, and infrastructure in a systematic progression that supports supply and reinforcement rather than chasing isolated enemies.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Flaxan Dimensional War Doctrine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1034
       }
-    ]
+    }
   }
 }

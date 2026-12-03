@@ -1,53 +1,62 @@
 {
   "Meter: Speed dark": {
-    "name": "Meter: Speed dark",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Speed Force"
+    "id": "Meter: Speed dark",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Speed dark",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Speed Force"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "aster|ime (travel|jump)|ack in time|ush (past|harder)|ax(imum)? speed|peed Force|ibrat|[Pp]has"
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkSpeedDk",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-number",
+            "key": "trkSpeed",
+            "operator": "lessThanOrEqual",
+            "value": 80
+          },
+          {
+            "type": "action",
+            "query": "The speedster, by their own choice, overdraws the Speed Force: pushing past every safe limit, forcing time effects or time travel, phasing through matter at reckless speed, or ignoring mounting strain. Not when they run fast within their limits, carry someone to safety at a safe pace, or only talk about speed."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Speed Force pulls harder on the runner with this choice. Show it at the edges (lightning that lingers, a flicker, a second that goes missing), never as a number."
+          },
+          {
+            "type": "write-number",
+            "key": "trkSpeed",
+            "operator": "add",
+            "value": 20
+          },
+          {
+            "type": "write-boolean",
+            "key": "trkSpeedDk",
+            "operator": "set",
+            "value": true
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "aster|ime (travel|jump)|ack in time|ush (past|harder)|ax(imum)? speed|peed Force|ibrat|[Pp]has"
-      },
-      {
-        "type": "read-boolean",
-        "key": "trkSpeedDk",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-number",
-        "key": "trkSpeed",
-        "operator": "lessThanOrEqual",
-        "value": 80
-      },
-      {
-        "type": "action",
-        "query": "The speedster, by their own choice, overdraws the Speed Force: pushing past every safe limit, forcing time effects or time travel, phasing through matter at reckless speed, or ignoring mounting strain. Not when they run fast within their limits, carry someone to safety at a safe pace, or only talk about speed."
+      "Template": {},
+      "Order": {
+        "order": 799
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Speed Force pulls harder on the runner with this choice. Show it at the edges (lightning that lingers, a flicker, a second that goes missing), never as a number."
-      },
-      {
-        "type": "write-number",
-        "key": "trkSpeed",
-        "operator": "add",
-        "value": 20
-      },
-      {
-        "type": "write-boolean",
-        "key": "trkSpeedDk",
-        "operator": "set",
-        "value": true
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

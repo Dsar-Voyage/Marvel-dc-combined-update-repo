@@ -1,24 +1,33 @@
 {
   "Combo Call": {
-    "name": "Combo Call",
-    "bonus": 12,
-    "cooldown": 14,
-    "description": "Name the opening an ally can use and time your action around their capability instead of acting alone. Improves a cooperative setup, assist, rescue, or control move when the ally can plausibly follow through.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Team Tactician"
+    "id": "Combo Call",
+    "components": {
+      "Ability": {
+        "name": "Combo Call",
+        "bonus": 12,
+        "cooldown": 14,
+        "description": "Name the opening an ally can use and time your action around their capability instead of acting alone. Improves a cooperative setup, assist, rescue, or control move when the ally can plausibly follow through.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Team Tactician"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "leadership"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 15,
-        "variable": "leadership"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 51
       }
-    ]
+    }
   }
 }

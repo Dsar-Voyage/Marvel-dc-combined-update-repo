@@ -1,39 +1,48 @@
 {
   "Door: home dinosaurus_crisis": {
-    "name": "Door: home dinosaurus_crisis",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "party-realm",
-        "operator": "equals",
-        "value": "Greater Chicago"
+    "id": "Door: home dinosaurus_crisis",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Door: home dinosaurus_crisis",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-realm",
+            "operator": "equals",
+            "value": "Greater Chicago"
+          },
+          {
+            "type": "read-string",
+            "key": "activeArc",
+            "operator": "regex",
+            "value": "^(due|knock):dinosaurus_crisis$"
+          },
+          {
+            "type": "read-boolean",
+            "key": "crisisOK",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "lessThanOrEqual",
+            "value": 356
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "go:dinosaurus_crisis"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "activeArc",
-        "operator": "regex",
-        "value": "^(due|knock):dinosaurus_crisis$"
-      },
-      {
-        "type": "read-boolean",
-        "key": "crisisOK",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "lessThanOrEqual",
-        "value": 356
+      "Template": {},
+      "Order": {
+        "order": 269
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "go:dinosaurus_crisis"
-      }
-    ]
+    }
   }
 }

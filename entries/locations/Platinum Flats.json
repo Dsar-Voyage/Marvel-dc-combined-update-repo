@@ -1,163 +1,60 @@
 {
   "Platinum Flats": {
-    "x": 3.9,
-    "y": -15.4,
-    "name": "Platinum Flats",
-    "areas": {
-      "Luxury Mile": {
-        "paths": [
-          "Platinum Core",
-          "Media Promenade",
-          "Hill Estates",
-          "Platinum Security Operations"
+    "id": "Platinum Flats",
+    "components": {
+      "Location": {
+        "x": 3.9,
+        "y": -15.4,
+        "name": "Platinum Flats",
+        "radius": 1,
+        "region": "Southern California Superhuman Coast",
+        "factions": [
+          "Birds of Prey",
+          "LexCorp"
         ],
-        "description": "Boutiques, penthouses, exclusive clubs and social power expressed through immaculate surfaces line this corridor. Polished limestone runs past storefronts that each show a single dress or watch. Doormen open doors before anyone reaches them, and a downshifting sports car is the loudest sound. Window displays stay lit all night for almost nobody.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/b62c05c8-b958-490f-9524-aee2ef8ce2bb.png"
-          }
-        }
-      },
-      "Hill Estates": {
-        "paths": [
-          "Luxury Mile",
-          "Skyline Harbor"
+        "basicInfo": "A gleaming California city of luxury towers, private development, media polish, and aggressively curated urban style. Platinum Flats feels newer and more manufactured than many older cities, full of high-end districts, image-conscious wealth, and carefully engineered glamour that can hide just as much ruthlessness as decay hides elsewhere.\n\n## LAYOUT\nA gleaming planned city of luxury towers, private development, and curated public space. Everything is new, clean, and monitored. Streets are quiet because the population is smaller than the architecture implies.\n\n## WHO IS HERE\nWealthy residents, private security, service staff who commute from elsewhere, and technology firms that chose the city for its regulatory environment. Municipal government is small and closely aligned with developers.\n\n## ACCESS\nOpen but conspicuous — anyone who does not belong is identified quickly by private security rather than police. Private developments gate hard.\n\n## WHAT YOU CAN DO HERE\nInvestigate a company with municipal protection. Move through wealth that notices strangers. Find that the city's surveillance is privately owned and comprehensively integrated. Use money as the access mechanism, because nothing else works here.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nPlatinum Flats is built to look harmlessly glamorous, which makes it ideal for laundering influence and for crimes that prefer expensive lighting. The municipal government is small and answers to developers, and the largest of them is LexCorp, whose West Coast office sits in Platinum Core.\n\n## SECRET\nPlatinum Security Operations, run by a private contractor, feeds every city camera to a LexCorp server before the police see it. The Birds of Prey keep a quiet cell here to watch LexCorp and have tapped that feed. The clue is a two-second delay on the police monitors.\n\n## PEOPLE\nWealthy residents of the Hill Estates, private security patrols that stop anyone on foot, service staff who commute in by bus, and media executives on the Media Promenade.\n\n## HOOKS\n- A housekeeper on the Luxury Mile finds a recording device in her employer's study and does not know whose it is.\n- A LexCorp executive's yacht at Skyline Harbor is hosting a meeting nobody invited the press to.\n\n## REGIONAL MAP PLACEMENT\nPlatinum Flats lies in Southern California Superhuman Coast, on the world map of Earth.",
+        "visualTags": [
+          "luxury towers",
+          "coastal marina",
+          "glass promenades",
+          "designer storefronts",
+          "gated estates",
+          "high-end nightlife",
+          "polished skyline",
+          "california opulence"
         ],
-        "description": "A secluded rise of private compounds, gated drives and elevated living above the city built for people who prefer distance. White walls and clipped hedges follow the contour roads, every gate with an intercom, camera and guard hut. Sprinklers tick across the lawns at first light. From the top, the towers below look like a scale model of themselves.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/fc67c474-604f-4e42-87e1-aab8de4b2f14.png"
-          }
-        }
-      },
-      "Platinum Core": {
-        "paths": [
-          "Luxury Mile",
-          "Skyline Harbor",
-          "Media Promenade"
-        ],
-        "description": "A central district of polished towers, branded public space and architectural prestige designed to announce wealth immediately. White stone and gold-tinted glass ring plazas of sculpture and reflecting pools, where hidden speakers play birdsong. Guards in pale grey patrol in pairs. Every lamppost carries a camera dome, polished as often as the brass.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c0c5392c-7a20-4e71-be51-ca581c0b5955.png"
-          }
-        }
-      },
-      "Skyline Harbor": {
-        "paths": [
-          "Platinum Core",
-          "Media Promenade",
-          "Hill Estates"
-        ],
-        "description": "Private slips, marina towers and guarded commercial access face the sea along a clean modern waterfront. White yachts fill numbered berths beneath glass towers that turn gold in the late sun. Halyards tap against masts while a security launch idles by the breakwater. Most boats leave their slips a few times a year, and the crews polish them anyway.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/8cea962d-72cf-45ce-88e7-7d84e94756ae.png"
-          }
-        }
-      },
-      "Media Promenade": {
-        "paths": [
-          "Platinum Core",
-          "Luxury Mile",
-          "Skyline Harbor"
-        ],
-        "description": "A high-visibility strip of studios, event venues, red-carpet spaces and public narrative management. Logo walls, lighting rigs and roped press pens stand ready outside blank white venues. Camera shutters rattle in bursts whenever a car door opens. Between events, crews rehearse arrivals with stand-ins so the real ones go exactly to plan.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/7d40ead0-a70a-41c4-a014-aa2400705e2a.png"
-          }
-        }
-      },
-      "Platinum Security Operations": {
-        "paths": [
-          "Luxury Mile"
-        ],
-        "description": "This privately owned monitoring centre covers the entire city, integrated across every development. Municipal police request access and are usually granted it. Operators sit in tiers before a curved wall of feeds in a dim, cool room. Keyboards and low radio chatter are the only sounds. A visitor is usually on a monitor here before reaching the front desk.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Southern California Superhuman Coast",
-    "factions": [
-      "Birds of Prey",
-      "LexCorp"
-    ],
-    "basicInfo": "A gleaming California city of luxury towers, private development, media polish, and aggressively curated urban style. Platinum Flats feels newer and more manufactured than many older cities, full of high-end districts, image-conscious wealth, and carefully engineered glamour that can hide just as much ruthlessness as decay hides elsewhere.\n\n## LAYOUT\nA gleaming planned city of luxury towers, private development, and curated public space. Everything is new, clean, and monitored. Streets are quiet because the population is smaller than the architecture implies.\n\n## WHO IS HERE\nWealthy residents, private security, service staff who commute from elsewhere, and technology firms that chose the city for its regulatory environment. Municipal government is small and closely aligned with developers.\n\n## ACCESS\nOpen but conspicuous — anyone who does not belong is identified quickly by private security rather than police. Private developments gate hard.\n\n## WHAT YOU CAN DO HERE\nInvestigate a company with municipal protection. Move through wealth that notices strangers. Find that the city's surveillance is privately owned and comprehensively integrated. Use money as the access mechanism, because nothing else works here.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nPlatinum Flats is built to look harmlessly glamorous, which makes it ideal for laundering influence and for crimes that prefer expensive lighting. The municipal government is small and answers to developers, and the largest of them is LexCorp, whose West Coast office sits in Platinum Core.\n\n## SECRET\nPlatinum Security Operations, run by a private contractor, feeds every city camera to a LexCorp server before the police see it. The Birds of Prey keep a quiet cell here to watch LexCorp and have tapped that feed. The clue is a two-second delay on the police monitors.\n\n## PEOPLE\nWealthy residents of the Hill Estates, private security patrols that stop anyone on foot, service staff who commute in by bus, and media executives on the Media Promenade.\n\n## HOOKS\n- A housekeeper on the Luxury Mile finds a recording device in her employer's study and does not know whose it is.\n- A LexCorp executive's yacht at Skyline Harbor is hosting a meeting nobody invited the press to.\n\n## REGIONAL MAP PLACEMENT\nPlatinum Flats lies in Southern California Superhuman Coast, on the world map of Earth.",
-    "visualTags": [
-      "luxury towers",
-      "coastal marina",
-      "glass promenades",
-      "designer storefronts",
-      "gated estates",
-      "high-end nightlife",
-      "polished skyline",
-      "california opulence"
-    ],
-    "npcLevelRange": {
-      "min": 1,
-      "max": 38
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 1,
+          "max": 38
         },
-        "imageUrl": "legacy/location_images/cbf39032-010b-45a7-89fb-ad1fff8374ec.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/cbf39032-010b-45a7-89fb-ad1fff8374ec.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Luxury Mile": true,
+          "Hill Estates": true,
+          "Platinum Core": true,
+          "Skyline Harbor": true,
+          "Media Promenade": true,
+          "Platinum Security Operations": true
+        }
+      },
+      "Order": {
+        "order": 134
       }
-    },
-    "initialKnown": true
+    }
   }
 }

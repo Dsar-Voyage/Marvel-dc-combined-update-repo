@@ -1,54 +1,63 @@
 {
   "Religious Upbringing": {
-    "name": "Religious Upbringing",
-    "skills": [
-      {
-        "skill": "persuasion",
-        "modifier": 5
+    "id": "Religious Upbringing",
+    "components": {
+      "Trait": {
+        "name": "Religious Upbringing",
+        "skills": [
+          {
+            "skill": "persuasion",
+            "modifier": 5
+          },
+          {
+            "skill": "occult",
+            "modifier": 5
+          },
+          {
+            "skill": "leadership",
+            "modifier": 4
+          },
+          {
+            "skill": "theology",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          },
+          {
+            "modifier": 1,
+            "attribute": "presence"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "📿 Faith raised you, whether a strong religious tradition, a strict spiritual structure or a sacred cultural system, and it still frames the way you think about duty, temptation and purpose.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Prayer Beads",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Faith structured the years — services as calendar, scripture as reflex, community as safety net and surveillance in one. Show the deep grammar: moral questions arriving pre-framed, ritual as comfort under fire, guilt and grace as native categories. Whether they kept, lost, or remade the faith is the live wire. Sacred spaces and their keepers read them as one of their own, lapsed or not."
       },
-      {
-        "skill": "occult",
-        "modifier": 5
-      },
-      {
-        "skill": "leadership",
-        "modifier": 4
-      },
-      {
-        "skill": "theology",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 759
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      },
-      {
-        "modifier": 1,
-        "attribute": "presence"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "📿 Faith raised you, whether a strong religious tradition, a strict spiritual structure or a sacred cultural system, and it still frames the way you think about duty, temptation and purpose.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Prayer Beads",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Faith structured the years — services as calendar, scripture as reflex, community as safety net and surveillance in one. Show the deep grammar: moral questions arriving pre-framed, ritual as comfort under fire, guilt and grace as native categories. Whether they kept, lost, or remade the faith is the live wire. Sacred spaces and their keepers read them as one of their own, lapsed or not."
+    }
   }
 }

@@ -1,0 +1,27 @@
+{
+  "kk-y5Zkg": {
+    "id": "kk-y5Zkg",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Sentinel Network Node",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player's move on the Sentinel network node is over: the node is disrupted, destroyed, or deliberately allowed to operate, and the institutional response has been navigated. Not when the player has not yet reached the node or is still acting on it."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Sentinel Network Node"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 218
+      }
+    }
+  }
+}

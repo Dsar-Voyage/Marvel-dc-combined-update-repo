@@ -1,15 +1,24 @@
 {
   "Organ-Pressure Window": {
-    "name": "Organ-Pressure Window",
-    "bonus": 10,
-    "cooldown": 20,
-    "description": "Use accumulated observation and coordinated distraction to strike a vulnerable sensory, respiratory, equilibrium, or internal target at the moment it becomes accessible. It is not a universal instant-kill technique. Damage type: bludgeoning.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Coalition Anti-Viltrumite Doctrine"
+    "id": "Organ-Pressure Window",
+    "components": {
+      "Ability": {
+        "name": "Organ-Pressure Window",
+        "bonus": 10,
+        "cooldown": 20,
+        "description": "Use accumulated observation and coordinated distraction to strike a vulnerable sensory, respiratory, equilibrium, or internal target at the moment it becomes accessible. It is not a universal instant-kill technique. Damage type: bludgeoning.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Coalition Anti-Viltrumite Doctrine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 950
       }
-    ]
+    }
   }
 }

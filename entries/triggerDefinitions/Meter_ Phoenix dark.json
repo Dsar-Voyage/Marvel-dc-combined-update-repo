@@ -1,53 +1,62 @@
 {
   "Meter: Phoenix dark": {
-    "name": "Meter: Phoenix dark",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Phoenix Force"
+    "id": "Meter: Phoenix dark",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Phoenix dark",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Phoenix Force"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "nleash|ncinera|[Bb]urn|[Rr]age|blitera|nnihila|ull power|[Kk]ill|orldfire|shen|et (it|her|the) "
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkPhoenixDk",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-number",
+            "key": "trkPhoenix",
+            "operator": "lessThanOrEqual",
+            "value": 80
+          },
+          {
+            "type": "action",
+            "query": "The Phoenix Force host, by their own choice, lets the Phoenix loose: burning or destroying far past what the moment needs, acting from rage, grief or hunger for more power, or calling on Worldfire, Psychic Erasure or Ashen Rebirth. Not when they use the fire with control and in proportion, only threaten, defend someone at the scale the danger calls for, or only talk about the Phoenix."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Phoenix's pull on its host grows with this choice. Show it at the edges (heat without fuel, a gold glint, the fire answering a beat before the host decides), never as a number."
+          },
+          {
+            "type": "write-number",
+            "key": "trkPhoenix",
+            "operator": "add",
+            "value": 20
+          },
+          {
+            "type": "write-boolean",
+            "key": "trkPhoenixDk",
+            "operator": "set",
+            "value": true
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "nleash|ncinera|[Bb]urn|[Rr]age|blitera|nnihila|ull power|[Kk]ill|orldfire|shen|et (it|her|the) "
-      },
-      {
-        "type": "read-boolean",
-        "key": "trkPhoenixDk",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-number",
-        "key": "trkPhoenix",
-        "operator": "lessThanOrEqual",
-        "value": 80
-      },
-      {
-        "type": "action",
-        "query": "The Phoenix Force host, by their own choice, lets the Phoenix loose: burning or destroying far past what the moment needs, acting from rage, grief or hunger for more power, or calling on Worldfire, Psychic Erasure or Ashen Rebirth. Not when they use the fire with control and in proportion, only threaten, defend someone at the scale the danger calls for, or only talk about the Phoenix."
+      "Template": {},
+      "Order": {
+        "order": 777
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Phoenix's pull on its host grows with this choice. Show it at the edges (heat without fuel, a gold glint, the fire answering a beat before the host decides), never as a number."
-      },
-      {
-        "type": "write-number",
-        "key": "trkPhoenix",
-        "operator": "add",
-        "value": 20
-      },
-      {
-        "type": "write-boolean",
-        "key": "trkPhoenixDk",
-        "operator": "set",
-        "value": true
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

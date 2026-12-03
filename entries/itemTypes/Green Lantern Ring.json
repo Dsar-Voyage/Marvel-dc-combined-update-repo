@@ -1,23 +1,32 @@
 {
   "Green Lantern Ring": {
-    "name": "Green Lantern Ring",
-    "slot": "Accessory",
-    "bonuses": [
-      {
-        "type": "resource",
-        "value": 4,
-        "variable": "energy"
+    "id": "Green Lantern Ring",
+    "components": {
+      "ItemDefinition": {
+        "name": "Green Lantern Ring",
+        "slot": "Accessory",
+        "bonuses": [
+          {
+            "type": "resource",
+            "value": 4,
+            "variable": "energy"
+          },
+          {
+            "type": "resource",
+            "value": 4,
+            "variable": "focus"
+          }
+        ],
+        "category": "Accessory",
+        "description": "🟠 Legendary · A will-powered ring linked to the Green Lantern Corps. It can form hard-light constructs, project moment-to-moment shielding, sustain flight, translate languages, survive hostile space, and support rapid interstellar movement so long as the bearer has charge and the will to direct it.",
+        "mediaContent": "dsar-vh-v33-heroic",
+        "tier": "legendary",
+        "estimatedValue": 220000
       },
-      {
-        "type": "resource",
-        "value": 4,
-        "variable": "focus"
+      "Template": {},
+      "Order": {
+        "order": 164
       }
-    ],
-    "category": "Accessory",
-    "description": "🟠 Legendary · A will-powered ring linked to the Green Lantern Corps. It can form hard-light constructs, project moment-to-moment shielding, sustain flight, translate languages, survive hostile space, and support rapid interstellar movement so long as the bearer has charge and the will to direct it.",
-    "mediaContent": "dsar-vh-v33-heroic",
-    "tier": "legendary",
-    "estimatedValue": 220000
+    }
   }
 }

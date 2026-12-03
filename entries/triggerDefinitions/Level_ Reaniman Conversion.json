@@ -1,31 +1,40 @@
 {
   "Level: Reaniman Conversion": {
-    "name": "Level: Reaniman Conversion",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Reaniman Conversion"
+    "id": "Level: Reaniman Conversion",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Level: Reaniman Conversion",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "JFGVnqva"
+          },
+          {
+            "type": "player-level",
+            "operator": "lessThan",
+            "value": 5
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Seasoned Start — Level 10"
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-level",
+            "operator": "set",
+            "value": 5
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-level",
-        "operator": "lessThan",
-        "value": 5
-      },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Seasoned Start — Level 10"
+      "Template": {},
+      "Order": {
+        "order": 153
       }
-    ],
-    "effects": [
-      {
-        "type": "player-level",
-        "operator": "set",
-        "value": 5
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

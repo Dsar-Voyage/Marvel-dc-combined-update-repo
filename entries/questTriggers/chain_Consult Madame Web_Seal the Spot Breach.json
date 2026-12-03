@@ -1,20 +1,29 @@
 {
   "chain/Consult Madame Web/Seal the Spot Breach": {
-    "name": "chain/Consult Madame Web/Seal the Spot Breach",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Consult Madame Web"
+    "id": "chain/Consult Madame Web/Seal the Spot Breach",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Consult Madame Web/Seal the Spot Breach",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Consult Madame Web"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Seal the Spot Breach"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 365
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Seal the Spot Breach"
-      }
-    ]
+    }
   }
 }

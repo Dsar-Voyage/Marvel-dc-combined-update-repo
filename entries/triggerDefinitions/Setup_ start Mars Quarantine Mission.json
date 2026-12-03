@@ -1,44 +1,53 @@
 {
   "Setup: start Mars Quarantine Mission": {
-    "name": "Setup: start Mars Quarantine Mission",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "Mars Quarantine Mission"
+    "id": "Setup: start Mars Quarantine Mission",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start Mars Quarantine Mission",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "Mars Quarantine Mission"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "action"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|cosmic|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "dawn"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Investigate the silent Martian district"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 19
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "action"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|cosmic|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "dawn"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Investigate the silent Martian district"
-      }
-    ]
+    }
   }
 }

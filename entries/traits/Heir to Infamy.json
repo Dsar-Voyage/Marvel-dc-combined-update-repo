@@ -1,51 +1,60 @@
 {
   "Heir to Infamy": {
-    "name": "Heir to Infamy",
-    "skills": [
-      {
-        "skill": "leadership",
-        "modifier": 4
+    "id": "Heir to Infamy",
+    "components": {
+      "Trait": {
+        "name": "Heir to Infamy",
+        "skills": [
+          {
+            "skill": "leadership",
+            "modifier": 4
+          },
+          {
+            "skill": "intimidation",
+            "modifier": 4
+          },
+          {
+            "skill": "etiquette",
+            "modifier": 5
+          },
+          {
+            "skill": "politics",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "presence"
+          },
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [
+          "Average Civilian"
+        ],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "👑 You were raised in the house of a famous villain, a criminal dynasty or a feared ruler. People flinch at your name before you speak, and you have to decide what the inheritance means.\n\n🚫 Not with Average Civilian.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Show the name arriving first: fear, flattery, old enemies and loyalists testing the heir. Whether the character embraces, rejects or redefines the legacy is their choice. The lifestyle grants no throne, fortune, army, title or command over the family's followers; any canon parent is an NPC with their own will, and the player's backstory decides the connection.\n\nIf this character also holds Average Civilian, read one as what they were and the other as what they are now."
       },
-      {
-        "skill": "intimidation",
-        "modifier": 4
-      },
-      {
-        "skill": "etiquette",
-        "modifier": 5
-      },
-      {
-        "skill": "politics",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 1403
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "presence"
-      },
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [
-      "Average Civilian"
-    ],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "👑 You were raised in the house of a famous villain, a criminal dynasty or a feared ruler. People flinch at your name before you speak, and you have to decide what the inheritance means.\n\n🚫 Not with Average Civilian.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Show the name arriving first: fear, flattery, old enemies and loyalists testing the heir. Whether the character embraces, rejects or redefines the legacy is their choice. The lifestyle grants no throne, fortune, army, title or command over the family's followers; any canon parent is an NPC with their own will, and the player's backstory decides the connection.\n\nIf this character also holds Average Civilian, read one as what they were and the other as what they are now."
+    }
   }
 }

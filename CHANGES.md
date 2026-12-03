@@ -5,6 +5,66 @@ Each published update lists the sections and entries it changed, so you can copy
 
 ---
 
+## 12.03 — Fights That Fight Back (2026-12-03)
+
+Smarter fights, calmer conversations, a world clock that keeps up with the story, and the world moved onto Voyage's
+new engine (v38). Built from your reports and comments since 12.01.
+Machine list: [`releases/12.03.changes.md`](releases/12.03.changes.md).
+
+**Repository layout change:** Voyage moved every world to engine v38 on 2026-12-02, so this release is the first one
+written in the v38 layout (records as entities, keyed by id; see the [README](README.md) and the
+[UPDATE_GUIDE](UPDATE_GUIDE.md)). The machine list compares each record's content with 12.01, so a record that only
+changed form is not listed. Records that v38 rewrote on its own still show up: names in links became ids (abilities
+and traits that require a race or skill, NPC home locations, region realms), location `areas` became a list of the
+area records, and world lore entries carry their `name`. Those are engine changes, not new content.
+
+**What changed and why**
+- **Enemies fight like they mean it** (`aiInstructions`: `generateNPCIntents`; `gameModes`: all 11): enemy moves are
+  now combat only. Out of a fight the list is empty and the narrator plays everyone. Four hard rules come first: no
+  more than two hostiles attack the player in one turn, every attack carries a damage type, the player's own
+  companions, crew and goons never hit the player, and an order to wreck an object hits the object, not a person.
+  Then targeting, matchups and counters, and a clean end to the fight.
+- **Talking stays talking** (`aiInstructions`: `generateStory` "Marvel DC Social Play", `generateActionInfo`): a
+  successful persuasion or bluff always pays off, a success is never turned against the player, and hostility stays
+  with the people actually involved. Each game mode's social flavor moved into a "People in This Mode" part of its
+  narrator text; Dsar's two modes keep their attitude there.
+- **Training is training** (`aiInstructions`: `generateActionInfo`, `generateNPCIntents`; `triggerDefinitions`:
+  `Turn: watch`, `Clock: Skip`, `Clock: Sleep`): spars, drills, Danger Room sessions and friendly bouts pull
+  every blow both ways, and a skip or sleep right after training is no longer held as if a fight had just ended. A
+  real fight still hurts and still holds them for about three turns.
+- **Finishing a downed foe** (`triggerDefinitions`: new `Combat: finishing blow` and `Combat: downed watch`,
+  `Combat: turning points`; `aiInstructions`: `generateActionInfo`): "I end him.", "I end the mugger.", "I end <name>.",
+  "stab him to end <name>" and "end <name>'s life" kill a foe the story shows down and helpless (pinned, subdued,
+  face down, crawling, bound, out cold), even on a Failure roll, and the foe stays dead. The pick is the downed foe:
+  never a companion, an officer or a bystander standing by. Thanks to report 547F8AFCC9 (M.O.D.O.K. survived "I stab
+  him to end modok") and SunSoifong.
+- **The clock keeps up** (`triggerDefinitions`: new `Clock: opening time` and `Clock: settle in awake`,
+  `Clock: Time Line Note`, `Clock: native sync`, `Clock: Night Catch-up`, `Clock: Sleep [asked]`, `Almanac: day`): the
+  clock starts at the time the opening shows, every turn ends with the current time (skips included), after midnight
+  the time line shows the new date, checking in or heading to your quarters is not sleep, and a sleep asked in another
+  language counts (thanks Nich1b0tsu).
+- **Smoother trips and starts** (`triggerDefinitions`: new `Setup: opening place`, the travel and door triggers;
+  `locations`: Hall of Justice): a Write Your Own opening starts at the place it is set in, a portal or the Bifrost
+  lands you there the same turn, a trip "from A to B" ends at B, and the Hall of Justice is in Washington, D.C.,
+  about three hours from New York by train.
+- **Quests finish on results** (`storySettings`: quest generation guidance; `quests`: The First Thread and others):
+  objectives complete when the meeting, handoff or answer happens on screen, never on arrival or on asking.
+- **The Viltrum war waits for you** (`narrativeEvents`: War of the Two Empires, Zod Invades Viltrum and their
+  follow-ups; `triggerDefinitions`: `Arc: hub two_empires`): the call to arms comes once you are on Viltrum.
+- **Engine v38** (`heroesVersion`, `compatibilityRevision`; every record section): the world was converted to v38
+  and its own systems (travel, the clock, training, the almanac, bonds, realms, Mutant characters) were checked
+  against it in live games. Most of the race, power, handoff, level and travel triggers in the machine list changed
+  only because their conditions now name traits and places by v38 id.
+- **Images:** none changed.
+
+**What to copy**
+
+Start a new game: this update changes over a hundred triggers, the NPC intent and story rules, and every game mode.
+For a running save, turn on **Game → Advanced → "Auto-update world settings"** to pick up the narrator rules and text;
+triggers don't update that way (see the UPDATE_GUIDE).
+
+---
+
 ## 12.01 — The Rebalance (2026-12-01)
 
 A full rebalance built from your comments since 11.30, plus the fixes found along the way.

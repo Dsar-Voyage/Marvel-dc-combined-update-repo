@@ -1,25 +1,34 @@
 {
   "Dread Mandate": {
-    "name": "Dread Mandate",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Fuse commanding presence with weaponized fear so your words land like a sentence already passed and a punishment already on the way.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Command Voice"
+    "id": "Dread Mandate",
+    "components": {
+      "Ability": {
+        "name": "Dread Mandate",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Fuse commanding presence with weaponized fear so your words land like a sentence already passed and a punishment already on the way.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Command Voice"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Yellow Ring Bearer"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "intimidation"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Yellow Ring Bearer"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "intimidation"
+      "Template": {},
+      "Order": {
+        "order": 281
       }
-    ]
+    }
   }
 }

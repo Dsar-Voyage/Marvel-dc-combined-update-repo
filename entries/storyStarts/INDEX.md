@@ -1,4 +1,4 @@
-# storyStarts: 86 entries (12.01)
+# storyStarts: 86 entries (12.03)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -12,7 +12,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Belle Reve Contract Intake | `Belle Reve Contract Intake` | [Belle Reve Contract Intake.json](<Belle Reve Contract Intake.json>) |
 | Bleecker Street Afternoon | `Bleecker Street Afternoon` | [Bleecker Street Afternoon.json](<Bleecker Street Afternoon.json>) |
 | Champions Community Day | `Champions Community Day` | [Champions Community Day.json](<Champions Community Day.json>) |
-| Coalition of Planets | `Coalition of Planets` | [Coalition of Planets.json](<Coalition of Planets.json>) |
+| Coalition of Planets | `2UvTMG7l` | [2UvTMG7l.json](<2UvTMG7l.json>) |
 | Corporate Power Play | `Corporate Power Play` | [Corporate Power Play.json](<Corporate Power Play.json>) |
 | Crew Wanted at Starjammer Docks | `Crew Wanted at Starjammer Docks` | [Crew Wanted at Starjammer Docks.json](<Crew Wanted at Starjammer Docks.json>) |
 | Crime Family Underboss | `Crime Family Underboss` | [Crime Family Underboss.json](<Crime Family Underboss.json>) |
@@ -55,7 +55,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Power Awakening | `Power Awakening` | [Power Awakening.json](<Power Awakening.json>) |
 | Power Broker Evaluation | `Power Broker Evaluation` | [Power Broker Evaluation.json](<Power Broker Evaluation.json>) |
 | Quiet Council Crisis | `Quiet Council Crisis` | [Quiet Council Crisis.json](<Quiet Council Crisis.json>) |
-| Reginald Vel Johnson High School | `Reginald Vel Johnson High School` | [Reginald Vel Johnson High School.json](<Reginald Vel Johnson High School.json>) |
+| Reginald Vel Johnson High School | `y8BsERCr` | [y8BsERCr.json](<y8BsERCr.json>) |
 | S.H.I.E.L.D. Probationary Agent | `S.H.I.E.L.D. Probationary Agent` | [S.H.I.E.L.D. Probationary Agent.json](<S.H.I.E.L.D. Probationary Agent.json>) |
 | S.T.A.R. Labs After Hours | `S.T.A.R. Labs After Hours` | [S.T.A.R. Labs After Hours.json](<S.T.A.R. Labs After Hours.json>) |
 | Sanctuary at Nanda Parbat | `Sanctuary at Nanda Parbat` | [Sanctuary at Nanda Parbat.json](<Sanctuary at Nanda Parbat.json>) |

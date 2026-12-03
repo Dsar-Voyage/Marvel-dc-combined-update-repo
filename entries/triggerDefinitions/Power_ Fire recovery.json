@@ -1,31 +1,40 @@
 {
   "Power: Fire recovery": {
-    "name": "Power: Fire recovery",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "weakFire",
-        "operator": "equals",
-        "value": true
+    "id": "Power: Fire recovery",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Power: Fire recovery",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "weakFire",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "story",
+            "query": "The fire threatening the Martian player character has been put out or left behind."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the fire is out or behind them; the Martian character's control returns."
+          },
+          {
+            "type": "write-boolean",
+            "key": "weakFire",
+            "operator": "set",
+            "value": false
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "story",
-        "query": "The fire threatening the Martian player character has been put out or left behind."
+      "Template": {},
+      "Order": {
+        "order": 769
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the fire is out or behind them; the Martian character's control returns."
-      },
-      {
-        "type": "write-boolean",
-        "key": "weakFire",
-        "operator": "set",
-        "value": false
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

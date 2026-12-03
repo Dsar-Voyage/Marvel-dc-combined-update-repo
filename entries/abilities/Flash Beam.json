@@ -1,15 +1,24 @@
 {
   "Flash Beam": {
-    "name": "Flash Beam",
-    "bonus": 13,
-    "cooldown": 14,
-    "description": "Project a bright focused line of light for offense, dazzle, signaling, or sudden battlefield disruption.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Light Control"
+    "id": "Flash Beam",
+    "components": {
+      "Ability": {
+        "name": "Flash Beam",
+        "bonus": 13,
+        "cooldown": 14,
+        "description": "Project a bright focused line of light for offense, dazzle, signaling, or sudden battlefield disruption.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Light Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 57
       }
-    ]
+    }
   }
 }

@@ -1,54 +1,63 @@
 {
   "Resume: vin_ne_frontline": {
-    "name": "Resume: vin_ne_frontline",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "vin_ne_frontline",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: vin_ne_frontline",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: vin_ne_frontline",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "vin_ne_frontline",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "vin_ne_frontline"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_vin_ne_frontline",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Viltrumite War Front\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "vin_ne_frontline"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_vin_ne_frontline",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "vin_ne_frontline"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_vin_ne_frontline",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 567
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Viltrumite War Front\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "vin_ne_frontline"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_vin_ne_frontline",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

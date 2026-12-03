@@ -1,165 +1,59 @@
 {
   "Castle Doom": {
-    "x": -20.9,
-    "y": -3.1,
-    "name": "Castle Doom",
-    "areas": {
-      "Iron Gate Court": {
-        "paths": [
-          "Throne Wing",
-          "War Lab Tower",
-          "Lower Catacombs"
+    "id": "Castle Doom",
+    "components": {
+      "Location": {
+        "x": -20.9,
+        "y": -3.1,
+        "name": "Castle Doom",
+        "radius": 1,
+        "region": "Central European Sovereign Belt",
+        "factions": [
+          "Latverian State"
         ],
-        "description": "A fortified outer court of armored doors, stone terraces, military presence and the first performance of state intimidation. Visitors enter through an arch of black iron bars that slide back on motors and shut behind them with a clang. Cobbled terraces climb toward the castle doors past guards in green and grey, under gun turrets and sensor domes set into the old walls. The castle's shadow covers the court for much of the day. Petitioners wait on stone benches for a clerk to call them in, all facing the doors.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/92185421-e1de-4e59-ab4b-51c0759e3f72.png"
-          }
-        }
-      },
-      "Throne Wing": {
-        "paths": [
-          "Iron Gate Court",
-          "Private Study",
-          "War Lab Tower"
+        "basicInfo": "A looming mountain fortress above Latveria, combining royal authority, advanced laboratories, weapon systems, old stone grandeur, and the personal will of absolute rule. Castle Doom is both residence and machine: an architectural declaration that intellect, sovereignty, and intimidation should all live under one roof.\n\n## LAYOUT\nA mountain fortress above Latveria — throne wing, private study, war lab tower, vault gallery, iron gate court for petitioners, and lower catacombs. Royal architecture and advanced laboratory occupy the same structure without apology.\n\n## WHO IS HERE\nDoom, or a Doombot, and the household and technical staff who serve either without distinguishing. Petitioners wait in the gate court. The vault gallery holds acquisitions with histories.\n\n## ACCESS\nInvitation or summons. Safe conduct offered here is honored exactly. Uninvited entry is possible for the extremely capable and is the definition of a diplomatic incident.\n\n## WHAT YOU CAN DO HERE\nMeet a head of state who is precise about terms and does not repeat himself. Access technology and artefacts held nowhere else. Petition and be answered. Discover you spoke to a Doombot and cannot prove which.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nCastle Doom is designed to turn paranoia into architecture; every room assumes power will be contested. Doctor Doom receives petitioners in the Iron Gate Court and honors safe conduct exactly. Staff serve him or a Doombot without distinguishing.\n\n## SECRET\nOne artifact in the Vault Gallery is a relic taken from Mount Wundagore's High Chapel. Its theft is what woke the mountain, and a Darkhold cult wants it back. The gallery's catalog lists it as \"stone, origin local.\"\n\n## PEOPLE\n- Throne Wing and Private Study: Doctor Doom, when he is here, and his ministers.\n- War Lab Tower: technicians who never discuss their work, even with each other.\n- Iron Gate Court: petitioners waiting days for an answer.\n- Lower Catacombs: guards, and the servants' route to the castle's lower vaults.\n\n## HOOKS\n- A petitioner is offered advancement with strings attached.\n- A household servant's name vanishes from the roster.\n- A visitor cannot prove whether they spoke to Doom or a Doombot.\n\n## REGIONAL MAP PLACEMENT\nCastle Doom lies in Central European Sovereign Belt, on the world map of Earth.",
+        "visualTags": [
+          "mountain fortress",
+          "iron gate court",
+          "gothic-tech tower",
+          "stone throne hall",
+          "storm-lit battlements",
+          "hidden catacombs",
+          "royal laboratory",
+          "castle silhouette"
         ],
-        "description": "A ceremonial-political interior of audience halls, command chambers and royal spaces designed to make dissent feel physically small. A green runner crosses a long grey hall lit by tall narrow windows toward a high iron throne, and every footstep echoes. Armoured guards line the walls. Visitors stop at a brass line in the floor, well short of the dais.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/932187f3-fa7c-41cb-b8d4-eaad18783098.png"
-          }
-        }
-      },
-      "Private Study": {
-        "paths": [
-          "Throne Wing",
-          "Vault Gallery",
-          "Lower Catacombs"
-        ],
-        "description": "Shelves of old volumes climb to the ceiling in a severe intellectual chamber of records, strategy boards, scientific drafts and the isolated mind at the center of the castle. A dark desk lies buried in schematics, lit by the fire and the blue glow of screens, and a clock ticks on the mantel. The chessboard by the window always has a game in progress.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/50b71736-2697-4626-b83e-3ecd10ccd815.png"
-          }
-        }
-      },
-      "Vault Gallery": {
-        "paths": [
-          "Private Study",
-          "Lower Catacombs"
-        ],
-        "description": "A secured hall of relics, prototypes, state treasures and dangerous objects too valuable or risky to leave elsewhere. Glass cases on stone plinths run the length of a dark gallery, each under its own narrow spotlight, and a faint tone rises when anyone steps too near. Brass plates record where and when each piece was acquired, but never from whom.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/66fc8577-cd6c-4414-ac8f-7381787c02ca.png"
-          }
-        }
-      },
-      "War Lab Tower": {
-        "paths": [
-          "Iron Gate Court",
-          "Throne Wing",
-          "Lower Catacombs"
-        ],
-        "description": "Inside an old stone shell rises a vertical research and weapons tower of machine platforms, energy systems and controlled scientific ambition. Steel decks ride whining lifts up a shaft lit green by the power core below, and technicians in grey coveralls work on armour and robotics at every level. Its medieval windows are filled with sensor glass.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/560f6beb-ac2d-40f8-b622-cd28defcf1b5.png"
-          }
-        }
-      },
-      "Lower Catacombs": {
-        "paths": [
-          "Iron Gate Court",
-          "War Lab Tower",
-          "Private Study",
-          "Vault Gallery"
-        ],
-        "description": "Medieval vaults of rough stone carry modern cables and bare bulbs through a hidden understructure of tunnels, prison cells, old foundations and contingencies built for betrayal and siege. Steel doors are set into arches built for wooden ones. Water drips and machinery rumbles somewhere overhead. A few passages end in walls newer than the stone around them.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ffb65694-1734-428a-8801-4b9610ea89ce.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Central European Sovereign Belt",
-    "factions": [
-      "Latverian State"
-    ],
-    "basicInfo": "A looming mountain fortress above Latveria, combining royal authority, advanced laboratories, weapon systems, old stone grandeur, and the personal will of absolute rule. Castle Doom is both residence and machine: an architectural declaration that intellect, sovereignty, and intimidation should all live under one roof.\n\n## LAYOUT\nA mountain fortress above Latveria — throne wing, private study, war lab tower, vault gallery, iron gate court for petitioners, and lower catacombs. Royal architecture and advanced laboratory occupy the same structure without apology.\n\n## WHO IS HERE\nDoom, or a Doombot, and the household and technical staff who serve either without distinguishing. Petitioners wait in the gate court. The vault gallery holds acquisitions with histories.\n\n## ACCESS\nInvitation or summons. Safe conduct offered here is honored exactly. Uninvited entry is possible for the extremely capable and is the definition of a diplomatic incident.\n\n## WHAT YOU CAN DO HERE\nMeet a head of state who is precise about terms and does not repeat himself. Access technology and artefacts held nowhere else. Petition and be answered. Discover you spoke to a Doombot and cannot prove which.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nCastle Doom is designed to turn paranoia into architecture; every room assumes power will be contested. Doctor Doom receives petitioners in the Iron Gate Court and honors safe conduct exactly. Staff serve him or a Doombot without distinguishing.\n\n## SECRET\nOne artifact in the Vault Gallery is a relic taken from Mount Wundagore's High Chapel. Its theft is what woke the mountain, and a Darkhold cult wants it back. The gallery's catalog lists it as \"stone, origin local.\"\n\n## PEOPLE\n- Throne Wing and Private Study: Doctor Doom, when he is here, and his ministers.\n- War Lab Tower: technicians who never discuss their work, even with each other.\n- Iron Gate Court: petitioners waiting days for an answer.\n- Lower Catacombs: guards, and the servants' route to the castle's lower vaults.\n\n## HOOKS\n- A petitioner is offered advancement with strings attached.\n- A household servant's name vanishes from the roster.\n- A visitor cannot prove whether they spoke to Doom or a Doombot.\n\n## REGIONAL MAP PLACEMENT\nCastle Doom lies in Central European Sovereign Belt, on the world map of Earth.",
-    "visualTags": [
-      "mountain fortress",
-      "iron gate court",
-      "gothic-tech tower",
-      "stone throne hall",
-      "storm-lit battlements",
-      "hidden catacombs",
-      "royal laboratory",
-      "castle silhouette"
-    ],
-    "npcLevelRange": {
-      "min": 7,
-      "max": 42
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 7,
+          "max": 42
         },
-        "imageUrl": "legacy/location_images/76376813-3060-43f7-9522-42c28dce189e.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/76376813-3060-43f7-9522-42c28dce189e.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Iron Gate Court": true,
+          "Throne Wing": true,
+          "Private Study": true,
+          "Vault Gallery": true,
+          "War Lab Tower": true,
+          "Lower Catacombs": true
+        }
+      },
+      "Order": {
+        "order": 69
       }
-    },
-    "initialKnown": true
+    }
   }
 }

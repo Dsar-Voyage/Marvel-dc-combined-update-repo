@@ -1,21 +1,30 @@
 {
   "Travel: way wayOrbit [Gravity Control]": {
-    "name": "Travel: way wayOrbit [Gravity Control]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Gravity Control"
+    "id": "Travel: way wayOrbit [Gravity Control]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayOrbit [Gravity Control]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Gravity Control"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayOrbit",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 918
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayOrbit",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

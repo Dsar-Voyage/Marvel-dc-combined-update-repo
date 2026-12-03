@@ -1,54 +1,63 @@
 {
   "Resume: inv_ne_coalition_first_contact": {
-    "name": "Resume: inv_ne_coalition_first_contact",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "inv_ne_coalition_first_contact",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: inv_ne_coalition_first_contact",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: inv_ne_coalition_first_contact",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "inv_ne_coalition_first_contact",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "inv_ne_coalition_first_contact"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_inv_ne_coalition_first_contact",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Coalition First Contact\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "inv_ne_coalition_first_contact"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_inv_ne_coalition_first_contact",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "inv_ne_coalition_first_contact"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_inv_ne_coalition_first_contact",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 524
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Coalition First Contact\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "inv_ne_coalition_first_contact"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_inv_ne_coalition_first_contact",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

@@ -1,4 +1,4 @@
-# abilities: 1154 entries (12.01)
+# abilities: 1154 entries (12.03)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 

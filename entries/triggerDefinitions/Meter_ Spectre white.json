@@ -1,37 +1,46 @@
 {
   "Meter: Spectre white": {
-    "name": "Meter: Spectre white",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Spectre Host"
+    "id": "Meter: Spectre white",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Spectre white",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Spectre Host"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Mm]erc(y|if)|[Ss]par(e|ing)|orgiv|ardon|estrain|old(ing)? back|isten|roportion|[Pp]ray|[Rr]est"
+          },
+          {
+            "type": "read-number",
+            "key": "trkSpectre",
+            "operator": "greaterThanOrEqual",
+            "value": 10
+          },
+          {
+            "type": "action",
+            "query": "The Spectre's host deliberately chooses conscience over the Spirit: mercy, forgiveness, listening before judging, a proportionate verdict, or rest and prayer. Not when the mercy is a trick, or they only say they will spare someone."
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "trkSpectre",
+            "operator": "subtract",
+            "value": 10
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "[Mm]erc(y|if)|[Ss]par(e|ing)|orgiv|ardon|estrain|old(ing)? back|isten|roportion|[Pp]ray|[Rr]est"
-      },
-      {
-        "type": "read-number",
-        "key": "trkSpectre",
-        "operator": "greaterThanOrEqual",
-        "value": 10
-      },
-      {
-        "type": "action",
-        "query": "The Spectre's host deliberately chooses conscience over the Spirit: mercy, forgiveness, listening before judging, a proportionate verdict, or rest and prayer. Not when the mercy is a trick, or they only say they will spare someone."
+      "Template": {},
+      "Order": {
+        "order": 791
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "trkSpectre",
-        "operator": "subtract",
-        "value": 10
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

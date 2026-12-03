@@ -1,15 +1,24 @@
 {
   "Swarm Screen": {
-    "name": "Swarm Screen",
-    "bonus": 9,
-    "cooldown": 20,
-    "description": "Interpose a bounded mass of hive bodies to block sight, projectiles, or pursuit.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Sequid Hive-Mind"
+    "id": "Swarm Screen",
+    "components": {
+      "Ability": {
+        "name": "Swarm Screen",
+        "bonus": 9,
+        "cooldown": 20,
+        "description": "Interpose a bounded mass of hive bodies to block sight, projectiles, or pursuit.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Sequid Hive-Mind"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 242
       }
-    ]
+    }
   }
 }

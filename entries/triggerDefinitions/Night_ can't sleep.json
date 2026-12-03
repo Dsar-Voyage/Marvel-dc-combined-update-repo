@@ -1,19 +1,28 @@
 {
   "Night: can't sleep": {
-    "name": "Night: can't sleep",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "(can't|cannot|can not|couldn't|unable to|not able to) (get to |fall )?(sleep|asleep)"
+    "id": "Night: can't sleep",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Night: can't sleep",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "(can't|cannot|can not|couldn't|unable to|not able to) (get to |fall )?(sleep|asleep)"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the player character does not sleep this turn: they stay awake, the night goes on, and the turn ends still at night; never let them doze off or skip to the morning."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 199
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the player character does not sleep this turn: they stay awake, the night goes on, and the turn ends still at night; never let them doze off or skip to the morning."
-      }
-    ]
+    }
   }
 }

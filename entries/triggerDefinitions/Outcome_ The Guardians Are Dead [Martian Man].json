@@ -1,33 +1,42 @@
 {
   "Outcome: The Guardians Are Dead [Martian Man]": {
-    "name": "Outcome: The Guardians Are Dead [Martian Man]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "guardiansMassacre",
-        "operator": "equals",
-        "value": true
+    "id": "Outcome: The Guardians Are Dead [Martian Man]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Outcome: The Guardians Are Dead [Martian Man]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "guardiansMassacre",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-boolean",
+            "key": "gdnOutcomeDone",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "npc-in-party",
+            "npc": "Martian Man",
+            "operator": "equals",
+            "value": false
+          }
+        ],
+        "effects": [
+          {
+            "type": "npc-placement",
+            "npc": "Martian Man",
+            "operation": "moveAway"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "gdnOutcomeDone",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "npc-in-party",
-        "npc": "Martian Man",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 853
       }
-    ],
-    "effects": [
-      {
-        "type": "npc-placement",
-        "npc": "Martian Man",
-        "operation": "moveAway"
-      }
-    ]
+    }
   }
 }

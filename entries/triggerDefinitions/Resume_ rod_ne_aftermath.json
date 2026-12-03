@@ -1,54 +1,63 @@
 {
   "Resume: rod_ne_aftermath": {
-    "name": "Resume: rod_ne_aftermath",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "rod_ne_aftermath",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: rod_ne_aftermath",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: rod_ne_aftermath",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "rod_ne_aftermath",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "rod_ne_aftermath"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_rod_ne_aftermath",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"What Doom Leaves\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "rod_ne_aftermath"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_rod_ne_aftermath",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "rod_ne_aftermath"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_rod_ne_aftermath",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 550
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"What Doom Leaves\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "rod_ne_aftermath"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_rod_ne_aftermath",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

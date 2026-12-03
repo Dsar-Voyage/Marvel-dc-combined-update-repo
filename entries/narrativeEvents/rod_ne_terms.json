@@ -1,35 +1,44 @@
 {
   "rod_ne_terms": {
-    "beats": "Doctor Doom makes his offer public now. His engine can remake the whole world: no more famine, no more borders worth dying for, no more Thanos or Darkseid finding it unready, a world built to his design and kept by him. He invites heroes, heads of state and anyone who matters to Castle Doom under safe conduct he will honor to the letter, and speaks from the Throne Wing: accept his order freely, and it will be gentle; refuse, and the world will be remade anyway, with no say in the design. Namor already stands at his side, for reasons of his own. Mr. Fantastic says the engine works and that is exactly the problem. Whether Doom would also rewrite whatever holds his mother's soul, he never says. Some heroes will take the deal; others are already planning how to stop the engine. Unless someone changes it, governments accept one by one, and the names of those who refused are read out.\n\nEach party gets a seat that matters. A hero or team party is asked, in front of everyone, whether it will kneel. An agency or government party carries its government's answer and its fear. A civilian or street-level party came as a worker's family, a translator or a guard, and hears what the powerful say when they think no one is listening. A villain or mercenary party is offered a title in the world to come. A cosmic or mystic party sees what the engine will cost the people it remakes. A party that did not come watches the broadcast, and Doom addresses the cameras as if he were speaking to it.\n\nThe event is complete when the party has answered Doom's terms, by accepting, refusing or bargaining, and Doom has heard the answer.",
-    "title": "Doom Offers Terms",
-    "targetTurns": 24,
-    "onCompleteEffects": [
-      {
-        "type": "quest-init",
-        "value": "Doom's Engine",
-        "operator": "set"
+    "id": "rod_ne_terms",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "Doctor Doom makes his offer public now. His engine can remake the whole world: no more famine, no more borders worth dying for, no more Thanos or Darkseid finding it unready, a world built to his design and kept by him. He invites heroes, heads of state and anyone who matters to Castle Doom under safe conduct he will honor to the letter, and speaks from the Throne Wing: accept his order freely, and it will be gentle; refuse, and the world will be remade anyway, with no say in the design. Namor already stands at his side, for reasons of his own. Mr. Fantastic says the engine works and that is exactly the problem. Whether Doom would also rewrite whatever holds his mother's soul, he never says. Some heroes will take the deal; others are already planning how to stop the engine. Unless someone changes it, governments accept one by one, and the names of those who refused are read out.\n\nEach party gets a seat that matters. A hero or team party is asked, in front of everyone, whether it will kneel. An agency or government party carries its government's answer and its fear. A civilian or street-level party came as a worker's family, a translator or a guard, and hears what the powerful say when they think no one is listening. A villain or mercenary party is offered a title in the world to come. A cosmic or mystic party sees what the engine will cost the people it remakes. A party that did not come watches the broadcast, and Doom addresses the cameras as if he were speaking to it.\n\nThe event is complete when the party has answered Doom's terms, by accepting, refusing or bargaining, and Doom has heard the answer.",
+        "title": "Doom Offers Terms",
+        "targetTurns": 24,
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "value": "Doom's Engine",
+            "operator": "set"
+          },
+          {
+            "key": "rod_ne_termsDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Reign of Doom",
+            "objectiveId": "terms"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Reign of Doom",
+            "objectiveId": "terms"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Reign of Doom",
+            "objectiveId": "engine"
+          }
+        ]
       },
-      {
-        "key": "rod_ne_termsDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Reign of Doom",
-        "objectiveId": "terms"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Reign of Doom",
-        "objectiveId": "terms"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Reign of Doom",
-        "objectiveId": "engine"
+      "Template": {},
+      "Order": {
+        "order": 71
       }
-    ]
+    }
   }
 }

@@ -1,48 +1,57 @@
 {
   "Offer: Damage Claim That Walks": {
-    "name": "Offer: Damage Claim That Walks",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "New York City"
+    "id": "Offer: Damage Claim That Walks",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: Damage Claim That Walks",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "New York City"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Damage Claim That Walks",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "offerTok",
+            "operator": "regex",
+            "value": "^(6)$"
+          },
+          {
+            "type": "read-string",
+            "key": "lanes",
+            "operator": "regex",
+            "value": "\\|(street|civilian|science)\\|"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A Damage Control claims adjuster brings the party a puzzle now, in this scene: a claim lists destroyed property that is still standing, filed by a claimant with paid protection behind them. The ask is to untangle the false claim before the fraud turns violent. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Damage Claim That Walks"
+          },
+          {
+            "type": "write-string",
+            "key": "offerTok",
+            "operator": "set",
+            "value": ""
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Damage Claim That Walks",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "read-string",
-        "key": "offerTok",
-        "operator": "regex",
-        "value": "^(6)$"
-      },
-      {
-        "type": "read-string",
-        "key": "lanes",
-        "operator": "regex",
-        "value": "\\|(street|civilian|science)\\|"
+      "Template": {},
+      "Order": {
+        "order": 589
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A Damage Control claims adjuster brings the party a puzzle now, in this scene: a claim lists destroyed property that is still standing, filed by a claimant with paid protection behind them. The ask is to untangle the false claim before the fraud turns violent. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Damage Claim That Walks"
-      },
-      {
-        "type": "write-string",
-        "key": "offerTok",
-        "operator": "set",
-        "value": ""
-      }
-    ]
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Offer note: Trace the H.I.V.E. Paymaster": {
-    "name": "Offer note: Trace the H.I.V.E. Paymaster",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Trace the H.I.V.E. Paymaster",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Trace the H.I.V.E. Paymaster",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Trace the H.I.V.E. Paymaster",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Trace the H.I.V.E. Paymaster",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: The money from the failed snatch run brings the party a lead now, in this scene: transfer records run through burner intermediaries to one Metropolis front company that is too clean to be honest. The ask is to identify who bankrolled H.I.V.E. and decide how much heat the team can take. The work is in Metropolis. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 713
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: The money from the failed snatch run brings the party a lead now, in this scene: transfer records run through burner intermediaries to one Metropolis front company that is too clean to be honest. The ask is to identify who bankrolled H.I.V.E. and decide how much heat the team can take. The work is in Metropolis. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

@@ -1,29 +1,38 @@
 {
   "Survive the First Strike_objective": {
-    "name": "Survive the First Strike_objective",
-    "effects": [
-      {
-        "type": "quest-progress",
-        "questId": "Survive the First Strike"
+    "id": "Survive the First Strike_objective",
+    "components": {
+      "QuestTrigger": {
+        "name": "Survive the First Strike_objective",
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Survive the First Strike"
+          },
+          {
+            "type": "quest-init",
+            "value": "Choose What Leaves Viltrum",
+            "operator": "set"
+          }
+        ],
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "On Viltrum, the player has survived Zod's opening assault, reached safety, and chosen an immediate response."
+          },
+          {
+            "type": "quest-status",
+            "questId": "Survive the First Strike",
+            "operator": "notEquals",
+            "value": "hidden"
+          }
+        ]
       },
-      {
-        "type": "quest-init",
-        "value": "Choose What Leaves Viltrum",
-        "operator": "set"
+      "Template": {},
+      "Order": {
+        "order": 0
       }
-    ],
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story",
-        "query": "On Viltrum, the player has survived Zod's opening assault, reached safety, and chosen an immediate response."
-      },
-      {
-        "type": "quest-status",
-        "questId": "Survive the First Strike",
-        "operator": "notEquals",
-        "value": "hidden"
-      }
-    ]
+    }
   }
 }

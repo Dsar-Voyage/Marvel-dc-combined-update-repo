@@ -1,20 +1,29 @@
 {
   "Mission Contingency": {
-    "name": "Mission Contingency",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "When the plan falls apart, switch the team to the backup everyone rehearsed: new roles, a new exit and a new target, called in seconds.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Young Justice Field Training"
+    "id": "Mission Contingency",
+    "components": {
+      "Ability": {
+        "name": "Mission Contingency",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "When the plan falls apart, switch the team to the backup everyone rehearsed: new roles, a new exit and a new target, called in seconds.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Young Justice Field Training"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "tactics"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "tactics"
+      "Template": {},
+      "Order": {
+        "order": 1136
       }
-    ]
+    }
   }
 }

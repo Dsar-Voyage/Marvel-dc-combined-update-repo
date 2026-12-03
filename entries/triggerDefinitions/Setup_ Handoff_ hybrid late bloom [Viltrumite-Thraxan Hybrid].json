@@ -1,36 +1,45 @@
 {
   "Setup: Handoff: hybrid late bloom [Viltrumite-Thraxan Hybrid]": {
-    "name": "Setup: Handoff: hybrid late bloom [Viltrumite-Thraxan Hybrid]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Viltrumite-Thraxan Hybrid"
+    "id": "Setup: Handoff: hybrid late bloom [Viltrumite-Thraxan Hybrid]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: Handoff: hybrid late bloom [Viltrumite-Thraxan Hybrid]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Viltrumite-Thraxan Hybrid"
+          },
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Elder"
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Hybrid Late Bloom"
+          },
+          {
+            "type": "game-tick",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "Hybrid Late Bloom"
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Elder"
-      },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Hybrid Late Bloom"
-      },
-      {
-        "type": "game-tick",
-        "operator": "lessThanOrEqual",
-        "value": 2
+      "Template": {},
+      "Order": {
+        "order": 159
       }
-    ],
-    "effects": [
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "Hybrid Late Bloom"
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

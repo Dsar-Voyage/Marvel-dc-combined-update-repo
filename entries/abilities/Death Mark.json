@@ -1,15 +1,24 @@
 {
   "Death Mark": {
-    "name": "Death Mark",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Commit your focus to a chosen target so every movement, opening, and weak point becomes easier to punish.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Assassin Arts"
+    "id": "Death Mark",
+    "components": {
+      "Ability": {
+        "name": "Death Mark",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Commit your focus to a chosen target so every movement, opening, and weak point becomes easier to punish.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Assassin Arts"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 53
       }
-    ]
+    }
   }
 }

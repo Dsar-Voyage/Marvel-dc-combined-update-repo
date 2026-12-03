@@ -1,54 +1,63 @@
 {
   "Resume: inv_ne_guardian_memorial": {
-    "name": "Resume: inv_ne_guardian_memorial",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "inv_ne_guardian_memorial",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: inv_ne_guardian_memorial",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: inv_ne_guardian_memorial",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "inv_ne_guardian_memorial",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "inv_ne_guardian_memorial"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_inv_ne_guardian_memorial",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Guardians Memorial\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "inv_ne_guardian_memorial"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_inv_ne_guardian_memorial",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "inv_ne_guardian_memorial"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_inv_ne_guardian_memorial",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 526
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Guardians Memorial\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "inv_ne_guardian_memorial"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_inv_ne_guardian_memorial",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

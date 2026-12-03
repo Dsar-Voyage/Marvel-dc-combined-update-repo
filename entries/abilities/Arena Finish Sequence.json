@@ -1,15 +1,24 @@
 {
   "Arena Finish Sequence": {
-    "name": "Arena Finish Sequence",
-    "bonus": 11,
-    "cooldown": 20,
-    "description": "Convert a stagger, broken weapon, or failed charge into a decisive sequence designed to end the duel before outside interference changes it.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Thokkian Gladiator Arts"
+    "id": "Arena Finish Sequence",
+    "components": {
+      "Ability": {
+        "name": "Arena Finish Sequence",
+        "bonus": 11,
+        "cooldown": 20,
+        "description": "Convert a stagger, broken weapon, or failed charge into a decisive sequence designed to end the duel before outside interference changes it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Thokkian Gladiator Arts"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 916
       }
-    ]
+    }
   }
 }

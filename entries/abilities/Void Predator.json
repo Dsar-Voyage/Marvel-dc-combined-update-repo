@@ -1,25 +1,34 @@
 {
   "Void Predator": {
-    "name": "Void Predator",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Let the symbiote absorb into shadow while you move through it. The alien mass shapes around your concealment angles to erase silhouette, muffle sound, and blind motion-tracking. Strike opportunities emerge from the black itself rather than angles people watch. The state collapses in strong light, and both systems register the exposure immediately. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Symbiote Bond"
+    "id": "Void Predator",
+    "components": {
+      "Ability": {
+        "name": "Void Predator",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Let the symbiote absorb into shadow while you move through it. The alien mass shapes around your concealment angles to erase silhouette, muffle sound, and blind motion-tracking. Strike opportunities emerge from the black itself rather than angles people watch. The state collapses in strong light, and both systems register the exposure immediately. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Symbiote Bond"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Shadow Arts"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "stealth"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Shadow Arts"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "stealth"
+      "Template": {},
+      "Order": {
+        "order": 349
       }
-    ]
+    }
   }
 }

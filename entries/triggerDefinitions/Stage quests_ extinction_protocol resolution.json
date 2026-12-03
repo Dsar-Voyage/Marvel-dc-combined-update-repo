@@ -1,37 +1,46 @@
 {
   "Stage quests: extinction_protocol resolution": {
-    "name": "Stage quests: extinction_protocol resolution",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "extinctionStage",
-        "operator": "equals",
-        "value": "resolution"
+    "id": "Stage quests: extinction_protocol resolution",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage quests: extinction_protocol resolution",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "extinctionStage",
+            "operator": "equals",
+            "value": "resolution"
+          },
+          {
+            "type": "read-boolean",
+            "key": "extinctionProtocolActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "After the Protocol",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A Krakoan steward asks the party to help reckon with what the Extinction Protocol cost, from the mutant casualty numbers to the strain with non-mutant heroes over who showed up. The casualty list is posted at the gate. The work is on Krakoa. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "After the Protocol"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "extinctionProtocolActive",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "quest-status",
-        "questId": "After the Protocol",
-        "operator": "equals",
-        "value": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 374
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A Krakoan steward asks the party to help reckon with what the Extinction Protocol cost, from the mutant casualty numbers to the strain with non-mutant heroes over who showed up. The casualty list is posted at the gate. The work is on Krakoa. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "After the Protocol"
-      }
-    ]
+    }
   }
 }

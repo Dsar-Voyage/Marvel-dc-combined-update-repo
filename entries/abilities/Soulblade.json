@@ -1,15 +1,24 @@
 {
   "Soulblade": {
-    "name": "Soulblade",
-    "bonus": 13,
-    "cooldown": 14,
-    "description": "Manifest a mystical weapon from force of will and arcane identity, creating a personal blade or armament that answers directly to you.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Mystic Armory"
+    "id": "Soulblade",
+    "components": {
+      "Ability": {
+        "name": "Soulblade",
+        "bonus": 13,
+        "cooldown": 14,
+        "description": "Manifest a mystical weapon from force of will and arcane identity, creating a personal blade or armament that answers directly to you.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Mystic Armory"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 38
       }
-    ]
+    }
   }
 }

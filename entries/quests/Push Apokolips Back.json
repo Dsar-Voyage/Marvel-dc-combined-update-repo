@@ -1,16 +1,25 @@
 {
   "Push Apokolips Back": {
-    "name": "Push Apokolips Back",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The Anti-Life broadcast has been silenced and the invasion is cracking. This is the window to push Apokolips forces back through the Boom Tubes before Darkseid can stabilize a new position. The opportunity is real but narrow. Apokolips does not retreat without a plan and the forces still in the field will fight harder as the exit window closes.",
-    "mainObjective": "Drive the remaining Apokolips forces back through the Boom Tubes before Darkseid can consolidate a new foothold",
-    "questLocation": "Metropolis",
-    "questStatement": "Use the breach window and push Apokolips forces back before Darkseid can reorganize a second wave or establish a holding position.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The remaining Apokolips forces have been driven back through the Boom Tubes with no foothold left behind — or the push failed and the foothold held."
-    },
-    "status": "hidden"
+    "id": "Push Apokolips Back",
+    "components": {
+      "Quest": {
+        "name": "Push Apokolips Back",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The Anti-Life broadcast has been silenced and the invasion is cracking. This is the window to push Apokolips forces back through the Boom Tubes before Darkseid can stabilize a new position. The opportunity is real but narrow. Apokolips does not retreat without a plan and the forces still in the field will fight harder as the exit window closes.",
+        "mainObjective": "Drive the remaining Apokolips forces back through the Boom Tubes before Darkseid can consolidate a new foothold",
+        "questLocation": "Metropolis",
+        "questStatement": "Use the breach window and push Apokolips forces back before Darkseid can reorganize a second wave or establish a holding position.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The remaining Apokolips forces have been driven back through the Boom Tubes with no foothold left behind — or the push failed and the foothold held."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 89
+      }
+    }
   }
 }

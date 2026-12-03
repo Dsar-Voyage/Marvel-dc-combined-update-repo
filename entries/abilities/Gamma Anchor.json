@@ -1,15 +1,24 @@
 {
   "Gamma Anchor": {
-    "name": "Gamma Anchor",
-    "bonus": 9,
-    "cooldown": 18,
-    "description": "Brace with enough force to resist knockback, hold collapsing structures, or stop a charging heavyweight.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gamma-Enhanced Physiology"
+    "id": "Gamma Anchor",
+    "components": {
+      "Ability": {
+        "name": "Gamma Anchor",
+        "bonus": 9,
+        "cooldown": 18,
+        "description": "Brace with enough force to resist knockback, hold collapsing structures, or stop a charging heavyweight.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gamma-Enhanced Physiology"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 198
       }
-    ]
+    }
   }
 }

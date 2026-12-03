@@ -1,20 +1,29 @@
 {
   "chain/Trace the H.I.V.E. Paymaster/Hold the Coast City Evacuation": {
-    "name": "chain/Trace the H.I.V.E. Paymaster/Hold the Coast City Evacuation",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Trace the H.I.V.E. Paymaster"
+    "id": "chain/Trace the H.I.V.E. Paymaster/Hold the Coast City Evacuation",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Trace the H.I.V.E. Paymaster/Hold the Coast City Evacuation",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Trace the H.I.V.E. Paymaster"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Hold the Coast City Evacuation"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 352
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Hold the Coast City Evacuation"
-      }
-    ]
+    }
   }
 }

@@ -1,34 +1,43 @@
 {
   "Civilian": {
-    "name": "Civilian",
-    "skills": [
-      {
-        "skill": "insight",
-        "modifier": 5
+    "id": "Civilian",
+    "components": {
+      "Trait": {
+        "name": "Civilian",
+        "skills": [
+          {
+            "skill": "insight",
+            "modifier": 5
+          },
+          {
+            "skill": "persuasion",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Technique Training"
+        ],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🏙️ You come at the world without a costume or a mission profile. You might be capable, brave, scared, practical, ordinary, or well out of your depth, yet nobody automatically takes you for a combatant.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Civilian identity is the world’s default lens — no file, no expectations, full access to normal life that capes quietly envy. Show the leverage of being unremarkable: rooms speak freely, dangers explain themselves, nobody watches the exits when they leave. Crises treat them as background or collateral unless they choose otherwise, and choosing otherwise is always a threshold scene. Their normalcy is both shield and stake."
       },
-      {
-        "skill": "persuasion",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 19
       }
-    ],
-    "abilities": [
-      "Technique Training"
-    ],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🏙️ You come at the world without a costume or a mission profile. You might be capable, brave, scared, practical, ordinary, or well out of your depth, yet nobody automatically takes you for a combatant.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Civilian identity is the world’s default lens — no file, no expectations, full access to normal life that capes quietly envy. Show the leverage of being unremarkable: rooms speak freely, dangers explain themselves, nobody watches the exits when they leave. Crises treat them as background or collateral unless they choose otherwise, and choosing otherwise is always a threshold scene. Their normalcy is both shield and stake."
+    }
   }
 }

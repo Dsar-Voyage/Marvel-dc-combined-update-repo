@@ -1,20 +1,29 @@
 {
   "Viltrumite Recovery Offensive": {
-    "name": "Viltrumite Recovery Offensive",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Use post-injury recovery and Viltrumite doctrine to maintain disciplined pressure across a prolonged fight. Healing occurs after damage and does not make the original hit fail. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Viltrumite Conditioning"
+    "id": "Viltrumite Recovery Offensive",
+    "components": {
+      "Ability": {
+        "name": "Viltrumite Recovery Offensive",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Use post-injury recovery and Viltrumite doctrine to maintain disciplined pressure across a prolonged fight. Healing occurs after damage and does not make the original hit fail. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Viltrumite Conditioning"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "irjQgYPN"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Viltrumite Recovery"
+      "Template": {},
+      "Order": {
+        "order": 1109
       }
-    ]
+    }
   }
 }

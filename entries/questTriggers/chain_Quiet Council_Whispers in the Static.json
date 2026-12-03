@@ -1,20 +1,29 @@
 {
   "chain/Quiet Council/Whispers in the Static": {
-    "name": "chain/Quiet Council/Whispers in the Static",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Quiet Council"
+    "id": "chain/Quiet Council/Whispers in the Static",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Quiet Council/Whispers in the Static",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Quiet Council"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Whispers in the Static"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 370
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Whispers in the Static"
-      }
-    ]
+    }
   }
 }

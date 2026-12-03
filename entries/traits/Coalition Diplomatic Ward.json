@@ -1,50 +1,59 @@
 {
   "Coalition Diplomatic Ward": {
-    "name": "Coalition Diplomatic Ward",
-    "skills": [
-      {
-        "skill": "persuasion",
-        "modifier": 5
+    "id": "Coalition Diplomatic Ward",
+    "components": {
+      "Trait": {
+        "name": "Coalition Diplomatic Ward",
+        "skills": [
+          {
+            "skill": "persuasion",
+            "modifier": 5
+          },
+          {
+            "skill": "insight",
+            "modifier": 4
+          },
+          {
+            "skill": "leadership",
+            "modifier": 4
+          },
+          {
+            "skill": "diplomacy",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "presence"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🤝 Coalition diplomats, translators, military liaisons and planetary representatives filled your formative years. From them you learned that alliances live on protocol and cultural patience, and on knowing when one careless sentence could become an interstellar incident.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Alien Diplomat Outfit",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Diplomatic spaces were their school—translation delays, seating order, species taboos, and security briefings learned alongside ordinary lessons. Show the social precision: names and titles remembered, offense recognized before it becomes public, and compromise treated as work rather than surrender. They may have broad contacts but not automatic authority; every relationship belongs to an institution with its own agenda. Coalition obligations, old hosts, and rival delegations should create playable pressure instead of functioning as free access."
       },
-      {
-        "skill": "insight",
-        "modifier": 4
-      },
-      {
-        "skill": "leadership",
-        "modifier": 4
-      },
-      {
-        "skill": "diplomacy",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 912
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "presence"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🤝 Coalition diplomats, translators, military liaisons and planetary representatives filled your formative years. From them you learned that alliances live on protocol and cultural patience, and on knowing when one careless sentence could become an interstellar incident.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Alien Diplomat Outfit",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Diplomatic spaces were their school—translation delays, seating order, species taboos, and security briefings learned alongside ordinary lessons. Show the social precision: names and titles remembered, offense recognized before it becomes public, and compromise treated as work rather than surrender. They may have broad contacts but not automatic authority; every relationship belongs to an institution with its own agenda. Coalition obligations, old hosts, and rival delegations should create playable pressure instead of functioning as free access."
+    }
   }
 }

@@ -1,22 +1,30 @@
 {
   "Imperial Guard Lanes": {
-    "name": "Imperial Guard Lanes",
-    "realm": "The Cosmos",
-    "x": 1,
-    "y": 6,
-    "basicInfo": "Broad, well-charted hyper-corridors cut through indigo space lit by teal nebula clouds and busy relay stations. Subspace traffic beacons pulse in crisp military cadence.",
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bcc6de04-4fe6-477d-ae47-6a935d132c14.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "Imperial Guard Lanes",
+    "components": {
+      "Region": {
+        "name": "Imperial Guard Lanes",
+        "realm": "The Cosmos",
+        "x": 1,
+        "y": 6,
+        "basicInfo": "Broad, well-charted hyper-corridors cut through indigo space lit by teal nebula clouds and busy relay stations. Subspace traffic beacons pulse in crisp military cadence.",
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/bcc6de04-4fe6-477d-ae47-6a935d132c14.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 300
       }
-    },
-    "initialKnown": true
+    }
   }
 }

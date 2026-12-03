@@ -1,16 +1,25 @@
 {
   "The Procurement": {
-    "name": "The Procurement",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A ritual component you need is in the hands of someone at the Oblivion Bar who does not know what they actually possess. They are willing to trade. They are not willing to give it up for nothing.",
-    "mainObjective": "Obtain the ritual component from its current holder",
-    "questLocation": "Oblivion Bar",
-    "questStatement": "Acquire the ritual component through deal, trade, or whatever the situation requires.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The ritual component has changed hands at the Oblivion Bar and is in the player's possession."
-    },
-    "status": "hidden"
+    "id": "The Procurement",
+    "components": {
+      "Quest": {
+        "name": "The Procurement",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A ritual component you need is in the hands of someone at the Oblivion Bar who does not know what they actually possess. They are willing to trade. They are not willing to give it up for nothing.",
+        "mainObjective": "Obtain the ritual component from its current holder",
+        "questLocation": "Oblivion Bar",
+        "questStatement": "Acquire the ritual component through deal, trade, or whatever the situation requires.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The ritual component has changed hands at the Oblivion Bar and is in the player's possession."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 43
+      }
+    }
   }
 }

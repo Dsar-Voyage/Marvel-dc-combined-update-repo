@@ -1,27 +1,36 @@
 {
   "Setup: pace ready": {
-    "name": "Setup: pace ready",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 2
+    "id": "Setup: pace ready",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: pace ready",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "schoolWeek",
+            "operator": "notEquals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "paceReady",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "schoolWeek",
-        "operator": "notEquals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 92
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "paceReady",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

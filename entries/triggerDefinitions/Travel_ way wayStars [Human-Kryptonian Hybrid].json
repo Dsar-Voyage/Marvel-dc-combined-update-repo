@@ -1,21 +1,30 @@
 {
   "Travel: way wayStars [Human-Kryptonian Hybrid]": {
-    "name": "Travel: way wayStars [Human-Kryptonian Hybrid]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Human-Kryptonian Hybrid"
+    "id": "Travel: way wayStars [Human-Kryptonian Hybrid]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Human-Kryptonian Hybrid]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "KdxB50PA"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 888
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

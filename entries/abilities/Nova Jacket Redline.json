@@ -1,20 +1,29 @@
 {
   "Nova Jacket Redline": {
-    "name": "Nova Jacket Redline",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Synchronize Nova energy with Geldarian armor for extreme spaceflight or artillery at dangerous heat and power load.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Nova Force"
+    "id": "Nova Jacket Redline",
+    "components": {
+      "Ability": {
+        "name": "Nova Jacket Redline",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Synchronize Nova energy with Geldarian armor for extreme spaceflight or artillery at dangerous heat and power load.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Nova Force"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Tech Jacket Bond"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Tech Jacket Bond"
+      "Template": {},
+      "Order": {
+        "order": 826
       }
-    ]
+    }
   }
 }

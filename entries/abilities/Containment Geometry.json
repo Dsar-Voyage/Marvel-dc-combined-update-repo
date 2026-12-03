@@ -1,15 +1,24 @@
 {
   "Containment Geometry": {
-    "name": "Containment Geometry",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Arrange exits, cover, hazards, and allied positions into a layered capture plan that limits a powered target’s best options. It improves the plan but cannot guarantee containment against an overwhelming threat.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "S.H.I.E.L.D. Counter-Superhuman Doctrine"
+    "id": "Containment Geometry",
+    "components": {
+      "Ability": {
+        "name": "Containment Geometry",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Arrange exits, cover, hazards, and allied positions into a layered capture plan that limits a powered target’s best options. It improves the plan but cannot guarantee containment against an overwhelming threat.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "S.H.I.E.L.D. Counter-Superhuman Doctrine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 864
       }
-    ]
+    }
   }
 }

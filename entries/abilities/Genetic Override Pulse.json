@@ -1,25 +1,34 @@
 {
   "Genetic Override Pulse": {
-    "name": "Genetic Override Pulse",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Drive psionic force through your Dominator genetic-control architecture for a pulse that briefly overrides the biological decision-making of accessible targets. More effective against races your lineage has catalogued. Less effective against synthetics, shielded minds, or alien biologies outside your genetic database. Longer holds cost more per round.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Dominator"
+    "id": "Genetic Override Pulse",
+    "components": {
+      "Ability": {
+        "name": "Genetic Override Pulse",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Drive psionic force through your Dominator genetic-control architecture for a pulse that briefly overrides the biological decision-making of accessible targets. More effective against races your lineage has catalogued. Less effective against synthetics, shielded minds, or alien biologies outside your genetic database. Longer holds cost more per round.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "DDbT22C_"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Psionics"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "psionics"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Psionics"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "psionics"
+      "Template": {},
+      "Order": {
+        "order": 986
       }
-    ]
+    }
   }
 }

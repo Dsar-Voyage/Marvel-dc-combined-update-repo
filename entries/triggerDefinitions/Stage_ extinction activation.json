@@ -1,77 +1,86 @@
 {
   "Stage: extinction activation": {
-    "name": "Stage: extinction activation",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "extinctionProtocolActive",
-        "operator": "equals",
-        "value": true
+    "id": "Stage: extinction activation",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: extinction activation",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "extinctionProtocolActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "extinctionStage",
+            "operator": "equals",
+            "value": "warning"
+          },
+          {
+            "type": "narrative-event-status",
+            "eventId": "extinction_ne_three_signals",
+            "operator": "regex",
+            "value": "^(completed|stopped)$"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "4"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Extinction Protocol is operational. Weapon X operatives are in the field and a Sentinel plant is producing units."
+          },
+          {
+            "type": "write-string",
+            "key": "extinctionStage",
+            "operator": "set",
+            "value": "activation"
+          },
+          {
+            "type": "write-boolean",
+            "key": "weaponXActive",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-string",
+            "key": "sentinelNetworkStage",
+            "operator": "set",
+            "value": "active"
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "extinction_ne_activation"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "extinction_ne_activation"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Expose the fronts the public cannot see.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "extinctionStage",
-        "operator": "equals",
-        "value": "warning"
-      },
-      {
-        "type": "narrative-event-status",
-        "eventId": "extinction_ne_three_signals",
-        "operator": "regex",
-        "value": "^(completed|stopped)$"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "4"
+      "Template": {},
+      "Order": {
+        "order": 330
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Extinction Protocol is operational. Weapon X operatives are in the field and a Sentinel plant is producing units."
-      },
-      {
-        "type": "write-string",
-        "key": "extinctionStage",
-        "operator": "set",
-        "value": "activation"
-      },
-      {
-        "type": "write-boolean",
-        "key": "weaponXActive",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "write-string",
-        "key": "sentinelNetworkStage",
-        "operator": "set",
-        "value": "active"
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "extinction_ne_activation"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "extinction_ne_activation"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Expose the fronts the public cannot see.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

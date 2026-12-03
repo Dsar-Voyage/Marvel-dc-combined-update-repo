@@ -1,25 +1,33 @@
 {
   "Church of Truth Space": {
-    "name": "Church of Truth Space",
-    "realm": "The Cosmos",
-    "x": 4,
-    "y": 7,
-    "basicInfo": "Teal and gold nebula light bathes a sector crowded with gothic cathedral megastructures and hymnal launch towers broadcasting liturgy across the void.",
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/277e7f57-ab73-4ad5-917d-2af82ff96bf9.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "Church of Truth Space",
+    "components": {
+      "Region": {
+        "name": "Church of Truth Space",
+        "realm": "The Cosmos",
+        "x": 4,
+        "y": 7,
+        "basicInfo": "Teal and gold nebula light bathes a sector crowded with gothic cathedral megastructures and hymnal launch towers broadcasting liturgy across the void.",
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/277e7f57-ab73-4ad5-917d-2af82ff96bf9.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "factions": [
+          "Universal Church of Truth"
+        ],
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 291
       }
-    },
-    "factions": [
-      "Universal Church of Truth"
-    ],
-    "initialKnown": true
+    }
   }
 }

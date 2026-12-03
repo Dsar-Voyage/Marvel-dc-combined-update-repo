@@ -1,15 +1,24 @@
 {
   "Crisis Relay": {
-    "name": "Crisis Relay",
-    "bonus": 10,
-    "cooldown": 16,
-    "description": "Pass critical battlefield information through the team in actionable fragments while continuing to fight, reducing duplicated effort and missed civilians.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Guardians Crisis Combat"
+    "id": "Crisis Relay",
+    "components": {
+      "Ability": {
+        "name": "Crisis Relay",
+        "bonus": 10,
+        "cooldown": 16,
+        "description": "Pass critical battlefield information through the team in actionable fragments while continuing to fight, reducing duplicated effort and missed civilians.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Guardians Crisis Combat"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 187
       }
-    ]
+    }
   }
 }

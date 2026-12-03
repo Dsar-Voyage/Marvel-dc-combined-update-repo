@@ -1,25 +1,34 @@
 {
   "Offer note: Xandarian Distress": {
-    "name": "Offer note: Xandarian Distress",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Xandarian Distress",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Xandarian Distress",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Xandarian Distress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Xandarian Distress",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Nova Prime's distress call reaches the party, sent to every faction that ever owed Xandar a favor: the Black Order has the Nova Corps under siege, and Nova Prime asks them to arrive in time to make a difference. Coordinates loop beneath the plea. The work is at Xandar Prime. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 723
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Nova Prime's distress call reaches the party, sent to every faction that ever owed Xandar a favor: the Black Order has the Nova Corps under siege, and Nova Prime asks them to arrive in time to make a difference. Coordinates loop beneath the plea. The work is at Xandar Prime. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

@@ -1,15 +1,24 @@
 {
   "Sequid Host": {
-    "name": "Sequid Host",
-    "immunities": [],
-    "description": "## Visual Description\nA Sequid Host appears as a humanoid (often human or Martian) covered in small, cephalopod-like parasitic organisms that attach to the head and body. The host's eyes may be glazed or absent.\n\n## WHO THEY ARE\nA Sequid Host is a body (human, Martian or other) covered in small cephalopod-like parasites that override its will. Individual Sequids are weak, but the swarm grows smarter as it grows larger. A critical mass becomes a collective intelligence, led by Sequid Prime. Their war on Mars is why Martians fear them.\n\n## CONDUCT AND SPEECH\n- The collective speaks through hosts in calm, plural, patient words. It uses the host's memories and relationships as access routes.\n- Hosts move in coordination without signals.\n- A host who fights back shows it in small refusals: a hand that will not close, a word that comes out wrong.\n\n## STRANGERS, HEROES, VILLAINS\nEveryone is a potential host. Heroes are high-value bodies. Villains are as useful as anyone else.\n\n## POWER AND LIMITS\n- The host's own abilities, sometimes enhanced, plus swarm coordination.\n- Engine: they resist bludgeoning, and are vulnerable to fire and psychic attack.\n- Fire destroys Sequids, and psychic disruption breaks the link. Physical removal can free a host, and quarantine stops the spread.\n- Protect player agency unless the story explicitly establishes domination.\n\n## SCALE\n- A host uses its own level band, with the swarm adding coordination, not levels.\n- Sequid Prime 36 is authored.\n- HP is engine-derived; never write `hpMax` or `hpCurrent`.\n\n## GENERATING ONE\nDefine the host's original identity and how far the infestation has gone. Spawn on Mars, in quarantine zones and at infestation sites. This is the exact counterpart of the playable race `Sequid Host`; use this key whenever the race is known.",
-    "resistances": [
-      "bludgeoning"
-    ],
-    "vulnerabilities": [
-      "fire",
-      "psychic"
-    ],
-    "successBonus": -25
+    "id": "Sequid Host",
+    "components": {
+      "NPCType": {
+        "name": "Sequid Host",
+        "immunities": [],
+        "description": "## Visual Description\nA Sequid Host appears as a humanoid (often human or Martian) covered in small, cephalopod-like parasitic organisms that attach to the head and body. The host's eyes may be glazed or absent.\n\n## WHO THEY ARE\nA Sequid Host is a body (human, Martian or other) covered in small cephalopod-like parasites that override its will. Individual Sequids are weak, but the swarm grows smarter as it grows larger. A critical mass becomes a collective intelligence, led by Sequid Prime. Their war on Mars is why Martians fear them.\n\n## CONDUCT AND SPEECH\n- The collective speaks through hosts in calm, plural, patient words. It uses the host's memories and relationships as access routes.\n- Hosts move in coordination without signals.\n- A host who fights back shows it in small refusals: a hand that will not close, a word that comes out wrong.\n\n## STRANGERS, HEROES, VILLAINS\nEveryone is a potential host. Heroes are high-value bodies. Villains are as useful as anyone else.\n\n## POWER AND LIMITS\n- The host's own abilities, sometimes enhanced, plus swarm coordination.\n- Engine: they resist bludgeoning, and are vulnerable to fire and psychic attack.\n- Fire destroys Sequids, and psychic disruption breaks the link. Physical removal can free a host, and quarantine stops the spread.\n- Protect player agency unless the story explicitly establishes domination.\n\n## SCALE\n- A host uses its own level band, with the swarm adding coordination, not levels.\n- Sequid Prime 36 is authored.\n- HP is engine-derived; never write `hpMax` or `hpCurrent`.\n\n## GENERATING ONE\nDefine the host's original identity and how far the infestation has gone. Spawn on Mars, in quarantine zones and at infestation sites. This is the exact counterpart of the playable race `Sequid Host`; use this key whenever the race is known.",
+        "resistances": [
+          "bludgeoning"
+        ],
+        "vulnerabilities": [
+          "fire",
+          "psychic"
+        ],
+        "successBonus": -25
+      },
+      "Template": {},
+      "Order": {
+        "order": 60
+      }
+    }
   }
 }

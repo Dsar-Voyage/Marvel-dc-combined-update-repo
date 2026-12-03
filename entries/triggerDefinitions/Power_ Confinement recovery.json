@@ -1,31 +1,40 @@
 {
   "Power: Confinement recovery": {
-    "name": "Power: Confinement recovery",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "weakConfine",
-        "operator": "equals",
-        "value": true
+    "id": "Power: Confinement recovery",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Power: Confinement recovery",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "weakConfine",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "story",
+            "query": "The Tamaranean player character is free of confinement again."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Tamaranean character is free; their power and spirit return."
+          },
+          {
+            "type": "write-boolean",
+            "key": "weakConfine",
+            "operator": "set",
+            "value": false
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "story",
-        "query": "The Tamaranean player character is free of confinement again."
+      "Template": {},
+      "Order": {
+        "order": 773
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Tamaranean character is free; their power and spirit return."
-      },
-      {
-        "type": "write-boolean",
-        "key": "weakConfine",
-        "operator": "set",
-        "value": false
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

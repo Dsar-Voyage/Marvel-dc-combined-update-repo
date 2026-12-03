@@ -1,32 +1,41 @@
 {
   "Credits: low": {
-    "name": "Credits: low",
-    "scope": "player",
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "If this action spends money: the acting character holds fewer than 100 Credits. They can cover a small purchase (food, transit, a cheap item) but nothing that costs more; a bigger price is refused unless someone else pays. Only Credits the character holds, or money someone in the scene hands over, cover the difference."
-      }
-    ],
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "action-text",
-        "value": "\\b([Bb]uy|[Pp]ay|[Pp]urchas|[Bb]rib|[Rr]ent|[Hh]ir)(e|es|s|ing)?\\b(?! (attent|time|a visit))",
-        "operator": "regex"
+    "id": "Credits: low",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Credits: low",
+        "scope": "player",
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "If this action spends money: the acting character holds fewer than 100 Credits. They can cover a small purchase (food, transit, a cheap item) but nothing that costs more; a bigger price is refused unless someone else pays. Only Credits the character holds, or money someone in the scene hands over, cover the difference."
+          }
+        ],
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "action-text",
+            "value": "\\b([Bb]uy|[Pp]ay|[Pp]urchas|[Bb]rib|[Rr]ent|[Hh]ir)(e|es|s|ing)?\\b(?! (attent|time|a visit))",
+            "operator": "regex"
+          },
+          {
+            "item": "Credits",
+            "type": "player-item",
+            "value": 1,
+            "operator": "greaterThanOrEqual"
+          },
+          {
+            "item": "Credits",
+            "type": "player-item",
+            "value": 100,
+            "operator": "lessThan"
+          }
+        ]
       },
-      {
-        "item": "Credits",
-        "type": "player-item",
-        "value": 1,
-        "operator": "greaterThanOrEqual"
-      },
-      {
-        "item": "Credits",
-        "type": "player-item",
-        "value": 100,
-        "operator": "lessThan"
+      "Template": {},
+      "Order": {
+        "order": 861
       }
-    ]
+    }
   }
 }

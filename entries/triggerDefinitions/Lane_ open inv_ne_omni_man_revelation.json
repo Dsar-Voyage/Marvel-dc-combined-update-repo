@@ -1,40 +1,49 @@
 {
   "Lane: open inv_ne_omni_man_revelation": {
-    "name": "Lane: open inv_ne_omni_man_revelation",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "laneWin",
-        "operator": "equals",
-        "value": "-inv_ne_sequid_outbreak"
+    "id": "Lane: open inv_ne_omni_man_revelation",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lane: open inv_ne_omni_man_revelation",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "laneWin",
+            "operator": "equals",
+            "value": "-inv_ne_sequid_outbreak"
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "greaterThanOrEqual",
+            "value": 40
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "lessThanOrEqual",
+            "value": 47
+          },
+          {
+            "type": "read-boolean",
+            "key": "dayTurn",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "laneWin",
+            "operator": "set",
+            "value": "inv_ne_omni_man_revelation"
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "greaterThanOrEqual",
-        "value": 40
-      },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "lessThanOrEqual",
-        "value": 47
-      },
-      {
-        "type": "read-boolean",
-        "key": "dayTurn",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 483
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "laneWin",
-        "operator": "set",
-        "value": "inv_ne_omni_man_revelation"
-      }
-    ]
+    }
   }
 }

@@ -1,21 +1,30 @@
 {
   "Travel: way wayOrbit [Chaos Hexcraft]": {
-    "name": "Travel: way wayOrbit [Chaos Hexcraft]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Chaos Hexcraft"
+    "id": "Travel: way wayOrbit [Chaos Hexcraft]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayOrbit [Chaos Hexcraft]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Chaos Hexcraft"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayOrbit",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 912
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayOrbit",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

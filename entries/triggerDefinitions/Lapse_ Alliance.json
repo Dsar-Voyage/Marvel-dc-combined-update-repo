@@ -1,30 +1,39 @@
 {
   "Lapse: Alliance": {
-    "name": "Lapse: Alliance",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "thanosArcStage",
-        "operator": "equals",
-        "value": "lapsed"
+    "id": "Lapse: Alliance",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lapse: Alliance",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "thanosArcStage",
+            "operator": "equals",
+            "value": "lapsed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Alliance",
+            "operator": "equals",
+            "value": "accepted"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Alliance\" is over: the Infinity War ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+          },
+          {
+            "type": "quest-complete",
+            "questId": "Alliance"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Alliance",
-        "operator": "equals",
-        "value": "accepted"
+      "Template": {},
+      "Order": {
+        "order": 422
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Alliance\" is over: the Infinity War ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
-      },
-      {
-        "type": "quest-complete",
-        "questId": "Alliance"
-      }
-    ]
+    }
   }
 }

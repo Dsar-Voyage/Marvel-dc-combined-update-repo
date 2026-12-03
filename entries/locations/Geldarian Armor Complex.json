@@ -1,161 +1,57 @@
 {
   "Geldarian Armor Complex": {
-    "x": 0,
-    "y": 0,
-    "name": "Geldarian Armor Complex",
-    "areas": {
-      "Arrival Dock": {
-        "paths": [
-          "Council Gallery",
-          "Repair Foundry"
+    "id": "Geldarian Armor Complex",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Geldarian Armor Complex",
+        "radius": 2,
+        "region": "Geldarian Armor Steppes",
+        "factions": [
+          "Coalition of Planets"
         ],
-        "description": "A sealed mixed-species dock of curved dark alloy, cyan guide lights, quarantine arches and armored cargo cradles. Coalition traffic stops here before entering the protected complex. Arrivals walk single file through the arches under sweeping scanners. The seals cycle with a double thump. Every visitor is logged by name and purpose, and the second answer is checked.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/650d11d1-5e69-4d68-b1e9-f16a80b5e337.png"
-          }
-        }
-      },
-      "Repair Foundry": {
-        "paths": [
-          "Arrival Dock",
-          "Living Armor Vault",
-          "Emergency Launch Bay"
+        "basicInfo": "A Coalition-aligned industrial facility of repair foundries, arrival docks, and sealed vaults holding living armor between hosts. The council gallery overlooks the compatibility chamber so that screenings can be observed by the people whose votes depend on them. Emergency launch bays stand permanently ready. The air smells of hot metal and something faintly organic that visitors notice and staff no longer do.\n\n## LAYOUT\nAn arrival dock, a council gallery overlooking the compatibility chamber so screenings can be observed, a living armor vault holding suits between hosts, a repair foundry servicing bonded hosts, and an emergency launch bay.\n\n## WHO IS HERE\nGeldarian armorers, council observers whose votes depend on results, candidates, and bonded hosts feeling the repair work being done.\n\n## ACCESS\nCandidate screening or council invitation. The vault is secured because the suits are alive.\n\n## WHAT YOU CAN DO HERE\nUndergo compatibility screening and become a political event. Steal or free a suit. Have armor repaired and feel it. Discover the council's response to theft has been inconsistent in a telling way.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nGeldarian armor bonds to one compatible host and cannot be transferred. Compatibility is rare, screening is invasive, and a positive result is a political event: the candidate gains sponsors, obligations, and rivals at once. A badly damaged suit leaves its host far more fragile than an ordinary person. The Complex has been attacked before, which is why the Emergency Launch Bay stays ready. The Geldarian Bond Candidate story opens here.\n\n## SECRET\nAn unbonded suit vanished from the Living Armor Vault during the last attack, and the inventory was corrected rather than reported. A black-market broker on Knowhere is offering it for sale.\n\n## PEOPLE\nArrival Dock and Council Gallery: council observers whose votes depend on results. Compatibility Chamber: screeners. Living Armor Vault: unbonded suits, alive and reacting to proximity. Repair Foundry: armorers and bonded hosts who feel the work.\n\n## HOOKS\n- A vault keeper confesses the inventory correction to a party rather than to the council.\n\n## REGIONAL MAP PLACEMENT\nGeldarian Armor Complex lies in Geldarian Armor Steppes, on the map of Talescria.",
+        "visualTags": [
+          "living armor vault",
+          "cyan biological light",
+          "compatibility rings",
+          "alien repair foundry",
+          "Coalition orbital platform",
+          "sealed launch bay"
         ],
-        "description": "Damaged Tech Jacket systems are stabilized in this bright industrial bay with articulated tools, replacement lattice, alien diagnostics and carefully rationed armor material. Armor sections hang in padded frames while armourers splice lattice into the gaps. The tools whine at a pitch bonded hosts say they feel in their teeth.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/2867b3c3-2dd5-4452-8c7b-2b0b5ab2c581.png"
-          }
-        }
-      },
-      "Council Gallery": {
-        "paths": [
-          "Arrival Dock",
-          "Compatibility Chamber",
-          "Living Armor Vault"
-        ],
-        "description": "A high chamber overlooking a suspended armor seed under layered containment fields. Geldarian councillors, Coalition observers and bonded hosts debate deployment, repair priority and cultural survival. Tiered benches of dark alloy face a long window above the screening floor, where candidates are tested in full view of the people whose votes depend on the result. The containment fields throw a slow violet light across the benches. Debate drops to a murmur when a screening begins, and the record keepers start writing before anyone speaks.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/745f5e06-cdcb-49f2-acb7-b4330aa7fc43.png"
-          }
-        }
-      },
-      "Living Armor Vault": {
-        "paths": [
-          "Council Gallery",
-          "Compatibility Chamber",
-          "Repair Foundry"
-        ],
-        "description": "Organic-technological alcoves line a dark secure hall. Dormant armor components pulse faintly behind translucent containment membranes and diagnostic arms. Each alcove holds one suit between hosts, folded in on itself, its glow slowing and quickening on its own rhythm. Keepers walk the hall in soft-soled boots, checking readings and speaking quietly to the alcoves. A faint irregular clicking comes from the membranes as the suits shift. The doors seal behind every visitor, because the suits are alive and treated as residents rather than stock.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/30149d8a-8b89-41f4-a168-3795bc06af07.png"
-          }
-        }
-      },
-      "Emergency Launch Bay": {
-        "paths": [
-          "Compatibility Chamber",
-          "Repair Foundry"
-        ],
-        "description": "Magnetic rails, pressure seals and rapid-deployment cradles for bonded hosts responding to threats around Talescria fill a narrow armored aperture facing open space. The rails run straight toward a starfield framed in red warning lights. A launch cracks along the rails like a whip, and the seals slam shut behind it. Crews run a launch drill every shift.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/7c48dbaf-76dd-4819-a8d8-609941eb6444.png"
-          }
-        }
-      },
-      "Compatibility Chamber": {
-        "paths": [
-          "Council Gallery",
-          "Living Armor Vault",
-          "Emergency Launch Bay"
-        ],
-        "description": "A circular testing room with neural-interface rings, responsive floor panels, biometric lightfields and emergency separation equipment. Compatibility is measured; a bond is never forced. Candidates stand at the centre while the rings descend and the floor panels light under each step, the council's window looking down from above. Technicians call readings in a calm monotone, and the lightfields shift colour with every reading. A medic waits by the separation clamps at every screening, and the clamps are polished from handling though rarely used.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/6c8dc4cf-4be7-48e3-ac67-8808b5e48f55.png"
-          }
-        }
-      }
-    },
-    "radius": 2,
-    "region": "Geldarian Armor Steppes",
-    "factions": [
-      "Coalition of Planets"
-    ],
-    "basicInfo": "A Coalition-aligned industrial facility of repair foundries, arrival docks, and sealed vaults holding living armor between hosts. The council gallery overlooks the compatibility chamber so that screenings can be observed by the people whose votes depend on them. Emergency launch bays stand permanently ready. The air smells of hot metal and something faintly organic that visitors notice and staff no longer do.\n\n## LAYOUT\nAn arrival dock, a council gallery overlooking the compatibility chamber so screenings can be observed, a living armor vault holding suits between hosts, a repair foundry servicing bonded hosts, and an emergency launch bay.\n\n## WHO IS HERE\nGeldarian armorers, council observers whose votes depend on results, candidates, and bonded hosts feeling the repair work being done.\n\n## ACCESS\nCandidate screening or council invitation. The vault is secured because the suits are alive.\n\n## WHAT YOU CAN DO HERE\nUndergo compatibility screening and become a political event. Steal or free a suit. Have armor repaired and feel it. Discover the council's response to theft has been inconsistent in a telling way.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nGeldarian armor bonds to one compatible host and cannot be transferred. Compatibility is rare, screening is invasive, and a positive result is a political event: the candidate gains sponsors, obligations, and rivals at once. A badly damaged suit leaves its host far more fragile than an ordinary person. The Complex has been attacked before, which is why the Emergency Launch Bay stays ready. The Geldarian Bond Candidate story opens here.\n\n## SECRET\nAn unbonded suit vanished from the Living Armor Vault during the last attack, and the inventory was corrected rather than reported. A black-market broker on Knowhere is offering it for sale.\n\n## PEOPLE\nArrival Dock and Council Gallery: council observers whose votes depend on results. Compatibility Chamber: screeners. Living Armor Vault: unbonded suits, alive and reacting to proximity. Repair Foundry: armorers and bonded hosts who feel the work.\n\n## HOOKS\n- A vault keeper confesses the inventory correction to a party rather than to the council.\n\n## REGIONAL MAP PLACEMENT\nGeldarian Armor Complex lies in Geldarian Armor Steppes, on the map of Talescria.",
-    "visualTags": [
-      "living armor vault",
-      "cyan biological light",
-      "compatibility rings",
-      "alien repair foundry",
-      "Coalition orbital platform",
-      "sealed launch bay"
-    ],
-    "npcLevelRange": {
-      "min": 7,
-      "max": 43
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 7,
+          "max": 43
         },
-        "imageUrl": "legacy/location_images/7a768c25-f69a-499f-a3d1-e8bd668984fa.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/7a768c25-f69a-499f-a3d1-e8bd668984fa.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Arrival Dock": true,
+          "Repair Foundry": true,
+          "Council Gallery": true,
+          "Living Armor Vault": true,
+          "Emergency Launch Bay": true,
+          "Compatibility Chamber": true
+        }
+      },
+      "Order": {
+        "order": 219
       }
-    },
-    "initialKnown": false
+    }
   }
 }

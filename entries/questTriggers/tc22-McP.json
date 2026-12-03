@@ -1,0 +1,27 @@
+{
+  "tc22-McP": {
+    "id": "tc22-McP",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Boom Tube Event",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Boom Tube breach is closed before stabilizing into an invasion corridor — or it stabilized, and the cost of that failure is on the ground."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Boom Tube Event"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 138
+      }
+    }
+  }
+}

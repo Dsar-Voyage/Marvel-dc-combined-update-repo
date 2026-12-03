@@ -1,15 +1,24 @@
 {
   "Grapnel Line": {
-    "name": "Grapnel Line",
-    "bonus": 13,
-    "cooldown": 14,
-    "description": "Use a compact line launcher for fast repositioning, rescue grabs, vertical movement, and awkward-angle traversal.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gadgeteer"
+    "id": "Grapnel Line",
+    "components": {
+      "Ability": {
+        "name": "Grapnel Line",
+        "bonus": 13,
+        "cooldown": 14,
+        "description": "Use a compact line launcher for fast repositioning, rescue grabs, vertical movement, and awkward-angle traversal.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gadgeteer"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 201
       }
-    ]
+    }
   }
 }

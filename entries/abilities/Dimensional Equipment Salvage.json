@@ -1,15 +1,24 @@
 {
   "Dimensional Equipment Salvage": {
-    "name": "Dimensional Equipment Salvage",
-    "bonus": 11,
-    "cooldown": 20,
-    "description": "Keep damaged unfamiliar technology functional through field repair, substitution, and ruthless prioritization during a prolonged campaign.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Flaxan Dimensional War Doctrine"
+    "id": "Dimensional Equipment Salvage",
+    "components": {
+      "Ability": {
+        "name": "Dimensional Equipment Salvage",
+        "bonus": 11,
+        "cooldown": 20,
+        "description": "Keep damaged unfamiliar technology functional through field repair, substitution, and ruthless prioritization during a prolonged campaign.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Flaxan Dimensional War Doctrine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1105
       }
-    ]
+    }
   }
 }

@@ -1,14 +1,23 @@
 {
   "din_ne_warning": {
-    "beats": "Dinosaurus surfaces now, in Chicago unless he has been sought out somewhere else, with evidence of ecological and infrastructure collapse arriving on a shorter timeline than any government has publicly modelled. His data is corroborated in three sources that can be independently verified, and the projections check out with an environmental scientist who has no reason to be on his side. His proposed intervention is credible and specific: a coordinated shutdown of certain systems, a rerouting of others, and a set of acceptable losses he names as arithmetic. Part of the human cost is minimised: the specific communities that absorb the acceptable losses are the ones with the least representation in his slides. One combined-world perspective joins the scene, a Coalition liaison who has seen a version of this play out off-Earth, a Sanctum-adjacent voice on time-scale ethics or a Guardian whose read cuts a different way, without crowding it into a debate club. Unless someone changes it, Dinosaurus finishes his case and the room starts to accept or dismiss it on his reputation alone.\n\nWhoever has come to hear him gets one concrete verification move that they alone can make. A hero or team party is asked to vouch for the plan. An agency or government party is in the room because the data leaked onto its desk. A civilian or street-level party lives in one of the communities his slides leave out. A cosmic or mystic party is the outside perspective. A party that is not in the room meets the leaked data as news, and hears the case in person if it chooses to go.\n\nThe event is complete when a commitment to investigate Dinosaurus's plan has been made, rather than an acceptance or a dismissal on his reputation alone.",
-    "title": "Warning Signs",
-    "targetTurns": 24,
-    "onCompleteEffects": [
-      {
-        "type": "quest-init",
-        "value": "The Impossible Solution",
-        "operator": "set"
+    "id": "din_ne_warning",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "Dinosaurus surfaces now, in Chicago unless he has been sought out somewhere else, with evidence of ecological and infrastructure collapse arriving on a shorter timeline than any government has publicly modelled. His data is corroborated in three sources that can be independently verified, and the projections check out with an environmental scientist who has no reason to be on his side. His proposed intervention is credible and specific: a coordinated shutdown of certain systems, a rerouting of others, and a set of acceptable losses he names as arithmetic. Part of the human cost is minimised: the specific communities that absorb the acceptable losses are the ones with the least representation in his slides. One combined-world perspective joins the scene, a Coalition liaison who has seen a version of this play out off-Earth, a Sanctum-adjacent voice on time-scale ethics or a Guardian whose read cuts a different way, without crowding it into a debate club. Unless someone changes it, Dinosaurus finishes his case and the room starts to accept or dismiss it on his reputation alone.\n\nWhoever has come to hear him gets one concrete verification move that they alone can make. A hero or team party is asked to vouch for the plan. An agency or government party is in the room because the data leaked onto its desk. A civilian or street-level party lives in one of the communities his slides leave out. A cosmic or mystic party is the outside perspective. A party that is not in the room meets the leaked data as news, and hears the case in person if it chooses to go.\n\nThe event is complete when a commitment to investigate Dinosaurus's plan has been made, rather than an acceptance or a dismissal on his reputation alone.",
+        "title": "Warning Signs",
+        "targetTurns": 24,
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "value": "The Impossible Solution",
+            "operator": "set"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 2
       }
-    ]
+    }
   }
 }

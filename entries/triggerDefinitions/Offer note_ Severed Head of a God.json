@@ -1,25 +1,34 @@
 {
   "Offer note: Severed Head of a God": {
-    "name": "Offer note: Severed Head of a God",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Severed Head of a God",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Severed Head of a God",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Severed Head of a God",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Severed Head of a God",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Wong brings the party the next Stone lead now, in this scene: the Sanctum's reading says the Collector has long held the Aether, and Thanos knows it. The ask is to reach Knowhere and gain an audience with the Collector before Thanos's forces arrive. The work is at Knowhere Port, in the Knowhere Expanse. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 694
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Wong brings the party the next Stone lead now, in this scene: the Sanctum's reading says the Collector has long held the Aether, and Thanos knows it. The ask is to reach Knowhere and gain an audience with the Collector before Thanos's forces arrive. The work is at Knowhere Port, in the Knowhere Expanse. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

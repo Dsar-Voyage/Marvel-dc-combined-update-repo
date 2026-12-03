@@ -1,16 +1,25 @@
 {
   "Survive the Blood Trial": {
-    "name": "Survive the Blood Trial",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Atrocitus and his followers do not offer red power to the calm, only to those who can survive fury without breaking first.",
-    "mainObjective": "Survive the Red Lantern blood trial",
-    "questLocation": "Red Throne Crater",
-    "questStatement": "Endure the blood trial and decide whether to take a red ring.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The blood trial has ended with the player still alive — broken or unbroken — and the Red Lanterns have rendered their judgment on what survived it."
-    },
-    "status": "hidden"
+    "id": "Survive the Blood Trial",
+    "components": {
+      "Quest": {
+        "name": "Survive the Blood Trial",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Atrocitus and his followers do not offer red power to the calm, only to those who can survive fury without breaking first.",
+        "mainObjective": "Survive the Red Lantern blood trial",
+        "questLocation": "Red Throne Crater",
+        "questStatement": "Endure the blood trial and decide whether to take a red ring.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The blood trial has ended with the player still alive — broken or unbroken — and the Red Lanterns have rendered their judgment on what survived it."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 149
+      }
+    }
   }
 }

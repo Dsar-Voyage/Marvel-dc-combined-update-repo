@@ -1,15 +1,24 @@
 {
   "Null Zone": {
-    "name": "Null Zone",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Absorb all light in a defined area, dropping visibility for light-dependent opponents to zero. Area scales with power level. Requires sustained focus to maintain. The user can navigate by feel or alternate perception within the zone.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Light Control"
+    "id": "Null Zone",
+    "components": {
+      "Ability": {
+        "name": "Null Zone",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Absorb all light in a defined area, dropping visibility for light-dependent opponents to zero. Area scales with power level. Requires sustained focus to maintain. The user can navigate by feel or alternate perception within the zone.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Light Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 35
       }
-    ]
+    }
   }
 }

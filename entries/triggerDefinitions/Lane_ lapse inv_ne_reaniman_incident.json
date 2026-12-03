@@ -1,38 +1,47 @@
 {
   "Lane: lapse inv_ne_reaniman_incident": {
-    "name": "Lane: lapse inv_ne_reaniman_incident",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "laneWin",
-        "operator": "equals",
-        "value": "inv_ne_reaniman_incident"
+    "id": "Lane: lapse inv_ne_reaniman_incident",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lane: lapse inv_ne_reaniman_incident",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "laneWin",
+            "operator": "equals",
+            "value": "inv_ne_reaniman_incident"
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "greaterThanOrEqual",
+            "value": 20
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Reaniman was destroyed by GDA operators. The official record is short and leaves out who released it."
+          },
+          {
+            "key": "inv_ne_reaniman_incidentDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "write-string",
+            "key": "laneWin",
+            "operator": "set",
+            "value": "-inv_ne_reaniman_incident"
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "greaterThanOrEqual",
-        "value": 20
+      "Template": {},
+      "Order": {
+        "order": 460
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Reaniman was destroyed by GDA operators. The official record is short and leaves out who released it."
-      },
-      {
-        "key": "inv_ne_reaniman_incidentDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
-      },
-      {
-        "type": "write-string",
-        "key": "laneWin",
-        "operator": "set",
-        "value": "-inv_ne_reaniman_incident"
-      }
-    ]
+    }
   }
 }

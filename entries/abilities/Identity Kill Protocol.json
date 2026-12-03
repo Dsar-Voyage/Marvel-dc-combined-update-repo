@@ -1,25 +1,34 @@
 {
   "Identity Kill Protocol": {
-    "name": "Identity Kill Protocol",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Assassin Arts applied through a Skrull's perfect physical disguise: arriving as someone trusted, at a chosen moment, after studying behavioral patterns that allow close approach without alarm. The identity does the hard work before the weapon moves. Improvised identity assumptions against unknown targets lose most of the infiltration advantage.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Skrull"
+    "id": "Identity Kill Protocol",
+    "components": {
+      "Ability": {
+        "name": "Identity Kill Protocol",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Assassin Arts applied through a Skrull's perfect physical disguise: arriving as someone trusted, at a chosen moment, after studying behavioral patterns that allow close approach without alarm. The identity does the hard work before the weapon moves. Improvised identity assumptions against unknown targets lose most of the infiltration advantage.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "a0BtkTTz"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Assassin Arts"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "stealth"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Assassin Arts"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "stealth"
+      "Template": {},
+      "Order": {
+        "order": 992
       }
-    ]
+    }
   }
 }

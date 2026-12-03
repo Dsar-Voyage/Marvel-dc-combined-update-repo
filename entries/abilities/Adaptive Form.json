@@ -1,15 +1,24 @@
 {
   "Adaptive Form": {
-    "name": "Adaptive Form",
-    "bonus": 13,
-    "cooldown": 14,
-    "description": "Shift your body quickly enough to change silhouette, posture, limb shape, or surface traits for immediate adaptation.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Shapeshifting"
+    "id": "Adaptive Form",
+    "components": {
+      "Ability": {
+        "name": "Adaptive Form",
+        "bonus": 13,
+        "cooldown": 14,
+        "description": "Shift your body quickly enough to change silhouette, posture, limb shape, or surface traits for immediate adaptation.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Shapeshifting"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 253
       }
-    ]
+    }
   }
 }

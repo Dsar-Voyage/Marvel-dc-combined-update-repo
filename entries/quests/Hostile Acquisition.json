@@ -1,16 +1,25 @@
 {
   "Hostile Acquisition": {
-    "name": "Hostile Acquisition",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Something inside LexCorp's secured infrastructure has been identified as something the player needs. The challenge is not finding it — it is getting it out without triggering the organization's full response capacity.",
-    "mainObjective": "Extract the target resource from LexCorp's secured infrastructure",
-    "questLocation": "LexCorp Tower",
-    "questStatement": "Access LexCorp's secured systems or holdings and extract the target without triggering a corporate or legal response that cannot be managed.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The target resource is out of LexCorp’s infrastructure and in the player’s hands without the full response landing — or the extraction is blown and the consequences have begun."
-    },
-    "status": "hidden"
+    "id": "Hostile Acquisition",
+    "components": {
+      "Quest": {
+        "name": "Hostile Acquisition",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Something inside LexCorp's secured infrastructure has been identified as something the player needs. The challenge is not finding it — it is getting it out without triggering the organization's full response capacity.",
+        "mainObjective": "Extract the target resource from LexCorp's secured infrastructure",
+        "questLocation": "LexCorp Tower",
+        "questStatement": "Access LexCorp's secured systems or holdings and extract the target without triggering a corporate or legal response that cannot be managed.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The target resource is out of LexCorp’s infrastructure and in the player’s hands without the full response landing — or the extraction is blown and the consequences have begun."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 87
+      }
+    }
   }
 }

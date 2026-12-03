@@ -1,16 +1,25 @@
 {
   "Battle for Viltrum": {
-    "name": "Battle for Viltrum",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The war has reached the Viltrum system and the Coalition must commit to a decisive confrontation.",
-    "mainObjective": "Complete the decisive Viltrumite War campaign",
-    "questLocation": "Viltrum",
-    "questStatement": "Help determine the outcome of the decisive campaign.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The decisive campaign has ended with a clear strategic outcome for Viltrum, the Coalition, and imperial command. Not when only one engagement, objective or sector has been won or lost while the campaign is still being fought, or when the outcome is only predicted."
-    },
-    "status": "hidden"
+    "id": "Battle for Viltrum",
+    "components": {
+      "Quest": {
+        "name": "Battle for Viltrum",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The war has reached the Viltrum system and the Coalition must commit to a decisive confrontation.",
+        "mainObjective": "Complete the decisive Viltrumite War campaign",
+        "questLocation": "Viltrum",
+        "questStatement": "Help determine the outcome of the decisive campaign.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The decisive campaign has ended with a clear strategic outcome for Viltrum, the Coalition, and imperial command. Not when only one engagement, objective or sector has been won or lost while the campaign is still being fought, or when the outcome is only predicted."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 67
+      }
+    }
   }
 }

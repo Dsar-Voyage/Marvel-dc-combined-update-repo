@@ -1,20 +1,29 @@
 {
   "Cityline Blitz": {
-    "name": "Cityline Blitz",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Chain web lines, speed, and acrobatics together into a relentless traversal-combat burst that turns the environment into your weapon.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Web-Slinging"
+    "id": "Cityline Blitz",
+    "components": {
+      "Ability": {
+        "name": "Cityline Blitz",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Chain web lines, speed, and acrobatics together into a relentless traversal-combat burst that turns the environment into your weapon.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Web-Slinging"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "acrobatics"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "acrobatics"
+      "Template": {},
+      "Order": {
+        "order": 364
       }
-    ]
+    }
   }
 }

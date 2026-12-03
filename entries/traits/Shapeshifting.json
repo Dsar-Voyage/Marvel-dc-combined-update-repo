@@ -1,63 +1,72 @@
 {
   "Shapeshifting": {
-    "name": "Shapeshifting",
-    "skills": [
-      {
-        "skill": "deception",
-        "modifier": 4
+    "id": "Shapeshifting",
+    "components": {
+      "Trait": {
+        "name": "Shapeshifting",
+        "skills": [
+          {
+            "skill": "deception",
+            "modifier": 4
+          },
+          {
+            "skill": "stealth",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          },
+          {
+            "skill": "disguise",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Adaptive Form",
+          "Morphic Disguise"
+        ],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "stamina"
+          },
+          {
+            "modifier": 5,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "agility"
+          },
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🦎 You can change your form, function, or appearance quickly enough to make it count during infiltration and in combat.",
+        "resistances": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "fire",
+          "sonic"
+        ],
+        "traitNarrativeEffects": "Shifting narrates in seams — a face settling half a second late, borrowed voices pitch-perfect until emotion cracks them, mass that has to go somewhere. Identity is the deep cost: too long in someone else erodes the self underneath. Verification culture is the natural enemy — code words, shared memories, DNA locks. Trusted faces open every door once; after exposure, nobody in the room trusts anybody, which is its own weapon."
       },
-      {
-        "skill": "stealth",
-        "modifier": 5
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
-      },
-      {
-        "skill": "disguise",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 328
       }
-    ],
-    "abilities": [
-      "Adaptive Form",
-      "Morphic Disguise"
-    ],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "stamina"
-      },
-      {
-        "modifier": 5,
-        "resource": "focus"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "agility"
-      },
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🦎 You can change your form, function, or appearance quickly enough to make it count during infiltration and in combat.",
-    "resistances": [
-      "bludgeoning",
-      "piercing",
-      "slashing"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "fire",
-      "sonic"
-    ],
-    "traitNarrativeEffects": "Shifting narrates in seams — a face settling half a second late, borrowed voices pitch-perfect until emotion cracks them, mass that has to go somewhere. Identity is the deep cost: too long in someone else erodes the self underneath. Verification culture is the natural enemy — code words, shared memories, DNA locks. Trusted faces open every door once; after exposure, nobody in the room trusts anybody, which is its own weapon."
+    }
   }
 }

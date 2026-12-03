@@ -1,25 +1,34 @@
 {
   "Veiled Transit": {
-    "name": "Veiled Transit",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Open a gate inside an illusion overlay so the aperture is visually masked and the transit direction is hidden. Observers see empty space while the real gate is open and usable. Arrivals appear from nowhere; departures vanish without a visible fold. Both systems must stay active simultaneously; dropping either layer collapses the concealment entirely.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Illusion Weaving"
+    "id": "Veiled Transit",
+    "components": {
+      "Ability": {
+        "name": "Veiled Transit",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Open a gate inside an illusion overlay so the aperture is visually masked and the transit direction is hidden. Observers see empty space while the real gate is open and usable. Arrivals appear from nowhere; departures vanish without a visible fold. Both systems must stay active simultaneously; dropping either layer collapses the concealment entirely.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Illusion Weaving"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Portal Walking"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Portal Walking"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 436
       }
-    ]
+    }
   }
 }

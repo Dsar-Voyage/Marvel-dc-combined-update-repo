@@ -1,15 +1,24 @@
 {
   "Containment Lane Command": {
-    "name": "Containment Lane Command",
-    "bonus": 13,
-    "cooldown": 16,
-    "description": "Assign allies, barriers, exits, and evacuation routes so a stronger target is pressured toward the least dangerous available space.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "GDA Superhuman Containment Doctrine"
+    "id": "Containment Lane Command",
+    "components": {
+      "Ability": {
+        "name": "Containment Lane Command",
+        "bonus": 13,
+        "cooldown": 16,
+        "description": "Assign allies, barriers, exits, and evacuation routes so a stronger target is pressured toward the least dangerous available space.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "GDA Superhuman Containment Doctrine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1049
       }
-    ]
+    }
   }
 }

@@ -1,38 +1,47 @@
 {
   "Lane: pass inv_ne_viltrumite_flyover": {
-    "name": "Lane: pass inv_ne_viltrumite_flyover",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "laneWin",
-        "operator": "equals",
-        "value": "-inv_ne_omni_man_revelation"
+    "id": "Lane: pass inv_ne_viltrumite_flyover",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lane: pass inv_ne_viltrumite_flyover",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "laneWin",
+            "operator": "equals",
+            "value": "-inv_ne_omni_man_revelation"
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "greaterThanOrEqual",
+            "value": 56
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Viltrumite crossed the skyline unchallenged and left. The rumors have outrun the facts."
+          },
+          {
+            "key": "inv_ne_viltrumite_flyoverDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "write-string",
+            "key": "laneWin",
+            "operator": "set",
+            "value": "-inv_ne_viltrumite_flyover"
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "greaterThanOrEqual",
-        "value": 56
+      "Template": {},
+      "Order": {
+        "order": 489
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Viltrumite crossed the skyline unchallenged and left. The rumors have outrun the facts."
-      },
-      {
-        "key": "inv_ne_viltrumite_flyoverDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
-      },
-      {
-        "type": "write-string",
-        "key": "laneWin",
-        "operator": "set",
-        "value": "-inv_ne_viltrumite_flyover"
-      }
-    ]
+    }
   }
 }

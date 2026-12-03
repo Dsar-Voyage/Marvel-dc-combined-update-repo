@@ -1,20 +1,29 @@
 {
   "Abyss Torrent": {
-    "name": "Abyss Torrent",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Drive a heavier water mass through the fight as crushing flow, drag, and relentless directional force. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Water Control"
+    "id": "Abyss Torrent",
+    "components": {
+      "Ability": {
+        "name": "Abyss Torrent",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Drive a heavier water mass through the fight as crushing flow, drag, and relentless directional force. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Water Control"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 252
       }
-    ]
+    }
   }
 }

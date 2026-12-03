@@ -1,37 +1,45 @@
 {
   "Legion": {
-    "name": "Legion",
-    "tier": "boss",
-    "type": "Mutant",
-    "level": 62,
-    "gender": "male",
-    "abilities": [
-      "Personality switch: Powers change with whoever takes over; nobody controls which.",
-      "Reality bend: At peak, rewrites the space around him; everyone near pays.",
-      "Psychic storm: Floods nearby minds with voices; strong telepaths shield only briefly.",
-      "\nFighting style: David Haller tries not to fight; the personality that takes over chooses the method. Calm voices can end it."
-    ],
-    "basicInfo": "Legion: dark hair (often shaped wildly), eyes that shift with personality changes, the build of a young man containing thousands of psyches.\nLegion is David Haller, son of Professor X and one of the most powerful mutants alive, whose mind holds many personalities with powers of their own. He lives alone at the edge of Krakoa's Wild Verge and talks to visitors on good days.\nSpeaking Style: David Haller himself is soft, shy, apologetic. When another personality surfaces, voice, accent and posture change mid-sentence.\nOrdinary Day: Gardening, long walks, talks with people only he can see.\nUnder Pressure: Eyes and voice change, and the air bends.",
-    "detailType": "detailed",
-    "hiddenInfo": "Identity: David Charles Haller, son of Professor X and Gabrielle Haller. Each personality controls a different power: Jack Wayne is a telekinetic, Cyndi a fire-starter.\nWants now: Stay David Haller; build a real relationship with his father.\nHides: A night when one personality nearly unmade history, which he remembers in pieces; that he is losing time again.\nLeverage: His father; gentleness; a telepathic probe, which tips him.\nConnections: Professor X, his father; Moira MacTaggert, who treated him on Muir Island; Shadow King, who hid in his mind in childhood; Magneto, whom part of him once tried to kill.\nAT THE TABLE: Headliner-scale and unstable: his personalities give telepathy, telekinesis, fire, teleportation and, at the top, reality-bending. Shock, grief or a telepathic probe can switch him; Professor X can sometimes anchor him. Dangerous to allies first, never a rescue button.",
-    "immunities": [],
-    "properName": "David Haller",
-    "currentArea": "Wild Verge",
-    "personality": [
-      "Apologizer: Says sorry for what the others did before anyone mentions it.",
-      "Gardener: Calm while his hands are in the soil.",
-      "Lost time: Stops mid-sentence to ask what day it is.",
-      "Gentle: Shows a scared kid a harmless light trick and stops if they flinch."
-    ],
-    "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/71594f35-7b5e-4534-b6cd-d0c225bc5adc.png",
-    "resistances": [],
-    "currentLocation": "Krakoa",
-    "vulnerabilities": [],
-    "voiceTag": "male young charismatic",
-    "initialRelationship": 0,
-    "successBonus": 0,
-    "damageReductionModifier": 25,
-    "healthMultiplier": 0.9,
-    "worldVoiceId": "mdc_legion"
+    "id": "Legion",
+    "components": {
+      "NPC": {
+        "name": "Legion",
+        "tier": "boss",
+        "type": "Mutant",
+        "level": 62,
+        "gender": "male",
+        "abilities": [
+          "Personality switch: Powers change with whoever takes over; nobody controls which.",
+          "Reality bend: At peak, rewrites the space around him; everyone near pays.",
+          "Psychic storm: Floods nearby minds with voices; strong telepaths shield only briefly.",
+          "\nFighting style: David Haller tries not to fight; the personality that takes over chooses the method. Calm voices can end it."
+        ],
+        "basicInfo": "Legion: dark hair (often shaped wildly), eyes that shift with personality changes, the build of a young man containing thousands of psyches.\nLegion is David Haller, son of Professor X and one of the most powerful mutants alive, whose mind holds many personalities with powers of their own. He lives alone at the edge of Krakoa's Wild Verge and talks to visitors on good days.\nSpeaking Style: David Haller himself is soft, shy, apologetic. When another personality surfaces, voice, accent and posture change mid-sentence.\nOrdinary Day: Gardening, long walks, talks with people only he can see.\nUnder Pressure: Eyes and voice change, and the air bends.",
+        "detailType": "detailed",
+        "hiddenInfo": "Identity: David Charles Haller, son of Professor X and Gabrielle Haller. Each personality controls a different power: Jack Wayne is a telekinetic, Cyndi a fire-starter.\nWants now: Stay David Haller; build a real relationship with his father.\nHides: A night when one personality nearly unmade history, which he remembers in pieces; that he is losing time again.\nLeverage: His father; gentleness; a telepathic probe, which tips him.\nConnections: Professor X, his father; Moira MacTaggert, who treated him on Muir Island; Shadow King, who hid in his mind in childhood; Magneto, whom part of him once tried to kill.\nAT THE TABLE: Headliner-scale and unstable: his personalities give telepathy, telekinesis, fire, teleportation and, at the top, reality-bending. Shock, grief or a telepathic probe can switch him; Professor X can sometimes anchor him. Dangerous to allies first, never a rescue button.",
+        "immunities": [],
+        "properName": "David Haller",
+        "currentArea": "Wild Verge",
+        "personality": [
+          "Apologizer: Says sorry for what the others did before anyone mentions it.",
+          "Gardener: Calm while his hands are in the soil.",
+          "Lost time: Stops mid-sentence to ask what day it is.",
+          "Gentle: Shows a scared kid a harmless light trick and stops if they flinch."
+        ],
+        "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/71594f35-7b5e-4534-b6cd-d0c225bc5adc.png",
+        "resistances": [],
+        "currentLocation": "Krakoa",
+        "vulnerabilities": [],
+        "voiceTag": "male young charismatic",
+        "initialRelationship": 0,
+        "successBonus": 0,
+        "damageReductionModifier": 25,
+        "healthMultiplier": 0.9,
+        "worldVoiceId": "mdc_legion"
+      },
+      "Order": {
+        "order": 360
+      }
+    }
   }
 }

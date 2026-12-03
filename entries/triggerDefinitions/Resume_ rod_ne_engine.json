@@ -1,54 +1,63 @@
 {
   "Resume: rod_ne_engine": {
-    "name": "Resume: rod_ne_engine",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "rod_ne_engine",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: rod_ne_engine",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: rod_ne_engine",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "rod_ne_engine",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "rod_ne_engine"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_rod_ne_engine",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"The Engine Goes Live\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "rod_ne_engine"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_rod_ne_engine",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "rod_ne_engine"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_rod_ne_engine",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 551
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"The Engine Goes Live\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "rod_ne_engine"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_rod_ne_engine",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

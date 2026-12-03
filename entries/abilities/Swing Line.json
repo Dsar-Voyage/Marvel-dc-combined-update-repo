@@ -1,15 +1,24 @@
 {
   "Swing Line": {
-    "name": "Swing Line",
-    "bonus": 13,
-    "cooldown": 14,
-    "description": "Use web lines for rapid aerial movement, rescue catches, momentum changes, or sharp directional travel through vertical space.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Web-Slinging"
+    "id": "Swing Line",
+    "components": {
+      "Ability": {
+        "name": "Swing Line",
+        "bonus": 13,
+        "cooldown": 14,
+        "description": "Use web lines for rapid aerial movement, rescue catches, momentum changes, or sharp directional travel through vertical space.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Web-Slinging"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 91
       }
-    ]
+    }
   }
 }

@@ -1,17 +1,26 @@
 {
   "Guardian Candidate Assessment": {
-    "name": "Guardian Candidate Assessment",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The Guardians of the Globe are running practical assessments for new team candidates.",
-    "mainObjective": "Survive and perform in the Guardian assessment exercise",
-    "questLocation": "Guardians of the Globe Headquarters",
-    "questStatement": "Complete the Guardian tryout scenario and demonstrate capability under pressure.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The tryout scenario has concluded and the player has received a preliminary evaluation from the Guardians assessment team."
-    },
-    "questDesignBrief": "The scenario escalates beyond what was planned — a real threat intrudes on the training exercise, and the candidates' response to an actual emergency becomes part of the assessment. How the player reacts when the safety net disappears matters more than their power demonstration.",
-    "status": "hidden"
+    "id": "Guardian Candidate Assessment",
+    "components": {
+      "Quest": {
+        "name": "Guardian Candidate Assessment",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The Guardians of the Globe are running practical assessments for new team candidates.",
+        "mainObjective": "Survive and perform in the Guardian assessment exercise",
+        "questLocation": "Guardians of the Globe Headquarters",
+        "questStatement": "Complete the Guardian tryout scenario and demonstrate capability under pressure.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The tryout scenario has concluded and the player has received a preliminary evaluation from the Guardians assessment team."
+        },
+        "questDesignBrief": "The scenario escalates beyond what was planned — a real threat intrudes on the training exercise, and the candidates' response to an actual emergency becomes part of the assessment. How the player reacts when the safety net disappears matters more than their power demonstration.",
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 190
+      }
+    }
   }
 }

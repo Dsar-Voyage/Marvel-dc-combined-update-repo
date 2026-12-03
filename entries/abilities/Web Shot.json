@@ -1,15 +1,24 @@
 {
   "Web Shot": {
-    "name": "Web Shot",
-    "bonus": 13,
-    "cooldown": 14,
-    "description": "Fire a fast line of webbing to restrain, disarm, anchor, interrupt movement, or create an improvised traversal point.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Web-Slinging"
+    "id": "Web Shot",
+    "components": {
+      "Ability": {
+        "name": "Web Shot",
+        "bonus": 13,
+        "cooldown": 14,
+        "description": "Fire a fast line of webbing to restrain, disarm, anchor, interrupt movement, or create an improvised traversal point.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Web-Slinging"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 11
       }
-    ]
+    }
   }
 }

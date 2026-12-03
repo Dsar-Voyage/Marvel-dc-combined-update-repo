@@ -1,15 +1,24 @@
 {
   "Orbital Environment Trap": {
-    "name": "Orbital Environment Trap",
-    "bonus": 11,
-    "cooldown": 20,
-    "description": "Exploit vacuum, acceleration, debris, atmosphere, gravity wells, and spacecraft structure to create problems raw strength alone does not solve.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Coalition Anti-Viltrumite Doctrine"
+    "id": "Orbital Environment Trap",
+    "components": {
+      "Ability": {
+        "name": "Orbital Environment Trap",
+        "bonus": 11,
+        "cooldown": 20,
+        "description": "Exploit vacuum, acceleration, debris, atmosphere, gravity wells, and spacecraft structure to create problems raw strength alone does not solve.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Coalition Anti-Viltrumite Doctrine"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1058
       }
-    ]
+    }
   }
 }

@@ -1,158 +1,60 @@
 {
   "Butcher Pits": {
-    "x": 0,
-    "y": 0,
-    "name": "Butcher Pits",
-    "areas": {
-      "Lava Trenches": {
-        "paths": [
-          "Iron Cages",
-          "Waiting Ledge"
+    "id": "Butcher Pits",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Butcher Pits",
+        "radius": 1,
+        "region": "Butcher Pit Badlands",
+        "factions": [
+          "Red Lantern Corps"
         ],
-        "description": "Open channels used as forge, disposal and threat. Ysmault does not separate the three. Cut deep into black rock, they run with slow orange lava under a skin of cooling crust. Heat shimmer bends everything beyond them, and the crust splits and pops as it moves. Red Lanterns heat iron bars in them beside whatever has been thrown there to burn.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/e9511315-22ff-434c-ba6c-d807ab606642.png"
-          }
-        }
-      },
-      "Iron Cages": {
-        "paths": [
-          "Lava Trenches",
-          "Rage Anvils"
+        "basicInfo": "A savage production and punishment zone where weapons, chains, and pain are treated as logistics. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Arrival Yard, Forge Line, Command Platform, Slag Works.\n\n## LAYOUT\nOpen lava trenches used as forge, disposal, and threat without distinction, iron cages beside the working floor, rage anvils shaped by fury rather than technique, and an overlook where the corps gathers to watch.\n\n## WHO IS HERE\nRed Lanterns forging crudely and effectively, whoever is next in the cages, and an audience that is not required and nearly total.\n\n## ACCESS\nArrive and be noticed. The proximity of cages to floor is the design.\n\n## WHAT YOU CAN DO HERE\nHave a weapon made badly and quickly. Free someone from a cage. Fight while the corps watches. Understand that the three functions of the trenches are deliberately not separated.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Pits forge Red Lantern weapons and punish prisoners on the same floor. The corps gathers on the Smoke Plume Overlook to watch whatever is happening. Nobody runs the Pits; whoever is angriest at the moment sets the pace.\n\n## SECRET\nA prisoner in the Iron Cages is a Sinestro Corps courier who knows who has been buying Qwardian weapons under the Red Lanterns' name. He has not been asked, because nobody here asks.\n\n## PEOPLE\n- Rage Anvils: Red Lanterns forging crudely and well.\n- Iron Cages and Waiting Ledge: prisoners and the next in line.\n- Smoke Plume Overlook: a crowd of Red Lanterns.\n\n## HOOKS\n- A target meant for execution starts talking, and what they say makes the crowd turn on someone else.\n- A visitor is offered a fight in the trenches instead of a cage.\n\n## REGIONAL MAP PLACEMENT\nButcher Pits lies in Butcher Pit Badlands, on the map of Ysmault.",
+        "visualTags": [
+          "chain pits",
+          "lava trenches",
+          "iron cages",
+          "smoke plumes",
+          "glowing slag",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Holding pens beside the working floor for whoever is next. The proximity is the design. Crude boxes of hammered iron bars are chained to stakes in the black rock, open on every side to the heat and noise of the forges. Red light from the trenches falls through the bars in stripes. Occupants change often, and the locks are never oiled.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/1f6ec3f9-9f4e-437e-a22e-7755e8ac5374.png"
-          }
-        }
-      },
-      "Rage Anvils": {
-        "paths": [
-          "Iron Cages",
-          "Smoke Plume Overlook"
-        ],
-        "description": "Striking surfaces where Red Lanterns beat weapons into shape by fury rather than technique. The results are crude, plentiful and effective. Lumps of black iron sunk into the rock serve as anvils, dented into craters by years of blows. Hammering never quite stops, and sparks scatter red across the ground. Finished blades go onto a heap uninspected.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/2cf37faa-620a-477b-ad80-e53eee8b1c99.png"
-          }
-        }
-      },
-      "Smoke Plume Overlook": {
-        "paths": [
-          "Rage Anvils",
-          "Slag Field"
-        ],
-        "description": "A vantage above the pits where the corps gathers to watch. Attendance is not required and is nearly total. It is a broad shelf of scorched rock beneath a column of black smoke that rises from the trenches and never clears. The crowd crouches and paces along the edge in the red glow, roaring at whatever happens below. Places along the edge change hands constantly.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ebedb483-fc9c-4073-bc6c-1c384e93e52e.png"
-          }
-        }
-      },
-      "Slag Field": {
-        "paths": [
-          "Smoke Plume Overlook",
-          "Waiting Ledge"
-        ],
-        "description": "Ground where failed work is discarded and continues to smoulder. Ysmault does not clear it and the field has grown for centuries. Mounds of twisted blades, cracked slag and half-melted chain spread out in every direction, glowing dull orange in their cracks. The mounds tick and settle as they cool. Paths across it shift each time something new is thrown on.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Waiting Ledge": {
-        "paths": [
-          "Slag Field",
-          "Lava Trenches"
-        ],
-        "description": "A rock shelf where corps members gather before a gathering, which is as close as Ysmault comes to organisation. Fights start here as often as they are prevented. The shelf has no cover and fills shoulder to shoulder, lit red from below by the trenches. Snarls and the crackle of rings fill the air. Blood on the stone is rarely more than a day old.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Butcher Pit Badlands",
-    "factions": [
-      "Red Lantern Corps"
-    ],
-    "basicInfo": "A savage production and punishment zone where weapons, chains, and pain are treated as logistics. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Arrival Yard, Forge Line, Command Platform, Slag Works.\n\n## LAYOUT\nOpen lava trenches used as forge, disposal, and threat without distinction, iron cages beside the working floor, rage anvils shaped by fury rather than technique, and an overlook where the corps gathers to watch.\n\n## WHO IS HERE\nRed Lanterns forging crudely and effectively, whoever is next in the cages, and an audience that is not required and nearly total.\n\n## ACCESS\nArrive and be noticed. The proximity of cages to floor is the design.\n\n## WHAT YOU CAN DO HERE\nHave a weapon made badly and quickly. Free someone from a cage. Fight while the corps watches. Understand that the three functions of the trenches are deliberately not separated.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Pits forge Red Lantern weapons and punish prisoners on the same floor. The corps gathers on the Smoke Plume Overlook to watch whatever is happening. Nobody runs the Pits; whoever is angriest at the moment sets the pace.\n\n## SECRET\nA prisoner in the Iron Cages is a Sinestro Corps courier who knows who has been buying Qwardian weapons under the Red Lanterns' name. He has not been asked, because nobody here asks.\n\n## PEOPLE\n- Rage Anvils: Red Lanterns forging crudely and well.\n- Iron Cages and Waiting Ledge: prisoners and the next in line.\n- Smoke Plume Overlook: a crowd of Red Lanterns.\n\n## HOOKS\n- A target meant for execution starts talking, and what they say makes the crowd turn on someone else.\n- A visitor is offered a fight in the trenches instead of a cage.\n\n## REGIONAL MAP PLACEMENT\nButcher Pits lies in Butcher Pit Badlands, on the map of Ysmault.",
-    "visualTags": [
-      "chain pits",
-      "lava trenches",
-      "iron cages",
-      "smoke plumes",
-      "glowing slag",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 9,
-      "max": 49
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 9,
+          "max": 49
         },
-        "imageUrl": "legacy/location_images/4da08b55-4481-49e4-a956-e3db96dd4f32.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/4da08b55-4481-49e4-a956-e3db96dd4f32.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Lava Trenches": true,
+          "Iron Cages": true,
+          "Rage Anvils": true,
+          "Smoke Plume Overlook": true,
+          "Slag Field": true,
+          "Waiting Ledge": true
+        }
+      },
+      "Order": {
+        "order": 89
       }
-    },
-    "initialKnown": false
+    }
   }
 }

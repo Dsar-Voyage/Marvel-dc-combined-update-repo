@@ -1,15 +1,24 @@
 {
   "Conditioned Push": {
-    "name": "Conditioned Push",
-    "bonus": 10,
-    "cooldown": 14,
-    "description": "Your training extends your physical ceiling past where most people would stop. When you need to perform under conditions of exhaustion, injury, or sustained effort, deeply ingrained conditioning carries you past the point an untrained person would fail.",
-    "requirements": [
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "athletics"
+    "id": "Conditioned Push",
+    "components": {
+      "Ability": {
+        "name": "Conditioned Push",
+        "bonus": 10,
+        "cooldown": 14,
+        "description": "Your training extends your physical ceiling past where most people would stop. When you need to perform under conditions of exhaustion, injury, or sustained effort, deeply ingrained conditioning carries you past the point an untrained person would fail.",
+        "requirements": [
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "athletics"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 538
       }
-    ]
+    }
   }
 }

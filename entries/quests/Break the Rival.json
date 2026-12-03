@@ -1,16 +1,25 @@
 {
   "Break the Rival": {
-    "name": "Break the Rival",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A competing criminal organization has consolidated enough to threaten the player's operational space. A third party with an interest in the outcome has provided information about their structural weak points. That information has a short shelf life.",
-    "mainObjective": "Dismantle the rival organization's critical operations using the provided intelligence",
-    "questLocation": "Gotham City",
-    "questStatement": "Use the intelligence to dismantle the rival organization's key operations before they can reinforce.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The rival organization’s critical operations are dismantled and their threat to the player’s operational space is broken."
-    },
-    "status": "hidden"
+    "id": "Break the Rival",
+    "components": {
+      "Quest": {
+        "name": "Break the Rival",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A competing criminal organization has consolidated enough to threaten the player's operational space. A third party with an interest in the outcome has provided information about their structural weak points. That information has a short shelf life.",
+        "mainObjective": "Dismantle the rival organization's critical operations using the provided intelligence",
+        "questLocation": "Gotham City",
+        "questStatement": "Use the intelligence to dismantle the rival organization's key operations before they can reinforce.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The rival organization’s critical operations are dismantled and their threat to the player’s operational space is broken."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 35
+      }
+    }
   }
 }

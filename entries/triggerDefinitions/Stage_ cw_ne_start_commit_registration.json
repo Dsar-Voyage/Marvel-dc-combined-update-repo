@@ -1,49 +1,58 @@
 {
   "Stage: cw_ne_start_commit_registration": {
-    "name": "Stage: cw_ne_start_commit_registration",
-    "recurring": false,
-    "conditions": [
-      {
-        "key": "civilWarActive",
-        "type": "read-boolean",
-        "value": true,
-        "operator": "equals"
+    "id": "Stage: cw_ne_start_commit_registration",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: cw_ne_start_commit_registration",
+        "recurring": false,
+        "conditions": [
+          {
+            "key": "civilWarActive",
+            "type": "read-boolean",
+            "value": true,
+            "operator": "equals"
+          },
+          {
+            "key": "civilWarSide",
+            "type": "read-string",
+            "value": "registration",
+            "operator": "equals"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "5"
+          }
+        ],
+        "effects": [
+          {
+            "type": "narrative-event-start",
+            "eventId": "cw_ne_commit_registration"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "cw_ne_commit_registration"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Make your registration public and live with it.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "key": "civilWarSide",
-        "type": "read-string",
-        "value": "registration",
-        "operator": "equals"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "5"
+      "Template": {},
+      "Order": {
+        "order": 296
       }
-    ],
-    "effects": [
-      {
-        "type": "narrative-event-start",
-        "eventId": "cw_ne_commit_registration"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "cw_ne_commit_registration"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Make your registration public and live with it.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

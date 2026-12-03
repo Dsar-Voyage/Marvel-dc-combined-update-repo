@@ -1,25 +1,34 @@
 {
   "Offer note: Angstrom Reckoning": {
-    "name": "Offer note: Angstrom Reckoning",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Angstrom Reckoning",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Angstrom Reckoning",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Angstrom Reckoning",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Angstrom Reckoning",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: An ally from the Invincible War reaches the party: Angstrom Levy's coordinated war has failed but his portals, evidence campaign and obsession remain, and the ally asks them to confront him and end it. A fresh portal reading pings their device. The work is at the Angstrom Levy Dimensional Laboratory, Chicago. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 648
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: An ally from the Invincible War reaches the party: Angstrom Levy's coordinated war has failed but his portals, evidence campaign and obsession remain, and the ally asks them to confront him and end it. A fresh portal reading pings their device. The work is at the Angstrom Levy Dimensional Laboratory, Chicago. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

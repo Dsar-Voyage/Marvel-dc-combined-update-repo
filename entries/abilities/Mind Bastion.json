@@ -1,25 +1,34 @@
 {
   "Mind Bastion": {
-    "name": "Mind Bastion",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Layer a physical energy barrier with an active psychic screen into one unified defense that closes physical and mental attack vectors simultaneously. Standard barriers leave the mind exposed to telepathy and psychic force. Standard psychic screens do nothing against kinetic threats. Mind Bastion closes both gaps at once, with each layer reinforcing the other's edges. Sustaining both simultaneously drains energy and focus at a doubled rate. The defense holds against combined physical and psychic assault where neither system alone would last — but maintaining it under prolonged multi-vector attack demands eventual resource choices.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Force Field"
+    "id": "Mind Bastion",
+    "components": {
+      "Ability": {
+        "name": "Mind Bastion",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Layer a physical energy barrier with an active psychic screen into one unified defense that closes physical and mental attack vectors simultaneously. Standard barriers leave the mind exposed to telepathy and psychic force. Standard psychic screens do nothing against kinetic threats. Mind Bastion closes both gaps at once, with each layer reinforcing the other's edges. Sustaining both simultaneously drains energy and focus at a doubled rate. The defense holds against combined physical and psychic assault where neither system alone would last — but maintaining it under prolonged multi-vector attack demands eventual resource choices.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Force Field"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Psionics"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Psionics"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 213
       }
-    ]
+    }
   }
 }

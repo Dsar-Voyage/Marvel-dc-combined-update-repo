@@ -1,40 +1,49 @@
 {
   "Safehouse Routine": {
-    "name": "Safehouse Routine",
-    "skills": [
-      {
-        "skill": "survival",
-        "modifier": 8
+    "id": "Safehouse Routine",
+    "components": {
+      "Trait": {
+        "name": "Safehouse Routine",
+        "skills": [
+          {
+            "skill": "survival",
+            "modifier": 8
+          },
+          {
+            "skill": "stealth",
+            "modifier": 5
+          },
+          {
+            "skill": "medicine",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "focus"
+          },
+          {
+            "modifier": 5,
+            "resource": "health"
+          }
+        ],
+        "attributes": [],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🏠 Any temporary space gets safer once you settle in: you check the exits, hide the supplies, clean the wounds, cover the windows and rehearse the escape routes.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Use this during downtime, fugitives-on-the-run arcs, secret base growth, lair play, and civilian hideouts. It can improve recovery and security when the story supports preparation; it does not create an invulnerable base."
       },
-      {
-        "skill": "stealth",
-        "modifier": 5
-      },
-      {
-        "skill": "medicine",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 620
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "focus"
-      },
-      {
-        "modifier": 5,
-        "resource": "health"
-      }
-    ],
-    "attributes": [],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🏠 Any temporary space gets safer once you settle in: you check the exits, hide the supplies, clean the wounds, cover the windows and rehearse the escape routes.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Use this during downtime, fugitives-on-the-run arcs, secret base growth, lair play, and civilian hideouts. It can improve recovery and security when the story supports preparation; it does not create an invulnerable base."
+    }
   }
 }

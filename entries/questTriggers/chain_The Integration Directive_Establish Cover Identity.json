@@ -1,20 +1,29 @@
 {
   "chain/The Integration Directive/Establish Cover Identity": {
-    "name": "chain/The Integration Directive/Establish Cover Identity",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "The Integration Directive"
+    "id": "chain/The Integration Directive/Establish Cover Identity",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/The Integration Directive/Establish Cover Identity",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Integration Directive"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Establish Cover Identity"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 399
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Establish Cover Identity"
-      }
-    ]
+    }
   }
 }

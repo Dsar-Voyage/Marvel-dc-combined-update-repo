@@ -1,25 +1,33 @@
 {
   "Sanctuary Space": {
-    "name": "Sanctuary Space",
-    "realm": "The Cosmos",
-    "x": 1,
-    "y": 1,
-    "basicInfo": "Hard, airless vacuum surrounds a jagged asteroid belt lit by purple nebula glow and the cold thrusters of moored dreadnoughts.",
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f18bf88a-d8d2-488c-9de1-f54240a83520.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "Sanctuary Space",
+    "components": {
+      "Region": {
+        "name": "Sanctuary Space",
+        "realm": "The Cosmos",
+        "x": 1,
+        "y": 1,
+        "basicInfo": "Hard, airless vacuum surrounds a jagged asteroid belt lit by purple nebula glow and the cold thrusters of moored dreadnoughts.",
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/f18bf88a-d8d2-488c-9de1-f54240a83520.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "factions": [
+          "Thanos' Black Order"
+        ],
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 360
       }
-    },
-    "factions": [
-      "Thanos' Black Order"
-    ],
-    "initialKnown": true
+    }
   }
 }

@@ -1,46 +1,55 @@
 {
   "Stage quests: extinction_protocol activation": {
-    "name": "Stage quests: extinction_protocol activation",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "extinctionStage",
-        "operator": "equals",
-        "value": "activation"
+    "id": "Stage quests: extinction_protocol activation",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage quests: extinction_protocol activation",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "extinctionStage",
+            "operator": "equals",
+            "value": "activation"
+          },
+          {
+            "type": "read-boolean",
+            "key": "extinctionProtocolActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "Weapon X Protocol One",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: An Extinction Protocol ally brings the party an intercept request now, in this scene: a tracking alert shows Sabretooth loose in the city as Weapon X's first live hunter, moving on an assigned target. The ask is to engage Sabretooth before he reaches that target. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "story",
+            "instruction": "Narrator only: A mutant contact on the Extinction Protocol front calls the party now, in this scene: live footage shows a Sentinel deployment working through the city while SHIELD and DEO units stand by and assess. The ask is to shut down or disrupt the Sentinel network node. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Weapon X Protocol One"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Sentinel Network Node"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "extinctionProtocolActive",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "quest-status",
-        "questId": "Weapon X Protocol One",
-        "operator": "equals",
-        "value": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 371
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: An Extinction Protocol ally brings the party an intercept request now, in this scene: a tracking alert shows Sabretooth loose in the city as Weapon X's first live hunter, moving on an assigned target. The ask is to engage Sabretooth before he reaches that target. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "story",
-        "instruction": "Narrator only: A mutant contact on the Extinction Protocol front calls the party now, in this scene: live footage shows a Sentinel deployment working through the city while SHIELD and DEO units stand by and assess. The ask is to shut down or disrupt the Sentinel network node. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Weapon X Protocol One"
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Sentinel Network Node"
-      }
-    ]
+    }
   }
 }

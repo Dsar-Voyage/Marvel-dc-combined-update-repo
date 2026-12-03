@@ -1,15 +1,24 @@
 {
   "Command Cluster": {
-    "name": "Command Cluster",
-    "bonus": 10,
-    "cooldown": 20,
-    "description": "Coordinate a limited squad of sequid bodies through one complex objective.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Sequid Hive-Mind"
+    "id": "Command Cluster",
+    "components": {
+      "Ability": {
+        "name": "Command Cluster",
+        "bonus": 10,
+        "cooldown": 20,
+        "description": "Coordinate a limited squad of sequid bodies through one complex objective.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Sequid Hive-Mind"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 455
       }
-    ]
+    }
   }
 }

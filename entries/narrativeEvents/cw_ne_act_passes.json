@@ -1,45 +1,54 @@
 {
   "cw_ne_act_passes": {
-    "beats": "Morning in Washington, D.C. The Superhuman Registration Act passed just after midnight and is now law, and the news is spreading through the city: on the National Mall, on the steps at Judiciary Square, in a crowd, on a diner screen, on a phone in someone's hand, whatever fits the scene. The reaction is immediate and divided: some celebrate, many are alarmed, and the first visible fracture between registered and unregistered hero communities is forming in public. Tony Stark (Iron Man) is in the coverage making a restrained but clearly pro-registration statement. Batman has gone quiet. The default course, as pressure the player characters can change: enforcement guidance has not caught up with the law, people with badges and no procedure start improvising, and within this scene someone within reach is pressed to register, pulled aside by an officer, or caught in a crowd that turns. The political space is suddenly open, and someone has to react, talk to someone, or make a first move in it. The Act itself cannot be undone today.\n\nA civilian or street-level party meets the news in the middle of an ordinary morning and then on its own block. A hero or team party is recognised in the crowd, and both camps want to know which way it leans. An agency or government party is handed an order written in the night and told to apply it now. A villain party sees a city whose heroes are about to split and starts pricing the fracture. A party away from Washington meets the same morning as news: the coverage on every screen and a hero it knows taking a side. It enters this scene when it chooses to act on it.\n\nThe event is complete when the player characters have answered the Act's passage in front of someone and their first position in the unfolding conflict is clear.",
-    "title": "The Act Passes",
-    "targetTurns": 24,
-    "onCompleteEffects": [
-      {
-        "type": "quest-init",
-        "value": "The Vote",
-        "operator": "set"
+    "id": "cw_ne_act_passes",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "Morning in Washington, D.C. The Superhuman Registration Act passed just after midnight and is now law, and the news is spreading through the city: on the National Mall, on the steps at Judiciary Square, in a crowd, on a diner screen, on a phone in someone's hand, whatever fits the scene. The reaction is immediate and divided: some celebrate, many are alarmed, and the first visible fracture between registered and unregistered hero communities is forming in public. Tony Stark (Iron Man) is in the coverage making a restrained but clearly pro-registration statement. Batman has gone quiet. The default course, as pressure the player characters can change: enforcement guidance has not caught up with the law, people with badges and no procedure start improvising, and within this scene someone within reach is pressed to register, pulled aside by an officer, or caught in a crowd that turns. The political space is suddenly open, and someone has to react, talk to someone, or make a first move in it. The Act itself cannot be undone today.\n\nA civilian or street-level party meets the news in the middle of an ordinary morning and then on its own block. A hero or team party is recognised in the crowd, and both camps want to know which way it leans. An agency or government party is handed an order written in the night and told to apply it now. A villain party sees a city whose heroes are about to split and starts pricing the fracture. A party away from Washington meets the same morning as news: the coverage on every screen and a hero it knows taking a side. It enters this scene when it chooses to act on it.\n\nThe event is complete when the player characters have answered the Act's passage in front of someone and their first position in the unfolding conflict is clear.",
+        "title": "The Act Passes",
+        "targetTurns": 24,
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "value": "The Vote",
+            "operator": "set"
+          },
+          {
+            "type": "quest-init",
+            "value": "First Contact",
+            "operator": "set"
+          },
+          {
+            "key": "registrationPassed",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Civil War",
+            "objectiveId": "act"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Civil War",
+            "objectiveId": "act"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Civil War",
+            "objectiveId": "side"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Civil War",
+            "objectiveId": "enforcement"
+          }
+        ]
       },
-      {
-        "type": "quest-init",
-        "value": "First Contact",
-        "operator": "set"
-      },
-      {
-        "key": "registrationPassed",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Civil War",
-        "objectiveId": "act"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Civil War",
-        "objectiveId": "act"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Civil War",
-        "objectiveId": "side"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Civil War",
-        "objectiveId": "enforcement"
+      "Template": {},
+      "Order": {
+        "order": 8
       }
-    ]
+    }
   }
 }

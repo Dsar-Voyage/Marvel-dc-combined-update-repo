@@ -1,30 +1,39 @@
 {
   "zv_ne_war_of_two_empires": {
-    "beats": "At one of Zod's artificial-sun platforms, under Viltrumite attack, the conflict expands beyond one orbital battle. Zod holds the strategic advantage and keeps winning direct Kryptonian-versus-Viltrumite clashes, but Thragg refuses to provide clean targets: Viltrumite forces disperse through imperial routes, attack artificial suns, isolate Phantom Zone logistics, weaponize occupied systems, and use experience, formations, sacrifice and hard counters to make every gain expensive. Zod answers as a conqueror who wants an empire to rule rather than ruins to inherit: he captures command assets, offers conditional rank to useful defectors, punishes resistance publicly and protects infrastructure he intends to control. Thragg answers as a ruler whose species cannot accept subordination, even if continued resistance risks the empire built in its name. The default course, as pressure that can be changed: one local objective with strategic meaning is in reach now — evacuate a colony, protect or expose a witness, move countermeasure data, sabotage or defend the solar platform, prevent a massacre, rescue prisoners, keep a relay open, or decide which outside power receives proof. Do not decide the final victor unless the active story has earned a decisive outcome.\n\nLower-power characters have real leverage here, in data, witnesses, relays and evacuation routes; high-power characters may enter combat but cannot casually decide the entire war. A hero or cosmic party may defend or break the platform. An agency or Coalition-aligned party may be the outside power deciding what proof it receives. A party elsewhere in the war hears which colony, witness or relay needs someone and chooses which to reach.\n\nThe event is complete when one lasting consequence of the local objective has landed and the campaign's next direction has become clear.",
-    "title": "War of the Two Empires",
-    "targetTurns": 28,
-    "onCompleteEffects": [
-      {
-        "key": "zodViltrumWarStage",
-        "type": "write-string",
-        "value": "campaign",
-        "operator": "set"
+    "id": "zv_ne_war_of_two_empires",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "At one of Zod's artificial-sun platforms, under Viltrumite attack, the conflict expands beyond one orbital battle. Zod holds the strategic advantage and keeps winning direct Kryptonian-versus-Viltrumite clashes, but Thragg refuses to provide clean targets: Viltrumite forces disperse through imperial routes, attack artificial suns, isolate Phantom Zone logistics, weaponize occupied systems, and use experience, formations, sacrifice and hard counters to make every gain expensive. Zod answers as a conqueror who wants an empire to rule rather than ruins to inherit: he captures command assets, offers conditional rank to useful defectors, punishes resistance publicly and protects infrastructure he intends to control. Thragg answers as a ruler whose species cannot accept subordination, even if continued resistance risks the empire built in its name. The default course, as pressure that can be changed: one local objective with strategic meaning is in reach now — evacuate a colony, protect or expose a witness, move countermeasure data, sabotage or defend the solar platform, prevent a massacre, rescue prisoners, keep a relay open, or decide which outside power receives proof. Do not decide the final victor unless the active story has earned a decisive outcome.\n\nLower-power characters have real leverage here, in data, witnesses, relays and evacuation routes; high-power characters may enter combat but cannot casually decide the entire war. A hero or cosmic party may defend or break the platform. An agency or Coalition-aligned party may be the outside power deciding what proof it receives. A party elsewhere in the war hears which colony, witness or relay needs someone and chooses which to reach.\n\nThe event is complete when one lasting consequence of the local objective has landed and the campaign's next direction has become clear.",
+        "title": "War of the Two Empires",
+        "targetTurns": 28,
+        "onCompleteEffects": [
+          {
+            "key": "zodViltrumWarStage",
+            "type": "write-string",
+            "value": "campaign",
+            "operator": "set"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "War of the Two Empires",
+            "objectiveId": "war"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "War of the Two Empires",
+            "objectiveId": "war"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "War of the Two Empires",
+            "objectiveId": "D2O7BXeY"
+          }
+        ]
       },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "War of the Two Empires",
-        "objectiveId": "war"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "War of the Two Empires",
-        "objectiveId": "war"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "War of the Two Empires",
-        "objectiveId": "after"
+      "Template": {},
+      "Order": {
+        "order": 53
       }
-    ]
+    }
   }
 }

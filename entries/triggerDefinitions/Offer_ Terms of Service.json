@@ -1,48 +1,57 @@
 {
   "Offer: Terms of Service": {
-    "name": "Offer: Terms of Service",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Belle Reve Penitentiary"
+    "id": "Offer: Terms of Service",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: Terms of Service",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Belle Reve Penitentiary"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Terms of Service",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "offerTok",
+            "operator": "regex",
+            "value": "^(0|4)$"
+          },
+          {
+            "type": "read-string",
+            "key": "lanes",
+            "operator": "regex",
+            "value": "\\|(villain|prison)\\|"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A government representative visits the party at Belle Reve with an offer of service on a deniable task force in exchange for commuted time, and asks them to negotiate the terms and take the first assignment. The contract lies on the table between them. The work is at Belle Reve Penitentiary, Louisiana. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Terms of Service"
+          },
+          {
+            "type": "write-string",
+            "key": "offerTok",
+            "operator": "set",
+            "value": ""
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Terms of Service",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "read-string",
-        "key": "offerTok",
-        "operator": "regex",
-        "value": "^(0|4)$"
-      },
-      {
-        "type": "read-string",
-        "key": "lanes",
-        "operator": "regex",
-        "value": "\\|(villain|prison)\\|"
+      "Template": {},
+      "Order": {
+        "order": 604
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A government representative visits the party at Belle Reve with an offer of service on a deniable task force in exchange for commuted time, and asks them to negotiate the terms and take the first assignment. The contract lies on the table between them. The work is at Belle Reve Penitentiary, Louisiana. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Terms of Service"
-      },
-      {
-        "type": "write-string",
-        "key": "offerTok",
-        "operator": "set",
-        "value": ""
-      }
-    ]
+    }
   }
 }

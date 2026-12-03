@@ -1,15 +1,24 @@
 {
   "Royal Guard Intercept": {
-    "name": "Royal Guard Intercept",
-    "bonus": 13,
-    "cooldown": 16,
-    "description": "Step into an attack lane meant for an ally, catch or redirect the threat with a spear, shield, or controlled body position, then return pressure without abandoning the protected person.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Dora Milaje Formation Arts"
+    "id": "Royal Guard Intercept",
+    "components": {
+      "Ability": {
+        "name": "Royal Guard Intercept",
+        "bonus": 13,
+        "cooldown": 16,
+        "description": "Step into an attack lane meant for an ally, catch or redirect the threat with a spear, shield, or controlled body position, then return pressure without abandoning the protected person.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Dora Milaje Formation Arts"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 958
       }
-    ]
+    }
   }
 }

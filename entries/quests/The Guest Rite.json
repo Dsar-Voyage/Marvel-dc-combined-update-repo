@@ -1,17 +1,26 @@
 {
   "The Guest Rite": {
-    "name": "The Guest Rite",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The Amazons of the Royal Forum",
-    "mainObjective": "Complete the guest rite on Themyscira without breaking a sacred expectation",
-    "questStatement": "Themyscira almost never admits outsiders, and the guest rite carries expectations the player only partly understands. Complete it without breaking one.",
-    "questDesignBrief": "Themyscira Guest Rite opener. The Amazons are watchful, not hostile. A misunderstanding handled gracefully counts. A test of honor may be public. Hippolyta keeps the throne as sacred authority.",
-    "completionCondition": {
-      "type": "story",
-      "query": "On Themyscira, the guest rite has been completed and the Amazons have acknowledged the player as a guest in good standing, or as one who gave offense and answered for it. Not while the rite is still under way."
-    },
-    "status": "hidden",
-    "questLocation": "Themyscira"
+    "id": "The Guest Rite",
+    "components": {
+      "Quest": {
+        "name": "The Guest Rite",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The Amazons of the Royal Forum",
+        "mainObjective": "Complete the guest rite on Themyscira without breaking a sacred expectation",
+        "questStatement": "Themyscira almost never admits outsiders, and the guest rite carries expectations the player only partly understands. Complete it without breaking one.",
+        "questDesignBrief": "Themyscira Guest Rite opener. The Amazons are watchful, not hostile. A misunderstanding handled gracefully counts. A test of honor may be public. Hippolyta keeps the throne as sacred authority.",
+        "completionCondition": {
+          "type": "story",
+          "query": "On Themyscira, the guest rite has been completed and the Amazons have acknowledged the player as a guest in good standing, or as one who gave offense and answered for it. Not while the rite is still under way."
+        },
+        "status": "hidden",
+        "questLocation": "Themyscira"
+      },
+      "Template": {},
+      "Order": {
+        "order": 238
+      }
+    }
   }
 }

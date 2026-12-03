@@ -1,41 +1,50 @@
 {
   "Setup: gear Armor-Piercing Rifle": {
-    "name": "Setup: gear Armor-Piercing Rifle",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Signature Gear — Armor-Piercing Rifle"
+    "id": "Setup: gear Armor-Piercing Rifle",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: gear Armor-Piercing Rifle",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Signature Gear — Armor-Piercing Rifle"
+          },
+          {
+            "type": "player-item",
+            "item": "Armor-Piercing Rifle",
+            "operator": "lessThan",
+            "value": 1
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "game-tick",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Armor-Piercing Rifle is with the character from the start; it is theirs."
+          },
+          {
+            "type": "item-add",
+            "item": "Armor-Piercing Rifle",
+            "quantity": 1
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-item",
-        "item": "Armor-Piercing Rifle",
-        "operator": "lessThan",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "lessThanOrEqual",
-        "value": 2
+      "Template": {},
+      "Order": {
+        "order": 189
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Armor-Piercing Rifle is with the character from the start; it is theirs."
-      },
-      {
-        "type": "item-add",
-        "item": "Armor-Piercing Rifle",
-        "quantity": 1
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

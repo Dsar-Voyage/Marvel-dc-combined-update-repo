@@ -1,16 +1,25 @@
 {
   "Answer the First Call": {
-    "name": "Answer the First Call",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The new team's loft scanner picks up its first live distress call, from Metropolis, and if the team ignores it now they may never become a team in public at all.",
-    "mainObjective": "Respond to the first live call in Metropolis and identify the real threat",
-    "questLocation": "Metropolis",
-    "questStatement": "Reach the call in Metropolis, figure out what kind of emergency it really is, and prove the group can function under pressure. A team in another city's loft takes the call as the first trip it makes together.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The team's first live call in Metropolis has been answered and resolved, and the real threat behind it is identified. Not when the call has only been heard or the team is still on its way."
-    },
-    "status": "hidden"
+    "id": "Answer the First Call",
+    "components": {
+      "Quest": {
+        "name": "Answer the First Call",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The new team's loft scanner picks up its first live distress call, from Metropolis, and if the team ignores it now they may never become a team in public at all.",
+        "mainObjective": "Respond to the first live call in Metropolis and identify the real threat",
+        "questLocation": "Metropolis",
+        "questStatement": "Reach the call in Metropolis, figure out what kind of emergency it really is, and prove the group can function under pressure. A team in another city's loft takes the call as the first trip it makes together.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The team's first live call in Metropolis has been answered and resolved, and the real threat behind it is identified. Not when the call has only been heard or the team is still on its way."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 109
+      }
+    }
   }
 }

@@ -1,156 +1,58 @@
 {
   "Crown City of Spartax": {
-    "x": 0,
-    "y": 0,
-    "name": "Crown City of Spartax",
-    "areas": {
-      "Royal Promenade": {
-        "paths": [
-          "Court of Favours",
-          "Lower Terraces"
+    "id": "Crown City of Spartax",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Crown City of Spartax",
+        "radius": 1,
+        "region": "Crown City Basin",
+        "factions": [],
+        "basicInfo": "The dynastic capital of Spartax, all polished prestige, elevated courts, and the quiet arithmetic of royal power. Spartax sells hierarchy as sophistication and is very good at it. Everything expensive here is visible, and everything decided here happens somewhere that is not.\n\n## LAYOUT\nA royal promenade built for being seen on, a court of favors granting petitions from a ledger nobody admits exists, fashion terraces signalling alignment, and client-world offices with handsome waiting rooms.\n\n## WHO IS HERE\nCourt society, favor brokers, design houses, and client-world representatives whose waiting time is the message.\n\n## ACCESS\nLooking like you belong opens the promenade; standing opens everything else.\n\n## WHAT YOU CAN DO HERE\nAcquire, spend, or inherit a favor. Read the season's silhouettes. Wait in a client-world office and understand what the wait means. Discover the ledger.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Crown City sells hierarchy as sophistication. Favors are currency, they compound, and they are inherited. Client-world offices wait to be seen, and the waiting is the message.\n\n## SECRET\nThe Debt Registry shows three client worlds already in default. The repossession orders are signed in the regent's name, not the monarch's, which a careful reader of the seals notices.\n\n## PEOPLE\nRoyal Promenade: courtiers being seen. Court of Favours: brokers who grant petitions from a ledger nobody admits exists. Fashion Terraces: design houses reading the succession in silhouettes. Client-World Offices: envoys who have waited months. Lower Terraces: servants who know which nobles are bankrupt.\n\n## HOOKS\n- A client-world envoy offers a party her world's last unpledged asset to buy a hearing.\n\n## REGIONAL MAP PLACEMENT\nCrown City of Spartax lies in Crown City Basin, on the map of Spartax.",
+        "visualTags": [
+          "royal skyline",
+          "elevated courts",
+          "opulent towers",
+          "star banners",
+          "imperial gardens",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "A ceremonial avenue built for processions and for being seen on. Access is nominally public and practically governed by who can afford to look like they belong. Pale paving wide enough for floating carriages runs between sunlit gilded colonnades and banners. Heels click and echo along it. Wardens move on anyone walking fast, which reads as having somewhere to be.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/1199d1b7-de35-48f4-93bd-96b0159a30b2.png"
-          }
-        }
-      },
-      "Court of Favours": {
-        "paths": [
-          "Royal Promenade",
-          "Fashion Terraces"
-        ],
-        "description": "An audience floor where petitions are granted according to a ledger nobody admits exists. Favours are currency, they compound, and they are inherited. Petitioners wait on benches by rank across polished dark stone, lit from high windows. Clerks strike a small bell before calling each name. Nobody gives thanks here, since thanks would admit a debt.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/05d981ab-9977-41f3-bb7a-ac2bee6c4f41.png"
-          }
-        }
-      },
-      "Fashion Terraces": {
-        "paths": [
-          "Court of Favours",
-          "Client-World Offices"
-        ],
-        "description": "Design houses whose collections signal political alignment for anyone who can read them. A season's silhouette is a statement about the succession. Glass-fronted salons step down the terraces, each with a short runway under warm angled light. Silk rustles under murmured commentary during shows. A cancelled fitting is read as a change of side.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/9f715125-7b56-48d9-91dd-2ee7a0437840.png"
-          }
-        }
-      },
-      "Client-World Offices": {
-        "paths": [
-          "Fashion Terraces",
-          "Debt Registry"
-        ],
-        "description": "Administrative suites where Spartax's dependent worlds keep permanent representation. The offices are handsome, the waiting is long, and the length of the wait is the message. Each suite has panelled walls, its world's flag and deep chairs in soft afternoon light. Clerks call appointments quietly, and regulars bring work and sit facing the door.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/7990c6a6-28d9-4187-9608-2791365d7f1a.png"
-          }
-        }
-      },
-      "Debt Registry": {
-        "paths": [
-          "Client-World Offices",
-          "Lower Terraces"
-        ],
-        "description": "Where obligations between noble houses are recorded formally, which most participants regard as vulgar and all of them use. Inheritance of debt is automatic. Registrars under glass lamps enter each obligation in bound volumes and a crystal archive. Stewards come in place of nobles, and styluses scratch all day. The busiest volumes are rebound every few years.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Lower Terraces": {
-        "paths": [
-          "Debt Registry",
-          "Royal Promenade"
-        ],
-        "description": "Districts serving the promenade above, where the staff, drivers and suppliers of court society live. Everyone here knows a great deal and is paid to be discreet. Plain stone housing crowds steep streets in the upper city's shade. Delivery skiffs whine up the ramps before dawn. Livery dries on lines between windows, and nobody hangs out the wrong colours.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Crown City Basin",
-    "factions": [],
-    "basicInfo": "The dynastic capital of Spartax, all polished prestige, elevated courts, and the quiet arithmetic of royal power. Spartax sells hierarchy as sophistication and is very good at it. Everything expensive here is visible, and everything decided here happens somewhere that is not.\n\n## LAYOUT\nA royal promenade built for being seen on, a court of favors granting petitions from a ledger nobody admits exists, fashion terraces signalling alignment, and client-world offices with handsome waiting rooms.\n\n## WHO IS HERE\nCourt society, favor brokers, design houses, and client-world representatives whose waiting time is the message.\n\n## ACCESS\nLooking like you belong opens the promenade; standing opens everything else.\n\n## WHAT YOU CAN DO HERE\nAcquire, spend, or inherit a favor. Read the season's silhouettes. Wait in a client-world office and understand what the wait means. Discover the ledger.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Crown City sells hierarchy as sophistication. Favors are currency, they compound, and they are inherited. Client-world offices wait to be seen, and the waiting is the message.\n\n## SECRET\nThe Debt Registry shows three client worlds already in default. The repossession orders are signed in the regent's name, not the monarch's, which a careful reader of the seals notices.\n\n## PEOPLE\nRoyal Promenade: courtiers being seen. Court of Favours: brokers who grant petitions from a ledger nobody admits exists. Fashion Terraces: design houses reading the succession in silhouettes. Client-World Offices: envoys who have waited months. Lower Terraces: servants who know which nobles are bankrupt.\n\n## HOOKS\n- A client-world envoy offers a party her world's last unpledged asset to buy a hearing.\n\n## REGIONAL MAP PLACEMENT\nCrown City of Spartax lies in Crown City Basin, on the map of Spartax.",
-    "visualTags": [
-      "royal skyline",
-      "elevated courts",
-      "opulent towers",
-      "star banners",
-      "imperial gardens",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 6,
-      "max": 40
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 6,
+          "max": 40
         },
-        "imageUrl": "legacy/location_images/37933985-c13d-4d2b-b101-7a81af68a93b.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/37933985-c13d-4d2b-b101-7a81af68a93b.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Royal Promenade": true,
+          "Court of Favours": true,
+          "Fashion Terraces": true,
+          "Client-World Offices": true,
+          "Debt Registry": true,
+          "Lower Terraces": true
+        }
+      },
+      "Order": {
+        "order": 205
       }
-    },
-    "initialKnown": false
+    }
   }
 }

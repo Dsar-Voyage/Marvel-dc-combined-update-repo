@@ -1,15 +1,24 @@
 {
   "Cutting Gust": {
-    "name": "Cutting Gust",
-    "bonus": 14,
-    "cooldown": 16,
-    "description": "Shape compressed air into a slicing burst or forceful stream that pressures targets at range.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Air Control"
+    "id": "Cutting Gust",
+    "components": {
+      "Ability": {
+        "name": "Cutting Gust",
+        "bonus": 14,
+        "cooldown": 16,
+        "description": "Shape compressed air into a slicing burst or forceful stream that pressures targets at range.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Air Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 188
       }
-    ]
+    }
   }
 }

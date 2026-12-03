@@ -1,53 +1,62 @@
 {
   "Runaway Drifter": {
-    "name": "Runaway Drifter",
-    "skills": [
-      {
-        "skill": "survival",
-        "modifier": 5
+    "id": "Runaway Drifter",
+    "components": {
+      "Trait": {
+        "name": "Runaway Drifter",
+        "skills": [
+          {
+            "skill": "survival",
+            "modifier": 5
+          },
+          {
+            "skill": "stealth",
+            "modifier": 5
+          },
+          {
+            "skill": "persuasion",
+            "modifier": 5
+          },
+          {
+            "skill": "scavenging",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "stamina"
+          },
+          {
+            "modifier": -5,
+            "resource": "focus"
+          },
+          {
+            "modifier": 5,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🎒 For long stretches you drifted from place to place with no roots, no support and no certainty. Leaving before anything can fully claim you has become a habit.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Weatherproof Bedroll",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "They left, and kept leaving — new towns read in an afternoon, attachments packed light, exits maintained like hygiene. Show the fluency of the road: bus stations, day labor, kindness assessed for hooks. They can vanish from a life in an hour, and the skill cuts both ways. Whatever they ran from originally is still back there, patient as a mailbox."
       },
-      {
-        "skill": "stealth",
-        "modifier": 5
-      },
-      {
-        "skill": "persuasion",
-        "modifier": 5
-      },
-      {
-        "skill": "scavenging",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 496
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "stamina"
-      },
-      {
-        "modifier": -5,
-        "resource": "focus"
-      },
-      {
-        "modifier": 5,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🎒 For long stretches you drifted from place to place with no roots, no support and no certainty. Leaving before anything can fully claim you has become a habit.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Weatherproof Bedroll",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "They left, and kept leaving — new towns read in an afternoon, attachments packed light, exits maintained like hygiene. Show the fluency of the road: bus stations, day labor, kindness assessed for hooks. They can vanish from a life in an hour, and the skill cuts both ways. Whatever they ran from originally is still back there, patient as a mailbox."
+    }
   }
 }

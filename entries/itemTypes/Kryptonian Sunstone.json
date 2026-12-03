@@ -1,28 +1,37 @@
 {
   "Kryptonian Sunstone": {
-    "name": "Kryptonian Sunstone",
-    "slot": "Tool",
-    "bonuses": [
-      {
-        "type": "skill",
-        "value": 6,
-        "variable": "science"
+    "id": "Kryptonian Sunstone",
+    "components": {
+      "ItemDefinition": {
+        "name": "Kryptonian Sunstone",
+        "slot": "Tool",
+        "bonuses": [
+          {
+            "type": "skill",
+            "value": 6,
+            "variable": "science"
+          },
+          {
+            "type": "skill",
+            "value": 5,
+            "variable": "engineering"
+          },
+          {
+            "type": "resource",
+            "value": 8,
+            "variable": "focus"
+          }
+        ],
+        "category": "Tool",
+        "description": "🟠 Legendary · A crystalline data lattice storing Kryptonian civilisation — history, science, law, genetic archives, and the recorded personalities of the dead. A Sunstone can construct crystal architecture from raw material, interface with Kryptonian systems, and project an interactive archive that speaks with the voices of people who died with the planet. It responds only to Kryptonian biometrics or a key deliberately shared. What it holds is authoritative on Krypton and silent on everything else, and several of its recordings were made by people who had reasons to shade the truth. In the wrong hands it is a blueprint for Kryptonian weapons and a map of every Kryptonian survivor.",
+        "mediaContent": "",
+        "tier": "legendary",
+        "estimatedValue": 280000
       },
-      {
-        "type": "skill",
-        "value": 5,
-        "variable": "engineering"
-      },
-      {
-        "type": "resource",
-        "value": 8,
-        "variable": "focus"
+      "Template": {},
+      "Order": {
+        "order": 254
       }
-    ],
-    "category": "Tool",
-    "description": "🟠 Legendary · A crystalline data lattice storing Kryptonian civilisation — history, science, law, genetic archives, and the recorded personalities of the dead. A Sunstone can construct crystal architecture from raw material, interface with Kryptonian systems, and project an interactive archive that speaks with the voices of people who died with the planet. It responds only to Kryptonian biometrics or a key deliberately shared. What it holds is authoritative on Krypton and silent on everything else, and several of its recordings were made by people who had reasons to shade the truth. In the wrong hands it is a blueprint for Kryptonian weapons and a map of every Kryptonian survivor.",
-    "mediaContent": "",
-    "tier": "legendary",
-    "estimatedValue": 280000
+    }
   }
 }

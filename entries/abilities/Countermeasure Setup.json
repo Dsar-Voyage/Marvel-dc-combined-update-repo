@@ -1,24 +1,33 @@
 {
   "Countermeasure Setup": {
-    "name": "Countermeasure Setup",
-    "bonus": 24,
-    "cooldown": 18,
-    "description": "Turn known information into a prepared counter: bait, material, terrain, frequency, ward, exposure angle, legal pressure, or timing. Improves a planned countermeasure when the player has gathered the needed evidence first.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Weakness Exploiter"
+    "id": "Countermeasure Setup",
+    "components": {
+      "Ability": {
+        "name": "Countermeasure Setup",
+        "bonus": 24,
+        "cooldown": 18,
+        "description": "Turn known information into a prepared counter: bait, material, terrain, frequency, ward, exposure angle, legal pressure, or timing. Improves a planned countermeasure when the player has gathered the needed evidence first.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Weakness Exploiter"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "investigation"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 30
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 45,
-        "variable": "investigation"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 30
+      "Template": {},
+      "Order": {
+        "order": 866
       }
-    ]
+    }
   }
 }

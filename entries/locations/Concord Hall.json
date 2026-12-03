@@ -1,156 +1,58 @@
 {
   "Concord Hall": {
-    "x": 19.1,
-    "y": -11,
-    "name": "Concord Hall",
-    "areas": {
-      "Neutral Floor": {
-        "paths": [
-          "Translation Gallery",
-          "Press Gallery"
+    "id": "Concord Hall",
+    "components": {
+      "Location": {
+        "x": 19.1,
+        "y": -11,
+        "name": "Concord Hall",
+        "radius": 1,
+        "region": "Council Nexus",
+        "factions": [],
+        "basicInfo": "A central diplomatic forum where interstellar powers perform civility while measuring each other's weakness. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Arrival Concourse, Embassy Hall, Council Chamber, Security Ring.\n\n## LAYOUT\nA neutral negotiating floor laid out so no delegation holds a superior position, translation galleries, recess corridors wider than the chamber, and a delegation wing assigned by protocol.\n\n## WHO IS HERE\nDelegates, translators who carry meaning between species with no shared concepts, and staff from unaligned worlds. Real agreements happen in the corridors.\n\n## ACCESS\nAccreditation. Weapons are surrendered at the cordon.\n\n## WHAT YOU CAN DO HERE\nNegotiate formally and settle informally. Use a translator's discretion. Attend a session where nothing is decided. Discover the geometry of the floor took longer to agree than most treaties.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe formal sessions are theater and everyone knows it. Agreements are reached in the Recess Corridors, and translators carry meaning between species that share no concepts, which makes them powerful.\n\n## SECRET\nA senior translator in the Translation Gallery has been shading Coalition of Planets petitions to sound weaker. The gallery keeps original recordings, and they do not match the transcripts.\n\n## PEOPLE\nNeutral Floor: delegates and session clerks. Translation Gallery: translators in booths, the senior ones admired and feared. Recess Corridors: aides of the Kree, Skrull, Shi'ar, and Spartax legations. Press Gallery: reporters who know which sessions matter.\n\n## HOOKS\n- A junior translator asks a party to compare one recording with its transcript.\n\n## REGIONAL MAP PLACEMENT\nConcord Hall lies in Council Nexus, on the star map of the Cosmos.",
+        "visualTags": [
+          "neutral forum",
+          "embassy lights",
+          "treaty chamber",
+          "formal dais",
+          "star maps",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "The Nexus's main negotiating chamber, laid out so no delegation occupies a superior position. Identical tables form an unbroken ring on a level floor with no dais or head seat, lit so no table sits in shadow. Translator channels murmur in every earpiece during a session. The geometry took longer to agree than most treaties.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/2fbe3384-4f72-4138-b847-e6283636049b.png"
-          }
-        }
-      },
-      "Translation Gallery": {
-        "paths": [
-          "Neutral Floor",
-          "Recess Corridors"
-        ],
-        "description": "Booths where meaning is carried between species that do not share concepts, let alone words. They ring the chamber behind tinted glass, each lit by a small console glow, and a low murmur of many languages runs along the gallery whenever a session sits. Translators here hold real power and know it.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a3df3b09-9744-4979-8cbb-5297bfd855cf.png"
-          }
-        }
-      },
-      "Recess Corridors": {
-        "paths": [
-          "Translation Gallery",
-          "Delegation Wing"
-        ],
-        "description": "Informal spaces where the actual agreements are reached between sessions. Benches, alcoves and standing tables break up long galleries lit by warm panels, and thick carpet keeps each conversation inside its own group. Delegates who never speak in session talk freely here. The corridors are wider than the chamber for a reason.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/86985a16-a653-4b44-a089-6d4f291ad303.png"
-          }
-        }
-      },
-      "Delegation Wing": {
-        "paths": [
-          "Recess Corridors",
-          "Ratification Chamber"
-        ],
-        "description": "Residential suites for accredited delegations, assigned by protocol and constantly disputed. Each door carries a world's seal, and behind it the gravity and air are tuned to the species inside, so the threshold gives a faint push. Protocol officers field complaints in low voices along the dim halls. No two delegations agree on which suites are better.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5ec09bbc-48c8-407e-8e61-ae12a16ac45e.png"
-          }
-        }
-      },
-      "Ratification Chamber": {
-        "paths": [
-          "Delegation Wing",
-          "Press Gallery"
-        ],
-        "description": "Where agreed texts are signed and sealed in the presence of witnesses from unaligned worlds. A low dais holds one plain table under a bright lamp, and the witnesses stand along the walls in a half circle. The press of the seal makes a heavy click that carries in the hush. The room is small, the ceremony is short, and the consequences bind fleets.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Press Gallery": {
-        "paths": [
-          "Ratification Chamber",
-          "Neutral Floor"
-        ],
-        "description": "Accredited observers from member worlds report proceedings home, subject to a delay that every delegation exploits. Their balcony looks down on the chamber from behind glass, crowded with recording rigs and relay screens, and keys rattle constantly in the glow. What is said for the gallery differs from what is said in recess.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Council Nexus",
-    "factions": [],
-    "basicInfo": "A central diplomatic forum where interstellar powers perform civility while measuring each other's weakness. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Arrival Concourse, Embassy Hall, Council Chamber, Security Ring.\n\n## LAYOUT\nA neutral negotiating floor laid out so no delegation holds a superior position, translation galleries, recess corridors wider than the chamber, and a delegation wing assigned by protocol.\n\n## WHO IS HERE\nDelegates, translators who carry meaning between species with no shared concepts, and staff from unaligned worlds. Real agreements happen in the corridors.\n\n## ACCESS\nAccreditation. Weapons are surrendered at the cordon.\n\n## WHAT YOU CAN DO HERE\nNegotiate formally and settle informally. Use a translator's discretion. Attend a session where nothing is decided. Discover the geometry of the floor took longer to agree than most treaties.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe formal sessions are theater and everyone knows it. Agreements are reached in the Recess Corridors, and translators carry meaning between species that share no concepts, which makes them powerful.\n\n## SECRET\nA senior translator in the Translation Gallery has been shading Coalition of Planets petitions to sound weaker. The gallery keeps original recordings, and they do not match the transcripts.\n\n## PEOPLE\nNeutral Floor: delegates and session clerks. Translation Gallery: translators in booths, the senior ones admired and feared. Recess Corridors: aides of the Kree, Skrull, Shi'ar, and Spartax legations. Press Gallery: reporters who know which sessions matter.\n\n## HOOKS\n- A junior translator asks a party to compare one recording with its transcript.\n\n## REGIONAL MAP PLACEMENT\nConcord Hall lies in Council Nexus, on the star map of the Cosmos.",
-    "visualTags": [
-      "neutral forum",
-      "embassy lights",
-      "treaty chamber",
-      "formal dais",
-      "star maps",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 3,
-      "max": 22
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 3,
+          "max": 22
         },
-        "imageUrl": "legacy/location_images/cea2a0c6-0463-46be-8290-d15d3169a8d7.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/cea2a0c6-0463-46be-8290-d15d3169a8d7.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Neutral Floor": true,
+          "Translation Gallery": true,
+          "Recess Corridors": true,
+          "Delegation Wing": true,
+          "Ratification Chamber": true,
+          "Press Gallery": true
+        }
+      },
+      "Order": {
+        "order": 92
       }
-    },
-    "initialKnown": false
+    }
   }
 }

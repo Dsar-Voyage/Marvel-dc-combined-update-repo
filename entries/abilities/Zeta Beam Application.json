@@ -1,25 +1,34 @@
 {
   "Zeta Beam Application": {
-    "name": "Zeta Beam Application",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Direct Rannian Zeta-physics through energy projection: teleportation-adjacent beam applications, displacement shots, or directional scrambling at Zeta frequency. Creates effects most opponents have not encountered and cannot easily counter. Requires Rannian energy source materials for full Zeta output; approximations deliver standard energy projection with reduced special properties.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Rannian"
+    "id": "Zeta Beam Application",
+    "components": {
+      "Ability": {
+        "name": "Zeta Beam Application",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Direct Rannian Zeta-physics through energy projection: teleportation-adjacent beam applications, displacement shots, or directional scrambling at Zeta frequency. Creates effects most opponents have not encountered and cannot easily counter. Requires Rannian energy source materials for full Zeta output; approximations deliver standard energy projection with reduced special properties.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "y2AHjIKH"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Energy Projection"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Energy Projection"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 969
       }
-    ]
+    }
   }
 }

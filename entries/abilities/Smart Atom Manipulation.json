@@ -1,15 +1,24 @@
 {
   "Smart Atom Manipulation": {
-    "name": "Smart Atom Manipulation",
-    "bonus": 16,
-    "cooldown": 14,
-    "description": "The ability to mentally restructure matter at the atomic level. Transmute materials, reshape objects, generate energy constructs, heal organic tissue, and create or destroy physical structures. Limited by concentration, energy reserves, and the user's understanding of what they are manipulating.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Smart Atom Affinity"
+    "id": "Smart Atom Manipulation",
+    "components": {
+      "Ability": {
+        "name": "Smart Atom Manipulation",
+        "bonus": 16,
+        "cooldown": 14,
+        "description": "The ability to mentally restructure matter at the atomic level. Transmute materials, reshape objects, generate energy constructs, heal organic tissue, and create or destroy physical structures. Limited by concentration, energy reserves, and the user's understanding of what they are manipulating.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Smart Atom Affinity"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 1039
       }
-    ]
+    }
   }
 }

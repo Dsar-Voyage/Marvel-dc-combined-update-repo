@@ -1,20 +1,29 @@
 {
   "Hall of Lies": {
-    "name": "Hall of Lies",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Layer overlapping illusions so thoroughly that enemies waste force, trust false openings, and lose control of the battlefield's logic.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Illusion Weaving"
+    "id": "Hall of Lies",
+    "components": {
+      "Ability": {
+        "name": "Hall of Lies",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Layer overlapping illusions so thoroughly that enemies waste force, trust false openings, and lose control of the battlefield's logic.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Illusion Weaving"
+          },
+          {
+            "type": "skill",
+            "amount": 60,
+            "variable": "deception"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 60,
-        "variable": "deception"
+      "Template": {},
+      "Order": {
+        "order": 205
       }
-    ]
+    }
   }
 }

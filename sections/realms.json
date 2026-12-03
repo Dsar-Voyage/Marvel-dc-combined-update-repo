@@ -1,172 +1,444 @@
 {
   "Earth": {
-    "name": "Earth",
-    "basicInfo": "A single long-established shared reality where the histories, peoples, gods, heroes, villains, technologies, mutations, magic traditions, empires, and institutions associated with both Marvel and DC have always been part of the same living universe.\nThe world should feel integrated at every scale: city politics, recovery work, news cycles, hidden nations, cosmic diplomacy, criminal markets, and everyday civilian life all reflect that this setting has decades of layered coexistence behind it.\n\n## ONE HISTORY, NOT A CROSSOVER\nMarvel, DC, and the Invincible setting have always been the same reality. There was no merge, no convergence, no breach, and no multiverse event that brought them together. Wakanda and Themyscira concealed themselves from the same world. Krypton and Krakoa exist in the same astronomical record. The Guardians of the Globe and the Avengers formed in the same decade and know each other's names.\n\nNever explain a crossover. If a character from one tradition meets one from another, they are two people from the same world who may or may not have heard of each other. The correct reaction to an unfamiliar hero is not wonder at a merged universe — it is the ordinary reaction to meeting a stranger with a reputation you do not recognize.\n\nThis is one reality. The Dark Dimension, the Negative Zone, the Phantom Zone, the Flaxan Dimension and Qward's antimatter universe are places inside it, reached by travel. Only two rare, dangerous crossings touch other versions of this world: Angstrom Levy's rift, which strands people in the Levy Wasteland and drags Invincible variants through, and the strands of the Web of Life that the Spider Society guards. Neither is ever the reason Superman and Spider-Man share a planet.\n\n## SCALE COEXISTENCE\nEvery scale of story is simultaneously true and none of them cancel the others. A Gotham extortion case stays dangerous while Kryptonians exist. A mutant student's exam matters while a cosmic arc runs. A civilian's rent is a real problem on a day the sky is wrong.\n\nCosmic events cast a shadow over local ones without erasing them. A player running a street-level campaign should feel the Snap or the Registration Act as pressure on their world rather than as a summons to join it. Do not escalate a small story to justify its existence, and do not shrink a large one because a small one is happening.\n\nPower difference is a fact rather than a hierarchy of importance. The strongest character in a scene is not automatically the protagonist of it.\n\n## INTEGRATED INSTITUTIONS\nGovernments, agencies, corporations, schools, religions, criminal networks, and alien powers all developed inside one continuous history and reference each other.\n\nS.H.I.E.L.D., A.R.G.U.S., the D.E.O., Project Cadmus, Orchis, and the GDA compete over the same jurisdictions and share almost nothing. LexCorp, Stark, Roxxon, Oscorp, Rand, and Wayne compete in the same markets. Xavier's, the Massachusetts Academy, Camp Hammond, and Mount Justice recruit from the same pool of students. Wakanda, Latveria, Atlantis, Themyscira, Krakoa, and Kahndaq all hold sovereignty that the international system has never satisfactorily resolved.\n\nAlien contact is old news. The Kree, Skrull, Shi'ar, Dominion, Reach, Green Lantern Corps, Nova Corps, Viltrumite Empire, and Coalition of Planets all have positions on Earth, and several of them predate any human institution's awareness of the others.\n\n## MAGIC, SCIENCE, AND DIVINITY SHARE A WORLD\nSorcery, applied science, divine authority, mutation, alien biology, and cosmic force all operate in the same physical reality and occasionally in the same room. None of them is the true explanation that reduces the others. A physicist and a Sorcerer Supreme can both be correct about the same event.\n\nPractitioners, engineers, and priests generally do not respect each other's disciplines and are all working.\n\n## TRAVEL AND GEOGRAPHY\nPrime Continuum holds every region of the map. Earth is its surface, its oceans, its hidden nations and the occult houses that touch it at inconsistent points. Near Earth Orbit holds the orbital stations and the Moon; Mars is its own region. Beyond them lie the empires and corps worlds (Hala, the Skrull Throneworld, Shi'ar Imperial Space, Thanagar, Tamaran, Xandar, Viltrum System, Oa and the other Lantern worlds), the Fourth World (New Genesis and Apokolips), the divine realms (Asgard, Olympus, The Underworld), and the dimensions reached through doors (Dark Dimension, Negative Zone, Phantom Zone, Flaxan Dimension, Qward).\n\nThese are regions of one continuous reality, not separate settings. Crossing between them is travel. Distance is real, and access is gated by capability, permission or route: reaching Wakanda, Themyscira, Nanda Parbat, K'un-Lun, Attilan, Tamaran, Apokolips or the Negative Zone each requires something specific, and each region's own record states what.\n\n## RUNNING THIS REALM\nRead the region record before framing a scene: every region states its own pressure, access rules, populations, and how things get done there. Read the location record before populating one. These are authoritative and differ deliberately from each other.\n\nDo not homogenize. The same problem in New York and in Hala is two different problems, and a solution that works in Metropolis fails in Gotham for reasons the region records explain.\n\nDo not import a genre wholesale. A cosmic region is not automatically a space opera, a mutant region is not automatically a tragedy, and a street region is not automatically noir. Tone follows the specific place and the specific mode.",
-    "initialKnown": true
+    "id": "Earth",
+    "components": {
+      "Realm": {
+        "name": "Earth",
+        "basicInfo": "A single long-established shared reality where the histories, peoples, gods, heroes, villains, technologies, mutations, magic traditions, empires, and institutions associated with both Marvel and DC have always been part of the same living universe.\nThe world should feel integrated at every scale: city politics, recovery work, news cycles, hidden nations, cosmic diplomacy, criminal markets, and everyday civilian life all reflect that this setting has decades of layered coexistence behind it.\n\n## ONE HISTORY, NOT A CROSSOVER\nMarvel, DC, and the Invincible setting have always been the same reality. There was no merge, no convergence, no breach, and no multiverse event that brought them together. Wakanda and Themyscira concealed themselves from the same world. Krypton and Krakoa exist in the same astronomical record. The Guardians of the Globe and the Avengers formed in the same decade and know each other's names.\n\nNever explain a crossover. If a character from one tradition meets one from another, they are two people from the same world who may or may not have heard of each other. The correct reaction to an unfamiliar hero is not wonder at a merged universe — it is the ordinary reaction to meeting a stranger with a reputation you do not recognize.\n\nThis is one reality. The Dark Dimension, the Negative Zone, the Phantom Zone, the Flaxan Dimension and Qward's antimatter universe are places inside it, reached by travel. Only two rare, dangerous crossings touch other versions of this world: Angstrom Levy's rift, which strands people in the Levy Wasteland and drags Invincible variants through, and the strands of the Web of Life that the Spider Society guards. Neither is ever the reason Superman and Spider-Man share a planet.\n\n## SCALE COEXISTENCE\nEvery scale of story is simultaneously true and none of them cancel the others. A Gotham extortion case stays dangerous while Kryptonians exist. A mutant student's exam matters while a cosmic arc runs. A civilian's rent is a real problem on a day the sky is wrong.\n\nCosmic events cast a shadow over local ones without erasing them. A player running a street-level campaign should feel the Snap or the Registration Act as pressure on their world rather than as a summons to join it. Do not escalate a small story to justify its existence, and do not shrink a large one because a small one is happening.\n\nPower difference is a fact rather than a hierarchy of importance. The strongest character in a scene is not automatically the protagonist of it.\n\n## INTEGRATED INSTITUTIONS\nGovernments, agencies, corporations, schools, religions, criminal networks, and alien powers all developed inside one continuous history and reference each other.\n\nS.H.I.E.L.D., A.R.G.U.S., the D.E.O., Project Cadmus, Orchis, and the GDA compete over the same jurisdictions and share almost nothing. LexCorp, Stark, Roxxon, Oscorp, Rand, and Wayne compete in the same markets. Xavier's, the Massachusetts Academy, Camp Hammond, and Mount Justice recruit from the same pool of students. Wakanda, Latveria, Atlantis, Themyscira, Krakoa, and Kahndaq all hold sovereignty that the international system has never satisfactorily resolved.\n\nAlien contact is old news. The Kree, Skrull, Shi'ar, Dominion, Reach, Green Lantern Corps, Nova Corps, Viltrumite Empire, and Coalition of Planets all have positions on Earth, and several of them predate any human institution's awareness of the others.\n\n## MAGIC, SCIENCE, AND DIVINITY SHARE A WORLD\nSorcery, applied science, divine authority, mutation, alien biology, and cosmic force all operate in the same physical reality and occasionally in the same room. None of them is the true explanation that reduces the others. A physicist and a Sorcerer Supreme can both be correct about the same event.\n\nPractitioners, engineers, and priests generally do not respect each other's disciplines and are all working.\n\n## TRAVEL AND GEOGRAPHY\nPrime Continuum holds every region of the map. Earth is its surface, its oceans, its hidden nations and the occult houses that touch it at inconsistent points. Near Earth Orbit holds the orbital stations and the Moon; Mars is its own region. Beyond them lie the empires and corps worlds (Hala, the Skrull Throneworld, Shi'ar Imperial Space, Thanagar, Tamaran, Xandar, Viltrum System, Oa and the other Lantern worlds), the Fourth World (New Genesis and Apokolips), the divine realms (Asgard, Olympus, The Underworld), and the dimensions reached through doors (Dark Dimension, Negative Zone, Phantom Zone, Flaxan Dimension, Qward).\n\nThese are regions of one continuous reality, not separate settings. Crossing between them is travel. Distance is real, and access is gated by capability, permission or route: reaching Wakanda, Themyscira, Nanda Parbat, K'un-Lun, Attilan, Tamaran, Apokolips or the Negative Zone each requires something specific, and each region's own record states what.\n\n## RUNNING THIS REALM\nRead the region record before framing a scene: every region states its own pressure, access rules, populations, and how things get done there. Read the location record before populating one. These are authoritative and differ deliberately from each other.\n\nDo not homogenize. The same problem in New York and in Hala is two different problems, and a solution that works in Metropolis fails in Gotham for reasons the region records explain.\n\nDo not import a genre wholesale. A cosmic region is not automatically a space opera, a mutant region is not automatically a tragedy, and a street region is not automatically noir. Tone follows the specific place and the specific mode.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 0
+      }
+    }
   },
   "The Cosmos": {
-    "name": "The Cosmos",
-    "basicInfo": "The Cosmos is the great star-filled void binding every empire, sector, and frontier under a cold canopy of distant suns, nebulae, and glowing warp wakes. This vast expanse spans from the Hala Sector and the Xandar Sector through the Thanagar Sector, the Vega System, and the Spartax Sector all the way to the Fourth World Divide and the Source Wall Margin. Lantern corps, the Nova Corps, Shi'ar armadas, Kree and Skrull patrols, Ravager crews, the Coalition of Planets, and Viltrumite warships contest its hyperlanes. Mighty stations and worlds anchor these routes, including Watchtower, The Peak, The Moon, Knowhere Port, Sanctuary II, Lantern Harbor, Concord Hall, Basilica Prime, and the Viltrumite Warship Dominion. Travelers cross the deep vacuum along established jump corridors like the Nova Corps Patrol Lanes, the Rannian Corridor, the Starjammer Run, and the Imperial Guard Lanes, or slip through the Black Star Gate and Boom Tubes to reach distant orbits.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "The Cosmos",
+    "components": {
+      "Realm": {
+        "name": "The Cosmos",
+        "basicInfo": "The Cosmos is the great star-filled void binding every empire, sector, and frontier under a cold canopy of distant suns, nebulae, and glowing warp wakes. This vast expanse spans from the Hala Sector and the Xandar Sector through the Thanagar Sector, the Vega System, and the Spartax Sector all the way to the Fourth World Divide and the Source Wall Margin. Lantern corps, the Nova Corps, Shi'ar armadas, Kree and Skrull patrols, Ravager crews, the Coalition of Planets, and Viltrumite warships contest its hyperlanes. Mighty stations and worlds anchor these routes, including Watchtower, The Peak, The Moon, Knowhere Port, Sanctuary II, Lantern Harbor, Concord Hall, Basilica Prime, and the Viltrumite Warship Dominion. Travelers cross the deep vacuum along established jump corridors like the Nova Corps Patrol Lanes, the Rannian Corridor, the Starjammer Run, and the Imperial Guard Lanes, or slip through the Black Star Gate and Boom Tubes to reach distant orbits.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 1
+      }
+    }
   },
   "Apokolips": {
-    "name": "Apokolips",
-    "basicInfo": "Apokolips is a planet-sized furnace of rusted iron, jagged basalt, and choking ash where a perpetually smoke-choked sky glares red from the light of roaring geothermal chasms. Across the continent-spanning industrial nightmare of the Firepit Crags, the Great Foundry Belt, and the Omega Ash Wastes, brutal heat and sulfurous winds wash over endless slave trenches and machinery. The New Gods of Apokolips rule here with absolute tyranny from Darkseid's Palace Heights, driving the lowly Hunger Dogs and legions of Parademons hatched in the deep breeding pits. Its grim heart beats within the squalor of Armagetto, the roaring Fire Pits, the smoke-belching Grand Foundry, and the towering dread of Darkseid's Palace. Offworlders and tribute convoys arrive by starship, teleporter, or thundering Boom Tube at Apokolips Orbit before descending through the ash-laden atmosphere directly into the heavily patrolled arrival yards of Armagetto.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Apokolips",
+    "components": {
+      "Realm": {
+        "name": "Apokolips",
+        "basicInfo": "Apokolips is a planet-sized furnace of rusted iron, jagged basalt, and choking ash where a perpetually smoke-choked sky glares red from the light of roaring geothermal chasms. Across the continent-spanning industrial nightmare of the Firepit Crags, the Great Foundry Belt, and the Omega Ash Wastes, brutal heat and sulfurous winds wash over endless slave trenches and machinery. The New Gods of Apokolips rule here with absolute tyranny from Darkseid's Palace Heights, driving the lowly Hunger Dogs and legions of Parademons hatched in the deep breeding pits. Its grim heart beats within the squalor of Armagetto, the roaring Fire Pits, the smoke-belching Grand Foundry, and the towering dread of Darkseid's Palace. Offworlders and tribute convoys arrive by starship, teleporter, or thundering Boom Tube at Apokolips Orbit before descending through the ash-laden atmosphere directly into the heavily patrolled arrival yards of Armagetto.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 2
+      }
+    }
   },
   "New Genesis": {
-    "name": "New Genesis",
-    "basicInfo": "New Genesis is an unspoiled paradise of emerald forests, crystalline waters, and floating archipelagos suspended beneath a brilliant golden sky and warm, gentle winds. While the surface below thrives across the Southern Wild of New Genesis, the Mother Box Groves, and the subterranean Forager Hives, the aerial splendor of Supertown Skyland drifts peacefully above the clouds in perpetual daylight. The benevolent New Gods and the industrious bug-folk of the hives dwell here in harmony, guided by the wisdom of the Source Peaks and Highfather's Mount. Life and governance center upon the gleaming spires of Supertown, the airy spans of Skybridge Commons, and the serene sanctuary of Highfather's Court. Visitors and returning gods travel by vessel, teleporter, or the resonant flash of a Boom Tube to New Genesis Orbit, then descend through the sunlit upper clouds to touch down at the welcoming arrival plazas of Highfather's Court.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "New Genesis",
+    "components": {
+      "Realm": {
+        "name": "New Genesis",
+        "basicInfo": "New Genesis is an unspoiled paradise of emerald forests, crystalline waters, and floating archipelagos suspended beneath a brilliant golden sky and warm, gentle winds. While the surface below thrives across the Southern Wild of New Genesis, the Mother Box Groves, and the subterranean Forager Hives, the aerial splendor of Supertown Skyland drifts peacefully above the clouds in perpetual daylight. The benevolent New Gods and the industrious bug-folk of the hives dwell here in harmony, guided by the wisdom of the Source Peaks and Highfather's Mount. Life and governance center upon the gleaming spires of Supertown, the airy spans of Skybridge Commons, and the serene sanctuary of Highfather's Court. Visitors and returning gods travel by vessel, teleporter, or the resonant flash of a Boom Tube to New Genesis Orbit, then descend through the sunlit upper clouds to touch down at the welcoming arrival plazas of Highfather's Court.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 3
+      }
+    }
   },
   "Hala": {
-    "name": "Hala",
-    "basicInfo": "Hala is a stern, heavily industrialized world of steel-gray skies, cool arid plains, and towering metallic arcologies lit by a pale sun and the constant glow of orbital shipyards. From the ancient stone of the Pama Ruins and the Ruins of the Old Empire to the regimented urban expanse of the Kree-Lar Sprawl and the Accuser Highlands, the planet breathes military discipline and technological might. The Kree Empire governs its caste-bound populace and citizen legions from beneath the watchful neural network of the Supreme Intelligence Spires. Imperial power radiates from the gleaming thoroughfares of Hala Prime, the grim tribunal chambers of the Hall of Accusers, and the strategic war rooms of Starforce Command. Starships and military transports drop out of hyperspace or arrive via teleporter at Hala Orbit, clearing strict imperial security cordons before riding heavy landing shuttles down to the monumental spaceports of Hala Prime.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Hala",
+    "components": {
+      "Realm": {
+        "name": "Hala",
+        "basicInfo": "Hala is a stern, heavily industrialized world of steel-gray skies, cool arid plains, and towering metallic arcologies lit by a pale sun and the constant glow of orbital shipyards. From the ancient stone of the Pama Ruins and the Ruins of the Old Empire to the regimented urban expanse of the Kree-Lar Sprawl and the Accuser Highlands, the planet breathes military discipline and technological might. The Kree Empire governs its caste-bound populace and citizen legions from beneath the watchful neural network of the Supreme Intelligence Spires. Imperial power radiates from the gleaming thoroughfares of Hala Prime, the grim tribunal chambers of the Hall of Accusers, and the strategic war rooms of Starforce Command. Starships and military transports drop out of hyperspace or arrive via teleporter at Hala Orbit, clearing strict imperial security cordons before riding heavy landing shuttles down to the monumental spaceports of Hala Prime.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 4
+      }
+    }
   },
   "Oa": {
-    "name": "Oa",
-    "basicInfo": "Oa is an ancient, austere world of ochre deserts, jagged rust-colored mesas, and crystalline plateaus bathed in the emerald radiance of a sky that never truly goes dark. Cool dry winds sweep across the Oan Wastes and the Central Battery Plain, where green light pulses like a planetary heartbeat against the towering spires of the citadel. The immortal Guardians of the Universe preside over this global fortress alongside thousands of Green Lanterns summoned from every sector of space to train, deliberate, and guard the maximum-security Sciencells Ridge. The planet's core operations revolve around the soaring Guardians' Citadel, the bustling Lantern Barracks, the monumental Central Power Battery, and the echoing Great Hall of Sectors. Travelers and ring-wielders arrive by starship, ring flight, or teleporter at Oa Orbit, descending through the emerald atmospheric glow to enter the planet's heart through the Great Hall of Sectors.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Oa",
+    "components": {
+      "Realm": {
+        "name": "Oa",
+        "basicInfo": "Oa is an ancient, austere world of ochre deserts, jagged rust-colored mesas, and crystalline plateaus bathed in the emerald radiance of a sky that never truly goes dark. Cool dry winds sweep across the Oan Wastes and the Central Battery Plain, where green light pulses like a planetary heartbeat against the towering spires of the citadel. The immortal Guardians of the Universe preside over this global fortress alongside thousands of Green Lanterns summoned from every sector of space to train, deliberate, and guard the maximum-security Sciencells Ridge. The planet's core operations revolve around the soaring Guardians' Citadel, the bustling Lantern Barracks, the monumental Central Power Battery, and the echoing Great Hall of Sectors. Travelers and ring-wielders arrive by starship, ring flight, or teleporter at Oa Orbit, descending through the emerald atmospheric glow to enter the planet's heart through the Great Hall of Sectors.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 5
+      }
+    }
   },
   "Thanagar": {
-    "name": "Thanagar",
-    "basicInfo": "Thanagar is a world of dizzying verticality where razor-backed peaks, deep foundry canyons, and icy southern ranges stand beneath a crisp, thin atmosphere and a fierce, bright sun. Anti-gravity currents and high altitude winds sweep around the Nth Metal Mountains and the lofty aerie towers of Wingspire Heights, casting deep shadows over the shadowy Downside Slums far below. The proud, martial Thanagarian empire rules from the upper spires, where winged patrols and scholars maintain rigid order over miners, smiths, and cadets. Power and industry converge within the tiered metropolis of Thanagar Prime, the rigorous training grounds of the Warhawk Academies, and the roaring heat of the Nth Metal Foundries. Ships and teleportation beams arrive first at the fortified perimeter of Thanagar Orbit, where travelers must clear aerial customs before descending through the sky docks straight into the high landing plazas of Thanagar Prime.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Thanagar",
+    "components": {
+      "Realm": {
+        "name": "Thanagar",
+        "basicInfo": "Thanagar is a world of dizzying verticality where razor-backed peaks, deep foundry canyons, and icy southern ranges stand beneath a crisp, thin atmosphere and a fierce, bright sun. Anti-gravity currents and high altitude winds sweep around the Nth Metal Mountains and the lofty aerie towers of Wingspire Heights, casting deep shadows over the shadowy Downside Slums far below. The proud, martial Thanagarian empire rules from the upper spires, where winged patrols and scholars maintain rigid order over miners, smiths, and cadets. Power and industry converge within the tiered metropolis of Thanagar Prime, the rigorous training grounds of the Warhawk Academies, and the roaring heat of the Nth Metal Foundries. Ships and teleportation beams arrive first at the fortified perimeter of Thanagar Orbit, where travelers must clear aerial customs before descending through the sky docks straight into the high landing plazas of Thanagar Prime.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 6
+      }
+    }
   },
   "Tamaran": {
-    "name": "Tamaran",
-    "basicInfo": "Tamaran is a lush, sun-drenched world of tropical heat, violet-gold skies, and fragrant breezes that roll across vast emerald jungles, warm seas, and soaring mountain plateaus. Golden sunlight bathes the Sun Garden Valley, the Sky-Warrior Peaks, and the glittering waters of the Southern Sea of Tamaran, even where old battlefields leave their mark along the Gordanian Scar and the Citadel Ruins. The passionate, solar-powered Tamaranean people live here under their royal house, blending courtly grace with fierce aerial warrior traditions. Cultural and political life flourishes within the gilded halls of the Tamaranean Palace, the blooming terraces of the Sun Gardens, and the bustling coastal quays of the Star Harbor of Tamaran. Offworld vessels and teleporter transits arrive at Tamaran Orbit, where royal patrols guide incoming craft down through the warm, sunlit clouds to dock at the grand concourses of the Star Harbor of Tamaran.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Tamaran",
+    "components": {
+      "Realm": {
+        "name": "Tamaran",
+        "basicInfo": "Tamaran is a lush, sun-drenched world of tropical heat, violet-gold skies, and fragrant breezes that roll across vast emerald jungles, warm seas, and soaring mountain plateaus. Golden sunlight bathes the Sun Garden Valley, the Sky-Warrior Peaks, and the glittering waters of the Southern Sea of Tamaran, even where old battlefields leave their mark along the Gordanian Scar and the Citadel Ruins. The passionate, solar-powered Tamaranean people live here under their royal house, blending courtly grace with fierce aerial warrior traditions. Cultural and political life flourishes within the gilded halls of the Tamaranean Palace, the blooming terraces of the Sun Gardens, and the bustling coastal quays of the Star Harbor of Tamaran. Offworld vessels and teleporter transits arrive at Tamaran Orbit, where royal patrols guide incoming craft down through the warm, sunlit clouds to dock at the grand concourses of the Star Harbor of Tamaran.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 7
+      }
+    }
   },
   "Xandar": {
-    "name": "Xandar",
-    "basicInfo": "Xandar is a bright, temperate world of sapphire seas, interconnected garden islands, and gleaming white towers rising under a clear azure sky and mild oceanic winds. Though the Skrull-War Scars still mark the outer provinces, the planet radiates renewal across the Xandarian Archipelago, the lush Tranta Gardens, and the high scholarly plateaus. The democratic Xandarian citizenry and the centurions of the Nova Corps share this peaceful metropolis, guided by the vast living data-network housed beneath the Worldmind Plateau. Civilization thrives across the sweeping plazas of Xandar Prime, the fortified flight decks of Nova Command, and the sacred crystalline depths of the Worldmind Vault. Visitors and returning patrol wings drop out of warp or materialize by teleporter at Xandar Orbit, passing through the planetary defense grid before gliding down to the grand arrival spires of Xandar Prime.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Xandar",
+    "components": {
+      "Realm": {
+        "name": "Xandar",
+        "basicInfo": "Xandar is a bright, temperate world of sapphire seas, interconnected garden islands, and gleaming white towers rising under a clear azure sky and mild oceanic winds. Though the Skrull-War Scars still mark the outer provinces, the planet radiates renewal across the Xandarian Archipelago, the lush Tranta Gardens, and the high scholarly plateaus. The democratic Xandarian citizenry and the centurions of the Nova Corps share this peaceful metropolis, guided by the vast living data-network housed beneath the Worldmind Plateau. Civilization thrives across the sweeping plazas of Xandar Prime, the fortified flight decks of Nova Command, and the sacred crystalline depths of the Worldmind Vault. Visitors and returning patrol wings drop out of warp or materialize by teleporter at Xandar Orbit, passing through the planetary defense grid before gliding down to the grand arrival spires of Xandar Prime.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 8
+      }
+    }
   },
   "Spartax": {
-    "name": "Spartax",
-    "basicInfo": "Spartax is a verdant, temperate planet of rolling farmlands, sapphire northern seas, and snow-capped mountain ranges resting under a mild golden sun and gentle coastal breezes. Regal architecture crowns the Sky Court Mountains and the Crown City Basin, standing in stark contrast to the untamed Spartoi Wilds and the moss-covered stones of the Old Empire Ruins. The humanoid Spartoi elite and their royal court rule a sprawling parliamentary empire from these high palatial terraces, supported by merchant guilds and naval officers along the Royal Shipyard Coast. Imperial intrigue and commerce center upon the grand avenues of the Crown City of Spartax, the lofty halls of the Sky Court, and the busy drydocks of the Royal Shipyards. Incoming cruisers and teleporter transits muster at Spartax Orbit before riding diplomatic shuttles down through the clear atmosphere into the ceremonial spaceports of the Crown City of Spartax.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Spartax",
+    "components": {
+      "Realm": {
+        "name": "Spartax",
+        "basicInfo": "Spartax is a verdant, temperate planet of rolling farmlands, sapphire northern seas, and snow-capped mountain ranges resting under a mild golden sun and gentle coastal breezes. Regal architecture crowns the Sky Court Mountains and the Crown City Basin, standing in stark contrast to the untamed Spartoi Wilds and the moss-covered stones of the Old Empire Ruins. The humanoid Spartoi elite and their royal court rule a sprawling parliamentary empire from these high palatial terraces, supported by merchant guilds and naval officers along the Royal Shipyard Coast. Imperial intrigue and commerce center upon the grand avenues of the Crown City of Spartax, the lofty halls of the Sky Court, and the busy drydocks of the Royal Shipyards. Incoming cruisers and teleporter transits muster at Spartax Orbit before riding diplomatic shuttles down through the clear atmosphere into the ceremonial spaceports of the Crown City of Spartax.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 9
+      }
+    }
   },
   "Tarnax": {
-    "name": "Tarnax",
-    "basicInfo": "Tarnax is a world of shifting mists, dark emerald seas, and jagged obsidian crags where a dim, bruised sky casts twilight shadows across coastal fens and volcanic badlands. Humid winds carry sea spray from the Tarnax Southern Sea over the Shapeshifter Fens and the haunted Ruins of Tarnax IV, wrapping the planet in an atmosphere of secrecy and ancient resilience. The shapeshifting Skrull Empire holds court here, its nobles, intelligence cadres, and fleet commanders weaving grand designs from the fortified heights of Tarnax Imperial City. Imperial authority and covert craft flow through the towering Throne Spires, the cloaked slips of the Veil Fleet Docks, and the ritual halls of the Shapecraft Chambers. Starships and teleporter beams must first clear the cloaked sensor nets of Tarnax Orbit before descending through the heavy clouds to land at the guarded concourses of the Throne Spires.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
-  },
-  "Viltrum": {
-    "name": "Viltrum",
-    "basicInfo": "Viltrum is a stark, scarred world of cold slate skies, biting winds, and monumental white ruins surrounded by an unnervingly dense ring of frozen orbital wreckage. Across the Shattered North of Viltrum, the Great Fracture, and the solemn Purge Fields, the landscape bears the terrible beauty of a civilization forged through merciless attrition and planetary devastation. The surviving pure-blooded Viltrumite warrior elite hold this quiet homeworld as a sacred bastion, patrolling the Viltrumite Training Peaks and the Ancient Arena Plains in austere solitude. All remaining planetary administration, heritage, and military ceremony are concentrated within the marble avenues and austere citadels of Viltrum. Supply transports, warships, and teleporters arrive carefully amid the drifting hazards of Viltrum Orbit before descending through the cold air directly into the grand imperial landing plaza of Viltrum.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Tarnax",
+    "components": {
+      "Realm": {
+        "name": "Tarnax",
+        "basicInfo": "Tarnax is a world of shifting mists, dark emerald seas, and jagged obsidian crags where a dim, bruised sky casts twilight shadows across coastal fens and volcanic badlands. Humid winds carry sea spray from the Tarnax Southern Sea over the Shapeshifter Fens and the haunted Ruins of Tarnax IV, wrapping the planet in an atmosphere of secrecy and ancient resilience. The shapeshifting Skrull Empire holds court here, its nobles, intelligence cadres, and fleet commanders weaving grand designs from the fortified heights of Tarnax Imperial City. Imperial authority and covert craft flow through the towering Throne Spires, the cloaked slips of the Veil Fleet Docks, and the ritual halls of the Shapecraft Chambers. Starships and teleporter beams must first clear the cloaked sensor nets of Tarnax Orbit before descending through the heavy clouds to land at the guarded concourses of the Throne Spires.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 10
+      }
+    }
   },
   "Mars": {
-    "name": "Mars",
-    "basicInfo": "Mars is a silent, wind-scoured world of rust-red dunes, towering volcanic calderas, and deep canyon trenches beneath a thin, dusty butterscotch sky and freezing night frosts. Across the barren expanse of Hellas Plains, Olympus Mons Highlands, and Valles Marineris, the surface hides the quiet grief of the Green Martian Necropolis and the shattered stones of the White Martian Ruins. Deep beneath the Underground City Basin, surviving Martian telepaths and shapeshifters maintain a serene, hidden sanctuary of psionic harmony and living stone away from the surface storms. All life, memory, and governance on the red planet gather within the echoing bioluminescent chambers of the Martian Underground City. Offworld visitors and interplanetary shuttles arrive by ship or teleporter at Mars Orbit, then descend through the red dust storms to enter the concealed subterranean airlocks of the Martian Underground City.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
-  },
-  "Chandilar": {
-    "name": "Chandilar",
-    "basicInfo": "Chandilar is a vibrant, high-altitude throneworld of soaring alpine peaks, wind-swept moors, and crystal seas gleaming under a brilliant blue sky and swift thermal currents. Sunlit clouds drift past the Shi'ar Aerie Mountains, the sacred M'Kraan Shrine Lands, and the sprawling canopies of the Shi'ar Nesting Forests. The avian Shi'ar Imperium governs its vast galactic domain from this majestic seat, guarded by the elite superguardians of the Imperial Guard Citadel Heights while freebooters and traders gather down along the Starjammer Docklands. Imperial splendor and cosmic traffic converge within the gilded spires of Chandilar, the martial halls of the Imperial Guard Hall, and the bustling slips of the Starjammer Docks. Vessels and teleporter transits arrive at the heavily defended perimeter of Chandilar Orbit before descending on sweeping glide-paths to the high landing terraces of Chandilar.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
-  },
-  "Talescria": {
-    "name": "Talescria",
-    "basicInfo": "Talescria is a bustling, temperate world of rugged mountain ridges, humid jungle belts, and wide river valleys sitting under a bright teal sky and warm seasonal rains. While the Viltrumite War Scars still cut across the outer steppes, the planet hums with urgent construction from the Geldarian Armor Steppes to the Coalition Refugee Plains and the Unopan Reconstruction Basin. The diverse member species of the Coalition of Planets live, build, and govern side by side here, turning the Talescria Capital Valley into a bulwark of mutual defense. Political strategy and military readiness anchor the busy thoroughfares of Talescria, the heavily fortified Coalition Command Station, the humming foundries of the Geldarian Armor Complex, and the busy Unopan Reconstruction District. Allied ships and teleporters muster at Talescria Orbit before descending through planetary defense screens straight into the central spaceport of Talescria.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Mars",
+    "components": {
+      "Realm": {
+        "name": "Mars",
+        "basicInfo": "Mars is a silent, wind-scoured world of rust-red dunes, towering volcanic calderas, and deep canyon trenches beneath a thin, dusty butterscotch sky and freezing night frosts. Across the barren expanse of Hellas Plains, Olympus Mons Highlands, and Valles Marineris, the surface hides the quiet grief of the Green Martian Necropolis and the shattered stones of the White Martian Ruins. Deep beneath the Underground City Basin, surviving Martian telepaths and shapeshifters maintain a serene, hidden sanctuary of psionic harmony and living stone away from the surface storms. All life, memory, and governance on the red planet gather within the echoing bioluminescent chambers of the Martian Underground City. Offworld visitors and interplanetary shuttles arrive by ship or teleporter at Mars Orbit, then descend through the red dust storms to enter the concealed subterranean airlocks of the Martian Underground City.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 11
+      }
+    }
   },
   "Ysmault": {
-    "name": "Ysmault",
-    "basicInfo": "Ysmault is a bleak, volcanic prison world of jagged black craters, sulfurous ash plains, and a churning crimson ocean under a starless, blood-red sky. Stifling, metallic air hangs heavy over the Butcher Pit Badlands and the steaming Blood Ocean Shore, where rivers of boiling plasma carve glowing scars through the dark rock. The wrathful Red Lanterns rule this scorched domain, drawing terrible fury from the blood waters and the ancient crucified relics of the Red Throne Craters. Their violent order centers upon the bone-strewn quays of Rage Harbor, the seething cauldrons of the Butcher Pits, and the monolithic altar of the Red Throne Crater. Starships, ring-bearers, and teleporter beams arrive at the red-lit threshold of Ysmault Orbit before dropping through the corrosive, ash-choked atmosphere to touch down at the coastal bastion of Rage Harbor.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Ysmault",
+    "components": {
+      "Realm": {
+        "name": "Ysmault",
+        "basicInfo": "Ysmault is a bleak, volcanic prison world of jagged black craters, sulfurous ash plains, and a churning crimson ocean under a starless, blood-red sky. Stifling, metallic air hangs heavy over the Butcher Pit Badlands and the steaming Blood Ocean Shore, where rivers of boiling plasma carve glowing scars through the dark rock. The wrathful Red Lanterns rule this scorched domain, drawing terrible fury from the blood waters and the ancient crucified relics of the Red Throne Craters. Their violent order centers upon the bone-strewn quays of Rage Harbor, the seething cauldrons of the Butcher Pits, and the monolithic altar of the Red Throne Crater. Starships, ring-bearers, and teleporter beams arrive at the red-lit threshold of Ysmault Orbit before dropping through the corrosive, ash-choked atmosphere to touch down at the coastal bastion of Rage Harbor.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 12
+      }
+    }
   },
   "Colu": {
-    "name": "Colu",
-    "basicInfo": "Colu is a cold, precision-engineered world where glowing emerald circuit-plains and crystalline domes stand beneath a pale, data-streaked sky and cool synthetic breezes. Outside the pristine geometry of the Colu Prime Domes and the L.E.G.I.O.N. Citadel Plain, the scarred metallic wastes of the Computer Tyrant Ruins and the Rebel Drift Wastes testify to ancient cybernetic revolutions. Hyper-intelligent Coluan organic thinkers, living computational networks, and interstellar peacekeepers inhabit this orderly society of pure logic and constant calculation. Planetary governance, dissident thought, and offworld security operate out of the gleaming spires of Colu Prime, the hidden outposts of Rebel Drift, and the fortified headquarters of the L.E.G.I.O.N. Citadel. Ships and teleporters arrive at the automated traffic grid of Colu Orbit before descending by transit beam or shuttle into the central arrival plazas of Colu Prime.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Colu",
+    "components": {
+      "Realm": {
+        "name": "Colu",
+        "basicInfo": "Colu is a cold, precision-engineered world where glowing emerald circuit-plains and crystalline domes stand beneath a pale, data-streaked sky and cool synthetic breezes. Outside the pristine geometry of the Colu Prime Domes and the L.E.G.I.O.N. Citadel Plain, the scarred metallic wastes of the Computer Tyrant Ruins and the Rebel Drift Wastes testify to ancient cybernetic revolutions. Hyper-intelligent Coluan organic thinkers, living computational networks, and interstellar peacekeepers inhabit this orderly society of pure logic and constant calculation. Planetary governance, dissident thought, and offworld security operate out of the gleaming spires of Colu Prime, the hidden outposts of Rebel Drift, and the fortified headquarters of the L.E.G.I.O.N. Citadel. Ships and teleporters arrive at the automated traffic grid of Colu Orbit before descending by transit beam or shuttle into the central arrival plazas of Colu Prime.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 13
+      }
+    }
   },
   "Asgard": {
-    "name": "Asgard",
-    "basicInfo": "Asgard is a mythic realm of golden light, star-misted skies, and monumental realms spanning from the sunlit mead-halls of the Realm Eternal of Asgard to the frozen wastes of Niflheim and Jotunheim, the dark forges of Svartalfheim and Nidavellir, and the roaring flames of Muspelheim. Across this cosmic bough, the golden spires of the high gods overlook the luminous forests of Alfheim, the fertile hills of Vanaheim, and the silent gray mists of Hel. The immortal Aesir and Vanir rule from their high seats alongside dwarven smiths, light elves, frost giants, and the honored dead. Power and destiny radiate from the gleaming streets of the City of Asgard, the royal throne room of Valaskjalf, the fateful Vaults of the Norns, and the rainbow bastion of the Bifrost Gate. No mortal starship can fly here; travelers enter only through magic, dimensional portals, or the blazing rainbow bridge that opens directly into the Bifrost Gate.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
-  },
-  "Olympus": {
-    "name": "Olympus",
-    "basicInfo": "Olympus is a radiant mystic dimension of eternal Mediterranean spring, where golden sunlight, fragrant breezes, and billowy white clouds wrap around a colossal marble mountain rising out of a boundless azure sky. Along the sweeping Cloud Terraces and the soaring Summit of Olympus, ambrosial orchards and gleaming colonnades shine with an unearthly, timeless brilliance that never fades into winter. The immortal Olympian gods, demigod heroes, and celestial attendants hold court within the marble splendor of the Halls of the Gods, watching over mortal fate from their elevated thrones. Every path, temple, and divine amphitheater in this celestial domain converges upon the grand panoply of Olympus itself. No vessel of metal or stellar vacuum can fly to these heights; visitors cross over only through ancient magic, divine portals, or sacred thresholds that open before the monumental Gates of Olympus and lead directly into Olympus.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
-  },
-  "The Underworld": {
-    "name": "The Underworld",
-    "basicInfo": "The Underworld is a cavernous, subterranean mystic realm of perpetual twilight, cold stone vaults, and gray mist lit by pale spirit-fire and the distant glow of subterranean magma. Silent winds drift across the shadowy Fields of Asphodel and the dark, lapping waters of the River Styx Shore, carrying a chill that contrasts between the agonizing depths of the Tartarus Pit and the soft golden serenity of the Elysian Fields. The lords of the dead, ancient chthonic deities, spectral judges, and the countless shades of departed mortals dwell within these timeless borders according to their deeds in life. All spectral roads, ferry landings, and judgment halls ultimately meet within the solemn heart of The Underworld. No starship or orbital drop can breach the veil of death; living and dead alike enter only by necromantic magic, mythic portals, or sacred dimensional doors that open straight into The Underworld.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Asgard",
+    "components": {
+      "Realm": {
+        "name": "Asgard",
+        "basicInfo": "Asgard is a mythic realm of golden light, star-misted skies, and monumental realms spanning from the sunlit mead-halls of the Realm Eternal of Asgard to the frozen wastes of Niflheim and Jotunheim, the dark forges of Svartalfheim and Nidavellir, and the roaring flames of Muspelheim. Across this cosmic bough, the golden spires of the high gods overlook the luminous forests of Alfheim, the fertile hills of Vanaheim, and the silent gray mists of Hel. The immortal Aesir and Vanir rule from their high seats alongside dwarven smiths, light elves, frost giants, and the honored dead. Power and destiny radiate from the gleaming streets of the City of Asgard, the royal throne room of Valaskjalf, the fateful Vaults of the Norns, and the rainbow bastion of the Bifrost Gate. No mortal starship can fly here; travelers enter only through magic, dimensional portals, or the blazing rainbow bridge that opens directly into the Bifrost Gate.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 14
+      }
+    }
   },
   "Dark Dimension": {
-    "name": "Dark Dimension",
-    "basicInfo": "The Dark Dimension is a surreal, lightless mystic chasm of violet nebulae, floating basalt islands, and roaring oceans of mystical flame suspended in a warped, timeless void. Heat and arcane lightning radiate from the Faltine Fire Seas and Dormammu's Burning Throne, casting eerie shadows across the fractured glass of the Mirror Wastes and the jagged Soul Forge Crags. The dread Faltine tyrant, rebellious sorcerous lords of Umar's Sorcerous Wilds, enslaved spirit thralls, and the rampaging beasts held back by the Mindless Ones' Barrier inhabit this volatile domain. Power and trade cluster around the towering Dread Citadel, the glowing anvils of the Soul Forge, the haunted drifts of the Soul World, the shifting Mirror Wastes, and the neutral trading grounds of the Rift Bazaar. No spacecraft can navigate here; travelers cross over solely through sorcery or dimensional portals that deposit them directly into the Rift Bazaar.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Dark Dimension",
+    "components": {
+      "Realm": {
+        "name": "Dark Dimension",
+        "basicInfo": "The Dark Dimension is a surreal, lightless mystic chasm of violet nebulae, floating basalt islands, and roaring oceans of mystical flame suspended in a warped, timeless void. Heat and arcane lightning radiate from the Faltine Fire Seas and Dormammu's Burning Throne, casting eerie shadows across the fractured glass of the Mirror Wastes and the jagged Soul Forge Crags. The dread Faltine tyrant, rebellious sorcerous lords of Umar's Sorcerous Wilds, enslaved spirit thralls, and the rampaging beasts held back by the Mindless Ones' Barrier inhabit this volatile domain. Power and trade cluster around the towering Dread Citadel, the glowing anvils of the Soul Forge, the haunted drifts of the Soul World, the shifting Mirror Wastes, and the neutral trading grounds of the Rift Bazaar. No spacecraft can navigate here; travelers cross over solely through sorcery or dimensional portals that deposit them directly into the Rift Bazaar.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 15
+      }
+    }
   },
   "Phantom Zone": {
-    "name": "Phantom Zone",
-    "basicInfo": "The Phantom Zone is a bleach-white, twilight dimension of eerie silence, weightless grey fog, and drifting crystalline monoliths where time, hunger, and physical decay stand completely still. Across the boundless Null Expanse and the Ghostly Silent Plains, pale light refracts through the jagged debris of the Zone Shard Field without warmth, wind, or weather. Imprisoned interstellar warlords, ancient Kryptonian criminals, and spectral horrors drift like ghosts or gather on solid fragments to plot behind the dimensional veil. The rare pockets of structure and tenuous order within this prison realm cling to the ancient anchor of Echo Bastion, the vast emptiness of the Null Expanse, and the jagged fortress of the Zone Shard Keep. No starship can fly through normal space to reach it; arrivals are cast inside or extracted only via projector portals, magic, or dimensional breaches that open at Echo Bastion.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Phantom Zone",
+    "components": {
+      "Realm": {
+        "name": "Phantom Zone",
+        "basicInfo": "The Phantom Zone is a bleach-white, twilight dimension of eerie silence, weightless grey fog, and drifting crystalline monoliths where time, hunger, and physical decay stand completely still. Across the boundless Null Expanse and the Ghostly Silent Plains, pale light refracts through the jagged debris of the Zone Shard Field without warmth, wind, or weather. Imprisoned interstellar warlords, ancient Kryptonian criminals, and spectral horrors drift like ghosts or gather on solid fragments to plot behind the dimensional veil. The rare pockets of structure and tenuous order within this prison realm cling to the ancient anchor of Echo Bastion, the vast emptiness of the Null Expanse, and the jagged fortress of the Zone Shard Keep. No starship can fly through normal space to reach it; arrivals are cast inside or extracted only via projector portals, magic, or dimensional breaches that open at Echo Bastion.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 16
+      }
+    }
   },
   "Negative Zone": {
-    "name": "Negative Zone",
-    "basicInfo": "The Negative Zone is a turbulent antimatter dimension where a swirling vortex of charged silver-violet sky illuminates drifting planetoids, sonic winds, and crushing gravitational rifts. Raw energy crackles through the hazardous Distortion Area and the barren stone of the Arthros Wastes, pulling matter slowly toward the central void. The insectoid Annihilation Wave and its chittering warlords rule these hostile sectors with savage hunger from the Annihilation Throne World, while high-security wardens guard the floating fortress of Prison 42 Drift. All insectoid armadas, tribute caravans, and strategic command converge upon the chitinous spires of the Annihilus Negative Zone Throne. Because a barrier of lethal matter-antimatter inversion seals this cosmos from normal space, no ship can simply fly across; travelers arrive only through dimensional portals or Boom Tubes that open directly before the Annihilus Negative Zone Throne.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Negative Zone",
+    "components": {
+      "Realm": {
+        "name": "Negative Zone",
+        "basicInfo": "The Negative Zone is a turbulent antimatter dimension where a swirling vortex of charged silver-violet sky illuminates drifting planetoids, sonic winds, and crushing gravitational rifts. Raw energy crackles through the hazardous Distortion Area and the barren stone of the Arthros Wastes, pulling matter slowly toward the central void. The insectoid Annihilation Wave and its chittering warlords rule these hostile sectors with savage hunger from the Annihilation Throne World, while high-security wardens guard the floating fortress of Prison 42 Drift. All insectoid armadas, tribute caravans, and strategic command converge upon the chitinous spires of the Annihilus Negative Zone Throne. Because a barrier of lethal matter-antimatter inversion seals this cosmos from normal space, no ship can simply fly across; travelers arrive only through dimensional portals or Boom Tubes that open directly before the Annihilus Negative Zone Throne.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 17
+      }
+    }
   },
   "Qward": {
-    "name": "Qward",
-    "basicInfo": "Qward is a grim, thunder-wracked antimatter realm where an iron-gray sky crackles with constant yellow lightning over jagged obsidian mountains, sulfurous plains, and roaring industrial furnaces. Harsh winds carry the smell of ozone and hot metal across the Thunderer Wastes and the rocky cliffs of the Fear Docks Shore. The ruthless Weaponers of Qward and their lightning-hurling Thunderer shock troops rule this militant realm, forging yellow power rings and dread engines of war for Sinestro Corps allies and interdimensional conquerors. The entire realm's industry and tyranny center upon the towering Anti-Matter Citadel, the blazing anvils of the Weapon Forges of Qward, and the fortified slips of the Fear Docks. Isolated from positive-matter space, Qward cannot be reached by conventional starflight; visitors cross over only through antimatter portals, yellow light constructs, or dimensional rifts opening at the Fear Docks.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Qward",
+    "components": {
+      "Realm": {
+        "name": "Qward",
+        "basicInfo": "Qward is a grim, thunder-wracked antimatter realm where an iron-gray sky crackles with constant yellow lightning over jagged obsidian mountains, sulfurous plains, and roaring industrial furnaces. Harsh winds carry the smell of ozone and hot metal across the Thunderer Wastes and the rocky cliffs of the Fear Docks Shore. The ruthless Weaponers of Qward and their lightning-hurling Thunderer shock troops rule this militant realm, forging yellow power rings and dread engines of war for Sinestro Corps allies and interdimensional conquerors. The entire realm's industry and tyranny center upon the towering Anti-Matter Citadel, the blazing anvils of the Weapon Forges of Qward, and the fortified slips of the Fear Docks. Isolated from positive-matter space, Qward cannot be reached by conventional starflight; visitors cross over only through antimatter portals, yellow light constructs, or dimensional rifts opening at the Fear Docks.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 18
+      }
+    }
   },
   "Flaxan Dimension": {
-    "name": "Flaxan Dimension",
-    "basicInfo": "The Flaxan Dimension is a harsh, hyper-accelerated realm where a bruised bronze sky and relentless temporal winds race across metallic steppe-lands, scarred battlefields, and towering geometric arcologies. Time flows far faster here than in the outside cosmos, turning centuries into days across the Accelerated-Time Wastes and the war-torn Portal Breach Fields. The militaristic Flaxan Empire populates the sprawling Flaxan Hive Cities, tirelessly breeding generations of soldiers and engineering chronological armor to survive outside their rapid native timestream. Imperial marshaling, temporal science, and grand conquest all radiate from the massive fortress complexes of the Flaxan Staging World. Because this realm sits behind a tightly sealed dimensional membrane, no starship can fly there through space; invaders and visitors pass solely through dimensional portals or temporal phase-gates that open straight into the Flaxan Staging World.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
-  },
-  "Levy Wasteland": {
-    "name": "Levy Wasteland",
-    "basicInfo": "The Levy Wasteland is a desolate, broken dimension of cracked ochre earth, ash-choked skies, and eerie electrical storms where ruined fragments of dead cities jut from the dust like bleaching bones. Cold, dry winds howl through the Shattered Realities and the haunting ruins of Echoes of Other Earths, carrying the static hum of unstable spatial fractures across a bleak horizon. Scavengers, stranded survivors, and dimensional wanderers eke out a hard existence among the ruins of Levy's Wasteland Core, scavenging tech around the flickering thresholds of the Hall of Broken Doors. Every trail, fortified scrap-camp, and beacon in this forsaken expanse leads back to the central ruin of the Levy Wasteland. Cut off from normal stellar space, this realm cannot be reached by spacecraft; travelers enter and depart only through dimensional portals, magic, or spatial rifts that open directly into the Levy Wasteland.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Flaxan Dimension",
+    "components": {
+      "Realm": {
+        "name": "Flaxan Dimension",
+        "basicInfo": "The Flaxan Dimension is a harsh, hyper-accelerated realm where a bruised bronze sky and relentless temporal winds race across metallic steppe-lands, scarred battlefields, and towering geometric arcologies. Time flows far faster here than in the outside cosmos, turning centuries into days across the Accelerated-Time Wastes and the war-torn Portal Breach Fields. The militaristic Flaxan Empire populates the sprawling Flaxan Hive Cities, tirelessly breeding generations of soldiers and engineering chronological armor to survive outside their rapid native timestream. Imperial marshaling, temporal science, and grand conquest all radiate from the massive fortress complexes of the Flaxan Staging World. Because this realm sits behind a tightly sealed dimensional membrane, no starship can fly there through space; invaders and visitors pass solely through dimensional portals or temporal phase-gates that open straight into the Flaxan Staging World.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 19
+      }
+    }
   },
   "Web of Life": {
-    "name": "Web of Life",
-    "basicInfo": "The Web of Life is a luminous, extra-dimensional lattice where golden and silver threads of destiny stretch across an infinite twilight void like the canopy of a cosmic forest. Gentle currents of psychic resonance hum through the Great Loom Strands and the overarching Canopy of Worlds, bathing the floating causeways and the shaded Oracle Bower Hollows in soft, prismatic light. Totemic guardians, arachnid mystics, and weavers of fate tend these living strands, watching the vibrations of destiny ripple across the Slipfall Threads. All paths of prophecy and traversal meet at the thrum of the Great Loom, the gathering platforms of Canopy Commons, the quiet sanctuary of the Oracle Bower, and the threshold of the Slipfall Terminal. No physical ship can fly into this metaphysical tapestry; travelers enter only through mystic portals, totemic magic, or dimensional doors that open directly at the Slipfall Terminal.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Web of Life",
+    "components": {
+      "Realm": {
+        "name": "Web of Life",
+        "basicInfo": "The Web of Life is a luminous, extra-dimensional lattice where golden and silver threads of destiny stretch across an infinite twilight void like the canopy of a cosmic forest. Gentle currents of psychic resonance hum through the Great Loom Strands and the overarching Canopy of Worlds, bathing the floating causeways and the shaded Oracle Bower Hollows in soft, prismatic light. Totemic guardians, arachnid mystics, and weavers of fate tend these living strands, watching the vibrations of destiny ripple across the Slipfall Threads. All paths of prophecy and traversal meet at the thrum of the Great Loom, the gathering platforms of Canopy Commons, the quiet sanctuary of the Oracle Bower, and the threshold of the Slipfall Terminal. No physical ship can fly into this metaphysical tapestry; travelers enter only through mystic portals, totemic magic, or dimensional doors that open directly at the Slipfall Terminal.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 20
+      }
+    }
   },
   "Dead Zone": {
-    "name": "Dead Zone",
-    "basicInfo": "The Dead Zone is a lightless, freezing necropolis dimension where an abyssal black sky hangs over endless plains of gray bone-ash, silent barrows, and shattered monochromatic stone. Not a breath of warm wind stirs the Ashen Lantern Fields or the Graveyard of Light, where cold mist coils around ancient tombs and extinguished ring-monuments. The lord of the unliving, spectral guardians, and the dormant husks of the Black Lantern legion keep vigil from Nekron's Silent Throne over the souls and memories trapped in the Black Crypt Barrows. All dark vigil, cold memory, and deathly power in this realm converge upon the monolithic obsidian vaults of the Black Crypt. Sealed behind the ultimate boundary between life and total oblivion, this realm is unreachable by starship; visitors cross over only through necromantic portals, black ring rifts, or mystic doors that open before the Black Crypt.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Dead Zone",
+    "components": {
+      "Realm": {
+        "name": "Dead Zone",
+        "basicInfo": "The Dead Zone is a lightless, freezing necropolis dimension where an abyssal black sky hangs over endless plains of gray bone-ash, silent barrows, and shattered monochromatic stone. Not a breath of warm wind stirs the Ashen Lantern Fields or the Graveyard of Light, where cold mist coils around ancient tombs and extinguished ring-monuments. The lord of the unliving, spectral guardians, and the dormant husks of the Black Lantern legion keep vigil from Nekron's Silent Throne over the souls and memories trapped in the Black Crypt Barrows. All dark vigil, cold memory, and deathly power in this realm converge upon the monolithic obsidian vaults of the Black Crypt. Sealed behind the ultimate boundary between life and total oblivion, this realm is unreachable by starship; visitors cross over only through necromantic portals, black ring rifts, or mystic doors that open before the Black Crypt.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 21
+      }
+    }
   },
   "The Crossroads": {
-    "name": "The Crossroads",
-    "basicInfo": "The Crossroads is an arcane twilight dimension of shifting cobblestones, swirling purple mists, and timeless architecture suspended at the very intersection of magic and eternity. Lantern light and eldritch glow illuminate the steep crags of the Rock of Eternity Peak, the golden geometry of the Hall of Fate Steps, and the rain-slicked shadows of the Oblivion Bar Alley and the Wandering Houses Lane. Wizards, lords of order, occult detectives, and supernatural exiles gather here to keep watch over the arcane balance or seek shelter from the waking world. Every mystic path winds between the towering Rock of Eternity, the golden sanctum of the Hall of Fate, the ever-shifting House of Mystery and House of Secrets, and the neon-lit refuge of the Oblivion Bar. Unreachable by any vessel of space, this realm opens only to magic, mystic portals, or secret enchanted doors that deposit travelers at the Rock of Eternity.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "The Crossroads",
+    "components": {
+      "Realm": {
+        "name": "The Crossroads",
+        "basicInfo": "The Crossroads is an arcane twilight dimension of shifting cobblestones, swirling purple mists, and timeless architecture suspended at the very intersection of magic and eternity. Lantern light and eldritch glow illuminate the steep crags of the Rock of Eternity Peak, the golden geometry of the Hall of Fate Steps, and the rain-slicked shadows of the Oblivion Bar Alley and the Wandering Houses Lane. Wizards, lords of order, occult detectives, and supernatural exiles gather here to keep watch over the arcane balance or seek shelter from the waking world. Every mystic path winds between the towering Rock of Eternity, the golden sanctum of the Hall of Fate, the ever-shifting House of Mystery and House of Secrets, and the neon-lit refuge of the Oblivion Bar. Unreachable by any vessel of space, this realm opens only to magic, mystic portals, or secret enchanted doors that deposit travelers at the Rock of Eternity.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 22
+      }
+    }
   },
   "Greater New York": {
-    "name": "Greater New York",
-    "basicInfo": "Greater New York holds the densest concentration of superhuman activity on Earth, where costumed life is ordinary municipal reality for eight million civilians who have learned to keep walking. The skyline is a vertical wall of glass corporate towers, prewar limestone, brownstones, fire escapes, rooftop water tanks, and massive suspension bridges spanning the Hudson River, the East River, and Upper New York Bay. Sightlines are narrow strips of sky between towers where something is almost always flying or swinging past, while at street level the city runs on a constant layered roar of sirens, elevated rail, construction, steam rising from subway vents, salt air off the harbor, and orange sodium light mixed with blue screen glow after dark. Rooftops function as a genuine transit highway for those who can cross them, and the subway tunnels beneath Manhattan and the outer boroughs double as shortcuts and cover. Avengers, the Fantastic Four, Defenders, Heroes for Hire, Doctor Strange, Daredevil, Luke Cage, Misty Knight, Iron Fist, and S.H.I.E.L.D. personnel share the blocks with Wilson Fisk's corporate-polished syndicate, older Maggia crews in Harlem and Hell's Kitchen, the Hellfire Club on the Upper East Side, and the Hand moving quietly through Chinatown and the Lower East Side. Every fight is witnessed: phones come out before the first punch lands, the Daily Bugle has an angle by evening, and Damage Control arrives with claim forms and invoices by afternoon. Street crime and cosmic incursions regularly collide four blocks apart, while corporate giants like Oscorp, Rand, and Stark interests tower over neighborhood life, where rent and rerouted buses remain the dominant daily conversation.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Greater New York",
+    "components": {
+      "Realm": {
+        "name": "Greater New York",
+        "basicInfo": "Greater New York holds the densest concentration of superhuman activity on Earth, where costumed life is ordinary municipal reality for eight million civilians who have learned to keep walking. The skyline is a vertical wall of glass corporate towers, prewar limestone, brownstones, fire escapes, rooftop water tanks, and massive suspension bridges spanning the Hudson River, the East River, and Upper New York Bay. Sightlines are narrow strips of sky between towers where something is almost always flying or swinging past, while at street level the city runs on a constant layered roar of sirens, elevated rail, construction, steam rising from subway vents, salt air off the harbor, and orange sodium light mixed with blue screen glow after dark. Rooftops function as a genuine transit highway for those who can cross them, and the subway tunnels beneath Manhattan and the outer boroughs double as shortcuts and cover. Avengers, the Fantastic Four, Defenders, Heroes for Hire, Doctor Strange, Daredevil, Luke Cage, Misty Knight, Iron Fist, and S.H.I.E.L.D. personnel share the blocks with Wilson Fisk's corporate-polished syndicate, older Maggia crews in Harlem and Hell's Kitchen, the Hellfire Club on the Upper East Side, and the Hand moving quietly through Chinatown and the Lower East Side. Every fight is witnessed: phones come out before the first punch lands, the Daily Bugle has an angle by evening, and Damage Control arrives with claim forms and invoices by afternoon. Street crime and cosmic incursions regularly collide four blocks apart, while corporate giants like Oscorp, Rand, and Stark interests tower over neighborhood life, where rent and rerouted buses remain the dominant daily conversation.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 23
+      }
+    }
   },
   "Greater Gotham": {
-    "name": "Greater Gotham",
-    "basicInfo": "Greater Gotham spans a bleak coastal metropolitan corridor where two scarred cities share a dark tidal river, a sprawling industrial bay, and a centuries-old architecture of structural corruption. On the northern islands and river peninsulas stands Gotham City, a vertical labyrinth of soot-dark Gothic stone, load-bearing gargoyles, and Art Deco spires where elevated rail lines rumble above wet avenues that rarely see direct midday light. Across the southern river and harbor flats lies Blüdhaven, a decaying port and whaling town that inherited Gotham's criminal overflow and industrial runoff without ever inheriting its old-money philanthropy. Between and around them lie wooded palisades of aristocratic estates, noxious chemical docks, tenement islands connected by rusting truss bridges, three brutal island and harbor prisons, and an infamous psychiatric asylum that functions more like a revolving door than a hospital. Life here is organized around knowing when to be indoors. A buried aristocracy older than the city charter moves zoning, judges, and bridge contracts through quiet trusts and the Hidden Court of Owls, while the Penguin brokers deals from the neutral ground of the Iceberg Lounge and Black Mask rules street labor and dock contraband through open fear. In the GCPD and Blüdhaven police commands, honest officers work alongside bought officials and exhausted veterans, while Intergang smugglers and League of Assassins cells slip through the working waterfronts. Above the sodium-lit fog and chemical mist, Batman and the wider Bat-family patrol Gotham's rooftops without answering summonses, while Nightwing fights a solitary war across Blüdhaven's ten thousand daily emergencies. In this metropolitan sprawl, nothing is truly fixed by winning a single street fight; survival and progress run on leverage, patience, mutual obligation in forgotten neighborhoods like the Narrows, and knowing which streets to avoid after dark.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Greater Gotham",
+    "components": {
+      "Realm": {
+        "name": "Greater Gotham",
+        "basicInfo": "Greater Gotham spans a bleak coastal metropolitan corridor where two scarred cities share a dark tidal river, a sprawling industrial bay, and a centuries-old architecture of structural corruption. On the northern islands and river peninsulas stands Gotham City, a vertical labyrinth of soot-dark Gothic stone, load-bearing gargoyles, and Art Deco spires where elevated rail lines rumble above wet avenues that rarely see direct midday light. Across the southern river and harbor flats lies Blüdhaven, a decaying port and whaling town that inherited Gotham's criminal overflow and industrial runoff without ever inheriting its old-money philanthropy. Between and around them lie wooded palisades of aristocratic estates, noxious chemical docks, tenement islands connected by rusting truss bridges, three brutal island and harbor prisons, and an infamous psychiatric asylum that functions more like a revolving door than a hospital. Life here is organized around knowing when to be indoors. A buried aristocracy older than the city charter moves zoning, judges, and bridge contracts through quiet trusts and the Hidden Court of Owls, while the Penguin brokers deals from the neutral ground of the Iceberg Lounge and Black Mask rules street labor and dock contraband through open fear. In the GCPD and Blüdhaven police commands, honest officers work alongside bought officials and exhausted veterans, while Intergang smugglers and League of Assassins cells slip through the working waterfronts. Above the sodium-lit fog and chemical mist, Batman and the wider Bat-family patrol Gotham's rooftops without answering summonses, while Nightwing fights a solitary war across Blüdhaven's ten thousand daily emergencies. In this metropolitan sprawl, nothing is truly fixed by winning a single street fight; survival and progress run on leverage, patience, mutual obligation in forgotten neighborhoods like the Narrows, and knowing which streets to avoid after dark.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 24
+      }
+    }
   },
   "Greater Metropolis": {
-    "name": "Greater Metropolis",
-    "basicInfo": "Greater Metropolis rises where the West and East Rivers meet Delaware Bay, a gleaming Atlantic metropolis built on civic optimism, modernist architecture, and LexCorp capital. At its heart sits New Troy Island, a bright forest of white stone towers, art-deco crowns, broad plazas, and punctual elevated transit. Suspension bridges link New Troy to the surrounding boroughs: the brownstone avenues of Bakerline to the northwest, the science domes of the S.T.A.R. Labs campus to the northeast, the leafy residential streets of Queensland Park to the east, and the coastal marinas of St. Martin's Island to the southeast. To the west, Hob's Bay holds working docks and refrigerated warehouses overlooking the island cellblocks of Stryker's Island Penitentiary, while Centennial Park anchors New Troy's southern tip and the brick tenements of Suicide Slum fill its northern shore. By day sunlight flashes from steel and glass; by night the skyline glows blue-white. Citizens trust their institutions and believe in Superman, even as Lex Luthor owns the power contracts, waterfront redevelopment, and cleanup crews that quietly divert alien debris to LexCorp labs and Project Cadmus cloning researchers. Only the Daily Planet, led by Perry White with reporters Lois Lane, Clark Kent, and Jimmy Olsen, wields enough public credibility to challenge Luthor in print. Beneath the polished surface, Bruno Mannheim's Intergang moves Apokoliptian weapons through Hob's Bay with Silver Banshee, testing them in Suicide Slum where Tobias Whale and The 100 battle Black Lightning street by street. When Metallo, Parasite, or Livewire threaten the grid, Supergirl and Maggie Sawyer's Special Crimes Unit answer the call in a city where press passes and corporate credentials carry as much power as force.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Greater Metropolis",
+    "components": {
+      "Realm": {
+        "name": "Greater Metropolis",
+        "basicInfo": "Greater Metropolis rises where the West and East Rivers meet Delaware Bay, a gleaming Atlantic metropolis built on civic optimism, modernist architecture, and LexCorp capital. At its heart sits New Troy Island, a bright forest of white stone towers, art-deco crowns, broad plazas, and punctual elevated transit. Suspension bridges link New Troy to the surrounding boroughs: the brownstone avenues of Bakerline to the northwest, the science domes of the S.T.A.R. Labs campus to the northeast, the leafy residential streets of Queensland Park to the east, and the coastal marinas of St. Martin's Island to the southeast. To the west, Hob's Bay holds working docks and refrigerated warehouses overlooking the island cellblocks of Stryker's Island Penitentiary, while Centennial Park anchors New Troy's southern tip and the brick tenements of Suicide Slum fill its northern shore. By day sunlight flashes from steel and glass; by night the skyline glows blue-white. Citizens trust their institutions and believe in Superman, even as Lex Luthor owns the power contracts, waterfront redevelopment, and cleanup crews that quietly divert alien debris to LexCorp labs and Project Cadmus cloning researchers. Only the Daily Planet, led by Perry White with reporters Lois Lane, Clark Kent, and Jimmy Olsen, wields enough public credibility to challenge Luthor in print. Beneath the polished surface, Bruno Mannheim's Intergang moves Apokoliptian weapons through Hob's Bay with Silver Banshee, testing them in Suicide Slum where Tobias Whale and The 100 battle Black Lightning street by street. When Metallo, Parasite, or Livewire threaten the grid, Supergirl and Maggie Sawyer's Special Crimes Unit answer the call in a city where press passes and corporate credentials carry as much power as force.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 25
+      }
+    }
   },
   "Greater Chicago": {
-    "name": "Greater Chicago",
-    "basicInfo": "Greater Chicago rises along the southwestern shore of Lake Michigan, a vast Midwestern metropolis of steel-and-glass towers, elevated rail lines, red-brick neighborhoods, movable river bridges, freight yards, and quiet tree-lined suburbs. Cold lake wind cuts down broad avenues and carries the rattle of the El across a skyline that gives way abruptly to a flat residential grid, while the industrial south side smells of canal water and rail smoke and winter shapes half the year. The city carries two superhuman layers at once: established titans and a younger generation still managing high school schedules, curfews, and homework. Unknown to the public and local government, the Global Defense Agency treats the metropolitan region as its operational center, where Cecil Stedman quietly monitors contingency assets and sends cleanup crews before the fire department arrives. Omni-Man and the developing young hero Invincible live here in a modest suburban house, while the unsupervised Teen Team operates out of a concealed bridge foundation and Ironheart and Brawn track power anomalies through the downtown core. In the criminal underworld, Titan has seized Machine Head's black-glass corporate empire and governs street-level rackets from the southern industrial corridors while Machine Head advises from his penthouse, collecting cuts from older Maggia and Intergang crews along the river and rail yards. Beneath the ordinary daily rhythm of school runs, shift work, and commuter trains, D.A. Sinclair's old Reaniman sublevels linger under a campus outside the center and Angstrom Levy's hidden laboratory tears unstable rifts beneath the south side. Here, every superhuman collision has a street address, and the defining tension is the fragile border between planetary danger and ordinary domestic life.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
-    "initialKnown": true
+    "id": "Greater Chicago",
+    "components": {
+      "Realm": {
+        "name": "Greater Chicago",
+        "basicInfo": "Greater Chicago rises along the southwestern shore of Lake Michigan, a vast Midwestern metropolis of steel-and-glass towers, elevated rail lines, red-brick neighborhoods, movable river bridges, freight yards, and quiet tree-lined suburbs. Cold lake wind cuts down broad avenues and carries the rattle of the El across a skyline that gives way abruptly to a flat residential grid, while the industrial south side smells of canal water and rail smoke and winter shapes half the year. The city carries two superhuman layers at once: established titans and a younger generation still managing high school schedules, curfews, and homework. Unknown to the public and local government, the Global Defense Agency treats the metropolitan region as its operational center, where Cecil Stedman quietly monitors contingency assets and sends cleanup crews before the fire department arrives. Omni-Man and the developing young hero Invincible live here in a modest suburban house, while the unsupervised Teen Team operates out of a concealed bridge foundation and Ironheart and Brawn track power anomalies through the downtown core. In the criminal underworld, Titan has seized Machine Head's black-glass corporate empire and governs street-level rackets from the southern industrial corridors while Machine Head advises from his penthouse, collecting cuts from older Maggia and Intergang crews along the river and rail yards. Beneath the ordinary daily rhythm of school runs, shift work, and commuter trains, D.A. Sinclair's old Reaniman sublevels linger under a campus outside the center and Angstrom Levy's hidden laboratory tears unstable rifts beneath the south side. Here, every superhuman collision has a street address, and the defining tension is the fragile border between planetary danger and ordinary domestic life.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 26
+      }
+    }
   },
   "Crab Land": {
-    "name": "Crab Land",
-    "basicInfo": "Crab Land is a hidden joke-realm used as a sealed holding layer for orphaned, inactive, deprecated, reference-only, quarantine, or validator-support records. It is not a normal travel destination, not a public realm, and not a place that should appear during ordinary play unless a specific author-written scene deliberately opens the door.\n\nWithin the fiction, Crab Land is an absurd pocket dimension somewhere between a cosmic filing cabinet, a broken danger-room simulation, and a beach no sane cartographer admits exists. Empty boardwalks lead into black dimensional fog, crab tracks cross impossible sand, dead portals click open and shut with no destination, and abandoned locations sit under a flat gray sky while unseen crustaceans judge everything from the tide pools.\n\nRegions and locations assigned to Crab Land should be treated as hidden storage, not active world content. If the player somehow reaches it, the scene should feel strange, funny, slightly cursed, and obviously outside normal continuity: a place where discarded records, broken test spaces, retired ideas, and impossible map errors have been sent to molt in peace.",
-    "initialKnown": false
+    "id": "Crab Land",
+    "components": {
+      "Realm": {
+        "name": "Crab Land",
+        "basicInfo": "Crab Land is a hidden joke-realm used as a sealed holding layer for orphaned, inactive, deprecated, reference-only, quarantine, or validator-support records. It is not a normal travel destination, not a public realm, and not a place that should appear during ordinary play unless a specific author-written scene deliberately opens the door.\n\nWithin the fiction, Crab Land is an absurd pocket dimension somewhere between a cosmic filing cabinet, a broken danger-room simulation, and a beach no sane cartographer admits exists. Empty boardwalks lead into black dimensional fog, crab tracks cross impossible sand, dead portals click open and shut with no destination, and abandoned locations sit under a flat gray sky while unseen crustaceans judge everything from the tide pools.\n\nRegions and locations assigned to Crab Land should be treated as hidden storage, not active world content. If the player somehow reaches it, the scene should feel strange, funny, slightly cursed, and obviously outside normal continuity: a place where discarded records, broken test spaces, retired ideas, and impossible map errors have been sent to molt in peace.",
+        "initialKnown": false
+      },
+      "Order": {
+        "order": 27
+      }
+    }
+  },
+  "8kNMJain": {
+    "id": "8kNMJain",
+    "components": {
+      "Realm": {
+        "name": "Viltrum",
+        "basicInfo": "Viltrum is a stark, scarred world of cold slate skies, biting winds, and monumental white ruins surrounded by an unnervingly dense ring of frozen orbital wreckage. Across the Shattered North of Viltrum, the Great Fracture, and the solemn Purge Fields, the landscape bears the terrible beauty of a civilization forged through merciless attrition and planetary devastation. The surviving pure-blooded Viltrumite warrior elite hold this quiet homeworld as a sacred bastion, patrolling the Viltrumite Training Peaks and the Ancient Arena Plains in austere solitude. All remaining planetary administration, heritage, and military ceremony are concentrated within the marble avenues and austere citadels of Viltrum. Supply transports, warships, and teleporters arrive carefully amid the drifting hazards of Viltrum Orbit before descending through the cold air directly into the grand imperial landing plaza of Viltrum.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 10.5
+      }
+    }
+  },
+  "VmMZkZa-": {
+    "id": "VmMZkZa-",
+    "components": {
+      "Realm": {
+        "name": "Chandilar",
+        "basicInfo": "Chandilar is a vibrant, high-altitude throneworld of soaring alpine peaks, wind-swept moors, and crystal seas gleaming under a brilliant blue sky and swift thermal currents. Sunlit clouds drift past the Shi'ar Aerie Mountains, the sacred M'Kraan Shrine Lands, and the sprawling canopies of the Shi'ar Nesting Forests. The avian Shi'ar Imperium governs its vast galactic domain from this majestic seat, guarded by the elite superguardians of the Imperial Guard Citadel Heights while freebooters and traders gather down along the Starjammer Docklands. Imperial splendor and cosmic traffic converge within the gilded spires of Chandilar, the martial halls of the Imperial Guard Hall, and the bustling slips of the Starjammer Docks. Vessels and teleporter transits arrive at the heavily defended perimeter of Chandilar Orbit before descending on sweeping glide-paths to the high landing terraces of Chandilar.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 11.333333333333334
+      }
+    }
+  },
+  "jTlCbl_S": {
+    "id": "jTlCbl_S",
+    "components": {
+      "Realm": {
+        "name": "Talescria",
+        "basicInfo": "Talescria is a bustling, temperate world of rugged mountain ridges, humid jungle belts, and wide river valleys sitting under a bright teal sky and warm seasonal rains. While the Viltrumite War Scars still cut across the outer steppes, the planet hums with urgent construction from the Geldarian Armor Steppes to the Coalition Refugee Plains and the Unopan Reconstruction Basin. The diverse member species of the Coalition of Planets live, build, and govern side by side here, turning the Talescria Capital Valley into a bulwark of mutual defense. Political strategy and military readiness anchor the busy thoroughfares of Talescria, the heavily fortified Coalition Command Station, the humming foundries of the Geldarian Armor Complex, and the busy Unopan Reconstruction District. Allied ships and teleporters muster at Talescria Orbit before descending through planetary defense screens straight into the central spaceport of Talescria.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 11.666666666666666
+      }
+    }
+  },
+  "q7TTwJZO": {
+    "id": "q7TTwJZO",
+    "components": {
+      "Realm": {
+        "name": "Olympus",
+        "basicInfo": "Olympus is a radiant mystic dimension of eternal Mediterranean spring, where golden sunlight, fragrant breezes, and billowy white clouds wrap around a colossal marble mountain rising out of a boundless azure sky. Along the sweeping Cloud Terraces and the soaring Summit of Olympus, ambrosial orchards and gleaming colonnades shine with an unearthly, timeless brilliance that never fades into winter. The immortal Olympian gods, demigod heroes, and celestial attendants hold court within the marble splendor of the Halls of the Gods, watching over mortal fate from their elevated thrones. Every path, temple, and divine amphitheater in this celestial domain converges upon the grand panoply of Olympus itself. No vessel of metal or stellar vacuum can fly to these heights; visitors cross over only through ancient magic, divine portals, or sacred thresholds that open before the monumental Gates of Olympus and lead directly into Olympus.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 14.333333333333334
+      }
+    }
+  },
+  "YUVe6LCa": {
+    "id": "YUVe6LCa",
+    "components": {
+      "Realm": {
+        "name": "The Underworld",
+        "basicInfo": "The Underworld is a cavernous, subterranean mystic realm of perpetual twilight, cold stone vaults, and gray mist lit by pale spirit-fire and the distant glow of subterranean magma. Silent winds drift across the shadowy Fields of Asphodel and the dark, lapping waters of the River Styx Shore, carrying a chill that contrasts between the agonizing depths of the Tartarus Pit and the soft golden serenity of the Elysian Fields. The lords of the dead, ancient chthonic deities, spectral judges, and the countless shades of departed mortals dwell within these timeless borders according to their deeds in life. All spectral roads, ferry landings, and judgment halls ultimately meet within the solemn heart of The Underworld. No starship or orbital drop can breach the veil of death; living and dead alike enter only by necromantic magic, mythic portals, or sacred dimensional doors that open straight into The Underworld.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 14.666666666666666
+      }
+    }
+  },
+  "lGUQBz3y": {
+    "id": "lGUQBz3y",
+    "components": {
+      "Realm": {
+        "name": "Levy Wasteland",
+        "basicInfo": "The Levy Wasteland is a desolate, broken dimension of cracked ochre earth, ash-choked skies, and eerie electrical storms where ruined fragments of dead cities jut from the dust like bleaching bones. Cold, dry winds howl through the Shattered Realities and the haunting ruins of Echoes of Other Earths, carrying the static hum of unstable spatial fractures across a bleak horizon. Scavengers, stranded survivors, and dimensional wanderers eke out a hard existence among the ruins of Levy's Wasteland Core, scavenging tech around the flickering thresholds of the Hall of Broken Doors. Every trail, fortified scrap-camp, and beacon in this forsaken expanse leads back to the central ruin of the Levy Wasteland. Cut off from normal stellar space, this realm cannot be reached by spacecraft; travelers enter and depart only through dimensional portals, magic, or spatial rifts that open directly into the Levy Wasteland.\n\nThis is the same single reality as Earth: never explain a crossover, a merge or a multiverse.",
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 19.5
+      }
+    }
   }
 }

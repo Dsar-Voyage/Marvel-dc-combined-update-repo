@@ -1,20 +1,29 @@
 {
   "Ghost Ledger": {
-    "name": "Ghost Ledger",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Mark every route, weakness, and witness in one cold internal accounting, then strike like you already know how the scene ends. Damage type: slashing.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Assassin Arts"
+    "id": "Ghost Ledger",
+    "components": {
+      "Ability": {
+        "name": "Ghost Ledger",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Mark every route, weakness, and witness in one cold internal accounting, then strike like you already know how the scene ends. Damage type: slashing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Assassin Arts"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "stealth"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "stealth"
+      "Template": {},
+      "Order": {
+        "order": 199
       }
-    ]
+    }
   }
 }

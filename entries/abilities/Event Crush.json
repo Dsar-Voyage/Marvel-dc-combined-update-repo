@@ -1,20 +1,29 @@
 {
   "Event Crush": {
-    "name": "Event Crush",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Increase local gravity hard enough to wreck footing, compress motion, and make the whole encounter feel heavier and meaner.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gravity Control"
+    "id": "Event Crush",
+    "components": {
+      "Ability": {
+        "name": "Event Crush",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Increase local gravity hard enough to wreck footing, compress motion, and make the whole encounter feel heavier and meaner.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gravity Control"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 110
       }
-    ]
+    }
   }
 }

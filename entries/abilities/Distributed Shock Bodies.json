@@ -1,20 +1,29 @@
 {
   "Distributed Shock Bodies": {
-    "name": "Distributed Shock Bodies",
-    "bonus": 12,
-    "cooldown": 22,
-    "description": "Coordinate several authorized synthetic shells in a converging nonrecursive assault while preserving one player identity and one tactical command structure.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Reanimen Shock Doctrine"
+    "id": "Distributed Shock Bodies",
+    "components": {
+      "Ability": {
+        "name": "Distributed Shock Bodies",
+        "bonus": 12,
+        "cooldown": 22,
+        "description": "Coordinate several authorized synthetic shells in a converging nonrecursive assault while preserving one player identity and one tactical command structure.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Reanimen Shock Doctrine"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Synthetic Body Network"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Synthetic Body Network"
+      "Template": {},
+      "Order": {
+        "order": 1053
       }
-    ]
+    }
   }
 }

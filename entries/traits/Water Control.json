@@ -1,57 +1,66 @@
 {
   "Water Control": {
-    "name": "Water Control",
-    "skills": [
-      {
-        "skill": "survival",
-        "modifier": 5
+    "id": "Water Control",
+    "components": {
+      "Trait": {
+        "name": "Water Control",
+        "skills": [
+          {
+            "skill": "survival",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          },
+          {
+            "skill": "swimming",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Water Whip",
+          "Undertow Grasp"
+        ],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "stamina"
+          },
+          {
+            "modifier": 5,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          },
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🌊 You bend water, flow, pressure, and vapor to control the battlefield, move through it, and adapt to whatever it throws at you.",
+        "resistances": [
+          "fire"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "lightning",
+          "cold"
+        ],
+        "traitNarrativeEffects": "Water reads as patience with mass — mist gathering into fists, pipes groaning tribute, humidity answering mood. Supply is strategy: oceans are armories, deserts are hostile venues, and the human body is mostly an unspoken option with a moral fence around it. Show weight honestly — water hits like traffic. Cold allies harden it; heat and absence starve it; sailors and coastal cities treat the wielder as weather."
       },
-      {
-        "skill": "power_control",
-        "modifier": 3
-      },
-      {
-        "skill": "swimming",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 348
       }
-    ],
-    "abilities": [
-      "Water Whip",
-      "Undertow Grasp"
-    ],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "stamina"
-      },
-      {
-        "modifier": 5,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      },
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🌊 You bend water, flow, pressure, and vapor to control the battlefield, move through it, and adapt to whatever it throws at you.",
-    "resistances": [
-      "fire"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "lightning",
-      "cold"
-    ],
-    "traitNarrativeEffects": "Water reads as patience with mass — mist gathering into fists, pipes groaning tribute, humidity answering mood. Supply is strategy: oceans are armories, deserts are hostile venues, and the human body is mostly an unspoken option with a moral fence around it. Show weight honestly — water hits like traffic. Cold allies harden it; heat and absence starve it; sailors and coastal cities treat the wielder as weather."
+    }
   }
 }

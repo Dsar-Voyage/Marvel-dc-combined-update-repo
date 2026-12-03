@@ -1,19 +1,28 @@
 {
   "Note: after Aftermath of Xandar": {
-    "name": "Note: after Aftermath of Xandar",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Aftermath of Xandar"
+    "id": "Note: after Aftermath of Xandar",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Note: after Aftermath of Xandar",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Aftermath of Xandar"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Xandar's aftermath has closed and the war has entered its darkest stretch. One Stone is left, the one nobody wants. The party has a window before Vormir to say goodbye, write a letter or do nothing at all."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 731
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Xandar's aftermath has closed and the war has entered its darkest stretch. One Stone is left, the one nobody wants. The party has a window before Vormir to say goodbye, write a letter or do nothing at all."
-      }
-    ]
+    }
   }
 }

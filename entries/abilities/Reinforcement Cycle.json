@@ -1,15 +1,24 @@
 {
   "Reinforcement Cycle": {
-    "name": "Reinforcement Cycle",
-    "bonus": 10,
-    "cooldown": 30,
-    "description": "Strengthen tissues, organs, or metabolism after a completed recovery milestone rather than during the first attack.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Adaptive Evolution"
+    "id": "Reinforcement Cycle",
+    "components": {
+      "Ability": {
+        "name": "Reinforcement Cycle",
+        "bonus": 10,
+        "cooldown": 30,
+        "description": "Strengthen tissues, organs, or metabolism after a completed recovery milestone rather than during the first attack.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Adaptive Evolution"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 834
       }
-    ]
+    }
   }
 }

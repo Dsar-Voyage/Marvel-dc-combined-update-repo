@@ -1,0 +1,27 @@
+{
+  "EC_hEFSy": {
+    "id": "EC_hEFSy",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Coalition Status Report",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has compiled a status report with assessments of at least three major Earth factions and transmitted it to Coalition command."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Coalition Status Report"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 243
+      }
+    }
+  }
+}

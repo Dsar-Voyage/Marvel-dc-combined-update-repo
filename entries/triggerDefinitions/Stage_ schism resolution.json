@@ -1,61 +1,70 @@
 {
   "Stage: schism resolution": {
-    "name": "Stage: schism resolution",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "krakoanSchismActive",
-        "operator": "equals",
-        "value": true
+    "id": "Stage: schism resolution",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: schism resolution",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "krakoanSchismActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "schismStage",
+            "operator": "equals",
+            "value": "civil_war"
+          },
+          {
+            "type": "read-boolean",
+            "key": "schism_ne_island_civil_warDone",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "5"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "schismStage",
+            "operator": "set",
+            "value": "resolution"
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "schism_ne_cost_counted"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "schism_ne_cost_counted"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Help Krakoa decide what the count means.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "schismStage",
-        "operator": "equals",
-        "value": "civil_war"
-      },
-      {
-        "type": "read-boolean",
-        "key": "schism_ne_island_civil_warDone",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "5"
+      "Template": {},
+      "Order": {
+        "order": 328
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "schismStage",
-        "operator": "set",
-        "value": "resolution"
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "schism_ne_cost_counted"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "schism_ne_cost_counted"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Help Krakoa decide what the count means.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

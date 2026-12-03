@@ -1,22 +1,31 @@
 {
   "Travel: way wayStars [Scarab Carapace]": {
-    "name": "Travel: way wayStars [Scarab Carapace]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-item",
-        "item": "Scarab Carapace",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "Travel: way wayStars [Scarab Carapace]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Scarab Carapace]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-item",
+            "item": "Scarab Carapace",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 909
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

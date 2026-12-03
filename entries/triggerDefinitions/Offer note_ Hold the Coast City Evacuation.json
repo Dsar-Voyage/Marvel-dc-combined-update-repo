@@ -1,25 +1,34 @@
 {
   "Offer note: Hold the Coast City Evacuation": {
-    "name": "Offer note: Hold the Coast City Evacuation",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Hold the Coast City Evacuation",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Hold the Coast City Evacuation",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Hold the Coast City Evacuation",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Hold the Coast City Evacuation",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A Coast City emergency coordinator brings the party a plea now, in this scene: the call carries crowd noise and the sound of a H.I.V.E. counterstrike hitting an evacuation route. The ask is to reach Coast City and hold the line for the evacuation. The work is in Coast City. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 677
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A Coast City emergency coordinator brings the party a plea now, in this scene: the call carries crowd noise and the sound of a H.I.V.E. counterstrike hitting an evacuation route. The ask is to reach Coast City and hold the line for the evacuation. The work is in Coast City. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

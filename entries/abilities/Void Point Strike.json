@@ -1,20 +1,29 @@
 {
   "Void Point Strike": {
-    "name": "Void Point Strike",
-    "bonus": 11,
-    "cooldown": 20,
-    "description": "A chi-disruption strike that targets internal energy flow rather than tissue. Temporarily disrupts chi-dependent powers and internal energy channeling in the target. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Chi Arts"
+    "id": "Void Point Strike",
+    "components": {
+      "Ability": {
+        "name": "Void Point Strike",
+        "bonus": 11,
+        "cooldown": 20,
+        "description": "A chi-disruption strike that targets internal energy flow rather than tissue. Temporarily disrupts chi-dependent powers and internal energy channeling in the target. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Chi Arts"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "martial_arts"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "martial_arts"
+      "Template": {},
+      "Order": {
+        "order": 709
       }
-    ]
+    }
   }
 }

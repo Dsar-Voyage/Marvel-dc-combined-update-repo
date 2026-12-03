@@ -1,64 +1,73 @@
 {
   "Stage: doom terms": {
-    "name": "Stage: doom terms",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "doomReignActive",
-        "operator": "equals",
-        "value": true
+    "id": "Stage: doom terms",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: doom terms",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "doomReignActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "doomReignStage",
+            "operator": "equals",
+            "value": "remade"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Remade City"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "4"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Doctor Doom makes his offer to the world: his order, freely accepted, or the world remade anyway."
+          },
+          {
+            "type": "write-string",
+            "key": "doomReignStage",
+            "operator": "set",
+            "value": "terms"
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "rod_ne_terms"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "rod_ne_terms"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Answer Doctor Doom's terms at Castle Doom.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "doomReignStage",
-        "operator": "equals",
-        "value": "remade"
-      },
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "The Remade City"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "4"
+      "Template": {},
+      "Order": {
+        "order": 350
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Doctor Doom makes his offer to the world: his order, freely accepted, or the world remade anyway."
-      },
-      {
-        "type": "write-string",
-        "key": "doomReignStage",
-        "operator": "set",
-        "value": "terms"
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "rod_ne_terms"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "rod_ne_terms"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Answer Doctor Doom's terms at Castle Doom.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

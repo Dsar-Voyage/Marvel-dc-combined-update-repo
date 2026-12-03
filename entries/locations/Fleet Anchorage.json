@@ -1,156 +1,58 @@
 {
   "Fleet Anchorage": {
-    "x": 19.1,
-    "y": -11,
-    "name": "Fleet Anchorage",
-    "areas": {
-      "Armored Drydocks": {
-        "paths": [
-          "Command Beacons",
-          "Fuel Rig"
+    "id": "Fleet Anchorage",
+    "components": {
+      "Location": {
+        "x": 19.1,
+        "y": -11,
+        "name": "Fleet Anchorage",
+        "radius": 1,
+        "region": "Dominion Space",
+        "factions": [],
+        "basicInfo": "A massive military harbor of warship berths, repair gantries, and rapid-deployment staging. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Dock Ring, Trade Deck, Crew Quarter, Signal Spire.\n\n## LAYOUT\nArmoured drydocks running to a published schedule, command beacons assigning approach vectors by rank, a requisition deck supplied from subject-world production, and conscript berthing segregated biologically.\n\n## WHO IS HERE\nFleet crews, repair staff, requisition officers, and conscripts assigned by caste reading rather than record.\n\n## ACCESS\nDocumented approach on an assigned vector. A ship held in a low lane knows precisely what it is being told.\n\n## WHAT YOU CAN DO HERE\nRequisition supplies and see which world paid. Trace fleet movements from repair schedules. Discover a caste assignment contested. Delay a drydock slot and cause a disciplinary event.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe anchorage runs to a published schedule, and approach vectors are assigned by rank. One fleet group is listed under a coded sector name, and the code means Earth.\n\n## SECRET\nRequisition Deck orders for the coded fleet group include atmospheric filters tuned for Earth air, visible in any supply manifest.\n\n## PEOPLE\nArmored Drydocks: repair crews working to the timetable. Requisition Deck: officers who note which subject world paid for each load. Conscript Berthing: conscripts assigned by caste reading. Inspection Ramp: inspectors who search by caste, lightly for the high and thoroughly for the low.\n\n## HOOKS\n- A conscript in Conscript Berthing asks the party to carry word home.\n\n## REGIONAL MAP PLACEMENT\nFleet Anchorage lies in Dominion Space, on the star map of the Cosmos.",
+        "visualTags": [
+          "war fleet harbor",
+          "repair docks",
+          "armored gantries",
+          "command beacons",
+          "battle cruisers",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Reinforced repair berths for Dominion warships, running on a schedule published to the hour. Battle cruisers sit cradled in armoured gantries while repair crews swarm their hulls under floodlights, and the clang of plating and the shriek of cutters never stop. A countdown glows over every berth. Delay is a disciplinary matter.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/badb5d74-85a7-4b4e-a09f-db0c6b9871a0.png"
-          }
-        }
-      },
-      "Command Beacons": {
-        "paths": [
-          "Armored Drydocks",
-          "Requisition Deck"
-        ],
-        "description": "Traffic control towers that assign approach vectors by rank. Their crowns pulse with coloured light, one colour to a lane, visible across the whole anchorage, and the controllers inside speak in brief coded calls. Higher lanes clear first. A ship held in a low lane knows precisely what it is being told.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/98e89d8e-1ff1-4350-be22-731d8c78d052.png"
-          }
-        }
-      },
-      "Requisition Deck": {
-        "paths": [
-          "Command Beacons",
-          "Conscript Berthing"
-        ],
-        "description": "Supply floors where fleet demands are met from subject-world production. Pallets and sealed crates ride overhead tracks between loading bays under harsh white deck lights, logged by requisition officers at standing desks, and a horn sounds each time a bay closes. The quotas are visible; the worlds meeting them are not.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/fae3d54a-28bd-4443-82a3-409a8e71f7e4.png"
-          }
-        }
-      },
-      "Conscript Berthing": {
-        "paths": [
-          "Requisition Deck",
-          "Inspection Ramp"
-        ],
-        "description": "Crew quarters segregated by caste, with the assignment made biologically rather than by service record. Bunks are stacked six high in long grey halls, each hall sealed from the next, and the lights dim and brighten on a fixed cycle. A wake tone sounds through every hall at once. Conscripts from different halls rarely meet off duty.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/f7ffc2e0-495b-4f34-8b42-e168368b2c41.png"
-          }
-        }
-      },
-      "Inspection Ramp": {
-        "paths": [
-          "Conscript Berthing",
-          "Fuel Rig"
-        ],
-        "description": "Where arriving vessels are boarded and documented before berth assignment. Ships settle against a long armoured ramp under white floodlight while the docking clamps groan, and inspection teams with scanners move through them hold by hold. The inspection is thorough, courteous, and generates a record that follows the ship.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Fuel Rig": {
-        "paths": [
-          "Inspection Ramp",
-          "Armored Drydocks"
-        ],
-        "description": "Refuelling infrastructure operating to the published schedule, with priority allocated by caste rank. Heavy fuel lines snake from tank towers to the waiting hulls under amber warning lamps, frosted where they run cold, and the pumps thud in a slow rhythm. A low-priority slot is a message the whole anchorage can read.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Dominion Space",
-    "factions": [],
-    "basicInfo": "A massive military harbor of warship berths, repair gantries, and rapid-deployment staging. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Dock Ring, Trade Deck, Crew Quarter, Signal Spire.\n\n## LAYOUT\nArmoured drydocks running to a published schedule, command beacons assigning approach vectors by rank, a requisition deck supplied from subject-world production, and conscript berthing segregated biologically.\n\n## WHO IS HERE\nFleet crews, repair staff, requisition officers, and conscripts assigned by caste reading rather than record.\n\n## ACCESS\nDocumented approach on an assigned vector. A ship held in a low lane knows precisely what it is being told.\n\n## WHAT YOU CAN DO HERE\nRequisition supplies and see which world paid. Trace fleet movements from repair schedules. Discover a caste assignment contested. Delay a drydock slot and cause a disciplinary event.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe anchorage runs to a published schedule, and approach vectors are assigned by rank. One fleet group is listed under a coded sector name, and the code means Earth.\n\n## SECRET\nRequisition Deck orders for the coded fleet group include atmospheric filters tuned for Earth air, visible in any supply manifest.\n\n## PEOPLE\nArmored Drydocks: repair crews working to the timetable. Requisition Deck: officers who note which subject world paid for each load. Conscript Berthing: conscripts assigned by caste reading. Inspection Ramp: inspectors who search by caste, lightly for the high and thoroughly for the low.\n\n## HOOKS\n- A conscript in Conscript Berthing asks the party to carry word home.\n\n## REGIONAL MAP PLACEMENT\nFleet Anchorage lies in Dominion Space, on the star map of the Cosmos.",
-    "visualTags": [
-      "war fleet harbor",
-      "repair docks",
-      "armored gantries",
-      "command beacons",
-      "battle cruisers",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 5,
-      "max": 35
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 5,
+          "max": 35
         },
-        "imageUrl": "legacy/location_images/99b439af-8b9e-45b3-a30a-6452fb5d0f5d.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/99b439af-8b9e-45b3-a30a-6452fb5d0f5d.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Armored Drydocks": true,
+          "Command Beacons": true,
+          "Requisition Deck": true,
+          "Conscript Berthing": true,
+          "Inspection Ramp": true,
+          "Fuel Rig": true
+        }
+      },
+      "Order": {
+        "order": 144
       }
-    },
-    "initialKnown": false
+    }
   }
 }

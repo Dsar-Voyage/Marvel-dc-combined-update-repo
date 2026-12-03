@@ -1,37 +1,46 @@
 {
   "Controlled Output": {
-    "name": "Controlled Output",
-    "skills": [
-      {
-        "skill": "durability",
-        "modifier": 5
-      }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "energy"
+    "id": "Controlled Output",
+    "components": {
+      "Trait": {
+        "name": "Controlled Output",
+        "skills": [
+          {
+            "skill": "durability",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "energy"
+          },
+          {
+            "modifier": 5,
+            "resource": "focus"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🎚️ Your powers, weapons, spells and exotic systems stay on the intended target, because you have learned not to let them spill beyond it.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Apply this when the character limits blast width, controls spell bleed, prevents tech overload, or uses restraint in a crowded scene. It improves precision and safety; it does not create a new power source or let a low-scale character ignore established limits."
       },
-      {
-        "modifier": 5,
-        "resource": "focus"
+      "Template": {},
+      "Order": {
+        "order": 590
       }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🎚️ Your powers, weapons, spells and exotic systems stay on the intended target, because you have learned not to let them spill beyond it.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Apply this when the character limits blast width, controls spell bleed, prevents tech overload, or uses restraint in a crowded scene. It improves precision and safety; it does not create a new power source or let a low-scale character ignore established limits."
+    }
   }
 }

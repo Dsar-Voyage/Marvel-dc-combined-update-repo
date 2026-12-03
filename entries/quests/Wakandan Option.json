@@ -1,17 +1,26 @@
 {
   "Wakandan Option": {
-    "name": "Wakandan Option",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Shuri has offered Wakandan separation tech that could remove the Stone from Vision without killing him. Vision is willing. Wanda is not. Someone has to be in the room when the decision is made.",
-    "mainObjective": "Reach Wakanda with Vision and resolve the Stone's status through one of the three branch outcomes",
-    "questLocation": "Wakanda",
-    "questStatement": "Travel to Wakanda with Vision and witness — or shape — the decision about the Mind Stone.",
-    "questDesignBrief": "The first real branch. Three outcomes, all valid, all carry consequences into later acts. Wakandan separation: the Stone is secured but Wanda is wounded. Shelter: Vision and Wanda go off-grid; the Stone is harder for Thanos to reach but also harder for the player to reach later. Destruction: Vision dies, the Stone is gone for good, and Wanda is devastated. Whichever outcome the story reaches shapes who stands in Wakanda later.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The Mind Stone branch has resolved as one of: Wakandan separation (Stone in stasis, Vision survives without it), shelter (Stone stays with Vision, both hidden), or destruction (Vision dies, Stone unrecoverable)."
-    },
-    "status": "hidden"
+    "id": "Wakandan Option",
+    "components": {
+      "Quest": {
+        "name": "Wakandan Option",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Shuri has offered Wakandan separation tech that could remove the Stone from Vision without killing him. Vision is willing. Wanda is not. Someone has to be in the room when the decision is made.",
+        "mainObjective": "Reach Wakanda with Vision and resolve the Stone's status through one of the three branch outcomes",
+        "questLocation": "Wakanda",
+        "questStatement": "Travel to Wakanda with Vision and witness — or shape — the decision about the Mind Stone.",
+        "questDesignBrief": "The first real branch. Three outcomes, all valid, all carry consequences into later acts. Wakandan separation: the Stone is secured but Wanda is wounded. Shelter: Vision and Wanda go off-grid; the Stone is harder for Thanos to reach but also harder for the player to reach later. Destruction: Vision dies, the Stone is gone for good, and Wanda is devastated. Whichever outcome the story reaches shapes who stands in Wakanda later.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Mind Stone branch has resolved as one of: Wakandan separation (Stone in stasis, Vision survives without it), shelter (Stone stays with Vision, both hidden), or destruction (Vision dies, Stone unrecoverable)."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 44
+      }
+    }
   }
 }

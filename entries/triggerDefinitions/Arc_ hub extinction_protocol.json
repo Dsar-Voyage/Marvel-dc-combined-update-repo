@@ -1,36 +1,45 @@
 {
   "Arc: hub extinction_protocol": {
-    "name": "Arc: hub extinction_protocol",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "extinctionProtocolActive",
-        "operator": "equals",
-        "value": true
+    "id": "Arc: hub extinction_protocol",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Arc: hub extinction_protocol",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "extinctionProtocolActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Extinction Protocol",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A mutant contact brings the party an alarm now, in this scene: three activation signals light at once, Weapon X, the Sentinel network and something built from Celestial technology, all aimed at mutantkind. The ask is to choose a front and help break the Protocol. The work begins in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Extinction Protocol"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "The Extinction Protocol",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 255
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A mutant contact brings the party an alarm now, in this scene: three activation signals light at once, Weapon X, the Sentinel network and something built from Celestial technology, all aimed at mutantkind. The ask is to choose a front and help break the Protocol. The work begins in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Extinction Protocol"
-      }
-    ]
+    }
   }
 }

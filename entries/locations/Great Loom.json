@@ -1,164 +1,63 @@
 {
   "Great Loom": {
-    "x": 0,
-    "y": 0,
-    "name": "Great Loom",
-    "areas": {
-      "Intake Strand": {
-        "paths": [
-          "Mission Forum",
-          "Repair Deck"
+    "id": "Great Loom",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Great Loom",
+        "radius": 1,
+        "region": "Great Loom Strands",
+        "factions": [
+          "Spider Society"
         ],
-        "description": "A controlled receiving span where new arrivals, flagged anomalies and rushed patrol teams all get sorted before they can create bigger problems. A long woven walkway ends at scanning arches that chime and pulse blue to amber. Intake officers with tablets call arrivals forward one by one. Arrivals are photographed twice, in case they are someone already here.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/6ad3e7ed-6951-432d-8ec7-9dad90f4614f.png"
-          }
-        }
-      },
-      "Loom Core": {
-        "paths": [
-          "Mission Forum",
-          "Repair Deck",
-          "Keeper Stations"
+        "basicInfo": "The operational heart of the Web of Life Nexus, where anchored silkways, mission traffic, repair teams, and hard choices about who gets through all meet in one suspended command complex. Its visible life is shaped by strand traffic, anomaly triage, webway repair, identity confusion, mission routing, and the fear that one loose thread becomes many crises, especially around Intake Strand, Mission Forum, Loom Core, Watch Balconies, and 1 other keyed areas.\n\n## LAYOUT\nThe central weaving structure of the Web, with strands stretching into uncatalogued realities and keeper stations along the working faces. The Loom is audible continuously.\n\n## WHO IS HERE\nLoom keepers holding veto over interventions, and Society members from many realities coordinating with difficulty.\n\n## ACCESS\nTotemic connection or Society transport.\n\n## WHAT YOU CAN DO HERE\nTrace a strand to its reality. Petition the keepers for an intervention. Repair damage. Discover a thread something else was standing on.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nIf the Great Loom slips too far out of balance, the Nexus stops being a hidden safety valve and becomes a source of fresh disasters. Every strand, gate, message, and rescue route can shift danger somewhere else when handled carelessly. Right now the Loom is strained by holes torn at the Fracture Gate of Slipfall Terminal, and repair crews are working double shifts. The Web is a rare crossing, never an explanation for anything ordinary on Earth.\n\n## SECRET\nIn the Loom Core a strand tied to this world's own future is fraying faster than the rest. Spider-Man 2099 knows it is his era and has kept the readings off the Repair Deck's board.\n\n## PEOPLE\nMission Forum: Spider-Man 2099 (Miguel O'Hara), running dispatch with strict routing rules and little patience. Loom Core and Keeper Stations: keepers who hold the veto and argue about every intervention. Repair Deck: tired repair crews, snack wrappers, and jokes told because panic would spread faster. Intake Strand: staff deciding whether an arrival is a traveler, an anomaly, a recruit, or a breach. Watch Balconies: lookouts tracking frayed strands.\n\n## HOOKS\n- A misrouted alert sends a party to a strand the board says is sealed.\n- Two arrivals carry the same signature, and one of them is lying.\n\n## REGIONAL MAP PLACEMENT\nGreat Loom lies in Great Loom Strands, on the map of Web of Life.",
+        "visualTags": [
+          "woven transit bridges",
+          "dimensional silk glow",
+          "anchor pylons",
+          "hanging command screens",
+          "repair scaffolds",
+          "mask racks",
+          "void horizons",
+          "suspended catwalks",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "A protected central engine of woven anchors, energy threads and route controls keeping the Nexus from fraying under constant strain. Thousands of glowing threads converge on a spindle of braided light held by room-sized anchor rings. The Loom's deep, steady thrum carries through every floor. Harnessed technicians tend the anchors around the clock.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/1d9ecf93-e36a-4379-9071-09e72684bc9e.png"
-          }
-        }
-      },
-      "Repair Deck": {
-        "paths": [
-          "Intake Strand",
-          "Loom Core",
-          "Watch Balconies"
-        ],
-        "description": "A busy maintenance platform of patched launchers, stitched suits, snapped anchors and tired techs keeping spider gear alive one crisis at a time. Parts bins and test rigs crowd the deck under hanging work lamps. Pneumatic tools hiss and clatter in bursts. Jobs are triaged by urgency, and everyone argues theirs.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/396309c4-bdb4-47a6-ba50-de8c3e612d02.png"
-          }
-        }
-      },
-      "Mission Forum": {
-        "paths": [
-          "Intake Strand",
-          "Loom Core",
-          "Watch Balconies"
-        ],
-        "description": "A command floor of route maps, live breach reports, patrol assignments and tense briefings delivered faster than most people can process them. Holographic strand maps hang above a circular floor, flickering red wherever a breach is live. Coordinators call assignments over the chatter of comm channels. Teams leave mid-sentence and nobody takes offense.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/1ad4f736-aece-4b2b-8a99-1509347c7a95.png"
-          }
-        }
-      },
-      "Watch Balconies": {
-        "paths": [
-          "Mission Forum",
-          "Repair Deck"
-        ],
-        "description": "An elevated observation ring where scouts, analysts and commanders study active strands and decide which problems become everyone's problem next. The balconies circle high above the floor, open to the drop, scopes bolted to the rail. The view outward is thread after thread of light vanishing into the dark. Scouts keep their voices low up here.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/debe030d-de72-40f7-b8e1-c7c524db4587.png"
-          }
-        }
-      },
-      "Keeper Stations": {
-        "paths": [
-          "Loom Core"
-        ],
-        "description": "Working posts along the Loom's faces where members monitor strand tension and flag damage. The stations are staffed continuously because the Loom does not pause. Each post is a small woven platform with a tension gauge, lit by the threads passing it. Keepers rest a hand on the nearest strand to feel the vibration. Handovers happen without stepping away.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Great Loom Strands",
-    "factions": [
-      "Spider Society"
-    ],
-    "basicInfo": "The operational heart of the Web of Life Nexus, where anchored silkways, mission traffic, repair teams, and hard choices about who gets through all meet in one suspended command complex. Its visible life is shaped by strand traffic, anomaly triage, webway repair, identity confusion, mission routing, and the fear that one loose thread becomes many crises, especially around Intake Strand, Mission Forum, Loom Core, Watch Balconies, and 1 other keyed areas.\n\n## LAYOUT\nThe central weaving structure of the Web, with strands stretching into uncatalogued realities and keeper stations along the working faces. The Loom is audible continuously.\n\n## WHO IS HERE\nLoom keepers holding veto over interventions, and Society members from many realities coordinating with difficulty.\n\n## ACCESS\nTotemic connection or Society transport.\n\n## WHAT YOU CAN DO HERE\nTrace a strand to its reality. Petition the keepers for an intervention. Repair damage. Discover a thread something else was standing on.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nIf the Great Loom slips too far out of balance, the Nexus stops being a hidden safety valve and becomes a source of fresh disasters. Every strand, gate, message, and rescue route can shift danger somewhere else when handled carelessly. Right now the Loom is strained by holes torn at the Fracture Gate of Slipfall Terminal, and repair crews are working double shifts. The Web is a rare crossing, never an explanation for anything ordinary on Earth.\n\n## SECRET\nIn the Loom Core a strand tied to this world's own future is fraying faster than the rest. Spider-Man 2099 knows it is his era and has kept the readings off the Repair Deck's board.\n\n## PEOPLE\nMission Forum: Spider-Man 2099 (Miguel O'Hara), running dispatch with strict routing rules and little patience. Loom Core and Keeper Stations: keepers who hold the veto and argue about every intervention. Repair Deck: tired repair crews, snack wrappers, and jokes told because panic would spread faster. Intake Strand: staff deciding whether an arrival is a traveler, an anomaly, a recruit, or a breach. Watch Balconies: lookouts tracking frayed strands.\n\n## HOOKS\n- A misrouted alert sends a party to a strand the board says is sealed.\n- Two arrivals carry the same signature, and one of them is lying.\n\n## REGIONAL MAP PLACEMENT\nGreat Loom lies in Great Loom Strands, on the map of Web of Life.",
-    "visualTags": [
-      "woven transit bridges",
-      "dimensional silk glow",
-      "anchor pylons",
-      "hanging command screens",
-      "repair scaffolds",
-      "mask racks",
-      "void horizons",
-      "suspended catwalks",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 8,
-      "max": 46
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 8,
+          "max": 46
         },
-        "imageUrl": "legacy/location_images/6b1ecbda-6cfd-4453-9bef-90b3fb3fbeef.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/6b1ecbda-6cfd-4453-9bef-90b3fb3fbeef.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Intake Strand": true,
+          "Loom Core": true,
+          "Repair Deck": true,
+          "Mission Forum": true,
+          "Watch Balconies": true,
+          "Keeper Stations": true
+        }
+      },
+      "Order": {
+        "order": 51
       }
-    },
-    "initialKnown": false
+    }
   }
 }

@@ -1,30 +1,39 @@
 {
   "schism_ne_council_break": {
-    "beats": "A splinter operation has acted, and the Quiet Council can no longer pretend the island is unified. Its authority is no longer undisputed. Gate access, security teams, resurrection priority order, medical scheduling and public communication are being divided in real time across Krakoa, and every division exposes someone. The scene sits where one institutional decision has an immediate personal cost, chosen from these: in the Healing Bloom, a friend queued for resurrection whose priority was just quietly reassigned; at Gateway Grove, a gate in daily use that this morning requires an unpublished second permission; a Council-adjacent contact who will only speak somewhere the surveillance layer has been rewritten; a splinter operative who wants a witness before the next move. The default course, as pressure any party present can change: Council members choose what to accept and what to fight, and both choices are watched; residents take sides; the window for a diplomatic resolution closes; and any position on the island becomes untenable without a declared alignment.\n\nA mutant hero or X-Men party meets the cost through its own access: the gate, the queue, the contact. A villain or Brotherhood-leaning party is the witness the splinter operative wants. A civilian or human envoy party finds its escort reassigned and its standing suddenly negotiable. A party away from Krakoa hears of the break from a contact or a failed gate route and comes onto the island by choosing to.\n\nThe event is complete when a choice of whom to inform, protect, obstruct or trust has been made and has entered the informal record everyone on the island is now keeping.",
-    "title": "Authority Breaks",
-    "targetTurns": 24,
-    "onCompleteEffects": [
-      {
-        "key": "schism_ne_council_breakDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
+    "id": "schism_ne_council_break",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "A splinter operation has acted, and the Quiet Council can no longer pretend the island is unified. Its authority is no longer undisputed. Gate access, security teams, resurrection priority order, medical scheduling and public communication are being divided in real time across Krakoa, and every division exposes someone. The scene sits where one institutional decision has an immediate personal cost, chosen from these: in the Healing Bloom, a friend queued for resurrection whose priority was just quietly reassigned; at Gateway Grove, a gate in daily use that this morning requires an unpublished second permission; a Council-adjacent contact who will only speak somewhere the surveillance layer has been rewritten; a splinter operative who wants a witness before the next move. The default course, as pressure any party present can change: Council members choose what to accept and what to fight, and both choices are watched; residents take sides; the window for a diplomatic resolution closes; and any position on the island becomes untenable without a declared alignment.\n\nA mutant hero or X-Men party meets the cost through its own access: the gate, the queue, the contact. A villain or Brotherhood-leaning party is the witness the splinter operative wants. A civilian or human envoy party finds its escort reassigned and its standing suddenly negotiable. A party away from Krakoa hears of the break from a contact or a failed gate route and comes onto the island by choosing to.\n\nThe event is complete when a choice of whom to inform, protect, obstruct or trust has been made and has entered the informal record everyone on the island is now keeping.",
+        "title": "Authority Breaks",
+        "targetTurns": 24,
+        "onCompleteEffects": [
+          {
+            "key": "schism_ne_council_breakDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Krakoan Schism",
+            "objectiveId": "break"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Krakoan Schism",
+            "objectiveId": "break"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Krakoan Schism",
+            "objectiveId": "two"
+          }
+        ]
       },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Krakoan Schism",
-        "objectiveId": "break"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Krakoan Schism",
-        "objectiveId": "break"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Krakoan Schism",
-        "objectiveId": "two"
+      "Template": {},
+      "Order": {
+        "order": 44
       }
-    ]
+    }
   }
 }

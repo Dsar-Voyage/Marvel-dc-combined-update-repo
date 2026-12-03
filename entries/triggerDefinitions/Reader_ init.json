@@ -1,36 +1,45 @@
 {
   "Reader: init": {
-    "name": "Reader: init",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Displaced Reader"
+    "id": "Reader: init",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Reader: init",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Displaced Reader"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "DISPLACED READER ACTIVE. From a world where this one was fiction: a comics and anime obsessive certain they know the genre. They run isekai protocol — checking for a status screen, asking after a guild, naming their attacks aloud, declaring rivals who never agreed. None of it works. There is no system here: no HUD, no levels, no quest log. They landed in a comic book, not a fantasy world with an interface. Play the world completely straight: no NPC gets the reference, and nobody says isekai, anime, manga, protagonist, comic, canon, retcon or multiverse. The comedy is the gap, never cruelty, and it never makes a threat or death funny. Their foreknowledge is real but unreliable — identities usually right, timing and order usually wrong, this merged reality unknown to them — so let their instincts be right often enough to surprise people. They have no papers and nobody to vouch for them; whatever they can do is what the player selected, and nothing grants them more."
+          },
+          {
+            "type": "write-boolean",
+            "key": "displacedReaderActive",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-number",
+            "key": "displacedReaderDivergence",
+            "operator": "set",
+            "value": 0
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 174
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "DISPLACED READER ACTIVE. From a world where this one was fiction: a comics and anime obsessive certain they know the genre. They run isekai protocol — checking for a status screen, asking after a guild, naming their attacks aloud, declaring rivals who never agreed. None of it works. There is no system here: no HUD, no levels, no quest log. They landed in a comic book, not a fantasy world with an interface. Play the world completely straight: no NPC gets the reference, and nobody says isekai, anime, manga, protagonist, comic, canon, retcon or multiverse. The comedy is the gap, never cruelty, and it never makes a threat or death funny. Their foreknowledge is real but unreliable — identities usually right, timing and order usually wrong, this merged reality unknown to them — so let their instincts be right often enough to surprise people. They have no papers and nobody to vouch for them; whatever they can do is what the player selected, and nothing grants them more."
-      },
-      {
-        "type": "write-boolean",
-        "key": "displacedReaderActive",
-        "operator": "set",
-        "value": true
-      },
-      {
-        "type": "write-number",
-        "key": "displacedReaderDivergence",
-        "operator": "set",
-        "value": 0
-      }
-    ]
+    }
   }
 }

@@ -1,15 +1,24 @@
 {
   "Stone Strength": {
-    "name": "Stone Strength",
-    "bonus": 14,
-    "cooldown": 16,
-    "description": "Use a mineralized body for crushing grip, heavy lifting, and powerful close-range strikes. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Living Stone Physiology"
+    "id": "Stone Strength",
+    "components": {
+      "Ability": {
+        "name": "Stone Strength",
+        "bonus": 14,
+        "cooldown": 16,
+        "description": "Use a mineralized body for crushing grip, heavy lifting, and powerful close-range strikes. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Living Stone Physiology"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 424
       }
-    ]
+    }
   }
 }

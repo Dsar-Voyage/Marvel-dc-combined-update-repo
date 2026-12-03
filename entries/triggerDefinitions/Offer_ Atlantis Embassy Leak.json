@@ -1,42 +1,51 @@
 {
   "Offer: Atlantis Embassy Leak": {
-    "name": "Offer: Atlantis Embassy Leak",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Atlantis"
+    "id": "Offer: Atlantis Embassy Leak",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: Atlantis Embassy Leak",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Atlantis"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Atlantis Embassy Leak",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "offerTok",
+            "operator": "regex",
+            "value": "^(0|1|2|3|4|5|6|7)$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: An Atlantean envoy brings the party a quiet request now, in this scene: a sealed message says a diplomatic packet went to the wrong hands on purpose, and both sides want it settled quietly. The ask is to find who leaked it and who gains if the apology fails. The work is in Atlantis. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Atlantis Embassy Leak"
+          },
+          {
+            "type": "write-string",
+            "key": "offerTok",
+            "operator": "set",
+            "value": ""
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Atlantis Embassy Leak",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "read-string",
-        "key": "offerTok",
-        "operator": "regex",
-        "value": "^(0|1|2|3|4|5|6|7)$"
+      "Template": {},
+      "Order": {
+        "order": 621
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: An Atlantean envoy brings the party a quiet request now, in this scene: a sealed message says a diplomatic packet went to the wrong hands on purpose, and both sides want it settled quietly. The ask is to find who leaked it and who gains if the apology fails. The work is in Atlantis. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Atlantis Embassy Leak"
-      },
-      {
-        "type": "write-string",
-        "key": "offerTok",
-        "operator": "set",
-        "value": ""
-      }
-    ]
+    }
   }
 }

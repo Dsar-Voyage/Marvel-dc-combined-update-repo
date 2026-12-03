@@ -1,20 +1,29 @@
 {
   "Retribution": {
-    "name": "Retribution",
-    "bonus": 12,
-    "cooldown": 18,
-    "description": "Turn a target cruelty back on them - damage scaling to the harm they have done. Damage type: divine.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Spectre Host"
+    "id": "Retribution",
+    "components": {
+      "Ability": {
+        "name": "Retribution",
+        "bonus": 12,
+        "cooldown": 18,
+        "description": "Turn a target cruelty back on them - damage scaling to the harm they have done. Damage type: divine.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Spectre Host"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 141
       }
-    ]
+    }
   }
 }

@@ -1,59 +1,68 @@
 {
   "Feral Mutation": {
-    "name": "Feral Mutation",
-    "skills": [
-      {
-        "skill": "brawling",
-        "modifier": 5
+    "id": "Feral Mutation",
+    "components": {
+      "Trait": {
+        "name": "Feral Mutation",
+        "skills": [
+          {
+            "skill": "brawling",
+            "modifier": 5
+          },
+          {
+            "skill": "survival",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          },
+          {
+            "skill": "tracking",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Bestial Shift",
+          "Predator Leap"
+        ],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "stamina"
+          },
+          {
+            "modifier": 5,
+            "resource": "health"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "agility"
+          },
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🐺 Your body favors predatory movement, claws, keen senses, and animal violence over clean, civilized fighting.",
+        "resistances": [
+          "poison",
+          "disease"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "The mutation narrates through senses and instinct — scents that carry stories, hackles before headlights, the animal patience of a predator deciding. Show the negotiation between person and instinct; adrenaline tips it. Costs are control, social distance, and the fear in people who watch too closely. Fire, silver-bullet folklore, and cages carry outsized weight; nothing provokes the feral like a threat to pack."
       },
-      {
-        "skill": "survival",
-        "modifier": 5
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
-      },
-      {
-        "skill": "tracking",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 374
       }
-    ],
-    "abilities": [
-      "Bestial Shift",
-      "Predator Leap"
-    ],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "stamina"
-      },
-      {
-        "modifier": 5,
-        "resource": "health"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "agility"
-      },
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🐺 Your body favors predatory movement, claws, keen senses, and animal violence over clean, civilized fighting.",
-    "resistances": [
-      "poison",
-      "disease"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "The mutation narrates through senses and instinct — scents that carry stories, hackles before headlights, the animal patience of a predator deciding. Show the negotiation between person and instinct; adrenaline tips it. Costs are control, social distance, and the fear in people who watch too closely. Fire, silver-bullet folklore, and cages carry outsized weight; nothing provokes the feral like a threat to pack."
+    }
   }
 }

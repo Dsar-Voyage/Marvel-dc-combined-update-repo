@@ -1,44 +1,53 @@
 {
   "Setup: start MP Start - Guardians Emergency Roster": {
-    "name": "Setup: start MP Start - Guardians Emergency Roster",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "MP Start - Guardians Emergency Roster"
+    "id": "Setup: start MP Start - Guardians Emergency Roster",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start MP Start - Guardians Emergency Roster",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "MP Start - Guardians Emergency Roster"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "action"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|mp|invincible|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "afternoon"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 4
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Complete the emergency multi-objective response"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 7
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "action"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|mp|invincible|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "afternoon"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 4
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Complete the emergency multi-objective response"
-      }
-    ]
+    }
   }
 }

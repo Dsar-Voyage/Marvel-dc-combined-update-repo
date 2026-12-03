@@ -1,76 +1,85 @@
 {
   "Role: become Anti-Hero": {
-    "name": "Role: become Anti-Hero",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Anti-Hero"
+    "id": "Role: become Anti-Hero",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Role: become Anti-Hero",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Anti-Hero"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "([Bb]ecom|[Vv]ow|[Ss]wear|[Cc]hoos|[Ee]mbrac|[Cc]ommit).{0,30}([Aa]nti-?[Hh]ero|[Vv]igilante)"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 5
+          },
+          {
+            "type": "read-boolean",
+            "key": "roleLock",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "action",
+            "query": "In this action the player deliberately and lastingly commits to being an anti-hero in this world: fighting threats on their own terms, outside the rules, approval and restraint that bind heroes, with harder methods they own. It is a turning point in who the character is. Not when it is a joke, a boast or a threat, a cover story, a disguise or an undercover job, a plan or a wish for later, a single crime or a single good deed, or a label other people put on them."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: this action is a turning point in who the player character is. From now on they live as an anti-hero, someone who stops threats on their own terms and by their own harder methods. Show the decision in this scene with its weight: what they leave behind, what they take on, and how the people present take it. Do not settle the world's answer now. Over the following days the world catches up in ways that fit the move, through the press, agencies, heroes, the underworld and family, each in its own time. Never mention game mechanics, the character sheet or trait names."
+          },
+          {
+            "type": "player-traits",
+            "operator": "remove",
+            "value": "Hero"
+          },
+          {
+            "type": "player-traits",
+            "operator": "remove",
+            "value": "Criminal"
+          },
+          {
+            "type": "player-traits",
+            "operator": "remove",
+            "value": "Super-Villain"
+          },
+          {
+            "type": "player-traits",
+            "operator": "remove",
+            "value": "Civilian"
+          },
+          {
+            "type": "player-traits",
+            "operator": "remove",
+            "value": "Anomaly"
+          },
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "Anti-Hero"
+          },
+          {
+            "type": "write-boolean",
+            "key": "roleLock",
+            "operator": "set",
+            "value": true
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "([Bb]ecom|[Vv]ow|[Ss]wear|[Cc]hoos|[Ee]mbrac|[Cc]ommit).{0,30}([Aa]nti-?[Hh]ero|[Vv]igilante)"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 5
-      },
-      {
-        "type": "read-boolean",
-        "key": "roleLock",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "action",
-        "query": "In this action the player deliberately and lastingly commits to being an anti-hero in this world: fighting threats on their own terms, outside the rules, approval and restraint that bind heroes, with harder methods they own. It is a turning point in who the character is. Not when it is a joke, a boast or a threat, a cover story, a disguise or an undercover job, a plan or a wish for later, a single crime or a single good deed, or a label other people put on them."
+      "Template": {},
+      "Order": {
+        "order": 827
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: this action is a turning point in who the player character is. From now on they live as an anti-hero, someone who stops threats on their own terms and by their own harder methods. Show the decision in this scene with its weight: what they leave behind, what they take on, and how the people present take it. Do not settle the world's answer now. Over the following days the world catches up in ways that fit the move, through the press, agencies, heroes, the underworld and family, each in its own time. Never mention game mechanics, the character sheet or trait names."
-      },
-      {
-        "type": "player-traits",
-        "operator": "remove",
-        "value": "Hero"
-      },
-      {
-        "type": "player-traits",
-        "operator": "remove",
-        "value": "Criminal"
-      },
-      {
-        "type": "player-traits",
-        "operator": "remove",
-        "value": "Super-Villain"
-      },
-      {
-        "type": "player-traits",
-        "operator": "remove",
-        "value": "Civilian"
-      },
-      {
-        "type": "player-traits",
-        "operator": "remove",
-        "value": "Anomaly"
-      },
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "Anti-Hero"
-      },
-      {
-        "type": "write-boolean",
-        "key": "roleLock",
-        "operator": "set",
-        "value": true
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Singularity Fault": {
-    "name": "Singularity Fault",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Drive stone and gravity together until the ground buckles under impossible weight and everything nearby pays for it.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Earth Control"
+    "id": "Singularity Fault",
+    "components": {
+      "Ability": {
+        "name": "Singularity Fault",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Drive stone and gravity together until the ground buckles under impossible weight and everything nearby pays for it.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Earth Control"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gravity Control"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gravity Control"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 687
       }
-    ]
+    }
   }
 }

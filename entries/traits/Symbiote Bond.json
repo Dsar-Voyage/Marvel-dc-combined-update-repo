@@ -1,67 +1,76 @@
 {
   "Symbiote Bond": {
-    "name": "Symbiote Bond",
-    "skills": [
-      {
-        "skill": "brawling",
-        "modifier": 5
+    "id": "Symbiote Bond",
+    "components": {
+      "Trait": {
+        "name": "Symbiote Bond",
+        "skills": [
+          {
+            "skill": "brawling",
+            "modifier": 5
+          },
+          {
+            "skill": "stealth",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          },
+          {
+            "skill": "resolve",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Tendril Lash",
+          "Living Armor"
+        ],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "health"
+          },
+          {
+            "modifier": 5,
+            "resource": "stamina"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "agility"
+          },
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          }
+        ],
+        "excludedBy": [
+          "CkDAqszs"
+        ],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🦠 A living alien biomass is joined to you, amplifying your violence, mobility, and survival and producing strange adaptive responses.",
+        "resistances": [
+          "poison",
+          "disease",
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "fire",
+          "sonic"
+        ],
+        "traitNarrativeEffects": "The bond narrates as a second opinion with teeth — mass flowing like living ink, strength past reason, hungers that arrive in first person plural. Show the negotiation: the other wants, suggests, protects, sulks. Sound and fire are shared agony. The deep cost is authorship — whose impulse was that? Loved ones notice the appetite changes first; exorcising or losing the other is written like a breakup with casualties."
       },
-      {
-        "skill": "stealth",
-        "modifier": 5
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
-      },
-      {
-        "skill": "resolve",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 338
       }
-    ],
-    "abilities": [
-      "Tendril Lash",
-      "Living Armor"
-    ],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "health"
-      },
-      {
-        "modifier": 5,
-        "resource": "stamina"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "agility"
-      },
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      }
-    ],
-    "excludedBy": [
-      "Klyntar"
-    ],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🦠 A living alien biomass is joined to you, amplifying your violence, mobility, and survival and producing strange adaptive responses.",
-    "resistances": [
-      "poison",
-      "disease",
-      "bludgeoning",
-      "piercing",
-      "slashing"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "fire",
-      "sonic"
-    ],
-    "traitNarrativeEffects": "The bond narrates as a second opinion with teeth — mass flowing like living ink, strength past reason, hungers that arrive in first person plural. Show the negotiation: the other wants, suggests, protects, sulks. Sound and fire are shared agony. The deep cost is authorship — whose impulse was that? Loved ones notice the appetite changes first; exorcising or losing the other is written like a breakup with casualties."
+    }
   }
 }

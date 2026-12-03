@@ -1,54 +1,63 @@
 {
   "Nature Control": {
-    "name": "Nature Control",
-    "skills": [
-      {
-        "skill": "survival",
-        "modifier": 5
+    "id": "Nature Control",
+    "components": {
+      "Trait": {
+        "name": "Nature Control",
+        "skills": [
+          {
+            "skill": "survival",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          },
+          {
+            "skill": "herbalism",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Vine Snare",
+          "Spore Cloud"
+        ],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          },
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🌿 Living plant mass obeys you: you grow vines, release spores, and shape botanical matter as a biological force rather than an elemental one. The earth answers you through life, not through raw element.",
+        "resistances": [
+          "poison",
+          "disease"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "fire",
+          "toxic"
+        ],
+        "traitNarrativeEffects": "Nature reads as the green world taking sides — roots convenient exactly once, vines with opinions, pollen carrying messages. Growth needs material: gardens are arsenals, parking lots are famine. Show the patience of plants and the speed they can be bribed to. Fire, defoliants, and winter are honest enemies; ecosystems remember favors and grudges. Cities discover their parks were never neutral."
       },
-      {
-        "skill": "power_control",
-        "modifier": 3
-      },
-      {
-        "skill": "herbalism",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 389
       }
-    ],
-    "abilities": [
-      "Vine Snare",
-      "Spore Cloud"
-    ],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      },
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🌿 Living plant mass obeys you: you grow vines, release spores, and shape botanical matter as a biological force rather than an elemental one. The earth answers you through life, not through raw element.",
-    "resistances": [
-      "poison",
-      "disease"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "fire",
-      "toxic"
-    ],
-    "traitNarrativeEffects": "Nature reads as the green world taking sides — roots convenient exactly once, vines with opinions, pollen carrying messages. Growth needs material: gardens are arsenals, parking lots are famine. Show the patience of plants and the speed they can be bribed to. Fire, defoliants, and winter are honest enemies; ecosystems remember favors and grudges. Cities discover their parks were never neutral."
+    }
   }
 }

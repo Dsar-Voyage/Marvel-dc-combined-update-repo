@@ -1,16 +1,25 @@
 {
   "Squeeze the Protection Route": {
-    "name": "Squeeze the Protection Route",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A rival crew has started collecting from shops on your established route. Either someone gave them bad information about who runs this block, or they are testing you directly. Either way it ends the same way.",
-    "mainObjective": "Identify who authorized the rival crew's incursion and end the dispute in your favor",
-    "questLocation": "Gotham City",
-    "questStatement": "Find out who gave the order and resolve the dispute before it spreads to the rest of the route.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The dispute over the player's Gotham City collection route is ended in their favour, and whoever authorized the rival crew's incursion is identified."
-    },
-    "status": "hidden"
+    "id": "Squeeze the Protection Route",
+    "components": {
+      "Quest": {
+        "name": "Squeeze the Protection Route",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A rival crew has started collecting from shops on your established route. Either someone gave them bad information about who runs this block, or they are testing you directly. Either way it ends the same way.",
+        "mainObjective": "Identify who authorized the rival crew's incursion and end the dispute in your favor",
+        "questLocation": "Gotham City",
+        "questStatement": "Find out who gave the order and resolve the dispute before it spreads to the rest of the route.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The dispute over the player's Gotham City collection route is ended in their favour, and whoever authorized the rival crew's incursion is identified."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 187
+      }
+    }
   }
 }

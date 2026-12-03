@@ -1,30 +1,39 @@
 {
   "Lapse: Coalition Intelligence Run": {
-    "name": "Lapse: Coalition Intelligence Run",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "viltrumiteWarStage",
-        "operator": "equals",
-        "value": "lapsed"
+    "id": "Lapse: Coalition Intelligence Run",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lapse: Coalition Intelligence Run",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "viltrumiteWarStage",
+            "operator": "equals",
+            "value": "lapsed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Coalition Intelligence Run",
+            "operator": "equals",
+            "value": "accepted"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Coalition Intelligence Run\" is over: the Viltrumite War ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+          },
+          {
+            "type": "quest-complete",
+            "questId": "Coalition Intelligence Run"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Coalition Intelligence Run",
-        "operator": "equals",
-        "value": "accepted"
+      "Template": {},
+      "Order": {
+        "order": 400
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Coalition Intelligence Run\" is over: the Viltrumite War ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
-      },
-      {
-        "type": "quest-complete",
-        "questId": "Coalition Intelligence Run"
-      }
-    ]
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Willverse Alignment": {
-    "name": "Willverse Alignment",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Oan analytical discipline aligned with cosmic channel: the kind of willpower-sourced cosmic working the Green Lantern Corps approximates at scale, done directly without the ring as intermediary. Quieter, more precise, built on internalized universal knowledge. Expensive in focus; sustained cosmic channel drains Oan concentration faster than emotional-spectrum ring use.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Oan"
+    "id": "Willverse Alignment",
+    "components": {
+      "Ability": {
+        "name": "Willverse Alignment",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Oan analytical discipline aligned with cosmic channel: the kind of willpower-sourced cosmic working the Green Lantern Corps approximates at scale, done directly without the ring as intermediary. Quieter, more precise, built on internalized universal knowledge. Expensive in focus; sustained cosmic channel drains Oan concentration faster than emotional-spectrum ring use.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "0XVbFpXX"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Cosmic Channel"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Cosmic Channel"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 851
       }
-    ]
+    }
   }
 }

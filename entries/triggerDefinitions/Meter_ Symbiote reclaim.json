@@ -1,38 +1,47 @@
 {
   "Meter: Symbiote reclaim": {
-    "name": "Meter: Symbiote reclaim",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "trkSymbiote",
-        "operator": "lessThan",
-        "value": 30
+    "id": "Meter: Symbiote reclaim",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Meter: Symbiote reclaim",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "trkSymbiote",
+            "operator": "lessThan",
+            "value": 30
+          },
+          {
+            "type": "read-boolean",
+            "key": "trkSymbioteUp",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the host pulls free of the symbiote's grip now. Symbiote Unbound ends: the bond quiets, both remember everything, and what it did stays done."
+          },
+          {
+            "type": "player-traits",
+            "operator": "remove",
+            "value": "Symbiote Unbound"
+          },
+          {
+            "type": "write-boolean",
+            "key": "trkSymbioteUp",
+            "operator": "set",
+            "value": false
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "read-boolean",
-        "key": "trkSymbioteUp",
-        "operator": "equals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 787
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the host pulls free of the symbiote's grip now. Symbiote Unbound ends: the bond quiets, both remember everything, and what it did stays done."
-      },
-      {
-        "type": "player-traits",
-        "operator": "remove",
-        "value": "Symbiote Unbound"
-      },
-      {
-        "type": "write-boolean",
-        "key": "trkSymbioteUp",
-        "operator": "set",
-        "value": false
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

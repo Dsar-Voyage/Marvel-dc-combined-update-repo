@@ -1,30 +1,39 @@
 {
   "iw_ne_sanctum_siege": {
-    "beats": "Greenwich Village, at the Sanctum Sanctorum on Bleecker Street. The Infinity War begins as an immediate New York crisis, not a cosmic briefing. Pressure builds that mystics feel first and technologists feel second: the barometer wrong, foot traffic thinning without reason, a Sanctum defence layer engaging that has not engaged in years. The outer wards are being tested, methodically, by something that is either scouting or shopping. Wong is trying to keep the civilians on the block and the Stone problem from becoming the same emergency, and he is running out of routes to do that. The default course, as pressure that can be changed: the testing turns into a breach, Ebony Maw's force presses for what the Sanctum knows, and Wong has to choose between the street and the vault. Unless someone changes it, the Maw escapes with intel, not the Stone. Wong is the only named character anyone here reaches in this scene. Keep major reinforcements off-screen until a first decision has been made: Doctor Strange is unavailable, Wanda is elsewhere, and every hero who would arrive by convention is already committed to another front.\n\nAnyone here is already on the block, a bystander turning into a participant in the next few minutes: walking it, working a shift, running an errand, or already inside a Sanctum-adjacent obligation. A mystic party feels the wards strain before anything shows; a hero or technology party reads the instruments second and can help Wong hold; a civilian party is caught in the thinning street with people to move; a villain party can be the complication, bargain with the attackers or profit from the chaos. If the scene resumes away from the Village, it resumes as news of the siege and a trail to follow; those who choose to follow it meet the hostile force's retreat, carrying what it took from the Sanctum.\n\nThe event is complete when the first hostile force at the Sanctum has escaped, been repelled, or revealed that several Infinity Stones are in motion at once.",
-    "title": "The First Stone Move",
-    "targetTurns": 28,
-    "onCompleteEffects": [
-      {
-        "key": "iw_ne_sanctum_siegeDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
+    "id": "iw_ne_sanctum_siege",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "Greenwich Village, at the Sanctum Sanctorum on Bleecker Street. The Infinity War begins as an immediate New York crisis, not a cosmic briefing. Pressure builds that mystics feel first and technologists feel second: the barometer wrong, foot traffic thinning without reason, a Sanctum defence layer engaging that has not engaged in years. The outer wards are being tested, methodically, by something that is either scouting or shopping. Wong is trying to keep the civilians on the block and the Stone problem from becoming the same emergency, and he is running out of routes to do that. The default course, as pressure that can be changed: the testing turns into a breach, Ebony Maw's force presses for what the Sanctum knows, and Wong has to choose between the street and the vault. Unless someone changes it, the Maw escapes with intel, not the Stone. Wong is the only named character anyone here reaches in this scene. Keep major reinforcements off-screen until a first decision has been made: Doctor Strange is unavailable, Wanda is elsewhere, and every hero who would arrive by convention is already committed to another front.\n\nAnyone here is already on the block, a bystander turning into a participant in the next few minutes: walking it, working a shift, running an errand, or already inside a Sanctum-adjacent obligation. A mystic party feels the wards strain before anything shows; a hero or technology party reads the instruments second and can help Wong hold; a civilian party is caught in the thinning street with people to move; a villain party can be the complication, bargain with the attackers or profit from the chaos. If the scene resumes away from the Village, it resumes as news of the siege and a trail to follow; those who choose to follow it meet the hostile force's retreat, carrying what it took from the Sanctum.\n\nThe event is complete when the first hostile force at the Sanctum has escaped, been repelled, or revealed that several Infinity Stones are in motion at once.",
+        "title": "The First Stone Move",
+        "targetTurns": 28,
+        "onCompleteEffects": [
+          {
+            "key": "iw_ne_sanctum_siegeDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Infinity War",
+            "objectiveId": "sanctum"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Infinity War",
+            "objectiveId": "sanctum"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Infinity War",
+            "objectiveId": "mind"
+          }
+        ]
       },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Infinity War",
-        "objectiveId": "sanctum"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Infinity War",
-        "objectiveId": "sanctum"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Infinity War",
-        "objectiveId": "mind"
+      "Template": {},
+      "Order": {
+        "order": 25
       }
-    ]
+    }
   }
 }

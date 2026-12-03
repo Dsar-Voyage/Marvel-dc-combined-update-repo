@@ -1,17 +1,26 @@
 {
   "Vault of the Allfather": {
-    "name": "Vault of the Allfather",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The Tesseract is in the vault. Or it appears to be. Anyone allowed to look closely will see that it has not been the real Tesseract for some time.",
-    "mainObjective": "Confirm the Tesseract substitution and trace the swap to its origin",
-    "questLocation": "Valaskjalf",
-    "questStatement": "Examine the vault, confirm the substitution, and identify when and by whom it was made.",
-    "questDesignBrief": "Investigation quest. Inner Vault is the setting. The substitution is recent enough to be detectable but old enough that nobody has caught it. Loki is the answer. Heimdall already suspects. The player should be the one who proves it.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player has confirmed the Tesseract in the vault is a duplicate, identified Loki as the most likely cause, and obtained a lead on his current location."
-    },
-    "status": "hidden"
+    "id": "Vault of the Allfather",
+    "components": {
+      "Quest": {
+        "name": "Vault of the Allfather",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The Tesseract is in the vault. Or it appears to be. Anyone allowed to look closely will see that it has not been the real Tesseract for some time.",
+        "mainObjective": "Confirm the Tesseract substitution and trace the swap to its origin",
+        "questLocation": "Valaskjalf",
+        "questStatement": "Examine the vault, confirm the substitution, and identify when and by whom it was made.",
+        "questDesignBrief": "Investigation quest. Inner Vault is the setting. The substitution is recent enough to be detectable but old enough that nobody has caught it. Loki is the answer. Heimdall already suspects. The player should be the one who proves it.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has confirmed the Tesseract in the vault is a duplicate, identified Loki as the most likely cause, and obtained a lead on his current location."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 135
+      }
+    }
   }
 }

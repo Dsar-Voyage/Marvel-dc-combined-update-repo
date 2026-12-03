@@ -1,20 +1,29 @@
 {
   "Chaosfire Rebirth": {
-    "name": "Chaosfire Rebirth",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Combine cosmic flame with bounded chaos magic to restore or remake one damaged system at immense strain, never rewriting the world.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Phoenix Force"
+    "id": "Chaosfire Rebirth",
+    "components": {
+      "Ability": {
+        "name": "Chaosfire Rebirth",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Combine cosmic flame with bounded chaos magic to restore or remake one damaged system at immense strain, never rewriting the world.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Phoenix Force"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Chaos Hexcraft"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Chaos Hexcraft"
+      "Template": {},
+      "Order": {
+        "order": 626
       }
-    ]
+    }
   }
 }

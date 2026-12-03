@@ -1,25 +1,34 @@
 {
   "Kree Battle Protocol": {
-    "name": "Kree Battle Protocol",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Kree military physiology and structured super-soldier conditioning applied together, adding optimized training methodology to a body already built for war. The Kree do not simply fight harder; they fight under doctrine. This combination applies a higher-order conditioning system to that doctrine, producing tactical consistency improvised Kree aggression would mishandle.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Kree"
+    "id": "Kree Battle Protocol",
+    "components": {
+      "Ability": {
+        "name": "Kree Battle Protocol",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Kree military physiology and structured super-soldier conditioning applied together, adding optimized training methodology to a body already built for war. The Kree do not simply fight harder; they fight under doctrine. This combination applies a higher-order conditioning system to that doctrine, producing tactical consistency improvised Kree aggression would mishandle.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "2h0Yb0J-"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Super-Soldier Training"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "athletics"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Super-Soldier Training"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "athletics"
+      "Template": {},
+      "Order": {
+        "order": 881
       }
-    ]
+    }
   }
 }

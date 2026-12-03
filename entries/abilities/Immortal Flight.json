@@ -1,15 +1,24 @@
 {
   "Immortal Flight": {
-    "name": "Immortal Flight",
-    "bonus": 9,
-    "cooldown": 18,
-    "description": "Use innate self-propelled flight for combat movement, travel, and rescue.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Immortal Physiology"
+    "id": "Immortal Flight",
+    "components": {
+      "Ability": {
+        "name": "Immortal Flight",
+        "bonus": 9,
+        "cooldown": 18,
+        "description": "Use innate self-propelled flight for combat movement, travel, and rescue.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Immortal Physiology"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 473
       }
-    ]
+    }
   }
 }

@@ -1,18 +1,251 @@
-# questTriggers: 104 entries (12.01)
+# questTriggers: 338 entries (12.03)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
 | Entry | Key | File |
 |---|---|---|
+| __generated_quest_progress__/A Claim in the Zone | `ByxjycfA` | [ByxjycfA.json](<ByxjycfA.json>) |
+| __generated_quest_progress__/A Friend Before Invincible | `vfTEMIcW` | [vfTEMIcW.json](<vfTEMIcW.json>) |
+| __generated_quest_progress__/A Pact with the Trickster | `1eo_-49V` | [1eo_-49V.json](<1eo_-49V.json>) |
 | __generated_quest_progress__/A Place of Our Own | `__generated_quest_progress__/A Place of Our Own` | [__generated_quest_progress___A Place of Our Own.json](<__generated_quest_progress___A Place of Our Own.json>) |
+| __generated_quest_progress__/A Soul for a Soul | `wrSW7Q4W` | [wrSW7Q4W.json](<wrSW7Q4W.json>) |
+| __generated_quest_progress__/Acquire the Serum | `8jT53K-u` | [8jT53K-u.json](<8jT53K-u.json>) |
+| __generated_quest_progress__/After the Protocol | `aUoDKhuL` | [aUoDKhuL.json](<aUoDKhuL.json>) |
+| __generated_quest_progress__/After the Smoke | `Bfr6k6z3` | [Bfr6k6z3.json](<Bfr6k6z3.json>) |
+| __generated_quest_progress__/Aftermath of Xandar | `vDkHJP14` | [vDkHJP14.json](<vDkHJP14.json>) |
+| __generated_quest_progress__/Alliance | `9xwVSMwy` | [9xwVSMwy.json](<9xwVSMwy.json>) |
+| __generated_quest_progress__/Angstrom Reckoning | `7vW9bQq9` | [7vW9bQq9.json](<7vW9bQq9.json>) |
+| __generated_quest_progress__/Answer the First Call | `HBSTSIwI` | [HBSTSIwI.json](<HBSTSIwI.json>) |
+| __generated_quest_progress__/Answer the Red Summons | `10W6feLn` | [10W6feLn.json](<10W6feLn.json>) |
+| __generated_quest_progress__/Anti-Life Source | `3akSVugB` | [3akSVugB.json](<3akSVugB.json>) |
+| __generated_quest_progress__/Atlantis Embassy Leak | `9NqBxOQv` | [9NqBxOQv.json](<9NqBxOQv.json>) |
+| __generated_quest_progress__/Audit the False Disposal Order | `OOBf9HqB` | [OOBf9HqB.json](<OOBf9HqB.json>) |
+| __generated_quest_progress__/Backup Power | `tVhnofyG` | [tVhnofyG.json](<tVhnofyG.json>) |
+| __generated_quest_progress__/Battle Beast's Challenge | `ZyZrLxY9` | [ZyZrLxY9.json](<ZyZrLxY9.json>) |
+| __generated_quest_progress__/Battle for Viltrum | `VsJbLV81` | [VsJbLV81.json](<VsJbLV81.json>) |
+| __generated_quest_progress__/Beat the Morning Edition | `hnxWxnBe` | [hnxWxnBe.json](<hnxWxnBe.json>) |
+| __generated_quest_progress__/Beat the Rival Stringers | `wVLifCQx` | [wVLifCQx.json](<wVLifCQx.json>) |
+| __generated_quest_progress__/Before the First Train | `gXrWCyEr` | [gXrWCyEr.json](<gXrWCyEr.json>) |
+| __generated_quest_progress__/Belle Reve Transfer Problem | `FTnQfw7h` | [FTnQfw7h.json](<FTnQfw7h.json>) |
+| __generated_quest_progress__/Between the Paddles | `twLmjXmH` | [twLmjXmH.json](<twLmjXmH.json>) |
+| __generated_quest_progress__/Bifrost Calling | `ZvfGp7O1` | [ZvfGp7O1.json](<ZvfGp7O1.json>) |
+| __generated_quest_progress__/Black Order Contact | `JQvQUNjL` | [JQvQUNjL.json](<JQvQUNjL.json>) |
+| __generated_quest_progress__/Boom Tube Event | `tc22-McP` | [tc22-McP.json](<tc22-McP.json>) |
+| __generated_quest_progress__/Break the H.I.V.E. Snatch Run | `YdU59_4-` | [YdU59_4-.json](<YdU59_4-.json>) |
+| __generated_quest_progress__/Break the Midtown Tail | `ApF4mlP5` | [ApF4mlP5.json](<ApF4mlP5.json>) |
+| __generated_quest_progress__/Break the Rival | `LsvKjcVT` | [LsvKjcVT.json](<LsvKjcVT.json>) |
+| __generated_quest_progress__/Break the Stasis Annex | `T9GuV48h` | [T9GuV48h.json](<T9GuV48h.json>) |
+| __generated_quest_progress__/Break the Supply Line | `fvn20NVg` | [fvn20NVg.json](<fvn20NVg.json>) |
+| __generated_quest_progress__/Bring Back the Front Page | `2y40qPw7` | [2y40qPw7.json](<2y40qPw7.json>) |
+| __generated_quest_progress__/Brotherhood Overture | `UTb-1OB7` | [UTb-1OB7.json](<UTb-1OB7.json>) |
+| __generated_quest_progress__/Bugle Source Protection | `aRtAqcMn` | [aRtAqcMn.json](<aRtAqcMn.json>) |
+| __generated_quest_progress__/Build the Network | `M1lt_m0w` | [M1lt_m0w.json](<M1lt_m0w.json>) |
+| __generated_quest_progress__/Business Below | `80mbr7eb` | [80mbr7eb.json](<80mbr7eb.json>) |
+| __generated_quest_progress__/Cadmus Sample Audit | `XEKamP-j` | [XEKamP-j.json](<XEKamP-j.json>) |
+| __generated_quest_progress__/Chase the Midtown Sighting | `rJVB5VMC` | [rJVB5VMC.json](<rJVB5VMC.json>) |
+| __generated_quest_progress__/Choose the Handoff | `EbnOvzD8` | [EbnOvzD8.json](<EbnOvzD8.json>) |
+| __generated_quest_progress__/Choose What Leaves Viltrum | `c14XeZjG` | [c14XeZjG.json](<c14XeZjG.json>) |
+| __generated_quest_progress__/Clean the Data Core | `ShAW41C0` | [ShAW41C0.json](<ShAW41C0.json>) |
+| __generated_quest_progress__/Clear Crown Customs | `o_8aevuY` | [o_8aevuY.json](<o_8aevuY.json>) |
+| __generated_quest_progress__/Clear the Watchlist Mix-Up | `fpDSzOlr` | [fpDSzOlr.json](<fpDSzOlr.json>) |
+| __generated_quest_progress__/Close the Case | `feQmsxbl` | [feQmsxbl.json](<feQmsxbl.json>) |
+| __generated_quest_progress__/Coalition Assignment | `VMz2dsPF` | [VMz2dsPF.json](<VMz2dsPF.json>) |
+| __generated_quest_progress__/Coalition Intelligence Run | `NAYXqGLx` | [NAYXqGLx.json](<NAYXqGLx.json>) |
+| __generated_quest_progress__/Coalition Status Report | `EC_hEFSy` | [EC_hEFSy.json](<EC_hEFSy.json>) |
+| __generated_quest_progress__/Coast City False Clearance | `dq8fkCVz` | [dq8fkCVz.json](<dq8fkCVz.json>) |
+| __generated_quest_progress__/Community Day | `elVMP4Fv` | [elVMP4Fv.json](<elVMP4Fv.json>) |
+| __generated_quest_progress__/Consult Madame Web | `Yd3HG5DH` | [Yd3HG5DH.json](<Yd3HG5DH.json>) |
+| __generated_quest_progress__/Contain the Wrong Thing | `gp_nsiUd` | [gp_nsiUd.json](<gp_nsiUd.json>) |
+| __generated_quest_progress__/Containment Floor Drill | `rc-BiYau` | [rc-BiYau.json](<rc-BiYau.json>) |
+| __generated_quest_progress__/Corsair's Test | `jvjMbxVm` | [jvjMbxVm.json](<jvjMbxVm.json>) |
+| __generated_quest_progress__/Council Break | `pPCK6dOP` | [pPCK6dOP.json](<pPCK6dOP.json>) |
+| __generated_quest_progress__/Crimson Cathedral | `KV2DBJ3U` | [KV2DBJ3U.json](<KV2DBJ3U.json>) |
+| __generated_quest_progress__/Cult Cells | `E_0jtuN6` | [E_0jtuN6.json](<E_0jtuN6.json>) |
+| __generated_quest_progress__/Damage Claim That Walks | `mHgjJNCi` | [mHgjJNCi.json](<mHgjJNCi.json>) |
+| __generated_quest_progress__/Dinner at Seven | `a8PDBMGH` | [a8PDBMGH.json](<a8PDBMGH.json>) |
+| __generated_quest_progress__/Doom Strikes | `DW9UhMOR` | [DW9UhMOR.json](<DW9UhMOR.json>) |
 | __generated_quest_progress__/Doom's Engine | `__generated_quest_progress__/Doom's Engine` | [__generated_quest_progress___Doom's Engine.json](<__generated_quest_progress___Doom's Engine.json>) |
+| __generated_quest_progress__/Drone Pattern | `t-Q50hPC` | [t-Q50hPC.json](<t-Q50hPC.json>) |
+| __generated_quest_progress__/Earn the Yellow Ring | `RAxvna8X` | [RAxvna8X.json](<RAxvna8X.json>) |
+| __generated_quest_progress__/Echoes Through Time | `T6hL9fJm` | [T6hL9fJm.json](<T6hL9fJm.json>) |
+| __generated_quest_progress__/Emergency Roster Protocol | `U9eDGi8m` | [U9eDGi8m.json](<U9eDGi8m.json>) |
+| __generated_quest_progress__/Emma's Warning | `1INsjyoz` | [1INsjyoz.json](<1INsjyoz.json>) |
+| __generated_quest_progress__/Establish Cover Identity | `44BORebu` | [44BORebu.json](<44BORebu.json>) |
+| __generated_quest_progress__/Eye of the Storm | `uxJ5cr7B` | [uxJ5cr7B.json](<uxJ5cr7B.json>) |
+| __generated_quest_progress__/Final Approach | `E2SHvjTB` | [E2SHvjTB.json](<E2SHvjTB.json>) |
+| __generated_quest_progress__/Find a Contact | `pWAuZJq-` | [pWAuZJq-.json](<pWAuZJq-.json>) |
+| __generated_quest_progress__/Find Safe Ground | `X69vN5FW` | [X69vN5FW.json](<X69vN5FW.json>) |
+| __generated_quest_progress__/Find the Missing Courier | `oxaRPhnn` | [oxaRPhnn.json](<oxaRPhnn.json>) |
+| __generated_quest_progress__/First Bout in the Warrior Courts | `s7MKCtqY` | [s7MKCtqY.json](<s7MKCtqY.json>) |
+| __generated_quest_progress__/First Contact | `ZpIjYqj4` | [ZpIjYqj4.json](<ZpIjYqj4.json>) |
+| __generated_quest_progress__/First Day in the GDA | `0abt34ct` | [0abt34ct.json](<0abt34ct.json>) |
+| __generated_quest_progress__/First Jurisdiction Call | `9nZs0-6N` | [9nZs0-6N.json](<9nZs0-6N.json>) |
+| __generated_quest_progress__/First Lesson at H.I.V.E. | `icwgPWrK` | [icwgPWrK.json](<icwgPWrK.json>) |
+| __generated_quest_progress__/First Week at the Academy | `lnFlT8UI` | [lnFlT8UI.json](<lnFlT8UI.json>) |
+| __generated_quest_progress__/First Week at the Baxter Building | `RdTwNQIg` | [RdTwNQIg.json](<RdTwNQIg.json>) |
+| __generated_quest_progress__/Five Breaches | `-D9VlTjQ` | [-D9VlTjQ.json](<-D9VlTjQ.json>) |
+| __generated_quest_progress__/Five Years Gone | `Ni3uUdP6` | [Ni3uUdP6.json](<Ni3uUdP6.json>) |
+| __generated_quest_progress__/Flaxan Dimensional Breach | `MOjVROIH` | [MOjVROIH.json](<MOjVROIH.json>) |
+| __generated_quest_progress__/Follow the Grave Signal | `b9RHGCWL` | [b9RHGCWL.json](<b9RHGCWL.json>) |
+| __generated_quest_progress__/Force the Confession | `ywGo8LKb` | [ywGo8LKb.json](<ywGo8LKb.json>) |
+| __generated_quest_progress__/Fund the Crew | `khUxmJYD` | [khUxmJYD.json](<khUxmJYD.json>) |
+| __generated_quest_progress__/Gate Politics | `gvTY2G7a` | [gvTY2G7a.json](<gvTY2G7a.json>) |
+| __generated_quest_progress__/GDA First Assignment | `pox2Yiku` | [pox2Yiku.json](<pox2Yiku.json>) |
+| __generated_quest_progress__/Genosha Protocol | `x2eKbfTc` | [x2eKbfTc.json](<x2eKbfTc.json>) |
+| __generated_quest_progress__/Grid Seven-Nine | `LAD9vv6h` | [LAD9vv6h.json](<LAD9vv6h.json>) |
+| __generated_quest_progress__/Guardian Candidate Assessment | `h5Dc6HQj` | [h5Dc6HQj.json](<h5Dc6HQj.json>) |
+| __generated_quest_progress__/Guardians Evaluation | `R1dJekGh` | [R1dJekGh.json](<R1dJekGh.json>) |
+| __generated_quest_progress__/Hall of Justice Embassy Panic | `_y_azK8-` | [_y_azK8-.json](<_y_azK8-.json>) |
+| __generated_quest_progress__/He Will Return | `LMBaWjhW` | [LMBaWjhW.json](<LMBaWjhW.json>) |
+| __generated_quest_progress__/Hear the Sinestro Offer | `UJzBE7r6` | [UJzBE7r6.json](<UJzBE7r6.json>) |
+| __generated_quest_progress__/Hijack the Intergang Prototype | `RUZxXegn` | [RUZxXegn.json](<RUZxXegn.json>) |
+| __generated_quest_progress__/Hold Earth | `Lac4oQR9` | [Lac4oQR9.json](<Lac4oQR9.json>) |
+| __generated_quest_progress__/Hold the Coast City Evacuation | `s6j9rX4c` | [s6j9rX4c.json](<s6j9rX4c.json>) |
+| __generated_quest_progress__/Hostile Acquisition | `KoXlVtog` | [KoXlVtog.json](<KoXlVtog.json>) |
+| __generated_quest_progress__/Judgment at Capital Square | `jJbNWuLd` | [jJbNWuLd.json](<jJbNWuLd.json>) |
+| __generated_quest_progress__/Judgment of Dinosaurus | `EMObe-gc` | [EMObe-gc.json](<EMObe-gc.json>) |
+| __generated_quest_progress__/Kitchen Protection Gap | `dqOTe5H5` | [dqOTe5H5.json](<dqOTe5H5.json>) |
+| __generated_quest_progress__/Knowhere Dockside Quarantine | `WAyfDVyG` | [WAyfDVyG.json](<WAyfDVyG.json>) |
+| __generated_quest_progress__/Krakoan Gate Denial | `BbVvtWmk` | [BbVvtWmk.json](<BbVvtWmk.json>) |
+| __generated_quest_progress__/Kryptonian Problem | `PQAIpJ7k` | [PQAIpJ7k.json](<PQAIpJ7k.json>) |
+| __generated_quest_progress__/Last Stand on the Island | `KpuDVdV1` | [KpuDVdV1.json](<KpuDVdV1.json>) |
+| __generated_quest_progress__/Loyalty Verification | `qwgN0a1w` | [qwgN0a1w.json](<qwgN0a1w.json>) |
+| __generated_quest_progress__/Machine Head's Auction | `-lottqwA` | [-lottqwA.json](<-lottqwA.json>) |
+| __generated_quest_progress__/Madripoor Black Market Score | `4N0KYJLq` | [4N0KYJLq.json](<4N0KYJLq.json>) |
+| __generated_quest_progress__/Madripoor Harbor Ledger | `UT3TOlcv` | [UT3TOlcv.json](<UT3TOlcv.json>) |
 | __generated_quest_progress__/Make It Ours | `__generated_quest_progress__/Make It Ours` | [__generated_quest_progress___Make It Ours.json](<__generated_quest_progress___Make It Ours.json>) |
 | __generated_quest_progress__/Markovia Says No | `__generated_quest_progress__/Markovia Says No` | [__generated_quest_progress___Markovia Says No.json](<__generated_quest_progress___Markovia Says No.json>) |
+| __generated_quest_progress__/Metropolis Source Burn | `ft6XUzK-` | [ft6XUzK-.json](<ft6XUzK-.json>) |
+| __generated_quest_progress__/Mordo's Reckoning | `4PYZ_2Tg` | [4PYZ_2Tg.json](<4PYZ_2Tg.json>) |
+| __generated_quest_progress__/Move the Hot Prototype | `q7ydyrWf` | [q7ydyrWf.json](<q7ydyrWf.json>) |
+| __generated_quest_progress__/Necessary Catastrophe | `mu_Sczy2` | [mu_Sczy2.json](<mu_Sczy2.json>) |
+| __generated_quest_progress__/Neighborhood Watch | `ZRegC6MQ` | [ZRegC6MQ.json](<ZRegC6MQ.json>) |
+| __generated_quest_progress__/Night Harvest | `wwMhpSsc` | [wwMhpSsc.json](<wwMhpSsc.json>) |
+| __generated_quest_progress__/Night Hours | `QqA3lpXT` | [QqA3lpXT.json](<QqA3lpXT.json>) |
+| __generated_quest_progress__/Night Shift Containment | `6cqodXpf` | [6cqodXpf.json](<6cqodXpf.json>) |
+| __generated_quest_progress__/No Signal | `xO0ivsJd` | [xO0ivsJd.json](<xO0ivsJd.json>) |
+| __generated_quest_progress__/Noon Petition | `4KZNMkTr` | [4KZNMkTr.json](<4KZNMkTr.json>) |
+| __generated_quest_progress__/Old Team New Problem | `2CW0Qmuf` | [2CW0Qmuf.json](<2CW0Qmuf.json>) |
+| __generated_quest_progress__/On Machine Head’s Payroll | `1JAVBv75` | [1JAVBv75.json](<1JAVBv75.json>) |
 | __generated_quest_progress__/Open for Business | `__generated_quest_progress__/Open for Business` | [__generated_quest_progress___Open for Business.json](<__generated_quest_progress___Open for Business.json>) |
+| __generated_quest_progress__/Open House Duty | `Oe_wR4P5` | [Oe_wR4P5.json](<Oe_wR4P5.json>) |
+| __generated_quest_progress__/Orientation Day | `h-umDWKO` | [h-umDWKO.json](<h-umDWKO.json>) |
+| __generated_quest_progress__/Placement Week | `T8i7HitA` | [T8i7HitA.json](<T8i7HitA.json>) |
+| __generated_quest_progress__/Profit in Chaos | `yxNxLrXq` | [yxNxLrXq.json](<yxNxLrXq.json>) |
+| __generated_quest_progress__/Protect the Rooftop Source | `b5Sv8NxU` | [b5Sv8NxU.json](<b5Sv8NxU.json>) |
+| __generated_quest_progress__/Push Apokolips Back | `SBIH0lco` | [SBIH0lco.json](<SBIH0lco.json>) |
+| __generated_quest_progress__/Quiet Council | `t3YGQ2Qz` | [t3YGQ2Qz.json](<t3YGQ2Qz.json>) |
+| __generated_quest_progress__/Ration Line | `nDWgBbEd` | [nDWgBbEd.json](<nDWgBbEd.json>) |
+| __generated_quest_progress__/Reconstruction Convoy | `JeoUG_-G` | [JeoUG_-G.json](<JeoUG_-G.json>) |
+| __generated_quest_progress__/Recover the Missing Salvage | `YHGrzhJW` | [YHGrzhJW.json](<YHGrzhJW.json>) |
+| __generated_quest_progress__/Recover the Missing Tracers | `58C70Vvg` | [58C70Vvg.json](<58C70Vvg.json>) |
+| __generated_quest_progress__/Recovery Run | `TglnAhdf` | [TglnAhdf.json](<TglnAhdf.json>) |
+| __generated_quest_progress__/Refuse the Syndicate Tax | `U9DxJzhr` | [U9DxJzhr.json](<U9DxJzhr.json>) |
+| __generated_quest_progress__/Report to Spider-Man 2099 | `EbaY4fHY` | [EbaY4fHY.json](<EbaY4fHY.json>) |
+| __generated_quest_progress__/Resolve the Heart Claim | `S6YM0r2G` | [S6YM0r2G.json](<S6YM0r2G.json>) |
+| __generated_quest_progress__/Return to a Changed World | `oN-A7WfL` | [oN-A7WfL.json](<oN-A7WfL.json>) |
+| __generated_quest_progress__/Rooftop Witness Run | `UP1j-lx_` | [UP1j-lx_.json](<UP1j-lx_.json>) |
+| __generated_quest_progress__/Sanctum Debt Collection | `kfnr_qw1` | [kfnr_qw1.json](<kfnr_qw1.json>) |
+| __generated_quest_progress__/Seal the Spot Breach | `BYq8Y3u4` | [BYq8Y3u4.json](<BYq8Y3u4.json>) |
+| __generated_quest_progress__/Sector Duty | `nzM3I0YE` | [nzM3I0YE.json](<nzM3I0YE.json>) |
+| __generated_quest_progress__/Secure the Wrong Package | `wh0p0Qim` | [wh0p0Qim.json](<wh0p0Qim.json>) |
+| __generated_quest_progress__/Seize the Research Site | `EpajwnON` | [EpajwnON.json](<EpajwnON.json>) |
+| __generated_quest_progress__/Sentinel Network Node | `kk-y5Zkg` | [kk-y5Zkg.json](<kk-y5Zkg.json>) |
+| __generated_quest_progress__/Sequid Containment | `RDOTh4pc` | [RDOTh4pc.json](<RDOTh4pc.json>) |
+| __generated_quest_progress__/Settle the Debt | `YYQ5NsfQ` | [YYQ5NsfQ.json](<YYQ5NsfQ.json>) |
+| __generated_quest_progress__/Severed Head of a God | `tJmo2Qo-` | [tJmo2Qo-.json](<tJmo2Qo-.json>) |
+| __generated_quest_progress__/Shielded Minds | `53F-ToQ7` | [53F-ToQ7.json](<53F-ToQ7.json>) |
+| __generated_quest_progress__/Shut Down the Network | `f8z-ygwI` | [f8z-ygwI.json](<f8z-ygwI.json>) |
+| __generated_quest_progress__/Signal Lost | `ElDcUFtO` | [ElDcUFtO.json](<ElDcUFtO.json>) |
+| __generated_quest_progress__/Silence Beneath Mars | `V3BK80GC` | [V3BK80GC.json](<V3BK80GC.json>) |
+| __generated_quest_progress__/Silence the Source | `C7V8Vyjo` | [C7V8Vyjo.json](<C7V8Vyjo.json>) |
+| __generated_quest_progress__/Sky Port Protocol | `8qarVo3W` | [8qarVo3W.json](<8qarVo3W.json>) |
 | __generated_quest_progress__/Something in the Building | `__generated_quest_progress__/Something in the Building` | [__generated_quest_progress___Something in the Building.json](<__generated_quest_progress___Something in the Building.json>) |
+| __generated_quest_progress__/Speak to the Assembly | `gVXZNhEb` | [gVXZNhEb.json](<gVXZNhEb.json>) |
+| __generated_quest_progress__/Specimen Archive | `sF90Ropd` | [sF90Ropd.json](<sF90Ropd.json>) |
+| __generated_quest_progress__/Squeeze the Protection Route | `D5xxnSeO` | [D5xxnSeO.json](<D5xxnSeO.json>) |
+| __generated_quest_progress__/Stabilize the Hope Call | `1U_vHJsK` | [1U_vHJsK.json](<1U_vHJsK.json>) |
+| __generated_quest_progress__/Stabilize the Midtown Wreckage | `7BWg5FoO` | [7BWg5FoO.json](<7BWg5FoO.json>) |
+| __generated_quest_progress__/Stone Keeper | `5Jm-gh4Q` | [5Jm-gh4Q.json](<5Jm-gh4Q.json>) |
+| __generated_quest_progress__/Stop the Salvage Raid | `H_KK3Mvy` | [H_KK3Mvy.json](<H_KK3Mvy.json>) |
+| __generated_quest_progress__/Sublevel Missing Student | `3BVSD8VA` | [3BVSD8VA.json](<3BVSD8VA.json>) |
+| __generated_quest_progress__/Survive the Blood Trial | `lz7gYf9W` | [lz7gYf9W.json](<lz7gYf9W.json>) |
+| __generated_quest_progress__/Survive the First Strike | `QpnfaTpl` | [QpnfaTpl.json](<QpnfaTpl.json>) |
+| __generated_quest_progress__/Survive the Slipfall | `ANiOVO60` | [ANiOVO60.json](<ANiOVO60.json>) |
+| __generated_quest_progress__/Survive the Young Justice Sweep | `iiMqO4Kb` | [iiMqO4Kb.json](<iiMqO4Kb.json>) |
+| __generated_quest_progress__/Teen Team Callout | `CLhl-wuY` | [CLhl-wuY.json](<CLhl-wuY.json>) |
+| __generated_quest_progress__/Terms of Service | `0g34cwT4` | [0g34cwT4.json](<0g34cwT4.json>) |
+| __generated_quest_progress__/Thanos at the Door | `jvRaGADx` | [jvRaGADx.json](<jvRaGADx.json>) |
+| __generated_quest_progress__/Thanos Has Five | `xLxnGPUL` | [xLxnGPUL.json](<xLxnGPUL.json>) |
+| __generated_quest_progress__/The Accuser's Docket | `ThWNsjM6` | [ThWNsjM6.json](<ThWNsjM6.json>) |
+| __generated_quest_progress__/The Blackmail Package | `_T7XZApm` | [_T7XZApm.json](<_T7XZApm.json>) |
+| __generated_quest_progress__/The Church Hall Meeting | `Fs_AygLA` | [Fs_AygLA.json](<Fs_AygLA.json>) |
+| __generated_quest_progress__/The Collector's Price | `QVmxT0yQ` | [QVmxT0yQ.json](<QVmxT0yQ.json>) |
+| __generated_quest_progress__/The Compatibility Event | `NEhga9uo` | [NEhga9uo.json](<NEhga9uo.json>) |
+| __generated_quest_progress__/The Contract Job | `T2lYWDBK` | [T2lYWDBK.json](<T2lYWDBK.json>) |
+| __generated_quest_progress__/The Coordinating Intelligence | `l-qVATDy` | [l-qVATDy.json](<l-qVATDy.json>) |
+| __generated_quest_progress__/The Cost of Sovereignty | `NHgo4ASm` | [NHgo4ASm.json](<NHgo4ASm.json>) |
+| __generated_quest_progress__/The Dark Compact | `uir3hJqP` | [uir3hJqP.json](<uir3hJqP.json>) |
+| __generated_quest_progress__/The Eye's Keeper | `98f9UEGD` | [98f9UEGD.json](<98f9UEGD.json>) |
+| __generated_quest_progress__/The Feast's Boast | `wm-uk9Jt` | [wm-uk9Jt.json](<wm-uk9Jt.json>) |
+| __generated_quest_progress__/The First Assignment | `r_WhR2wT` | [r_WhR2wT.json](<r_WhR2wT.json>) |
+| __generated_quest_progress__/The First Offer | `lHjXD6KO` | [lHjXD6KO.json](<lHjXD6KO.json>) |
+| __generated_quest_progress__/The Guest Rite | `rYj6ae5t` | [rYj6ae5t.json](<rYj6ae5t.json>) |
+| __generated_quest_progress__/The Impossible Solution | `3rY1KmBM` | [3rY1KmBM.json](<3rY1KmBM.json>) |
+| __generated_quest_progress__/The Incomplete Targeting File | `zjHRJLZZ` | [zjHRJLZZ.json](<zjHRJLZZ.json>) |
+| __generated_quest_progress__/The Informant Problem | `DT5-5LCx` | [DT5-5LCx.json](<DT5-5LCx.json>) |
+| __generated_quest_progress__/The Integration Directive | `NUmMppOH` | [NUmMppOH.json](<NUmMppOH.json>) |
+| __generated_quest_progress__/The Kingpin Audit | `VNq_FHvW` | [VNq_FHvW.json](<VNq_FHvW.json>) |
+| __generated_quest_progress__/The Last Argument | `dDnK8r-Z` | [dDnK8r-Z.json](<dDnK8r-Z.json>) |
+| __generated_quest_progress__/The Long Road | `bxV2wZ_5` | [bxV2wZ_5.json](<bxV2wZ_5.json>) |
+| __generated_quest_progress__/The Long Tunnel | `v8XgHm0W` | [v8XgHm0W.json](<v8XgHm0W.json>) |
 | __generated_quest_progress__/The Man in the Sweater | `__generated_quest_progress__/The Man in the Sweater` | [__generated_quest_progress___The Man in the Sweater.json](<__generated_quest_progress___The Man in the Sweater.json>) |
+| __generated_quest_progress__/The Mauler Problem | `DxlYs-es` | [DxlYs-es.json](<DxlYs-es.json>) |
+| __generated_quest_progress__/The Mutant Leverage | `IiAZEIp5` | [IiAZEIp5.json](<IiAZEIp5.json>) |
+| __generated_quest_progress__/The Orb's Vault | `cARxqqod` | [cARxqqod.json](<cARxqqod.json>) |
+| __generated_quest_progress__/The Other Vultures | `q2prVVO5` | [q2prVVO5.json](<q2prVVO5.json>) |
+| __generated_quest_progress__/The Pilgrimage | `c_y0EqRI` | [c_y0EqRI.json](<c_y0EqRI.json>) |
+| __generated_quest_progress__/The Price of Compliance | `bMMtNsxm` | [bMMtNsxm.json](<bMMtNsxm.json>) |
+| __generated_quest_progress__/The Procurement | `m6wSnpgX` | [m6wSnpgX.json](<m6wSnpgX.json>) |
 | __generated_quest_progress__/The Remade City | `__generated_quest_progress__/The Remade City` | [__generated_quest_progress___The Remade City.json](<__generated_quest_progress___The Remade City.json>) |
+| __generated_quest_progress__/The Resurrections We Don't Talk About | `I7Yd4mHT` | [I7Yd4mHT.json](<I7Yd4mHT.json>) |
+| __generated_quest_progress__/The Sealed Archive | `4yCayYr3` | [4yCayYr3.json](<4yCayYr3.json>) |
+| __generated_quest_progress__/The Sorcerer's Question | `8qR02LP_` | [8qR02LP_.json](<8qR02LP_.json>) |
+| __generated_quest_progress__/The Spider Problem | `Kal2xNG3` | [Kal2xNG3.json](<Kal2xNG3.json>) |
+| __generated_quest_progress__/The Splinter Speaks | `CHlnive1` | [CHlnive1.json](<CHlnive1.json>) |
+| __generated_quest_progress__/The Splinter War | `cXGstl6Y` | [cXGstl6Y.json](<cXGstl6Y.json>) |
+| __generated_quest_progress__/The Stand or the Snap | `kSZN_8Ci` | [kSZN_8Ci.json](<kSZN_8Ci.json>) |
+| __generated_quest_progress__/The Terms of Sanctuary | `AXjzlnn4` | [AXjzlnn4.json](<AXjzlnn4.json>) |
+| __generated_quest_progress__/The Trask Legacy | `8yAKkm_C` | [8yAKkm_C.json](<8yAKkm_C.json>) |
+| __generated_quest_progress__/The Trickster's Trail | `395iShj6` | [395iShj6.json](<395iShj6.json>) |
+| __generated_quest_progress__/The Vote | `esK8iPPb` | [esK8iPPb.json](<esK8iPPb.json>) |
+| __generated_quest_progress__/The Watcher Vision | `P7Wq536-` | [P7Wq536-.json](<P7Wq536-.json>) |
+| __generated_quest_progress__/The Watchman's Death | `7TJX67qz` | [7TJX67qz.json](<7TJX67qz.json>) |
+| __generated_quest_progress__/Three Signals | `1qu49VQH` | [1qu49VQH.json](<1qu49VQH.json>) |
+| __generated_quest_progress__/Titan's Proposition | `UJczR9zM` | [UJczR9zM.json](<UJczR9zM.json>) |
+| __generated_quest_progress__/Trace the H.I.V.E. Paymaster | `FSZy1hsK` | [FSZy1hsK.json](<FSZy1hsK.json>) |
+| __generated_quest_progress__/Trace the Silk Signal | `p-WIo_Hm` | [p-WIo_Hm.json](<p-WIo_Hm.json>) |
+| __generated_quest_progress__/Track the Handler | `MjE1C9l0` | [MjE1C9l0.json](<MjE1C9l0.json>) |
 | __generated_quest_progress__/Under Doomstadt | `__generated_quest_progress__/Under Doomstadt` | [__generated_quest_progress___Under Doomstadt.json](<__generated_quest_progress___Under Doomstadt.json>) |
+| __generated_quest_progress__/Under the Beam | `TefahdvG` | [TefahdvG.json](<TefahdvG.json>) |
+| __generated_quest_progress__/Underground Signal | `uLW3uDQO` | [uLW3uDQO.json](<uLW3uDQO.json>) |
+| __generated_quest_progress__/Unmasked | `KnkAO_X0` | [KnkAO_X0.json](<KnkAO_X0.json>) |
+| __generated_quest_progress__/Urath Champion Evaluation | `eLb_uyfH` | [eLb_uyfH.json](<eLb_uyfH.json>) |
+| __generated_quest_progress__/Variant Hunt | `Z3smw5Nv` | [Z3smw5Nv.json](<Z3smw5Nv.json>) |
+| __generated_quest_progress__/Vault of the Allfather | `1QOPdUa6` | [1QOPdUa6.json](<1QOPdUa6.json>) |
+| __generated_quest_progress__/Viltrumite War Reconnaissance | `XplDbVrt` | [XplDbVrt.json](<XplDbVrt.json>) |
+| __generated_quest_progress__/Wakanda Stands | `gbPlU66D` | [gbPlU66D.json](<gbPlU66D.json>) |
+| __generated_quest_progress__/Wakandan Option | `4pUQLkkM` | [4pUQLkkM.json](<4pUQLkkM.json>) |
+| __generated_quest_progress__/Wakandan Prototype Drift | `ig-_ouu0` | [ig-_ouu0.json](<ig-_ouu0.json>) |
+| __generated_quest_progress__/Walls Have Politics | `MJ9KYGQx` | [MJ9KYGQx.json](<MJ9KYGQx.json>) |
+| __generated_quest_progress__/Wasteland Convergence | `xmXvrWyW` | [xmXvrWyW.json](<xmXvrWyW.json>) |
+| __generated_quest_progress__/Watchtower Quiet Flag | `drSErnn_` | [drSErnn_.json](<drSErnn_.json>) |
+| __generated_quest_progress__/Weapon X Protocol One | `6YggobTz` | [6YggobTz.json](<6YggobTz.json>) |
+| __generated_quest_progress__/What It Costs | `-gPG-YnV` | [-gPG-YnV.json](<-gPG-YnV.json>) |
+| __generated_quest_progress__/Whispers in the Static | `wkYnOW4-` | [wkYnOW4-.json](<wkYnOW4-.json>) |
+| __generated_quest_progress__/Whispers of the Soul | `EdWMG0lU` | [EdWMG0lU.json](<EdWMG0lU.json>) |
+| __generated_quest_progress__/Wrong Place Right Time | `zhTTkwVR` | [zhTTkwVR.json](<zhTTkwVR.json>) |
+| __generated_quest_progress__/Xandarian Distress | `iDrhJnVF` | [iDrhJnVF.json](<iDrhJnVF.json>) |
 | A Place of Our Own_objective | `A Place of Our Own_objective` | [A Place of Our Own_objective.json](<A Place of Our Own_objective.json>) |
 | chain/A Pact with the Trickster/Severed Head of a God | `chain/A Pact with the Trickster/Severed Head of a God` | [chain_A Pact with the Trickster_Severed Head of a God.json](<chain_A Pact with the Trickster_Severed Head of a God.json>) |
 | chain/A Place of Our Own/Make It Ours | `chain/A Place of Our Own/Make It Ours` | [chain_A Place of Our Own_Make It Ours.json](<chain_A Place of Our Own_Make It Ours.json>) |
@@ -105,6 +338,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Make It Ours_objective | `Make It Ours_objective` | [Make It Ours_objective.json](<Make It Ours_objective.json>) |
 | No Papers, No Way Home_objective | `No Papers, No Way Home_objective` | [No Papers, No Way Home_objective.json](<No Papers, No Way Home_objective.json>) |
 | Open for Business_objective | `Open for Business_objective` | [Open for Business_objective.json](<Open for Business_objective.json>) |
+| Quest progress | `1_nvAe_w` | [1_nvAe_w.json](<1_nvAe_w.json>) |
 | Survive the First Strike_objective | `Survive the First Strike_objective` | [Survive the First Strike_objective.json](<Survive the First Strike_objective.json>) |
 | The Burner Call_objective | `The Burner Call_objective` | [The Burner Call_objective.json](<The Burner Call_objective.json>) |
 | The First Thread_objective | `The First Thread_objective` | [The First Thread_objective.json](<The First Thread_objective.json>) |

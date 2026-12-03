@@ -1,49 +1,58 @@
 {
   "Stage: cw_ne_start_commit_resistance": {
-    "name": "Stage: cw_ne_start_commit_resistance",
-    "recurring": false,
-    "conditions": [
-      {
-        "key": "civilWarActive",
-        "type": "read-boolean",
-        "value": true,
-        "operator": "equals"
+    "id": "Stage: cw_ne_start_commit_resistance",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: cw_ne_start_commit_resistance",
+        "recurring": false,
+        "conditions": [
+          {
+            "key": "civilWarActive",
+            "type": "read-boolean",
+            "value": true,
+            "operator": "equals"
+          },
+          {
+            "key": "civilWarSide",
+            "type": "read-string",
+            "value": "resistance",
+            "operator": "equals"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "5"
+          }
+        ],
+        "effects": [
+          {
+            "type": "narrative-event-start",
+            "eventId": "cw_ne_commit_resistance"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "cw_ne_commit_resistance"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Go underground with the resistance.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "key": "civilWarSide",
-        "type": "read-string",
-        "value": "resistance",
-        "operator": "equals"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "5"
+      "Template": {},
+      "Order": {
+        "order": 297
       }
-    ],
-    "effects": [
-      {
-        "type": "narrative-event-start",
-        "eventId": "cw_ne_commit_resistance"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "cw_ne_commit_resistance"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Go underground with the resistance.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

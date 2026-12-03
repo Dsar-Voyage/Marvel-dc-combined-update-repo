@@ -1,158 +1,60 @@
 {
   "Tamaranean Palace": {
-    "x": 0,
-    "y": 0,
-    "name": "Tamaranean Palace",
-    "areas": {
-      "Court of Light": {
-        "paths": [
-          "Royal Gardens",
-          "Petition Terrace"
+    "id": "Tamaranean Palace",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Tamaranean Palace",
+        "radius": 1,
+        "region": "Royal Palace Cliffs",
+        "factions": [
+          "Tamaranean Crown"
         ],
-        "description": "The royal audience hall, open to Tamaran's amber sky. Tamaraneans conduct governance with visible emotion, and foreign envoys routinely mistake the warmth for a lack of seriousness. Gold-veined columns ring a mirror-polished floor and a throne in full sun. Courtiers weep, laugh and shout during audiences. The door guards are allowed to applaud, and often do.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/aec4bac0-3462-412f-8894-ae5bcac806aa.png"
-          }
-        }
-      },
-      "Royal Gardens": {
-        "paths": [
-          "Court of Light",
-          "Line of Koriand'r"
+        "basicInfo": "A radiant royal complex of dynastic authority, emotional openness, and the symbolic heart of Tamaranean identity. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Outer Stair, Throne Hall, Inner Vault, Sky Terrace.\n\n## LAYOUT\nA court of light open to the amber sky, royal gardens where informal negotiation happens, ancestral galleries recording the line including its exiles and hostages, and a star vault holding crown relics and treaty seals.\n\n## WHO IS HERE\nThe Crown, court factions divided on offworld contact, gardeners who are also negotiators, and envoys.\n\n## ACCESS\nRoyal, diplomatic, or emergency access. The court conducts governance with visible emotion.\n\n## WHAT YOU CAN DO HERE\nPetition the Crown. Negotiate among the flowers, where more is decided than in the hall. Read the ancestral galleries, including the difficult chapters that are displayed rather than edited. Reach the star vault.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Palace is beautiful because Tamaran expects rulership to be visible and personal. The court is divided over how open Tamaran should be. Komand'r, passed over for the throne, works the Royal Gardens and courts the hardliners.\n\n## SECRET\nIn the Line of Koriand'r gallery, a portrait panel was swapped for a copy that leaves out part of Koriand'r's claim. The original is hidden in Komand'r's quarters.\n\n## PEOPLE\n- Royal Gardens: Komand'r and courtiers.\n- Court of Light and Petition Terrace: the Crown's officials and petitioners.\n- Guard Hall: royal guards loyal to the Crown.\n\n## HOOKS\n- Komand'r invites a visitor into a conversation that is an offer.\n- The Star Vault is missing a treaty seal, and the guards are looking for a culprit.\n\n## REGIONAL MAP PLACEMENT\nTamaranean Palace lies in Royal Palace Cliffs, on the map of Tamaran.",
+        "visualTags": [
+          "sunlit palace",
+          "organic towers",
+          "royal gardens",
+          "orange-gold sky",
+          "solar balconies",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Terraced growing spaces where the Crown holds its informal negotiations. More is decided among the flowers than in the hall, and everyone knows it. Paths wind between amber and crimson blooms, fruit trees and paired stone benches. Splashing fountains fill the pauses. Gardeners work within earshot of every bench and are consulted more often than envoys realise.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/05bfc17f-7dcb-4051-9cd2-81a9bdbcfcbb.png"
-          }
-        }
-      },
-      "Line of Koriand'r": {
-        "paths": [
-          "Royal Gardens",
-          "Star Vault"
-        ],
-        "description": "Ancestral galleries recording the royal line, including its exiles, hostages and returns. The difficult chapters are displayed rather than edited. Carved reliefs and painted panels run in sequence along sunlit colonnades. Court historians explain each panel with feeling, voices echoing down the stone. The returns are painted brighter than the departures.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/3b4b44b2-c6f0-443e-96a0-f70733313a79.png"
-          }
-        }
-      },
-      "Star Vault": {
-        "paths": [
-          "Line of Koriand'r",
-          "Guard Hall"
-        ],
-        "description": "A secured chamber holding Tamaran's crown relics and treaty seals. Its inventory is the practical measure of Tamaranean sovereignty. Behind heavy bronze doors, relics rest on stone plinths in a domed room lit by crystal skylights. Two guards stand inside at all times. The doors open with a grinding rumble, and each opening is logged with its reason.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/69aa52cd-b9f1-435c-a366-0a2e9ef4ac76.png"
-          }
-        }
-      },
-      "Guard Hall": {
-        "paths": [
-          "Star Vault",
-          "Petition Terrace"
-        ],
-        "description": "Quarters and muster space for the palace guard, who are drawn from families with long service and are more social than a foreign visitor expects. Armour racks and long tables fill a high hall that opens onto a sunlit practice yard. Off-duty guards spar, eat and sing here together. Old shields hang on the walls, and recruits must know whose each one was.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Petition Terrace": {
-        "paths": [
-          "Guard Hall",
-          "Court of Light"
-        ],
-        "description": "Open ground where citizens bring matters to the Crown directly, in full view. The Crown attends in person and the attendance is not ceremonial. The terrace is a broad sweep of warm stone under the amber sky, with a low royal seat at its head and no barrier before the crowd. Petitioners wait in loose groups with family and neighbours, speaking in turn while others call out support or disagreement. Clerks write down every matter raised. The stone before the seat is worn smooth by people kneeling to speak, though nobody is required to kneel.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Royal Palace Cliffs",
-    "factions": [
-      "Tamaranean Crown"
-    ],
-    "basicInfo": "A radiant royal complex of dynastic authority, emotional openness, and the symbolic heart of Tamaranean identity. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Outer Stair, Throne Hall, Inner Vault, Sky Terrace.\n\n## LAYOUT\nA court of light open to the amber sky, royal gardens where informal negotiation happens, ancestral galleries recording the line including its exiles and hostages, and a star vault holding crown relics and treaty seals.\n\n## WHO IS HERE\nThe Crown, court factions divided on offworld contact, gardeners who are also negotiators, and envoys.\n\n## ACCESS\nRoyal, diplomatic, or emergency access. The court conducts governance with visible emotion.\n\n## WHAT YOU CAN DO HERE\nPetition the Crown. Negotiate among the flowers, where more is decided than in the hall. Read the ancestral galleries, including the difficult chapters that are displayed rather than edited. Reach the star vault.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Palace is beautiful because Tamaran expects rulership to be visible and personal. The court is divided over how open Tamaran should be. Komand'r, passed over for the throne, works the Royal Gardens and courts the hardliners.\n\n## SECRET\nIn the Line of Koriand'r gallery, a portrait panel was swapped for a copy that leaves out part of Koriand'r's claim. The original is hidden in Komand'r's quarters.\n\n## PEOPLE\n- Royal Gardens: Komand'r and courtiers.\n- Court of Light and Petition Terrace: the Crown's officials and petitioners.\n- Guard Hall: royal guards loyal to the Crown.\n\n## HOOKS\n- Komand'r invites a visitor into a conversation that is an offer.\n- The Star Vault is missing a treaty seal, and the guards are looking for a culprit.\n\n## REGIONAL MAP PLACEMENT\nTamaranean Palace lies in Royal Palace Cliffs, on the map of Tamaran.",
-    "visualTags": [
-      "sunlit palace",
-      "organic towers",
-      "royal gardens",
-      "orange-gold sky",
-      "solar balconies",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 7,
-      "max": 49
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 7,
+          "max": 49
         },
-        "imageUrl": "legacy/location_images/ee6ec96a-beb0-4f72-abfe-b7930c441c01.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/ee6ec96a-beb0-4f72-abfe-b7930c441c01.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Court of Light": true,
+          "Royal Gardens": true,
+          "Line of Koriand'r": true,
+          "Star Vault": true,
+          "Guard Hall": true,
+          "Petition Terrace": true
+        }
+      },
+      "Order": {
+        "order": 181
       }
-    },
-    "initialKnown": false
+    }
   }
 }

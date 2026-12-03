@@ -1,25 +1,34 @@
 {
   "bi_ne_specimen_archive": {
-    "beats": "Inside Brainiac's preserved archive: a bottled environment, a specimen deck, a catalogued city that still has weather. Architecture, gravity, air and daily systems remain disturbingly intact; residents inside the bottle do not know they are inside one, and the ones who do have adapted in ways nobody outside would recognise. Every exit is controlled by the ship's cataloguing systems, which have catalogued every prison break in recorded history and file whatever the player characters do as behavioural data rather than a problem. Other prisoners are present, some of them for a very long time. In this scene: one long-held prisoner whose testimony rewrites what Brainiac's collection is for, one catalogued city whose survivors are being kept in a specific condition, and one unexpected gap in Brainiac's data that can be widened. The way out is an angle Brainiac has not already modelled: a cultural pattern, an unrepresented alliance, a physical property the catalogue mislabels. Escape alone is not the deliverable. The default course, as pressure the player characters can change: every obvious attempt is anticipated and logged, and the catalogue moves on to its next measurement.\n\nA hero or team party finds its obvious powers and tactics already filed and has to work the gap instead. An agency or government party has procedure and training the catalogue treats as ordinary. A civilian or street-level party can move among the unknowing residents as one of them. A villain party is filed as a specimen like any other and may find prisoners who know its name. Wherever they were taken, they wake inside the archive, and the long-held prisoner finds them first.\n\nThe event is complete when an escape, sabotage, communication or alliance plan that can act beyond the archive is ready, with evidence that it was formed without the catalogue observing it.",
-    "title": "Inside the Collection",
-    "targetTurns": 28,
-    "onCompleteEffects": [
-      {
-        "key": "bi_ne_specimen_archiveDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
+    "id": "bi_ne_specimen_archive",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "Inside Brainiac's preserved archive: a bottled environment, a specimen deck, a catalogued city that still has weather. Architecture, gravity, air and daily systems remain disturbingly intact; residents inside the bottle do not know they are inside one, and the ones who do have adapted in ways nobody outside would recognise. Every exit is controlled by the ship's cataloguing systems, which have catalogued every prison break in recorded history and file whatever the player characters do as behavioural data rather than a problem. Other prisoners are present, some of them for a very long time. In this scene: one long-held prisoner whose testimony rewrites what Brainiac's collection is for, one catalogued city whose survivors are being kept in a specific condition, and one unexpected gap in Brainiac's data that can be widened. The way out is an angle Brainiac has not already modelled: a cultural pattern, an unrepresented alliance, a physical property the catalogue mislabels. Escape alone is not the deliverable. The default course, as pressure the player characters can change: every obvious attempt is anticipated and logged, and the catalogue moves on to its next measurement.\n\nA hero or team party finds its obvious powers and tactics already filed and has to work the gap instead. An agency or government party has procedure and training the catalogue treats as ordinary. A civilian or street-level party can move among the unknowing residents as one of them. A villain party is filed as a specimen like any other and may find prisoners who know its name. Wherever they were taken, they wake inside the archive, and the long-held prisoner finds them first.\n\nThe event is complete when an escape, sabotage, communication or alliance plan that can act beyond the archive is ready, with evidence that it was formed without the catalogue observing it.",
+        "title": "Inside the Collection",
+        "targetTurns": 28,
+        "onCompleteEffects": [
+          {
+            "key": "bi_ne_specimen_archiveDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Brainiac Collection",
+            "objectiveId": "escape"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Brainiac Collection",
+            "objectiveId": "escape"
+          }
+        ]
       },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Brainiac Collection",
-        "objectiveId": "escape"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Brainiac Collection",
-        "objectiveId": "escape"
+      "Template": {},
+      "Order": {
+        "order": 34
       }
-    ]
+    }
   }
 }

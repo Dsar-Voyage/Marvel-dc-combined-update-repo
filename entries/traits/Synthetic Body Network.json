@@ -1,67 +1,76 @@
 {
   "Synthetic Body Network": {
-    "name": "Synthetic Body Network",
-    "skills": [
-      {
-        "skill": "engineering",
-        "modifier": 5
+    "id": "Synthetic Body Network",
+    "components": {
+      "Trait": {
+        "name": "Synthetic Body Network",
+        "skills": [
+          {
+            "skill": "engineering",
+            "modifier": 5
+          },
+          {
+            "skill": "hacking",
+            "modifier": 6
+          },
+          {
+            "skill": "investigation",
+            "modifier": 5
+          },
+          {
+            "skill": "piloting",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          }
+        ],
+        "abilities": [
+          "Remote Shell Control",
+          "Distributed Sensors",
+          "Emergency Consciousness Transfer"
+        ],
+        "resources": [
+          {
+            "modifier": 15,
+            "resource": "focus"
+          },
+          {
+            "modifier": 10,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 2,
+            "attribute": "intellect"
+          },
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🤖 You run an artificial body, or a network of shells, through a remote command system that is neural, digital, or cybernetic.",
+        "resistances": [
+          "poison",
+          "disease"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "emp",
+          "psychic"
+        ],
+        "traitNarrativeEffects": "A synthetic body network separates the operator from the currently active shell but does not create unlimited lives or independent copies. One primary shell is the baseline. Additional bodies require explicit abilities, infrastructure, and bandwidth. Signal loss, hacking, range, damaged relays, and destroyed fabrication capacity matter. Consciousness transfer preserves identity but does not erase trauma, resource loss, or the consequences of a shell's destruction."
       },
-      {
-        "skill": "hacking",
-        "modifier": 6
-      },
-      {
-        "skill": "investigation",
-        "modifier": 5
-      },
-      {
-        "skill": "piloting",
-        "modifier": 5
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
+      "Template": {},
+      "Order": {
+        "order": 826
       }
-    ],
-    "abilities": [
-      "Remote Shell Control",
-      "Distributed Sensors",
-      "Emergency Consciousness Transfer"
-    ],
-    "resources": [
-      {
-        "modifier": 15,
-        "resource": "focus"
-      },
-      {
-        "modifier": 10,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 2,
-        "attribute": "intellect"
-      },
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🤖 You run an artificial body, or a network of shells, through a remote command system that is neural, digital, or cybernetic.",
-    "resistances": [
-      "poison",
-      "disease"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "emp",
-      "psychic"
-    ],
-    "traitNarrativeEffects": "A synthetic body network separates the operator from the currently active shell but does not create unlimited lives or independent copies. One primary shell is the baseline. Additional bodies require explicit abilities, infrastructure, and bandwidth. Signal loss, hacking, range, damaged relays, and destroyed fabrication capacity matter. Consciousness transfer preserves identity but does not erase trauma, resource loss, or the consequences of a shell's destruction."
+    }
   }
 }

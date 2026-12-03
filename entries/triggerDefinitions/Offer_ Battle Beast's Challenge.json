@@ -1,54 +1,63 @@
 {
   "Offer: Battle Beast's Challenge": {
-    "name": "Offer: Battle Beast's Challenge",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "New York City"
+    "id": "Offer: Battle Beast's Challenge",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: Battle Beast's Challenge",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "New York City"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Battle Beast's Challenge",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "offerTok",
+            "operator": "regex",
+            "value": "^(7)$"
+          },
+          {
+            "type": "read-boolean",
+            "key": "invOK",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "greaterThanOrEqual",
+            "value": 32
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A city emergency broadcast brings the party word now, in this scene: footage shows Battle Beast tearing through the streets and calling for an opponent worth his attention, and responders ask anyone able to face him. The ask is to stop his rampage, in combat or another way. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Battle Beast's Challenge"
+          },
+          {
+            "type": "write-string",
+            "key": "offerTok",
+            "operator": "set",
+            "value": ""
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Battle Beast's Challenge",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "read-string",
-        "key": "offerTok",
-        "operator": "regex",
-        "value": "^(7)$"
-      },
-      {
-        "type": "read-boolean",
-        "key": "invOK",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "greaterThanOrEqual",
-        "value": 32
+      "Template": {},
+      "Order": {
+        "order": 631
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A city emergency broadcast brings the party word now, in this scene: footage shows Battle Beast tearing through the streets and calling for an opponent worth his attention, and responders ask anyone able to face him. The ask is to stop his rampage, in combat or another way. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Battle Beast's Challenge"
-      },
-      {
-        "type": "write-string",
-        "key": "offerTok",
-        "operator": "set",
-        "value": ""
-      }
-    ]
+    }
   }
 }

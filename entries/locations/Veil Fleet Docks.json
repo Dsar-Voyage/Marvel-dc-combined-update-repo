@@ -1,158 +1,60 @@
 {
   "Veil Fleet Docks": {
-    "x": 0,
-    "y": 0,
-    "name": "Veil Fleet Docks",
-    "areas": {
-      "Cloaked Slips": {
-        "paths": [
-          "Shadow Manifest",
-          "Handler Offices"
+    "id": "Veil Fleet Docks",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Veil Fleet Docks",
+        "radius": 1,
+        "region": "Veil Fleet Harbor",
+        "factions": [
+          "Skrull Empire"
         ],
-        "description": "Berths that read as empty even when full. Skrull dock crews work from memory and a manifest kept somewhere else entirely. Dark slips are edged with green beacon lights, and the air above an occupied one ripples faintly. Now and then a hull nobody can see creaks as it settles. Crews walk marked lines on the deck and never cut across a berth, full or not.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/78309d8f-ead7-4d15-8393-c752be36fdab.png"
-          }
-        }
-      },
-      "Shadow Manifest": {
-        "paths": [
-          "Cloaked Slips",
-          "Infiltrator Staging"
+        "basicInfo": "A hidden military harbor of stealth craft, covert transports, and deep-cover deployment routes. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Dock Ring, Trade Deck, Crew Quarter, Signal Spire.\n\n## LAYOUT\nCloaked slips reading empty when full, a shadow manifest issuing and retiring ship identities, infiltrator staging bays where operatives take the shape they will live in, and returned quarters for quarantine.\n\n## WHO IS HERE\nDock crews working from memory, manifest officers, handlers, and returning operatives who cannot yet hold their own face without effort.\n\n## ACCESS\nSkrull intelligence authorization. Departures are not witnessed.\n\n## WHAT YOU CAN DO HERE\nAcquire a ship identity that has served under nine names. Insert or extract an operative. Visit the returned quarters. Discover a handler died while their asset was still under.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nCloaked slips read empty when full, and departures are not witnessed. The Shadow Manifest has been issuing ship identities for Earth approaches at a rate the docks have never seen.\n\n## SECRET\nSome operatives in the Returned Quarters no longer want to be Skrull. Talos visits them alone and has moved two of them out under retired ship identities.\n\n## PEOPLE\nCloaked Slips: Talos, weary, careful, protective of his people. Shadow Manifest: officers who issue and retire names. Infiltrator Staging: operatives taking the shapes they will live in. Returned Quarters: veterans who cannot yet hold their own faces.\n\n## HOOKS\n- Talos needs a non-Skrull crew to carry a returned operative somewhere quiet.\n\n## REGIONAL MAP PLACEMENT\nVeil Fleet Docks lies in Veil Fleet Harbor, on the map of Tarnax.",
+        "visualTags": [
+          "stealth docks",
+          "cloaked warships",
+          "dark slips",
+          "fleet shadows",
+          "green beacon lights",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "A records office where ship identities are issued, retired, and reissued. A hull may have served under nine names and answered to all of them. Clerks work at long counters under green-shaded lamps among cabinets of identity plates, and a press thumps as each new one is stamped. Retired names go back into a drawer to be issued again.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/7994cbbe-b317-4d07-ab42-b8a3b4c4a647.png"
-          }
-        }
-      },
-      "Infiltrator Staging": {
-        "paths": [
-          "Shadow Manifest",
-          "Returned Quarters"
-        ],
-        "description": "Preparation bays for deep-cover deployments, where operatives take the shape they will live in for years. Departures are not witnessed. Each bay holds a full-length mirror, foreign clothes and a speaker drilling phrases in another language, under light tuned to the target world's sun. Each bay is cleared after a departure, down to the hangers.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/99f57bdd-af18-4caa-95c4-3d7c1d865885.png"
-          }
-        }
-      },
-      "Returned Quarters": {
-        "paths": [
-          "Infiltrator Staging",
-          "Identity Forge"
-        ],
-        "description": "Quarantine housing for agents coming back from long infiltration, held until they can hold their own face without effort. The rooms are plain, with soft green light and a mirror on every wall. Counsellors visit on a fixed round, and their knock is the same at every door. Returned agents keep small habits of the people they were, and the staff let them.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/4e0782b5-c036-45cd-9131-4b585aef3a65.png"
-          }
-        }
-      },
-      "Identity Forge": {
-        "paths": [
-          "Returned Quarters",
-          "Handler Offices"
-        ],
-        "description": "Where ship registries, transponders, and papers are manufactured to imperial standard. The work is indistinguishable from genuine because it is made on the same equipment. Etching lasers tick over blank transponder plates under green work lamps, among benches of seals and blank documents. Spoiled pieces are melted down in the same room, so none leaves by accident.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Handler Offices": {
-        "paths": [
-          "Identity Forge",
-          "Cloaked Slips"
-        ],
-        "description": "Rooms where deep-cover assets are briefed and debriefed, each handler working alone. Handlers do not know each other's assets and this has cost operations. Small identical offices line a dim corridor, each with a desk, two chairs and a secure terminal behind a soundproof door. Only lock panels buzz in the quiet. Handlers do not eat together, by rule.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Veil Fleet Harbor",
-    "factions": [
-      "Skrull Empire"
-    ],
-    "basicInfo": "A hidden military harbor of stealth craft, covert transports, and deep-cover deployment routes. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Dock Ring, Trade Deck, Crew Quarter, Signal Spire.\n\n## LAYOUT\nCloaked slips reading empty when full, a shadow manifest issuing and retiring ship identities, infiltrator staging bays where operatives take the shape they will live in, and returned quarters for quarantine.\n\n## WHO IS HERE\nDock crews working from memory, manifest officers, handlers, and returning operatives who cannot yet hold their own face without effort.\n\n## ACCESS\nSkrull intelligence authorization. Departures are not witnessed.\n\n## WHAT YOU CAN DO HERE\nAcquire a ship identity that has served under nine names. Insert or extract an operative. Visit the returned quarters. Discover a handler died while their asset was still under.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nCloaked slips read empty when full, and departures are not witnessed. The Shadow Manifest has been issuing ship identities for Earth approaches at a rate the docks have never seen.\n\n## SECRET\nSome operatives in the Returned Quarters no longer want to be Skrull. Talos visits them alone and has moved two of them out under retired ship identities.\n\n## PEOPLE\nCloaked Slips: Talos, weary, careful, protective of his people. Shadow Manifest: officers who issue and retire names. Infiltrator Staging: operatives taking the shapes they will live in. Returned Quarters: veterans who cannot yet hold their own faces.\n\n## HOOKS\n- Talos needs a non-Skrull crew to carry a returned operative somewhere quiet.\n\n## REGIONAL MAP PLACEMENT\nVeil Fleet Docks lies in Veil Fleet Harbor, on the map of Tarnax.",
-    "visualTags": [
-      "stealth docks",
-      "cloaked warships",
-      "dark slips",
-      "fleet shadows",
-      "green beacon lights",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 7,
-      "max": 42
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 7,
+          "max": 42
         },
-        "imageUrl": "legacy/location_images/41a1ddd5-f0d7-4b72-a687-a58d039d2d41.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/41a1ddd5-f0d7-4b72-a687-a58d039d2d41.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Cloaked Slips": true,
+          "Shadow Manifest": true,
+          "Infiltrator Staging": true,
+          "Returned Quarters": true,
+          "Identity Forge": true,
+          "Handler Offices": true
+        }
+      },
+      "Order": {
+        "order": 166
       }
-    },
-    "initialKnown": false
+    }
   }
 }

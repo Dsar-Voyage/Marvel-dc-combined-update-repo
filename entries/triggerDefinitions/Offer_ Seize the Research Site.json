@@ -1,54 +1,63 @@
 {
   "Offer: Seize the Research Site": {
-    "name": "Offer: Seize the Research Site",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Hydra Caribbean Island Base"
+    "id": "Offer: Seize the Research Site",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: Seize the Research Site",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Hydra Caribbean Island Base"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Seize the Research Site",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "offerTok",
+            "operator": "regex",
+            "value": "^(1|3|5|7)$"
+          },
+          {
+            "type": "read-boolean",
+            "key": "crisisOK",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "lanes",
+            "operator": "regex",
+            "value": "\\|(villain|agency)\\|"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A lieutenant in the party's organization brings them an urgent report now, in this scene: surveillance photos show a rival faction extracting from the shared research installation. The ask is to retake the site and secure what is being removed before it leaves. The work is at Hydra Caribbean Island Base. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Seize the Research Site"
+          },
+          {
+            "type": "write-string",
+            "key": "offerTok",
+            "operator": "set",
+            "value": ""
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Seize the Research Site",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "read-string",
-        "key": "offerTok",
-        "operator": "regex",
-        "value": "^(1|3|5|7)$"
-      },
-      {
-        "type": "read-boolean",
-        "key": "crisisOK",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "lanes",
-        "operator": "regex",
-        "value": "\\|(villain|agency)\\|"
+      "Template": {},
+      "Order": {
+        "order": 612
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A lieutenant in the party's organization brings them an urgent report now, in this scene: surveillance photos show a rival faction extracting from the shared research installation. The ask is to retake the site and secure what is being removed before it leaves. The work is at Hydra Caribbean Island Base. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Seize the Research Site"
-      },
-      {
-        "type": "write-string",
-        "key": "offerTok",
-        "operator": "set",
-        "value": ""
-      }
-    ]
+    }
   }
 }

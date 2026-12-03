@@ -1,25 +1,34 @@
 {
   "X-Gene Psychic Surge": {
-    "name": "X-Gene Psychic Surge",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Mutant X-gene expression and trained psionic work mutually reinforce each other. The X-gene provides biological depth that psionic training alone cannot access; the training provides control that raw mutant expression usually lacks. Together, the output is biologically grounded and technically precise. Both psionic suppression and mutant-gene targeting apply as vulnerabilities.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Mutant"
+    "id": "X-Gene Psychic Surge",
+    "components": {
+      "Ability": {
+        "name": "X-Gene Psychic Surge",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Mutant X-gene expression and trained psionic work mutually reinforce each other. The X-gene provides biological depth that psionic training alone cannot access; the training provides control that raw mutant expression usually lacks. Together, the output is biologically grounded and technically precise. Both psionic suppression and mutant-gene targeting apply as vulnerabilities.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "noV3b8X8"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Psionics"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "psionics"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Psionics"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "psionics"
+      "Template": {},
+      "Order": {
+        "order": 911
       }
-    ]
+    }
   }
 }

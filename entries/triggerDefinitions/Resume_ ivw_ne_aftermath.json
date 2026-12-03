@@ -1,54 +1,63 @@
 {
   "Resume: ivw_ne_aftermath": {
-    "name": "Resume: ivw_ne_aftermath",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "ivw_ne_aftermath",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: ivw_ne_aftermath",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: ivw_ne_aftermath",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "ivw_ne_aftermath",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "ivw_ne_aftermath"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_ivw_ne_aftermath",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"The Face the World Remembers\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "ivw_ne_aftermath"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_ivw_ne_aftermath",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "ivw_ne_aftermath"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_ivw_ne_aftermath",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 535
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"The Face the World Remembers\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "ivw_ne_aftermath"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_ivw_ne_aftermath",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

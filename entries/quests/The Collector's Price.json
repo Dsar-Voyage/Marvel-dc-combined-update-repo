@@ -1,17 +1,26 @@
 {
   "The Collector's Price": {
-    "name": "The Collector's Price",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Tivan will not hand over the Aether. He wants a trade. The trade is not negotiable in obvious directions and the player will have to decide what they are willing to lose to keep the Stone moving.",
-    "mainObjective": "Conclude the negotiation with the Collector and resolve the Reality Stone's immediate status",
-    "questLocation": "Knowhere Port",
-    "questStatement": "Negotiate with the Collector and decide what the Aether is worth.",
-    "questDesignBrief": "Negotiation quest with no clean answer. Tivan's price options: an artifact the player carries, a favor redeemable later, or a person to add to his collection. All three are bad. The player can also refuse and try to take the Aether by force, which fails — Tivan's collection has defenders the player has not seen. The point is to commit the player to a position before the next quest's interruption.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The negotiation with Tivan at Knowhere Port has concluded — agreed price, forced acquisition, or walk-out — and the Reality Stone's immediate status is settled."
-    },
-    "status": "hidden"
+    "id": "The Collector's Price",
+    "components": {
+      "Quest": {
+        "name": "The Collector's Price",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Tivan will not hand over the Aether. He wants a trade. The trade is not negotiable in obvious directions and the player will have to decide what they are willing to lose to keep the Stone moving.",
+        "mainObjective": "Conclude the negotiation with the Collector and resolve the Reality Stone's immediate status",
+        "questLocation": "Knowhere Port",
+        "questStatement": "Negotiate with the Collector and decide what the Aether is worth.",
+        "questDesignBrief": "Negotiation quest with no clean answer. Tivan's price options: an artifact the player carries, a favor redeemable later, or a person to add to his collection. All three are bad. The player can also refuse and try to take the Aether by force, which fails — Tivan's collection has defenders the player has not seen. The point is to commit the player to a position before the next quest's interruption.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The negotiation with Tivan at Knowhere Port has concluded — agreed price, forced acquisition, or walk-out — and the Reality Stone's immediate status is settled."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 119
+      }
+    }
   }
 }

@@ -1,15 +1,24 @@
 {
   "Deathless Return": {
-    "name": "Deathless Return",
-    "bonus": 11,
-    "cooldown": 30,
-    "description": "Return after genuine death when enough of the body or an established mechanism remains and the cooldown has elapsed.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Immortal Physiology"
+    "id": "Deathless Return",
+    "components": {
+      "Ability": {
+        "name": "Deathless Return",
+        "bonus": 11,
+        "cooldown": 30,
+        "description": "Return after genuine death when enough of the body or an established mechanism remains and the cooldown has elapsed.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Immortal Physiology"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 541
       }
-    ]
+    }
   }
 }

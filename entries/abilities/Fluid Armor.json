@@ -1,25 +1,34 @@
 {
   "Fluid Armor": {
-    "name": "Fluid Armor",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Density Control handles how solid your form is; Shapeshifting handles what your form is. Combined, shape and density shift simultaneously — reforming around incoming strikes while becoming more resilient at the exact point of impact, or becoming light and malleable enough to slip through a grapple while retaining sufficient mass to still generate force. Neither system alone creates this adaptive loop: density change without form change is a binary toggle, and shape change without density change still takes the full hit. Concentrating both transformation systems simultaneously taxes willpower significantly and cannot be sustained indefinitely.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Density Control"
+    "id": "Fluid Armor",
+    "components": {
+      "Ability": {
+        "name": "Fluid Armor",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Density Control handles how solid your form is; Shapeshifting handles what your form is. Combined, shape and density shift simultaneously — reforming around incoming strikes while becoming more resilient at the exact point of impact, or becoming light and malleable enough to slip through a grapple while retaining sufficient mass to still generate force. Neither system alone creates this adaptive loop: density change without form change is a binary toggle, and shape change without density change still takes the full hit. Concentrating both transformation systems simultaneously taxes willpower significantly and cannot be sustained indefinitely.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Density Control"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Shapeshifting"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Shapeshifting"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 114
       }
-    ]
+    }
   }
 }

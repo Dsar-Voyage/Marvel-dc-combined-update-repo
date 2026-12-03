@@ -1,20 +1,29 @@
 {
   "Maelstrom Crown": {
-    "name": "Maelstrom Crown",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Call the sea around you into a more sovereign display of crushing current, command presence, and battlefield denial. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Sea Lord"
+    "id": "Maelstrom Crown",
+    "components": {
+      "Ability": {
+        "name": "Maelstrom Crown",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Call the sea around you into a more sovereign display of crushing current, command presence, and battlefield denial. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Sea Lord"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 482
       }
-    ]
+    }
   }
 }

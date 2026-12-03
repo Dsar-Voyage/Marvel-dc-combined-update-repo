@@ -1,20 +1,29 @@
 {
   "chain/Survive the Slipfall/Report to Spider-Man 2099": {
-    "name": "chain/Survive the Slipfall/Report to Spider-Man 2099",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Survive the Slipfall"
+    "id": "chain/Survive the Slipfall/Report to Spider-Man 2099",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Survive the Slipfall/Report to Spider-Man 2099",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Survive the Slipfall"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Report to Spider-Man 2099"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 362
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Report to Spider-Man 2099"
-      }
-    ]
+    }
   }
 }

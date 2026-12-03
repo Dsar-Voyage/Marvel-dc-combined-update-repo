@@ -1,24 +1,33 @@
 {
   "The First Thread_objective": {
-    "name": "The First Thread_objective",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "The First Thread",
-        "operator": "equals",
-        "value": "accepted"
+    "id": "The First Thread_objective",
+    "components": {
+      "QuestTrigger": {
+        "name": "The First Thread_objective",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "The First Thread",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "story",
+            "query": "Something came of the opening's first lead on screen: the party met and talked with the person the lead points to (never the one who handed the lead over in the opening scene), found the clue or thing it promised, or handled the problem it raised. Not when the party only asks about the lead, arrives, travels or plans: the meeting, the find or the result must happen in the scene."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The First Thread"
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The first concrete lead the opening set up has reached a clear outcome on screen: the person found or answered, the problem solved or refused, the place reached, or the object dealt with. Not when the lead is only discussed, planned or postponed."
+      "Template": {},
+      "Order": {
+        "order": 303.5
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-progress",
-        "questId": "The First Thread"
-      }
-    ]
+    }
   }
 }

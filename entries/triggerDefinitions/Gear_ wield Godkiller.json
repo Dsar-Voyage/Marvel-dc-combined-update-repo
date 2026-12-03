@@ -1,27 +1,36 @@
 {
   "Gear: wield Godkiller": {
-    "name": "Gear: wield Godkiller",
-    "recurring": false,
-    "scope": "player",
-    "conditions": [
-      {
-        "type": "player-item",
-        "item": "Godkiller",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "Gear: wield Godkiller",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Gear: wield Godkiller",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-item",
+            "item": "Godkiller",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Wielder: Godkiller"
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "Wielder: Godkiller"
+          }
+        ]
       },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Wielder: Godkiller"
+      "Template": {},
+      "Order": {
+        "order": 962
       }
-    ],
-    "effects": [
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "Wielder: Godkiller"
-      }
-    ]
+    }
   }
 }

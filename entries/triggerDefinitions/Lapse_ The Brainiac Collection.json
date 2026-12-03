@@ -1,30 +1,39 @@
 {
   "Lapse: The Brainiac Collection": {
-    "name": "Lapse: The Brainiac Collection",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "brainiacArcStage",
-        "operator": "equals",
-        "value": "lapsed"
+    "id": "Lapse: The Brainiac Collection",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lapse: The Brainiac Collection",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "brainiacArcStage",
+            "operator": "equals",
+            "value": "lapsed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Brainiac Collection",
+            "operator": "equals",
+            "value": "accepted"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"The Brainiac Collection\" is over: the Brainiac Collection ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+          },
+          {
+            "type": "quest-complete",
+            "questId": "The Brainiac Collection"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "The Brainiac Collection",
-        "operator": "equals",
-        "value": "accepted"
+      "Template": {},
+      "Order": {
+        "order": 383
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"The Brainiac Collection\" is over: the Brainiac Collection ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
-      },
-      {
-        "type": "quest-complete",
-        "questId": "The Brainiac Collection"
-      }
-    ]
+    }
   }
 }

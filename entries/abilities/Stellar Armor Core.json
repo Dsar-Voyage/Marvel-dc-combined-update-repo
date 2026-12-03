@@ -1,20 +1,29 @@
 {
   "Stellar Armor Core": {
-    "name": "Stellar Armor Core",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Feed cosmic energy through the jacket's systems for enhanced propulsion or shielding while risking overload.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Cosmic Channel"
+    "id": "Stellar Armor Core",
+    "components": {
+      "Ability": {
+        "name": "Stellar Armor Core",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Feed cosmic energy through the jacket's systems for enhanced propulsion or shielding while risking overload.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Cosmic Channel"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Tech Jacket Bond"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Tech Jacket Bond"
+      "Template": {},
+      "Order": {
+        "order": 771
       }
-    ]
+    }
   }
 }

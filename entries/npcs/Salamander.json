@@ -1,39 +1,47 @@
 {
   "Salamander": {
-    "name": "Salamander",
-    "tier": "strong",
-    "type": "Mutate",
-    "level": 10,
-    "gender": "male",
-    "faction": "Lizard League",
-    "voiceTag": "male goblin chaotic",
-    "abilities": [
-      "Fire: Streams and bursts of flame at short range; water and foam smother it.",
-      "Regeneration: Heals most wounds in minutes; cold slows it.",
-      "\nFighting style: Sets the room on fire and fights inside it. He runs from water."
-    ],
-    "basicInfo": "Salamander: a Lizard League pyrokinetic with fire generation, heat resistance, and regeneration.\nSalamander is the Lizard League's fire-starter in the Chinatown and Lower East Side district, and he loves the burning part of a job far more than the stealing.\nSpeaking Style: Fast, excited and giggly; the hotter it gets, the faster he talks.\nOrdinary Day: Sleeping near a boiler, playing with a lighter, waiting for King Lizard's call.",
-    "detailType": "basic",
-    "hiddenInfo": "Identity: Salamander; no other name on record.\nWants now: A job where he can burn something big.\nHides: He has been setting small fires for fun between jobs, and the police are close to tying them to the League.\nLeverage: A chance to burn; cold; King Lizard's anger.\nConnections: King Lizard, his boss; Octoboss, who covers for him; Iguana; Komodo Dragon, teammates.\nAT THE TABLE: Street level. Throws fire, is immune to heat, and heals most wounds in minutes, so he is hard to keep down. Cold, water and foam stop him.",
-    "immunities": [],
-    "properName": "Salamander",
-    "currentArea": "Lizard League Basement",
-    "personality": [
-      "Firebug: Flicks a lighter whenever he is bored.",
-      "Eager: Volunteers for the most dangerous part of every job.",
-      "Careless: Burns the one thing he was told to leave alone."
-    ],
-    "portraitUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/29cc06ad-09c1-4990-bf82-36ede1aaf4a5.png",
-    "resistances": [
-      "fire",
-      "slashing"
-    ],
-    "currentLocation": "New York City",
-    "vulnerabilities": [
-      "cold"
-    ],
-    "initialRelationship": -25,
-    "successBonus": 0,
-    "healthMultiplier": 0.85
+    "id": "Salamander",
+    "components": {
+      "NPC": {
+        "name": "Salamander",
+        "tier": "strong",
+        "type": "Mutate",
+        "level": 10,
+        "gender": "male",
+        "faction": "Lizard League",
+        "voiceTag": "male goblin chaotic",
+        "abilities": [
+          "Fire: Streams and bursts of flame at short range; water and foam smother it.",
+          "Regeneration: Heals most wounds in minutes; cold slows it.",
+          "\nFighting style: Sets the room on fire and fights inside it. He runs from water."
+        ],
+        "basicInfo": "Salamander: a Lizard League pyrokinetic with fire generation, heat resistance, and regeneration.\nSalamander is the Lizard League's fire-starter in the Chinatown and Lower East Side district, and he loves the burning part of a job far more than the stealing.\nSpeaking Style: Fast, excited and giggly; the hotter it gets, the faster he talks.\nOrdinary Day: Sleeping near a boiler, playing with a lighter, waiting for King Lizard's call.",
+        "detailType": "basic",
+        "hiddenInfo": "Identity: Salamander; no other name on record.\nWants now: A job where he can burn something big.\nHides: He has been setting small fires for fun between jobs, and the police are close to tying them to the League.\nLeverage: A chance to burn; cold; King Lizard's anger.\nConnections: King Lizard, his boss; Octoboss, who covers for him; Iguana; Komodo Dragon, teammates.\nAT THE TABLE: Street level. Throws fire, is immune to heat, and heals most wounds in minutes, so he is hard to keep down. Cold, water and foam stop him.",
+        "immunities": [],
+        "properName": "Salamander",
+        "currentArea": "Lizard League Basement",
+        "personality": [
+          "Firebug: Flicks a lighter whenever he is bored.",
+          "Eager: Volunteers for the most dangerous part of every job.",
+          "Careless: Burns the one thing he was told to leave alone."
+        ],
+        "portraitUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/29cc06ad-09c1-4990-bf82-36ede1aaf4a5.png",
+        "resistances": [
+          "fire",
+          "slashing"
+        ],
+        "currentLocation": "New York City",
+        "vulnerabilities": [
+          "cold"
+        ],
+        "initialRelationship": -25,
+        "successBonus": 0,
+        "healthMultiplier": 0.85
+      },
+      "Order": {
+        "order": 561
+      }
+    }
   }
 }

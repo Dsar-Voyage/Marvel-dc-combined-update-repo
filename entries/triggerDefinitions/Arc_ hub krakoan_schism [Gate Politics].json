@@ -1,36 +1,45 @@
 {
   "Arc: hub krakoan_schism [Gate Politics]": {
-    "name": "Arc: hub krakoan_schism [Gate Politics]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "krakoanSchismActive",
-        "operator": "equals",
-        "value": true
+    "id": "Arc: hub krakoan_schism [Gate Politics]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Arc: hub krakoan_schism [Gate Politics]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "krakoanSchismActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "Gate Politics",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A Krakoan gatekeeper pulls the party aside during the island lockdown, admits something came through a gate that should not have, and asks them to find out what it was and why the gate stays locked. The sealed gate hums behind the gatekeeper. The work is on Krakoa. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Gate Politics"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Gate Politics",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 250
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A Krakoan gatekeeper pulls the party aside during the island lockdown, admits something came through a gate that should not have, and asks them to find out what it was and why the gate stays locked. The sealed gate hums behind the gatekeeper. The work is on Krakoa. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Gate Politics"
-      }
-    ]
+    }
   }
 }

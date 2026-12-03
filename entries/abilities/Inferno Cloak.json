@@ -1,15 +1,24 @@
 {
   "Inferno Cloak": {
-    "name": "Inferno Cloak",
-    "bonus": 10,
-    "cooldown": 18,
-    "description": "Wrap yourself in burning heat that discourages approach, blunts weaker attacks, and turns close-range pressure dangerous.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Fire Control"
+    "id": "Inferno Cloak",
+    "components": {
+      "Ability": {
+        "name": "Inferno Cloak",
+        "bonus": 10,
+        "cooldown": 18,
+        "description": "Wrap yourself in burning heat that discourages approach, blunts weaker attacks, and turns close-range pressure dangerous.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Fire Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 297
       }
-    ]
+    }
   }
 }

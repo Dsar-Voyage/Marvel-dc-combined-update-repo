@@ -1,0 +1,28 @@
+{
+  "9vjCvQnu": {
+    "id": "9vjCvQnu",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Clock: settle in awake",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(get\\w* settled|settle in|check\\w* in\\w*|unpack|to (my|our|the) (quarters|room|bunk))\\b"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only, first rule: unless the player's action says they sleep, the player character stays AWAKE to the end of this turn. Show them arriving and settling in (bags down, a look around, a word with whoever is there) and stop there: no falling asleep, no lights out, no waking up, no next morning. Sleep comes only when the player says they sleep."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 203.75
+      }
+    }
+  }
+}

@@ -1,20 +1,29 @@
 {
   "Birds of Prey Rhythm": {
-    "name": "Birds of Prey Rhythm",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Fight in step with an ally you trust: draw the opponent's guard to your side at the exact moment your partner strikes, or take the opening they made without a word passing between you. Damage type: bludgeoning.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Canary Method"
+    "id": "Birds of Prey Rhythm",
+    "components": {
+      "Ability": {
+        "name": "Birds of Prey Rhythm",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Fight in step with an ally you trust: draw the opponent's guard to your side at the exact moment your partner strikes, or take the opening they made without a word passing between you. Damage type: bludgeoning.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Canary Method"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "teamwork"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "teamwork"
+      "Template": {},
+      "Order": {
+        "order": 1131
       }
-    ]
+    }
   }
 }

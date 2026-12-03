@@ -1,15 +1,24 @@
 {
   "Distributed Perception": {
-    "name": "Distributed Perception",
-    "bonus": 13,
-    "cooldown": 18,
-    "description": "Receive sensory information from several connected bodies without becoming omniscient.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Sequid Hive-Mind"
+    "id": "Distributed Perception",
+    "components": {
+      "Ability": {
+        "name": "Distributed Perception",
+        "bonus": 13,
+        "cooldown": 18,
+        "description": "Receive sensory information from several connected bodies without becoming omniscient.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Sequid Hive-Mind"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 979
       }
-    ]
+    }
   }
 }

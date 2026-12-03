@@ -1,17 +1,26 @@
 {
   "The Sorcerer's Question": {
-    "name": "The Sorcerer's Question",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Wong has questions about what the player saw and why they were able to see it. The conversation happens at the Sanctum on terms that are not exactly an invitation.",
-    "mainObjective": "Have the conversation with Wong or Strange and decide whether to engage with what they are offering",
-    "questLocation": "Sanctum Sanctorum",
-    "questStatement": "Meet with Wong or Doctor Strange and answer the questions they are going to ask about what happened on Bleecker Street.",
-    "questDesignBrief": "Recruitment by conversation, not by draft. The sorcerers want to know why the player perceived what they perceived. The player can decline — declining does not end the arc, it changes who reaches out next. Reveal: the Maw left with location intelligence on other Stones, which means a multi-front race is starting whether the player participates or not. The player is offered participation, not leadership.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player has spoken with Wong or Strange about the Sanctum incident and either accepted the framing of the situation or refused it on the record."
-    },
-    "status": "hidden"
+    "id": "The Sorcerer's Question",
+    "components": {
+      "Quest": {
+        "name": "The Sorcerer's Question",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Wong has questions about what the player saw and why they were able to see it. The conversation happens at the Sanctum on terms that are not exactly an invitation.",
+        "mainObjective": "Have the conversation with Wong or Strange and decide whether to engage with what they are offering",
+        "questLocation": "Sanctum Sanctorum",
+        "questStatement": "Meet with Wong or Doctor Strange and answer the questions they are going to ask about what happened on Bleecker Street.",
+        "questDesignBrief": "Recruitment by conversation, not by draft. The sorcerers want to know why the player perceived what they perceived. The player can decline — declining does not end the arc, it changes who reaches out next. Reveal: the Maw left with location intelligence on other Stones, which means a multi-front race is starting whether the player participates or not. The player is offered participation, not leadership.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player has spoken with Wong or Strange about the Sanctum incident and either accepted the framing of the situation or refused it on the record."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 154
+      }
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "Odym Resonance": {
-    "name": "Odym Resonance",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Broadcast a wider wave of hope that stabilizes allies, blunts despair-driven pressure, and makes your side much harder to rout.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Blue Lantern Bearer"
+    "id": "Odym Resonance",
+    "components": {
+      "Ability": {
+        "name": "Odym Resonance",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Broadcast a wider wave of hope that stabilizes allies, blunts despair-driven pressure, and makes your side much harder to rout.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Blue Lantern Bearer"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "leadership"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "leadership"
+      "Template": {},
+      "Order": {
+        "order": 402
       }
-    ]
+    }
   }
 }

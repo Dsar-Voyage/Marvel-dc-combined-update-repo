@@ -1,38 +1,47 @@
 {
   "Lane: pass inv_ne_invincible_fight": {
-    "name": "Lane: pass inv_ne_invincible_fight",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "laneWin",
-        "operator": "equals",
-        "value": "-inv_ne_machine_head_power_play"
+    "id": "Lane: pass inv_ne_invincible_fight",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lane: pass inv_ne_invincible_fight",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "laneWin",
+            "operator": "equals",
+            "value": "-inv_ne_machine_head_power_play"
+          },
+          {
+            "type": "read-number",
+            "key": "cDay",
+            "operator": "greaterThanOrEqual",
+            "value": 32
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the fight overhead moved away and ended. A corner of the city is cordoned off, and the windows are being swept up."
+          },
+          {
+            "key": "inv_ne_invincible_fightDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "write-string",
+            "key": "laneWin",
+            "operator": "set",
+            "value": "-inv_ne_invincible_fight"
+          }
+        ]
       },
-      {
-        "type": "read-number",
-        "key": "cDay",
-        "operator": "greaterThanOrEqual",
-        "value": 32
+      "Template": {},
+      "Order": {
+        "order": 474
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the fight overhead moved away and ended. A corner of the city is cordoned off, and the windows are being swept up."
-      },
-      {
-        "key": "inv_ne_invincible_fightDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
-      },
-      {
-        "type": "write-string",
-        "key": "laneWin",
-        "operator": "set",
-        "value": "-inv_ne_invincible_fight"
-      }
-    ]
+    }
   }
 }

@@ -1,15 +1,24 @@
 {
   "Reassembly": {
-    "name": "Reassembly",
-    "bonus": 10,
-    "cooldown": 30,
-    "description": "Gradually reconnect or regenerate from catastrophic dismemberment when pieces can be recovered and secured.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Immortal Physiology"
+    "id": "Reassembly",
+    "components": {
+      "Ability": {
+        "name": "Reassembly",
+        "bonus": 10,
+        "cooldown": 30,
+        "description": "Gradually reconnect or regenerate from catastrophic dismemberment when pieces can be recovered and secured.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Immortal Physiology"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 81
       }
-    ]
+    }
   }
 }

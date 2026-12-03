@@ -1,166 +1,63 @@
 {
   "Sanctuary II": {
-    "x": 0,
-    "y": -22,
-    "name": "Sanctuary II",
-    "areas": {
-      "War Deck": {
-        "paths": [
-          "Command Dais",
-          "Hangar Spine",
-          "Engine Cathedral",
-          "Sanctuary Hangar Deck"
+    "id": "Sanctuary II",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": -22,
+        "name": "Sanctuary II",
+        "radius": 1,
+        "region": "Knowhere Expanse",
+        "factions": [
+          "The Cabal"
         ],
-        "description": "Fleets are coordinated, invasions timed and planetary assaults reduced to logistics on this vast armored operations level. Rows of tactical consoles curve around a sunken projection pit beneath a ribbed ceiling of dark plate. Only a fraction of the stations glow amber. The few crew on watch speak quietly, and their voices echo off the empty rows.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/3f459e49-a16e-4263-b48b-d4e8c4edbed3.png"
-          }
-        }
-      },
-      "Prison Hold": {
-        "paths": [
-          "Command Dais",
-          "Hangar Spine",
-          "Engine Cathedral"
+        "basicInfo": "A colossal warship-fortress built for conquest, planetary assault, and the personal command style of a ruler who treats whole civilizations as pieces on a board. Sanctuary II is less a vessel than a moving empire core of troops, engines, prisons, and annihilation-scale firepower.\n\n## LAYOUT\nA vast warship interior repurposed as a base — command spaces, holds, and crew areas built for a force larger than currently occupies it. Everything is scaled beyond its inhabitants.\n\n## WHO IS HERE\nWhoever currently holds the ship and their retinue. Empty sections outnumber occupied ones and the emptiness is audible.\n\n## ACCESS\nShip-borne approach with authorization, or boarding. There is no civil access.\n\n## WHAT YOU CAN DO HERE\nBoard a capital ship. Access records of what it has carried. Use the empty sections. Discover the crew complement does not match the vessel's design.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThanos' flagship holds station in the drift outside Knowhere. Command, punishment, and invasion preparation happen within sight of one another, and the crew is far smaller than the ship was built for. Thanos is here personally, waiting for Gamora and Adam Warlock to come to him.\n\n## SECRET\nThanos sits on the Cabal, a secret council of villains. Its traffic reaches the Command Dais through a relay hidden in Knowhere Port's Bone Deeps, and the flagship's signal logs show a burst each time the relay speaks.\n\n## PEOPLE\nCommand Dais: Thanos, still, courteous, and absolutely sure. War Deck: a skeleton crew of Black Order staff and conscripts. Prison Hold: prisoners taken in the drift, including a Ravager crew. Engine Cathedral: engineers who keep a ship this size running with a tenth of its crew.\n\n## CUSTODY\nThe Prison Hold is run by conscript jailers more afraid of Thanos than of any prisoner. Inmates trade rations and news, and the Ravager crew holds the best cell block by code and numbers. Thanos sometimes visits to talk; prisoners treat those visits as auditions.\nWays out: escape through the empty sections, which are vast, airless in places, and patrolled by nothing but the ship's own systems; release, which Thanos grants to those who will carry a message or a betrayal for him; a deal with a conscript jailer, paid in a promise to carry their family off a conquered world; or an outside break, which means boarding a flagship that can turn its guns on Knowhere.\n\n## HOOKS\n- Thanos invites a party to dinner on the War Deck to make them an offer.\n\n## REGIONAL MAP PLACEMENT\nSanctuary II lies in Knowhere Expanse, on the star map of the Cosmos.",
+        "visualTags": [
+          "void warship",
+          "obsidian hull",
+          "army hangars",
+          "throne command deck",
+          "planet-killer batteries",
+          "captivity cells",
+          "cold cosmic steel",
+          "siege engines",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "A brutal detention sector of suppression cells, chained relics and captives preserved for leverage or judgment. Cages of dark metal hang in tiers from a central shaft, each wrapped in a red suppression field, with relics chained to plinths in the alcoves. The fields buzz and chains rattle with the ship's motion. Most cells stand open and empty.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/229c8efb-c5d7-4d42-9914-ed61ef6a70fb.png"
-          }
-        }
-      },
-      "Command Dais": {
-        "paths": [
-          "War Deck",
-          "Hangar Spine",
-          "Prison Hold"
-        ],
-        "description": "At the center of the flagship sits a throne-command chamber of tactical displays, execution authority and strategic oversight. A throne of dark metal stands on a raised dais facing a viewport onto open space, with screens washing the floor in cold light. Footsteps echo all the way to the doors. The steps to the throne are worn smooth in the middle.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a459f2d5-f780-4d5c-b8a4-5d06da500d6e.png"
-          }
-        }
-      },
-      "Hangar Spine": {
-        "paths": [
-          "Command Dais",
-          "War Deck",
-          "Prison Hold"
-        ],
-        "description": "A deployment corridor of dropships, troop bays, munitions racks and launch systems built for overwhelming force. It runs the length of the ship, a canyon of launch rails under red warning lights, with munitions stacked to the ceiling. Loading cranes grind along overhead tracks. Most troop bays are dark, and the few crews aboard keep them locked.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/05a7491d-3632-4fce-bd43-f98269050b1c.png"
-          }
-        }
-      },
-      "Engine Cathedral": {
-        "paths": [
-          "War Deck",
-          "Prison Hold"
-        ],
-        "description": "Impossible drives, weapon feeds and the mechanical heart of the warship's endurance fill a reverberating power core. Drive columns tower through a vaulted chamber like the pillars of a nave, glowing white-gold through their vents. Their deep thrum is felt in the chest before it is heard. Engineers on the gantries wear ear protection even to talk.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/8cb34d7e-044f-40e1-bb26-5365c7dbbda1.png"
-          }
-        }
-      },
-      "Sanctuary Hangar Deck": {
-        "paths": [
-          "War Deck"
-        ],
-        "description": "Launch and recovery bays scaled for a force larger than currently aboard, with most berths empty. The emptiness is audible and the crew have stopped remarking on it. Rows of cradles stretch under dim floodlights, with a handful of ships at the near end. A dropped tool rings for seconds. Deck crews work the occupied berths and leave the far bays dark.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Knowhere Expanse",
-    "factions": [
-      "The Cabal"
-    ],
-    "basicInfo": "A colossal warship-fortress built for conquest, planetary assault, and the personal command style of a ruler who treats whole civilizations as pieces on a board. Sanctuary II is less a vessel than a moving empire core of troops, engines, prisons, and annihilation-scale firepower.\n\n## LAYOUT\nA vast warship interior repurposed as a base — command spaces, holds, and crew areas built for a force larger than currently occupies it. Everything is scaled beyond its inhabitants.\n\n## WHO IS HERE\nWhoever currently holds the ship and their retinue. Empty sections outnumber occupied ones and the emptiness is audible.\n\n## ACCESS\nShip-borne approach with authorization, or boarding. There is no civil access.\n\n## WHAT YOU CAN DO HERE\nBoard a capital ship. Access records of what it has carried. Use the empty sections. Discover the crew complement does not match the vessel's design.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThanos' flagship holds station in the drift outside Knowhere. Command, punishment, and invasion preparation happen within sight of one another, and the crew is far smaller than the ship was built for. Thanos is here personally, waiting for Gamora and Adam Warlock to come to him.\n\n## SECRET\nThanos sits on the Cabal, a secret council of villains. Its traffic reaches the Command Dais through a relay hidden in Knowhere Port's Bone Deeps, and the flagship's signal logs show a burst each time the relay speaks.\n\n## PEOPLE\nCommand Dais: Thanos, still, courteous, and absolutely sure. War Deck: a skeleton crew of Black Order staff and conscripts. Prison Hold: prisoners taken in the drift, including a Ravager crew. Engine Cathedral: engineers who keep a ship this size running with a tenth of its crew.\n\n## CUSTODY\nThe Prison Hold is run by conscript jailers more afraid of Thanos than of any prisoner. Inmates trade rations and news, and the Ravager crew holds the best cell block by code and numbers. Thanos sometimes visits to talk; prisoners treat those visits as auditions.\nWays out: escape through the empty sections, which are vast, airless in places, and patrolled by nothing but the ship's own systems; release, which Thanos grants to those who will carry a message or a betrayal for him; a deal with a conscript jailer, paid in a promise to carry their family off a conquered world; or an outside break, which means boarding a flagship that can turn its guns on Knowhere.\n\n## HOOKS\n- Thanos invites a party to dinner on the War Deck to make them an offer.\n\n## REGIONAL MAP PLACEMENT\nSanctuary II lies in Knowhere Expanse, on the star map of the Cosmos.",
-    "visualTags": [
-      "void warship",
-      "obsidian hull",
-      "army hangars",
-      "throne command deck",
-      "planet-killer batteries",
-      "captivity cells",
-      "cold cosmic steel",
-      "siege engines",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 11,
-      "max": 56
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 11,
+          "max": 56
         },
-        "imageUrl": "legacy/location_images/db520f83-6c07-4133-9fdf-51bae72162dc.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/db520f83-6c07-4133-9fdf-51bae72162dc.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "War Deck": true,
+          "Prison Hold": true,
+          "Command Dais": true,
+          "Hangar Spine": true,
+          "Engine Cathedral": true,
+          "Sanctuary Hangar Deck": true
+        }
+      },
+      "Order": {
+        "order": 110
       }
-    },
-    "initialKnown": false
+    }
   }
 }

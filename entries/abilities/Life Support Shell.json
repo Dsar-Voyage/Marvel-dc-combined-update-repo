@@ -1,15 +1,24 @@
 {
   "Life Support Shell": {
-    "name": "Life Support Shell",
-    "bonus": 9,
-    "cooldown": 20,
-    "description": "Maintain breathable atmosphere, temperature, pressure, and radiation shielding for the wearer or one carried passenger.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Tech Jacket Bond"
+    "id": "Life Support Shell",
+    "components": {
+      "Ability": {
+        "name": "Life Support Shell",
+        "bonus": 9,
+        "cooldown": 20,
+        "description": "Maintain breathable atmosphere, temperature, pressure, and radiation shielding for the wearer or one carried passenger.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Tech Jacket Bond"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 745
       }
-    ]
+    }
   }
 }

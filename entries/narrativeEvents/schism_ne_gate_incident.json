@@ -1,29 +1,38 @@
 {
   "schism_ne_gate_incident": {
-    "beats": "The Krakoan Schism begins now, on Krakoa. Something has just come through a Krakoan gate that was not supposed to, and Gateway Grove is where it shows: one gate flower stands open when it should be furled, golden pollen still settling, the gate keepers holding the ring around what arrived and nobody yet saying why the gate let it through. In Council Clearing the Quiet Council sits in emergency session, and the island is tense in the specific way Krakoa gets tense: not loudly, but with the weight of a dozen powerful mutants who disagree about something and know better than to say so openly. Exodus is visible on the island, and he does not look like he is waiting for a meeting; he looks like he is waiting for permission he has already decided not to ask for. The default course, as pressure any party present can change: the Council moves to lock the gates and keep the incident quiet, its members give guarded accounts that do not agree, and Exodus treats the breach as proof of the Council's failure, while the gate site still holds the evidence of what came through. The incident is a symptom, and the divide it exposed is older than anyone is admitting.\n\nA mutant hero or X-Men party is on the island, or the gate keepers recall everyone they can reach through the nearest gate as the lockdown falls; it can enter the Council chamber, question members or work the gate site. A villain or Brotherhood-leaning party finds Exodus's people already at the edge of the grove, asking what it saw. A civilian, human envoy or agency party is under its permanent escort near the grove when the flower opens, and becomes a witness the Council would rather keep close.\n\nThe event is complete when what came through the gate has been found or contained and the Council's split over why it was let in has come into the open.",
-    "title": "Through the Gate",
-    "targetTurns": 24,
-    "onCompleteEffects": [
-      {
-        "type": "quest-init",
-        "value": "Gate Politics",
-        "operator": "set"
+    "id": "schism_ne_gate_incident",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "The Krakoan Schism begins now, on Krakoa. Something has just come through a Krakoan gate that was not supposed to, and Gateway Grove is where it shows: one gate flower stands open when it should be furled, golden pollen still settling, the gate keepers holding the ring around what arrived and nobody yet saying why the gate let it through. In Council Clearing the Quiet Council sits in emergency session, and the island is tense in the specific way Krakoa gets tense: not loudly, but with the weight of a dozen powerful mutants who disagree about something and know better than to say so openly. Exodus is visible on the island, and he does not look like he is waiting for a meeting; he looks like he is waiting for permission he has already decided not to ask for. The default course, as pressure any party present can change: the Council moves to lock the gates and keep the incident quiet, its members give guarded accounts that do not agree, and Exodus treats the breach as proof of the Council's failure, while the gate site still holds the evidence of what came through. The incident is a symptom, and the divide it exposed is older than anyone is admitting.\n\nA mutant hero or X-Men party is on the island, or the gate keepers recall everyone they can reach through the nearest gate as the lockdown falls; it can enter the Council chamber, question members or work the gate site. A villain or Brotherhood-leaning party finds Exodus's people already at the edge of the grove, asking what it saw. A civilian, human envoy or agency party is under its permanent escort near the grove when the flower opens, and becomes a witness the Council would rather keep close.\n\nThe event is complete when what came through the gate has been found or contained and the Council's split over why it was let in has come into the open.",
+        "title": "Through the Gate",
+        "targetTurns": 24,
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "value": "Gate Politics",
+            "operator": "set"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Krakoan Schism",
+            "objectiveId": "gate"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Krakoan Schism",
+            "objectiveId": "gate"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Krakoan Schism",
+            "objectiveId": "fracture"
+          }
+        ]
       },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Krakoan Schism",
-        "objectiveId": "gate"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Krakoan Schism",
-        "objectiveId": "gate"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Krakoan Schism",
-        "objectiveId": "fracture"
+      "Template": {},
+      "Order": {
+        "order": 45
       }
-    ]
+    }
   }
 }

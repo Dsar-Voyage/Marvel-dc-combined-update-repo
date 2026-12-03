@@ -1,17 +1,26 @@
 {
   "The Compatibility Event": {
-    "name": "The Compatibility Event",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A scheduled Geldarian compatibility procedure has produced an unexpected response from a living armor system, drawing attention from the Council, Coalition observers, and anyone interested in the technology.",
-    "mainObjective": "Stabilize the compatibility event",
-    "questLocation": "Geldarian Armor Complex",
-    "questStatement": "Resolve the armor compatibility event without allowing the host, suit, or Council to be coerced.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The compatibility event at the Geldarian Armor Complex has reached a settled outcome for the living armor system, and any attempted theft or coercion of it has been addressed."
-    },
-    "questDesignBrief": "The event does not grant Tech Jacket Bond automatically. A player without that Powerset may solve the crisis as an engineer, guard, diplomat, witness, investigator, or incompatible candidate.",
-    "status": "hidden"
+    "id": "The Compatibility Event",
+    "components": {
+      "Quest": {
+        "name": "The Compatibility Event",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A scheduled Geldarian compatibility procedure has produced an unexpected response from a living armor system, drawing attention from the Council, Coalition observers, and anyone interested in the technology.",
+        "mainObjective": "Stabilize the compatibility event",
+        "questLocation": "Geldarian Armor Complex",
+        "questStatement": "Resolve the armor compatibility event without allowing the host, suit, or Council to be coerced.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The compatibility event at the Geldarian Armor Complex has reached a settled outcome for the living armor system, and any attempted theft or coercion of it has been addressed."
+        },
+        "questDesignBrief": "The event does not grant Tech Jacket Bond automatically. A player without that Powerset may solve the crisis as an engineer, guard, diplomat, witness, investigator, or incompatible candidate.",
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 150
+      }
+    }
   }
 }

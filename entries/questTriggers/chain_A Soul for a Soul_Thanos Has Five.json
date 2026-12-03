@@ -1,20 +1,29 @@
 {
   "chain/A Soul for a Soul/Thanos Has Five": {
-    "name": "chain/A Soul for a Soul/Thanos Has Five",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "A Soul for a Soul"
+    "id": "chain/A Soul for a Soul/Thanos Has Five",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/A Soul for a Soul/Thanos Has Five",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "A Soul for a Soul"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Thanos Has Five"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 388
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Thanos Has Five"
-      }
-    ]
+    }
   }
 }

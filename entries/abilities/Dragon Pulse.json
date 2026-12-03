@@ -1,20 +1,29 @@
 {
   "Dragon Pulse": {
-    "name": "Dragon Pulse",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Drive disciplined chi through your body in a punishing surge that cracks guards, steadies breath, and hits far above normal body limits. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Chi Mastery"
+    "id": "Dragon Pulse",
+    "components": {
+      "Ability": {
+        "name": "Dragon Pulse",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Drive disciplined chi through your body in a punishing surge that cracks guards, steadies breath, and hits far above normal body limits. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Chi Mastery"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "brawling"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "brawling"
+      "Template": {},
+      "Order": {
+        "order": 191
       }
-    ]
+    }
   }
 }

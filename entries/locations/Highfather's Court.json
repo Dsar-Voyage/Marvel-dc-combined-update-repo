@@ -1,158 +1,60 @@
 {
   "Highfather's Court": {
-    "x": 0,
-    "y": 0,
-    "name": "Highfather's Court",
-    "areas": {
-      "Source Dais": {
-        "paths": [
-          "Treaty Terrace",
-          "Exchange Memorial"
+    "id": "Highfather's Court",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Highfather's Court",
+        "radius": 1,
+        "region": "Highfather's Mount",
+        "factions": [
+          "New Gods"
         ],
-        "description": "An open throne platform beneath the sky, where the ruler of Highfather's Court governs by moral authority rather than force. The seat has no defences and that is the statement. Shallow steps climb from every side to a bright disc of white stone veined with gold and one plain high-backed chair. Petitioners lower their voices as they climb, though nobody asks them to.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/137e93b3-8869-4fb1-8d10-762ffbb539ba.png"
-          }
-        }
-      },
-      "Treaty Terrace": {
-        "paths": [
-          "Source Dais",
-          "Council of Elders"
+        "basicInfo": "A sovereign and ceremonial seat where divine diplomacy, cosmic strategy, and moral authority are concentrated. Its visible life is shaped by divine order, public serenity, high protocol, philosophical duty, radiant infrastructure, and the unease beneath perfect peace, especially around Outer Stair, Throne Hall, Inner Vault, Sky Terrace.\n\n## LAYOUT\nA source dais with no defenses, a treaty terrace where the Apokolips pact is renewed and grieved over, a council of elders slow to move, and a boom tube terminus monitored constantly.\n\n## WHO IS HERE\nHighfather, elders whose caution has prevented wars and cost lives, council attendants, and a permanent guard on the terminus that never rotates fully.\n\n## ACCESS\nOpen approach. The seat has no defenses and that is the statement.\n\n## WHAT YOU CAN DO HERE\nPetition Highfather. Argue against the elders' caution. Witness a pact renewal. Arrive or depart by boom tube under continuous observation.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThis is New Genesis's seat of government and its connection to Apokolips. Highfather holds the Source Dais. The Boom Tube Terminus is the only sanctioned tube to and from Apokolips and is watched constantly. Orion paces the Treaty Terrace and has threatened to go to Apokolips alone.\n\n## SECRET\nThe pact's original text, kept at the Exchange Memorial, gives Highfather the right to call an exchanged child home if the other side breaks the pact first. Proving Apokolips has broken it would change everything.\n\n## PEOPLE\n- Source Dais: Highfather.\n- Treaty Terrace: Orion.\n- Council of Elders: Bekka and the Elders.\n- Boom Tube Terminus: a permanent guard.\n\n## HOOKS\n- Highfather asks a visitor to bring back proof from Apokolips.\n- Orion tries to open a tube from the Terminus without consent.\n\n## REGIONAL MAP PLACEMENT\nHighfather's Court lies in Highfather's Mount, on the map of New Genesis.",
+        "visualTags": [
+          "high court",
+          "solar banners",
+          "divine throne hall",
+          "open sky bridges",
+          "golden chamber",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Where the pact with Apokolips is discussed, renewed and grieved over. The room remembers what the peace cost and who was exchanged for it. Under a gauze canopy that softens the light, a dark wood table stands between two facing rows of seats on a pale stone terrace. Voices stay low, and the row kept for envoys of the other side is almost always empty.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/4e7851dc-e43b-47e0-8af7-0b4f60266636.png"
-          }
-        }
-      },
-      "Council of Elders": {
-        "paths": [
-          "Treaty Terrace",
-          "Boom Tube Terminus"
-        ],
-        "description": "An advisory gallery of New Genesis's oldest voices, slow to move and difficult to overrule. Their caution has prevented wars and cost lives. Curved white tiers rise under an open arcade that lets gold light through. Elders in pale robes speak softly, and the stone carries every word. An answer comes when they agree, which can take a season.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/3ef1fcbe-da36-46a1-bc50-aaaa4c0ae8ec.png"
-          }
-        }
-      },
-      "Boom Tube Terminus": {
-        "paths": [
-          "Council of Elders",
-          "Petitioner Green"
-        ],
-        "description": "The court's transit anchor, monitored constantly. Everything that arrives from Apokolips arrives here, which is why the guard never rotates out fully. A white stone ring is set in a round platform lined with gold. When a tube opens, a low boom rolls across the court and the ring floods with white light. Guards stand facing the ring, never the court.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/4cfebff1-6cc0-463d-b23d-c3a7f565b1a6.png"
-          }
-        }
-      },
-      "Petitioner Green": {
-        "paths": [
-          "Boom Tube Terminus",
-          "Exchange Memorial"
-        ],
-        "description": "Open ground before the dais where anyone may wait to be heard, with no queue and no priority. Waiting here is comfortable, unrestricted and can last a long time. Bright silver-green lawn and shade trees are crossed by murmuring water channels. Attendants bring cushions unasked. Those who have waited longest drift nearest the dais, though no rule says so.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Exchange Memorial": {
-        "paths": [
-          "Petitioner Green",
-          "Source Dais"
-        ],
-        "description": "A quiet enclosure commemorating the children given under the pact with Apokolips. A low wall of white stone circles a ring of young trees in dappled light, and visitors leave small things along its top: ribbons, carved toys, folded notes. The court's ruler visits. Wind in the leaves is the only sound. What is felt here is not resolved by anything the court decides.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Highfather's Mount",
-    "factions": [
-      "New Gods"
-    ],
-    "basicInfo": "A sovereign and ceremonial seat where divine diplomacy, cosmic strategy, and moral authority are concentrated. Its visible life is shaped by divine order, public serenity, high protocol, philosophical duty, radiant infrastructure, and the unease beneath perfect peace, especially around Outer Stair, Throne Hall, Inner Vault, Sky Terrace.\n\n## LAYOUT\nA source dais with no defenses, a treaty terrace where the Apokolips pact is renewed and grieved over, a council of elders slow to move, and a boom tube terminus monitored constantly.\n\n## WHO IS HERE\nHighfather, elders whose caution has prevented wars and cost lives, council attendants, and a permanent guard on the terminus that never rotates fully.\n\n## ACCESS\nOpen approach. The seat has no defenses and that is the statement.\n\n## WHAT YOU CAN DO HERE\nPetition Highfather. Argue against the elders' caution. Witness a pact renewal. Arrive or depart by boom tube under continuous observation.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThis is New Genesis's seat of government and its connection to Apokolips. Highfather holds the Source Dais. The Boom Tube Terminus is the only sanctioned tube to and from Apokolips and is watched constantly. Orion paces the Treaty Terrace and has threatened to go to Apokolips alone.\n\n## SECRET\nThe pact's original text, kept at the Exchange Memorial, gives Highfather the right to call an exchanged child home if the other side breaks the pact first. Proving Apokolips has broken it would change everything.\n\n## PEOPLE\n- Source Dais: Highfather.\n- Treaty Terrace: Orion.\n- Council of Elders: Bekka and the Elders.\n- Boom Tube Terminus: a permanent guard.\n\n## HOOKS\n- Highfather asks a visitor to bring back proof from Apokolips.\n- Orion tries to open a tube from the Terminus without consent.\n\n## REGIONAL MAP PLACEMENT\nHighfather's Court lies in Highfather's Mount, on the map of New Genesis.",
-    "visualTags": [
-      "high court",
-      "solar banners",
-      "divine throne hall",
-      "open sky bridges",
-      "golden chamber",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 12,
-      "max": 64
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 12,
+          "max": 64
         },
-        "imageUrl": "legacy/location_images/9dfa84a9-96db-4cec-b36c-4bd52b1733ef.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/9dfa84a9-96db-4cec-b36c-4bd52b1733ef.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Source Dais": true,
+          "Treaty Terrace": true,
+          "Council of Elders": true,
+          "Boom Tube Terminus": true,
+          "Petitioner Green": true,
+          "Exchange Memorial": true
+        }
+      },
+      "Order": {
+        "order": 185
       }
-    },
-    "initialKnown": false
+    }
   }
 }

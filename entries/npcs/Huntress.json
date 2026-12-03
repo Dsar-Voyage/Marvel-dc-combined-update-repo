@@ -1,31 +1,39 @@
 {
   "Huntress": {
-    "name": "Huntress",
-    "tier": "strong",
-    "type": "Human",
-    "level": 22,
-    "gender": "female",
-    "faction": "Birds of Prey",
-    "abilities": [
-      "Crossbow: Silent bolts from cover at medium range; slow reload.",
-      "\nFighting style: Opens with bolts from above, then drops into close combat."
-    ],
-    "basicInfo": "Huntress: dark purple-and-black suit, crossbow at the hip, mask narrowing to a point at the brow. Stands ready in a way that doesn't relax even mid-conversation.\nHuntress is a crossbow vigilante who hunts Gotham's mob families. This week she is working Crime Alley.\nSpeaking Style: Dry, clipped, a little Italian in the vowels; very quiet when angry.\nOrdinary Day: Watching mob fronts from rooftops.",
-    "detailType": "detailed",
-    "hiddenInfo": "Identity: Huntress (Helena Bertinelli), sole survivor of a Gotham mob family murdered when she was a girl, raised in Sicily and trained for revenge. Knows: Batgirl, Black Canary, Batman, Renee Montoya. As Helena Bertinelli she teaches school and goes to Mass.\nWants now: Trace the Crime Alley guns to the family selling them.\nHides: She would kill if Black Canary were not watching.\nLeverage: Children caught in mob violence.\nConnections: Black Canary, her Birds of Prey leader; Batgirl, who recruited her; Batman, who distrusts her; Renee Montoya, a case partner; Black Mask, a target.\nAT THE TABLE: No powers; an expert crossbow shot and a hard martial artist.",
-    "immunities": [],
-    "properName": "Helena Bertinelli",
-    "currentArea": "Clock Tower",
-    "personality": [
-      "Avenger: Shadows a mob accountant a week for one name.",
-      "Too far: Puts a bolt through a fleeing gunman's leg unwarned."
-    ],
-    "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/713a01ff-08fb-4cf3-9e8a-fd5f96743e87.png",
-    "resistances": [],
-    "currentLocation": "Gotham City",
-    "vulnerabilities": [],
-    "voiceTag": "female cynical monotone",
-    "initialRelationship": 20,
-    "successBonus": 25
+    "id": "Huntress",
+    "components": {
+      "NPC": {
+        "name": "Huntress",
+        "tier": "strong",
+        "type": "Human",
+        "level": 22,
+        "gender": "female",
+        "faction": "Birds of Prey",
+        "abilities": [
+          "Crossbow: Silent bolts from cover at medium range; slow reload.",
+          "\nFighting style: Opens with bolts from above, then drops into close combat."
+        ],
+        "basicInfo": "Huntress: dark purple-and-black suit, crossbow at the hip, mask narrowing to a point at the brow. Stands ready in a way that doesn't relax even mid-conversation.\nHuntress is a crossbow vigilante who hunts Gotham's mob families. This week she is working Crime Alley.\nSpeaking Style: Dry, clipped, a little Italian in the vowels; very quiet when angry.\nOrdinary Day: Watching mob fronts from rooftops.",
+        "detailType": "detailed",
+        "hiddenInfo": "Identity: Huntress (Helena Bertinelli), sole survivor of a Gotham mob family murdered when she was a girl, raised in Sicily and trained for revenge. Knows: Batgirl, Black Canary, Batman, Renee Montoya. As Helena Bertinelli she teaches school and goes to Mass.\nWants now: Trace the Crime Alley guns to the family selling them.\nHides: She would kill if Black Canary were not watching.\nLeverage: Children caught in mob violence.\nConnections: Black Canary, her Birds of Prey leader; Batgirl, who recruited her; Batman, who distrusts her; Renee Montoya, a case partner; Black Mask, a target.\nAT THE TABLE: No powers; an expert crossbow shot and a hard martial artist.",
+        "immunities": [],
+        "properName": "Helena Bertinelli",
+        "currentArea": "Clock Tower",
+        "personality": [
+          "Avenger: Shadows a mob accountant a week for one name.",
+          "Too far: Puts a bolt through a fleeing gunman's leg unwarned."
+        ],
+        "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/713a01ff-08fb-4cf3-9e8a-fd5f96743e87.png",
+        "resistances": [],
+        "currentLocation": "Gotham City",
+        "vulnerabilities": [],
+        "voiceTag": "female cynical monotone",
+        "initialRelationship": 20,
+        "successBonus": 25
+      },
+      "Order": {
+        "order": 284
+      }
+    }
   }
 }

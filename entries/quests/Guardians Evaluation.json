@@ -1,16 +1,25 @@
 {
   "Guardians Evaluation": {
-    "name": "Guardians Evaluation",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The Guardians of the Globe are holding a heavily screened evaluation for new and reserve members.",
-    "mainObjective": "Finish the Guardians tryout",
-    "questLocation": "Guardians of the Globe Headquarters",
-    "questStatement": "Complete the Guardians evaluation and earn a clear decision about your place on the team.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The Guardians of the Globe tryout has concluded and the player has been given their outcome — full, provisional, reserve, referral, or rejection."
-    },
-    "status": "hidden"
+    "id": "Guardians Evaluation",
+    "components": {
+      "Quest": {
+        "name": "Guardians Evaluation",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The Guardians of the Globe are holding a heavily screened evaluation for new and reserve members.",
+        "mainObjective": "Finish the Guardians tryout",
+        "questLocation": "Guardians of the Globe Headquarters",
+        "questStatement": "Complete the Guardians evaluation and earn a clear decision about your place on the team.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The Guardians of the Globe tryout has concluded and the player has been given their outcome — full, provisional, reserve, referral, or rejection."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 101
+      }
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "chain/Thanos at the Door/Xandarian Distress": {
-    "name": "chain/Thanos at the Door/Xandarian Distress",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Thanos at the Door"
+    "id": "chain/Thanos at the Door/Xandarian Distress",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Thanos at the Door/Xandarian Distress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Thanos at the Door"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Xandarian Distress"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 382
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Xandarian Distress"
-      }
-    ]
+    }
   }
 }

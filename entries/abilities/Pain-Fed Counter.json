@@ -1,15 +1,24 @@
 {
   "Pain-Fed Counter": {
-    "name": "Pain-Fed Counter",
-    "bonus": 11,
-    "cooldown": 20,
-    "description": "Continue through a damaging exchange long enough to answer with a brutal close-range counter. The user still suffers the injury; pain tolerance is not damage immunity. Damage type: slashing.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Weapon X Survival Method"
+    "id": "Pain-Fed Counter",
+    "components": {
+      "Ability": {
+        "name": "Pain-Fed Counter",
+        "bonus": 11,
+        "cooldown": 20,
+        "description": "Continue through a damaging exchange long enough to answer with a brutal close-range counter. The user still suffers the injury; pain tolerance is not damage immunity. Damage type: slashing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Weapon X Survival Method"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 579
       }
-    ]
+    }
   }
 }

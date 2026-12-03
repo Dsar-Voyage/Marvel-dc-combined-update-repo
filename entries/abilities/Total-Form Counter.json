@@ -1,20 +1,29 @@
 {
   "Total-Form Counter": {
-    "name": "Total-Form Counter",
-    "bonus": 13,
-    "cooldown": 20,
-    "description": "Reshape several body regions in one controlled defensive sequence—flattening an impact zone, extending a countering limb, and relocating vulnerable anatomy. Concentration and biological limits apply.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Martian Morph Combat"
+    "id": "Total-Form Counter",
+    "components": {
+      "Ability": {
+        "name": "Total-Form Counter",
+        "bonus": 13,
+        "cooldown": 20,
+        "description": "Reshape several body regions in one controlled defensive sequence—flattening an impact zone, extending a countering limb, and relocating vulnerable anatomy. Concentration and biological limits apply.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Martian Morph Combat"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Shapeshifting"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Shapeshifting"
+      "Template": {},
+      "Order": {
+        "order": 781
       }
-    ]
+    }
   }
 }

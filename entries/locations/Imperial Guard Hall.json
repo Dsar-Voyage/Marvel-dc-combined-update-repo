@@ -1,158 +1,60 @@
 {
   "Imperial Guard Hall": {
-    "x": 0,
-    "y": 0,
-    "name": "Imperial Guard Hall",
-    "areas": {
-      "Honor Hall": {
-        "paths": [
-          "Succession Trials",
-          "Fallen Standards"
+    "id": "Imperial Guard Hall",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Imperial Guard Hall",
+        "radius": 1,
+        "region": "Imperial Guard Citadel Heights",
+        "factions": [
+          "Imperial Guard"
         ],
-        "description": "Displays of Imperial Guard members who died in service, arranged so the current roster passes them daily. Life-size statues stand in niches down a long polished gallery, lit by narrow shafts from above, and footsteps ring at every change of watch. Members touch the plinth of their title's last holder as they pass, and those plinths are worn bright.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/1b551b66-015c-4784-892b-e57131d739d8.png"
-          }
-        }
-      },
-      "Succession Trials": {
-        "paths": [
-          "Honor Hall",
-          "Praetor Quarters"
+        "basicInfo": "A prestigious command and barracks complex for the empire's elite super-powered defenders. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Reception Hall, Operations Core, Archive Vault, Transit Bay.\n\n## LAYOUT\nAn honor hall the current roster passes daily, succession trial chambers where a fallen member's title is contested lethally often enough to matter, praetor quarters within sight of each other, and a loyalty assay.\n\n## WHO IS HERE\nImperial Guard members, candidates for vacant titles, and assay staff running tests everyone knows in advance and passes anyway.\n\n## ACCESS\nGuard standing or summons. The hall is not a public building.\n\n## WHAT YOU CAN DO HERE\nContest a title. Pass an assay whose result is predetermined and whose point is submission. Read the honor hall. Discover a praetor whose loyalty is to the seat rather than whoever holds it.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Hall reinforces loyalty because the empire needs its icons to believe in themselves first. With the succession unresolved, every Guard member knows that loyalty to the throne may soon mean choosing a sister.\n\n## SECRET\nOne Guard member failed the Loyalty Assay last cycle, and the failure was erased from the record. Smasher saw it and has told no one.\n\n## PEOPLE\nPraetor Quarters: Gladiator, Praetor, strong as his confidence and loyal to whoever sits the throne. Loyalty Assay: Smasher (Izzy Kane), the Guard's human member, watching. Succession Trials: candidates for vacant titles. Fallen Standards: keepers of dead members' banners.\n\n## HOOKS\n- A vacant title is contested, and the challenger is backed by Deathbird.\n\n## REGIONAL MAP PLACEMENT\nImperial Guard Hall lies in Imperial Guard Citadel Heights, on the map of Chandilar.",
+        "visualTags": [
+          "elite barracks",
+          "honor hall",
+          "training vaults",
+          "imperial insignia",
+          "command tiers",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Chambers where a fallen Guard member's title and role are contested by candidates. The trials are lethal often enough to matter. Each is a circle of scarred stone under observation tiers, sealed by an energy barrier that rises with a sharp snap. Spectators are few and senior. Floor repairs are left unpolished, so old scars can be told from new.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/98ccc0e8-f054-4d42-adb2-f79692ad8d00.png"
-          }
-        }
-      },
-      "Praetor Quarters": {
-        "paths": [
-          "Succession Trials",
-          "Loyalty Assay"
-        ],
-        "description": "Housing for the Guard's senior members, positioned within reach of the throne and within sight of each other. The suites rise in tiers around an open shaft, every balcony facing inward and every door marked with insignia. Wingbeats and voices cross the shaft day and night. Balcony doors stay open by custom, and a closed one is remarked on.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/de93f9d7-6cad-4620-9343-1ed7c1888fc8.png"
-          }
-        }
-      },
-      "Loyalty Assay": {
-        "paths": [
-          "Praetor Quarters",
-          "Training Amphitheatre"
-        ],
-        "description": "Where Guard members' allegiance is periodically tested. The tests are known in advance and are passed anyway, which is the point. The assay room is bare and white, with one seat facing a panel of examiners under a scanning arch. Examiners read the same questions in the same order, in level voices. That order has not changed in living memory.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/b5cbb440-7e76-4982-8d27-af532226e7a0.png"
-          }
-        }
-      },
-      "Training Amphitheatre": {
-        "paths": [
-          "Loyalty Assay",
-          "Fallen Standards"
-        ],
-        "description": "Guard members drill publicly, watched by nobility assessing the roster's current strength. Performance here affects succession claims elsewhere. The oval floor lies scorched and pitted under open sky, ringed by tiered seats, perches and flight hoops. Impacts boom and the galleries murmur. The oldest houses have held the shaded seats for generations.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Fallen Standards": {
-        "paths": [
-          "Training Amphitheatre",
-          "Honor Hall"
-        ],
-        "description": "A hall of banners belonging to titles currently unheld, awaiting the next holder. Some have hung a very long time and their absence is noted at court. Faded unevenly, the banners hang in a long row over empty stands and stir in the draught from the clerestory. Keepers mend each one on a fixed rota, the oldest most carefully.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Imperial Guard Citadel Heights",
-    "factions": [
-      "Imperial Guard"
-    ],
-    "basicInfo": "A prestigious command and barracks complex for the empire's elite super-powered defenders. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Reception Hall, Operations Core, Archive Vault, Transit Bay.\n\n## LAYOUT\nAn honor hall the current roster passes daily, succession trial chambers where a fallen member's title is contested lethally often enough to matter, praetor quarters within sight of each other, and a loyalty assay.\n\n## WHO IS HERE\nImperial Guard members, candidates for vacant titles, and assay staff running tests everyone knows in advance and passes anyway.\n\n## ACCESS\nGuard standing or summons. The hall is not a public building.\n\n## WHAT YOU CAN DO HERE\nContest a title. Pass an assay whose result is predetermined and whose point is submission. Read the honor hall. Discover a praetor whose loyalty is to the seat rather than whoever holds it.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Hall reinforces loyalty because the empire needs its icons to believe in themselves first. With the succession unresolved, every Guard member knows that loyalty to the throne may soon mean choosing a sister.\n\n## SECRET\nOne Guard member failed the Loyalty Assay last cycle, and the failure was erased from the record. Smasher saw it and has told no one.\n\n## PEOPLE\nPraetor Quarters: Gladiator, Praetor, strong as his confidence and loyal to whoever sits the throne. Loyalty Assay: Smasher (Izzy Kane), the Guard's human member, watching. Succession Trials: candidates for vacant titles. Fallen Standards: keepers of dead members' banners.\n\n## HOOKS\n- A vacant title is contested, and the challenger is backed by Deathbird.\n\n## REGIONAL MAP PLACEMENT\nImperial Guard Hall lies in Imperial Guard Citadel Heights, on the map of Chandilar.",
-    "visualTags": [
-      "elite barracks",
-      "honor hall",
-      "training vaults",
-      "imperial insignia",
-      "command tiers",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 9,
-      "max": 53
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 9,
+          "max": 53
         },
-        "imageUrl": "legacy/location_images/281f9df0-6cdc-453a-b420-3823fec51b88.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/281f9df0-6cdc-453a-b420-3823fec51b88.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Honor Hall": true,
+          "Succession Trials": true,
+          "Praetor Quarters": true,
+          "Loyalty Assay": true,
+          "Training Amphitheatre": true,
+          "Fallen Standards": true
+        }
+      },
+      "Order": {
+        "order": 194
       }
-    },
-    "initialKnown": false
+    }
   }
 }

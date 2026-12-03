@@ -1,28 +1,37 @@
 {
   "Pace: derive action": {
-    "name": "Pace: derive action",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "paceReady",
-        "operator": "equals",
-        "value": true
+    "id": "Pace: derive action",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Pace: derive action",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "paceReady",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "equals",
+            "value": "action"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "knockOK",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "equals",
-        "value": "action"
+      "Template": {},
+      "Order": {
+        "order": 95
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "knockOK",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

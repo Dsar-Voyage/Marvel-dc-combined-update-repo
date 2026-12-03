@@ -1,20 +1,29 @@
 {
   "chain/Metropolis Source Burn/The Blackmail Package": {
-    "name": "chain/Metropolis Source Burn/The Blackmail Package",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Metropolis Source Burn"
+    "id": "chain/Metropolis Source Burn/The Blackmail Package",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Metropolis Source Burn/The Blackmail Package",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Metropolis Source Burn"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Blackmail Package"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 396
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Blackmail Package"
-      }
-    ]
+    }
   }
 }

@@ -1,30 +1,39 @@
 {
   "iw_ne_after_the_war": {
-    "beats": "The Infinity War is over and the universe is counting, in New York, in Wakanda and wherever those who fought it come to rest. They are present for the accounting: a memorial forming without anyone organizing it, a list of names being read somewhere, the first meal after that tastes like survival. If the snap happened, the aftermath is doubled: two populations five years apart learning to share one world again, reunions still happening in doorways, and empty chairs that stopped being temporary. Someone they fought beside is different now, and lets it show. No new threat intrudes. The scene is about weight landing: what it cost, who carried it, and the specific quiet of a world that gets to continue. The default course, as pressure that can be changed: the memorial grows, the names are read to the end, and someone asks those present to speak, to stay, or to help with what tomorrow needs, and how they answer is theirs.\n\nWherever they are, a memorial is forming there too. A hero or team party is among the witnesses and the faces people look to. An agency or government party holds the lists and has to read them. A civilian or street-level party is in the crowd at the memorial or at a doorway reunion. A cosmic party counts its own dead from Xandar and Knowhere. A villain party counts losses too, whatever it says aloud.\n\nThe event is complete when the names of the war's dead have been read and those present have made their first plans for the days after the war.",
-    "title": "After the War",
-    "targetTurns": 8,
-    "onCompleteEffects": [
-      {
-        "key": "iw_ne_after_the_warDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
+    "id": "iw_ne_after_the_war",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "The Infinity War is over and the universe is counting, in New York, in Wakanda and wherever those who fought it come to rest. They are present for the accounting: a memorial forming without anyone organizing it, a list of names being read somewhere, the first meal after that tastes like survival. If the snap happened, the aftermath is doubled: two populations five years apart learning to share one world again, reunions still happening in doorways, and empty chairs that stopped being temporary. Someone they fought beside is different now, and lets it show. No new threat intrudes. The scene is about weight landing: what it cost, who carried it, and the specific quiet of a world that gets to continue. The default course, as pressure that can be changed: the memorial grows, the names are read to the end, and someone asks those present to speak, to stay, or to help with what tomorrow needs, and how they answer is theirs.\n\nWherever they are, a memorial is forming there too. A hero or team party is among the witnesses and the faces people look to. An agency or government party holds the lists and has to read them. A civilian or street-level party is in the crowd at the memorial or at a doorway reunion. A cosmic party counts its own dead from Xandar and Knowhere. A villain party counts losses too, whatever it says aloud.\n\nThe event is complete when the names of the war's dead have been read and those present have made their first plans for the days after the war.",
+        "title": "After the War",
+        "targetTurns": 8,
+        "onCompleteEffects": [
+          {
+            "key": "iw_ne_after_the_warDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "The war is counted. Return to the people and places waiting on you.",
+            "source": "objective"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Infinity War",
+            "objectiveId": "accounting"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Infinity War",
+            "objectiveId": "accounting"
+          }
+        ]
       },
-      {
-        "type": "party-next-step-set",
-        "text": "The war is counted. Return to the people and places waiting on you.",
-        "source": "objective"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Infinity War",
-        "objectiveId": "accounting"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Infinity War",
-        "objectiveId": "accounting"
+      "Template": {},
+      "Order": {
+        "order": 24
       }
-    ]
+    }
   }
 }

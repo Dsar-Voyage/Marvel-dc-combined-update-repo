@@ -1,25 +1,34 @@
 {
   "Layered Sense": {
-    "name": "Layered Sense",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Spider-sense is threat anticipation through danger proximity; Enhanced Senses is environmental information mapping through physical channels. Both systems detect threats through different mechanisms simultaneously — one through near-precognitive spatial awareness, one through scent, sound, heat, and motion data. Something hiding from one layer is almost certainly visible to the other. Defeating Layered Sense requires blocking spatial threat awareness AND suppressing all physical sensory channels at the same time — essentially demanding perfect concealment and psychic shielding simultaneously, which is a genuinely demanding combination to sustain.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Enhanced Senses"
+    "id": "Layered Sense",
+    "components": {
+      "Ability": {
+        "name": "Layered Sense",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Spider-sense is threat anticipation through danger proximity; Enhanced Senses is environmental information mapping through physical channels. Both systems detect threats through different mechanisms simultaneously — one through near-precognitive spatial awareness, one through scent, sound, heat, and motion data. Something hiding from one layer is almost certainly visible to the other. Defeating Layered Sense requires blocking spatial threat awareness AND suppressing all physical sensory channels at the same time — essentially demanding perfect concealment and psychic shielding simultaneously, which is a genuinely demanding combination to sustain.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Enhanced Senses"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Spider Physiology"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "investigation"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Spider Physiology"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "investigation"
+      "Template": {},
+      "Order": {
+        "order": 304
       }
-    ]
+    }
   }
 }

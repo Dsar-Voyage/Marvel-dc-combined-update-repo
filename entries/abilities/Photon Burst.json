@@ -1,15 +1,24 @@
 {
   "Photon Burst": {
-    "name": "Photon Burst",
-    "bonus": 10,
-    "cooldown": 14,
-    "description": "Channel photon energy into a brief repositioning burst — not sustained flight. Useful for closing distance, breaking from a grapple, or escaping an encirclement. Short cooldown. Leaves a visible afterimage at the departure point for a brief moment.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Light Control"
+    "id": "Photon Burst",
+    "components": {
+      "Ability": {
+        "name": "Photon Burst",
+        "bonus": 10,
+        "cooldown": 14,
+        "description": "Channel photon energy into a brief repositioning burst — not sustained flight. Useful for closing distance, breaking from a grapple, or escaping an encirclement. Short cooldown. Leaves a visible afterimage at the departure point for a brief moment.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Light Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 221
       }
-    ]
+    }
   }
 }

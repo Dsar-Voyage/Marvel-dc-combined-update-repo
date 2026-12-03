@@ -1,23 +1,32 @@
 {
   "Power Stone": {
-    "name": "Power Stone",
-    "slot": "Accessory",
-    "bonuses": [
-      {
-        "type": "resource",
-        "value": 20,
-        "variable": "energy"
+    "id": "Power Stone",
+    "components": {
+      "ItemDefinition": {
+        "name": "Power Stone",
+        "slot": "Accessory",
+        "bonuses": [
+          {
+            "type": "resource",
+            "value": 20,
+            "variable": "energy"
+          },
+          {
+            "type": "resource",
+            "value": 10,
+            "variable": "stamina"
+          }
+        ],
+        "category": "Accessory",
+        "description": "🔴 Mythical · One of the six Infinity Stones. The Power Stone is raw amplified force — it multiplies the physical strength, energy output, and destructive capacity of the wielder to cosmic levels. Without a protective housing or considerable innate durability, holding the Power Stone directly destroys the bearer's body. Even with protection, the amplification is destabilizing — output at this scale is difficult to aim and collateral damage becomes almost unavoidable. The stone makes the wielder dramatically more powerful and dramatically more dangerous to everything nearby. The stone cannot be acquired through ordinary play. Its energy signature is detectable across star systems.",
+        "mediaContent": "",
+        "tier": "mythical",
+        "estimatedValue": 5400000
       },
-      {
-        "type": "resource",
-        "value": 10,
-        "variable": "stamina"
+      "Template": {},
+      "Order": {
+        "order": 25
       }
-    ],
-    "category": "Accessory",
-    "description": "🔴 Mythical · One of the six Infinity Stones. The Power Stone is raw amplified force — it multiplies the physical strength, energy output, and destructive capacity of the wielder to cosmic levels. Without a protective housing or considerable innate durability, holding the Power Stone directly destroys the bearer's body. Even with protection, the amplification is destabilizing — output at this scale is difficult to aim and collateral damage becomes almost unavoidable. The stone makes the wielder dramatically more powerful and dramatically more dangerous to everything nearby. The stone cannot be acquired through ordinary play. Its energy signature is detectable across star systems.",
-    "mediaContent": "",
-    "tier": "mythical",
-    "estimatedValue": 5400000
+    }
   }
 }

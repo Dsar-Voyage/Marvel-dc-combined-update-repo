@@ -1,25 +1,34 @@
 {
   "Offer note: Make It Ours": {
-    "name": "Offer note: Make It Ours",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Make It Ours",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Make It Ours",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Make It Ours",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Make It Ours",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the party's new base stands empty around them now: no reliable power, no security, nothing that makes it theirs yet. The work is right here. Let the player decide what to build first and how to pay for it."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 680
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the party's new base stands empty around them now: no reliable power, no security, nothing that makes it theirs yet. The work is right here. Let the player decide what to build first and how to pay for it."
-      }
-    ]
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "hub/The Viltrumite War/Hold Earth": {
-    "name": "hub/The Viltrumite War/Hold Earth",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Hold Earth"
-      }
-    ],
-    "effects": [
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Viltrumite War",
-        "objectiveId": "earth"
+    "id": "hub/The Viltrumite War/Hold Earth",
+    "components": {
+      "QuestTrigger": {
+        "name": "hub/The Viltrumite War/Hold Earth",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Hold Earth"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Viltrumite War",
+            "objectiveId": "earth"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Viltrumite War",
+            "objectiveId": "earth"
+          }
+        ]
       },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Viltrumite War",
-        "objectiveId": "earth"
+      "Template": {},
+      "Order": {
+        "order": 415
       }
-    ]
+    }
   }
 }

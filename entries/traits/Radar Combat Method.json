@@ -1,42 +1,51 @@
 {
   "Radar Combat Method": {
-    "name": "Radar Combat Method",
-    "skills": [
-      {
-        "skill": "martial_arts",
-        "modifier": 8
+    "id": "Radar Combat Method",
+    "components": {
+      "Trait": {
+        "name": "Radar Combat Method",
+        "skills": [
+          {
+            "skill": "martial_arts",
+            "modifier": 8
+          },
+          {
+            "skill": "perception",
+            "modifier": 5
+          },
+          {
+            "skill": "acrobatics",
+            "modifier": 5
+          },
+          {
+            "skill": "investigation",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Echo-Step Counter"
+        ],
+        "resources": [],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "intellect"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "📡 Close-quarters fighting guided by sound, vibration, moving air, spatial memory and ricochet awareness, letting the fighter work without leaning entirely on sight. Trained awareness, not a radar sense.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "Narrate precise spatial awareness rather than magical certainty. Loud chaos, vacuum, sensory overload, unfamiliar acoustics, and deliberate masking can all interfere. The discipline does not grant blindness, radar sense, or enhanced hearing."
       },
-      {
-        "skill": "perception",
-        "modifier": 5
-      },
-      {
-        "skill": "acrobatics",
-        "modifier": 5
-      },
-      {
-        "skill": "investigation",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 711
       }
-    ],
-    "abilities": [
-      "Echo-Step Counter"
-    ],
-    "resources": [],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "intellect"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "📡 Close-quarters fighting guided by sound, vibration, moving air, spatial memory and ricochet awareness, letting the fighter work without leaning entirely on sight. Trained awareness, not a radar sense.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "Narrate precise spatial awareness rather than magical certainty. Loud chaos, vacuum, sensory overload, unfamiliar acoustics, and deliberate masking can all interfere. The discipline does not grant blindness, radar sense, or enhanced hearing."
+    }
   }
 }

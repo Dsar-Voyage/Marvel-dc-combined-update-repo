@@ -1,25 +1,34 @@
 {
   "Perfect Infiltration Layer": {
-    "name": "Perfect Infiltration Layer",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Overlay Skrull shapeshifting with illusion to cover the biological tells that scanners, psionic sense, or careful observation can detect through pure physical mimicry. The illusion handles sensory channels the body cannot physically replicate. Costs more than either alone; stress, injury, or psychic pressure typically collapses the illusion layer first.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Skrull"
+    "id": "Perfect Infiltration Layer",
+    "components": {
+      "Ability": {
+        "name": "Perfect Infiltration Layer",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Overlay Skrull shapeshifting with illusion to cover the biological tells that scanners, psionic sense, or careful observation can detect through pure physical mimicry. The illusion handles sensory channels the body cannot physically replicate. Costs more than either alone; stress, injury, or psychic pressure typically collapses the illusion layer first.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "a0BtkTTz"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Illusion Weaving"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "deception"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Illusion Weaving"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "deception"
+      "Template": {},
+      "Order": {
+        "order": 1090
       }
-    ]
+    }
   }
 }

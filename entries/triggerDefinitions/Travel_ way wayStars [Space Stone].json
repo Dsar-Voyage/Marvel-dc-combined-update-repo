@@ -1,22 +1,31 @@
 {
   "Travel: way wayStars [Space Stone]": {
-    "name": "Travel: way wayStars [Space Stone]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "player-item",
-        "item": "Space Stone",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "Travel: way wayStars [Space Stone]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: way wayStars [Space Stone]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "player-item",
+            "item": "Space Stone",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "wayStars",
+            "operator": "set",
+            "value": true
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 906
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "wayStars",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

@@ -1,0 +1,27 @@
+{
+  "feQmsxbl": {
+    "id": "feQmsxbl",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/Close the Case",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The investigation into the player's operations in New York City is closed: the case is dead, stalled, or redirected onto someone else, and the investigating party has moved off the player."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Close the Case"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 126
+      }
+    }
+  }
+}

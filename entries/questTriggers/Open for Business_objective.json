@@ -1,24 +1,33 @@
 {
   "Open for Business_objective": {
-    "name": "Open for Business_objective",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Open for Business",
-        "operator": "equals",
-        "value": "accepted"
+    "id": "Open for Business_objective",
+    "components": {
+      "QuestTrigger": {
+        "name": "Open for Business_objective",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Open for Business",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "story",
+            "query": "A job, plea or lead that reached the party at or through their base (a visitor at the door, a message, a call, a scanner hit or a contact's referral) has a clear result on screen: the job done or refused, the person helped or turned away, the signal traced. Not when the lead has only arrived or is still being discussed."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Open for Business"
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "A job, plea or lead that reached the party at or through their base (a visitor at the door, a message, a call, a scanner hit or a contact's referral) has a clear result on screen: the job done or refused, the person helped or turned away, the signal traced. Not when the lead has only arrived or is still being discussed."
+      "Template": {},
+      "Order": {
+        "order": 340
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-progress",
-        "questId": "Open for Business"
-      }
-    ]
+    }
   }
 }

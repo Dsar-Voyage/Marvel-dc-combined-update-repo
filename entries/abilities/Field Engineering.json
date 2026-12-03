@@ -1,15 +1,24 @@
 {
   "Field Engineering": {
-    "name": "Field Engineering",
-    "bonus": 9,
-    "cooldown": 18,
-    "description": "Improvise functional technology or meaningfully modify existing equipment using available materials and tools. Create a temporary gadget, jury-rig a device for a new purpose, or repair a system in the field under pressure. The result is functional but temporary — it works for the scene and then degrades. Cannot replicate high-tier technology from scratch; works within what the environment provides.",
-    "requirements": [
-      {
-        "type": "skill",
-        "amount": 30,
-        "variable": "science"
+    "id": "Field Engineering",
+    "components": {
+      "Ability": {
+        "name": "Field Engineering",
+        "bonus": 9,
+        "cooldown": 18,
+        "description": "Improvise functional technology or meaningfully modify existing equipment using available materials and tools. Create a temporary gadget, jury-rig a device for a new purpose, or repair a system in the field under pressure. The result is functional but temporary — it works for the scene and then degrades. Cannot replicate high-tier technology from scratch; works within what the environment provides.",
+        "requirements": [
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "science"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 647
       }
-    ]
+    }
   }
 }

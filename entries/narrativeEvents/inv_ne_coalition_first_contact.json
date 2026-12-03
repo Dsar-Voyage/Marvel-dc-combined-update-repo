@@ -1,14 +1,23 @@
 {
   "inv_ne_coalition_first_contact": {
-    "beats": "Allen the Alien sets down on Earth now for an official Coalition of Planets diplomatic visit, the first public acknowledgment that an interstellar governing body exists and considers Earth important enough to talk to on the record. The scene is the arrival itself, at the intersection where the ship touches down and the blocks around it. Public reaction ranges from wonder to terror to opportunism, and the ranges are geographic: the intersection is euphoric, the block over is on fire, the campus down the road is holding a rally that started before the ship touched. Governments scramble to control the narrative, most of them badly. The hero community is split between welcoming an ally and suspecting an agenda, and the split cuts across teams. Allen is cheerful, open, running on the wrong tea, and genuinely trying to help, which somehow makes everything more complicated. Unless someone changes it, the fire on the next block spreads and the official greeting turns into a standoff.\n\nEvery role the arrival supports is in play: a designated liaison, a hero on perimeter, a journalist with credentials, a civilian at the wrong intersection when the ship set down, a Coalition observer already in-country before Allen landed. An agency or government party is the one trying to control the narrative. A party elsewhere sees the ship come down over the city and chooses whether to go; if it does, it reaches the perimeter or the crowd before Allen has finished his first greeting.\n\nThe event is complete when the first-contact scene has stabilised and Allen has formed a first impression of the people who met him that he will remember them by.",
-    "title": "Coalition First Contact",
-    "targetTurns": 24,
-    "onCompleteEffects": [
-      {
-        "type": "quest-init",
-        "value": "Coalition Status Report",
-        "operator": "set"
+    "id": "inv_ne_coalition_first_contact",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "Allen the Alien sets down on Earth now for an official Coalition of Planets diplomatic visit, the first public acknowledgment that an interstellar governing body exists and considers Earth important enough to talk to on the record. The scene is the arrival itself, at the intersection where the ship touches down and the blocks around it. Public reaction ranges from wonder to terror to opportunism, and the ranges are geographic: the intersection is euphoric, the block over is on fire, the campus down the road is holding a rally that started before the ship touched. Governments scramble to control the narrative, most of them badly. The hero community is split between welcoming an ally and suspecting an agenda, and the split cuts across teams. Allen is cheerful, open, running on the wrong tea, and genuinely trying to help, which somehow makes everything more complicated. Unless someone changes it, the fire on the next block spreads and the official greeting turns into a standoff.\n\nEvery role the arrival supports is in play: a designated liaison, a hero on perimeter, a journalist with credentials, a civilian at the wrong intersection when the ship set down, a Coalition observer already in-country before Allen landed. An agency or government party is the one trying to control the narrative. A party elsewhere sees the ship come down over the city and chooses whether to go; if it does, it reaches the perimeter or the crowd before Allen has finished his first greeting.\n\nThe event is complete when the first-contact scene has stabilised and Allen has formed a first impression of the people who met him that he will remember them by.",
+        "title": "Coalition First Contact",
+        "targetTurns": 24,
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "value": "Coalition Status Report",
+            "operator": "set"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 66
       }
-    ]
+    }
   }
 }

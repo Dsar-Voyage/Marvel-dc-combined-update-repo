@@ -1,16 +1,25 @@
 {
   "Recovery Run": {
-    "name": "Recovery Run",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "One of the bottled zones has a narrow recovery option the briefing team has not fully closed on. There is a theoretical window to access the bottling relay before the ship fully integrates the collection — it requires getting to the relay node feeding that specific zone. The people inside are still alive in stasis. The relay data also contains the full collection queue.",
-    "mainObjective": "Access the Brainiac collection relay and attempt recovery of the bottled zone or intelligence on the collection queue",
-    "questLocation": "Metropolis",
-    "questStatement": "Access the Brainiac collection relay for the targeted zone and attempt either to recover the containment device or pull intelligence on how many additional locations are queued.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The relay run is over: the bottled zone was recovered, or intelligence on the collection queue extracted, or the window closed with neither."
-    },
-    "status": "hidden"
+    "id": "Recovery Run",
+    "components": {
+      "Quest": {
+        "name": "Recovery Run",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "One of the bottled zones has a narrow recovery option the briefing team has not fully closed on. There is a theoretical window to access the bottling relay before the ship fully integrates the collection — it requires getting to the relay node feeding that specific zone. The people inside are still alive in stasis. The relay data also contains the full collection queue.",
+        "mainObjective": "Access the Brainiac collection relay and attempt recovery of the bottled zone or intelligence on the collection queue",
+        "questLocation": "Metropolis",
+        "questStatement": "Access the Brainiac collection relay for the targeted zone and attempt either to recover the containment device or pull intelligence on how many additional locations are queued.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The relay run is over: the bottled zone was recovered, or intelligence on the collection queue extracted, or the window closed with neither."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 8
+      }
+    }
   }
 }

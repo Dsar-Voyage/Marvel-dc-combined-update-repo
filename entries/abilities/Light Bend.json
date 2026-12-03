@@ -1,15 +1,24 @@
 {
   "Light Bend": {
-    "name": "Light Bend",
-    "bonus": 9,
-    "cooldown": 16,
-    "description": "Redirect light around a target to generate localized invisibility, deflect incoming energy attacks, or produce optical illusions. Sustained use costs focus. More effective in well-lit environments. Physical contact with the concealed target breaks the effect immediately.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Light Control"
+    "id": "Light Bend",
+    "components": {
+      "Ability": {
+        "name": "Light Bend",
+        "bonus": 9,
+        "cooldown": 16,
+        "description": "Redirect light around a target to generate localized invisibility, deflect incoming energy attacks, or produce optical illusions. Sustained use costs focus. More effective in well-lit environments. Physical contact with the concealed target breaks the effect immediately.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Light Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 67
       }
-    ]
+    }
   }
 }

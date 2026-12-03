@@ -1,20 +1,29 @@
 {
   "chain/Report to Spider-Man 2099/Recover the Missing Tracers": {
-    "name": "chain/Report to Spider-Man 2099/Recover the Missing Tracers",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Report to Spider-Man 2099"
+    "id": "chain/Report to Spider-Man 2099/Recover the Missing Tracers",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Report to Spider-Man 2099/Recover the Missing Tracers",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Report to Spider-Man 2099"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Recover the Missing Tracers"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 363
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Recover the Missing Tracers"
-      }
-    ]
+    }
   }
 }

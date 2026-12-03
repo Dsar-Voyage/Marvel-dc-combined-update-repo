@@ -1,167 +1,61 @@
 {
   "National City": {
-    "x": 35,
-    "y": 29,
-    "name": "National City",
-    "areas": {
-      "CatCo Plaza": {
-        "paths": [
-          "Downtown National",
-          "Midtown Residential Grid",
-          "Innovation Ridge"
+    "id": "National City",
+    "components": {
+      "Location": {
+        "x": 35,
+        "y": 29,
+        "name": "National City",
+        "radius": 1,
+        "region": "Southern California Superhuman Coast",
+        "factions": [
+          "D.E.O.",
+          "S.T.A.R. Labs",
+          "LexCorp"
         ],
-        "description": "A busy media and communications district of newsroom floors, broadcast studios, digital signage and public-facing influence. Camera crews shoot live against the plaza fountain while screens on the blue-glass tower cycle headlines. Staff with lanyards fill it at lunch. The broadcast vans at the curb run humming generators even when nobody is filming.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/3e997ab6-f61b-4d29-a14a-3a2bc843832b.png"
-          }
-        }
-      },
-      "Harbor Walk": {
-        "paths": [
-          "Downtown National",
-          "DEO Secure Campus",
-          "Midtown Residential Grid"
+        "basicInfo": "A sunlit Southern California coastal city of blue-glass towers, white civic buildings, palm-lined boulevards, dense residential grids, technology campuses, harbor infrastructure, and dry hills beyond the urban basin. The city mixes polished corporate optimism with military secrecy, immigrant neighborhoods, beach culture, and the visible emergency planning required when Kryptonian-scale events occur above ordinary streets.\n\n## LAYOUT\nA sunlit coastal city of blue-glass towers, white civic buildings, and palm boulevards, with a working waterfront and a tech corridor. Everything is newer than the rest of the coast and looks it.\n\n## WHO IS HERE\nTech workers, media staff, municipal employees, and a population accustomed to visible superhuman protection and comfortable with it. The city is optimistic in a way that is genuine and occasionally exploited.\n\n## ACCESS\nFully open and well-served. Corporate towers gate by credential. The city cooperates readily with anyone presenting as helpful.\n\n## WHAT YOU CAN DO HERE\nWork with municipal cooperation that is actually forthcoming. Use tech-sector expertise and equipment. Investigate a company that the city is proud of. Discover that public trust here can be spent by someone who has not earned it.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nNational City's bright tone depends on keeping fear invisible. Behind its openness the D.E.O. monitors, classifies and quietly prepares from the DEO Secure Campus on the edge of Innovation Ridge, which the public believes is a federal research office. Supergirl protects the city in public and is tracked by the same agency in private.\n\n## SECRET\nDirector Bones keeps a contingency file on every Kryptonian on the coast, including a kryptonite stock stored under the campus. Sam Lane approved it; Steve Trevor objected in writing. The clue is a radiation badge reading from a campus janitor's locker.\n\n## PEOPLE\nReporters at CatCo Plaza who want the Supergirl exclusive; tech workers on Innovation Ridge; S.T.A.R. Labs and LexCorp researchers competing for the same federal contracts; dockworkers on the Harbor Walk, some of them aliens living quietly.\n\n## HOOKS\n- An alien dockworker on the Harbor Walk asks for help before the D.E.O. van returns.\n- A CatCo reporter has footage of a D.E.O. capture and is being followed.\n\n## REGIONAL MAP PLACEMENT\nNational City lies in Southern California Superhuman Coast, on the world map of Earth.",
+        "visualTags": [
+          "coastal skyline",
+          "glass towers",
+          "media billboards",
+          "clean waterfront",
+          "research campus",
+          "white transit lines",
+          "sunlit plazas",
+          "high-tech city blocks"
         ],
-        "description": "Clean piers, ferry terminals, leisure spaces and discreet freight lanes tied to the city's logistics network make up this waterfront district. White-railed piers carry cafes and benches; fenced lanes behind them feed the cargo berths. Ferry horns sound across bright water. Joggers own the walk at dawn, tourists by noon, and the freight lanes never stop.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/6f2610e1-431f-4e4c-a889-2047c28c5eec.png"
-          }
-        }
-      },
-      "Innovation Ridge": {
-        "paths": [
-          "CatCo Plaza",
-          "DEO Secure Campus",
-          "Midtown Residential Grid"
-        ],
-        "description": "Biotech campuses, defense-linked research firms and high-value science infrastructure line a polished corridor. Low white buildings under solar canopies step along a dry ridge above the city. Backup generators are tested weekly with a rising whine. Many labs keep blast shutters rolled above their windows for the kind of day this city plans for.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/edab3cfa-2ecf-4cdc-9744-913a47df895e.png"
-          }
-        }
-      },
-      "DEO Secure Campus": {
-        "paths": [
-          "Downtown National",
-          "Innovation Ridge",
-          "Harbor Walk"
-        ],
-        "description": "A sealed government complex of checkpoints, hardened labs, anomalous containment systems and carefully hidden extraterrestrial security work. From the road it is a beige office park behind two fences, its mirrored windows throwing back the sun. The gate barrier clanks up and down for every car. Staff never mention which floor they work on.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/00d2ec21-9d98-4851-9e6e-1292e520cc6c.png"
-          }
-        }
-      },
-      "Downtown National": {
-        "paths": [
-          "CatCo Plaza",
-          "DEO Secure Campus",
-          "Harbor Walk"
-        ],
-        "description": "Mirrored towers, public plazas, media screens and carefully managed urban prestige make a sleek civic and commercial core. Sunlight bounces between blue glass and white civic colonnades along palm-lined boulevards. Light-rail chimes cut through the traffic. Evacuation routes are painted green along the curbs, and nobody here finds that strange.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5277294d-f286-45ab-9356-2fd1e8271e57.png"
-          }
-        }
-      },
-      "Midtown Residential Grid": {
-        "paths": [
-          "CatCo Plaza",
-          "Innovation Ridge",
-          "Harbor Walk"
-        ],
-        "description": "A clean and prosperous urban neighborhood of apartments, schools, transit hubs and daily life sheltered beneath the city's high-tech skin. Pastel mid-rise blocks line sunny, tree-shaded streets of corner groceries and bike racks. School bells set the rhythm of the day. Every building has a marked basement shelter, and children drill without fuss.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/243c18e2-9371-4e38-a1aa-33b7c8f92200.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Southern California Superhuman Coast",
-    "factions": [
-      "D.E.O.",
-      "S.T.A.R. Labs",
-      "LexCorp"
-    ],
-    "basicInfo": "A sunlit Southern California coastal city of blue-glass towers, white civic buildings, palm-lined boulevards, dense residential grids, technology campuses, harbor infrastructure, and dry hills beyond the urban basin. The city mixes polished corporate optimism with military secrecy, immigrant neighborhoods, beach culture, and the visible emergency planning required when Kryptonian-scale events occur above ordinary streets.\n\n## LAYOUT\nA sunlit coastal city of blue-glass towers, white civic buildings, and palm boulevards, with a working waterfront and a tech corridor. Everything is newer than the rest of the coast and looks it.\n\n## WHO IS HERE\nTech workers, media staff, municipal employees, and a population accustomed to visible superhuman protection and comfortable with it. The city is optimistic in a way that is genuine and occasionally exploited.\n\n## ACCESS\nFully open and well-served. Corporate towers gate by credential. The city cooperates readily with anyone presenting as helpful.\n\n## WHAT YOU CAN DO HERE\nWork with municipal cooperation that is actually forthcoming. Use tech-sector expertise and equipment. Investigate a company that the city is proud of. Discover that public trust here can be spent by someone who has not earned it.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nNational City's bright tone depends on keeping fear invisible. Behind its openness the D.E.O. monitors, classifies and quietly prepares from the DEO Secure Campus on the edge of Innovation Ridge, which the public believes is a federal research office. Supergirl protects the city in public and is tracked by the same agency in private.\n\n## SECRET\nDirector Bones keeps a contingency file on every Kryptonian on the coast, including a kryptonite stock stored under the campus. Sam Lane approved it; Steve Trevor objected in writing. The clue is a radiation badge reading from a campus janitor's locker.\n\n## PEOPLE\nReporters at CatCo Plaza who want the Supergirl exclusive; tech workers on Innovation Ridge; S.T.A.R. Labs and LexCorp researchers competing for the same federal contracts; dockworkers on the Harbor Walk, some of them aliens living quietly.\n\n## HOOKS\n- An alien dockworker on the Harbor Walk asks for help before the D.E.O. van returns.\n- A CatCo reporter has footage of a D.E.O. capture and is being followed.\n\n## REGIONAL MAP PLACEMENT\nNational City lies in Southern California Superhuman Coast, on the world map of Earth.",
-    "visualTags": [
-      "coastal skyline",
-      "glass towers",
-      "media billboards",
-      "clean waterfront",
-      "research campus",
-      "white transit lines",
-      "sunlit plazas",
-      "high-tech city blocks"
-    ],
-    "npcLevelRange": {
-      "min": 2,
-      "max": 38
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 2,
+          "max": 38
         },
-        "imageUrl": "legacy/location_images/8320da0b-c5fd-49dc-9aef-caccaa26158d.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/8320da0b-c5fd-49dc-9aef-caccaa26158d.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "CatCo Plaza": true,
+          "Harbor Walk": true,
+          "Innovation Ridge": true,
+          "DEO Secure Campus": true,
+          "Downtown National": true,
+          "Midtown Residential Grid": true
+        }
+      },
+      "Order": {
+        "order": 121
       }
-    },
-    "initialKnown": true
+    }
   }
 }

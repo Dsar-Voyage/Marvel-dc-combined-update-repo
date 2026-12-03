@@ -1,0 +1,27 @@
+{
+  "8qR02LP_": {
+    "id": "8qR02LP_",
+    "components": {
+      "QuestTrigger": {
+        "name": "__generated_quest_progress__/The Sorcerer's Question",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has spoken with Wong or Strange about the Sanctum incident and either accepted the framing of the situation or refused it on the record."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Sorcerer's Question"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 258
+      }
+    }
+  }
+}

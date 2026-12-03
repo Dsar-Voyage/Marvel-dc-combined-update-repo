@@ -1,49 +1,58 @@
 {
   "Magnetic Control": {
-    "name": "Magnetic Control",
-    "skills": [
-      {
-        "skill": "engineering",
-        "modifier": 5
+    "id": "Magnetic Control",
+    "components": {
+      "Trait": {
+        "name": "Magnetic Control",
+        "skills": [
+          {
+            "skill": "engineering",
+            "modifier": 5
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          }
+        ],
+        "abilities": [
+          "Mag Pull",
+          "Field Sheath"
+        ],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          },
+          {
+            "modifier": 1,
+            "attribute": "intellect"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🧲 Magnetic force is yours to command, and any metal-rich environment becomes a tool for motion, defense, and control of the battlefield.",
+        "resistances": [
+          "emp",
+          "lightning"
+        ],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [
+          "nullification"
+        ],
+        "traitNarrativeEffects": "Magnetism narrates as authority over the built world — rebar answering like muscle, firearms reconsidering loyalty mid-draw, the hum of a field that makes fillings ache. Cities are armories; wilderness is a diet. Show scale with strain: coins are trivial, bridges are commitments. Nonmetallic problems — polymers, ceramics, flesh, magic — are the honest counters; electronics and pacemakers make every flex an ethical document."
       },
-      {
-        "skill": "power_control",
-        "modifier": 3
+      "Template": {},
+      "Order": {
+        "order": 553
       }
-    ],
-    "abilities": [
-      "Mag Pull",
-      "Field Sheath"
-    ],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      },
-      {
-        "modifier": 1,
-        "attribute": "intellect"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🧲 Magnetic force is yours to command, and any metal-rich environment becomes a tool for motion, defense, and control of the battlefield.",
-    "resistances": [
-      "emp",
-      "lightning"
-    ],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [
-      "nullification"
-    ],
-    "traitNarrativeEffects": "Magnetism narrates as authority over the built world — rebar answering like muscle, firearms reconsidering loyalty mid-draw, the hum of a field that makes fillings ache. Cities are armories; wilderness is a diet. Show scale with strain: coins are trivial, bridges are commitments. Nonmetallic problems — polymers, ceramics, flesh, magic — are the honest counters; electronics and pacemakers make every flex an ethical document."
+    }
   }
 }

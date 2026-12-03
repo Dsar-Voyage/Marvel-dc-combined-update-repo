@@ -1,0 +1,24 @@
+{
+  "A2msXwe8": {
+    "id": "A2msXwe8",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Clock: opening time",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "game-tick",
+            "operator": "equals",
+            "value": 0
+          }
+        ],
+        "effects": [],
+        "script": "(function(){var D0=Date.UTC(2025,10,16);var WD='Sunday Monday Tuesday Wednesday Thursday Friday Saturday'.split(' ');var MO='January February March April May June July August September October November December'.split(' ');var BN='Early Morning|Mid Morning|Late Morning|Early Afternoon|Mid Afternoon|Late Afternoon|Early Evening|Late Evening|Night|Late Night'.split('|');var TOD='morning|morning|morning|noon|afternoon|afternoon|evening|evening|night|midnight'.split('|');var at=function(d){return new Date(D0+d*864e5);};var mdOf=function(d){var t=at(Math.max(1,d));return(WD[t.getUTCDay()]+' '+MO[t.getUTCMonth()]+' '+t.getUTCDate()).toLowerCase();};var HB=function(h){return h<5?9:h<8?0:h<10?1:h<12?2:h<14?3:h<16?4:h<18?5:h<20?6:h<22?7:8;};var tline=function(tx,d){var re=/(?:^|\\n)(?:narrator:\\s*)?(?:<[^>\\n]*>\\s*)*[\\s*_>#\"“]*(sunday|monday|tuesday|wednesday|thursday|friday|saturday),?\\s+([a-z]+)\\s+(\\d{1,2})(?:st|nd|rd|th)?,?(?:\\s*\\d{4},?)?\\s*[—–-]+\\s*(?:(\\d{1,2})(?::([0-5]\\d))?\\s*([ap])\\.?\\s?m\\b|(early morning|mid[- ]?morning|late morning|early afternoon|mid[- ]?afternoon|late afternoon|early evening|late evening|late night|night))/gi,m,L=null;while((m=re.exec(tx)))L=m;if(!L||L.index<tx.length-700)return-1;if((L[1]+' '+L[2]+' '+(+L[3])).toLowerCase()!==mdOf(d))return-2;if(L[7])return BN.map(function(x){return x.toLowerCase();}).indexOf(L[7].toLowerCase().replace(/mid[- ]?/,'mid '));return HB((+L[4]%12)+(L[6].toLowerCase()==='p'?12:0));};var tx=String(check({type:'story-text'})||'');if(!tx){skip=true;return;}var v=tline(tx,1);if(v<0){var tq=tx.replace(/[\"“][^\"”]{0,600}[\"”]/g,' ');var c=/\\b(1[0-2]|[1-9])(?::[0-5]\\d)?\\s*([ap])\\.?\\s?m\\b/i.exec(tq);if(c)v=HB((+c[1]%12)+(c[2].toLowerCase()==='p'?12:0));else{var W=[[/\\bmidnight\\b/,9],[/\\b(night(time|fall)?|after dark)\\b/,8],[/\\b(evening|dusk|sunset|twilight)\\b/,6],[/\\bafternoon\\b/,4],[/\\b(noon|midday|lunch ?(time|hour|rush))\\b/,3],[/\\b(dawn|sunrise|daybreak)\\b/,0],[/\\bmorning\\b/,1]];var low=tq.toLowerCase(),best=-1,at0=1e9,i,m,R;for(i=0;i<W.length;i++){R=new RegExp(W[i][0].source,'g');while((m=R.exec(low))){if(/\\b(tomorrow|yesterday|last|every|next)\\s+$/.test(low.slice(Math.max(0,m.index-12),m.index)))continue;if(m.index<at0){at0=m.index;best=W[i][1];}break;}}v=best;}}if(v<0){skip=true;return;}effects.push({type:'write-number',key:'cBand',operator:'set',value:v},{type:'time-of-day',operator:'set',value:TOD[v]});})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 208.5
+      }
+    }
+  }
+}

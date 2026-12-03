@@ -1,20 +1,29 @@
 {
   "Environmental Mastery": {
-    "name": "Environmental Mastery",
-    "bonus": 11,
-    "cooldown": 20,
-    "description": "Turn the specific location of the fight into an active weapon — using surface, structure, obstacle, or elevation in a technique that only works because of exactly where the fight is happening.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Panther's Way"
+    "id": "Environmental Mastery",
+    "components": {
+      "Ability": {
+        "name": "Environmental Mastery",
+        "bonus": 11,
+        "cooldown": 20,
+        "description": "Turn the specific location of the fight into an active weapon — using surface, structure, obstacle, or elevation in a technique that only works because of exactly where the fight is happening.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Panther's Way"
+          },
+          {
+            "type": "skill",
+            "amount": 25,
+            "variable": "martial_arts"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 25,
-        "variable": "martial_arts"
+      "Template": {},
+      "Order": {
+        "order": 933
       }
-    ]
+    }
   }
 }

@@ -1,15 +1,24 @@
 {
   "Module-Shift Counter": {
-    "name": "Module-Shift Counter",
-    "bonus": 13,
-    "cooldown": 16,
-    "description": "Switch the active armor function between defense, mobility, targeting, and weapon output during an exchange instead of remaining committed to one configuration.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Geldarian Armor Combat Protocol"
+    "id": "Module-Shift Counter",
+    "components": {
+      "Ability": {
+        "name": "Module-Shift Counter",
+        "bonus": 13,
+        "cooldown": 16,
+        "description": "Switch the active armor function between defense, mobility, targeting, and weapon output during an exchange instead of remaining committed to one configuration.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Geldarian Armor Combat Protocol"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 889
       }
-    ]
+    }
   }
 }

@@ -1,17 +1,26 @@
 {
   "The Pilgrimage": {
-    "name": "The Pilgrimage",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Vormir is not a destination one arrives at by accident. The Stonekeeper is waiting and has been waiting and will continue to wait until the visitor declares what they came for.",
-    "mainObjective": "Arrive at Vormir and complete the Stonekeeper's briefing",
-    "questLocation": "Vormir",
-    "questStatement": "Reach Vormir, meet the Stonekeeper, and learn the actual mechanics of obtaining the Soul Stone.",
-    "questDesignBrief": "Atmospheric, lonely, dread-saturated. The Stonekeeper is Red Skull as a cursed wraith — guide more than enemy. He has been here long enough to have no investment in lying. He explains the mechanics: the Stone cannot be taken, only bonded with, and bonding pulls the visitor into Soul World for a trial. Once explained, the player has the choice of whether to attempt the bond. They can leave. Leaving is a valid outcome that costs the arc the Soul Stone but spares the player the hunger.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player is on the Vormir plateau, has met the Stonekeeper, and understands the bonding ritual as he describes it."
-    },
-    "status": "hidden"
+    "id": "The Pilgrimage",
+    "components": {
+      "Quest": {
+        "name": "The Pilgrimage",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Vormir is not a destination one arrives at by accident. The Stonekeeper is waiting and has been waiting and will continue to wait until the visitor declares what they came for.",
+        "mainObjective": "Arrive at Vormir and complete the Stonekeeper's briefing",
+        "questLocation": "Vormir",
+        "questStatement": "Reach Vormir, meet the Stonekeeper, and learn the actual mechanics of obtaining the Soul Stone.",
+        "questDesignBrief": "Atmospheric, lonely, dread-saturated. The Stonekeeper is Red Skull as a cursed wraith — guide more than enemy. He has been here long enough to have no investment in lying. He explains the mechanics: the Stone cannot be taken, only bonded with, and bonding pulls the visitor into Soul World for a trial. Once explained, the player has the choice of whether to attempt the bond. They can leave. Leaving is a valid outcome that costs the arc the Soul Stone but spares the player the hunger.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player is on the Vormir plateau, has met the Stonekeeper, and understands the bonding ritual as he describes it."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 29
+      }
+    }
   }
 }

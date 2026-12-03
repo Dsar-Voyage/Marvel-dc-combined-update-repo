@@ -1,20 +1,29 @@
 {
   "Contingency Doctrine": {
-    "name": "Contingency Doctrine",
-    "bonus": 19,
-    "cooldown": 30,
-    "description": "Take preparation time and everything you have actually gathered, and build the answer to one named problem: a countermeasure, a trap, a predictive read, or a plan the rest of the team can run. Requires real hours and real information obtained in play — it cannot be assembled mid-fight, and a doctrine built on guesses, or on data an opponent has already poisoned, fails at the exact moment it is trusted. It answers one specific subject and degrades once that subject changes behaviour, changes hands, or learns the plan exists. Building one leaves focus badly drained. It also does not make anyone agree to it: the plan still has to be sold, funded, and staffed by people who are allowed to say no.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Super Intellect"
+    "id": "Contingency Doctrine",
+    "components": {
+      "Ability": {
+        "name": "Contingency Doctrine",
+        "bonus": 19,
+        "cooldown": 30,
+        "description": "Take preparation time and everything you have actually gathered, and build the answer to one named problem: a countermeasure, a trap, a predictive read, or a plan the rest of the team can run. Requires real hours and real information obtained in play — it cannot be assembled mid-fight, and a doctrine built on guesses, or on data an opponent has already poisoned, fails at the exact moment it is trusted. It answers one specific subject and degrades once that subject changes behaviour, changes hands, or learns the plan exists. Building one leaves focus badly drained. It also does not make anyone agree to it: the plan still has to be sold, funded, and staffed by people who are allowed to say no.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Super Intellect"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "science"
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "science"
+      "Template": {},
+      "Order": {
+        "order": 1124
       }
-    ]
+    }
   }
 }

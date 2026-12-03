@@ -1,25 +1,34 @@
 {
   "Offer note: The Collector's Price": {
-    "name": "Offer note: The Collector's Price",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "The Collector's Price",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: The Collector's Price",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: The Collector's Price",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "The Collector's Price",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Tivan, the Collector, brings the party his terms now, in this scene: he names a trade for the Aether that will cost them something they value, and he waits. The ask is to negotiate and decide what the Reality Stone is worth. The work is at Knowhere Port, in the Knowhere Expanse. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 701
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Tivan, the Collector, brings the party his terms now, in this scene: he names a trade for the Aether that will cost them something they value, and he waits. The ask is to negotiate and decide what the Reality Stone is worth. The work is at Knowhere Port, in the Knowhere Expanse. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

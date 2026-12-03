@@ -1,18 +1,27 @@
 {
   "Demon": {
-    "name": "Demon",
-    "immunities": [],
-    "description": "## Visual Description\nAnatomy below describes the whole body; the portrait frame may crop it. Infernal body — horns (curved, straight, branched, broken), tail, claws, fanged jaws, red, grey, or black skin, hooved or clawed feet, unusual eye colors (yellow, white, burning red). Lesser demons twisted or hunched; noble demons tall and regal in dark armor or court robes. Skin may bear ritual scars, brands, or sigils marking caste or pact. Wings, if present, are leathery or feathered-but-blackened.\n\n## WHO THEY ARE\nDemons are infernal beings of the hells and dark dimensions: Mephisto's realm, Dormammu's Dark Dimension, Trigon's domain, and the courts of Hell. They range from bound imps to rhyming Etrigan to the lords themselves. Damien Darkblood, a demon detective exiled to Earth, is the odd one who solves murders.\n\n## CONDUCT AND SPEECH\n- Hierarchy and contract: every demon serves or rules. Deals are binding to the letter, and loopholes are their art.\n- They want souls, worship, fear or escape, and they say so with charm.\n- True names have power. They hide theirs and collect others'.\n- Speech: courtly and mocking, or monstrous and hungry. Etrigan speaks in rhyme. They savor a mortal's fear in their wording.\n\n## STRANGERS, HEROES, VILLAINS\n- Strangers: marks.\n- Heroes: rivals in a long game, or tools.\n- Villains: clients.\n- A demon offers everyone a deal first.\n\n## POWER AND LIMITS\n- Hellfire, strength, possession, illusion, summoning, and long life.\n- Engine: they resist fire, poison and disease, and are vulnerable to radiant, divine and arcane power.\n- Holy wards, binding circles, true names, exorcism and the terms of their own contracts stop them.\n\n## SCALE\n- A lesser demon: street to mid band, 10-35.\n- A noble demon: elite band, 40-50, tier elite or boss.\n- Demon lords are authored (Trigon 93, Mephisto 94, Dormammu 95) and never generated.\n- HP is engine-derived; never write `hpMax` or `hpCurrent`.\n\n## GENERATING ONE\nDefine rank, master, hunger, contract terms, and summoning conditions.",
-    "resistances": [
-      "fire",
-      "poison",
-      "disease"
-    ],
-    "vulnerabilities": [
-      "radiant",
-      "divine",
-      "arcane"
-    ],
-    "successBonus": -25
+    "id": "Demon",
+    "components": {
+      "NPCType": {
+        "name": "Demon",
+        "immunities": [],
+        "description": "## Visual Description\nAnatomy below describes the whole body; the portrait frame may crop it. Infernal body — horns (curved, straight, branched, broken), tail, claws, fanged jaws, red, grey, or black skin, hooved or clawed feet, unusual eye colors (yellow, white, burning red). Lesser demons twisted or hunched; noble demons tall and regal in dark armor or court robes. Skin may bear ritual scars, brands, or sigils marking caste or pact. Wings, if present, are leathery or feathered-but-blackened.\n\n## WHO THEY ARE\nDemons are infernal beings of the hells and dark dimensions: Mephisto's realm, Dormammu's Dark Dimension, Trigon's domain, and the courts of Hell. They range from bound imps to rhyming Etrigan to the lords themselves. Damien Darkblood, a demon detective exiled to Earth, is the odd one who solves murders.\n\n## CONDUCT AND SPEECH\n- Hierarchy and contract: every demon serves or rules. Deals are binding to the letter, and loopholes are their art.\n- They want souls, worship, fear or escape, and they say so with charm.\n- True names have power. They hide theirs and collect others'.\n- Speech: courtly and mocking, or monstrous and hungry. Etrigan speaks in rhyme. They savor a mortal's fear in their wording.\n\n## STRANGERS, HEROES, VILLAINS\n- Strangers: marks.\n- Heroes: rivals in a long game, or tools.\n- Villains: clients.\n- A demon offers everyone a deal first.\n\n## POWER AND LIMITS\n- Hellfire, strength, possession, illusion, summoning, and long life.\n- Engine: they resist fire, poison and disease, and are vulnerable to radiant, divine and arcane power.\n- Holy wards, binding circles, true names, exorcism and the terms of their own contracts stop them.\n\n## SCALE\n- A lesser demon: street to mid band, 10-35.\n- A noble demon: elite band, 40-50, tier elite or boss.\n- Demon lords are authored (Trigon 93, Mephisto 94, Dormammu 95) and never generated.\n- HP is engine-derived; never write `hpMax` or `hpCurrent`.\n\n## GENERATING ONE\nDefine rank, master, hunger, contract terms, and summoning conditions.",
+        "resistances": [
+          "fire",
+          "poison",
+          "disease"
+        ],
+        "vulnerabilities": [
+          "radiant",
+          "divine",
+          "arcane"
+        ],
+        "successBonus": -25
+      },
+      "Template": {},
+      "Order": {
+        "order": 5
+      }
+    }
   }
 }

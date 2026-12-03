@@ -1,31 +1,40 @@
 {
   "Clock: Skip held [combat]": {
-    "name": "Clock: Skip held [combat]",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "cbHold",
-        "operator": "notEquals",
-        "value": true
+    "id": "Clock: Skip held [combat]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Clock: Skip held [combat]",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "cbHold",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "npc-in-combat",
+            "npc": "anySceneNPC",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "[Ss]kip|[Ff]ast[- ]?forward|(days?|weeks?) (later|pass|go)|[Ss]pen[dt] \\w+ (days?|weeks?)"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only, first rule: the skip is REFUSED for now. A fight is still on or the player character is down: play the very next moment of it, with no recap, no summary and no time passing. Tell the player the skip comes once the fight is over and they are back on their feet."
+          }
+        ]
       },
-      {
-        "type": "npc-in-combat",
-        "npc": "anySceneNPC",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "[Ss]kip|[Ff]ast[- ]?forward|(days?|weeks?) (later|pass|go)|[Ss]pen[dt] \\w+ (days?|weeks?)"
+      "Template": {},
+      "Order": {
+        "order": 207
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only, first rule: the skip is REFUSED for now. A fight is still on or the player character is down: play the very next moment of it, with no recap, no summary and no time passing. Tell the player the skip comes once the fight is over and they are back on their feet."
-      }
-    ]
+    }
   }
 }

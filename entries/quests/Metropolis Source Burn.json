@@ -1,17 +1,26 @@
 {
   "Metropolis Source Burn": {
-    "name": "Metropolis Source Burn",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A Metropolis source who used to pass information for civic reasons is ready to disappear after learning their last leak burned the wrong people.",
-    "mainObjective": "Reach the burned Metropolis source",
-    "questLocation": "Metropolis",
-    "questStatement": "Find the source in Metropolis and decide whether to protect them, expose them, or use what they still know.",
-    "questDesignBrief": "Contact payoff quest. Protecting, exposing, using, or letting the source disappear should each create a later hook: a recurring civic source, a sealed file, a quiet warning, a compromised contact, or institutional pressure. Keep this about trust and verification rather than combat or a public media system.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The burned Metropolis source has been reached and has either agreed to keep talking, handed off what they had, or disappeared on their own terms."
-    },
-    "status": "hidden"
+    "id": "Metropolis Source Burn",
+    "components": {
+      "Quest": {
+        "name": "Metropolis Source Burn",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A Metropolis source who used to pass information for civic reasons is ready to disappear after learning their last leak burned the wrong people.",
+        "mainObjective": "Reach the burned Metropolis source",
+        "questLocation": "Metropolis",
+        "questStatement": "Find the source in Metropolis and decide whether to protect them, expose them, or use what they still know.",
+        "questDesignBrief": "Contact payoff quest. Protecting, exposing, using, or letting the source disappear should each create a later hook: a recurring civic source, a sealed file, a quiet warning, a compromised contact, or institutional pressure. Keep this about trust and verification rather than combat or a public media system.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The burned Metropolis source has been reached and has either agreed to keep talking, handed off what they had, or disappeared on their own terms."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 133
+      }
+    }
   }
 }

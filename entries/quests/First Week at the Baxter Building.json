@@ -1,17 +1,26 @@
 {
   "First Week at the Baxter Building": {
-    "name": "First Week at the Baxter Building",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The Baxter Building's research staff",
-    "mainObjective": "Finish the first project assignment and earn a permanent lab badge",
-    "questStatement": "The player's first project assignment at the Baxter Building is due by the end of the week. Finish it well and the temporary pass becomes a permanent lab badge.",
-    "questDesignBrief": "Baxter Building Internship opener, a workplace story. The assignment is real work in a building where the impossible is routine. Curiosity can help or cost. The Fantastic Four are people the player works near, not dispensers of missions.",
-    "completionCondition": {
-      "type": "story",
-      "query": "At the Baxter Building, the player's first project assignment has been handed in and reviewed, and the player has been issued a permanent lab badge or clearly refused one. Not when the work is still in progress or the badge is only promised."
-    },
-    "status": "hidden",
-    "questLocation": "Baxter Building"
+    "id": "First Week at the Baxter Building",
+    "components": {
+      "Quest": {
+        "name": "First Week at the Baxter Building",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The Baxter Building's research staff",
+        "mainObjective": "Finish the first project assignment and earn a permanent lab badge",
+        "questStatement": "The player's first project assignment at the Baxter Building is due by the end of the week. Finish it well and the temporary pass becomes a permanent lab badge.",
+        "questDesignBrief": "Baxter Building Internship opener, a workplace story. The assignment is real work in a building where the impossible is routine. Curiosity can help or cost. The Fantastic Four are people the player works near, not dispensers of missions.",
+        "completionCondition": {
+          "type": "story",
+          "query": "At the Baxter Building, the player's first project assignment has been handed in and reviewed, and the player has been issued a permanent lab badge or clearly refused one. Not when the work is still in progress or the badge is only promised."
+        },
+        "status": "hidden",
+        "questLocation": "Baxter Building"
+      },
+      "Template": {},
+      "Order": {
+        "order": 222
+      }
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Vibration Web": {
-    "name": "Vibration Web",
-    "bonus": 11,
-    "cooldown": 18,
-    "description": "Extend web lines across a space and read vibrations through them. You know exactly where everything is moving within your web range — around corners, through walls, approaching from any direction. Cannot be surprised while your web is deployed and active.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Web-Slinging"
+    "id": "Vibration Web",
+    "components": {
+      "Ability": {
+        "name": "Vibration Web",
+        "bonus": 11,
+        "cooldown": 18,
+        "description": "Extend web lines across a space and read vibrations through them. You know exactly where everything is moving within your web range — around corners, through walls, approaching from any direction. Cannot be surprised while your web is deployed and active.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Web-Slinging"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Spider Physiology"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Spider Physiology"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 348
       }
-    ]
+    }
   }
 }

@@ -1,15 +1,24 @@
 {
   "Thunderclap": {
-    "name": "Thunderclap",
-    "bonus": 10,
-    "cooldown": 20,
-    "description": "Bring both hands together with explosive force to create a broad concussive wave that disrupts balance, projectiles, and fragile structures. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gamma-Enhanced Physiology"
+    "id": "Thunderclap",
+    "components": {
+      "Ability": {
+        "name": "Thunderclap",
+        "bonus": 10,
+        "cooldown": 20,
+        "description": "Bring both hands together with explosive force to create a broad concussive wave that disrupts balance, projectiles, and fragile structures. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gamma-Enhanced Physiology"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 159
       }
-    ]
+    }
   }
 }

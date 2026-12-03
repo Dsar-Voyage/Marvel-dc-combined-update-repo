@@ -1,165 +1,59 @@
 {
   "Mount Justice": {
-    "x": -18,
-    "y": -10,
-    "name": "Mount Justice",
-    "areas": {
-      "Dock Bay": {
-        "paths": [
-          "Cave Entrance",
-          "Armory Niche",
-          "Living Bunks"
+    "id": "Mount Justice",
+    "components": {
+      "Location": {
+        "x": -18,
+        "y": -10,
+        "name": "Mount Justice",
+        "radius": 1,
+        "region": "New England and Northeastern Academies",
+        "factions": [
+          "Young Justice"
         ],
-        "description": "A sea-access cavern for small craft, underwater approach and discreet coastal deployment. A floating dock of steel grating rides the tide beside a launch cradle and a winch bolted into bare rock. Floodlights turn the water deep green, and every wave slap echoes. Crews hose down each craft before leaving, because salt is the base's real enemy.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/0a31af41-509f-496b-affc-ae683a593992.png"
-          }
-        }
-      },
-      "Armory Niche": {
-        "paths": [
-          "Dock Bay",
-          "Training Vault",
-          "Living Bunks"
+        "basicInfo": "A hidden coastal cave-base and training stronghold repurposed into a compact hero headquarters for younger operatives. Mount Justice balances secrecy, mobility, and a stronger sense of initiation than larger public bases, making it feel like both a fortress and a proving ground.\n\n## LAYOUT\nA coastal cave-base with a hangar-capable dock bay, main operations chamber, training vault, armory niche, and living bunks. Natural rock and installed infrastructure coexist badly in places. The cave entrance is concealed and the water access is not obvious.\n\n## WHO IS HERE\nA young team living here between assignments, and mentors who appear irregularly. Nobody supervises continuously. Several members also attend school elsewhere, which is a standing scheduling problem.\n\n## ACCESS\nConcealed entrance with access control, plus water approach. Mentors have permanent access. The base's security assumes concealment first.\n\n## WHAT YOU CAN DO HERE\nTrain without an audience. Run an operation without adult sign-off. Have the argument that shapes the team. Discover a mentor has been monitoring more than they said. Be alone in a large empty base and feel it.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nMount Justice gives younger heroes real operational independence, which makes it valuable as a training ground and dangerous as a target. Young Justice runs it with mentors who drop in irregularly. Wonder Girl (Cassie Sandsmark) trains in the Training Vault and is the team's hardest hitter; Lagoon Boy (La'gaan) keeps the Dock Bay and the water entrance.\n\n## SECRET\nThe Training Vault simulator draws on Justice League case files, and one scenario is built on a real, still-open file about a mole in the League's watchtower staff. A mentor installed monitoring in the Main Ops Chamber that the team does not know about. The clue is a camera lens behind a ventilation grille.\n\n## SCHEDULE\nThis location runs a fixed timetable. See the world lore entry \"Mount Justice — Weekly Schedule\" for the full weekly structure and apply it consistently: scheduled blocks happen whether or not the player attends, absence is noticed by the people whose job it is to notice, and the administrative consequence arrives later rather than immediately.\n\n## HOOKS\n- A simulator glitch exposes a real file.\n- A mentor adds an unfair test, or a teammate takes a risk off-script.\n\n## REGIONAL MAP PLACEMENT\nMount Justice lies in New England and Northeastern Academies, on the world map of Earth.",
+        "visualTags": [
+          "sea cave base",
+          "hidden hangar",
+          "mission screens",
+          "rock-hewn tunnels",
+          "coastal surf",
+          "training chamber",
+          "secret dock",
+          "compact hero HQ"
         ],
-        "description": "Cut into the cave wall behind a sliding steel shutter, this secured storage zone holds mission gear, field equipment, vehicles and emergency backup supplies. Mesh lockers, tarp-covered vehicles and crates on raised pallets stay off the damp rock under buzzing strip lights. Each item is signed out on a whiteboard, which shows exactly who forgot to sign it back.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a2831258-ff2e-43f7-83c7-c8f8e3823ca0.png"
-          }
-        }
-      },
-      "Living Bunks": {
-        "paths": [
-          "Main Ops Chamber",
-          "Dock Bay",
-          "Armory Niche"
-        ],
-        "description": "A compact residential section of bunks, lounge space, shared storage and the messy practical life of young heroes. Prefab rooms fill a side cavern with walls stopping short of the rock ceiling, so music carries. Mismatched lamps light a sagging couch and a drift of school bags. Water runs down the rock in wet weather, so shoes live on the shelves.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/f68cf2d2-31c6-4591-8a97-c7e9ab22ec10.png"
-          }
-        }
-      },
-      "Cave Entrance": {
-        "paths": [
-          "Main Ops Chamber",
-          "Dock Bay",
-          "Training Vault"
-        ],
-        "description": "A concealed access point of rock, surf, hidden doors and controlled entry masking the true scale of the base within. Outside it is a narrow sea-cliff cleft, half-washed by surf. A short rock tunnel ends at a blast door and a scanner glowing faint blue. Surf booms through at high tide, and anyone on foot times the waves before the last wet stretch.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/d7afeef9-b88a-44a1-964c-548957694b22.png"
-          }
-        }
-      },
-      "Training Vault": {
-        "paths": [
-          "Cave Entrance",
-          "Main Ops Chamber",
-          "Armory Niche"
-        ],
-        "description": "A reinforced chamber of sparring space, simulation gear, obstacle setups and lessons learned by doing. It is the base's largest cavern, floodlit, with a leveled concrete floor, raw rock walls bolted with impact panels and a rig of holographic emitters. Every fall echoes for seconds. The scratches beside the entrance are tallies, and nobody admits to starting them.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/cc8f5f4d-1cb8-45a1-a7e0-eabe5198e3a8.png"
-          }
-        }
-      },
-      "Main Ops Chamber": {
-        "paths": [
-          "Cave Entrance",
-          "Living Bunks",
-          "Training Vault"
-        ],
-        "description": "A central tactical room of mission screens, consoles, planning space and the rough-edged energy of a younger team HQ. A horseshoe of consoles faces screens set into the rock around a holographic table glowing blue. Cooling fans whir under the distant boom of the sea. The chair nearest the holo table has been argued over more than any mission.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/00e80e42-a680-42b9-b43e-f797b3bed51a.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "New England and Northeastern Academies",
-    "factions": [
-      "Young Justice"
-    ],
-    "basicInfo": "A hidden coastal cave-base and training stronghold repurposed into a compact hero headquarters for younger operatives. Mount Justice balances secrecy, mobility, and a stronger sense of initiation than larger public bases, making it feel like both a fortress and a proving ground.\n\n## LAYOUT\nA coastal cave-base with a hangar-capable dock bay, main operations chamber, training vault, armory niche, and living bunks. Natural rock and installed infrastructure coexist badly in places. The cave entrance is concealed and the water access is not obvious.\n\n## WHO IS HERE\nA young team living here between assignments, and mentors who appear irregularly. Nobody supervises continuously. Several members also attend school elsewhere, which is a standing scheduling problem.\n\n## ACCESS\nConcealed entrance with access control, plus water approach. Mentors have permanent access. The base's security assumes concealment first.\n\n## WHAT YOU CAN DO HERE\nTrain without an audience. Run an operation without adult sign-off. Have the argument that shapes the team. Discover a mentor has been monitoring more than they said. Be alone in a large empty base and feel it.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nMount Justice gives younger heroes real operational independence, which makes it valuable as a training ground and dangerous as a target. Young Justice runs it with mentors who drop in irregularly. Wonder Girl (Cassie Sandsmark) trains in the Training Vault and is the team's hardest hitter; Lagoon Boy (La'gaan) keeps the Dock Bay and the water entrance.\n\n## SECRET\nThe Training Vault simulator draws on Justice League case files, and one scenario is built on a real, still-open file about a mole in the League's watchtower staff. A mentor installed monitoring in the Main Ops Chamber that the team does not know about. The clue is a camera lens behind a ventilation grille.\n\n## SCHEDULE\nThis location runs a fixed timetable. See the world lore entry \"Mount Justice — Weekly Schedule\" for the full weekly structure and apply it consistently: scheduled blocks happen whether or not the player attends, absence is noticed by the people whose job it is to notice, and the administrative consequence arrives later rather than immediately.\n\n## HOOKS\n- A simulator glitch exposes a real file.\n- A mentor adds an unfair test, or a teammate takes a risk off-script.\n\n## REGIONAL MAP PLACEMENT\nMount Justice lies in New England and Northeastern Academies, on the world map of Earth.",
-    "visualTags": [
-      "sea cave base",
-      "hidden hangar",
-      "mission screens",
-      "rock-hewn tunnels",
-      "coastal surf",
-      "training chamber",
-      "secret dock",
-      "compact hero HQ"
-    ],
-    "npcLevelRange": {
-      "min": 3,
-      "max": 41
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 3,
+          "max": 41
         },
-        "imageUrl": "legacy/location_images/406a16e9-3ba8-4a50-b30f-5d3461b0e1f1.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/406a16e9-3ba8-4a50-b30f-5d3461b0e1f1.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Dock Bay": true,
+          "Armory Niche": true,
+          "Living Bunks": true,
+          "Cave Entrance": true,
+          "Training Vault": true,
+          "Main Ops Chamber": true
+        }
+      },
+      "Order": {
+        "order": 120
       }
-    },
-    "initialKnown": true
+    }
   }
 }

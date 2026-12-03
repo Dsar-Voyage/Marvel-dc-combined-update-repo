@@ -1,15 +1,24 @@
 {
   "Hour of Judgment": {
-    "name": "Hour of Judgment",
-    "bonus": 14,
-    "cooldown": 30,
-    "description": "The Spectre judges a whole place at once: every guilty target in sight, and the structures that served their crimes, take impact 175 divine damage. It is an act of judgment, not a tactic. Damage type: divine.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Wrath of the Spectre"
+    "id": "Hour of Judgment",
+    "components": {
+      "Ability": {
+        "name": "Hour of Judgment",
+        "bonus": 14,
+        "cooldown": 30,
+        "description": "The Spectre judges a whole place at once: every guilty target in sight, and the structures that served their crimes, take impact 175 divine damage. It is an act of judgment, not a tactic. Damage type: divine.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Wrath of the Spectre"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 563
       }
-    ]
+    }
   }
 }

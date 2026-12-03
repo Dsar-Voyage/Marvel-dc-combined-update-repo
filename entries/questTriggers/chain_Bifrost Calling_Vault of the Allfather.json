@@ -1,20 +1,29 @@
 {
   "chain/Bifrost Calling/Vault of the Allfather": {
-    "name": "chain/Bifrost Calling/Vault of the Allfather",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Bifrost Calling"
+    "id": "chain/Bifrost Calling/Vault of the Allfather",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Bifrost Calling/Vault of the Allfather",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Bifrost Calling"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Vault of the Allfather"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 377
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Vault of the Allfather"
-      }
-    ]
+    }
   }
 }

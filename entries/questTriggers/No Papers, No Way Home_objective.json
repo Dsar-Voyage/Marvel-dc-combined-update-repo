@@ -1,24 +1,33 @@
 {
   "No Papers, No Way Home_objective": {
-    "name": "No Papers, No Way Home_objective",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "No Papers, No Way Home",
-        "operator": "equals",
-        "value": "accepted"
+    "id": "No Papers, No Way Home_objective",
+    "components": {
+      "QuestTrigger": {
+        "name": "No Papers, No Way Home_objective",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "No Papers, No Way Home",
+            "operator": "equals",
+            "value": "accepted"
+          },
+          {
+            "type": "story",
+            "query": "The displaced player has a place to sleep for the coming nights and one person in the city who has agreed to help them. Not when either is only promised."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "No Papers, No Way Home"
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The displaced player has a place to sleep for the coming nights and one person in the city who has agreed to help them. Not when either is only promised."
+      "Template": {},
+      "Order": {
+        "order": 337
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-progress",
-        "questId": "No Papers, No Way Home"
-      }
-    ]
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Prism Resonance": {
-    "name": "Prism Resonance",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Combine sound and light into a disorienting wave of radiance, feedback, and sensory overload that ruins enemy coordination.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Sonic Mastery"
+    "id": "Prism Resonance",
+    "components": {
+      "Ability": {
+        "name": "Prism Resonance",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Combine sound and light into a disorienting wave of radiance, feedback, and sensory overload that ruins enemy coordination.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Sonic Mastery"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Light Control"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Light Control"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 496
       }
-    ]
+    }
   }
 }

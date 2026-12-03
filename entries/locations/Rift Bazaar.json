@@ -1,158 +1,60 @@
 {
   "Rift Bazaar": {
-    "x": 0,
-    "y": 0,
-    "name": "Rift Bazaar",
-    "areas": {
-      "Cursed Stalls": {
-        "paths": [
-          "Bargain Circles",
-          "Quarantine Stall"
+    "id": "Rift Bazaar",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Rift Bazaar",
+        "radius": 1,
+        "region": "Rift Bazaar Plateau",
+        "factions": [
+          "Dark Dimension Cults"
         ],
-        "description": "Traders dealing in objects with attachments, laid out on cloth and in cages along crooked lanes of black stone. Rings, blades, masks and bottled lights sit under ward-lamps that keep them quiet, and the lanes are loud with bargaining in many tongues. Sellers disclose the attachment, usually, and never the full extent of it.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/85ad7a58-c977-4abe-ab7a-e72fdbf9fc6b.png"
-          }
-        }
-      },
-      "Bargain Circles": {
-        "paths": [
-          "Cursed Stalls",
-          "Shadow Awnings"
+        "basicInfo": "A dangerous trade quarter of pacts, cursed goods, and temporary alliances between things that should never cooperate. Its visible life is shaped by wards, thresholds, ritual rules, names, relic custody, old debts, and consequences normal law cannot hold, especially around Dock Spine, Trade Row, Back Warrens, Signal Mast.\n\n## LAYOUT\nCursed stalls trading objects with attachments, bargain circles where deals bind with force, shadow awnings filtering the light to something bearable, and debt pens for those who could not meet terms.\n\n## WHO IS HERE\nTraders who disclose attachments usually and never fully, brokers, and debtors the bazaar considers ordinary commerce.\n\n## ACCESS\nOpen to anyone who arrives. There is no security because the bargains enforce themselves.\n\n## WHAT YOU CAN DO HERE\nBuy something powerful and attached. Strike a bargain and discover wording is everything. Free a debtor and assume their terms. Sell something you should have kept.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Bazaar is the Dark Dimension's market for pacts and cursed goods. Bargains enforce themselves, so there is no security.\n\n## SECRET\nThis season's bargains in the Bargain Circles all include a clause that lends the Reality Breach a small piece of the signer's will. Broker Row's brokers know and say nothing.\n\n## PEOPLE\n- Cursed Stalls: traders who disclose attachments, usually.\n- Broker Row: brokers.\n- Debt Pens: debtors.\n\n## HOOKS\n- A trader offers a visitor exactly what they need.\n- A debtor asks a visitor to take on their terms.\n\n## REGIONAL MAP PLACEMENT\nRift Bazaar lies in Rift Bazaar Plateau, on the map of Dark Dimension.",
+        "visualTags": [
+          "rift market",
+          "cursed stalls",
+          "shadow awnings",
+          "bargain circles",
+          "unnatural crowd",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Ground where deals are struck with binding force, inside rings of glowing script cut into the paving. The script flares when terms are agreed and settles to a dull red, and the market noise drops away inside a circle. Parties face each other across the line and choose each word slowly. Wording matters here in a way that has ruined people.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a486e0bc-96fa-49c8-99d3-079533e63c40.png"
-          }
-        }
-      },
-      "Shadow Awnings": {
-        "paths": [
-          "Bargain Circles",
-          "Debt Pens"
-        ],
-        "description": "Covered lanes where the Dark Dimension's light is filtered to something bearable for visitors from elsewhere. Layered black canvas and woven ward-cloth hang low over the paving, turning the violet glare into a soft dusk, and bells sewn into the hems ring faintly as the crowd brushes past. Newcomers tend to linger here before going further in.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ab54d1a8-20e4-4fa4-a7d9-4b81ef51986c.png"
-          }
-        }
-      },
-      "Debt Pens": {
-        "paths": [
-          "Shadow Awnings",
-          "Broker Row"
-        ],
-        "description": "Holding for those who agreed to terms they could not meet. The pens are open-fronted cages of black iron along a back lane under smoky lanterns, each with a tally board, and the debtors inside sit, sleep or work at small tasks. Chains rattle when a buyer stops to read the boards. The bazaar considers this ordinary commerce.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/6e5ac90f-9194-44c8-848c-272a85e9f2fc.png"
-          }
-        }
-      },
-      "Broker Row": {
-        "paths": [
-          "Debt Pens",
-          "Quarantine Stall"
-        ],
-        "description": "Where intermediaries arrange bargains between parties who will not deal directly. Brokers keep curtained booths along a narrow gallery, each lit by a single lamp, with a bench for each side and a heavy curtain between them. Voices stay low. A broker's fee is a share of the terms rather than currency, which is worth understanding first.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Quarantine Stall": {
-        "paths": [
-          "Broker Row",
-          "Cursed Stalls"
-        ],
-        "description": "A warded pen for goods whose attachments have activated, set apart at the end of a lane behind three rings of chalked sigils. Objects inside twitch, hum or glow against the wards, and the keeper sits outside the circle with long tongs and a ledger. The stallholder is paid by the bazaar rather than by sales, which says a good deal about what the job involves.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Rift Bazaar Plateau",
-    "factions": [
-      "Dark Dimension Cults"
-    ],
-    "basicInfo": "A dangerous trade quarter of pacts, cursed goods, and temporary alliances between things that should never cooperate. Its visible life is shaped by wards, thresholds, ritual rules, names, relic custody, old debts, and consequences normal law cannot hold, especially around Dock Spine, Trade Row, Back Warrens, Signal Mast.\n\n## LAYOUT\nCursed stalls trading objects with attachments, bargain circles where deals bind with force, shadow awnings filtering the light to something bearable, and debt pens for those who could not meet terms.\n\n## WHO IS HERE\nTraders who disclose attachments usually and never fully, brokers, and debtors the bazaar considers ordinary commerce.\n\n## ACCESS\nOpen to anyone who arrives. There is no security because the bargains enforce themselves.\n\n## WHAT YOU CAN DO HERE\nBuy something powerful and attached. Strike a bargain and discover wording is everything. Free a debtor and assume their terms. Sell something you should have kept.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Bazaar is the Dark Dimension's market for pacts and cursed goods. Bargains enforce themselves, so there is no security.\n\n## SECRET\nThis season's bargains in the Bargain Circles all include a clause that lends the Reality Breach a small piece of the signer's will. Broker Row's brokers know and say nothing.\n\n## PEOPLE\n- Cursed Stalls: traders who disclose attachments, usually.\n- Broker Row: brokers.\n- Debt Pens: debtors.\n\n## HOOKS\n- A trader offers a visitor exactly what they need.\n- A debtor asks a visitor to take on their terms.\n\n## REGIONAL MAP PLACEMENT\nRift Bazaar lies in Rift Bazaar Plateau, on the map of Dark Dimension.",
-    "visualTags": [
-      "rift market",
-      "cursed stalls",
-      "shadow awnings",
-      "bargain circles",
-      "unnatural crowd",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 5,
-      "max": 65
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 5,
+          "max": 65
         },
-        "imageUrl": "legacy/location_images/4962fe93-bece-46e9-a1c9-d1f5beb8c6f9.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/4962fe93-bece-46e9-a1c9-d1f5beb8c6f9.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Cursed Stalls": true,
+          "Bargain Circles": true,
+          "Shadow Awnings": true,
+          "Debt Pens": true,
+          "Broker Row": true,
+          "Quarantine Stall": true
+        }
+      },
+      "Order": {
+        "order": 84
       }
-    },
-    "initialKnown": false
+    }
   }
 }

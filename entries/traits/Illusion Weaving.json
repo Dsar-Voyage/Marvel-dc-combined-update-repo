@@ -1,59 +1,68 @@
 {
   "Illusion Weaving": {
-    "name": "Illusion Weaving",
-    "skills": [
-      {
-        "skill": "deception",
-        "modifier": 4
+    "id": "Illusion Weaving",
+    "components": {
+      "Trait": {
+        "name": "Illusion Weaving",
+        "skills": [
+          {
+            "skill": "deception",
+            "modifier": 4
+          },
+          {
+            "skill": "performance",
+            "modifier": 6
+          },
+          {
+            "skill": "power_control",
+            "modifier": 3
+          }
+        ],
+        "abilities": [
+          "Mirage Veil",
+          "Phantom Cue"
+        ],
+        "resources": [
+          {
+            "modifier": 10,
+            "resource": "focus"
+          },
+          {
+            "modifier": 5,
+            "resource": "energy"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "presence"
+          },
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🪞 You twist sight, sound, and expectation into convincing lies that can fool crowds, conceal where you stand, or make the whole battlefield a deception.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [
+          {
+            "item": "Holo-Mirror Charm",
+            "quantity": 1
+          }
+        ],
+        "vulnerabilities": [
+          "nullification"
+        ],
+        "traitNarrativeEffects": "Illusion narrates in the gap between senses and truth — hallways that were never there, a crowd watching a person who left, the vertigo of a victim mid-reveal. Craft is coherence: sound, shadow, and continuity sold together. Costs are concentration and conscience; minds unravel when reality is edited too often. Cameras, blind senses, and the touch test are honest counters. Once discovered, every certainty afterward is negotiable — which is the real weapon."
       },
-      {
-        "skill": "performance",
-        "modifier": 6
-      },
-      {
-        "skill": "power_control",
-        "modifier": 3
+      "Template": {},
+      "Order": {
+        "order": 549
       }
-    ],
-    "abilities": [
-      "Mirage Veil",
-      "Phantom Cue"
-    ],
-    "resources": [
-      {
-        "modifier": 10,
-        "resource": "focus"
-      },
-      {
-        "modifier": 5,
-        "resource": "energy"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "presence"
-      },
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🪞 You twist sight, sound, and expectation into convincing lies that can fool crowds, conceal where you stand, or make the whole battlefield a deception.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [
-      {
-        "item": "Holo-Mirror Charm",
-        "quantity": 1
-      }
-    ],
-    "vulnerabilities": [
-      "nullification"
-    ],
-    "traitNarrativeEffects": "Illusion narrates in the gap between senses and truth — hallways that were never there, a crowd watching a person who left, the vertigo of a victim mid-reveal. Craft is coherence: sound, shadow, and continuity sold together. Costs are concentration and conscience; minds unravel when reality is edited too often. Cameras, blind senses, and the touch test are honest counters. Once discovered, every certainty afterward is negotiable — which is the real weapon."
+    }
   }
 }

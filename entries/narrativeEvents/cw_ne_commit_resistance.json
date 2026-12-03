@@ -1,40 +1,49 @@
 {
   "cw_ne_commit_resistance": {
-    "beats": "The resistance has just been chosen, and this scene makes the commitment real. Stage now the line that cannot be uncrossed: sheltering someone SHIELD is hunting, refusing a direct order in front of witnesses, or walking into a resistance safehouse for the first time and being allowed to see faces. Someone from the resistance side accepts the new member into the network, Captain America if the context supports it and a safehouse coordinator otherwise, and the acceptance is quiet, practical, and heavier than any ceremony. The default course, as pressure the player characters can change: during the scene, evidence surfaces that the institutional side now knows: an agency contact stops returning calls, a name appears on a watch designation, or a former colleague on the registration side passes a warning that is also a goodbye. Nothing here is a rehearsal or a meeting set for later; the line is crossed in this scene.\n\nA hero or team party shelters a hunted colleague or refuses an order from people it used to work beside. An agency or government party breaks with its own office in front of witnesses and is accepted for what it knows. A civilian or street-level party hides a neighbour, a sibling or a stranger and is shown the network that moves them. A villain party that throws in with the resistance is accepted for what it can do and trusted with nothing yet. If the choice was made alone, the network comes to it now: a coordinator at the back door, a hunted hero asking for shelter.\n\nThe event is complete when the player characters have been accepted inside the resistance network and a sign that the institutional side now knows, and what it cost them, has surfaced.",
-    "title": "Going Underground",
-    "targetTurns": 8,
-    "onCompleteEffects": [
-      {
-        "key": "cw_ne_commit_resistanceDone",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
+    "id": "cw_ne_commit_resistance",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "The resistance has just been chosen, and this scene makes the commitment real. Stage now the line that cannot be uncrossed: sheltering someone SHIELD is hunting, refusing a direct order in front of witnesses, or walking into a resistance safehouse for the first time and being allowed to see faces. Someone from the resistance side accepts the new member into the network, Captain America if the context supports it and a safehouse coordinator otherwise, and the acceptance is quiet, practical, and heavier than any ceremony. The default course, as pressure the player characters can change: during the scene, evidence surfaces that the institutional side now knows: an agency contact stops returning calls, a name appears on a watch designation, or a former colleague on the registration side passes a warning that is also a goodbye. Nothing here is a rehearsal or a meeting set for later; the line is crossed in this scene.\n\nA hero or team party shelters a hunted colleague or refuses an order from people it used to work beside. An agency or government party breaks with its own office in front of witnesses and is accepted for what it knows. A civilian or street-level party hides a neighbour, a sibling or a stranger and is shown the network that moves them. A villain party that throws in with the resistance is accepted for what it can do and trusted with nothing yet. If the choice was made alone, the network comes to it now: a coordinator at the back door, a hunted hero asking for shelter.\n\nThe event is complete when the player characters have been accepted inside the resistance network and a sign that the institutional side now knows, and what it cost them, has surfaced.",
+        "title": "Going Underground",
+        "targetTurns": 8,
+        "onCompleteEffects": [
+          {
+            "key": "cw_ne_commit_resistanceDone",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "You're underground now. Find the resistance's next operation.",
+            "source": "objective"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Civil War",
+            "objectiveId": "side"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Civil War",
+            "objectiveId": "side"
+          },
+          {
+            "type": "quest-objective-reveal",
+            "questId": "The Civil War",
+            "objectiveId": "resistance"
+          },
+          {
+            "type": "quest-objective-complete",
+            "questId": "The Civil War",
+            "objectiveId": "resistance"
+          }
+        ]
       },
-      {
-        "type": "party-next-step-set",
-        "text": "You're underground now. Find the resistance's next operation.",
-        "source": "objective"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Civil War",
-        "objectiveId": "side"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Civil War",
-        "objectiveId": "side"
-      },
-      {
-        "type": "quest-objective-reveal",
-        "questId": "The Civil War",
-        "objectiveId": "resistance"
-      },
-      {
-        "type": "quest-objective-complete",
-        "questId": "The Civil War",
-        "objectiveId": "resistance"
+      "Template": {},
+      "Order": {
+        "order": 40
       }
-    ]
+    }
   }
 }

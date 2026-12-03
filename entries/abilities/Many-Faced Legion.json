@@ -1,20 +1,29 @@
 {
   "Many-Faced Legion": {
-    "name": "Many-Faced Legion",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Give separate duplicates distinct disguises while preserving one identity and preventing copied powers or memories.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Shapeshifting"
+    "id": "Many-Faced Legion",
+    "components": {
+      "Ability": {
+        "name": "Many-Faced Legion",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Give separate duplicates distinct disguises while preserving one identity and preventing copied powers or memories.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Shapeshifting"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Self-Duplication"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Self-Duplication"
+      "Template": {},
+      "Order": {
+        "order": 664
       }
-    ]
+    }
   }
 }

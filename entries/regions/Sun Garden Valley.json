@@ -1,25 +1,33 @@
 {
   "Sun Garden Valley": {
-    "name": "Sun Garden Valley",
-    "realm": "Tamaran",
-    "x": 0,
-    "y": 1,
-    "basicInfo": "A broad, sheltered valley of purple-leafed forests and stepped agricultural hillsides basks beneath a warm amber sky and golden sunshine. Clear streams tumble down through the Sun Gardens, where massive terraced planters and organic pavilions fill the breathable air with the thick, heady fragrance of Tamaranean blossoms.",
-    "hiddenInfo": "Blighted spores from the eastern badlands are creeping into the lower irrigation channels, threatening the valley's primary harvest.",
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ba7ca938-f279-4fb3-8d84-8fdfc484feae.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "Sun Garden Valley",
+    "components": {
+      "Region": {
+        "name": "Sun Garden Valley",
+        "realm": "Tamaran",
+        "x": 0,
+        "y": 1,
+        "basicInfo": "A broad, sheltered valley of purple-leafed forests and stepped agricultural hillsides basks beneath a warm amber sky and golden sunshine. Clear streams tumble down through the Sun Gardens, where massive terraced planters and organic pavilions fill the breathable air with the thick, heady fragrance of Tamaranean blossoms.",
+        "hiddenInfo": "Blighted spores from the eastern badlands are creeping into the lower irrigation channels, threatening the valley's primary harvest.",
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/ba7ca938-f279-4fb3-8d84-8fdfc484feae.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "factions": [
+          "Tamaranean Crown"
+        ]
+      },
+      "Order": {
+        "order": 431
       }
-    },
-    "factions": [
-      "Tamaranean Crown"
-    ]
+    }
   }
 }

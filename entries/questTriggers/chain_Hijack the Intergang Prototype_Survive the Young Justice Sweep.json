@@ -1,20 +1,29 @@
 {
   "chain/Hijack the Intergang Prototype/Survive the Young Justice Sweep": {
-    "name": "chain/Hijack the Intergang Prototype/Survive the Young Justice Sweep",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Hijack the Intergang Prototype"
+    "id": "chain/Hijack the Intergang Prototype/Survive the Young Justice Sweep",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Hijack the Intergang Prototype/Survive the Young Justice Sweep",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Hijack the Intergang Prototype"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Survive the Young Justice Sweep"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 354
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Survive the Young Justice Sweep"
-      }
-    ]
+    }
   }
 }

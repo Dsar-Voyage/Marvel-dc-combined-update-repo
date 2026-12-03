@@ -1,164 +1,60 @@
 {
   "Keystone City": {
-    "x": -25,
-    "y": -39,
-    "name": "Keystone City",
-    "areas": {
-      "Foundry Mile": {
-        "paths": [
-          "Downtown Keystone",
-          "Rail Terminal District",
-          "Riverside Commons"
+    "id": "Keystone City",
+    "components": {
+      "Location": {
+        "x": -25,
+        "y": -39,
+        "name": "Keystone City",
+        "radius": 1,
+        "region": "Central United States Hero Belt",
+        "factions": [
+          "Justice League",
+          "S.T.A.R. Labs"
         ],
-        "description": "An industrial strip of machine works, fabrication plants, steel sheds and labor-heavy infrastructure still central to the city's identity. Sawtooth roofs run for a mile along the river, a pour glowing orange through open shed doors, and shift whistles blow at six, two and ten. Half the sheds are empty; their windows are still kept whole.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/915bb030-b1bb-445a-a901-1f632b9d5e1d.png"
-          }
-        }
-      },
-      "Downtown Keystone": {
-        "paths": [
-          "Rail Terminal District",
-          "Foundry Mile",
-          "Riverside Commons"
+        "basicInfo": "A tougher river city of rail history, foundries, municipal pragmatism, and blue-collar continuity across from Central City's brighter self-image. It shares the same strange relationship to speed-driven crises, but its response culture feels older, sturdier, and less interested in pretending the city is ever fully under control.\n\n## LAYOUT\nA river city of rail history, foundries, and working neighborhoods, tougher and less polished than Central across the water. Municipal pragmatism over civic ambition. Industry is diminished but still operating.\n\n## WHO IS HERE\nFoundry and rail workers, union structures with genuine power, municipal staff, and families across generations. The city is proud of being the harder half of the pair.\n\n## ACCESS\nFully open. Union and neighborhood standing is the real access, and it is earned through work rather than reputation.\n\n## WHAT YOU CAN DO HERE\nWork through unions and neighborhood structures. Investigate industrial crime. Cross the river and find the rules different. Establish standing by being useful rather than impressive.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nKeystone is overshadowed by Central City, which hides how much unusual activity, recovery work and infrastructure stress it quietly absorbs. Wally West lives on Riverside Commons and protects the city as the Flash's partner. The Rogues live here because the rent is cheap and the police are slow.\n\n## SECRET\nMirror Master (Evan McCulloch) has hidden a mirror passage under the Old Market Blocks that lets the Rogues cross into Central City unseen. The clue: a mirror in a pawn shop that shows a different street.\n\n## PEOPLE\n- Old Market Blocks: Golden Glider (Lisa Snart) and Mirror Master.\n- Rail Terminal District: Weather Wizard (Mark Mardon), who can bring a storm on command.\n\n## HOOKS\n- A foundry closes, and the Rogues offer the laid-off workers well-paid jobs.\n\n## REGIONAL MAP PLACEMENT\nKeystone City lies in Central United States Hero Belt, on the world map of Earth.",
+        "visualTags": [
+          "brick midwest skyline",
+          "rail lines",
+          "steelworks",
+          "river bridges",
+          "broad streets",
+          "public plazas",
+          "industrial heritage",
+          "commuter stations"
         ],
-        "description": "Old towers, municipal plazas, transit depots and busy commercial streets make up this sturdy urban core, built on generations of practical growth. Railroad-era granite blocks stand beside plain newer ones, and buses hiss at a depot under a steel canopy. Nothing here was built to impress, and most of it is still standing.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c584b7b2-ad4b-48b7-aa6e-de3351ba9456.png"
-          }
-        }
-      },
-      "Old Market Blocks": {
-        "paths": [
-          "Rail Terminal District",
-          "Riverside Commons",
-          "Keystone City North Housing Grid"
-        ],
-        "description": "This district of brick storefronts, family businesses, food halls and older neighborhood routes survived waves of modernization. A cast-iron market hall with a glass roof anchors the blocks, and the chop of cleavers and a polka station on the radio carry across its stalls. Most stalls are run by grandchildren of the first stallholders.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/8c77eaaf-2038-4258-adf0-41ad6801cb5e.png"
-          }
-        }
-      },
-      "Riverside Commons": {
-        "paths": [
-          "Downtown Keystone",
-          "Foundry Mile",
-          "Old Market Blocks"
-        ],
-        "description": "A broad river district of public parks, bridges, civic monuments and walking paths overlooking the water between Keystone and Central City. Iron truss bridges cross to the far bank, and the paths pass a memorial obelisk, a band shell and an old boathouse turned bar with a deck over the river. Central City's towers shine across the water while this bank stays brick and lamplight. Dog walkers, anglers and shift workers heading home share the benches to the sound of barge horns. Nobody here asks which side of the river anyone comes from.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/1bfc0f1e-5129-42c6-a7d3-0460e2784655.png"
-          }
-        }
-      },
-      "Keystone City North Housing Grid": {
-        "paths": [
-          "Old Market Blocks"
-        ],
-        "description": "Row homes, schools, corner bars and a local identity shaped by work, routine and long memory fill this wide residential quarter. Brick row houses with stoops run straight toward the foundry stacks, screen doors slapping, bowling trophies in the bar windows. Families keep the same pew and the same address for generations.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c3655422-f297-4c50-892e-51f4f3088596.png"
-          }
-        }
-      },
-      "Rail Terminal District": {
-        "paths": [
-          "Downtown Keystone",
-          "Foundry Mile",
-          "Old Market Blocks"
-        ],
-        "description": "A transportation hub of freight stations, commuter platforms, switching yards and the city pulse of arrivals and departures. Announcements echo under the brick terminal's dome while freight cars clank in the yards behind it day and night. Retired railmen sit on the plaza benches and watch the yard as if it were still their shift.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/e8902ac2-bd86-4b5a-a65c-07ff12381cf6.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Central United States Hero Belt",
-    "factions": [
-      "Justice League",
-      "S.T.A.R. Labs"
-    ],
-    "basicInfo": "A tougher river city of rail history, foundries, municipal pragmatism, and blue-collar continuity across from Central City's brighter self-image. It shares the same strange relationship to speed-driven crises, but its response culture feels older, sturdier, and less interested in pretending the city is ever fully under control.\n\n## LAYOUT\nA river city of rail history, foundries, and working neighborhoods, tougher and less polished than Central across the water. Municipal pragmatism over civic ambition. Industry is diminished but still operating.\n\n## WHO IS HERE\nFoundry and rail workers, union structures with genuine power, municipal staff, and families across generations. The city is proud of being the harder half of the pair.\n\n## ACCESS\nFully open. Union and neighborhood standing is the real access, and it is earned through work rather than reputation.\n\n## WHAT YOU CAN DO HERE\nWork through unions and neighborhood structures. Investigate industrial crime. Cross the river and find the rules different. Establish standing by being useful rather than impressive.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nKeystone is overshadowed by Central City, which hides how much unusual activity, recovery work and infrastructure stress it quietly absorbs. Wally West lives on Riverside Commons and protects the city as the Flash's partner. The Rogues live here because the rent is cheap and the police are slow.\n\n## SECRET\nMirror Master (Evan McCulloch) has hidden a mirror passage under the Old Market Blocks that lets the Rogues cross into Central City unseen. The clue: a mirror in a pawn shop that shows a different street.\n\n## PEOPLE\n- Old Market Blocks: Golden Glider (Lisa Snart) and Mirror Master.\n- Rail Terminal District: Weather Wizard (Mark Mardon), who can bring a storm on command.\n\n## HOOKS\n- A foundry closes, and the Rogues offer the laid-off workers well-paid jobs.\n\n## REGIONAL MAP PLACEMENT\nKeystone City lies in Central United States Hero Belt, on the world map of Earth.",
-    "visualTags": [
-      "brick midwest skyline",
-      "rail lines",
-      "steelworks",
-      "river bridges",
-      "broad streets",
-      "public plazas",
-      "industrial heritage",
-      "commuter stations"
-    ],
-    "npcLevelRange": {
-      "min": 2,
-      "max": 42
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 2,
+          "max": 42
         },
-        "imageUrl": "legacy/location_images/dce2612a-d16e-47a2-8e95-d6ef63528403.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/dce2612a-d16e-47a2-8e95-d6ef63528403.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Foundry Mile": true,
+          "Downtown Keystone": true,
+          "Old Market Blocks": true,
+          "Riverside Commons": true,
+          "Keystone City North Housing Grid": true,
+          "Rail Terminal District": true
+        }
+      },
+      "Order": {
+        "order": 116
       }
-    },
-    "initialKnown": true
+    }
   }
 }

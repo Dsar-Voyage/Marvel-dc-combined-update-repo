@@ -1,42 +1,51 @@
 {
   "Lantern Construct Combat": {
-    "name": "Lantern Construct Combat",
-    "skills": [
-      {
-        "skill": "martial_arts",
-        "modifier": 8
+    "id": "Lantern Construct Combat",
+    "components": {
+      "Trait": {
+        "name": "Lantern Construct Combat",
+        "skills": [
+          {
+            "skill": "martial_arts",
+            "modifier": 8
+          },
+          {
+            "skill": "insight",
+            "modifier": 4
+          },
+          {
+            "skill": "perception",
+            "modifier": 5
+          },
+          {
+            "skill": "resolve",
+            "modifier": 5
+          }
+        ],
+        "abilities": [
+          "Construct Guard Shift"
+        ],
+        "resources": [],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "willpower"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "💍 A curriculum that fuses hard-light constructs with movement, defense, grappling, ranged pressure and battlefield architecture. It teaches construct use; it grants no ring.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "The discipline teaches construct application but grants no ring, emotional-spectrum connection, or hard-light power. Ring users of other colors may learn the general techniques even when the named joint ability requires a specific bearer trait."
       },
-      {
-        "skill": "insight",
-        "modifier": 4
-      },
-      {
-        "skill": "perception",
-        "modifier": 5
-      },
-      {
-        "skill": "resolve",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 884
       }
-    ],
-    "abilities": [
-      "Construct Guard Shift"
-    ],
-    "resources": [],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "willpower"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "💍 A curriculum that fuses hard-light constructs with movement, defense, grappling, ranged pressure and battlefield architecture. It teaches construct use; it grants no ring.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "The discipline teaches construct application but grants no ring, emotional-spectrum connection, or hard-light power. Ring users of other colors may learn the general techniques even when the named joint ability requires a specific bearer trait."
+    }
   }
 }

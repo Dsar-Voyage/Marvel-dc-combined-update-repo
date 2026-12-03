@@ -1,25 +1,34 @@
 {
   "Offer note: Machine Head's Auction": {
-    "name": "Offer note: Machine Head's Auction",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Machine Head's Auction",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Machine Head's Auction",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Machine Head's Auction",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Machine Head's Auction",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A black invitation card brings the party a lead now, in this scene: it is slipped to them with a time and a warehouse address, advertising Machine Head's sale of salvaged alien technology, Viltrumite pieces among it. The ask is to infiltrate or break up the auction. The work is in New York City. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 679
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A black invitation card brings the party a lead now, in this scene: it is slipped to them with a time and a warehouse address, advertising Machine Head's sale of salvaged alien technology, Viltrumite pieces among it. The ask is to infiltrate or break up the auction. The work is in New York City. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

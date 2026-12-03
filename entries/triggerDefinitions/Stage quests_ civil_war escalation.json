@@ -1,55 +1,64 @@
 {
   "Stage quests: civil_war escalation": {
-    "name": "Stage quests: civil_war escalation",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "civilWarStage",
-        "operator": "equals",
-        "value": "escalation"
+    "id": "Stage quests: civil_war escalation",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage quests: civil_war escalation",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "civilWarStage",
+            "operator": "equals",
+            "value": "escalation"
+          },
+          {
+            "type": "read-boolean",
+            "key": "civilWarActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "Underground Signal",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: An encrypted handoff reaches the party from the resistance underground: someone wants a face-to-face meeting outside official channels, and the signal asks them to follow it to its source. It ends with a safehouse code phrase. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "story",
+            "instruction": "Narrator only: A Daily Bugle source tells the party that Peter Parker's registration status has become a flashpoint, and asks them to find him before the Act forces his hand. The source warns the story could run by morning. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "story",
+            "instruction": "Narrator only: A registration-side compliance liaison brings the party an offer now, in this scene: a courteous message promises legal cover, transition help and identity protection, and names a meeting time. The ask is to meet the liaison and judge whether the offer is real support or a setup. The work is in Washington, D.C. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Underground Signal"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Spider Problem"
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Price of Compliance"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "civilWarActive",
-        "operator": "equals",
-        "value": true
-      },
-      {
-        "type": "quest-status",
-        "questId": "Underground Signal",
-        "operator": "equals",
-        "value": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 357
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: An encrypted handoff reaches the party from the resistance underground: someone wants a face-to-face meeting outside official channels, and the signal asks them to follow it to its source. It ends with a safehouse code phrase. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "story",
-        "instruction": "Narrator only: A Daily Bugle source tells the party that Peter Parker's registration status has become a flashpoint, and asks them to find him before the Act forces his hand. The source warns the story could run by morning. The work is in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "story",
-        "instruction": "Narrator only: A registration-side compliance liaison brings the party an offer now, in this scene: a courteous message promises legal cover, transition help and identity protection, and names a meeting time. The ask is to meet the liaison and judge whether the offer is real support or a setup. The work is in Washington, D.C. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Underground Signal"
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Spider Problem"
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Price of Compliance"
-      }
-    ]
+    }
   }
 }

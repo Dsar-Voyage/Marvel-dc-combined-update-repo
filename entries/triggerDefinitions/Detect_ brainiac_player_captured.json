@@ -1,68 +1,77 @@
 {
   "Detect: brainiac_player_captured": {
-    "name": "Detect: brainiac_player_captured",
-    "recurring": false,
-    "conditions": [
-      {
-        "key": "brainiacInvasionActive",
-        "type": "read-boolean",
-        "value": true,
-        "operator": "equals"
+    "id": "Detect: brainiac_player_captured",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Detect: brainiac_player_captured",
+        "recurring": false,
+        "conditions": [
+          {
+            "key": "brainiacInvasionActive",
+            "type": "read-boolean",
+            "value": true,
+            "operator": "equals"
+          },
+          {
+            "type": "story",
+            "query": "The player is captured by Brainiac, collected into a bottled environment, or taken aboard the ship as a specimen. Not when the player is only knocked down, nearly taken, or still fighting off a capture while free, or when someone else is taken."
+          },
+          {
+            "key": "brainiacCaptured",
+            "type": "read-boolean",
+            "value": false,
+            "operator": "equals"
+          },
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Bb]ottl|[Ss]pecimen|[Cc]aptur|[Cc]ollected|taken aboard"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "4"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "The player has been captured by Brainiac. They are inside a bottled city or the ship's specimen archive. The environment is fully preserved — architecture intact, air correct, gravity correct — but sealed. Brainiac has catalogued every prison break in recorded history. The player needs to find the angle Brainiac did not catalogue because it did not exist yet. Other prisoners are present. Some of them have been here a very long time."
+          },
+          {
+            "key": "brainiacCaptured",
+            "type": "write-boolean",
+            "value": true,
+            "operator": "set"
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "bi_ne_specimen_archive"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "bi_ne_specimen_archive"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Find a way out of Brainiac's collection.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "story",
-        "query": "The player is captured by Brainiac, collected into a bottled environment, or taken aboard the ship as a specimen. Not when the player is only knocked down, nearly taken, or still fighting off a capture while free, or when someone else is taken."
-      },
-      {
-        "key": "brainiacCaptured",
-        "type": "read-boolean",
-        "value": false,
-        "operator": "equals"
-      },
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "[Bb]ottl|[Ss]pecimen|[Cc]aptur|[Cc]ollected|taken aboard"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "4"
+      "Template": {},
+      "Order": {
+        "order": 311
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "The player has been captured by Brainiac. They are inside a bottled city or the ship's specimen archive. The environment is fully preserved — architecture intact, air correct, gravity correct — but sealed. Brainiac has catalogued every prison break in recorded history. The player needs to find the angle Brainiac did not catalogue because it did not exist yet. Other prisoners are present. Some of them have been here a very long time."
-      },
-      {
-        "key": "brainiacCaptured",
-        "type": "write-boolean",
-        "value": true,
-        "operator": "set"
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "bi_ne_specimen_archive"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "bi_ne_specimen_archive"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Find a way out of Brainiac's collection.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

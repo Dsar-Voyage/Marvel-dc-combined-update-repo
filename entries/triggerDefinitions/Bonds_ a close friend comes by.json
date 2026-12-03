@@ -1,35 +1,44 @@
 {
   "Bonds: a close friend comes by": {
-    "name": "Bonds: a close friend comes by",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-number",
-        "key": "cBand",
-        "operator": "greaterThanOrEqual",
-        "value": 4
+    "id": "Bonds: a close friend comes by",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Bonds: a close friend comes by",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-number",
+            "key": "cBand",
+            "operator": "greaterThanOrEqual",
+            "value": 4
+          },
+          {
+            "type": "read-number",
+            "key": "cBand",
+            "operator": "lessThanOrEqual",
+            "value": 8
+          },
+          {
+            "type": "read-boolean",
+            "key": "bvDone",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": ""
+          }
+        ],
+        "effects": [],
+        "script": "(function(k){var P={\"AxgxzInu\":\"Cyborg\"};var check=function(q){var r=k(q);return r&&r.map?r.map(function(x){return P[x]||x}):P[r]||r};\n(function(){var d=check({type:'read-number',key:'cDay'})||0;var A=check({type:'action-text'});var t=String(Array.isArray(A)?(A[A.length-1]||''):(A||''));if(/\\b(skip|sleep|go to bed|turn in|until (tomorrow|morning|the next day))\\b/i.test(t))return;var cb=check({type:'npc-in-combat',npc:'anySceneNPC'});if(cb===true||cb&&typeof cb==='object'&&Object.keys(cb).some(function(k){return cb[k]===true;}))return;storage.bvDone=true;var U={};String(storage.bvU||'').split('|').forEach(function(e){var p=e.split('~');if(p.length===2)U[p[0]]=Number(p[1]);});var F=[\"Mary Jane Watson\",\"Aunt May\",\"Spider-Man\",\"Miles Morales\",\"Ghost-Spider\",\"Jimmy Olsen\",\"Lois Lane\",\"Superman\",\"Supergirl\",\"Perry White\",\"Cat Grant\",\"Batman\",\"Alfred Pennyworth\",\"Nightwing\",\"Red Robin\",\"Damian Wayne\",\"Robin\",\"Red Hood\",\"Batwoman\",\"Wonder Woman\",\"Captain America\",\"Iron Man\",\"Pepper Potts\",\"Happy Hogan\",\"Black Widow\",\"Hawkeye\",\"Kate Bishop\",\"Falcon\",\"Winter Soldier\",\"Thor\",\"Jane Foster\",\"Daredevil\",\"Foggy Nelson\",\"Karen Page\",\"Jessica Jones\",\"Luke Cage\",\"Iron Fist\",\"Misty Knight\",\"Ms. Marvel\",\"Captain Marvel\",\"Scarlet Witch\",\"The Vision\",\"Kitty Pryde\",\"Storm\",\"Wolverine\",\"Jubilee\",\"Rogue\",\"Gambit\",\"Nightcrawler\",\"Beast\",\"Cyclops\",\"Jean Grey\",\"Invincible\",\"Debbie Grayson\",\"Atom Eve\",\"Amber Bennett\",\"William Clockwell\",\"The Flash\",\"Wally West\",\"Hal Jordan\",\"John Stewart\",\"Jessica Cruz\",\"Green Arrow\",\"Black Canary\",\"Aquaman\",\"Cyborg\",\"Beast Boy\",\"Raven\",\"Starfire\",\"Zatanna\",\"John Constantine\",\"Doctor Strange\",\"Wong\",\"Shang-Chi\",\"Ironheart\",\"America Chavez\",\"Harley Quinn\",\"Catwoman\",\"Black Cat\",\"Commissioner Gordon\",\"Renee Montoya\",\"Lucius Fox\",\"Nova\",\"Booster Gold\",\"Rex Splode\",\"Dupli-Kate\",\"Monster Girl\",\"Robot\",\"Cecil Stedman\",\"Allen the Alien\",\"Shrinking Rae\",\"Black Samson\",\"Bulletproof\",\"Wonder Girl\",\"Superboy\",\"Impulse\"],SC=check({type:'npc-in-scene',npc:'anySceneNPC'}),IN=SC&&typeof SC==='object'?SC:{},C=[],i;for(i=0;i<F.length;i++){if(IN[F[i]])continue;var r=check({type:'npc-relationship',npc:F[i]});if(typeof r==='number'&&r>=41)C.push([F[i],r]);}if(!C.length)return;C.sort(function(x,y){return(U[x[0]]||0)-(U[y[0]]||0)||y[1]-x[1];});var n=C[0][0],r0=C[0][1];U[n]=d;storage.bvU=Object.keys(U).map(function(k){return k+'~'+U[k];}).join('|');var pl=check({type:'party-location'})||'',ar=check({type:'party-area'})||'',nl=check({type:'npc-location',npc:n});var what=r0>=61?'checks in on the player, confides something personal or asks them along to something that matters to them':'brings one thing of their own: an invitation, a plan, a challenge or a question about the player’s day';if(typeof nl==='string'&&nl&&nl===pl){effects.push({type:'npc-placement',npc:n,operation:'moveTo',location:pl,area:ar});effects.push({type:'story',instruction:'Narrator only: because they are close, '+n+' comes looking for the player character this turn and '+what+', in their own voice and style. One move only: it does not pull the player away or decide for them, a no is taken gracefully, and nobody treats the visit as unusual.'});log('bond visit '+n+' '+r0);return;}effects.push({type:'story',instruction:'Narrator only: this turn the player character’s phone or comm buzzes with a short message from '+n+', a close friend currently elsewhere: it '+what+', in their own voice. One message; the player decides whether to answer.'});log('bond message '+n+' '+r0);})();\n})(check);",
+        "phase": "planning"
       },
-      {
-        "type": "read-number",
-        "key": "cBand",
-        "operator": "lessThanOrEqual",
-        "value": 8
-      },
-      {
-        "type": "read-boolean",
-        "key": "bvDone",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": ""
+      "Template": {},
+      "Order": {
+        "order": 834
       }
-    ],
-    "effects": [],
-    "script": "(function(){var d=check({type:'read-number',key:'cDay'})||0;var A=check({type:'action-text'});var t=String(Array.isArray(A)?(A[A.length-1]||''):(A||''));if(/\\b(skip|sleep|go to bed|turn in|until (tomorrow|morning|the next day))\\b/i.test(t))return;var cb=check({type:'npc-in-combat',npc:'anySceneNPC'});if(cb===true||cb&&typeof cb==='object'&&Object.keys(cb).some(function(k){return cb[k]===true;}))return;storage.bvDone=true;var U={};String(storage.bvU||'').split('|').forEach(function(e){var p=e.split('~');if(p.length===2)U[p[0]]=Number(p[1]);});var F=[\"Mary Jane Watson\",\"Aunt May\",\"Spider-Man\",\"Miles Morales\",\"Ghost-Spider\",\"Jimmy Olsen\",\"Lois Lane\",\"Superman\",\"Supergirl\",\"Perry White\",\"Cat Grant\",\"Batman\",\"Alfred Pennyworth\",\"Nightwing\",\"Red Robin\",\"Damian Wayne\",\"Robin\",\"Red Hood\",\"Batwoman\",\"Wonder Woman\",\"Captain America\",\"Iron Man\",\"Pepper Potts\",\"Happy Hogan\",\"Black Widow\",\"Hawkeye\",\"Kate Bishop\",\"Falcon\",\"Winter Soldier\",\"Thor\",\"Jane Foster\",\"Daredevil\",\"Foggy Nelson\",\"Karen Page\",\"Jessica Jones\",\"Luke Cage\",\"Iron Fist\",\"Misty Knight\",\"Ms. Marvel\",\"Captain Marvel\",\"Scarlet Witch\",\"The Vision\",\"Kitty Pryde\",\"Storm\",\"Wolverine\",\"Jubilee\",\"Rogue\",\"Gambit\",\"Nightcrawler\",\"Beast\",\"Cyclops\",\"Jean Grey\",\"Invincible\",\"Debbie Grayson\",\"Atom Eve\",\"Amber Bennett\",\"William Clockwell\",\"The Flash\",\"Wally West\",\"Hal Jordan\",\"John Stewart\",\"Jessica Cruz\",\"Green Arrow\",\"Black Canary\",\"Aquaman\",\"Cyborg\",\"Beast Boy\",\"Raven\",\"Starfire\",\"Zatanna\",\"John Constantine\",\"Doctor Strange\",\"Wong\",\"Shang-Chi\",\"Ironheart\",\"America Chavez\",\"Harley Quinn\",\"Catwoman\",\"Black Cat\",\"Commissioner Gordon\",\"Renee Montoya\",\"Lucius Fox\",\"Nova\",\"Booster Gold\",\"Rex Splode\",\"Dupli-Kate\",\"Monster Girl\",\"Robot\",\"Cecil Stedman\",\"Allen the Alien\",\"Shrinking Rae\",\"Black Samson\",\"Bulletproof\",\"Wonder Girl\",\"Superboy\",\"Impulse\"],SC=check({type:'npc-in-scene',npc:'anySceneNPC'}),IN=SC&&typeof SC==='object'?SC:{},C=[],i;for(i=0;i<F.length;i++){if(IN[F[i]])continue;var r=check({type:'npc-relationship',npc:F[i]});if(typeof r==='number'&&r>=41)C.push([F[i],r]);}if(!C.length)return;C.sort(function(x,y){return(U[x[0]]||0)-(U[y[0]]||0)||y[1]-x[1];});var n=C[0][0],r0=C[0][1];U[n]=d;storage.bvU=Object.keys(U).map(function(k){return k+'~'+U[k];}).join('|');var pl=check({type:'party-location'})||'',ar=check({type:'party-area'})||'',nl=check({type:'npc-location',npc:n});var what=r0>=61?'checks in on the player, confides something personal or asks them along to something that matters to them':'brings one thing of their own: an invitation, a plan, a challenge or a question about the player’s day';if(typeof nl==='string'&&nl&&nl===pl){effects.push({type:'npc-placement',npc:n,operation:'moveTo',location:pl,area:ar});effects.push({type:'story',instruction:'Narrator only: because they are close, '+n+' comes looking for the player character this turn and '+what+', in their own voice and style. One move only: it does not pull the player away or decide for them, a no is taken gracefully, and nobody treats the visit as unusual.'});log('bond visit '+n+' '+r0);return;}effects.push({type:'story',instruction:'Narrator only: this turn the player character’s phone or comm buzzes with a short message from '+n+', a close friend currently elsewhere: it '+what+', in their own voice. One message; the player decides whether to answer.'});log('bond message '+n+' '+r0);})();",
-    "phase": "planning"
+    }
   }
 }

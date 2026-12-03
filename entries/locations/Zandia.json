@@ -1,163 +1,57 @@
 {
   "Zandia": {
-    "x": 0,
-    "y": 25,
-    "name": "Zandia",
-    "areas": {
-      "Temple Axis": {
-        "paths": [
-          "Ministry Ward",
-          "Old Market Lanes",
-          "Zandia Worker Quarter"
+    "id": "Zandia",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 25,
+        "name": "Zandia",
+        "radius": 1,
+        "region": "Eastern Europe and Black Sea Shadow Corridor",
+        "factions": [],
+        "basicInfo": "A harsh authoritarian state built on blood cult symbolism, strict control, propaganda ritual, and a national atmosphere of fear treated as order. Zandia feels less like a country at peace with itself and more like a territory managed through spectacle, intimidation, and the constant reminder that ideology is never far from violence.\n\n## LAYOUT\nAn authoritarian state built on cult symbolism, propaganda ritual, and strict control, with sanctuary infrastructure that is genuinely constitutional. Public spaces are designed for display.\n\n## WHO IS HERE\nCitizens under a cult-state apparatus, officials administering sanctuary as a legal service, and residents who arrived because they could not go anywhere else.\n\n## ACCESS\nZandia admits almost anyone. Departure is a legal process and removal without one is an act of war under its constitution.\n\n## WHAT YOU CAN DO HERE\nTake sanctuary, lawfully. Extract someone and create an international incident. Negotiate with a state that sells refuge. Discover the cult apparatus is not theater.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nZandia makes belief indistinguishable from obedience, which means any crisis can become religious escalation at once. The Church of Blood rules from the Temple Axis; the ministries administer sanctuary as a paid service and pass the fees up to the temple. Its high priest, Brother Blood, is mostly abroad, and two clergy factions are fighting over who rules in his place.\n\n## SECRET\nOne clergy faction has begun taking sacrifices from among the sanctuary guests. The guest registry at the Ministry Ward has names struck out with no release date, and a stained altar lies beneath Blood Square.\n\n## PEOPLE\n- Temple Axis: priests of the Church of Blood and their armed acolytes.\n- Ministry Ward: sanctuary clerks, a registry officer who is afraid.\n- Border Command: soldiers who enforce departures on temple paperwork.\n- Old Market Lanes and Zandia Worker Quarter: citizens who perform devotion in public and whisper in private, and sanctuary guests running out of money.\n\n## HOOKS\n- A sanctuary guest is walked to the border under a release she never signed.\n- A merchant reports guests vanishing from the sanctuary hotels.\n\n## REGIONAL MAP PLACEMENT\nZandia lies in Eastern Europe and Black Sea Shadow Corridor, on the world map of Earth.",
+        "visualTags": [
+          "authoritarian boulevard",
+          "ritual banners",
+          "armed checkpoints",
+          "red-black stone",
+          "crowded market lanes",
+          "temple-government axis",
+          "military compounds",
+          "fear-heavy public square"
         ],
-        "description": "A ritual-political corridor of cult architecture, indoctrination halls, and sacred theater used to justify worldly power. Temples of red-black stone face government buildings across a straight avenue, hung with crimson banners and lit by braziers after dark. Chanting carries from the halls at fixed hours. Passers-by lower their voices without being told.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/b6c0293b-e038-42aa-b2f7-034dd8d45367.png"
-          }
-        }
-      },
-      "Blood Square": {
-        "paths": [
-          "Ministry Ward",
-          "Old Market Lanes",
-          "Border Command"
-        ],
-        "description": "A monumental central district of banners, rally platforms, armed ceremony, and state-directed public symbolism. The square is paved in dark red stone and walled by facades hung with crimson banners three stories tall, floodlit at night. Loudspeakers on every lamppost carry anthems and announcements. Attendance at rallies is noticed, and so is absence.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/23337e1a-1fec-4b3b-ab0b-f7542fa0b882.png"
-          }
-        }
-      },
-      "Ministry Ward": {
-        "paths": [
-          "Blood Square",
-          "Temple Axis",
-          "Border Command"
-        ],
-        "description": "A controlled zone of party offices, intelligence desks, command rooms, and the bureaucratic machinery of repression. Its blocks are squat and windowless at street level, guarded at every entrance and lit all night by harsh white lamps. Printers and phones clatter behind the walls. Appointments here are made for citizens, not by them.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ccb8ead5-ab2d-4b4a-bf8f-81e00ff81025.png"
-          }
-        }
-      },
-      "Border Command": {
-        "paths": [
-          "Blood Square",
-          "Ministry Ward",
-          "Zandia Worker Quarter"
-        ],
-        "description": "A militarized perimeter complex of checkpoints, vehicle yards, detention rooms, and the outward teeth of the regime. Concrete barriers funnel traffic past armed posts flying the state's banners, and engines idle in long queues under floodlights. Arrivals are waved through with little fuss. Departures are a legal process and take much longer.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/663461a2-83e0-49a4-9898-8d069d0038b2.png"
-          }
-        }
-      },
-      "Zandia Worker Quarter": {
-        "paths": [
-          "Old Market Lanes",
-          "Temple Axis",
-          "Border Command"
-        ],
-        "description": "A broad residential-industrial district of surveillance, exhaustion, and citizens used to keeping their real thoughts private. Gray housing blocks crowd around factories under sodium lamps, with cameras on the corners and banners on the facades. Shift sirens set the rhythm of the day. Neighbors greet each other warmly and talk about nothing.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/53f4d4a7-589c-44f2-8b25-875b7be675ef.png"
-          }
-        }
-      },
-      "Old Market Lanes": {
-        "paths": [
-          "Blood Square",
-          "Zandia Worker Quarter",
-          "Temple Axis"
-        ],
-        "description": "A dense commercial quarter of cramped trade routes and ordinary life squeezed beneath ideological control. Stalls spill into lanes too narrow for cars, under awnings, strung bulbs and the odd portrait banner. Hawkers call prices in several languages, newcomers among them. It is the one place in Zandia where people argue aloud, provided it is about prices.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5e9bae38-c69c-4ed2-81b5-02aba606cb85.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Eastern Europe and Black Sea Shadow Corridor",
-    "factions": [],
-    "basicInfo": "A harsh authoritarian state built on blood cult symbolism, strict control, propaganda ritual, and a national atmosphere of fear treated as order. Zandia feels less like a country at peace with itself and more like a territory managed through spectacle, intimidation, and the constant reminder that ideology is never far from violence.\n\n## LAYOUT\nAn authoritarian state built on cult symbolism, propaganda ritual, and strict control, with sanctuary infrastructure that is genuinely constitutional. Public spaces are designed for display.\n\n## WHO IS HERE\nCitizens under a cult-state apparatus, officials administering sanctuary as a legal service, and residents who arrived because they could not go anywhere else.\n\n## ACCESS\nZandia admits almost anyone. Departure is a legal process and removal without one is an act of war under its constitution.\n\n## WHAT YOU CAN DO HERE\nTake sanctuary, lawfully. Extract someone and create an international incident. Negotiate with a state that sells refuge. Discover the cult apparatus is not theater.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nZandia makes belief indistinguishable from obedience, which means any crisis can become religious escalation at once. The Church of Blood rules from the Temple Axis; the ministries administer sanctuary as a paid service and pass the fees up to the temple. Its high priest, Brother Blood, is mostly abroad, and two clergy factions are fighting over who rules in his place.\n\n## SECRET\nOne clergy faction has begun taking sacrifices from among the sanctuary guests. The guest registry at the Ministry Ward has names struck out with no release date, and a stained altar lies beneath Blood Square.\n\n## PEOPLE\n- Temple Axis: priests of the Church of Blood and their armed acolytes.\n- Ministry Ward: sanctuary clerks, a registry officer who is afraid.\n- Border Command: soldiers who enforce departures on temple paperwork.\n- Old Market Lanes and Zandia Worker Quarter: citizens who perform devotion in public and whisper in private, and sanctuary guests running out of money.\n\n## HOOKS\n- A sanctuary guest is walked to the border under a release she never signed.\n- A merchant reports guests vanishing from the sanctuary hotels.\n\n## REGIONAL MAP PLACEMENT\nZandia lies in Eastern Europe and Black Sea Shadow Corridor, on the world map of Earth.",
-    "visualTags": [
-      "authoritarian boulevard",
-      "ritual banners",
-      "armed checkpoints",
-      "red-black stone",
-      "crowded market lanes",
-      "temple-government axis",
-      "military compounds",
-      "fear-heavy public square"
-    ],
-    "npcLevelRange": {
-      "min": 3,
-      "max": 22
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 3,
+          "max": 22
         },
-        "imageUrl": "legacy/location_images/16a13d67-3a65-45ed-9518-239449ad7d9f.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/16a13d67-3a65-45ed-9518-239449ad7d9f.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Temple Axis": true,
+          "Blood Square": true,
+          "Ministry Ward": true,
+          "Border Command": true,
+          "Zandia Worker Quarter": true,
+          "Old Market Lanes": true
+        }
+      },
+      "Order": {
+        "order": 11
       }
-    },
-    "initialKnown": true
+    }
   }
 }

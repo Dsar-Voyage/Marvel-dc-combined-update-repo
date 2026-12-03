@@ -1,22 +1,30 @@
 {
   "Recovery Glacier": {
-    "name": "Recovery Glacier",
-    "basicInfo": "A vast, heavily crevassed ice stream, the Recovery Glacier drags broken snowfields and hidden snow-bridged chasms through the interior under howling whiteout winds.",
-    "realm": "Earth",
-    "x": -4,
-    "y": -6,
-    "images": {
-      "map": {
-        "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/12ac6aa8-bf6a-40ae-a423-df68caf57b21.jpg",
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
-        }
+    "id": "Recovery Glacier",
+    "components": {
+      "Region": {
+        "name": "Recovery Glacier",
+        "basicInfo": "A vast, heavily crevassed ice stream, the Recovery Glacier drags broken snowfields and hidden snow-bridged chasms through the interior under howling whiteout winds.",
+        "realm": "Earth",
+        "x": -4,
+        "y": -6,
+        "images": {
+          "map": {
+            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/12ac6aa8-bf6a-40ae-a423-df68caf57b21.jpg",
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            }
+          }
+        },
+        "initialKnown": true
+      },
+      "Order": {
+        "order": 271
       }
-    },
-    "initialKnown": true
+    }
   }
 }

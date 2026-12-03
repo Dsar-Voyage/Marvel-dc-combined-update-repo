@@ -1,20 +1,29 @@
 {
   "Ecosystem Adaptation": {
-    "name": "Ecosystem Adaptation",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Develop a bounded biological response to a living environment while using local ecosystems rather than replacing them.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Nature Control"
+    "id": "Ecosystem Adaptation",
+    "components": {
+      "Ability": {
+        "name": "Ecosystem Adaptation",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Develop a bounded biological response to a living environment while using local ecosystems rather than replacing them.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Nature Control"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Adaptive Evolution"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Adaptive Evolution"
+      "Template": {},
+      "Order": {
+        "order": 872
       }
-    ]
+    }
   }
 }

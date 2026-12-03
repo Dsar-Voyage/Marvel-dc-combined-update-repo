@@ -1,166 +1,60 @@
 {
   "The Raft": {
-    "x": 0,
-    "y": 5,
-    "name": "The Raft",
-    "areas": {
-      "Dock Intake": {
-        "paths": [
-          "Cell Ring A",
-          "Control Spine",
-          "Transfer Hangar"
+    "id": "The Raft",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 5,
+        "name": "The Raft",
+        "radius": 1,
+        "region": "Upper New York Bay",
+        "factions": [
+          "S.H.I.E.L.D.",
+          "Thunderbolts"
         ],
-        "description": "A fortified intake deck of prisoner transfer points, decontamination access, loading cranes and heavily armed arrival procedures. Armored launches tie up against a concrete apron under high floodlights, and cranes swing sealed transport pods ashore. Officers with rifles keep to painted lines. Gulls and slapping water are the only loose noise on the deck.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c003ab5f-da3d-4543-a56f-0c3c8470dda5.png"
-          }
-        }
-      },
-      "Cell Ring A": {
-        "paths": [
-          "Dock Intake",
-          "Cell Ring B",
-          "Medical Lockdown"
+        "basicInfo": "A superhuman prison facility built for high-risk inmates, specialist containment, and emergency lockdown under extreme pressure. The Raft is austere, heavily compartmentalized, and designed around the assumption that any breach could cascade into a city-scale disaster within minutes.\n\n## LAYOUT\nA hardened island facility reached only by air or secured boat. Containment blocks radiate from a central control spine so no cell corridor connects directly to another. Power-suppression is built into the walls rather than the fittings. Every route out passes at least three checkpoints and one of them is always staffed.\n\n## WHO IS HERE\nCorrectional staff on rotation who do not socialize with inmates, specialist containment technicians, a medical unit, and federal liaisons who arrive without notice. Inmates are high-risk by definition and segregated by capability rather than sentence.\n\n## ACCESS\nFormal clearance, escorted transit, and biometric checks. Legal visits are permitted and heavily supervised. There is no informal route in, and the facility's designers assumed anyone attempting one would be extremely capable.\n\n## WHAT YOU CAN DO HERE\nInterview an inmate under supervision. Consult records that exist nowhere else. Deliver or collect a prisoner. Observe a containment procedure that reveals more about the institution than the inmate. Be held here. A breach is a regional emergency and everyone on the island knows their part in it.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Raft is built on the assumption that it will fail eventually; its design is about surviving the first minutes of a breach, not preventing every one. Each cell ring can be flooded with suppression gas from the Control Spine, and the Dock Intake can be sealed with the transfer boat still inside.\n\n## SECRET\nThe Transfer Hangar runs a quiet program: inmates logged as medical transfers are flown out to Thunderbolts operations under Baron Zemo, and some never return. The clue is a manifest marked medical with no matching entry in the Medical Lockdown log.\n\n## CUSTODY\nInmates sort themselves by power class and by who they worked for outside; Sinister Six veterans, Maggia soldiers and independents hold separate tiers of each cell ring and settle grudges in the minutes the suppression field cycles during count. Guards split three ways: career staff who play it straight, a few bought by Kingpin's Network to carry messages and cigarettes, and newer hires who are frightened of their wards. Favors, phone time, medication and news are the currency. A famous name gets tested on the first day; an unknown one gets pressured to join a tier.\nFour ways out, none free. Escape means beating the wall dampeners, the shift schedule and the water, with help inside, and makes the escapee a fugitive with permanent heat. Legal release runs through lawyers, testimony and served time, slowly. A contract release trades freedom for service, usually a Thunderbolts leash under Baron Zemo with a handler and conditions that follow the inmate out. An outside break means someone powerful spent resources on the inmate, and that debt will be called.\n\n## REGIONAL MAP PLACEMENT\nThe Raft lies in Upper New York Bay, on the map of Greater New York.",
+        "visualTags": [
+          "offshore prison",
+          "steel cell rings",
+          "stormy water",
+          "containment locks",
+          "surveillance hub",
+          "armed transfer deck",
+          "reinforced hangar",
+          "gray industrial sea"
         ],
-        "description": "A standard enhanced containment ring of reinforced cells, corridor shutters and rapid lockdown gates. The cells curve away in one grey arc behind scuffed transparent fronts, under strip lights that never fully dim. Guards walk the ring in pairs on a fixed count, and each shutter whines before it drops. Inmates learn the count within a week.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/09335262-ce15-4524-9edd-6a9218114329.png"
-          }
-        }
-      },
-      "Cell Ring B": {
-        "paths": [
-          "Cell Ring A",
-          "Control Spine",
-          "Medical Lockdown"
-        ],
-        "description": "A deeper and more severe detention ring for inmates requiring stronger suppression and narrower movement tolerance. The corridor is low and tight, its walls ribbed with suppression coils behind dull steel panels that tick as they cool. Cells are single, windowless and lit a flat blue. No door opens without two officers and a technician present.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/bedec5a2-e511-4d3e-b7a9-d3675807d71f.png"
-          }
-        }
-      },
-      "Control Spine": {
-        "paths": [
-          "Dock Intake",
-          "Cell Ring B",
-          "Transfer Hangar"
-        ],
-        "description": "A central operations strip of surveillance arrays, command stations, override systems and emergency lock sequencing. Every cell block branches off it, and its long room faces a wall of camera feeds sorted by threat level. Operators speak in short codes under amber task lights over a steady run of status chimes. The lockdown keys sit under glass that is never smudged.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/f6fa8903-9018-4327-9fed-7ae3b1345d3f.png"
-          }
-        }
-      },
-      "Transfer Hangar": {
-        "paths": [
-          "Dock Intake",
-          "Control Spine",
-          "Medical Lockdown"
-        ],
-        "description": "A secure movement bay for aerial extraction, naval transfer, rapid deployment teams and last-resort breach response. Tiltrotors sit on painted pads beneath a roof that splits open on rails, and a slipway drops to a water gate at the far end. Rotor wash rattles the cargo chains whenever a craft spins up. Response teams keep their gear staged at the pad edge.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/6cc8eef5-93d6-4aef-b08c-7bba3eb6753d.png"
-          }
-        }
-      },
-      "Medical Lockdown": {
-        "paths": [
-          "Cell Ring A",
-          "Cell Ring B",
-          "Transfer Hangar"
-        ],
-        "description": "A restricted care and containment section used for unstable biology, severe injuries and dangerous post-capture stabilization. Treatment bays sit behind sealed glass with their own airlocks, each bed fitted with restraint points. The light is surgical white and the monitors keep up a soft, overlapping beep. Orderlies gown up twice before going in.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/59fc832b-eb7e-4c58-9944-c5d5877ca95b.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Upper New York Bay",
-    "factions": [
-      "S.H.I.E.L.D.",
-      "Thunderbolts"
-    ],
-    "basicInfo": "A superhuman prison facility built for high-risk inmates, specialist containment, and emergency lockdown under extreme pressure. The Raft is austere, heavily compartmentalized, and designed around the assumption that any breach could cascade into a city-scale disaster within minutes.\n\n## LAYOUT\nA hardened island facility reached only by air or secured boat. Containment blocks radiate from a central control spine so no cell corridor connects directly to another. Power-suppression is built into the walls rather than the fittings. Every route out passes at least three checkpoints and one of them is always staffed.\n\n## WHO IS HERE\nCorrectional staff on rotation who do not socialize with inmates, specialist containment technicians, a medical unit, and federal liaisons who arrive without notice. Inmates are high-risk by definition and segregated by capability rather than sentence.\n\n## ACCESS\nFormal clearance, escorted transit, and biometric checks. Legal visits are permitted and heavily supervised. There is no informal route in, and the facility's designers assumed anyone attempting one would be extremely capable.\n\n## WHAT YOU CAN DO HERE\nInterview an inmate under supervision. Consult records that exist nowhere else. Deliver or collect a prisoner. Observe a containment procedure that reveals more about the institution than the inmate. Be held here. A breach is a regional emergency and everyone on the island knows their part in it.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Raft is built on the assumption that it will fail eventually; its design is about surviving the first minutes of a breach, not preventing every one. Each cell ring can be flooded with suppression gas from the Control Spine, and the Dock Intake can be sealed with the transfer boat still inside.\n\n## SECRET\nThe Transfer Hangar runs a quiet program: inmates logged as medical transfers are flown out to Thunderbolts operations under Baron Zemo, and some never return. The clue is a manifest marked medical with no matching entry in the Medical Lockdown log.\n\n## CUSTODY\nInmates sort themselves by power class and by who they worked for outside; Sinister Six veterans, Maggia soldiers and independents hold separate tiers of each cell ring and settle grudges in the minutes the suppression field cycles during count. Guards split three ways: career staff who play it straight, a few bought by Kingpin's Network to carry messages and cigarettes, and newer hires who are frightened of their wards. Favors, phone time, medication and news are the currency. A famous name gets tested on the first day; an unknown one gets pressured to join a tier.\nFour ways out, none free. Escape means beating the wall dampeners, the shift schedule and the water, with help inside, and makes the escapee a fugitive with permanent heat. Legal release runs through lawyers, testimony and served time, slowly. A contract release trades freedom for service, usually a Thunderbolts leash under Baron Zemo with a handler and conditions that follow the inmate out. An outside break means someone powerful spent resources on the inmate, and that debt will be called.\n\n## REGIONAL MAP PLACEMENT\nThe Raft lies in Upper New York Bay, on the map of Greater New York.",
-    "visualTags": [
-      "offshore prison",
-      "steel cell rings",
-      "stormy water",
-      "containment locks",
-      "surveillance hub",
-      "armed transfer deck",
-      "reinforced hangar",
-      "gray industrial sea"
-    ],
-    "npcLevelRange": {
-      "min": 5,
-      "max": 40
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 5,
+          "max": 40
         },
-        "imageUrl": "legacy/location_images/519e0f7b-6128-470d-9e18-514b04669f54.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/519e0f7b-6128-470d-9e18-514b04669f54.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Dock Intake": true,
+          "Cell Ring A": true,
+          "Cell Ring B": true,
+          "Control Spine": true,
+          "Transfer Hangar": true,
+          "Medical Lockdown": true
+        }
+      },
+      "Order": {
+        "order": 33
       }
-    },
-    "initialKnown": true
+    }
   }
 }

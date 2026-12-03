@@ -1,20 +1,29 @@
 {
   "chain/The Eye's Keeper/Bifrost Calling": {
-    "name": "chain/The Eye's Keeper/Bifrost Calling",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "The Eye's Keeper"
+    "id": "chain/The Eye's Keeper/Bifrost Calling",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/The Eye's Keeper/Bifrost Calling",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Eye's Keeper"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Bifrost Calling"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 376
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Bifrost Calling"
-      }
-    ]
+    }
   }
 }

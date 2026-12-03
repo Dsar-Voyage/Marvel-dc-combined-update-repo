@@ -1,27 +1,36 @@
 {
   "Gear: wield Enchanted Blade": {
-    "name": "Gear: wield Enchanted Blade",
-    "recurring": false,
-    "scope": "player",
-    "conditions": [
-      {
-        "type": "player-item",
-        "item": "Enchanted Blade",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+    "id": "Gear: wield Enchanted Blade",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Gear: wield Enchanted Blade",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-item",
+            "item": "Enchanted Blade",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "player-traits",
+            "operator": "notContains",
+            "value": "Wielder: Enchanted Blade"
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-traits",
+            "operator": "add",
+            "value": "Wielder: Enchanted Blade"
+          }
+        ]
       },
-      {
-        "type": "player-traits",
-        "operator": "notContains",
-        "value": "Wielder: Enchanted Blade"
+      "Template": {},
+      "Order": {
+        "order": 964
       }
-    ],
-    "effects": [
-      {
-        "type": "player-traits",
-        "operator": "add",
-        "value": "Wielder: Enchanted Blade"
-      }
-    ]
+    }
   }
 }

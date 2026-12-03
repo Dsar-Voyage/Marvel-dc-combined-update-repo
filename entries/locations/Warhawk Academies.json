@@ -1,158 +1,60 @@
 {
   "Warhawk Academies": {
-    "x": 0,
-    "y": 0,
-    "name": "Warhawk Academies",
-    "areas": {
-      "Flight Cages": {
-        "paths": [
-          "Doctrine Hall",
-          "Assessment Hall"
+    "id": "Warhawk Academies",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Warhawk Academies",
+        "radius": 1,
+        "region": "Warhawk Academy Mesa",
+        "factions": [
+          "Thanagarian Empire"
         ],
-        "description": "Enclosed training volumes where Thanagarian cadets learn aerial combat against instructors who do not hold back. Each cage is a tall shaft of steel lattice and netting hung with target rings, lit from above. Wingbeats, shouted corrections and the clang of maces on the frame echo inside. The nets sag lowest under the hardest course, where cadets fall most.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/3f412753-fa47-41de-8c8b-7bb6aa5d7ff7.png"
-          }
-        }
-      },
-      "Doctrine Hall": {
-        "paths": [
-          "Flight Cages",
-          "Cadet Roosts"
+        "basicInfo": "A severe training complex where flight, tactics, discipline, and imperial identity are forged together. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Pilgrim Way, Inner Court, Scriptorium, Silent Terrace.\n\n## LAYOUT\nEnclosed flight cages for aerial training, a doctrine hall teaching Thanagarian theory as settled fact, cadet roosts assigned by public ranking, and a washout yard at ground level.\n\n## WHO IS HERE\nInstructors who do not hold back, cadets watching the rankings, and washouts who remain in service and never leave the ground again.\n\n## ACCESS\nCadet enrollment or military authorization.\n\n## WHAT YOU CAN DO HERE\nTrain in three dimensions against someone better. Argue doctrine in the abstract only. Move roost after a ranking shift. Wash out and discover it is permanent and not framed as punishment.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe academies train every Thanagarian officer. Rankings are posted publicly after every assessment and cadets move roosts accordingly. Washouts remain in service and never fly again.\n\n## SECRET\nThe Washout Yard has become the downcity's link to the officer class. Washed-out cadets know both worlds and have been passing word between them, including the Assessment Hall's schedule.\n\n## PEOPLE\n- Flight Cages: instructors who do not hold back.\n- Cadet Roosts and Assessment Hall: cadets watching the rankings.\n- Washout Yard and Harness Workshop: washouts working ground duty.\n\n## HOOKS\n- A cadet facing a final assessment asks a visitor for help.\n- A washout offers a route into the Nth Metal Foundries.\n\n## SCHEDULE\nThis location runs a fixed timetable. See the world lore entry \"Warhawk Academies — Weekly Schedule\" for the full weekly structure and apply it consistently: scheduled blocks happen whether or not the player attends, absence is noticed by the people whose job it is to notice, and the administrative consequence arrives later rather than immediately.\n\n## REGIONAL MAP PLACEMENT\nWarhawk Academies lies in Warhawk Academy Mesa, on the map of Thanagar.",
+        "visualTags": [
+          "training aerie",
+          "military banners",
+          "sparring rings",
+          "wind platforms",
+          "academy walls",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Where Thanagarian military theory is taught as settled fact. Disagreement is permitted in the abstract only. Cadets sit on tiered perches facing a lectern and wall diagrams of formations, lit by high narrow windows. Instructors lecture without notes, and the cadets recite back in unison. The questions afterwards are carefully hypothetical.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/94078cfc-5fd3-4644-8988-22564f206d9d.png"
-          }
-        }
-      },
-      "Cadet Roosts": {
-        "paths": [
-          "Doctrine Hall",
-          "Washout Yard"
-        ],
-        "description": "Barracks assigned by performance ranking, with the rankings visible and the moves public. The roosts stack up a tower, top-ranked cadets on sunlit open ledges and the lowest near the ground behind narrow windows. A ranking board in the central shaft changes every week. Cadets carry their belongings up or down the ringing ladders in full view, and nobody helps.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/9d62d61e-5635-408f-9899-3676f7937452.png"
-          }
-        }
-      },
-      "Washout Yard": {
-        "paths": [
-          "Cadet Roosts",
-          "Harness Workshop"
-        ],
-        "description": "Ground-level quarters for cadets who failed flight assessment. They remain in service and never leave the ground again. Low grey barracks surround a packed-earth yard in the shadow of the academy towers. Washouts drill on foot, maintain equipment and run the stores for the cadets above. The wingbeats overhead never stop, and residents learn not to look up.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/57988fdf-5469-48f5-bcf8-ad88c46655a5.png"
-          }
-        }
-      },
-      "Harness Workshop": {
-        "paths": [
-          "Washout Yard",
-          "Assessment Hall"
-        ],
-        "description": "Where cadets maintain their own equipment under instruction, because a harness failure is treated as the wearer's fault regardless of cause. Workbenches line a long lamplit room, harnesses spread open on frames. Instructors walk the benches testing buckles by yanking them. Wire brushes scrape late into the night before every assessment.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Assessment Hall": {
-        "paths": [
-          "Harness Workshop",
-          "Flight Cages"
-        ],
-        "description": "Flight evaluations are conducted here and results posted immediately. The hall has one door and cadets leave through it in one of two directions. Inside is a tall grey shaft lit from above, with a judges' gallery halfway up. A single bell calls each cadet. Outside, the path splits into a ramp up to the towers and a stair down to the ground.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Warhawk Academy Mesa",
-    "factions": [
-      "Thanagarian Empire"
-    ],
-    "basicInfo": "A severe training complex where flight, tactics, discipline, and imperial identity are forged together. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Pilgrim Way, Inner Court, Scriptorium, Silent Terrace.\n\n## LAYOUT\nEnclosed flight cages for aerial training, a doctrine hall teaching Thanagarian theory as settled fact, cadet roosts assigned by public ranking, and a washout yard at ground level.\n\n## WHO IS HERE\nInstructors who do not hold back, cadets watching the rankings, and washouts who remain in service and never leave the ground again.\n\n## ACCESS\nCadet enrollment or military authorization.\n\n## WHAT YOU CAN DO HERE\nTrain in three dimensions against someone better. Argue doctrine in the abstract only. Move roost after a ranking shift. Wash out and discover it is permanent and not framed as punishment.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe academies train every Thanagarian officer. Rankings are posted publicly after every assessment and cadets move roosts accordingly. Washouts remain in service and never fly again.\n\n## SECRET\nThe Washout Yard has become the downcity's link to the officer class. Washed-out cadets know both worlds and have been passing word between them, including the Assessment Hall's schedule.\n\n## PEOPLE\n- Flight Cages: instructors who do not hold back.\n- Cadet Roosts and Assessment Hall: cadets watching the rankings.\n- Washout Yard and Harness Workshop: washouts working ground duty.\n\n## HOOKS\n- A cadet facing a final assessment asks a visitor for help.\n- A washout offers a route into the Nth Metal Foundries.\n\n## SCHEDULE\nThis location runs a fixed timetable. See the world lore entry \"Warhawk Academies — Weekly Schedule\" for the full weekly structure and apply it consistently: scheduled blocks happen whether or not the player attends, absence is noticed by the people whose job it is to notice, and the administrative consequence arrives later rather than immediately.\n\n## REGIONAL MAP PLACEMENT\nWarhawk Academies lies in Warhawk Academy Mesa, on the map of Thanagar.",
-    "visualTags": [
-      "training aerie",
-      "military banners",
-      "sparring rings",
-      "wind platforms",
-      "academy walls",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 8,
-      "max": 45
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 8,
+          "max": 45
         },
-        "imageUrl": "legacy/location_images/e5ad89c1-99f6-4db6-a39a-82cb2158385f.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/e5ad89c1-99f6-4db6-a39a-82cb2158385f.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Flight Cages": true,
+          "Doctrine Hall": true,
+          "Cadet Roosts": true,
+          "Washout Yard": true,
+          "Harness Workshop": true,
+          "Assessment Hall": true
+        }
+      },
+      "Order": {
+        "order": 183
       }
-    },
-    "initialKnown": false
+    }
   }
 }

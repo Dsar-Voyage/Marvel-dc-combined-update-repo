@@ -1,16 +1,25 @@
 {
   "Weapon X Protocol One": {
-    "name": "Weapon X Protocol One",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Weapon X has reopened an old file instead of building a new weapon. Sabretooth has been released into the field as the Protocol's first live hunter, carrying decades of Weapon X history and a personal knowledge of mutant prey.",
-    "mainObjective": "Engage Sabretooth before the first assigned target is reached",
-    "questLocation": "New York City",
-    "questStatement": "Intercept Sabretooth's Weapon X deployment before he reaches the assigned target.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The engagement with Sabretooth has ended: he is stopped, escapes, changes targets, or breaks off in an unresolved standoff. Not when the player is still fighting or tracking him toward the first target."
-    },
-    "status": "hidden"
+    "id": "Weapon X Protocol One",
+    "components": {
+      "Quest": {
+        "name": "Weapon X Protocol One",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Weapon X has reopened an old file instead of building a new weapon. Sabretooth has been released into the field as the Protocol's first live hunter, carrying decades of Weapon X history and a personal knowledge of mutant prey.",
+        "mainObjective": "Engage Sabretooth before the first assigned target is reached",
+        "questLocation": "New York City",
+        "questStatement": "Intercept Sabretooth's Weapon X deployment before he reaches the assigned target.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The engagement with Sabretooth has ended: he is stopped, escapes, changes targets, or breaks off in an unresolved standoff. Not when the player is still fighting or tracking him toward the first target."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 126
+      }
+    }
   }
 }

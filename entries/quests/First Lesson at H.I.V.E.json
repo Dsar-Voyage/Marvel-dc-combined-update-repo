@@ -1,17 +1,26 @@
 {
   "First Lesson at H.I.V.E.": {
-    "name": "First Lesson at H.I.V.E.",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The instructors of the H.I.V.E. Academy",
-    "mainObjective": "Pass Brother Blood's first assessment without losing yourself to it",
-    "questStatement": "Brother Blood's first assessment measures how easily a recruit complies. The player has to pass it without becoming what the Academy is building.",
-    "questDesignBrief": "H.I.V.E. Academy Intake opener. Brother Blood is felt, not met, on day one. Every choice is recorded by the Operations and Surveillance Deck. Passing on the player's own terms is possible and costs something.",
-    "completionCondition": {
-      "type": "story",
-      "query": "At the H.I.V.E. Academy, the first assessment has been graded and the player has passed it on terms they chose, or has openly refused it and taken the consequence. Not while the assessment is still running."
-    },
-    "status": "hidden",
-    "questLocation": "H.I.V.E. Academy"
+    "id": "First Lesson at H.I.V.E.",
+    "components": {
+      "Quest": {
+        "name": "First Lesson at H.I.V.E.",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The instructors of the H.I.V.E. Academy",
+        "mainObjective": "Pass Brother Blood's first assessment without losing yourself to it",
+        "questStatement": "Brother Blood's first assessment measures how easily a recruit complies. The player has to pass it without becoming what the Academy is building.",
+        "questDesignBrief": "H.I.V.E. Academy Intake opener. Brother Blood is felt, not met, on day one. Every choice is recorded by the Operations and Surveillance Deck. Passing on the player's own terms is possible and costs something.",
+        "completionCondition": {
+          "type": "story",
+          "query": "At the H.I.V.E. Academy, the first assessment has been graded and the player has passed it on terms they chose, or has openly refused it and taken the consequence. Not while the assessment is still running."
+        },
+        "status": "hidden",
+        "questLocation": "H.I.V.E. Academy"
+      },
+      "Template": {},
+      "Order": {
+        "order": 241
+      }
+    }
   }
 }

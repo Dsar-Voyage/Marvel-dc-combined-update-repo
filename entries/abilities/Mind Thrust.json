@@ -1,15 +1,24 @@
 {
   "Mind Thrust": {
-    "name": "Mind Thrust",
-    "bonus": 13,
-    "cooldown": 16,
-    "description": "Launch a focused psychic strike that jars concentration, weakens resistance, or pushes back on an exposed mind. Damage type: psychic.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Psionics"
+    "id": "Mind Thrust",
+    "components": {
+      "Ability": {
+        "name": "Mind Thrust",
+        "bonus": 13,
+        "cooldown": 16,
+        "description": "Launch a focused psychic strike that jars concentration, weakens resistance, or pushes back on an exposed mind. Damage type: psychic.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Psionics"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 128
       }
-    ]
+    }
   }
 }

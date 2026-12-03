@@ -1,54 +1,63 @@
 {
   "Resume: cw_ne_commit_registration": {
-    "name": "Resume: cw_ne_commit_registration",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "cw_ne_commit_registration",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: cw_ne_commit_registration",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: cw_ne_commit_registration",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "cw_ne_commit_registration",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "cw_ne_commit_registration"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_cw_ne_commit_registration",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Signing On\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "cw_ne_commit_registration"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_cw_ne_commit_registration",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "cw_ne_commit_registration"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_cw_ne_commit_registration",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 506
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Signing On\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "cw_ne_commit_registration"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_cw_ne_commit_registration",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

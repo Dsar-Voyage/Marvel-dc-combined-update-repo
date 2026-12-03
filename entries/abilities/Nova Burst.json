@@ -1,15 +1,24 @@
 {
   "Nova Burst": {
-    "name": "Nova Burst",
-    "bonus": 14,
-    "cooldown": 22,
-    "description": "Detonate a sphere of raw Nova Force around the host: every enemy within about a city block takes impact 175 cosmic damage. Allies inside it need cover or a shield. Damage type: cosmic.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Going Nova"
+    "id": "Nova Burst",
+    "components": {
+      "Ability": {
+        "name": "Nova Burst",
+        "bonus": 14,
+        "cooldown": 22,
+        "description": "Detonate a sphere of raw Nova Force around the host: every enemy within about a city block takes impact 175 cosmic damage. Allies inside it need cover or a shield. Damage type: cosmic.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Going Nova"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 74
       }
-    ]
+    }
   }
 }

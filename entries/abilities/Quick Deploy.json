@@ -1,15 +1,24 @@
 {
   "Quick Deploy": {
-    "name": "Quick Deploy",
-    "bonus": 13,
-    "cooldown": 14,
-    "description": "Rapidly deploy a prepared gadget, launcher, drone, shield, or tool kit to answer an immediate problem before the enemy can settle into control.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gadgeteer"
+    "id": "Quick Deploy",
+    "components": {
+      "Ability": {
+        "name": "Quick Deploy",
+        "bonus": 13,
+        "cooldown": 14,
+        "description": "Rapidly deploy a prepared gadget, launcher, drone, shield, or tool kit to answer an immediate problem before the enemy can settle into control.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gadgeteer"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 222
       }
-    ]
+    }
   }
 }

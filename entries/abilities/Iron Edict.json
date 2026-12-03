@@ -1,25 +1,34 @@
 {
   "Iron Edict": {
-    "name": "Iron Edict",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Drive disciplined chi through your voice so the command carries physical weight as well as social force: a word that hits the nervous system before the conscious mind processes whether to comply. The physical component can interrupt movement or rattle concentration in close-range targets. Distance reduces the physical impact while the social command component remains. Damage type: sonic.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Command Voice"
+    "id": "Iron Edict",
+    "components": {
+      "Ability": {
+        "name": "Iron Edict",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Drive disciplined chi through your voice so the command carries physical weight as well as social force: a word that hits the nervous system before the conscious mind processes whether to comply. The physical component can interrupt movement or rattle concentration in close-range targets. Distance reduces the physical impact while the social command component remains. Damage type: sonic.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Command Voice"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Chi Mastery"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "intimidation"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Chi Mastery"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "intimidation"
+      "Template": {},
+      "Order": {
+        "order": 64
       }
-    ]
+    }
   }
 }

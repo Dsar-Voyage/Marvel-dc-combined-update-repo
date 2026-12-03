@@ -1,17 +1,26 @@
 {
   "Open House Duty": {
-    "name": "Open House Duty",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The Hall of Justice event liaison",
-    "mainObjective": "Help the Hall of Justice liaison through the open house and earn a return invitation",
-    "questStatement": "The Hall of Justice liaison is short of hands for the open house and asks the player to help keep the day running: a lost guest, a press handler, a dignitary who wants a word. Do it well and the Hall invites them back.",
-    "questDesignBrief": "Hall of Justice Open House opener, a civic day. The small problems are opportunities, not crises. The League members are present but surrounded. Hall of Justice Embassy Panic is a later offer, from day 2.",
-    "completionCondition": {
-      "type": "story",
-      "query": "At the Hall of Justice, the open house has closed and the liaison has invited the player back or declined to. Not while the event is still running."
-    },
-    "status": "hidden",
-    "questLocation": "Hall of Justice"
+    "id": "Open House Duty",
+    "components": {
+      "Quest": {
+        "name": "Open House Duty",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The Hall of Justice event liaison",
+        "mainObjective": "Help the Hall of Justice liaison through the open house and earn a return invitation",
+        "questStatement": "The Hall of Justice liaison is short of hands for the open house and asks the player to help keep the day running: a lost guest, a press handler, a dignitary who wants a word. Do it well and the Hall invites them back.",
+        "questDesignBrief": "Hall of Justice Open House opener, a civic day. The small problems are opportunities, not crises. The League members are present but surrounded. Hall of Justice Embassy Panic is a later offer, from day 2.",
+        "completionCondition": {
+          "type": "story",
+          "query": "At the Hall of Justice, the open house has closed and the liaison has invited the player back or declined to. Not while the event is still running."
+        },
+        "status": "hidden",
+        "questLocation": "Hall of Justice"
+      },
+      "Template": {},
+      "Order": {
+        "order": 226
+      }
+    }
   }
 }

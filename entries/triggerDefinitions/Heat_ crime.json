@@ -1,32 +1,41 @@
 {
   "Heat: crime": {
-    "name": "Heat: crime",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "\\b([Rr]ob(s|bing)?|([Ss]teal|[Ee]xtor|[Kk]idna|[Bb]urgl|[Tt]hreaten|[Kk]ill)\\w*)\\b(?! time)"
+    "id": "Heat: crime",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Heat: crime",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b([Rr]ob(s|bing)?|([Ss]teal|[Ee]xtor|[Kk]idna|[Bb]urgl|[Tt]hreaten|[Kk]ill)\\w*)\\b(?! time)"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "^(?!.*\\b([Ss]top|[Pp]revent|[Rr]escu|[Ff]oil|[Rr]eport|[Ii]nvestigat|[Cc]atch|[Tt]alk))"
+          },
+          {
+            "type": "read-number",
+            "key": "heat",
+            "operator": "lessThan",
+            "value": 100
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-number",
+            "key": "heat",
+            "operator": "add",
+            "value": 5
+          }
+        ]
       },
-      {
-        "type": "action-text",
-        "operator": "regex",
-        "value": "^(?!.*\\b([Ss]top|[Pp]revent|[Rr]escu|[Ff]oil|[Rr]eport|[Ii]nvestigat|[Cc]atch|[Tt]alk))"
-      },
-      {
-        "type": "read-number",
-        "key": "heat",
-        "operator": "lessThan",
-        "value": 100
+      "Template": {},
+      "Order": {
+        "order": 741
       }
-    ],
-    "effects": [
-      {
-        "type": "write-number",
-        "key": "heat",
-        "operator": "add",
-        "value": 5
-      }
-    ]
+    }
   }
 }

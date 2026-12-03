@@ -1,15 +1,24 @@
 {
   "Living Lightning": {
-    "name": "Living Lightning",
-    "bonus": 14,
-    "cooldown": 16,
-    "description": "Call magical lightning through your body or hand to strike, empower, purify, or interrupt supernatural threats. Damage type: lightning.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Divine Lightning Channeling"
+    "id": "Living Lightning",
+    "components": {
+      "Ability": {
+        "name": "Living Lightning",
+        "bonus": 14,
+        "cooldown": 16,
+        "description": "Call magical lightning through your body or hand to strike, empower, purify, or interrupt supernatural threats. Damage type: lightning.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Divine Lightning Channeling"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 571
       }
-    ]
+    }
   }
 }

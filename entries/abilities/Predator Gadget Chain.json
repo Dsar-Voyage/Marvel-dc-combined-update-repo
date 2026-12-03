@@ -1,20 +1,29 @@
 {
   "Predator Gadget Chain": {
-    "name": "Predator Gadget Chain",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Integrate smoke, line launchers, flash tools, trackers, and restraints into a seamless urban takedown sequence. Each device must already exist or be credibly carried. Damage type: bludgeoning.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gotham Vigilante Method"
+    "id": "Predator Gadget Chain",
+    "components": {
+      "Ability": {
+        "name": "Predator Gadget Chain",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Integrate smoke, line launchers, flash tools, trackers, and restraints into a seamless urban takedown sequence. Each device must already exist or be credibly carried. Damage type: bludgeoning.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gotham Vigilante Method"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gadgeteer"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gadgeteer"
+      "Template": {},
+      "Order": {
+        "order": 952
       }
-    ]
+    }
   }
 }

@@ -1,30 +1,39 @@
 {
   "Lapse: The Impossible Solution": {
-    "name": "Lapse: The Impossible Solution",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-string",
-        "key": "dinosaurusArcStage",
-        "operator": "equals",
-        "value": "lapsed"
+    "id": "Lapse: The Impossible Solution",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Lapse: The Impossible Solution",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "dinosaurusArcStage",
+            "operator": "equals",
+            "value": "lapsed"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Impossible Solution",
+            "operator": "equals",
+            "value": "accepted"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"The Impossible Solution\" is over: the Dinosaurus: Necessary Catastrophe ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
+          },
+          {
+            "type": "quest-complete",
+            "questId": "The Impossible Solution"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "The Impossible Solution",
-        "operator": "equals",
-        "value": "accepted"
+      "Template": {},
+      "Order": {
+        "order": 398
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"The Impossible Solution\" is over: the Dinosaurus: Necessary Catastrophe ended without the party, and the journal closes it. Treat it as finished history, never as a job still waiting."
-      },
-      {
-        "type": "quest-complete",
-        "questId": "The Impossible Solution"
-      }
-    ]
+    }
   }
 }

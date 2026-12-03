@@ -1,30 +1,39 @@
 {
   "Offer: The Blackmail Package [after Metropolis Source Burn]": {
-    "name": "Offer: The Blackmail Package [after Metropolis Source Burn]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Metropolis Source Burn"
+    "id": "Offer: The Blackmail Package [after Metropolis Source Burn]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: The Blackmail Package [after Metropolis Source Burn]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Metropolis Source Burn"
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Blackmail Package",
+            "operator": "equals",
+            "value": "hidden"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A broker on the party's network brings them a lead now, in this scene: a burner message gives a Metropolis drop point for material that could move a powerful public figure, and says other people want it too. The ask is to find the package and decide what to do with it. The work is in Metropolis. Let the player accept, bargain or decline; in Quiet play there is no deadline and a no ends it. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Blackmail Package"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "The Blackmail Package",
-        "operator": "equals",
-        "value": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 643
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A broker on the party's network brings them a lead now, in this scene: a burner message gives a Metropolis drop point for material that could move a powerful public figure, and says other people want it too. The ask is to find the package and decide what to do with it. The work is in Metropolis. Let the player accept, bargain or decline; in Quiet play there is no deadline and a no ends it. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Blackmail Package"
-      }
-    ]
+    }
   }
 }

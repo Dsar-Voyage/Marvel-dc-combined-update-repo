@@ -1,20 +1,29 @@
 {
   "chain/Recover the Missing Tracers/Consult Madame Web": {
-    "name": "chain/Recover the Missing Tracers/Consult Madame Web",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Recover the Missing Tracers"
+    "id": "chain/Recover the Missing Tracers/Consult Madame Web",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/Recover the Missing Tracers/Consult Madame Web",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Recover the Missing Tracers"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Consult Madame Web"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 364
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Consult Madame Web"
-      }
-    ]
+    }
   }
 }

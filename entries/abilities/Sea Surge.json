@@ -1,15 +1,24 @@
 {
   "Sea Surge": {
-    "name": "Sea Surge",
-    "bonus": 13,
-    "cooldown": 14,
-    "description": "Use aquatic pressure, water force, and ocean-borne momentum to burst through terrain, reposition, or slam into an enemy. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Sea Lord"
+    "id": "Sea Surge",
+    "components": {
+      "Ability": {
+        "name": "Sea Surge",
+        "bonus": 13,
+        "cooldown": 14,
+        "description": "Use aquatic pressure, water force, and ocean-borne momentum to burst through terrain, reposition, or slam into an enemy. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Sea Lord"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 37
       }
-    ]
+    }
   }
 }

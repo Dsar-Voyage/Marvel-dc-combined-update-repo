@@ -1,41 +1,50 @@
 {
   "Setup: gear Time Stone": {
-    "name": "Setup: gear Time Stone",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Signature Gear — Time Stone"
+    "id": "Setup: gear Time Stone",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: gear Time Stone",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Signature Gear — Time Stone"
+          },
+          {
+            "type": "player-item",
+            "item": "Time Stone",
+            "operator": "lessThan",
+            "value": 1
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          },
+          {
+            "type": "game-tick",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Time Stone is with the character from the start; it is theirs."
+          },
+          {
+            "type": "item-add",
+            "item": "Time Stone",
+            "quantity": 1
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-item",
-        "item": "Time Stone",
-        "operator": "lessThan",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
-      },
-      {
-        "type": "game-tick",
-        "operator": "lessThanOrEqual",
-        "value": 2
+      "Template": {},
+      "Order": {
+        "order": 181
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Time Stone is with the character from the start; it is theirs."
-      },
-      {
-        "type": "item-add",
-        "item": "Time Stone",
-        "quantity": 1
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

@@ -1,228 +1,66 @@
 {
   "Watchtower": {
-    "x": -20.9,
-    "y": 6.8,
-    "name": "Watchtower",
-    "areas": {
-      "Watchtower Medical Bay": {
-        "paths": [
-          "Observation Ring",
-          "Hangar Spoke",
-          "Living Quarters"
+    "id": "Watchtower",
+    "components": {
+      "Location": {
+        "x": -20.9,
+        "y": 6.8,
+        "name": "Watchtower",
+        "radius": 1,
+        "region": "Sol Sector",
+        "factions": [
+          "Justice League"
         ],
-        "description": "A highly advanced treatment wing for trauma care, metahuman injuries, decontamination and emergency biological containment. Biobeds under overhead scanners line a white bay, with isolation pods along the back wall. Monitors chirp softly, and the lights dim around sleeping patients. Instrument trays are laid out for more than one kind of physiology.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/1794cb55-8e55-494f-9fb7-3378c0e60699.png"
-          }
-        }
-      },
-      "Command Deck": {
-        "paths": [
-          "Observation Ring",
-          "Teleport Hub",
-          "Hangar Spoke"
+        "basicInfo": "An orbital command platform for heroic coordination, rapid deployment, surveillance, medical support, and the politics of centralized response. It is part operations room, part hospital, part embassy, and part argument about whether anyone should centralize this much response power.\n\n## LAYOUT\nA League orbital station with an operations center, monitoring stations, transporter facilities, medical, and residential sections. Earth is visible from most of it, which is deliberate.\n\n## WHO IS HERE\nLeague members on monitor duty, support staff, and visiting members with standing. Monitor duty is genuinely boring and genuinely important.\n\n## ACCESS\nLeague membership or authorized transport. The station has strict access control and a good reason for it.\n\n## WHAT YOU CAN DO HERE\nTake monitor duty and see everything at once. Use transporter access. Consult League records. Be granted provisional access and discover what that does and does not open.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Watchtower stays calm because constant invisible labor keeps it that way: maintenance logs, access permissions, alert thresholds and detention rules. On the station, a misplaced clearance or delayed shuttle can have planetary consequences. Red Tornado runs the Observation Ring on monitor duty.\n\nThe Teleport Hub runs the Zeta network: fixed-point teleport relays tied to known, authorized pads on Earth and security-locked destinations, with monitored transit lanes. It is not free teleportation.\n\n## SECRET\nThe Detention Block logs a prisoner transferred to S.W.O.R.D. without League approval. The clue: an unsigned transfer order.\n\n## CUSTODY\nThe Detention Block holds people the League has captured until they can be handed to Earth authorities. Escape means vacuum. Legal release comes through handover to a national court. A contract deal is rare and involves an agency like A.R.G.U.S. An outside break means attacking the League's own station.\n\n## REGIONAL MAP PLACEMENT\nWatchtower lies in Sol Sector, on the star map of the Cosmos.",
+        "visualTags": [
+          "orbital station",
+          "earth view",
+          "white-metal corridors",
+          "command holograms",
+          "hangar bays",
+          "reinforced windows",
+          "tactical displays",
+          "zero-gravity engineering",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "The operational heart of the station, lined with tactical displays, planetary tracking systems, alert stations and mission control infrastructure. A curved wall of screens shows Earth overlaid with incident markers, facing the monitor chair. Alerts arrive as soft tones that rise with priority. Monitor duty runs in long shifts, mostly spent watching nothing happen.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/57a0e9b8-68c0-4792-aa0c-d47f846a737f.png"
-          }
-        }
-      },
-      "Hangar Spoke": {
-        "paths": [
-          "Command Deck",
-          "Watchtower Engineering Core",
-          "Watchtower Medical Bay"
-        ],
-        "description": "A heavy launch and docking arm used for shuttle traffic, small craft storage, repairs and orbital deployment. Craft rest in cradles under bright work lights, and the launch doors at the far end open onto stars. Tools whine and clamps clank through the shifts. Technicians keep a running repair board for every craft.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/02648d44-b289-47f0-b7f1-2b1072ce66c8.png"
-          }
-        }
-      },
-      "Teleport Hub": {
-        "paths": [
-          "Command Deck",
-          "Training Sphere",
-          "Detention Block"
-        ],
-        "description": "A secure transport nexus of arrival pads, containment fields, power relays and emergency deployment systems. Circular pads sit in a row under glowing emitter rings, facing a control console. A rising whine and a white flash mark every arrival. The operator calls each departure aloud before sending it.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/2a5536de-c3f1-4873-99cf-479b4b66170d.png"
-          }
-        }
-      },
-      "Detention Block": {
-        "paths": [
-          "Teleport Hub",
-          "Watchtower Engineering Core"
-        ],
-        "description": "A secure holding section of reinforced cells, nullification systems and emergency restraints for short-term containment of dangerous captives. Each cell sits behind a force barrier that flickers blue at a touch, with a bare bench and a camera dome. The nullifiers hum in a low chord. Prisoners are handed to ground custody as soon as possible.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/443ccdfb-d302-4dd9-ba06-a491d76f750b.png"
-          }
-        }
-      },
-      "Living Quarters": {
-        "paths": [
-          "Observation Ring",
-          "Watchtower Medical Bay",
-          "Training Sphere"
-        ],
-        "description": "A practical residential section of cabins, briefing lounges, communal spaces and quiet rooms for heroes between missions. Cabins with a bunk, a desk and a viewport full of Earth light open off a curving corridor. The lounge kitchenette is the one place aboard where people raise their voices about something other than work. Doors stay shut during sleep cycles.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/aff73c13-5a58-4064-803f-94312b908b1a.png"
-          }
-        }
-      },
-      "Training Sphere": {
-        "paths": [
-          "Teleport Hub",
-          "Living Quarters",
-          "Watchtower Engineering Core"
-        ],
-        "description": "A modular combat and simulation chamber used for drills, tactical tests, power calibration and scenario rehearsal. The inside is a seamless gray sphere whose panels rise, sink and project terrain on command. Impacts boom, and panels reset with a soft click. Members book it in blocks, and the reset logs show who has been pushing hardest.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/194346cd-4337-46c2-9cfd-44569f59bec8.png"
-          }
-        }
-      },
-      "Watchtower Engineering Core": {
-        "paths": [
-          "Hangar Spoke",
-          "Training Sphere",
-          "Detention Block"
-        ],
-        "description": "A shielded infrastructure zone containing life support systems, power routing, station maintenance and structural control systems. Conduits and reactor housings fill a tall shaft lit blue and amber. The reactor drones steadily, and the scrubbers sigh on a slow cycle. Engineers crawl the access ways with tool belts and sign a tag on every finished repair.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/1991a7cf-6405-475c-8bb5-cdbced0801f2.png"
-          }
-        }
-      },
-      "Observation Ring": {
-        "paths": [
-          "Command Deck",
-          "Living Quarters",
-          "Watchtower Medical Bay"
-        ],
-        "description": "A broad viewing and sensor corridor with reinforced windows, orbital monitors, deep-space detection arrays and a constant view of Earth below. The windows run floor to ceiling around the curve, and the blue-white glow of the planet lights the corridor. The arrays tick softly overhead, and first-time visitors stop talking. Members on break often eat standing at the glass.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/acf03717-142f-43cc-924d-336b17642fe0.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Sol Sector",
-    "factions": [
-      "Justice League"
-    ],
-    "basicInfo": "An orbital command platform for heroic coordination, rapid deployment, surveillance, medical support, and the politics of centralized response. It is part operations room, part hospital, part embassy, and part argument about whether anyone should centralize this much response power.\n\n## LAYOUT\nA League orbital station with an operations center, monitoring stations, transporter facilities, medical, and residential sections. Earth is visible from most of it, which is deliberate.\n\n## WHO IS HERE\nLeague members on monitor duty, support staff, and visiting members with standing. Monitor duty is genuinely boring and genuinely important.\n\n## ACCESS\nLeague membership or authorized transport. The station has strict access control and a good reason for it.\n\n## WHAT YOU CAN DO HERE\nTake monitor duty and see everything at once. Use transporter access. Consult League records. Be granted provisional access and discover what that does and does not open.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Watchtower stays calm because constant invisible labor keeps it that way: maintenance logs, access permissions, alert thresholds and detention rules. On the station, a misplaced clearance or delayed shuttle can have planetary consequences. Red Tornado runs the Observation Ring on monitor duty.\n\nThe Teleport Hub runs the Zeta network: fixed-point teleport relays tied to known, authorized pads on Earth and security-locked destinations, with monitored transit lanes. It is not free teleportation.\n\n## SECRET\nThe Detention Block logs a prisoner transferred to S.W.O.R.D. without League approval. The clue: an unsigned transfer order.\n\n## CUSTODY\nThe Detention Block holds people the League has captured until they can be handed to Earth authorities. Escape means vacuum. Legal release comes through handover to a national court. A contract deal is rare and involves an agency like A.R.G.U.S. An outside break means attacking the League's own station.\n\n## REGIONAL MAP PLACEMENT\nWatchtower lies in Sol Sector, on the star map of the Cosmos.",
-    "visualTags": [
-      "orbital station",
-      "earth view",
-      "white-metal corridors",
-      "command holograms",
-      "hangar bays",
-      "reinforced windows",
-      "tactical displays",
-      "zero-gravity engineering",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 8,
-      "max": 47
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 8,
+          "max": 47
         },
-        "imageUrl": "legacy/location_images/d9648e0c-527a-4980-8f2d-ea6157adf31d.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/d9648e0c-527a-4980-8f2d-ea6157adf31d.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Watchtower Medical Bay": true,
+          "Command Deck": true,
+          "Hangar Spoke": true,
+          "Teleport Hub": true,
+          "Detention Block": true,
+          "Living Quarters": true,
+          "Training Sphere": true,
+          "Watchtower Engineering Core": true,
+          "Observation Ring": true
+        }
+      },
+      "Order": {
+        "order": 64
       }
-    },
-    "initialKnown": false
+    }
   }
 }

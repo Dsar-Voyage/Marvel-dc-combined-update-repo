@@ -1,25 +1,34 @@
 {
   "Magma Surge": {
-    "name": "Magma Surge",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Force stone and heat into each other until rock liquefies into directed magma or superheated rubble, output that burns on contact, sticks, and stays hot long after delivery. Slower to generate than raw fire output and requires geological material to work from. Collapsed terrain, rock, concrete, or mineral-rich soil provide source material; aerial environments offer nothing.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Earth Control"
+    "id": "Magma Surge",
+    "components": {
+      "Ability": {
+        "name": "Magma Surge",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Force stone and heat into each other until rock liquefies into directed magma or superheated rubble, output that burns on contact, sticks, and stays hot long after delivery. Slower to generate than raw fire output and requires geological material to work from. Collapsed terrain, rock, concrete, or mineral-rich soil provide source material; aerial environments offer nothing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Earth Control"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Fire Control"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Fire Control"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 125
       }
-    ]
+    }
   }
 }

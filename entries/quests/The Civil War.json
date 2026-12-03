@@ -1,55 +1,36 @@
 {
   "The Civil War": {
-    "name": "The Civil War",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The Superhuman Registration Act has passed, and everyone who wears a mask now has to decide what the law means for them.",
-    "mainObjective": "See the Civil War through, from the Act's passage to what it cost",
-    "questLocation": "Washington, D.C.",
-    "questStatement": "Follow the Civil War from the day the Act passes to its aftermath. Registration, resistance or neither is the player's choice, and the journal records whichever they make.",
-    "questDesignBrief": "Campaign tracker for the Civil War arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the arc's aftermath scene.",
-    "completionCondition": {
-      "type": "narrative-event-completed",
-      "eventId": "cw_ne_aftermath_scene"
-    },
-    "objectives": {
-      "act": {
-        "id": "act",
-        "text": "React to the Registration Act's passage and choose who you talk to first",
-        "status": "active"
+    "id": "The Civil War",
+    "components": {
+      "Quest": {
+        "name": "The Civil War",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The Superhuman Registration Act has passed, and everyone who wears a mask now has to decide what the law means for them.",
+        "mainObjective": "See the Civil War through, from the Act's passage to what it cost",
+        "questLocation": "Washington, D.C.",
+        "questStatement": "Follow the Civil War from the day the Act passes to its aftermath. Registration, resistance or neither is the player's choice, and the journal records whichever they make.",
+        "questDesignBrief": "Campaign tracker for the Civil War arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the arc's aftermath scene.",
+        "completionCondition": {
+          "type": "narrative-event-completed",
+          "eventId": "cw_ne_aftermath_scene"
+        },
+        "activeObjectiveId": "act",
+        "status": "hidden",
+        "objectives": {
+          "act": true,
+          "side": true,
+          "registration": true,
+          "resistance": true,
+          "enforcement": true,
+          "climax": true,
+          "cost": true
+        }
       },
-      "side": {
-        "id": "side",
-        "text": "Decide where you stand on registration",
-        "status": "hidden"
-      },
-      "registration": {
-        "id": "registration",
-        "text": "Sign on in public and live with what registration costs",
-        "status": "hidden"
-      },
-      "resistance": {
-        "id": "resistance",
-        "text": "Go underground with the resistance",
-        "status": "hidden"
-      },
-      "enforcement": {
-        "id": "enforcement",
-        "text": "Answer the first enforcement of the Act",
-        "status": "hidden"
-      },
-      "climax": {
-        "id": "climax",
-        "text": "Face an old friend on the other side",
-        "status": "hidden"
-      },
-      "cost": {
-        "id": "cost",
-        "text": "Face who you fought and what it cost",
-        "status": "hidden"
+      "Template": {},
+      "Order": {
+        "order": 201
       }
-    },
-    "activeObjectiveId": "act",
-    "status": "hidden"
+    }
   }
 }

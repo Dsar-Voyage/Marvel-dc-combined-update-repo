@@ -1,31 +1,40 @@
 {
   "Power: Lead recovery": {
-    "name": "Power: Lead recovery",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "weakLead",
-        "operator": "equals",
-        "value": true
+    "id": "Power: Lead recovery",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Power: Lead recovery",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "weakLead",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "story",
+            "query": "The lead exposure affecting the Daxamite player character has been removed or treated."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the lead exposure is over and the Daxamite character is recovering."
+          },
+          {
+            "type": "write-boolean",
+            "key": "weakLead",
+            "operator": "set",
+            "value": false
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "story",
-        "query": "The lead exposure affecting the Daxamite player character has been removed or treated."
+      "Template": {},
+      "Order": {
+        "order": 765
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the lead exposure is over and the Daxamite character is recovering."
-      },
-      {
-        "type": "write-boolean",
-        "key": "weakLead",
-        "operator": "set",
-        "value": false
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

@@ -1,42 +1,51 @@
 {
   "Stage: infinity defeated": {
-    "name": "Stage: infinity defeated",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "infinityWarActive",
-        "operator": "equals",
-        "value": true
+    "id": "Stage: infinity defeated",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: infinity defeated",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "infinityWarActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "thanosArcStage",
+            "operator": "equals",
+            "value": "confrontation"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Stand or the Snap"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Thanos is beaten. The Stones are being secured, scattered or destroyed, and the alliance that survived him is deciding who holds what."
+          },
+          {
+            "type": "write-string",
+            "key": "thanosArcStage",
+            "operator": "set",
+            "value": "defeated"
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Be there for the accounting.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "thanosArcStage",
-        "operator": "equals",
-        "value": "confrontation"
-      },
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "The Stand or the Snap"
+      "Template": {},
+      "Order": {
+        "order": 340
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Thanos is beaten. The Stones are being secured, scattered or destroyed, and the alliance that survived him is deciding who holds what."
-      },
-      {
-        "type": "write-string",
-        "key": "thanosArcStage",
-        "operator": "set",
-        "value": "defeated"
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Be there for the accounting.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

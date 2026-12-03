@@ -1,24 +1,33 @@
 {
   "Precision Discharge": {
-    "name": "Precision Discharge",
-    "bonus": 24,
-    "cooldown": 18,
-    "description": "Release stored or active output in a measured pulse aimed at a device, restraint, lock, hazard, or exposed opening. Improves a focused disable or containment action without becoming a general damage amplifier. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Controlled Output"
+    "id": "Precision Discharge",
+    "components": {
+      "Ability": {
+        "name": "Precision Discharge",
+        "bonus": 24,
+        "cooldown": 18,
+        "description": "Release stored or active output in a measured pulse aimed at a device, restraint, lock, hazard, or exposed opening. Improves a focused disable or containment action without becoming a general damage amplifier. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Controlled Output"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 30
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 45,
-        "variable": "power_control"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 30
+      "Template": {},
+      "Order": {
+        "order": 829
       }
-    ]
+    }
   }
 }

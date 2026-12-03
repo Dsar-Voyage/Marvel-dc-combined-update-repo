@@ -1,15 +1,24 @@
 {
   "Impact Distribution": {
-    "name": "Impact Distribution",
-    "bonus": 13,
-    "cooldown": 18,
-    "description": "Spread incoming physical force across an elastic frame to reduce localized injury and protect fragile surroundings.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Elastic Physiology"
+    "id": "Impact Distribution",
+    "components": {
+      "Ability": {
+        "name": "Impact Distribution",
+        "bonus": 13,
+        "cooldown": 18,
+        "description": "Spread incoming physical force across an elastic frame to reduce localized injury and protect fragile surroundings.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Elastic Physiology"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 810
       }
-    ]
+    }
   }
 }

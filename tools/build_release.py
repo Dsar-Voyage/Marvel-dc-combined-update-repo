@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
-"""Build a release of the public Marvel - DC Combined update repository (adapted from the MHA: Your Story one).
+"""Build a release of the public Marvel - DC Combined update repository (adapted from the MHA one).
 
-Input: the published Creator API world document (as returned by GET /worlds/<id>). The release is written in the
-current flat layout (compatibility revision 20 and later): triggerDefinitions, quests, questTriggers, arcs and
-narrativeEvents all sit at the top of initialGameState. A parties[""] world from an older layout is flattened (pasting
-the parties layout into a current world empties its quests and events). Image links are expected in full
-(https://images.aidungeon.com/...); expand short uploads/<uid>/<file> links before building.
+Input: the published Creator API world document (as returned by GET /worlds/<id>), in either the
+old layout (triggers, quests ... at the top of initialGameState) or the Voyage 2.52 layout
+(triggerDefinitions, parties[""]), or the Voyage engine v38 layout (initialGameState.entities, 2026-12-02 on).
+Old-layout input is written in the 2.52 layout. v38 input is written as is (world files keep `entities`), and its
+records are split into one section per record type (npcs, locations, areas, triggerDefinitions ...), each entry keyed
+by its entity id (the key a v38 world and save use; usually the record's name, an 8-character id when the name
+collides with another record type). Each entry file holds the whole entity: `{"<id>": {"id", "components"}}`.
 
 Writes (all paths relative to the repository root):
-  world/Marvel_DC_Combined.json          the full world document (data.world)
-  world/Marvel_DC_Combined.studio.json   initialGameState only (the editor's world JSON)
+  world/Marvel_DC_Combined.json        the full world document (data.world)
+  world/Marvel_DC_Combined.studio.json  initialGameState only (the editor's world JSON)
   sections/<section>.json            one file per section, the exact value of that section
   entries/<section>/<entry>.json     one file per entry for the big sections (triggers, NPCs, ...)
   entries/<section>/INDEX.md         entry name -> file
@@ -19,7 +21,7 @@ Writes (all paths relative to the repository root):
   MANIFEST.json                      release metadata and file hashes
 
 Usage:
-  python tools/build_release.py --label 11.02 --source <world.json> [--previous releases/<old>.hashes.json]
+  python tools/build_release.py --label 10.23 --source <world.json> [--previous releases/<old>.hashes.json]
 
 After a run, write the human "why" for the release in CHANGES.md (the machine list is in
 releases/<label>.changes.md) and commit everything in one commit.
@@ -75,10 +77,10 @@ SECTIONS = {
     "npcTypes": ("content", "Types used for generated NPCs"),
     "npcs": ("content", "Every character: profiles, stages, looks and hidden info"),
     "otherSettings": ("settings", "Miscellaneous numbers"),
-    "arcs": ("content", "Long story arcs"),
-    "narrativeEvents": ("content", "World arc events and side events"),
-    "questTriggers": ("content", "Quest progress triggers"),
-    "quests": ("content", "Every quest"),
+    "parties.arcs": ("content", "Long story arcs (inside Parties)"),
+    "parties.narrativeEvents": ("content", "Timeline events and side events (inside Parties)"),
+    "parties.questTriggers": ("content", "Quest progress triggers (inside Parties)"),
+    "parties.quests": ("content", "Every quest (inside Parties)"),
     "premadeCharacters": ("content", "The premade player characters"),
     "progressionSettings": ("settings", "Levelling cadence"),
     "randomNames": ("content", "Random name pools"),
@@ -98,23 +100,41 @@ SECTIONS = {
     "triggerDefinitions": ("content", "Every trigger: the clock, world arcs, events, travel, combat ..."),
     "worldLore": ("content", "World lore entries"),
     "worldVoices": ("settings", "Voice assignments"),
+    # engine v38 record sections (from initialGameState.entities)
+    "areas": ("content", "Every area inside a location (v38 keeps areas as their own records)"),
+    "quests": ("content", "Every quest"),
+    "questTriggers": ("content", "Quest progress triggers"),
+    "narrativeEvents": ("content", "World arc events and side events"),
+    "arcs": ("content", "Long story arcs"),
+    "objectives": ("content", "World arc objectives (the steps of the long arcs, v38 keeps them as their own records)"),
+    "resources": ("settings", "Health, Stamina and the species resources"),
 }
+# engine v38: record type -> section
+TYPE_SEC = {"Trait": "traits", "Area": "areas", "TriggerDefinition": "triggerDefinitions", "Ability": "abilities",
+            "WorldLore": "worldLore", "Region": "regions", "NPC": "npcs", "ItemDefinition": "itemTypes",
+            "Skill": "skills", "Location": "locations", "StoryStart": "storyStarts", "NPCType": "npcTypes",
+            "Quest": "quests", "QuestTrigger": "questTriggers", "NarrativeEvent": "narrativeEvents",
+            "Faction": "factions", "PremadeCharacter": "premadeCharacters", "GameMode": "gameModes",
+            "TraitCategory": "traitCategories", "Resource": "resources", "Realm": "realms", "Arc": "arcs",
+            "WorldVoice": "worldVoices",
+            "Objective": "objectives"}
+EXTRA_TYPES = ("Order", "Template")
 # sections whose value is a map of named entries: each entry also gets its own file
 ENTRY_SECTIONS = ("abilities", "aiInstructions", "characterArchetypes", "encounterElements", "factions", "gameModes",
-                  "itemTypes", "locationArchetypes", "locations", "npcTypes", "npcs", "narrativeEvents",
-                  "questTriggers", "quests", "regionArchetypes", "regions", "skills", "storyStarts",
-                  "traitCategories", "traits", "triggerDefinitions", "worldLore", "worldVoices")
+                  "itemTypes", "locationArchetypes", "locations", "npcTypes", "npcs", "parties.narrativeEvents",
+                  "parties.questTriggers", "parties.quests", "regionArchetypes", "regions", "skills", "storyStarts",
+                  "traitCategories", "traits", "triggerDefinitions", "worldLore", "worldVoices",
+                  "areas", "quests", "questTriggers", "narrativeEvents", "arcs", "resources", "premadeCharacters", "objectives",
+                  "realms")
 
 
 def to_new(G):
-    """Any layout -> the current flat layout (triggerDefinitions; quests, questTriggers, arcs, narrativeEvents at the
-    top)."""
+    """Old layout -> Voyage 2.52 layout (the live one)."""
     G = json.loads(json.dumps(G))
     if "triggers" in G:
         G["triggerDefinitions"] = G.pop("triggers")
-    for k, v in ((G.pop("parties", None) or {}).get("") or {}).items():
-        if k in PARTY_KEYS:
-            G.setdefault(k, v)
+    if "parties" not in G:
+        G["parties"] = {"": {k: G.pop(k) for k in PARTY_KEYS if k in G}}
     for sec in KNOWN_SECS:
         for v in (G.get(sec) or {}).values():
             if isinstance(v, dict) and "known" in v:
@@ -125,7 +145,17 @@ def to_new(G):
 def sections_of(G):
     out = {}
     for k, v in G.items():
-        out[k] = v
+        if k == "entities":
+            for eid, e in v.items():
+                types = [t for t in e["components"] if t not in EXTRA_TYPES]
+                if len(types) != 1 or types[0] not in TYPE_SEC:
+                    sys.exit(f"ERROR: entity {eid} has record types {types}; add them to TYPE_SEC")
+                out.setdefault(TYPE_SEC[types[0]], {})[eid] = e
+        elif k == "parties":
+            for pk, pv in (v.get("") or {}).items():
+                out["parties." + pk] = pv
+        else:
+            out[k] = v
     return out
 
 
@@ -149,6 +179,8 @@ def safe_name(key, used):
 
 
 def label_of(key, v):
+    if isinstance(v, dict) and isinstance(v.get("components"), dict):
+        v = next((c for t, c in v["components"].items() if t not in EXTRA_TYPES), v)
     if isinstance(v, dict):
         for f in ("name", "title", "displayName"):
             if isinstance(v.get(f), str) and v[f].strip():
@@ -164,10 +196,17 @@ def main():
     ap.add_argument("--published", default="")
     a = ap.parse_args()
 
-    doc = json.load(open(a.source, encoding="utf-8"))
+    raw = open(a.source, encoding="utf-8-sig").read()
+    # Since Voyage compat 22 the server stores short image links (uploads/<uid>/<file>); expand them so a release
+    # only shows real changes and every link in this repository opens.
+    raw = re.sub(r'"uploads/(\d+)/([^"/]+)"',
+                 lambda m: '"https://images.aidungeon.com/user_content/%s/images/uploads/%s"' % (m.group(1), m.group(2)), raw)
+    doc = json.loads(raw)
     world = doc["data"]["world"] if "data" in doc else doc
     world = json.loads(json.dumps(world))
-    world["initialGameState"] = to_new(world["initialGameState"])
+    v38 = "entities" in world["initialGameState"]
+    if not v38:
+        world["initialGameState"] = to_new(world["initialGameState"])
     G = world["initialGameState"]
     S = sections_of(G)
     unknown = sorted(set(S) - set(SECTIONS))
@@ -205,6 +244,12 @@ def main():
                 open(os.path.join(d, fn + ".json"), "w", encoding="utf-8", newline="\n").write(dump({key: v[key]}))
                 eh[key] = {"file": fn + ".json", "name": label_of(key, v[key]),
                            "sha": sha(json.dumps(v[key], ensure_ascii=False, sort_keys=True))}
+                # csha: the record itself (a v38 entity's main component, without the id/Order wrapping), so a
+                # release compares content with an older layout's release instead of flagging every record
+                vc = v[key]
+                if isinstance(vc, dict) and isinstance(vc.get("components"), dict):
+                    vc = next((c for t, c in vc["components"].items() if t not in EXTRA_TYPES), vc)
+                eh[key]["csha"] = sha(json.dumps(vc, ensure_ascii=False, sort_keys=True))
                 idx.append((label_of(key, v[key]), key, fn))
             hashes["entries"][name] = eh
             n_entries = len(v)
@@ -231,9 +276,14 @@ def main():
                 continue
             new_e, old_e = hashes["entries"].get(name), prev["entries"].get(name)
             if new_e is not None and old_e is not None:
-                added = [new_e[k]["name"] for k in new_e if k not in old_e]
-                removed = [old_e[k]["name"] for k in old_e if k not in new_e]
-                modified = [new_e[k]["name"] for k in new_e if k in old_e and new_e[k]["sha"] != old_e[k]["sha"]]
+                # a record that only changed key (v38 gave it an 8-character id) is "modified", not added + removed
+                old_by_name = {old_e[k]["name"]: k for k in old_e}
+                pair = {k: (k if k in old_e else old_by_name.get(new_e[k]["name"])) for k in new_e}
+                matched = {v for v in pair.values() if v}
+                added = [new_e[k]["name"] for k in new_e if not pair[k]]
+                removed = [old_e[k]["name"] for k in old_e if k not in matched]
+                modified = [new_e[k]["name"] for k in new_e if pair[k] and new_e[k].get("csha", new_e[k]["sha"])
+                            != old_e[pair[k]].get("csha", old_e[pair[k]]["sha"])]
                 changed[name] = {"added": added, "removed": removed, "modified": modified}
             else:
                 changed[name] = None
@@ -277,7 +327,7 @@ def main():
         files[rel] = sha(open(os.path.join(ROOT, rel), encoding="utf-8").read())
     manifest = {"world": world.get("title"), "worldId": world.get("shortId"), "release": a.label,
                 "published": a.published, "heroesVersion": G.get("heroesVersion"),
-                "compatibilityRevision": G.get("compatibilityRevision"), "layout": "flat (compatibility revision 20+: triggerDefinitions, quests, questTriggers, arcs, narrativeEvents at the top)",
+                "compatibilityRevision": G.get("compatibilityRevision"), "layout": "Voyage engine v38 (initialGameState.entities)" if v38 else "Voyage 2.52 (triggerDefinitions, parties)",
                 "sections": len(S), "files": files}
     json.dump(manifest, open(os.path.join(ROOT, "MANIFEST.json"), "w", encoding="utf-8", newline="\n"),
               ensure_ascii=False, indent=2)

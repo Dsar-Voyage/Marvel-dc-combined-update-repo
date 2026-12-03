@@ -1,20 +1,29 @@
 {
   "Survivor-Adapted Countercycle": {
-    "name": "Survivor-Adapted Countercycle",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "After surviving and recovering from a Viltrumite-class exchange, integrate a legitimate adaptation into the team doctrine for the next encounter. No adaptation appears during the first hit.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Coalition Anti-Viltrumite Doctrine"
+    "id": "Survivor-Adapted Countercycle",
+    "components": {
+      "Ability": {
+        "name": "Survivor-Adapted Countercycle",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "After surviving and recovering from a Viltrumite-class exchange, integrate a legitimate adaptation into the team doctrine for the next encounter. No adaptation appears during the first hit.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Coalition Anti-Viltrumite Doctrine"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Adaptive Evolution"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Adaptive Evolution"
+      "Template": {},
+      "Order": {
+        "order": 1106
       }
-    ]
+    }
   }
 }

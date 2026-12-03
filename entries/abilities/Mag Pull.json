@@ -1,15 +1,24 @@
 {
   "Mag Pull": {
-    "name": "Mag Pull",
-    "bonus": 13,
-    "cooldown": 14,
-    "description": "Yank nearby metal into motion, dragging weapons, debris, or armored targets toward the position you want.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Magnetic Control"
+    "id": "Mag Pull",
+    "components": {
+      "Ability": {
+        "name": "Mag Pull",
+        "bonus": 13,
+        "cooldown": 14,
+        "description": "Yank nearby metal into motion, dragging weapons, debris, or armored targets toward the position you want.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Magnetic Control"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 8
       }
-    ]
+    }
   }
 }

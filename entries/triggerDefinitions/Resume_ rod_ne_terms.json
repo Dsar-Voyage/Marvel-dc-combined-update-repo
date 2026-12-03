@@ -1,54 +1,63 @@
 {
   "Resume: rod_ne_terms": {
-    "name": "Resume: rod_ne_terms",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "narrative-event-status",
-        "eventId": "rod_ne_terms",
-        "operator": "equals",
-        "value": "stopped"
+    "id": "Resume: rod_ne_terms",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Resume: rod_ne_terms",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "narrative-event-status",
+            "eventId": "rod_ne_terms",
+            "operator": "equals",
+            "value": "stopped"
+          },
+          {
+            "type": "read-string",
+            "key": "evLive",
+            "operator": "equals",
+            "value": "rod_ne_terms"
+          },
+          {
+            "type": "read-number",
+            "key": "evAge",
+            "operator": "lessThanOrEqual",
+            "value": 2
+          },
+          {
+            "type": "read-boolean",
+            "key": "ne_rs_rod_ne_terms",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "pace",
+            "operator": "regex",
+            "value": "^(living|action)?$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: \"Doom Offers Terms\" resumes now, in this scene."
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "rod_ne_terms"
+          },
+          {
+            "type": "write-boolean",
+            "key": "ne_rs_rod_ne_terms",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "evLive",
-        "operator": "equals",
-        "value": "rod_ne_terms"
-      },
-      {
-        "type": "read-number",
-        "key": "evAge",
-        "operator": "lessThanOrEqual",
-        "value": 2
-      },
-      {
-        "type": "read-boolean",
-        "key": "ne_rs_rod_ne_terms",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "read-string",
-        "key": "pace",
-        "operator": "regex",
-        "value": "^(living|action)?$"
+      "Template": {},
+      "Order": {
+        "order": 554
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: \"Doom Offers Terms\" resumes now, in this scene."
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "rod_ne_terms"
-      },
-      {
-        "type": "write-boolean",
-        "key": "ne_rs_rod_ne_terms",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

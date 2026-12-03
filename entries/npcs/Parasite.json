@@ -1,34 +1,42 @@
 {
   "Parasite": {
-    "name": "Parasite",
-    "tier": "boss",
-    "type": "Meta-Human",
-    "level": 45,
-    "gender": "male",
-    "abilities": [
-      "Energy drain: Grabs and drains strength and powers; he has to keep holding on.",
-      "Power theft: Uses a drained victim's powers for minutes.",
-      "\nFighting style: Closes to grab and drain, stronger with every touch. Kept at range, he runs."
-    ],
-    "basicInfo": "Parasite: purple-skinned, gaunt, hungry expression, the bearing of a man who became an energy-draining monster.\nParasite is Rudy Jones, a S.T.A.R. Labs janitor turned purple, power-eating monster by an accident in a lab he was cleaning. Between escapes he hides in Suicide Slum, always hungry.\nSpeaking Style: Whiny and working-class; calls Superman \"the big meal\".",
-    "detailType": "detailed",
-    "hiddenInfo": "Identity: Rudy Jones; record public. He must drain energy from living things or starve.\nWants now: Feed without getting caught; taste Superman again.\nHides: He cries after he feeds.\nLeverage: Energy; the cure Emil Hamilton keeps promising.\nConnections: Superman; Supergirl, the meals he dreams of; Emil Hamilton, who studies his accident; Maggie Sawyer, who caged him last.\nAT THE TABLE: His touch drains energy, life and powers and briefly copies a victim's powers and memories, growing stronger each time. He must keep contact; range and armor beat him.",
-    "immunities": [],
-    "properName": "Rudy Jones",
-    "currentArea": "Stryker's Island",
-    "personality": [
-      "Hungry: Stares at people's hands like food.",
-      "Self-pity: Blames everyone for the accident but himself.",
-      "Old habit: Still picks up litter in an alley."
-    ],
-    "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/d6792eab-7a4d-4f91-afe6-75db2a4d048f.png",
-    "resistances": [],
-    "currentLocation": "Metropolis",
-    "vulnerabilities": [],
-    "voiceTag": "male monster growly",
-    "initialRelationship": 0,
-    "successBonus": 0,
-    "damageReductionModifier": 14,
-    "healthMultiplier": 0.765
+    "id": "Parasite",
+    "components": {
+      "NPC": {
+        "name": "Parasite",
+        "tier": "boss",
+        "type": "Meta-Human",
+        "level": 45,
+        "gender": "male",
+        "abilities": [
+          "Energy drain: Grabs and drains strength and powers; he has to keep holding on.",
+          "Power theft: Uses a drained victim's powers for minutes.",
+          "\nFighting style: Closes to grab and drain, stronger with every touch. Kept at range, he runs."
+        ],
+        "basicInfo": "Parasite: purple-skinned, gaunt, hungry expression, the bearing of a man who became an energy-draining monster.\nParasite is Rudy Jones, a S.T.A.R. Labs janitor turned purple, power-eating monster by an accident in a lab he was cleaning. Between escapes he hides in Suicide Slum, always hungry.\nSpeaking Style: Whiny and working-class; calls Superman \"the big meal\".",
+        "detailType": "detailed",
+        "hiddenInfo": "Identity: Rudy Jones; record public. He must drain energy from living things or starve.\nWants now: Feed without getting caught; taste Superman again.\nHides: He cries after he feeds.\nLeverage: Energy; the cure Emil Hamilton keeps promising.\nConnections: Superman; Supergirl, the meals he dreams of; Emil Hamilton, who studies his accident; Maggie Sawyer, who caged him last.\nAT THE TABLE: His touch drains energy, life and powers and briefly copies a victim's powers and memories, growing stronger each time. He must keep contact; range and armor beat him.",
+        "immunities": [],
+        "properName": "Rudy Jones",
+        "currentArea": "Stryker's Island",
+        "personality": [
+          "Hungry: Stares at people's hands like food.",
+          "Self-pity: Blames everyone for the accident but himself.",
+          "Old habit: Still picks up litter in an alley."
+        ],
+        "portraitUrl": "https://images.aidungeon.com/generated_content/0/images/npc_portraits/d6792eab-7a4d-4f91-afe6-75db2a4d048f.png",
+        "resistances": [],
+        "currentLocation": "Metropolis",
+        "vulnerabilities": [],
+        "voiceTag": "male monster growly",
+        "initialRelationship": 0,
+        "successBonus": 0,
+        "damageReductionModifier": 14,
+        "healthMultiplier": 0.765
+      },
+      "Order": {
+        "order": 490
+      }
+    }
   }
 }

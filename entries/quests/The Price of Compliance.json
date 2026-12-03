@@ -1,16 +1,25 @@
 {
   "The Price of Compliance": {
-    "name": "The Price of Compliance",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Someone on the registration side is offering compliance assistance — legal cover, transition help, identity protection promises. The offer is either genuine institutional support or a setup to identify holdouts. The distinction matters.",
-    "mainObjective": "Evaluate the registration compliance offer and its true intent",
-    "questLocation": "Washington, D.C.",
-    "questStatement": "Meet the compliance liaison and determine whether the offer is real support or a targeted operation.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The registration compliance offer has been evaluated, its true intent established as genuine support or a holdout trap, and the player has answered it."
-    },
-    "status": "hidden"
+    "id": "The Price of Compliance",
+    "components": {
+      "Quest": {
+        "name": "The Price of Compliance",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Someone on the registration side is offering compliance assistance — legal cover, transition help, identity protection promises. The offer is either genuine institutional support or a setup to identify holdouts. The distinction matters.",
+        "mainObjective": "Evaluate the registration compliance offer and its true intent",
+        "questLocation": "Washington, D.C.",
+        "questStatement": "Meet the compliance liaison and determine whether the offer is real support or a targeted operation.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The registration compliance offer has been evaluated, its true intent established as genuine support or a holdout trap, and the player has answered it."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 153
+      }
+    }
   }
 }

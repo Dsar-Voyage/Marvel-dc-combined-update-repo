@@ -1,84 +1,93 @@
 {
   "Stage: doom resolve": {
-    "name": "Stage: doom resolve",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "doomReignActive",
-        "operator": "equals",
-        "value": true
+    "id": "Stage: doom resolve",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: doom resolve",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "doomReignActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-string",
+            "key": "doomReignStage",
+            "operator": "equals",
+            "value": "engine"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "Doom's Engine"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "4"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "doomReignStage",
+            "operator": "set",
+            "value": "resolved"
+          },
+          {
+            "type": "write-boolean",
+            "key": "doomReignActive",
+            "operator": "set",
+            "value": false
+          },
+          {
+            "type": "write-string",
+            "key": "lastArcResolved",
+            "operator": "set",
+            "value": "Reign of Doom"
+          },
+          {
+            "type": "narrative-event-start",
+            "eventId": "rod_ne_aftermath"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "rod_ne_aftermath"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "write-string",
+            "key": "activeArc",
+            "operator": "set",
+            "value": "none"
+          },
+          {
+            "type": "write-number",
+            "key": "crisesResolved",
+            "operator": "add",
+            "value": 1
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Decide what the world keeps of the Reign of Doom.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "type": "read-string",
-        "key": "doomReignStage",
-        "operator": "equals",
-        "value": "engine"
-      },
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "Doom's Engine"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "4"
+      "Template": {},
+      "Order": {
+        "order": 352
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "doomReignStage",
-        "operator": "set",
-        "value": "resolved"
-      },
-      {
-        "type": "write-boolean",
-        "key": "doomReignActive",
-        "operator": "set",
-        "value": false
-      },
-      {
-        "type": "write-string",
-        "key": "lastArcResolved",
-        "operator": "set",
-        "value": "Reign of Doom"
-      },
-      {
-        "type": "narrative-event-start",
-        "eventId": "rod_ne_aftermath"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "rod_ne_aftermath"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "write-string",
-        "key": "activeArc",
-        "operator": "set",
-        "value": "none"
-      },
-      {
-        "type": "write-number",
-        "key": "crisesResolved",
-        "operator": "add",
-        "value": 1
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Decide what the world keeps of the Reign of Doom.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

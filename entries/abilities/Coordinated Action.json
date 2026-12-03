@@ -1,15 +1,24 @@
 {
   "Coordinated Action": {
-    "name": "Coordinated Action",
-    "bonus": 13,
-    "cooldown": 16,
-    "description": "Synchronize two or more bodies for a combined task, flanking maneuver, rescue, or rapid exchange of information.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Self-Duplication"
+    "id": "Coordinated Action",
+    "components": {
+      "Ability": {
+        "name": "Coordinated Action",
+        "bonus": 13,
+        "cooldown": 16,
+        "description": "Synchronize two or more bodies for a combined task, flanking maneuver, rescue, or rapid exchange of information.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Self-Duplication"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 723
       }
-    ]
+    }
   }
 }

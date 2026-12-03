@@ -1,44 +1,53 @@
 {
   "Setup: start MP Start - Daily Bugle Photo Hunt": {
-    "name": "Setup: start MP Start - Daily Bugle Photo Hunt",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "story-start",
-        "operator": "equals",
-        "value": "MP Start - Daily Bugle Photo Hunt"
+    "id": "Setup: start MP Start - Daily Bugle Photo Hunt",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Setup: start MP Start - Daily Bugle Photo Hunt",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story-start",
+            "operator": "equals",
+            "value": "MP Start - Daily Bugle Photo Hunt"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "pace",
+            "operator": "set",
+            "value": "calm"
+          },
+          {
+            "type": "write-string",
+            "key": "lanes",
+            "operator": "set",
+            "value": "|mp|street|"
+          },
+          {
+            "type": "time-of-day",
+            "operator": "set",
+            "value": "morning"
+          },
+          {
+            "type": "write-number",
+            "key": "cBand",
+            "operator": "set",
+            "value": 1
+          },
+          {
+            "type": "write-string",
+            "key": "openAsk",
+            "operator": "set",
+            "value": "Track the Midtown Spider-Man sighting and get usable evidence"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 5
       }
-    ],
-    "effects": [
-      {
-        "type": "write-string",
-        "key": "pace",
-        "operator": "set",
-        "value": "calm"
-      },
-      {
-        "type": "write-string",
-        "key": "lanes",
-        "operator": "set",
-        "value": "|mp|street|"
-      },
-      {
-        "type": "time-of-day",
-        "operator": "set",
-        "value": "morning"
-      },
-      {
-        "type": "write-number",
-        "key": "cBand",
-        "operator": "set",
-        "value": 1
-      },
-      {
-        "type": "write-string",
-        "key": "openAsk",
-        "operator": "set",
-        "value": "Track the Midtown Spider-Man sighting and get usable evidence"
-      }
-    ]
+    }
   }
 }

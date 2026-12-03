@@ -1,25 +1,34 @@
 {
   "Offer note: Open for Business": {
-    "name": "Offer note: Open for Business",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Open for Business",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Open for Business",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Open for Business",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Open for Business",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the base is running, and now the first lead finds it: a knock at the door, a scanner hit or a message from a contact, from this base's own city and fitting the party. Let the player take it, bargain or turn it away."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 684
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the base is running, and now the first lead finds it: a knock at the door, a scanner hit or a message from a contact, from this base's own city and fitting the party. Let the player take it, bargain or turn it away."
-      }
-    ]
+    }
   }
 }

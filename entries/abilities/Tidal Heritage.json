@@ -1,25 +1,34 @@
 {
   "Tidal Heritage": {
-    "name": "Tidal Heritage",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Your partial Atlantean blood makes water control more intuitive. Your body is partly designed for aquatic use, so the water reads you as part of the environment rather than something separate trying to command it. Water shaping costs less in aquatic settings. Sustained use outside water drains faster than for a pure Atlantean.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Human-Atlantean Hybrid"
+    "id": "Tidal Heritage",
+    "components": {
+      "Ability": {
+        "name": "Tidal Heritage",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Your partial Atlantean blood makes water control more intuitive. Your body is partly designed for aquatic use, so the water reads you as part of the environment rather than something separate trying to command it. Water shaping costs less in aquatic settings. Sustained use outside water drains faster than for a pure Atlantean.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "LQhQeIrh"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Water Control"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "power_control"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Water Control"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "power_control"
+      "Template": {},
+      "Order": {
+        "order": 433
       }
-    ]
+    }
   }
 }

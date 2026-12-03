@@ -1,16 +1,25 @@
 {
   "Refuse the Syndicate Tax": {
-    "name": "Refuse the Syndicate Tax",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "The crew has become profitable enough for bigger predators to notice. A syndicate collection team comes to Blüdhaven expecting tribute, surrender, or bodies.",
-    "mainObjective": "Defeat the collection crew sent to claim the syndicate tax in Blüdhaven",
-    "questLocation": "Blüdhaven",
-    "questStatement": "Stand your ground in Blüdhaven and decide whether this crew is paying to exist or forcing the city to learn its name the hard way.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The syndicate collection crew in Blüdhaven has been defeated or driven off, and the refusal to pay is now a fact the underworld will hear about."
-    },
-    "status": "hidden"
+    "id": "Refuse the Syndicate Tax",
+    "components": {
+      "Quest": {
+        "name": "Refuse the Syndicate Tax",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "The crew has become profitable enough for bigger predators to notice. A syndicate collection team comes to Blüdhaven expecting tribute, surrender, or bodies.",
+        "mainObjective": "Defeat the collection crew sent to claim the syndicate tax in Blüdhaven",
+        "questLocation": "Blüdhaven",
+        "questStatement": "Stand your ground in Blüdhaven and decide whether this crew is paying to exist or forcing the city to learn its name the hard way.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The syndicate collection crew in Blüdhaven has been defeated or driven off, and the refusal to pay is now a fact the underworld will hear about."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 161
+      }
+    }
   }
 }

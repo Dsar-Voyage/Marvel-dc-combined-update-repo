@@ -1,15 +1,24 @@
 {
   "Warding Sigil": {
-    "name": "Warding Sigil",
-    "bonus": 13,
-    "cooldown": 16,
-    "description": "Trace a quick protective sign that resists harm, hostile magic, and sudden supernatural intrusion for a brief moment.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Arcane Sorcery"
+    "id": "Warding Sigil",
+    "components": {
+      "Ability": {
+        "name": "Warding Sigil",
+        "bonus": 13,
+        "cooldown": 16,
+        "description": "Trace a quick protective sign that resists harm, hostile magic, and sudden supernatural intrusion for a brief moment.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Arcane Sorcery"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 351
       }
-    ]
+    }
   }
 }

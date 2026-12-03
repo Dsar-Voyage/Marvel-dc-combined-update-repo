@@ -1,49 +1,58 @@
 {
   "Stage: schism_ne_start_commit_splinter": {
-    "name": "Stage: schism_ne_start_commit_splinter",
-    "recurring": false,
-    "conditions": [
-      {
-        "key": "krakoanSchismActive",
-        "type": "read-boolean",
-        "value": true,
-        "operator": "equals"
+    "id": "Stage: schism_ne_start_commit_splinter",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Stage: schism_ne_start_commit_splinter",
+        "recurring": false,
+        "conditions": [
+          {
+            "key": "krakoanSchismActive",
+            "type": "read-boolean",
+            "value": true,
+            "operator": "equals"
+          },
+          {
+            "key": "playerKrakoanAlignment",
+            "type": "read-string",
+            "value": "splinter",
+            "operator": "equals"
+          },
+          {
+            "type": "read-string",
+            "key": "evSlot",
+            "operator": "equals",
+            "value": "4"
+          }
+        ],
+        "effects": [
+          {
+            "type": "narrative-event-start",
+            "eventId": "schism_ne_commit_splinter"
+          },
+          {
+            "type": "write-string",
+            "key": "evLive",
+            "operator": "set",
+            "value": "schism_ne_commit_splinter"
+          },
+          {
+            "type": "write-number",
+            "key": "evAge",
+            "operator": "set",
+            "value": 0
+          },
+          {
+            "type": "party-next-step-set",
+            "text": "Stand with Exodus and the Splinter.",
+            "source": "objective"
+          }
+        ]
       },
-      {
-        "key": "playerKrakoanAlignment",
-        "type": "read-string",
-        "value": "splinter",
-        "operator": "equals"
-      },
-      {
-        "type": "read-string",
-        "key": "evSlot",
-        "operator": "equals",
-        "value": "4"
+      "Template": {},
+      "Order": {
+        "order": 305
       }
-    ],
-    "effects": [
-      {
-        "type": "narrative-event-start",
-        "eventId": "schism_ne_commit_splinter"
-      },
-      {
-        "type": "write-string",
-        "key": "evLive",
-        "operator": "set",
-        "value": "schism_ne_commit_splinter"
-      },
-      {
-        "type": "write-number",
-        "key": "evAge",
-        "operator": "set",
-        "value": 0
-      },
-      {
-        "type": "party-next-step-set",
-        "text": "Stand with Exodus and the Splinter.",
-        "source": "objective"
-      }
-    ]
+    }
   }
 }

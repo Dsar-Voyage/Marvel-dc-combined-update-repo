@@ -1,36 +1,45 @@
 {
   "Arc: hub infinity_war": {
-    "name": "Arc: hub infinity_war",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "infinityWarActive",
-        "operator": "equals",
-        "value": true
+    "id": "Arc: hub infinity_war",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Arc: hub infinity_war",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "infinityWarActive",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "quest-status",
+            "questId": "The Infinity War",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: Wong brings the party word of a larger war now, in this scene: as the Bleecker Street siege breaks, he says it is Thanos's first move toward the Infinity Stones, and each Stone sits somewhere they can reach. The ask is to follow the war Stone by Stone, as far as they choose. The work begins in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "The Infinity War"
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "The Infinity War",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 231
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: Wong brings the party word of a larger war now, in this scene: as the Bleecker Street siege breaks, he says it is Thanos's first move toward the Infinity Stones, and each Stone sits somewhere they can reach. The ask is to follow the war Stone by Stone, as far as they choose. The work begins in New York City. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "The Infinity War"
-      }
-    ]
+    }
   }
 }

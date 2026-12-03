@@ -1,20 +1,29 @@
 {
   "Adaptive Aegis": {
-    "name": "Adaptive Aegis",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Layer authored force-field technique over scarab shielding to protect a wider area without treating either defense as unbreakable.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Force Field"
+    "id": "Adaptive Aegis",
+    "components": {
+      "Ability": {
+        "name": "Adaptive Aegis",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Layer authored force-field technique over scarab shielding to protect a wider area without treating either defense as unbreakable.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Force Field"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Scarab Bond"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Scarab Bond"
+      "Template": {},
+      "Order": {
+        "order": 352
       }
-    ]
+    }
   }
 }

@@ -1,25 +1,34 @@
 {
   "Offer note: Break the H.I.V.E. Snatch Run": {
-    "name": "Offer note: Break the H.I.V.E. Snatch Run",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quest-status",
-        "questId": "Break the H.I.V.E. Snatch Run",
-        "operator": "equals",
-        "value": "available"
+    "id": "Offer note: Break the H.I.V.E. Snatch Run",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer note: Break the H.I.V.E. Snatch Run",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quest-status",
+            "questId": "Break the H.I.V.E. Snatch Run",
+            "operator": "equals",
+            "value": "available"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: An alert from someone tied to the team's first case brings the party a call for help now, in this scene: the message cuts off mid-sentence as H.I.V.E. agents move in. The ask is to break the extraction before the team's first win becomes bait. The work is near Titans Tower, on the Pacific coast. Let the player accept, bargain or decline."
+          }
+        ]
       },
-      {
-        "type": "game-tick",
-        "operator": "greaterThanOrEqual",
-        "value": 1
+      "Template": {},
+      "Order": {
+        "order": 654
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: An alert from someone tied to the team's first case brings the party a call for help now, in this scene: the message cuts off mid-sentence as H.I.V.E. agents move in. The ask is to break the extraction before the team's first win becomes bait. The work is near Titans Tower, on the Pacific coast. Let the player accept, bargain or decline."
-      }
-    ]
+    }
   }
 }

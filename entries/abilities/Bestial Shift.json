@@ -1,15 +1,24 @@
 {
   "Bestial Shift": {
-    "name": "Bestial Shift",
-    "bonus": 13,
-    "cooldown": 14,
-    "description": "Push your body into a more feral mode of movement and violence, gaining immediate predatory presence and animalistic pressure.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Feral Mutation"
+    "id": "Bestial Shift",
+    "components": {
+      "Ability": {
+        "name": "Bestial Shift",
+        "bonus": 13,
+        "cooldown": 14,
+        "description": "Push your body into a more feral mode of movement and violence, gaining immediate predatory presence and animalistic pressure.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Feral Mutation"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 262
       }
-    ]
+    }
   }
 }

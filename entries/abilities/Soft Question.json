@@ -1,24 +1,33 @@
 {
   "Soft Question": {
-    "name": "Soft Question",
-    "bonus": 12,
-    "cooldown": 14,
-    "description": "Ask a low-pressure question that makes the subject fill silence, correct a detail, or reveal what they thought mattered. Improves a humane interview or information-gathering attempt without forcing truth from someone.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Interrogation Reader"
+    "id": "Soft Question",
+    "components": {
+      "Ability": {
+        "name": "Soft Question",
+        "bonus": 12,
+        "cooldown": 14,
+        "description": "Ask a low-pressure question that makes the subject fill silence, correct a detail, or reveal what they thought mattered. Improves a humane interview or information-gathering attempt without forcing truth from someone.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Interrogation Reader"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "insight"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
+          }
+        ]
       },
-      {
-        "type": "skill",
-        "amount": 15,
-        "variable": "insight"
-      },
-      {
-        "type": "characterLevel",
-        "amount": 10
+      "Template": {},
+      "Order": {
+        "order": 333
       }
-    ]
+    }
   }
 }

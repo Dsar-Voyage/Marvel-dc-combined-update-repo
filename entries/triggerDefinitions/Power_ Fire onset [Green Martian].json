@@ -1,41 +1,50 @@
 {
   "Power: Fire onset [Green Martian]": {
-    "name": "Power: Fire onset [Green Martian]",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Green Martian"
+    "id": "Power: Fire onset [Green Martian]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Power: Fire onset [Green Martian]",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "82sxvKC0"
+          },
+          {
+            "type": "read-boolean",
+            "key": "weakFire",
+            "operator": "equals",
+            "value": false
+          },
+          {
+            "type": "story-text",
+            "operator": "regex",
+            "value": "[Ff]ire|[Ff]lame|[Bb]urn|[Bb]laz|[Ii]nferno"
+          },
+          {
+            "type": "story",
+            "query": "Open flame or intense burning heat is actively threatening a Martian player character now. Not when fire is only mentioned or far away."
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: fire is the Martian character's deep weakness. Near open flame their powers falter, shapeshifting slips and panic is close; they recover once away from the fire."
+          },
+          {
+            "type": "write-boolean",
+            "key": "weakFire",
+            "operator": "set",
+            "value": true
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "read-boolean",
-        "key": "weakFire",
-        "operator": "equals",
-        "value": false
-      },
-      {
-        "type": "story-text",
-        "operator": "regex",
-        "value": "[Ff]ire|[Ff]lame|[Bb]urn|[Bb]laz|[Ii]nferno"
-      },
-      {
-        "type": "story",
-        "query": "Open flame or intense burning heat is actively threatening a Martian player character now. Not when fire is only mentioned or far away."
+      "Template": {},
+      "Order": {
+        "order": 766
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: fire is the Martian character's deep weakness. Near open flame their powers falter, shapeshifting slips and panic is close; they recover once away from the fire."
-      },
-      {
-        "type": "write-boolean",
-        "key": "weakFire",
-        "operator": "set",
-        "value": true
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

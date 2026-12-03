@@ -1,16 +1,25 @@
 {
   "Brotherhood Overture": {
-    "name": "Brotherhood Overture",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Magneto has made contact through Mystique. The Brotherhood wants a temporary operational alliance. They are not asking nicely. They are not wrong about the math.",
-    "mainObjective": "Meet with Brotherhood representatives and decide whether to accept, negotiate, or refuse",
-    "questLocation": "Genosha",
-    "questStatement": "Respond to the Brotherhood's offer of a temporary alliance against the Extinction Protocol.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player's relationship with the Brotherhood is determined — alliance, neutral rejection, or hostile refusal"
-    },
-    "status": "hidden"
+    "id": "Brotherhood Overture",
+    "components": {
+      "Quest": {
+        "name": "Brotherhood Overture",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Magneto has made contact through Mystique. The Brotherhood wants a temporary operational alliance. They are not asking nicely. They are not wrong about the math.",
+        "mainObjective": "Meet with Brotherhood representatives and decide whether to accept, negotiate, or refuse",
+        "questLocation": "Genosha",
+        "questStatement": "Respond to the Brotherhood's offer of a temporary alliance against the Extinction Protocol.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player's relationship with the Brotherhood is determined — alliance, neutral rejection, or hostile refusal"
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 95
+      }
+    }
   }
 }

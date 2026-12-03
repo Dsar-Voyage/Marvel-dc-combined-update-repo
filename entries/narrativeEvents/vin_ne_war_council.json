@@ -1,14 +1,23 @@
 {
   "vin_ne_war_council": {
-    "beats": "In the Strategic Assembly of the Coalition Command Station, Coalition leadership is in session with enough evidence to consider open war against the Viltrumite Empire: refugee testimony, intercepted imperial orders, hybrid-marker medical reports, and the specific patterns of infrastructure targeting the Empire prefers. The room has the shape of a real command deliberation — military urgency arguing with civilian fear, refugee delegations pushing for asylum guarantees, intelligence gaps that make every claim provisional, and open disagreement over inviting outside allies whose price nobody wants to name. The default course, as pressure the newcomers can change: the council will not vote on a guess, so before this session breaks it puts one concrete intelligence assignment on the table, here and now — a supply route to map, a defector to protect, a signal to trace to source, an occupied world to sneak observers into — and whoever takes it shapes what the council learns next. Famous figures do not decide history over the heads of the people in the room; the assignment, and the argument over it, is the scene.\n\nA hero or team party sits at the table as the people who brought part of the evidence. An agency party attends as Earth's observers, bound by its own government's limits. A cosmic or alien party may be a refugee delegation's escort or a Coalition world's envoy. A party elsewhere is invited aboard by Coalition transport and, if it accepts, walks into the argument already under way; the assignment is offered to it in the room.\n\nThe event is complete when a concrete Coalition intelligence assignment has been accepted, refused or reshaped by a counter-proposal, and the council has filed its next step under that choice.",
-    "title": "Coalition War Council",
-    "targetTurns": 24,
-    "onCompleteEffects": [
-      {
-        "type": "quest-init",
-        "value": "Coalition Intelligence Run",
-        "operator": "set"
+    "id": "vin_ne_war_council",
+    "components": {
+      "NarrativeEvent": {
+        "beats": "In the Strategic Assembly of the Coalition Command Station, Coalition leadership is in session with enough evidence to consider open war against the Viltrumite Empire: refugee testimony, intercepted imperial orders, hybrid-marker medical reports, and the specific patterns of infrastructure targeting the Empire prefers. The room has the shape of a real command deliberation — military urgency arguing with civilian fear, refugee delegations pushing for asylum guarantees, intelligence gaps that make every claim provisional, and open disagreement over inviting outside allies whose price nobody wants to name. The default course, as pressure the newcomers can change: the council will not vote on a guess, so before this session breaks it puts one concrete intelligence assignment on the table, here and now — a supply route to map, a defector to protect, a signal to trace to source, an occupied world to sneak observers into — and whoever takes it shapes what the council learns next. Famous figures do not decide history over the heads of the people in the room; the assignment, and the argument over it, is the scene.\n\nA hero or team party sits at the table as the people who brought part of the evidence. An agency party attends as Earth's observers, bound by its own government's limits. A cosmic or alien party may be a refugee delegation's escort or a Coalition world's envoy. A party elsewhere is invited aboard by Coalition transport and, if it accepts, walks into the argument already under way; the assignment is offered to it in the room.\n\nThe event is complete when a concrete Coalition intelligence assignment has been accepted, refused or reshaped by a counter-proposal, and the council has filed its next step under that choice.",
+        "title": "Coalition War Council",
+        "targetTurns": 24,
+        "onCompleteEffects": [
+          {
+            "type": "quest-init",
+            "value": "Coalition Intelligence Run",
+            "operator": "set"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 21
       }
-    ]
+    }
   }
 }

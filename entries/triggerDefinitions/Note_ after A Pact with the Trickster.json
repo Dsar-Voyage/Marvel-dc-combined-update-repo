@@ -1,19 +1,28 @@
 {
   "Note: after A Pact with the Trickster": {
-    "name": "Note: after A Pact with the Trickster",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "A Pact with the Trickster"
+    "id": "Note: after A Pact with the Trickster",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Note: after A Pact with the Trickster",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "A Pact with the Trickster"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the Space Stone act has closed. Before the next crossing, to Knowhere, Heimdall, if he is still present, gives the party a parting word. Loki's outcome colors the silence that follows. Three Stones remain."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 730
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: the Space Stone act has closed. Before the next crossing, to Knowhere, Heimdall, if he is still present, gives the party a parting word. Loki's outcome colors the silence that follows. Three Stones remain."
-      }
-    ]
+    }
   }
 }

@@ -1,20 +1,29 @@
 {
   "chain/The Pilgrimage/A Soul for a Soul": {
-    "name": "chain/The Pilgrimage/A Soul for a Soul",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "quests-completed",
-        "operator": "contains",
-        "value": "The Pilgrimage"
+    "id": "chain/The Pilgrimage/A Soul for a Soul",
+    "components": {
+      "QuestTrigger": {
+        "name": "chain/The Pilgrimage/A Soul for a Soul",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "quests-completed",
+            "operator": "contains",
+            "value": "The Pilgrimage"
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "A Soul for a Soul"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 387
       }
-    ],
-    "effects": [
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "A Soul for a Soul"
-      }
-    ]
+    }
   }
 }

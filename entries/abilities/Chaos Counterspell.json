@@ -1,15 +1,24 @@
 {
   "Chaos Counterspell": {
-    "name": "Chaos Counterspell",
-    "bonus": 10,
-    "cooldown": 20,
-    "description": "Catch hostile magic in a destabilizing hex and redirect part of its structure back into harmless disorder.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Chaos Hexcraft"
+    "id": "Chaos Counterspell",
+    "components": {
+      "Ability": {
+        "name": "Chaos Counterspell",
+        "bonus": 10,
+        "cooldown": 20,
+        "description": "Catch hostile magic in a destabilizing hex and redirect part of its structure back into harmless disorder.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Chaos Hexcraft"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 717
       }
-    ]
+    }
   }
 }

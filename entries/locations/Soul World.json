@@ -1,157 +1,57 @@
 {
   "Soul World": {
-    "x": 0,
-    "y": 0,
-    "name": "Soul World",
-    "areas": {
-      "Mirror Lake": {
-        "paths": [
-          "Threshold Meadow",
-          "Adam's Grove",
-          "The Hunger Path",
-          "Still Shore"
+    "id": "Soul World",
+    "components": {
+      "Location": {
+        "x": 0,
+        "y": 0,
+        "name": "Soul World",
+        "radius": 1,
+        "region": "Soul World Shoals",
+        "factions": [],
+        "basicInfo": "A still interior landscape of meadow and mirrored water beneath a sky with no visible source of light. A single grove stands near the shore. Paths lead away from the threshold in directions that do not correspond to distance. Nothing decays here and nothing grows. Sound carries further than it should and arrives slightly late.\n\n## LAYOUT\nA threshold meadow where arrival is simple, a mirror lake showing what the visitor has not admitted, a grove where the long-resident are found, and a hunger path leading inward where the way back grows uncertain.\n\n## WHO IS HERE\nPresentations of people, which may be the person, a preserved impression, or something wearing the shape. The distinction is not resolvable.\n\n## ACCESS\nArrival is rarely chosen. Leaving is a separate matter from arriving.\n\n## WHAT YOU CAN DO HERE\nMeet someone you lost and never verify it. Look into the mirror lake. Walk the hunger path and measure the return. Recover something at a stated equivalent cost.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nSoul World is inside something rather than somewhere. Occupants are not dead in any sense that permits mourning and not alive in any sense that permits leaving. Time here does not correspond to outside time, and the gap changes. What a visitor meets is shaped by what they carry: the place presents people, and whether a presentation is the person, a preserved impression, or something wearing the shape cannot be verified.\n\n## AREAS\nThreshold Meadow is arrival and the last point where leaving is simple. Mirror Lake shows what the visitor has not admitted. Adam's Grove is where the long-resident are found. The Hunger Path leads inward, and the farther along it a visitor goes, the less certain the way back becomes.\n\n## SECRET\nAnything recovered from Soul World costs something equivalent, stated in advance, and the exchange cannot be renegotiated once begun.\n\n## HOOKS\n- A visitor meets someone they lost in Adam's Grove.\n- Mirror Lake shows a visitor something they did not do.\n\n## REGIONAL MAP PLACEMENT\nSoul World lies in Soul World Shoals, on the map of Dark Dimension.",
+        "visualTags": [
+          "gold-orange sky",
+          "pastoral interior",
+          "uncanny grass",
+          "mirror lake",
+          "warlock's grove",
+          "wide establishing shot",
+          "environment focus",
+          "no character portrait"
         ],
-        "description": "Still water that shows the visitor not their reflection but the version of themselves the Stone is curious about, usually the worst, sometimes what they could become. The lake lies flat as glass under the gold-orange sky and does not ripple even when touched. A pebble thrown in lands with a sound that arrives a moment late. Few visitors look twice.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/93649915-c3ec-4441-87f6-af985256646b.png"
-          }
-        }
-      },
-      "Adam's Grove": {
-        "paths": [
-          "Threshold Meadow",
-          "Mirror Lake",
-          "The Hunger Path"
-        ],
-        "description": "Trees where Adam Warlock makes his soul-state home, a single grove of pale-barked trunks near the shore. Their leaves never fall, and the gold light beneath the canopy is warmer than anywhere else in the meadow. The canopy stirs without wind, and the rustle arrives late. The landscape arranges itself around his long presence.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/660c765f-3def-4e05-a40b-42ab4373166d.png"
-          }
-        }
-      },
-      "The Hunger Path": {
-        "paths": [
-          "Adam's Grove",
-          "Mirror Lake"
-        ],
-        "description": "Trail leading deeper, where the Stone's appetite is closest to the surface and held souls are most aware of being held. It is a worn track through gold grass that dulls toward bronze the further it goes, while the light thins ahead. Voices call from far off and arrive late. The way back grows less certain with every step.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/b84eb8e0-c6a9-4040-9c16-1e0d0fe2d141.png"
-          }
-        }
-      },
-      "Threshold Meadow": {
-        "paths": [
-          "Adam's Grove",
-          "Mirror Lake"
-        ],
-        "description": "Arrival field where new bonders manifest, a wide meadow under a gold-orange sky with no sun in it. Soft grass that is not quite grass, a horizon that does not behave correctly. Light falls evenly from everywhere, so nothing casts a shadow, and footsteps sound a beat after they land. New arrivals usually sit down for a while before trying to walk.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/40f47495-7d7a-4b96-984b-b08349c2410d.png"
-          }
-        }
-      },
-      "Still Shore": {
-        "paths": [
-          "Waiting Terrace",
-          "Mirror Lake"
-        ],
-        "description": "The far edge of the mirror lake, where the water stops and something else begins. A strip of fine pale sand marks the line, and beyond it the surface turns a flat milky white that reflects nothing. No sound carries across it at all. Nobody who has walked out onto it has described what happened next in terms that made sense.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Waiting Terrace": {
-        "paths": [
-          "Still Shore"
-        ],
-        "description": "An open space where the long-resident gather without apparent purpose, a broad step of smooth pale stone above the meadow. They sit on low walls in the even gold light, talking in voices that carry a long way and reach the listener a heartbeat late. Conversation here is easy, pleasant, and afterwards impossible to reconstruct accurately.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Soul World Shoals",
-    "factions": [],
-    "basicInfo": "A still interior landscape of meadow and mirrored water beneath a sky with no visible source of light. A single grove stands near the shore. Paths lead away from the threshold in directions that do not correspond to distance. Nothing decays here and nothing grows. Sound carries further than it should and arrives slightly late.\n\n## LAYOUT\nA threshold meadow where arrival is simple, a mirror lake showing what the visitor has not admitted, a grove where the long-resident are found, and a hunger path leading inward where the way back grows uncertain.\n\n## WHO IS HERE\nPresentations of people, which may be the person, a preserved impression, or something wearing the shape. The distinction is not resolvable.\n\n## ACCESS\nArrival is rarely chosen. Leaving is a separate matter from arriving.\n\n## WHAT YOU CAN DO HERE\nMeet someone you lost and never verify it. Look into the mirror lake. Walk the hunger path and measure the return. Recover something at a stated equivalent cost.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nSoul World is inside something rather than somewhere. Occupants are not dead in any sense that permits mourning and not alive in any sense that permits leaving. Time here does not correspond to outside time, and the gap changes. What a visitor meets is shaped by what they carry: the place presents people, and whether a presentation is the person, a preserved impression, or something wearing the shape cannot be verified.\n\n## AREAS\nThreshold Meadow is arrival and the last point where leaving is simple. Mirror Lake shows what the visitor has not admitted. Adam's Grove is where the long-resident are found. The Hunger Path leads inward, and the farther along it a visitor goes, the less certain the way back becomes.\n\n## SECRET\nAnything recovered from Soul World costs something equivalent, stated in advance, and the exchange cannot be renegotiated once begun.\n\n## HOOKS\n- A visitor meets someone they lost in Adam's Grove.\n- Mirror Lake shows a visitor something they did not do.\n\n## REGIONAL MAP PLACEMENT\nSoul World lies in Soul World Shoals, on the map of Dark Dimension.",
-    "visualTags": [
-      "gold-orange sky",
-      "pastoral interior",
-      "uncanny grass",
-      "mirror lake",
-      "warlock's grove",
-      "wide establishing shot",
-      "environment focus",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 1,
-      "max": 70
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 1,
+          "max": 70
         },
-        "imageUrl": "legacy/location_images/3b2a688f-c048-45fa-99b8-a581d5c2b9a0.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/3b2a688f-c048-45fa-99b8-a581d5c2b9a0.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Mirror Lake": true,
+          "Adam's Grove": true,
+          "The Hunger Path": true,
+          "Threshold Meadow": true,
+          "Still Shore": true,
+          "Waiting Terrace": true
+        }
+      },
+      "Order": {
+        "order": 59
       }
-    },
-    "initialKnown": false
+    }
   }
 }

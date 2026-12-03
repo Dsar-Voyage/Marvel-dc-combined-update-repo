@@ -1,15 +1,24 @@
 {
   "Force Bolt": {
-    "name": "Force Bolt",
-    "bonus": 13,
-    "cooldown": 14,
-    "description": "Fire a compact burst of directed energy as a reliable offensive beam, concussive shot, or focused projectile of pure output. Damage type: force.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Energy Projection"
+    "id": "Force Bolt",
+    "components": {
+      "Ability": {
+        "name": "Force Bolt",
+        "bonus": 13,
+        "cooldown": 14,
+        "description": "Fire a compact burst of directed energy as a reliable offensive beam, concussive shot, or focused projectile of pure output. Damage type: force.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Energy Projection"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 59
       }
-    ]
+    }
   }
 }

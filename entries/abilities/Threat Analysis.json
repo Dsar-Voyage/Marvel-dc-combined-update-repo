@@ -1,15 +1,24 @@
 {
   "Threat Analysis": {
-    "name": "Threat Analysis",
-    "bonus": 10,
-    "cooldown": 16,
-    "description": "Run rapid multispectrum analysis to identify weapons, movement patterns, weak structures, and likely tactical risks.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Scarab Bond"
+    "id": "Threat Analysis",
+    "components": {
+      "Ability": {
+        "name": "Threat Analysis",
+        "bonus": 10,
+        "cooldown": 16,
+        "description": "Run rapid multispectrum analysis to identify weapons, movement patterns, weak structures, and likely tactical risks.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Scarab Bond"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 513
       }
-    ]
+    }
   }
 }

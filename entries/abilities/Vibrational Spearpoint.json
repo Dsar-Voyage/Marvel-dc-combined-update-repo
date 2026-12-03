@@ -1,20 +1,29 @@
 {
   "Vibrational Spearpoint": {
-    "name": "Vibrational Spearpoint",
-    "bonus": 12,
-    "cooldown": 18,
-    "description": "Channel exceptional weapon mastery through a spear thrust that attacks a reinforced seam, shield joint, or armor coupling with surgical precision. It does not invent vibranium or bypass all durability. Damage type: piercing.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Dora Milaje Formation Arts"
+    "id": "Vibrational Spearpoint",
+    "components": {
+      "Ability": {
+        "name": "Vibrational Spearpoint",
+        "bonus": 12,
+        "cooldown": 18,
+        "description": "Channel exceptional weapon mastery through a spear thrust that attacks a reinforced seam, shield joint, or armor coupling with surgical precision. It does not invent vibranium or bypass all durability. Damage type: piercing.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Dora Milaje Formation Arts"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Martial Weapon Master"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Martial Weapon Master"
+      "Template": {},
+      "Order": {
+        "order": 1010
       }
-    ]
+    }
   }
 }

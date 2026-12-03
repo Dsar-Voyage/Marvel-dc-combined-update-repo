@@ -1,20 +1,29 @@
 {
   "Mother-Box Battle Mesh": {
-    "name": "Mother-Box Battle Mesh",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Link available advanced devices into a temporary battlefield network for targeting, extraction, and countermeasure sharing. It does not create a Mother Box or sentient supercomputer.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Fourth World War Doctrine"
+    "id": "Mother-Box Battle Mesh",
+    "components": {
+      "Ability": {
+        "name": "Mother-Box Battle Mesh",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Link available advanced devices into a temporary battlefield network for targeting, extraction, and countermeasure sharing. It does not create a Mother Box or sentient supercomputer.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Fourth World War Doctrine"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gadgeteer"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Gadgeteer"
+      "Template": {},
+      "Order": {
+        "order": 1000
       }
-    ]
+    }
   }
 }

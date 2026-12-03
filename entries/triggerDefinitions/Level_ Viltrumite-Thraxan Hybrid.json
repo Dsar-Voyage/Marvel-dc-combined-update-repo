@@ -1,26 +1,35 @@
 {
   "Level: Viltrumite-Thraxan Hybrid": {
-    "name": "Level: Viltrumite-Thraxan Hybrid",
-    "recurring": true,
-    "conditions": [
-      {
-        "type": "player-traits",
-        "operator": "contains",
-        "value": "Viltrumite-Thraxan Hybrid"
+    "id": "Level: Viltrumite-Thraxan Hybrid",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Level: Viltrumite-Thraxan Hybrid",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Viltrumite-Thraxan Hybrid"
+          },
+          {
+            "type": "player-level",
+            "operator": "lessThan",
+            "value": 10
+          }
+        ],
+        "effects": [
+          {
+            "type": "player-level",
+            "operator": "set",
+            "value": 10
+          }
+        ],
+        "scope": "player"
       },
-      {
-        "type": "player-level",
-        "operator": "lessThan",
-        "value": 10
+      "Template": {},
+      "Order": {
+        "order": 125
       }
-    ],
-    "effects": [
-      {
-        "type": "player-level",
-        "operator": "set",
-        "value": 10
-      }
-    ],
-    "scope": "player"
+    }
   }
 }

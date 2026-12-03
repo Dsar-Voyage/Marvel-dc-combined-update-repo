@@ -1,41 +1,50 @@
 {
   "Vacuum-Habitat Drills": {
-    "name": "Vacuum-Habitat Drills",
-    "skills": [
-      {
-        "skill": "survival",
-        "modifier": 8
+    "id": "Vacuum-Habitat Drills",
+    "components": {
+      "Trait": {
+        "name": "Vacuum-Habitat Drills",
+        "skills": [
+          {
+            "skill": "survival",
+            "modifier": 8
+          },
+          {
+            "skill": "engineering",
+            "modifier": 5
+          },
+          {
+            "skill": "piloting",
+            "modifier": 5
+          }
+        ],
+        "abilities": [],
+        "resources": [
+          {
+            "modifier": 5,
+            "resource": "stamina"
+          }
+        ],
+        "attributes": [
+          {
+            "modifier": 1,
+            "attribute": "endurance"
+          }
+        ],
+        "excludedBy": [],
+        "immunities": [],
+        "unlockedBy": [],
+        "description": "🛰️ Hull alarms, pressure doors, air rationing, mag-boots, station maps and survival in places where the environment itself is hostile are all part of your training.",
+        "resistances": [],
+        "requirements": [],
+        "startingItems": [],
+        "vulnerabilities": [],
+        "traitNarrativeEffects": "In space habitats, ships, moon bases, and damaged stations, surface practical survival choices: seals, airlocks, tether points, pressure zones, and rescue timing. It is training, not a power to breathe vacuum."
       },
-      {
-        "skill": "engineering",
-        "modifier": 5
-      },
-      {
-        "skill": "piloting",
-        "modifier": 5
+      "Template": {},
+      "Order": {
+        "order": 797
       }
-    ],
-    "abilities": [],
-    "resources": [
-      {
-        "modifier": 5,
-        "resource": "stamina"
-      }
-    ],
-    "attributes": [
-      {
-        "modifier": 1,
-        "attribute": "endurance"
-      }
-    ],
-    "excludedBy": [],
-    "immunities": [],
-    "unlockedBy": [],
-    "description": "🛰️ Hull alarms, pressure doors, air rationing, mag-boots, station maps and survival in places where the environment itself is hostile are all part of your training.",
-    "resistances": [],
-    "requirements": [],
-    "startingItems": [],
-    "vulnerabilities": [],
-    "traitNarrativeEffects": "In space habitats, ships, moon bases, and damaged stations, surface practical survival choices: seals, airlocks, tether points, pressure zones, and rescue timing. It is training, not a power to breathe vacuum."
+    }
   }
 }

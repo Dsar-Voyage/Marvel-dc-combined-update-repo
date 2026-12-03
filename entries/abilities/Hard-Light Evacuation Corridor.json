@@ -1,20 +1,29 @@
 {
   "Hard-Light Evacuation Corridor": {
-    "name": "Hard-Light Evacuation Corridor",
-    "bonus": 12,
-    "cooldown": 20,
-    "description": "Shape a moving force corridor that separates civilians from the combat zone while the team falls back or repositions. Field strength and concentration limits remain active.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "GDA Superhuman Containment Doctrine"
+    "id": "Hard-Light Evacuation Corridor",
+    "components": {
+      "Ability": {
+        "name": "Hard-Light Evacuation Corridor",
+        "bonus": 12,
+        "cooldown": 20,
+        "description": "Shape a moving force corridor that separates civilians from the combat zone while the team falls back or repositions. Field strength and concentration limits remain active.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "GDA Superhuman Containment Doctrine"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Force Field"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Force Field"
+      "Template": {},
+      "Order": {
+        "order": 1112
       }
-    ]
+    }
   }
 }

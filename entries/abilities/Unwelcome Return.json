@@ -1,15 +1,24 @@
 {
   "Unwelcome Return": {
-    "name": "Unwelcome Return",
-    "bonus": 11,
-    "cooldown": 20,
-    "description": "Re-enter the fight after being knocked down, thrown away, or presumed finished with a new angle and immediate pressure. It does not restore health or negate defeat.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Midnight Attrition Method"
+    "id": "Unwelcome Return",
+    "components": {
+      "Ability": {
+        "name": "Unwelcome Return",
+        "bonus": 11,
+        "cooldown": 20,
+        "description": "Re-enter the fight after being knocked down, thrown away, or presumed finished with a new angle and immediate pressure. It does not restore health or negate defeat.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Midnight Attrition Method"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 607
       }
-    ]
+    }
   }
 }

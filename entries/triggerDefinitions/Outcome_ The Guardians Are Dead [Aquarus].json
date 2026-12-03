@@ -1,33 +1,42 @@
 {
   "Outcome: The Guardians Are Dead [Aquarus]": {
-    "name": "Outcome: The Guardians Are Dead [Aquarus]",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "guardiansMassacre",
-        "operator": "equals",
-        "value": true
+    "id": "Outcome: The Guardians Are Dead [Aquarus]",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Outcome: The Guardians Are Dead [Aquarus]",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "guardiansMassacre",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-boolean",
+            "key": "gdnOutcomeDone",
+            "operator": "notEquals",
+            "value": true
+          },
+          {
+            "type": "npc-in-party",
+            "npc": "Aquarus",
+            "operator": "equals",
+            "value": false
+          }
+        ],
+        "effects": [
+          {
+            "type": "npc-placement",
+            "npc": "Aquarus",
+            "operation": "moveAway"
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "gdnOutcomeDone",
-        "operator": "notEquals",
-        "value": true
-      },
-      {
-        "type": "npc-in-party",
-        "npc": "Aquarus",
-        "operator": "equals",
-        "value": false
+      "Template": {},
+      "Order": {
+        "order": 850
       }
-    ],
-    "effects": [
-      {
-        "type": "npc-placement",
-        "npc": "Aquarus",
-        "operation": "moveAway"
-      }
-    ]
+    }
   }
 }

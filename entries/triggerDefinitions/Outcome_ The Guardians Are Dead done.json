@@ -1,28 +1,37 @@
 {
   "Outcome: The Guardians Are Dead done": {
-    "name": "Outcome: The Guardians Are Dead done",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "read-boolean",
-        "key": "guardiansMassacre",
-        "operator": "equals",
-        "value": true
+    "id": "Outcome: The Guardians Are Dead done",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Outcome: The Guardians Are Dead done",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "guardiansMassacre",
+            "operator": "equals",
+            "value": true
+          },
+          {
+            "type": "read-boolean",
+            "key": "gdnOutcomeDone",
+            "operator": "notEquals",
+            "value": true
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-boolean",
+            "key": "gdnOutcomeDone",
+            "operator": "set",
+            "value": true
+          }
+        ]
       },
-      {
-        "type": "read-boolean",
-        "key": "gdnOutcomeDone",
-        "operator": "notEquals",
-        "value": true
+      "Template": {},
+      "Order": {
+        "order": 857
       }
-    ],
-    "effects": [
-      {
-        "type": "write-boolean",
-        "key": "gdnOutcomeDone",
-        "operator": "set",
-        "value": true
-      }
-    ]
+    }
   }
 }

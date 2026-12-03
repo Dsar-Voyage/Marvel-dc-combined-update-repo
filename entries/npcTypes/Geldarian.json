@@ -1,15 +1,24 @@
 {
   "Geldarian": {
-    "name": "Geldarian",
-    "immunities": [],
-    "description": "## Visual Description\nGeldarians are slender, lightly built humanoid aliens. Their most notable feature is their symbiotic relationship with constructed tech-armor that bonds to a host and provides substantial combat capability.\n\n## WHO THEY ARE\nGeldarians are a slender, lightly built people whose civilization built the Tech Jacket, a symbiotic armor that bonds to a compatible host. The Viltrumite Empire devastated their world, and the survivors' Defense Council guards their technology. The tech can bond with non-Geldarians: Tech Jacket, Earth's human bearer, is the proof.\n\n## CONDUCT AND SPEECH\n- They are technical, careful and grieving. They speak of the Viltrumites with quiet hatred and of the Tech Jackets as heritage, not weapons.\n- They are polite and formal with outsiders and exacting about how their technology is used.\n- Survivors expect service from any bearer of a Jacket.\n\n## STRANGERS, HEROES, VILLAINS\n- Strangers: cautious welcome.\n- Heroes: Jacket bearers are honored and held to account.\n- Villains: anyone who steals a Jacket, and above all Viltrumites, met with fear and refusal.\n\n## POWER AND LIMITS\n- With a bonded Jacket: flight, shielding, energy blasts, translation and tactical systems.\n- Without one: physically fragile.\n- Engine: they resist force and fire, and are vulnerable to EMP. EMP, hostile code and power depletion disrupt the bond, and separating host from Jacket removes most capability.\n\n## SCALE\n- Unarmored: 1-10.\n- Jacketed: mid band, 20-40.\n- HP is engine-derived; never write `hpMax` or `hpCurrent`.\n\n## GENERATING ONE\nDefine whether they bear a Jacket, its condition, and their Viltrumite loss. This is the exact counterpart of the playable race `Geldarian`; use this key whenever the race is known.",
-    "resistances": [
-      "force",
-      "fire"
-    ],
-    "vulnerabilities": [
-      "emp"
-    ],
-    "successBonus": -25
+    "id": "Geldarian",
+    "components": {
+      "NPCType": {
+        "name": "Geldarian",
+        "immunities": [],
+        "description": "## Visual Description\nGeldarians are slender, lightly built humanoid aliens. Their most notable feature is their symbiotic relationship with constructed tech-armor that bonds to a host and provides substantial combat capability.\n\n## WHO THEY ARE\nGeldarians are a slender, lightly built people whose civilization built the Tech Jacket, a symbiotic armor that bonds to a compatible host. The Viltrumite Empire devastated their world, and the survivors' Defense Council guards their technology. The tech can bond with non-Geldarians: Tech Jacket, Earth's human bearer, is the proof.\n\n## CONDUCT AND SPEECH\n- They are technical, careful and grieving. They speak of the Viltrumites with quiet hatred and of the Tech Jackets as heritage, not weapons.\n- They are polite and formal with outsiders and exacting about how their technology is used.\n- Survivors expect service from any bearer of a Jacket.\n\n## STRANGERS, HEROES, VILLAINS\n- Strangers: cautious welcome.\n- Heroes: Jacket bearers are honored and held to account.\n- Villains: anyone who steals a Jacket, and above all Viltrumites, met with fear and refusal.\n\n## POWER AND LIMITS\n- With a bonded Jacket: flight, shielding, energy blasts, translation and tactical systems.\n- Without one: physically fragile.\n- Engine: they resist force and fire, and are vulnerable to EMP. EMP, hostile code and power depletion disrupt the bond, and separating host from Jacket removes most capability.\n\n## SCALE\n- Unarmored: 1-10.\n- Jacketed: mid band, 20-40.\n- HP is engine-derived; never write `hpMax` or `hpCurrent`.\n\n## GENERATING ONE\nDefine whether they bear a Jacket, its condition, and their Viltrumite loss. This is the exact counterpart of the playable race `Geldarian`; use this key whenever the race is known.",
+        "resistances": [
+          "force",
+          "fire"
+        ],
+        "vulnerabilities": [
+          "emp"
+        ],
+        "successBonus": -25
+      },
+      "Template": {},
+      "Order": {
+        "order": 46
+      }
+    }
   }
 }

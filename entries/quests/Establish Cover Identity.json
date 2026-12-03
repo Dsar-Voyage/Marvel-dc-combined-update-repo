@@ -1,17 +1,26 @@
 {
   "Establish Cover Identity": {
-    "name": "Establish Cover Identity",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "Viltrumite mission parameters require establishing a civilian identity on Earth before beginning assessment operations.",
-    "mainObjective": "Build a functional civilian cover on Earth",
-    "questLocation": "New York City",
-    "questStatement": "Create a convincing cover identity and establish a base of operations on Earth.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The player's civilian cover identity on Earth is functional: documentation, housing, and a plausible reason for being in their chosen location are all in place."
-    },
-    "questDesignBrief": "The process of building a cover forces interaction with humans on their terms — bureaucracy, landlords, neighbors, small talk. Each interaction adds texture to the player's understanding of the species they're supposed to be evaluating for conquest. The cover identity starts as a tool and may become something more complicated.",
-    "status": "hidden"
+    "id": "Establish Cover Identity",
+    "components": {
+      "Quest": {
+        "name": "Establish Cover Identity",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "Viltrumite mission parameters require establishing a civilian identity on Earth before beginning assessment operations.",
+        "mainObjective": "Build a functional civilian cover on Earth",
+        "questLocation": "New York City",
+        "questStatement": "Create a convincing cover identity and establish a base of operations on Earth.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The player's civilian cover identity on Earth is functional: documentation, housing, and a plausible reason for being in their chosen location are all in place."
+        },
+        "questDesignBrief": "The process of building a cover forces interaction with humans on their terms — bureaucracy, landlords, neighbors, small talk. Each interaction adds texture to the player's understanding of the species they're supposed to be evaluating for conquest. The cover identity starts as a tool and may become something more complicated.",
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 158
+      }
+    }
   }
 }

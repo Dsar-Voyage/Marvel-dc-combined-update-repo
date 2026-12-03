@@ -1,158 +1,60 @@
 {
   "Reach Embassy Hive": {
-    "x": 19.1,
-    "y": -11,
-    "name": "Reach Embassy Hive",
-    "areas": {
-      "Gift Presentation Hall": {
-        "paths": [
-          "Diplomatic Hive",
-          "Envoy Nursery"
+    "id": "Reach Embassy Hive",
+    "components": {
+      "Location": {
+        "x": 19.1,
+        "y": -11,
+        "name": "Reach Embassy Hive",
+        "radius": 1,
+        "region": "Reach Border Zone",
+        "factions": [
+          "Reach"
         ],
-        "description": "Where the Reach displays what it offers to prospective client worlds. Everything shown works exactly as promised. Demonstrations run on plinths in a tall vault of white shell: a purifier trickling murky water clear, a power core the size of a fist. Envoys lead delegations from plinth to plinth, and nothing has ever failed in front of one.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/63e44b5f-00d3-4d51-baf5-4568adc5539c.png"
-          }
-        }
-      },
-      "Diplomatic Hive": {
-        "paths": [
-          "Gift Presentation Hall",
-          "Terms Chamber"
+        "basicInfo": "A polished but unsettling diplomatic hive where offers of partnership hide layers of monitoring and leverage. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Arrival Concourse, Embassy Hall, Council Chamber, Security Ring.\n\n## LAYOUT\nA gift presentation hall displaying what works exactly as promised, a grown diplomatic hive, a terms chamber where agreements are signed, and observation cells tracking client compliance.\n\n## WHO IS HERE\nReach envoys, client-world officials at varying stages of realization, and monitoring staff who call it support.\n\n## ACCESS\nDiplomatic accreditation. The Reach receives anyone who might sign.\n\n## WHAT YOU CAN DO HERE\nRead the terms properly, which almost nobody does. Attend a presentation. Access observation records. Warn a client world and discover the agreement has no exit.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nThe Hive is the Reach's diplomatic seat in the zone. Envoys present gifts, sign agreements and monitor client compliance from the Observation Cells.\n\n## SECRET\nThe Compliance Archive shows which client officials are already scarab-bonded. Several officials who believe they are negotiating freely are bonded.\n\n## PEOPLE\n- Gift Presentation Hall and Terms Chamber: Reach envoys and client officials.\n- Observation Cells: monitoring staff.\n- Envoy Nursery: young envoys in training.\n\n## HOOKS\n- A client world tries to renegotiate.\n- A monitoring clerk offers a visitor a look at the archive.\n\n## REGIONAL MAP PLACEMENT\nReach Embassy Hive lies in Reach Border Zone, on the star map of the Cosmos.",
+        "visualTags": [
+          "insectile embassy",
+          "smooth white shells",
+          "subtle surveillance",
+          "formal concourse",
+          "hive towers",
+          "wide establishing shot",
+          "environment focus",
+          "architecture and landscape emphasis",
+          "no character portrait"
         ],
-        "description": "Living quarters for Reach envoys, grown rather than built and visibly not designed for visitors. Honeycomb cells of white shell open through narrow, ridged gaps with no doors at a visitor's height. Pale blue light glows through the walls, and clicking speech passes between the cells. Guests who wander in are walked out courteously.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/f64d31ee-d4b2-4587-9e2b-fdf1e3bba4ad.png"
-          }
-        }
-      },
-      "Terms Chamber": {
-        "paths": [
-          "Diplomatic Hive",
-          "Observation Cells"
-        ],
-        "description": "Where agreements are signed. The documents are readable, complete, and understood by nobody who signs them. A single long table of polished white shell fills a round, bright room, and the terms appear on luminous sheets in the signer's own script. A soft tone confirms each signature. Reading time is offered without limit, and almost nobody uses it.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/d74512f7-84de-4c89-9395-d8185a361b41.png"
-          }
-        }
-      },
-      "Observation Cells": {
-        "paths": [
-          "Terms Chamber",
-          "Compliance Archive"
-        ],
-        "description": "Monitoring rooms tracking every client world's compliance. The Reach calls this support. Each cell is a small dim room of white shell whose display walls show data and street-level images from one world in a blue glow. Observers sit in rows and dictate reports in murmurs. They know their world's streets better than its own officials do.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/610c4970-a1df-4430-96ed-d457b9af261b.png"
-          }
-        }
-      },
-      "Compliance Archive": {
-        "paths": [
-          "Observation Cells",
-          "Envoy Nursery"
-        ],
-        "description": "Records of every client world's adherence, updated continuously. The archive is shared with clients on request, which most of them find reassuring. A white cylinder of niches holding glowing data cores rises around a reading desk for visiting officials, and a faint chime marks each update. Requested files arrive promptly, complete and courteously bound.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      },
-      "Envoy Nursery": {
-        "paths": [
-          "Compliance Archive",
-          "Gift Presentation Hall"
-        ],
-        "description": "Where Reach diplomats are grown and prepared for specific worlds, matched to the culture they will serve in. The preparation is thorough and begins early. Translucent growth pods line curved white walls in warm, dim light, each section furnished like its target world, with that world's voices playing low. Tutors speak only the target language.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "Reach Border Zone",
-    "factions": [
-      "Reach"
-    ],
-    "basicInfo": "A polished but unsettling diplomatic hive where offers of partnership hide layers of monitoring and leverage. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Arrival Concourse, Embassy Hall, Council Chamber, Security Ring.\n\n## LAYOUT\nA gift presentation hall displaying what works exactly as promised, a grown diplomatic hive, a terms chamber where agreements are signed, and observation cells tracking client compliance.\n\n## WHO IS HERE\nReach envoys, client-world officials at varying stages of realization, and monitoring staff who call it support.\n\n## ACCESS\nDiplomatic accreditation. The Reach receives anyone who might sign.\n\n## WHAT YOU CAN DO HERE\nRead the terms properly, which almost nobody does. Attend a presentation. Access observation records. Warn a client world and discover the agreement has no exit.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nThe Hive is the Reach's diplomatic seat in the zone. Envoys present gifts, sign agreements and monitor client compliance from the Observation Cells.\n\n## SECRET\nThe Compliance Archive shows which client officials are already scarab-bonded. Several officials who believe they are negotiating freely are bonded.\n\n## PEOPLE\n- Gift Presentation Hall and Terms Chamber: Reach envoys and client officials.\n- Observation Cells: monitoring staff.\n- Envoy Nursery: young envoys in training.\n\n## HOOKS\n- A client world tries to renegotiate.\n- A monitoring clerk offers a visitor a look at the archive.\n\n## REGIONAL MAP PLACEMENT\nReach Embassy Hive lies in Reach Border Zone, on the star map of the Cosmos.",
-    "visualTags": [
-      "insectile embassy",
-      "smooth white shells",
-      "subtle surveillance",
-      "formal concourse",
-      "hive towers",
-      "wide establishing shot",
-      "environment focus",
-      "architecture and landscape emphasis",
-      "no character portrait"
-    ],
-    "npcLevelRange": {
-      "min": 7,
-      "max": 43
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 7,
+          "max": 43
         },
-        "imageUrl": "legacy/location_images/29970acc-ea72-489d-bdf1-0bbceb1f8dab.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/29970acc-ea72-489d-bdf1-0bbceb1f8dab.png"
+          }
+        },
+        "initialKnown": false,
+        "areas": {
+          "Gift Presentation Hall": true,
+          "Diplomatic Hive": true,
+          "Terms Chamber": true,
+          "Observation Cells": true,
+          "Compliance Archive": true,
+          "Envoy Nursery": true
+        }
+      },
+      "Order": {
+        "order": 187
       }
-    },
-    "initialKnown": false
+    }
   }
 }

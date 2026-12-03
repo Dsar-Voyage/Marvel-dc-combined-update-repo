@@ -1,9 +1,18 @@
 {
   "climbing": {
-    "name": "climbing",
-    "type": "utility",
-    "attribute": "strength",
-    "description": "Used to climb walls, cliffs, building faces, ropes and rigging, to rappel down them, to make grapnel ascents, and to hold on to a surface that is moving or shaking.\nNot: running, jumping and general exertion (athletics); travelling on a swing line (swinging); an owned wall-crawling power (power_control).\nSimple: scaling a chain-link fence, climbing a fire escape to a Hell's Kitchen rooftop, rappelling down a building face on a fixed rope.\nModerate: free-climbing a wet brownstone facade at night, making a grapnel ascent up a Gotham clocktower in high wind, hanging on to the side of a speeding train.\nHard: climbing the ice walls of the Fortress of Solitude with improvised gear, clinging to a Quinjet's hull through a banking turn, ascending a Metropolis tower as it sways after a Kryptonian impact.",
-    "startingItems": []
+    "id": "climbing",
+    "components": {
+      "Skill": {
+        "name": "climbing",
+        "type": "utility",
+        "attribute": "strength",
+        "description": "Used to climb walls, cliffs, building faces, ropes and rigging, to rappel down them, to make grapnel ascents, and to hold on to a surface that is moving or shaking.\nNot: running, jumping and general exertion (athletics); travelling on a swing line (swinging); an owned wall-crawling power (power_control).\nSimple: scaling a chain-link fence, climbing a fire escape to a Hell's Kitchen rooftop, rappelling down a building face on a fixed rope.\nModerate: free-climbing a wet brownstone facade at night, making a grapnel ascent up a Gotham clocktower in high wind, hanging on to the side of a speeding train.\nHard: climbing the ice walls of the Fortress of Solitude with improvised gear, clinging to a Quinjet's hull through a banking turn, ascending a Metropolis tower as it sways after a Kryptonian impact.",
+        "startingItems": []
+      },
+      "Template": {},
+      "Order": {
+        "order": 30
+      }
+    }
   }
 }

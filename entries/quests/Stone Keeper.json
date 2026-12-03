@@ -1,16 +1,25 @@
 {
   "Stone Keeper": {
-    "name": "Stone Keeper",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "One of the Infinity Stones is currently held or tracked and Thanos knows roughly where it is. Either it needs to move, be hidden, or be defended by someone who understands what losing it means. The window before the Black Order arrives is not long.",
-    "mainObjective": "Secure the tracked Infinity Stone before Thanos's forces arrive",
-    "questLocation": "Wakanda",
-    "questStatement": "Protect or relocate the Stone before the Black Order traces its location.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The tracked Infinity Stone is secured — moved, hidden, or defended through the arrival of Thanos’s forces — or lost with its taker known."
-    },
-    "status": "hidden"
+    "id": "Stone Keeper",
+    "components": {
+      "Quest": {
+        "name": "Stone Keeper",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "One of the Infinity Stones is currently held or tracked and Thanos knows roughly where it is. Either it needs to move, be hidden, or be defended by someone who understands what losing it means. The window before the Black Order arrives is not long.",
+        "mainObjective": "Secure the tracked Infinity Stone before Thanos's forces arrive",
+        "questLocation": "Wakanda",
+        "questStatement": "Protect or relocate the Stone before the Black Order traces its location.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The tracked Infinity Stone is secured — moved, hidden, or defended through the arrival of Thanos’s forces — or lost with its taker known."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 9
+      }
+    }
   }
 }

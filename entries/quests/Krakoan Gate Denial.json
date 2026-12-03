@@ -1,17 +1,26 @@
 {
   "Krakoan Gate Denial": {
-    "name": "Krakoan Gate Denial",
-    "conclusive": false,
-    "detailType": "detailed",
-    "questSource": "A mutant family arrived at a Krakoan gate expecting sanctuary and instead hit a denial no one on either side will explain.",
-    "mainObjective": "Resolve the gate denial on Krakoa",
-    "questLocation": "Krakoa",
-    "questStatement": "Learn why the Krakoan gate rejected the family and decide whose rule matters most.",
-    "questDesignBrief": "Mutant sanctuary payoff quest. Resolution can produce a gate advocate, family gratitude, Council scrutiny, splinter-faction attention, or a citizenship case file lead. Support heroic, civilian, legalistic, stealth, and militant approaches; the family should remain a future relationship if they survive and are treated as people rather than tokens.",
-    "completionCondition": {
-      "type": "story",
-      "query": "The gate denial is resolved: the family’s status is settled and the reason the gate refused them has surfaced."
-    },
-    "status": "hidden"
+    "id": "Krakoan Gate Denial",
+    "components": {
+      "Quest": {
+        "name": "Krakoan Gate Denial",
+        "conclusive": false,
+        "detailType": "detailed",
+        "questSource": "A mutant family arrived at a Krakoan gate expecting sanctuary and instead hit a denial no one on either side will explain.",
+        "mainObjective": "Resolve the gate denial on Krakoa",
+        "questLocation": "Krakoa",
+        "questStatement": "Learn why the Krakoan gate rejected the family and decide whose rule matters most.",
+        "questDesignBrief": "Mutant sanctuary payoff quest. Resolution can produce a gate advocate, family gratitude, Council scrutiny, splinter-faction attention, or a citizenship case file lead. Support heroic, civilian, legalistic, stealth, and militant approaches; the family should remain a future relationship if they survive and are treated as people rather than tokens.",
+        "completionCondition": {
+          "type": "story",
+          "query": "The gate denial is resolved: the family’s status is settled and the reason the gate refused them has surfaced."
+        },
+        "status": "hidden"
+      },
+      "Template": {},
+      "Order": {
+        "order": 88
+      }
+    }
   }
 }

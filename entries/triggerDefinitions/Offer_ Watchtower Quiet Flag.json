@@ -1,42 +1,51 @@
 {
   "Offer: Watchtower Quiet Flag": {
-    "name": "Offer: Watchtower Quiet Flag",
-    "recurring": false,
-    "conditions": [
-      {
-        "type": "party-location",
-        "operator": "equals",
-        "value": "Watchtower"
+    "id": "Offer: Watchtower Quiet Flag",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Offer: Watchtower Quiet Flag",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Watchtower"
+          },
+          {
+            "type": "quest-status",
+            "questId": "Watchtower Quiet Flag",
+            "operator": "equals",
+            "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "offerTok",
+            "operator": "regex",
+            "value": "^(0|1|2|3|4|5|6|7)$"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: A Watchtower systems tech brings the party a quiet request now, in this scene: a message to their comm shows a systems flag that someone cleared by hand with no incident notes. The ask is to audit that flag before the record is scrubbed for good. The work is aboard the Watchtower, in near Earth orbit. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
+          },
+          {
+            "type": "quest-init",
+            "operator": "set",
+            "value": "Watchtower Quiet Flag"
+          },
+          {
+            "type": "write-string",
+            "key": "offerTok",
+            "operator": "set",
+            "value": ""
+          }
+        ]
       },
-      {
-        "type": "quest-status",
-        "questId": "Watchtower Quiet Flag",
-        "operator": "equals",
-        "value": "hidden"
-      },
-      {
-        "type": "read-string",
-        "key": "offerTok",
-        "operator": "regex",
-        "value": "^(0|1|2|3|4|5|6|7)$"
+      "Template": {},
+      "Order": {
+        "order": 597
       }
-    ],
-    "effects": [
-      {
-        "type": "story",
-        "instruction": "Narrator only: A Watchtower systems tech brings the party a quiet request now, in this scene: a message to their comm shows a systems flag that someone cleared by hand with no incident notes. The ask is to audit that flag before the record is scrubbed for good. The work is aboard the Watchtower, in near Earth orbit. Let the player accept, bargain or decline. In Quiet play, drop any deadline or race: the lead keeps until the player chooses, nobody presses, and a no ends it."
-      },
-      {
-        "type": "quest-init",
-        "operator": "set",
-        "value": "Watchtower Quiet Flag"
-      },
-      {
-        "type": "write-string",
-        "key": "offerTok",
-        "operator": "set",
-        "value": ""
-      }
-    ]
+    }
   }
 }

@@ -1,167 +1,61 @@
 {
   "Boston": {
-    "x": 40,
-    "y": 33,
-    "name": "Boston",
-    "areas": {
-      "Harbor Line": {
-        "paths": [
-          "Downtown Boston",
-          "North End Blocks",
-          "Medical Corridor"
+    "id": "Boston",
+    "components": {
+      "Location": {
+        "x": 40,
+        "y": 33,
+        "name": "Boston",
+        "radius": 1,
+        "region": "New England and Northeastern Academies",
+        "factions": [
+          "Justice League",
+          "Masters of the Mystic Arts",
+          "S.T.A.R. Labs"
         ],
-        "description": "A waterfront district of ferries, piers, customs channels and old trade routes modernized without losing their strategic value. Granite wharves and brick warehouses now hold offices and restaurants beside working ferry slips. Ferry horns and gulls carry over the gray-green water. Commuters pack the boats at rush hour, and the piers empty by dark.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/33573d54-2dda-46d8-9047-5dcb9cf6c442.png"
-          }
-        }
-      },
-      "Old Chapel Row": {
-        "paths": [
-          "University Hill",
-          "North End Blocks",
-          "Medical Corridor"
+        "basicInfo": "A dense Atlantic city of universities, old money, religious architecture, hospitals, political legacy, and layered streets where the past never feels entirely finished. Boston is intellectually powerful and socially stratified, full of schools, archives, hidden societies, and old neighborhoods that treat memory as both a resource and a weapon.\n\n## LAYOUT\nA dense old city where the street plan predates cars and shows it. University campuses interleave with neighborhoods, hospitals, and colonial-era architecture. The harbor is working and the T is the practical way across town.\n\n## WHO IS HERE\nStudents by the tens of thousands, medical and academic staff, old families with civic influence, and neighborhoods that hold their identity hard. Political legacy is a live inheritance rather than history.\n\n## ACCESS\nFully open and walkable. Institutional access — hospitals, universities, archives — is the real gate and runs on affiliation.\n\n## WHAT YOU CAN DO HERE\nUse university and hospital resources. Trace old money and older institutions. Work a case through academic expertise. Find something in a records collection that has been there for two centuries.\n\n## PRESSURE\nInstitutions here are old, entangled, and slow to answer. Access runs through affiliation, and a stranger without a hospital badge, a university card, or a family name will be treated politely and told nothing.\n\n## ORDINARY LIFE\nStudent life dominates half the year. Bars where the same regulars have sat for decades, North End bakeries, harbor walks, and a sports culture that structures conversation across every class line. Public libraries and hospital cafeterias where people genuinely spend time. Winters are a shared ordeal and shovelling out a neighbor is normal. A character can be a student, a nurse, or a bar back and have a full life here, with the strange layer visible only if they go looking.",
+        "detailType": "detailed",
+        "hiddenInfo": "## SITUATION\nBoston's power is continuity: institutions old enough to remember what the world forgot, and unwilling to share. Its hospitals on the Medical Corridor treat more powered patients than they report, and S.T.A.R. Labs runs a quiet research partnership with one of them.\n\n## SECRET\nA church on Old Chapel Row keeps a sealed reliquary that the Masters of the Mystic Arts have watched for generations; the parish thinks it holds a saint's bones. It holds a bound spirit, and the seal is renewed only when a Sanctum envoy visits. The last envoy is overdue. The clue is a parish register of visitors that shows the same unnamed signature every few decades.\n\n## PEOPLE\nStudents and residents on University Hill, nurses and researchers on the Medical Corridor, longshore crews on the Harbor Line, and old families in Downtown Boston who sit on every board.\n\n## HOOKS\n- A night nurse notices a patient's chart was transferred to S.T.A.R. Labs before the patient woke.\n- A sexton on Old Chapel Row hears knocking from inside a sealed box.\n\n## REGIONAL MAP PLACEMENT\nBoston lies in New England and Northeastern Academies, on the world map of Earth.",
+        "visualTags": [
+          "historic stone streets",
+          "harbor piers",
+          "academic towers",
+          "church spires",
+          "brick row buildings",
+          "foggy atlantic light",
+          "medical campuses",
+          "old graveyards"
         ],
-        "description": "A solemn and historic district of church towers, graveyards, old schools and the layered moral memory of the city. White steeples and brick meeting houses stand over burying grounds of slate headstones leaning at angles. Bells ring the hours over the old roofs. Tour groups gather at the cemetery gates, and the parish schools let out in a rush.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/9952f2ab-73dd-45ff-8152-3d756d7b6bcd.png"
-          }
-        }
-      },
-      "Downtown Boston": {
-        "paths": [
-          "Harbor Line",
-          "University Hill",
-          "North End Blocks"
-        ],
-        "description": "A compact historic-commercial core of finance, government, older stonework and dense pedestrian pressure. Crooked streets that predate cars wind between glass towers and granite blocks. The T rumbles under the sidewalks, and crosswalk signals chirp at every corner. Office workers move fast and do not wait for the light.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/1cde6332-04a4-490f-86cc-032b610f6b39.png"
-          }
-        }
-      },
-      "University Hill": {
-        "paths": [
-          "Downtown Boston",
-          "Medical Corridor",
-          "Old Chapel Row"
-        ],
-        "description": "A high academic district of libraries, lecture halls, private clubs and the constant churn of intellectual prestige. Brick and limestone halls stand around tree-lined quads, with library windows lit late. Bike bells and chapel chimes carry across the paths. Students crowd the steps between classes, and the private clubs keep their doors shut.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/59c88712-b8d3-4497-a0d5-225fd05a664b.png"
-          }
-        }
-      },
-      "Medical Corridor": {
-        "paths": [
-          "Harbor Line",
-          "University Hill",
-          "Old Chapel Row"
-        ],
-        "description": "A concentrated zone of research hospitals, laboratories, biotech partnerships and high-stakes clinical work. Glass towers linked by skybridges rise over ambulance bays and parking garages. Sirens come and go at all hours under white entrance lights. Nurses and residents in scrubs cross the street in clusters at every shift change.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5e1ea7c9-d98b-4723-afbe-e0ed40734be1.png"
-          }
-        }
-      },
-      "North End Blocks": {
-        "paths": [
-          "Downtown Boston",
-          "Harbor Line",
-          "Old Chapel Row"
-        ],
-        "description": "A dense neighborhood of family businesses, older residences, parish life and deeply rooted local identity. Walk-ups of red brick with fire escapes line narrow streets over bakeries, cafes and corner groceries. Espresso machines hiss in open doorways, and neighbours call out from windows. Shopkeepers know their customers by name and their parents by parish.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/2947917a-f565-44a0-9f11-296245b9f3b1.png"
-          }
-        }
-      }
-    },
-    "radius": 1,
-    "region": "New England and Northeastern Academies",
-    "factions": [
-      "Justice League",
-      "Masters of the Mystic Arts",
-      "S.T.A.R. Labs"
-    ],
-    "basicInfo": "A dense Atlantic city of universities, old money, religious architecture, hospitals, political legacy, and layered streets where the past never feels entirely finished. Boston is intellectually powerful and socially stratified, full of schools, archives, hidden societies, and old neighborhoods that treat memory as both a resource and a weapon.\n\n## LAYOUT\nA dense old city where the street plan predates cars and shows it. University campuses interleave with neighborhoods, hospitals, and colonial-era architecture. The harbor is working and the T is the practical way across town.\n\n## WHO IS HERE\nStudents by the tens of thousands, medical and academic staff, old families with civic influence, and neighborhoods that hold their identity hard. Political legacy is a live inheritance rather than history.\n\n## ACCESS\nFully open and walkable. Institutional access — hospitals, universities, archives — is the real gate and runs on affiliation.\n\n## WHAT YOU CAN DO HERE\nUse university and hospital resources. Trace old money and older institutions. Work a case through academic expertise. Find something in a records collection that has been there for two centuries.\n\n## PRESSURE\nInstitutions here are old, entangled, and slow to answer. Access runs through affiliation, and a stranger without a hospital badge, a university card, or a family name will be treated politely and told nothing.\n\n## ORDINARY LIFE\nStudent life dominates half the year. Bars where the same regulars have sat for decades, North End bakeries, harbor walks, and a sports culture that structures conversation across every class line. Public libraries and hospital cafeterias where people genuinely spend time. Winters are a shared ordeal and shovelling out a neighbor is normal. A character can be a student, a nurse, or a bar back and have a full life here, with the strange layer visible only if they go looking.",
-    "detailType": "detailed",
-    "hiddenInfo": "## SITUATION\nBoston's power is continuity: institutions old enough to remember what the world forgot, and unwilling to share. Its hospitals on the Medical Corridor treat more powered patients than they report, and S.T.A.R. Labs runs a quiet research partnership with one of them.\n\n## SECRET\nA church on Old Chapel Row keeps a sealed reliquary that the Masters of the Mystic Arts have watched for generations; the parish thinks it holds a saint's bones. It holds a bound spirit, and the seal is renewed only when a Sanctum envoy visits. The last envoy is overdue. The clue is a parish register of visitors that shows the same unnamed signature every few decades.\n\n## PEOPLE\nStudents and residents on University Hill, nurses and researchers on the Medical Corridor, longshore crews on the Harbor Line, and old families in Downtown Boston who sit on every board.\n\n## HOOKS\n- A night nurse notices a patient's chart was transferred to S.T.A.R. Labs before the patient woke.\n- A sexton on Old Chapel Row hears knocking from inside a sealed box.\n\n## REGIONAL MAP PLACEMENT\nBoston lies in New England and Northeastern Academies, on the world map of Earth.",
-    "visualTags": [
-      "historic stone streets",
-      "harbor piers",
-      "academic towers",
-      "church spires",
-      "brick row buildings",
-      "foggy atlantic light",
-      "medical campuses",
-      "old graveyards"
-    ],
-    "npcLevelRange": {
-      "min": 1,
-      "max": 41
-    },
-    "complexityType": "complex",
-    "images": {
-      "establishingShot": {
-        "crop": {
-          "focus": {
-            "x": 50,
-            "y": 50
-          },
-          "zoom": 100
+        "npcLevelRange": {
+          "min": 1,
+          "max": 41
         },
-        "imageUrl": "legacy/location_images/e78ea132-2912-483c-87dd-337cb2cf7584.png"
+        "complexityType": "complex",
+        "images": {
+          "establishingShot": {
+            "crop": {
+              "focus": {
+                "x": 50,
+                "y": 50
+              },
+              "zoom": 100
+            },
+            "imageUrl": "legacy/location_images/e78ea132-2912-483c-87dd-337cb2cf7584.png"
+          }
+        },
+        "initialKnown": true,
+        "areas": {
+          "Harbor Line": true,
+          "Old Chapel Row": true,
+          "Downtown Boston": true,
+          "University Hill": true,
+          "Medical Corridor": true,
+          "North End Blocks": true
+        }
+      },
+      "Order": {
+        "order": 5
       }
-    },
-    "initialKnown": true
+    }
   }
 }

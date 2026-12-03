@@ -1,25 +1,34 @@
 {
   "Midnight Execution": {
-    "name": "Midnight Execution",
-    "bonus": 13,
-    "cooldown": 22,
-    "description": "Blend stealth, misdirection, and killing intent into one disciplined takedown sequence meant to end the fight before it begins. Damage type: shadow.",
-    "requirements": [
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Shadow Arts"
+    "id": "Midnight Execution",
+    "components": {
+      "Ability": {
+        "name": "Midnight Execution",
+        "bonus": 13,
+        "cooldown": 22,
+        "description": "Blend stealth, misdirection, and killing intent into one disciplined takedown sequence meant to end the fight before it begins. Damage type: shadow.",
+        "requirements": [
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Shadow Arts"
+          },
+          {
+            "type": "trait",
+            "amount": 1,
+            "variable": "Assassin Arts"
+          },
+          {
+            "type": "skill",
+            "amount": 20,
+            "variable": "stealth"
+          }
+        ]
       },
-      {
-        "type": "trait",
-        "amount": 1,
-        "variable": "Assassin Arts"
-      },
-      {
-        "type": "skill",
-        "amount": 20,
-        "variable": "stealth"
+      "Template": {},
+      "Order": {
+        "order": 751
       }
-    ]
+    }
   }
 }
