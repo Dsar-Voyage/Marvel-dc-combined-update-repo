@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Crush Field",
-        "bonus": 15,
-        "cooldown": 16,
-        "description": "Intensify local gravity into a punishing zone that slows movement, bends posture, and makes every step feel expensive.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You lock an area under relentless downward pull, anchoring loose debris and turning open ground into an exhausting slog. Effect: Controls the field with a heavy gravity zone that blocks and channels enemies, threatening fragile floors beneath.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Gravity Control"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

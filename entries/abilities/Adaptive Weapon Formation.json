@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Adaptive Weapon Formation",
-        "bonus": 14,
-        "cooldown": 18,
-        "description": "Create one purpose-built nonlethal or lethal tool after the scarab analyzes the immediate threat and available energy.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "After scanning the threat, your scarab reshapes your gauntlet into a tailored alien weapon tuned to slip cleanly past stubborn defenses. Effect: Ignores armor, cover or shields against one target. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Scarab Bond"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "alien_technology"
           }
         ]
       },

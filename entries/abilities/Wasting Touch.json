@@ -4,16 +4,21 @@
     "components": {
       "Ability": {
         "name": "Wasting Touch",
-        "bonus": 14,
-        "cooldown": 18,
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You press bare skin to living flesh, driving creeping rot inward while pulling stolen vigor back into your own wounds. Effect: Heals you immediately with crude, scarred vitality, blocked by armor, gloves, wards, or radiant light and futile on constructs. Damage type: shadow.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Necromancy"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "occult"
           }
-        ],
-        "description": "Push decay into living tissue or dead matter by contact, and pull what leaves it back into yourself — rot spreading through a wound, rust blooming across a lock, a strong body suddenly labouring. Closing your own injuries this way requires taking the cost from something that was alive, and it is always obvious to anyone watching that this is what happened. Contact is required and armour, wards, gloves, distance, and simply not being touched are all complete defences. It does nothing to constructs, the already dead, or anything without a life to spend. Radiant force and divine protection stop it outright, healing taken this way is crude and leaves marks, and drawing deeply from a person is the kind of act witnesses report and factions remember."
+        ]
       },
       "Template": {},
       "Order": {

@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Silent Takedown",
-        "bonus": 14,
-        "cooldown": 16,
-        "description": "Exploit position, surprise, and precision to drop a target quickly before the wider fight fully notices.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You drop out of a blind angle to crush breath and nerve clusters before the room notices, cutting off any shout or countermove. Effect: Stuns one target so it loses its next action.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Assassin Arts"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "stealth"
           }
         ]
       },

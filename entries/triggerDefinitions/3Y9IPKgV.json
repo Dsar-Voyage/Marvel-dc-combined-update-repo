@@ -1,0 +1,30 @@
+{
+  "3Y9IPKgV": {
+    "id": "3Y9IPKgV",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Skrull]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "a0BtkTTz"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Exposed Skrull [Skrull]\":{\"name\":\"Race: Exposed Skrull [Skrull]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"a0BtkTTz\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"-2tTNNzn\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Skrull|[Gg]reen|[Ss]hapesh|[Mm]orph|[Ss]can|[Gg]enet|[Tt]elep|[Ee]xpos|[Ww]itnes|[Dd]isgu\"},{\"type\":\"story\",\"query\":\"Did hostile or civilian witnesses just see the Skrull character's true green form, catch them shapeshifting openly in public, expose them via a genetic or telepathic scan, or catch them failing a high-stakes deception under scrutiny? Shifting alone in private or before trusted allies who already know their nature does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A sharp gasp cuts through the scene as someone catches the green ripple across the character's features, and within moments local security channels light up with a single panicked word: Skrull.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"-2tTNNzn\"}]},\"Race: Exposed Skrull ends [Skrull]\":{\"name\":\"Race: Exposed Skrull ends [Skrull]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"-2tTNNzn\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ii]dentit|[Aa]lias|[Cc]over|[Dd]isgu|[Rr]eloc|[Dd]istrict|[Aa]bandon|[Vv]anish|[Ee]vad\"},{\"type\":\"story\",\"query\":\"Did the player character just abandon their exposed identity, relocate to a different district or city, and successfully establish a clean new cover out of public scrutiny? Merely changing faces in front of pursuers or staying under the same alias does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The old persona vanishes into dead ends and burned records; in a fresh district with an unblemished face, the sweep loses the character's scent.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"-2tTNNzn\"}]},\"Race: offer The Sleeper's Ledger [Skrull]\":{\"name\":\"Race: offer The Sleeper's Ledger [Skrull]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"a0BtkTTz\"},{\"type\":\"quest-status\",\"questId\":\"x6HxBWdy\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":36}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A logistics courier brushes past the character and slips a receipt stamped in old Skrullos cipher into their hand. The message from veteran cell leader Verak warns that S.H.I.E.L.D. and A.R.G.U.S. are close to cracking a sleeper roster held at the Triskelion, naming peaceful refugees alongside militant agents, and asks to meet at dusk. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"x6HxBWdy\"}]},\"Race: offer Kree Bloodhound [Skrull]\":{\"name\":\"Race: offer Kree Bloodhound [Skrull]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"a0BtkTTz\"},{\"type\":\"quest-status\",\"questId\":\"TMx2BTIE\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":8},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":75}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A faint distress ping in dead Skrull Empire emergency code crackles across a nearby radio, carrying coordinates outside Amnesty Bay. Through static, a refugee pilot named Lyra pleads for extraction from a downed Tarnax IV shuttle while the sharp ozone signature of a Kree Accuser's bloodhound closes in on their trail. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"TMx2BTIE\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Skrull]\"];\n  log('[RACE] loaded ' + n + ' for Skrull');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1014
+      }
+    }
+  }
+}

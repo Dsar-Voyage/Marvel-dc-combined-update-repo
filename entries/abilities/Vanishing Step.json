@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Vanishing Step",
-        "bonus": 13,
-        "cooldown": 18,
-        "description": "Disappear fully and reappear at a farther destination, bypassing a barrier, escaping pursuit, or arriving from an unexpected angle. Requires brief mental visualization of the destination before committing — guessing risks landing in a sealed space.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "Just as an incoming strike closes in, you blink out of existence in a whiff of ozone and snap back a pace away, leaving the blow tearing through empty air. Effect: Shields you so the next attack is blocked or greatly reduced.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Teleportation"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

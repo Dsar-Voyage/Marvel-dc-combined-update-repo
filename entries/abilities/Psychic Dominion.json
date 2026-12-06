@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Psychic Dominion",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Press your mind outward with enough force to seize initiative, crush hesitation, and make weaker thoughts fold under your presence. Damage type: psychic.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You push your mind out in a silent crushing wave at the edge of a migraine, battering foes and seizing a wavering will. Effect: Hits every enemy in the area and bends one mind to hesitate, flee, or obey a simple order unless an iron will resists. Damage type: psychic.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "psionics"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

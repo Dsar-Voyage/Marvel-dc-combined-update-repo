@@ -1,0 +1,30 @@
+{
+  "CR54JSO0": {
+    "id": "CR54JSO0",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Unopan]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "ERkdo0iM"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Rebuilt Specimen [Unopan]\":{\"name\":\"Race: Rebuilt Specimen [Unopan]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"ERkdo0iM\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"x8J5vZIY\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Bb]leed|[Dd]eath|[Dd]ying|[Bb]atter|[Bb]rutal|[Ss]hatter|[Cc]rush|[Uu]nconsc|[Ff]atal\"},{\"type\":\"story\",\"query\":\"Has the Unopan character just suffered catastrophic injury, been battered to the brink of death, or survived a brutal mismatch against an overwhelming opponent? Minor scrapes, routine sparring, or taking light blows without severe trauma does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Shattered bone and torn tissue lock back denser than before as the Unopan's engineered cells finish rebuilding. Fresh strength surges through aching scars, and an encrypted Coalition of Planets telemetry ping immediately demands a full combat report.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"x8J5vZIY\"}]},\"Race: Rebuilt Specimen ends [Unopan]\":{\"name\":\"Race: Rebuilt Specimen ends [Unopan]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"x8J5vZIY\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Coalition|Talescria|[Mm]edic|[Ss]tabil|[Rr]eport|[Ee]val|[Tt]elemetr|[Ss]ever|[Mm]edbay\"},{\"type\":\"story\",\"query\":\"Has the Unopan character completed proper medical stabilization and either filed their report to settle the current Coalition evaluation cycle or formally severed and blocked Talescria's telemetry demands? Simply resting briefly without stabilization or ignoring active Coalition pings does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Medical stabilization eases the ache in the Unopan's reinforced frame, and the Coalition telemetry channel falls silent. The surge settles back to baseline.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"x8J5vZIY\"}]},\"Race: offer The Evaluation Directive [Unopan]\":{\"name\":\"Race: offer The Evaluation Directive [Unopan]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"ERkdo0iM\"},{\"type\":\"quest-status\",\"questId\":\"CpsHORji\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":45},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: In the current scene, the player's Coalition earpiece chimes with a priority relay from a Talescria evaluation officer. The officer orders them to head to Guardians of the Globe Headquarters, test Earth's strongest defenders in live combat, and file a readiness report against a possible Viltrumite vanguard—warning that refusal may cost Coalition backing. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"CpsHORji\"}]},\"Race: offer The Talescria Audit [Unopan]\":{\"name\":\"Race: offer The Talescria Audit [Unopan]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"ERkdo0iM\"},{\"type\":\"quest-status\",\"questId\":\"3iXzqWzt\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":10},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":160},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater .+|The Cosmos|jTlCbl_S|Oa|Xandar|Tamaran|Thanagar|Spartax|VmMZkZa-)$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A sleek Coalition of Planets shuttle sets down nearby, and a Talescria review officer steps out bearing an official recall warrant ordering the player to Coalition Command Station for invasive Unopan biometric study. Faint beneath their comm traffic, the player catches a hidden Viltrumite cipher suggesting someone inside the Coalition is leaking telemetry. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"3iXzqWzt\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Unopan]\"];\n  log('[RACE] loaded ' + n + ' for Unopan');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1020
+      }
+    }
+  }
+}

@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Velocity Charge",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Imprint a touched object with speed-derived kinetic energy and release it only after a real approach or motion path.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You imprint supersonic momentum into a tossed object that detonates in a delayed kinetic shockwave across the squad. Effect: Hits every enemy in the area and knocks them back. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
@@ -17,6 +17,10 @@
             "type": "trait",
             "amount": 1,
             "variable": "Kinetic Charge"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

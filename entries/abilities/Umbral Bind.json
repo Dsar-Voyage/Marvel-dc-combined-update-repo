@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Umbral Bind",
-        "bonus": 14,
-        "cooldown": 16,
-        "description": "Shape darkness into restraining force that can snag limbs, slow movement, and pin a target to terrain or cover.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You wrench nearby shadows off the floor like cold iron bands, coiling them around a foe's limbs to anchor them to the terrain. Effect: Pins one target in place until it breaks free, failing in unbroken bright light.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Shadow Arts"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "stealth"
           }
         ]
       },

@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Drain Touch",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Connect to a powered device, energy source, or energy-projecting opponent and pull their charge into your reserves. Resisted by shielded systems, psychically disciplined opponents, and sufficiently powerful energy output that overwhelms the pull.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You press glowing palms against an energy barrier, force field, or powered seal and siphon its current into your body, though shielded systems resist the pull. Effect: Breaks a defense, collapsing an energy barrier, force field, or powered seal.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Energy Absorption"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Symbiote Surge",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Push the bond into aggressive overdrive, gaining a burst of ferocity, movement, and pressure at the risk of looking monstrous.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You push the bond into monstrous overdrive, lunging in a terrifying blur of whipping tendrils and jaws to overwhelm one foe's guard before they can recover. Effect: Stuns or staggers one target so it loses its next action.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Symbiote Bond"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

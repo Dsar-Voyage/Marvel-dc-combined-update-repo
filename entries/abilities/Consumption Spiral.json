@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Consumption Spiral",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Let the bond snowball into a hungrier, meaner combat state that feeds on momentum and makes disengagement increasingly difficult.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You let the other take the wheel as black tendrils erupt in a fanged storm that tears through surrounding foes and knits your wounds with stolen vigor, leaving its hunger louder than yours. Effect: Hits every enemy in the area and heals you now. Damage type: slashing.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
-            "variable": "brawling"
+            "amount": 45,
+            "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

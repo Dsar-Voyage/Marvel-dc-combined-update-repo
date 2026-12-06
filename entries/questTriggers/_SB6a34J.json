@@ -1,0 +1,27 @@
+{
+  "_SB6a34J": {
+    "id": "_SB6a34J",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Did the player resolve the Czarnian genetic-sample contract—by destroying the buyer's cloning operation, selling them a deal or fake sample, or neutralizing the hunter crew and courier? Ignoring the bounty-puck or walking away without confronting the contract does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "qrqBj52d"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 458
+      }
+    }
+  }
+}

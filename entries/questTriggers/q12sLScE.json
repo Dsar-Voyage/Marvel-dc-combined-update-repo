@@ -1,0 +1,27 @@
+{
+  "q12sLScE": {
+    "id": "q12sLScE",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player accessed the Project Cadmus vault and delivered the Gene Bomb archive to the Dominion, permanently destroyed it, or secured it privately for their own research? Declining the directive, failing to reach the archive, or walking away without resolving its fate does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "29xqMN_x"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 466
+      }
+    }
+  }
+}

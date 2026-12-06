@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Alpha Ravage",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Lean fully into the strongest version of your feral body for one exchange of brutal pursuit, tearing force, and predatory dominance.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You let the beast take full hold in a savage lunge that tears into your quarry and drives them under your weight as onlookers recoil in dread. Effect: Hits hard and pins one target until it breaks free. Damage type: slashing.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "brawling"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

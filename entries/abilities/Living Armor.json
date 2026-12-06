@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Living Armor",
-        "bonus": 14,
-        "cooldown": 16,
-        "description": "Wrap yourself in dense symbiotic plating that reinforces your body against incoming damage and sudden punishment.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "Dense symbiotic biomass surges across your skin into glossy plating that swallows physical punishment, recoiling only from fire and deafening sound. Effect: Shields you so the next attack is blocked or greatly reduced.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Symbiote Bond"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

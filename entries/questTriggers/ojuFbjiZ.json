@@ -1,0 +1,27 @@
+{
+  "ojuFbjiZ": {
+    "id": "ojuFbjiZ",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player secured or reclaimed the stolen Zatoan burial horn and either destroyed, leaked to cosmic peacekeepers, or sold the Centauri IV yaka survey charts? Merely declining the Ravager's tip or leaving the auction unresolved does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "RiyJgJXy"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 450
+      }
+    }
+  }
+}

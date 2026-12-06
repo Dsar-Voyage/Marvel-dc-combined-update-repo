@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Hope's Mending",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Run hope-force and rapid biological healing in parallel. Your ring radiates recovery support to the immediate scene while your own biology closes wounds in the same push. Can briefly extend healing support to allies in direct contact range. Costs more per round than either system alone, and cannot sustain both support modes simultaneously beyond arm's reach.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You channel your accelerated biology through radiant blue light, closing an ally's wounds and wrapping them in protective calm. Effect: Heals an ally and shields them.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Healing Factor"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "medicine"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

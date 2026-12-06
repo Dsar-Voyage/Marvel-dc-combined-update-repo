@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Sky Strike",
-        "bonus": 13,
-        "cooldown": 18,
-        "description": "Call a targeted bolt of lightning from existing cloud cover or a summoned storm down onto a specific point. Requires storm presence or open sky overhead — cannot be used indoors or under dense structural cover. Damage type: lightning.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You tear a jagged lightning bolt straight down from overhead clouds or a summoned storm onto one exposed point. Effect: Ignores armor, cover, or shields against one target, requiring open sky or storm cover above. Damage type: lightning.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Weather Control"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "meteorology"
           }
         ]
       },

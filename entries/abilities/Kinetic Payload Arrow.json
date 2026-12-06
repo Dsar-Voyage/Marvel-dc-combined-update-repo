@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Kinetic Payload Arrow",
-        "bonus": 13,
-        "cooldown": 20,
-        "description": "Charge an arrow or comparable projectile with controlled kinetic energy and select impact, delay, or breach timing before release. The ammunition remains finite and collateral matters.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You pour volatile kinetic energy into an arrow at full draw and loose it into a fortified barrier or cluster, where it erupts in a glowing concussive blast. Effect: Breaks a defense and knocks back a group. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
@@ -17,6 +17,10 @@
             "type": "trait",
             "amount": 1,
             "variable": "Kinetic Charge"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

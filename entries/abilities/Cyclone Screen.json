@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Cyclone Screen",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Spin air into a protective, disruptive curtain that throws off projectiles, sightlines, and direct approach.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You spin ambient air into a howling vertical vortex that ruins sightlines and deflects approaches while whipping up fragile cover nearby. Effect: Controls the field with a wind wall that blocks or channels enemies.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Air Control"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

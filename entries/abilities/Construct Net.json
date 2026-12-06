@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Construct Net",
-        "bonus": 10,
-        "cooldown": 16,
-        "description": "Spool a hard-light net across a wide area to restrain multiple targets simultaneously. Effective for crowd control and capture. Sustaining the net costs ring energy. Targets with significant strength or flight capability can work free over time.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You spool a lattice of glowing emerald cables from your ring to snare a fleeing or charging foe in solid light. Effect: Pins one target until it breaks free, costing focus to hold against heavy strength.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Green Lantern Bearer"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "resolve"
           }
         ]
       },

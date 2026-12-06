@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Darkslip",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Use shadow as medium and cover for the teleportation itself, masking both departure and arrival within darkness so there is no visible displacement event, no light flash, no audible transit signature, and no easily traceable traversal record. Standard teleportation creates a moment of disruption that witnesses can locate. Darkslip eliminates all of those signals by running the transit through shadow. Available only where shadow is present and dense enough to enter — strong light sources, fully illuminated rooms, reflective environments, and spaces without deep darkness collapse the shadow anchor and force a standard port or none at all.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You blink silently from one patch of darkness to another, emerging inside your target's blind spot in a disorienting veil of gloom. Effect: Moves you instantly and blinds or disorients one target.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Shadow Arts"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "stealth"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

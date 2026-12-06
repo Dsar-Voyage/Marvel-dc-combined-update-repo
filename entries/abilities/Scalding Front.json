@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Scalding Front",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Combine fire and water into superheated steam pressure, far harder to shield against than either element alone because the output burns, scalds, and restricts breathing simultaneously. The cloud also obscures vision and sensor readings. Reducing either element collapses the steam into ordinary heat or spray, losing the combined effect immediately.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You flash-boil a shaped surge of water into a dense bank of blistering steam that sears flesh and blots out sight. Effect: Hits every enemy in the area and blinds them. Damage type: fire.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Water Control"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "power_control"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

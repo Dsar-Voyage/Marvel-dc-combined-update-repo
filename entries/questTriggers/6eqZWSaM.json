@@ -1,0 +1,27 @@
+{
+  "6eqZWSaM": {
+    "id": "6eqZWSaM",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player resolved the fate of both the diluted Terrigen crystals and the half-turned NuHumans on the New York City waterfront? Merely fleeing the Royal Guard drones or ignoring the smuggling cache does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "PkbdfTfB"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 484
+      }
+    }
+  }
+}

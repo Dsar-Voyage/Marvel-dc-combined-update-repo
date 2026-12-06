@@ -1,0 +1,27 @@
+{
+  "w1JW0n28": {
+    "id": "w1JW0n28",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player resolved the Amnesty Bay oil-rig crisis by settling the fate of both the injured Atlantean scout and the Roxxon Energy platform? Watching from shore, walking away, or helping only one side while leaving the standoff unresolved does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "V0XDtiP2"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 482
+      }
+    }
+  }
+}

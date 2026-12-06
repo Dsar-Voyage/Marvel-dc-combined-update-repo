@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Horizon Split",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Tear a broader path through space for one decisive reposition, pursuit break, or impossible angle of attack.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You rend a sweeping spatial rift across unwarded space, stepping through an impossible flanking angle as violent pressure shifts scatter everyone nearby. Effect: Moves you instantly to any spot in sight and knocks down a group of enemies. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

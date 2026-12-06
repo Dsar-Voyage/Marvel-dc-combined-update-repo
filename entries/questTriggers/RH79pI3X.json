@@ -1,0 +1,27 @@
+{
+  "RH79pI3X": {
+    "id": "RH79pI3X",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player protected Thraxa by neutralizing the Viltrumite scout relay, securing hidden refuges for the elders, or sealing a formal defensive alliance? Simply declining the buoy's call or leaving Thraxa unguarded does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Fp8_MHSF"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 534
+      }
+    }
+  }
+}

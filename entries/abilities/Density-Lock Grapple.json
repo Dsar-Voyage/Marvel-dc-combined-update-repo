@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Density-Lock Grapple",
-        "bonus": 13,
-        "cooldown": 20,
-        "description": "Alter density during a positional transition to become difficult to lift while preserving leverage, or lighten briefly to flow around a guard. Extreme mass can damage the environment. Damage type: bludgeoning.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You drop to feather-light density to flow seamlessly past an enemy's raised shield, then spike to crushing weight mid-clinch to anchor them flat against the ground. Effect: Ignores shields and pins one target until it breaks free.",
         "requirements": [
           {
             "type": "trait",
@@ -17,6 +17,10 @@
             "type": "trait",
             "amount": 1,
             "variable": "Density Control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

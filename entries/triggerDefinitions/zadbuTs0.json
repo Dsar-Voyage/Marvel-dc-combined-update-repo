@@ -1,0 +1,30 @@
+{
+  "zadbuTs0": {
+    "id": "zadbuTs0",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Thraxan]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "5Uefr-32"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Borrowed Time [Thraxan]\":{\"name\":\"Race: Borrowed Time [Thraxan]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"5Uefr-32\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"jKSwTd_z\"},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":40},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Dd]ays|[Ww]eek|[Mm]onth|[Ww]ast|[Dd]elay|[Ss]tall|[Ii]solat|[Cc]aptiv|[Pp]rison|[Ww]ait\"},{\"type\":\"story\",\"query\":\"Has the Thraxan character endured a long stretch of wasted days without meaningful progress, been isolated from allies, delayed in captivity, or forced to watch long-lived beings stall and drag out time? Brief routine travel, normal rest, or active collaboration with allies does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Another stretch of days slips past while humans and immortals barely blink. The swiftness of a Thraxan lifespan presses behind the character's eyes, tiring their frame even as burning urgency sharpens their voice and insight, demanding they make today count.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"jKSwTd_z\"}]},\"Race: Borrowed Time ends [Thraxan]\":{\"name\":\"Race: Borrowed Time ends [Thraxan]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"jKSwTd_z\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Mm]ilest|[Mm]ission|[Aa]ccompl|[Aa]chiev|[Bb]ond|[Cc]ommun|[Mm]entor|[Tt]aught|[Ss]afe\"},{\"type\":\"story\",\"query\":\"Has the Thraxan character just completed a meaningful quest or milestone, forged a lasting communal bond, mentored an ally, or secured real safety for a group? Casual conversation, empty promises, or solitary rest does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Seeing real purpose take root eases the frantic tick of the Thraxan clock. Steadiness returns to the character's breath, lifting the strain of Borrowed Time.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"jKSwTd_z\"}]},\"Race: offer Shadows Over Thraxa [Thraxan]\":{\"name\":\"Race: offer Shadows Over Thraxa [Thraxan]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"5Uefr-32\"},{\"type\":\"quest-status\",\"questId\":\"Fp8_MHSF\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":65},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater .+|The Cosmos|jTlCbl_S|Oa|Xandar|Tamaran|Thanagar|Spartax|VmMZkZa-)$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A battered Coalition of Planets courier buoy crackles to life in the current scene, projecting urgent Thraxan harvest-code from a breathless dispatch officer. Viltrumite reconnaissance drones have swept the edges of Thraxa, leaving the elders torn between Coalition evacuation and hidden refuges while time runs short. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"Fp8_MHSF\"}]},\"Race: offer The Long-Lived Promise [Thraxan]\":{\"name\":\"Race: offer The Long-Lived Promise [Thraxan]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"5Uefr-32\"},{\"type\":\"quest-status\",\"questId\":\"G1NMGOGU\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":9},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":130},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Outside a nearby street corner or doorway in this scene, an aging Thraxan elder cradling an infant intercepts the player. They warn that A.I.M. shell companies are moving tonight to evict a displaced alien refugee enclave in Chicago and harvest its off-world biotech, and that Earth's courts will take years a Thraxan generation cannot spare. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"G1NMGOGU\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Thraxan]\"];\n  log('[RACE] loaded ' + n + ' for Thraxan');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1019
+      }
+    }
+  }
+}

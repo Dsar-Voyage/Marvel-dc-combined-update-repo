@@ -1,0 +1,27 @@
+{
+  "0UIX3yA-": {
+    "id": "0UIX3yA-",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the Kree player met Ronan's envoy and delivered real intelligence, passed a falsified dossier, or openly defied and survived the Accuser tribunal? Ignoring the summons or stalling without confronting or answering the envoy does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "bKju81KS"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 499
+      }
+    }
+  }
+}

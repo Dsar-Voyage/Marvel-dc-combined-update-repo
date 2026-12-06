@@ -4,14 +4,23 @@
     "components": {
       "Ability": {
         "name": "Shockwave Slam",
-        "bonus": 13,
-        "cooldown": 18,
-        "description": "Drive force through the ground with a strike or stomp, sending concussive shock through terrain to stagger nearby targets and disrupt established footing. Structurally weak or old environments may suffer real damage from the impact. Damage type: force.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "Abandoning restraint, you drive raw force into the ground with a thunderous stomp or blow, buckling concrete and risking severe collateral damage nearby. Effect: Hits every enemy in the area and knocks down the group. Damage type: bludgeoning.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Super Strength"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

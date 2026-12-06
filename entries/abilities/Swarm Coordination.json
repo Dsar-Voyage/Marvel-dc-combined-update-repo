@@ -4,14 +4,23 @@
     "components": {
       "Ability": {
         "name": "Swarm Coordination",
-        "bonus": 13,
-        "cooldown": 18,
-        "description": "Direct linked organisms through a synchronized movement, search, defense, or containment pattern.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "Your linked swarm moves as a single organism, choking lanes with a bounded tide of sequids while collective neural pressure rattles every foe inside. Effect: Controls the field to block or channel enemies and disorients the group so their next attacks are badly off. Damage type: psychic.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Sequid Hive-Mind"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "psionics"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

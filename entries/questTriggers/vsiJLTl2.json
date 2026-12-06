@@ -1,0 +1,27 @@
+{
+  "vsiJLTl2": {
+    "id": "vsiJLTl2",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player neutralized or resolved the Project Cadmus genetic file and given a binding answer to the Skrull recruiter? Ignoring the note or fleeing without addressing either the file or the recruiter does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "dkgaRWw-"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 526
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "i8ZUChWt": {
+    "id": "i8ZUChWt",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player traced the Intergang Radion pipeline in Metropolis and either purged the stockpile, exposed Darkseid's local supplier, or confiscated the Radion weaponry? Merely inspecting a casing or walking away does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "8Bha6_NX"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 509
+      }
+    }
+  }
+}

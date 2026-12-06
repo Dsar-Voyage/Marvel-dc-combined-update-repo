@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Heart Prism",
-        "bonus": 15,
-        "cooldown": 16,
-        "description": "Form a richer violet construct shell that can shelter someone important or trap someone you refuse to let escape.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You weave a faceted violet crystal cocoon around yourself or someone you refuse to lose, sheltering them behind glowing devotion. Effect: Shields you or one ally so the next attack is blocked or greatly reduced.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Star Sapphire Bearer"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Mood Spike",
-        "bonus": 13,
-        "cooldown": 16,
-        "description": "Push a chosen emotion harder for a moment, making panic, anger, confidence, or doubt hit sharper than it should.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You press a sharp surge of dread, grief, or sudden fury into a target's chest, bracing against emotional bleed-through as its focus fractures. Effect: Stuns and staggers one target so it loses its next action.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Empathic Influence"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "persuasion"
           }
         ]
       },

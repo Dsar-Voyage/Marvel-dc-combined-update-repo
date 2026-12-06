@@ -1,0 +1,27 @@
+{
+  "NBoIAeW1": {
+    "id": "NBoIAeW1",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player resolved the Roxxon-LexCorp thermal rig crisis above The Trench through bloodless sabotage, a hardline strike, or a negotiated shutdown with their stance made clear? Does NOT count: declining the courier, walking away, or leaving the rig still operating unresolved."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "44BmzjyS"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 444
+      }
+    }
+  }
+}

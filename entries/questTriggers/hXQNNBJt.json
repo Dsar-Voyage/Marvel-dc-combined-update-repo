@@ -1,0 +1,27 @@
+{
+  "hXQNNBJt": {
+    "id": "hXQNNBJt",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player confronted the Khundish hunter in Los Angeles and resolved the blood-feud by fighting as the defender's champion, letting the formal duel conclude, or binding both warriors to a blood-oath truce? Declining to intervene, walking away, or leaving the feud unresolved does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "6MlxUPNo"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 495
+      }
+    }
+  }
+}

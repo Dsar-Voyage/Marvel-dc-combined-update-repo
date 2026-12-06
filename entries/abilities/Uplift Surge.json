@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Uplift Surge",
-        "bonus": 11,
-        "cooldown": 18,
-        "description": "Flash forward in a streak of blue light that renews momentum, clears hesitation, and lets allies press behind you.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You streak across the battlefield on a comet-tail of blue light, closing straight to an endangered ally or clear vantage before hesitation takes hold. Effect: Moves you instantly to reposition, escape, or reach anyone in sight.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Blue Lantern Bearer"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "leadership"
           }
         ]
       },

@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Accelerated Healing",
-        "bonus": 13,
-        "cooldown": 20,
-        "description": "Recover from serious injury over time once ongoing harm stops.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "Your ageless tissue knits torn muscle and seals bleeding wounds once ongoing harm eases, though dismemberment and ruined organs still need time. Effect: Heals you.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Immortal Physiology"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "durability"
           }
         ]
       },

@@ -1,0 +1,30 @@
+{
+  "90r5DROV": {
+    "id": "90r5DROV",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Amazon]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "q1Bp6sS7"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Oath-Shadowed [Amazon]\":{\"name\":\"Race: Oath-Shadowed [Amazon]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"q1Bp6sS7\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"OvZSz1wG\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Oo]ath|[Vv]ow|Themysc|[Ss]ecret|[Ss]laught|[Ss]urrend|[Hh]elpl|[Ee]xecut|[Uu]narm\"},{\"type\":\"story\",\"query\":\"Did the player deliberately break a sworn oath, reveal Themyscira's hidden location or sacred secrets to an outsider, or slaughter surrendered or helpless foes in cold blood? Accidental slips, normal lethal combat against active combatants, or mere rumors do NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A cold hush settles over the Amazon's thoughts—not mere guilt, but the unmistakable withdrawal of Olympus's gaze. Word travels swiftly among the sisters, and Themyscira does not forget a broken law.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"OvZSz1wG\"}]},\"Race: Oath-Shadowed ends [Amazon]\":{\"name\":\"Race: Oath-Shadowed ends [Amazon]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"OvZSz1wG\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Aa]ton|Themysc|Olymp|[Ss]hrin|[Ss]ister|[Oo]ath|[Ii]nnocen|[Ss]acrif|[Cc]ivil|[Rr]edeem\"},{\"type\":\"story\",\"query\":\"Did the player complete genuine atonement recognized by a sister of Themyscira or Olympian shrine, make right the broken oath or secret, or protect innocents at grave personal cost? Empty apologies or routine fights do NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Warmth returns like bronze lit by dawn as Olympus's gaze rests upon the Amazon once more. Her sisters' doors reopen, and the shadow lifts from her oath.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"OvZSz1wG\"}]},\"Race: offer Coordinates of Paradise [Amazon]\":{\"name\":\"Race: offer Coordinates of Paradise [Amazon]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"q1Bp6sS7\"},{\"type\":\"quest-status\",\"questId\":\"jDoWtvqa\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":45},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A wax-sealed parchment bearing Themyscira's double-axe arrives now from Diana's embassy courier: an A.R.G.U.S. black-site broker in Washington, D.C. is auctioning stolen telemetry mapping Paradise Island's veil to LexCorp and Hydra tonight, and Queen Hippolyta's envoys are days away. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"jDoWtvqa\"}]},\"Race: offer Ares's Wager [Amazon]\":{\"name\":\"Race: offer Ares's Wager [Amazon]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"q1Bp6sS7\"},{\"type\":\"quest-status\",\"questId\":\"wk_-LqDN\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":10},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":80},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Bronze sparks crackle in the scene as a blood-slicked spear drives into the ground beside a watching silver owl. Ares's voice invites the Amazon to Symkaria to feed a border war between Latverian mercenaries and Intergang, while Athena's omen bids her quench it. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"wk_-LqDN\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Amazon]\"];\n  log('[RACE] loaded ' + n + ' for Amazon');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 971
+      }
+    }
+  }
+}

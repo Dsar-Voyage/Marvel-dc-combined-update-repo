@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Death Mark",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Commit your focus to a chosen target so every movement, opening, and weak point becomes easier to punish.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You lock cold, clinical focus onto one quarry, mapping their footwork, armor gaps, and the cleanest angle to isolate them without witnesses. Effect: Reveals a weakness in one target and the clearest opening to strike.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Assassin Arts"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "stealth"
           }
         ]
       },

@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Vapor State",
-        "bonus": 13,
-        "cooldown": 18,
-        "description": "Reduce density to near-intangible, letting physical force pass through with reduced effect and allowing passage through narrow spaces or over fragile surfaces. Offensive output is significantly reduced — you are hard to hurt but also hard to land with.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You drop to ghostly near-intangibility, drifting through walls, grabs, and rubble while steering clear of live currents and energy fields. Effect: Moves you instantly to escape holds or reposition through solid cover.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Density Control"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

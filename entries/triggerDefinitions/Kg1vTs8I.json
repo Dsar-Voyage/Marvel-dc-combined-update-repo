@@ -1,0 +1,30 @@
+{
+  "Kg1vTs8I": {
+    "id": "Kg1vTs8I",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Daxamite]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "t6yXWN1g"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: offer The Wrong Alien [Daxamite]\":{\"name\":\"Race: offer The Wrong Alien [Daxamite]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"t6yXWN1g\"},{\"type\":\"quest-status\",\"questId\":\"nc9R23xx\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":45},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Black vans box in the street as a joint A.R.G.U.S. and S.H.I.E.L.D. squad steps out raising glowing green Kryptonite rifles—and deadly ordinary lead sidearms. At the same instant, an encrypted ping from Dr. Kitty Faulkner at S.T.A.R. Labs in Metropolis offers an experimental anti-lead serum if you help expose this off-books team. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"nc9R23xx\"}]},\"Race: offer Voices from Daxam [Daxamite]\":{\"name\":\"Race: offer Voices from Daxam [Daxamite]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"t6yXWN1g\"},{\"type\":\"quest-status\",\"questId\":\"RRPebZEs\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":10},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":100}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A sharp Daxamite cipher pulses at a frequency only the player's solar-tuned ears can hear. Envoy Bal-Gand of the Daxamite High Council transmits from a cloaked ship on The Moon, demanding you rendezvous immediately and answer for living openly while Kree and Viltrumite fleets circle the sector. He orders you home to Daxam's red sun—or to aid their secrecy. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"RRPebZEs\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Daxamite]\"];\n  log('[RACE] loaded ' + n + ' for Daxamite');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 982
+      }
+    }
+  }
+}

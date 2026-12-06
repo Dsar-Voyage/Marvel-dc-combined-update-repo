@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Primal Mass",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Klyntar organism and feral biology push each other into a fully predatory state neither reaches alone. Claws extend through biomass, sensory drives merge with alien chemistry, and both systems run aggression at the same pitch. The result strips away the civilized layer. Useful, dangerous, and difficult to de-escalate once active. Expect recovery time afterward. Damage type: slashing.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "Your Klyntar biomass surges with feral predatory chemistry, sprouting jagged bone-tendrils that tear into prey and clamp down with crushing weight. Effect: Hits hard and pins one target until it breaks free. Damage type: slashing.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Feral Mutation"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "brawling"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

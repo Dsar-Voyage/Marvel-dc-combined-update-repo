@@ -1,0 +1,27 @@
+{
+  "ma9N_Lhi": {
+    "id": "ma9N_Lhi",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player stopped or exposed the Badoon forward scout's reconnaissance and committed to a response for Centauri IV by alerting defenders, hiring Ravagers, or neutralizing the scout alone? Merely refusing the courier or walking away does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "mqDiM6VU"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 451
+      }
+    }
+  }
+}

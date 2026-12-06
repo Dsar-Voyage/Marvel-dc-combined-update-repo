@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Spirit Sight",
-        "bonus": 12,
-        "cooldown": 14,
-        "description": "Perceive guilt, hidden sin, lies, and the lingering dead that ordinary senses miss.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You let the Spectre peer through your eyes, reading hidden guilt like heat haze while unseen spirits and buried falsehoods step into focus. Effect: Reveals hidden enemies, lies, lingering dead, or a target's moral weakness.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Spectre Host"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

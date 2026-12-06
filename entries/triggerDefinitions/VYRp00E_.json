@@ -1,0 +1,30 @@
+{
+  "VYRp00E_": {
+    "id": "VYRp00E_",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Brood]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "rBuWKkxs"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Hive Compulsion [Brood]\":{\"name\":\"Race: Hive Compulsion [Brood]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"rBuWKkxs\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"-CQrpScZ\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Brood|[Qq]ueen|[Hh]ive|[Ss]warm|[Pp]arasit|[Ii]nfest|[Pp]redat|[Cc]ruel|[Pp]sych|[Pp]rey\"},{\"type\":\"story\",\"query\":\"Did the player just encounter another Brood, a Brood Queen, or a psychic hive broadcast, enter Brood-infested space, or indulge in parasitic or predatory cruelty toward a living victim? Routine self-defense, distant mention of the Brood in conversation, or resisting the impulse does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A shrill sub-audible chorus vibrates through the player's chitin as the Queen-Song locks onto their frequency, sharpening their claws and making every nearby heartbeat sound like prey or a host. Show allies or telepaths sensing the feral shift.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"-CQrpScZ\"}]},\"Race: Hive Compulsion ends [Brood]\":{\"name\":\"Race: Hive Compulsion ends [Brood]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"-CQrpScZ\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Brood|[Hh]ive|[Ss]ignal|[Ss]ever|[Tt]elep|[Ss]hield|[Pp]sych|[Ss]par[ei]|[Mm]ercy|[Hh]ost\"},{\"type\":\"story\",\"query\":\"Did the player just refuse an easy kill or host-seizure at real personal cost, receive a telepath's mental shielding, or sever the nearby Brood hive signal? Merely walking away from a safe scene, waiting passively, or attacking enemies does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The hive chorus snaps into silence behind the player's compound eyes. Their mandibles relax and cold self-command returns.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"-CQrpScZ\"}]},\"Race: offer The King Egg's Whisper [Brood]\":{\"name\":\"Race: offer The King Egg's Whisper [Brood]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"rBuWKkxs\"},{\"type\":\"quest-status\",\"questId\":\"A47q7c3S\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":6},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":75},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago)|The Cosmos|VmMZkZa-|Oa)$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A sharp psychic chime pierces the player's mind right now—a dormant Brood King Egg broadcasting from a wrecked smuggler skiff in Chandilar Orbit, just ahead of closing Shi'ar Imperial Guard and Green Lantern patrols. A frantic smuggler distress ping bleeds through the link, offering coordinates to whoever answers first. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"A47q7c3S\"}]},\"Race: offer Trial of the Uninfected [Brood]\":{\"name\":\"Race: offer Trial of the Uninfected [Brood]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"rBuWKkxs\"},{\"type\":\"quest-status\",\"questId\":\"oZpBpwLZ\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":3},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":45},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Thermal drones sweep outside right now as a veteran mutant hunter and a Coalition of Planets scout linked to Project Wideawake hail the player over a loudhailer. Carrying incendiary ordnance, they warn that they have locked onto a Brood bio-signature and demand the player step out unarmed to prove no hive is taking hosts, or face sterilization. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"oZpBpwLZ\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Brood]\"];\n  log('[RACE] loaded ' + n + ' for Brood');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 976
+      }
+    }
+  }
+}

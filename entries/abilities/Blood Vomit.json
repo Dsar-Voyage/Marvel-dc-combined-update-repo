@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Blood Vomit",
-        "bonus": 10,
-        "cooldown": 16,
-        "description": "Expel searing blood-plasma in a focused corrosive stream at close range. Extremely damaging in tight quarters. Costs health in addition to stamina — the plasma is drawn directly from the bearer's body. Iconic and horrifying at close range. Damage type: acid.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "Drawing searing, corrosive blood-plasma straight from your own body, you expel a brutal close-range stream that eats right through heavy plating and hard light. Effect: Ignores armor, cover or shields against one target. Damage type: acid.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Red Ring Bearer"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

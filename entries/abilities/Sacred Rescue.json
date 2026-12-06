@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Sacred Rescue",
-        "bonus": 10,
-        "cooldown": 20,
-        "description": "Move with a burst of lightning to intercept a falling, trapped, or endangered target before harm fully resolves.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You rocket through the sky in a blazing streak of living lightning, banking cleanly across the battlefield to intercept danger in a heartbeat. Effect: Moves you instantly to reach anyone in sight, reposition, or escape.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Divine Lightning Channeling"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

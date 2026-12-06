@@ -1,0 +1,27 @@
+{
+  "NuuTL-K8": {
+    "id": "NuuTL-K8",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the Symkarian border conflict been decisively ended or escalated through the player's choice between Ares, Athena, or mortal independence? Ignoring the omens, refusing to go to Symkaria, or walking away unresolved does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "wk_-LqDN"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 439
+      }
+    }
+  }
+}

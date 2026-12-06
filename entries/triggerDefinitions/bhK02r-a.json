@@ -1,0 +1,30 @@
+{
+  "bhK02r-a": {
+    "id": "bhK02r-a",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Red Martian]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Yr_j2pRq"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Flames of H'ronmeer [Red Martian]\":{\"name\":\"Race: Flames of H'ronmeer [Red Martian]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"Yr_j2pRq\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"0fGjjQjQ\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ff]ire|[Ff]lam|[Bb]laz|[Ii]nfern|[Bb]urn|[Tt]orch|[Pp]yro|[Ss]corch|[Ii]gnit|[Ee]xplos\"},{\"type\":\"story\",\"query\":\"Did the player just take fire damage, become surrounded by open flames, or face weaponized fire in close quarters? Distant harmless light, small candle flames kept far away, or mere mention of fire without active flames nearby does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Blazing light sears across the player's mind—not mere heat, but the ancient Martian dread of flame cracking their royal poise, fraying their telepathy, and making their true crimson silhouette ripple.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"0fGjjQjQ\"}]},\"Race: Flames of H'ronmeer ends [Red Martian]\":{\"name\":\"Race: Flames of H'ronmeer ends [Red Martian]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"0fGjjQjQ\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ee]xting|[Ee]scap|[Cc]alm|[Ss]teady|[Bb]reath|[Gg]round|[Cc]enter|[Pp]sych|[Ee]quil\"},{\"type\":\"story\",\"query\":\"Did the player escape or extinguish the nearby flames and take a moment to steady their mind and restore psychic equilibrium? Still standing inside active fire, or briefly pausing while flames remain inches away, does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: With the flames gone, the player gathers their royal Martian discipline; the psychic static clears and their density and disguise lock smoothly back into place.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"0fGjjQjQ\"}]},\"Race: offer Claimant of Ma'aleca'andra [Red Martian]\":{\"name\":\"Race: offer Claimant of Ma'aleca'andra [Red Martian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"Yr_j2pRq\"},{\"type\":\"quest-status\",\"questId\":\"JJGNq5uH\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":6},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":80},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Right now, two Martian voices brush the player's mind at once. J'onn J'onzz sends a quiet, sorrowful greeting asking to meet on the terraces near the Hall of Justice, stunned to sense a living Red Martian; a colder White Martian envoy cuts across the same band demanding they declare their royal bloodline for a Martian supremacy pact. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"JJGNq5uH\"}]},\"Race: offer The Ash Archive [Red Martian]\":{\"name\":\"Race: offer The Ash Archive [Red Martian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"Yr_j2pRq\"},{\"type\":\"quest-status\",\"questId\":\"bnAiKF5k\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":10},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":180},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Right now, a faint regal chorus echoes through the player's telepathy from the deep vaults of Project Cadmus. A Martian royal memory crystal is broadcasting a distress pulse for a Red Martian mind, locked behind thermal fail-safes and flame-armed Cadmus guards before scientists can crack its encryption and expose every hidden Martian on Earth. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"bnAiKF5k\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Red Martian]\"];\n  log('[RACE] loaded ' + n + ' for Red Martian');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1011
+      }
+    }
+  }
+}

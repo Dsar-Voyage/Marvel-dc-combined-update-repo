@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Feral Recovery",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Turn damage into rage and motion, recovering momentum the longer the fight refuses to let you go quietly.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "Refusing to stay down, you turn raw pain into a reckless, bloodied rush that slams straight into an attacker who thought you were finished. Effect: Stuns or staggers one target so it loses its next action.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Healing Factor"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "survival"
           }
         ]
       },

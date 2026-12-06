@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Worldbreaker Stance",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Root yourself through stone and force so completely that your next movement feels like the ground itself chose violence.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You anchor deep into bedrock and unleash a deafening tectonic rupture, risking broken mains and ruined streets as stone erupts forward. Effect: Hits every enemy in a line and breaks a barrier, wall, or sealed defense. Damage type: bludgeoning.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

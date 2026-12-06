@@ -1,0 +1,30 @@
+{
+  "4Mk9ZxdL": {
+    "id": "4Mk9ZxdL",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Dominator]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "DDbT22C_"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Caste Censure [Dominator]\":{\"name\":\"Race: Caste Censure [Dominator]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"DDbT22C_\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"oh95sR7P\"},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":12},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Domin[ia]|[Dd]irectiv|[Tt]elemetr|[Gg]enet|[Ss]pecimen|[Qq]uota|[Dd]eadlin|[Ww]ithh\"},{\"type\":\"story\",\"query\":\"Did the player openly defy a Dominion directive, destroy or withhold collected genetic telemetry, aid Earth or rival factions against the Dominion, or miss an established Dominion specimen quota deadline? Routine undercover blending, incomplete research still underway, or normal early fieldwork before a deadline do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A cold chime pulses through the player's comm-implant as the Dominion flags their red caste disk derelict, severing off-world uplinks and issuing a formal audit directive.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"oh95sR7P\"}]},\"Race: Caste Censure ends [Dominator]\":{\"name\":\"Race: Caste Censure ends [Dominator]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"oh95sR7P\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Domin[ia]|[Tt]ransm|[Uu]pload|[Mm]etagen|[Mm]utant|[Gg]enet|[Aa]udit|[Tt]ranspon|[Ss]ever\"},{\"type\":\"story\",\"query\":\"Has the player transmitted a high-value metagene, mutant, or exotic alien genetic profile to the Dominion for reinstatement, or defeated a Dominion audit team and cleanly severed Dominion transponder tracking? Partial scans, unverified rumors, or temporarily fleeing auditors do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Whether through reinstated caste clearance or a burned transponder and silenced audit team, the Dominion's censure flag lifts from the player's path.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"oh95sR7P\"}]},\"Race: offer The Gene Bomb Archive [Dominator]\":{\"name\":\"Race: offer The Gene Bomb Archive [Dominator]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"DDbT22C_\"},{\"type\":\"quest-status\",\"questId\":\"29xqMN_x\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":50}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: An encrypted Dominion burst decrypts across the player's comm-implant from their caste overseer. Surviving Gene Bomb telemetry has been traced to a Project Cadmus vault guarded jointly by A.R.G.U.S. and S.H.I.E.L.D., and the overseer orders immediate retrieval before Earth's agencies purge the files. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"29xqMN_x\"}]},\"Race: offer The Prime Specimen [Dominator]\":{\"name\":\"Race: offer The Prime Specimen [Dominator]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"DDbT22C_\"},{\"type\":\"quest-status\",\"questId\":\"71NnLOgB\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":9},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":130}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A red-disk priority dossier from Dominion High Caste geneticists flashes across the player's tactical display. They have pinpointed a rare living hybrid displaying overlapping metahuman, mutant, and alien genetics in Metropolis, demanding live tissue extraction before local heroes close in. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"71NnLOgB\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Dominator]\"];\n  log('[RACE] loaded ' + n + ' for Dominator');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 985
+      }
+    }
+  }
+}

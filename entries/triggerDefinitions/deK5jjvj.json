@@ -1,0 +1,30 @@
+{
+  "deK5jjvj": {
+    "id": "deK5jjvj",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Khund]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "1zNAfyxY"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Shamed Before the Clans [Khund]\":{\"name\":\"Race: Shamed Before the Clans [Khund]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"1zNAfyxY\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"ohw7VXXF\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ff]le[ed]|[Cc]halleng|[Oo]ath|[Vv]ow|[Dd]uel|[Cc]oward|[Dd]efeat|[Hh]umili|[Ss]ham[ei]\"},{\"type\":\"story\",\"query\":\"Did the player just flee from a fair challenge, break a sworn oath, dodge a duel through cowardice, or suffer a public defeat or humiliation without fighting back? Tactical repositioning during an ongoing battle, refusing an obvious ambush trap, or private setbacks with no witnesses do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A bitter heat knots in the Khund's chest as witnesses murmur at the retreat or broken word—by Khundish blood-law, their name now carries Shamed Before the Clans.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"ohw7VXXF\"}]},\"Race: Shamed Before the Clans ends [Khund]\":{\"name\":\"Race: Shamed Before the Clans ends [Khund]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"ohw7VXXF\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Hh]onou?r|[Dd]efeat|[Vv]ictor|[Dd]uel|[Cc]halleng|[Oo]ath|[Vv]ow|[Cc]ourag|[Tt]riumph\"},{\"type\":\"story\",\"query\":\"Did the player just wash away their dishonor by defeating a formidable foe in direct combat, answering a personal duel or challenge with courage, or upholding a sworn oath under mortal fire? Beating helpless bystanders, boasting without fighting, or winning through deceit alone does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Blood and triumph settle the debt; witnesses lower their eyes in grudging respect as Khundish honor is restored, ending Shamed Before the Clans.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"ohw7VXXF\"}]},\"Race: offer The Iron Tithe [Khund]\":{\"name\":\"Race: offer The Iron Tithe [Khund]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"1zNAfyxY\"},{\"type\":\"quest-status\",\"questId\":\"m8PpaH2i\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":6},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":60}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Right now in this scene, a harsh Khundish war-horn cracks over the player's comms—a Khundish Warlord is press-ganging kin at Thanagar Orbit for a punitive raid on a Thanagarian supply depot. Seconds later, a Green Lantern projection cuts in with reconnaissance proving a Viltrumite scout squadron set the depot as an ambush to bleed both empires. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"m8PpaH2i\"}]},\"Race: offer Price of a Scar [Khund]\":{\"name\":\"Race: offer Price of a Scar [Khund]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"1zNAfyxY\"},{\"type\":\"quest-status\",\"questId\":\"6MlxUPNo\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":3},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":30},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Right now in this scene, a scarred Khundish ex-gladiator from Sakaar drops a notched blade at the player's boots and invokes blood-law: tonight he hunts an old rival guarding a civilian refugee camp in Los Angeles, and kin must stand witness or intervene before local heroes descend on the clash. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"6MlxUPNo\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Khund]\"];\n  log('[RACE] loaded ' + n + ' for Khund');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 999
+      }
+    }
+  }
+}

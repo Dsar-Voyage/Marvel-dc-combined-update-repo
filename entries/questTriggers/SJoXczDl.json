@@ -1,0 +1,27 @@
+{
+  "SJoXczDl": {
+    "id": "SJoXczDl",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the Kree genetic black-site in Madripoor been raided, destroyed, or handed over to a faction of the player's choice? Refusing the broker and walking away without acting on the black-site does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "FF3x4MD2"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 501
+      }
+    }
+  }
+}

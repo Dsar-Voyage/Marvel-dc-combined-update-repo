@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Memory Reintegration",
-        "bonus": 13,
-        "cooldown": 18,
-        "description": "Merge a duplicate's experiences back into the primary continuity, including useful knowledge and emotional consequences.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You fold a scouting duplicate's real body and lived memories back into yourself, absorbing every sight and consequence they endured. Effect: Reveals hidden enemies, a weakness, or the way through.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Self-Duplication"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

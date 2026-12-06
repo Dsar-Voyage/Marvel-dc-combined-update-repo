@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Infernal Chains",
-        "bonus": 15,
-        "cooldown": 18,
-        "description": "Conjure binding hell-forged restraints that punish movement, drag at the will, and make escape feel costly.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "Blackened iron links erupt from a scorched circle to coil around a foe, tightening with the weight of an unpaid pact. Effect: Pins and restrains one target until it breaks free.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Demonic Sorcery"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "sorcery"
           }
         ]
       },

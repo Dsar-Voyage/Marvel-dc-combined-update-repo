@@ -1,0 +1,27 @@
+{
+  "2Ik1-ozq": {
+    "id": "2Ik1-ozq",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player investigated the Uru smuggling charge and rendered a final verdict to protect, extradite, or banish the Dark Elf scholar, settling the Broxton council dispute? Refusing Valkyrie's summons or leaving the case undecided does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "-QwA_Oyh"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 441
+      }
+    }
+  }
+}

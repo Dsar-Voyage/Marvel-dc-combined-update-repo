@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Unyielding Stand",
-        "bonus": 10,
-        "cooldown": 22,
-        "description": "Remain active through extreme pain and blood loss for one final objective before collapse or recovery becomes necessary.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You plant your ageless frame between danger and those beside you, taking a brutal impact through sheer grit and pain tolerance. Effect: Shields you or one ally against the next attack.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Immortal Physiology"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "durability"
           }
         ]
       },

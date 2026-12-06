@@ -1,0 +1,30 @@
+{
+  "3wV1fKHx": {
+    "id": "3wV1fKHx",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Viltrumite-Human Hybrid]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Viltrumite-Human Hybrid"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Adrenal Crash [Viltrumite-Human Hybrid]\":{\"name\":\"Race: Adrenal Crash [Viltrumite-Human Hybrid]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"Viltrumite-Human Hybrid\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"pyO4p2sf\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Aa]drenal|[Ss]urg|[Ll]imit|[Ee]xhaust|[Rr]ag[ei]|[Ff]ur[iy]|[Dd]esper|[Oo]verex|[Ss]train\"},{\"type\":\"story\",\"query\":\"Did the player use an Adrenal Surge or repeatedly push past their physical limits in combat or crisis through raw rage, fear, or desperation to protect someone, exhausting their human adrenaline reserves? Routine fighting, calm effort, or mild anger without overexertion does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The desperate rush ebbs out of your veins in a cold wave. Your hands tremble and your breath turns ragged as your human biology collects the debt for pushing alien muscle too far.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"pyO4p2sf\"}]},\"Race: Adrenal Crash ends [Viltrumite-Human Hybrid]\":{\"name\":\"Race: Adrenal Crash ends [Viltrumite-Human Hybrid]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"pyO4p2sf\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Rr]est|[Ss]le[ep]|[Mm]eal|[Ff]ood|[Mm]edic|[Hh]eal|[Qq]uiet|[Dd]owntim|[Mm]orn|[Dd]inner\"},{\"type\":\"story\",\"query\":\"Has the player safely rested out of combat, eaten and received medical care, spent quiet recovery downtime with civilian ties, or slept into a new day after the fight ended? Catching a brief breath mid-battle or pushing on without real rest does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Warmth steadies in your limbs as your pulse evens out. Rest and food have restored your human reserves, clearing the fog from your head.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"pyO4p2sf\"}]},\"Race: offer The Pentagon Dossier [Viltrumite-Human Hybrid]\":{\"name\":\"Race: offer The Pentagon Dossier [Viltrumite-Human Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"Viltrumite-Human Hybrid\"},{\"type\":\"quest-status\",\"questId\":\"RI1CDewK\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":60}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A sharp teleporter flash drops Cecil Stedman into the scene holding a sealed dossier with your name on it. He warns that the GDA and S.H.I.E.L.D. have flagged your hybrid Viltrumite signature and know who you care about, then invites you to GDA Headquarters — Pentagon Complex to discuss protection and oversight. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"RI1CDewK\"}]},\"Race: offer Claim of the Bloodline [Viltrumite-Human Hybrid]\":{\"name\":\"Race: offer Claim of the Bloodline [Viltrumite-Human Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"Viltrumite-Human Hybrid\"},{\"type\":\"quest-status\",\"questId\":\"Zjau3mFD\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":8},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":150}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: An unmarked orbital pod drops a Viltrumite comm-spike at your feet bearing General Kregg's seal. A covert imperial courier transmits coordinates on The Moon for a private meeting tonight, offering imperial training and anti-sonic protection in exchange for intel on Earth's metahumans. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"Zjau3mFD\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Viltrumite-Human Hybrid]\"];\n  log('[RACE] loaded ' + n + ' for Viltrumite-Human Hybrid');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1022
+      }
+    }
+  }
+}

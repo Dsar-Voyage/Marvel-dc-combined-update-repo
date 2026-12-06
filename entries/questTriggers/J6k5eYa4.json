@@ -1,0 +1,27 @@
+{
+  "J6k5eYa4": {
+    "id": "J6k5eYa4",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player resolved the standoff with the mutant hunter and Coalition scout by proving they are non-hostile, deceiving them into clearing the sector, or neutralizing the squad? Merely fleeing temporarily or ignoring their ultimatum does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "oZpBpwLZ"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 449
+      }
+    }
+  }
+}

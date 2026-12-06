@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Barrier Construct",
-        "bonus": 15,
-        "cooldown": 16,
-        "description": "Form a sturdy hard-light defense that can intercept gunfire, absorb a heavy strike, shield allies, block movement, or hold a firing line for a short time.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You project a gleaming emerald dome or buckler around yourself or a teammate, ringing like tempered glass as it locks into place. Effect: Shields you or one ally, blocking or greatly reducing the next attack while draining ring focus.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Green Lantern Bearer"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "resolve"
           }
         ]
       },

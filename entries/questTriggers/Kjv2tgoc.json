@@ -1,0 +1,27 @@
+{
+  "Kjv2tgoc": {
+    "id": "Kjv2tgoc",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player reached the downed shuttle near Amnesty Bay and resolved the Kree hunter's pursuit by smuggling the refugees, neutralizing the operative, or forcing an official standoff? Ignoring the distress call does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "TMx2BTIE"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 525
+      }
+    }
+  }
+}

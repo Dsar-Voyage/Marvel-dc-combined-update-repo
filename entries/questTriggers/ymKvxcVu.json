@@ -1,0 +1,27 @@
+{
+  "ymKvxcVu": {
+    "id": "ymKvxcVu",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Did the player confront or evade the GDA retrieval handler and make a decisive, lasting choice about their command chip—negotiating terms with Cecil Stedman, breaking free, or attempting extraction? Simply hearing the broadcast or ignoring the handler without resolving the confrontation does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "QoF-_bQQ"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 516
+      }
+    }
+  }
+}

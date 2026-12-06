@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Red Tempest",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Detonate your rage into a fast-moving storm of red force that mauls the area around you and rewards total commitment to violence. Damage type: fire.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "Abandoning all strategy, you detonate your ring's rage into a howling storm of arterial fire that mauls everyone nearby and bowls them off their feet. Effect: Hits every enemy in the area and knocks down the group. Damage type: fire.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

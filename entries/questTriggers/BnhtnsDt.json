@@ -1,0 +1,27 @@
+{
+  "BnhtnsDt": {
+    "id": "BnhtnsDt",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Did the player confront both the Coalition's genetic study request and the Viltrumite bloodline patrol, conclusively choosing to ally with Talescria, face the imperial trial by combat, or turn the two factions against each other to break free? Merely receiving the signals or ignoring both summonses does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "NRtN6RkA"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 543
+      }
+    }
+  }
+}

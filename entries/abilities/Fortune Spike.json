@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Fortune Spike",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Draw an unusually favorable turn of events into the scene, letting your next move land cleaner, farther, or harder than it reasonably should.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You pull an improbable streak of timing into the scene, exposing a freak structural flaw in a seal, shield, or lock before luck snaps back. Effect: Breaks a defense such as a barrier, force field, or locked thing.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Probability Weaving"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

@@ -1,4 +1,4 @@
-# itemTypes: 302 entries (12.03)
+# itemTypes: 319 entries (12.06)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -166,6 +166,23 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Muramasa Blade | `Muramasa Blade` | [Muramasa Blade.json](<Muramasa Blade.json>) |
 | Mutant Academy Uniform | `Mutant Academy Uniform` | [Mutant Academy Uniform.json](<Mutant Academy Uniform.json>) |
 | Mystic Reagents | `Mystic Reagents` | [Mystic Reagents.json](<Mystic Reagents.json>) |
+| Natural Strength: Amazon | `kmSQ4CBE` | [kmSQ4CBE.json](<kmSQ4CBE.json>) |
+| Natural Strength: Asgardian | `Ondk-ons` | [Ondk-ons.json](<Ondk-ons.json>) |
+| Natural Strength: Atlantean | `KutDFdrs` | [KutDFdrs.json](<KutDFdrs.json>) |
+| Natural Strength: Czarnian | `z4gEqvr1` | [z4gEqvr1.json](<z4gEqvr1.json>) |
+| Natural Strength: Daxamite | `zHd-Cnnq` | [zHd-Cnnq.json](<zHd-Cnnq.json>) |
+| Natural Strength: Frost Giant | `Z3xkurAL` | [Z3xkurAL.json](<Z3xkurAL.json>) |
+| Natural Strength: Gamma | `cYa5OM2e` | [cYa5OM2e.json](<cYa5OM2e.json>) |
+| Natural Strength: Half-Kryptonian | `5fF4l9Ad` | [5fF4l9Ad.json](<5fF4l9Ad.json>) |
+| Natural Strength: Kryptonian | `CwVCSZvK` | [CwVCSZvK.json](<CwVCSZvK.json>) |
+| Natural Strength: Living Stone | `VaOgqLjo` | [VaOgqLjo.json](<VaOgqLjo.json>) |
+| Natural Strength: Martian | `4gtc-p-K` | [4gtc-p-K.json](<4gtc-p-K.json>) |
+| Natural Strength: New God | `9oVIfzC6` | [9oVIfzC6.json](<9oVIfzC6.json>) |
+| Natural Strength: Reaniman | `5gDZ9w5M` | [5gDZ9w5M.json](<5gDZ9w5M.json>) |
+| Natural Strength: Super Strength | `N2w-itbo` | [N2w-itbo.json](<N2w-itbo.json>) |
+| Natural Strength: Unopan | `TrrnWrKM` | [TrrnWrKM.json](<TrrnWrKM.json>) |
+| Natural Strength: Viltrumite | `Th1LPPQT` | [Th1LPPQT.json](<Th1LPPQT.json>) |
+| Natural Strength: Viltrumite Hybrid | `oycORbyY` | [oycORbyY.json](<oycORbyY.json>) |
 | Nega-Bands | `Nega-Bands` | [Nega-Bands.json](<Nega-Bands.json>) |
 | Noise-Canceling Earbuds | `Noise-Canceling Earbuds` | [Noise-Canceling Earbuds.json](<Noise-Canceling Earbuds.json>) |
 | Nokia 3310 | `Nokia 3310` | [Nokia 3310.json](<Nokia 3310.json>) |

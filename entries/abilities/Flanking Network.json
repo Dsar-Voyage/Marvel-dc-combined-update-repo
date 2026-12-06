@@ -4,14 +4,23 @@
     "components": {
       "Ability": {
         "name": "Flanking Network",
-        "bonus": 10,
-        "cooldown": 20,
-        "description": "Surround a target with independently moving duplicates who share timing and tactical intent.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "Splitting to your practical limit, you fan a synchronized ring of real duplicates across the zone to hammer foes from every blind spot. Effect: Hits every enemy in the area and disorients the group so their next attacks are badly off. Damage type: bludgeoning.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Self-Duplication"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

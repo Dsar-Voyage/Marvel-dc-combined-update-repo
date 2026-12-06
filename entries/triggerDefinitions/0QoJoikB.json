@@ -1,0 +1,30 @@
+{
+  "0QoJoikB": {
+    "id": "0QoJoikB",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Rannian]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "y2AHjIKH"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Revoked Zeta-Clearance [Rannian]\":{\"name\":\"Race: Revoked Zeta-Clearance [Rannian]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"y2AHjIKH\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"FcpsjdJH\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Rann|Ranagar|Sardath|Council|Zeta|Thanagar|[Ss]ummon|[Rr]efus|[Dd]ealer|[Rr]estrict\"},{\"type\":\"story\",\"query\":\"Did the player just ignore or defy a Rannian Science Council summons, refuse to aid Rannian citizens or allies in clear need, or hand restricted Zeta-technology to hostile factions like Thanagarians or arms dealers? Minor banter, polite postponement with intent to help, or using Zeta-tech safely for allies does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The player's Rannian wrist-relay chimes once and locks into flat amber. Ranagar's Science Council has suspended their field clearance, cutting off automated supply relays and Zeta-beam transit until they answer a summons or deliver major aid to Rann.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"FcpsjdJH\"}]},\"Race: Revoked Zeta-Clearance ends [Rannian]\":{\"name\":\"Race: Revoked Zeta-Clearance ends [Rannian]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"FcpsjdJH\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Rann|Ranagar|Sardath|Council|Zeta|[Tt]ransm|[Dd]iscov|[Ss]cien|[Tt]elemetr|[Rr]esearch\"},{\"type\":\"story\",\"query\":\"Did the player just complete a task for Sardath or the Rannian Science Council, or transmit major scientific discoveries or strategic aid to Ranagar? Mere promises, casual conversation, or trivial telemetry without real effort or consequence does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The player's Rannian wrist-relay chimes bright teal as Ranagar restores their Science Council clearance, unlocking Zeta-uplink access and Rannian relays once more.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"FcpsjdJH\"}]},\"Race: offer The Zeta-Drift Anomaly [Rannian]\":{\"name\":\"Race: offer The Zeta-Drift Anomaly [Rannian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"y2AHjIKH\"},{\"type\":\"quest-status\",\"questId\":\"M2HPJMXs\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":40},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Right now, the player's Rannian relay catches a sharp Zeta-beam harmonic and an encrypted burst from Sardath on Rann. A rogue emitter near S.T.A.R. Labs in Metropolis is tearing micro-rifts as Earth scientists and covert Thanagarian scouts close in. Sardath urges the player to reclaim it for Rann, coordinate with S.T.A.R. Labs, or destroy it. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"M2HPJMXs\"}]},\"Race: offer The Borrowed Champion [Rannian]\":{\"name\":\"Race: offer The Borrowed Champion [Rannian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"y2AHjIKH\"},{\"type\":\"quest-status\",\"questId\":\"x7ZhIjLF\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":9},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":160}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Right now, an urgent Zeta-comm from Ranagar splits into two channels on the player's relay. Pro-champion Science Councilors summon them to Embassy Halo to recruit an Earthborn hero against Thanagarian raiders, while traditionalist Rannian engineers urge them to hold the perimeter themselves. Both demand a decision before the Thanagarian probe arrives. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"x7ZhIjLF\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Rannian]\"];\n  log('[RACE] loaded ' + n + ' for Rannian');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1009
+      }
+    }
+  }
+}

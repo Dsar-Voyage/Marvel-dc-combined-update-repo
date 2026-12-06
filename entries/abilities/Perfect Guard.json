@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Perfect Guard",
-        "bonus": 10,
-        "cooldown": 16,
-        "description": "Meet an incoming strike with exact timing and expert structure, turning defense into a momentum shift of your own.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You read an incoming close-quarters blow, catch its line on your guard, and snap a counter-cut straight off the deflection. Effect: Turns an attack back on its maker when they strike within melee reach. Damage type: slashing.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Martial Weapon Master"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "melee"
           }
         ]
       },

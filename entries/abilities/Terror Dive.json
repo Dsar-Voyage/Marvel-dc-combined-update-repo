@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Terror Dive",
-        "bonus": 11,
-        "cooldown": 18,
-        "description": "Launch yourself or a crushing yellow construct into the fight with fear-fed momentum meant to break nerve as much as bone. Damage type: force.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You hurl yourself inside a monstrous yellow construct like a living comet, slamming down to scatter enemies before you. Effect: Knocks back or knocks down a group in your path, blunted by fearless resolve or Green light. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Yellow Ring Bearer"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "intimidation"
           }
         ]
       },

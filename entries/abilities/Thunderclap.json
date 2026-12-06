@@ -4,14 +4,23 @@
     "components": {
       "Ability": {
         "name": "Thunderclap",
-        "bonus": 10,
-        "cooldown": 20,
-        "description": "Bring both hands together with explosive force to create a broad concussive wave that disrupts balance, projectiles, and fragile structures. Damage type: force.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You drive both palms together in an ear-splitting clap that blasts outward in a rolling concussive wave of dust and shattered pavement. Effect: Hits every enemy in the area and knocks them back or down, risking severe collateral damage. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Gamma-Enhanced Physiology"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

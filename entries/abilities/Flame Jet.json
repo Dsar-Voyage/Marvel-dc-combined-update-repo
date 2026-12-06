@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Flame Jet",
-        "bonus": 14,
-        "cooldown": 16,
-        "description": "Drive a stream of fire across the field to force movement, punish clustering, or scorch a line through cover. Damage type: fire.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You sweep a roaring stream of fire across a lane, superheating the air and chewing through oxygen in tight rooms while dousing rain cuts its reach short. Effect: Hits every enemy in a line. Damage type: fire.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Fire Control"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Barrier Weave",
-        "bonus": 15,
-        "cooldown": 18,
-        "description": "Shape layered arcane force into a sturdier defensive barrier that can hold a chokepoint, shield allies, or absorb a dangerous strike.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You interlock spinning mandalas of structured light across a lane, burning steady focus to raise a load-bearing ward that strains against cold iron. Effect: Controls the field with an arcane barrier that blocks or channels enemies.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Arcane Sorcery"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "sorcery"
           }
         ]
       },

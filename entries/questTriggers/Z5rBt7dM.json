@@ -1,0 +1,27 @@
+{
+  "Z5rBt7dM": {
+    "id": "Z5rBt7dM",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the Kree Hybrid resolved the Kree reclamation squad's claim by registering with Hala, stealing their lineage dossier and escaping, or defeating the squad? Ignoring their initial approach or walking away without confronting or ending their pursuit does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "KedLMoni"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 500
+      }
+    }
+  }
+}

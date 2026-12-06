@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Chaos Counterspell",
-        "bonus": 10,
-        "cooldown": 20,
-        "description": "Catch hostile magic in a destabilizing hex and redirect part of its structure back into harmless disorder.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You catch an incoming blow or spell in a whirling crimson hex, unraveling its stability and snapping its momentum straight back unless strong wards resist. Effect: Turns an attack back on its maker.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Chaos Hexcraft"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "sorcery"
           }
         ]
       },

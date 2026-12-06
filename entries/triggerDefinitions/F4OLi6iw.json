@@ -1,0 +1,30 @@
+{
+  "F4OLi6iw": {
+    "id": "F4OLi6iw",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Tamaranean]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "GtqFjz4n"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: offer Citadel Bounty on Earth [Tamaranean]\":{\"name\":\"Race: offer Citadel Bounty on Earth [Tamaranean]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"GtqFjz4n\"},{\"type\":\"quest-status\",\"questId\":\"Jrh-_k6C\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":6},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":70},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: In the current scene, a wounded alien courier stumbles out of cover and presses a cracked Vega holo-disk into the player's hands before collapsing. Its projection flashes their Tamaranean energy signature alongside a Gordanian slaver relay hidden in San Francisco, hinting that Komand'r's faction sold their coordinates. The courier begs them to act before the hunters close in. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"Jrh-_k6C\"}]},\"Race: offer Embers of the Royal House [Tamaranean]\":{\"name\":\"Race: offer Embers of the Royal House [Tamaranean]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"GtqFjz4n\"},{\"type\":\"quest-status\",\"questId\":\"435NWC3l\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":12},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":180},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater .+|The Cosmos|Tamaran|Oa|Xandar|Thanagar|jTlCbl_S|Spartax|VmMZkZa-)$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A golden Tamaranean war-skiff drops into view, having slipped past S.W.O.R.D. sensors. A royal herald loyal to Koriand'r's High Council rivals kneels before the player with a sealed summons to Tamaranean Palace, demanding they return as champion or hostage while a hidden Gordanian cipher glints beneath the wax. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"435NWC3l\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Tamaranean]\"];\n  log('[RACE] loaded ' + n + ' for Tamaranean');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1017
+      }
+    }
+  }
+}

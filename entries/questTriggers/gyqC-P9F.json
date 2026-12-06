@@ -1,0 +1,27 @@
+{
+  "gyqC-P9F": {
+    "id": "gyqC-P9F",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player resolved the confrontation between the Shi'ar defector and Deathbird's strike team in Madripoor and decided who gets the flight logs? Ignoring the chase or walking away unresolved does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "TcZNPfUx"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 523
+      }
+    }
+  }
+}

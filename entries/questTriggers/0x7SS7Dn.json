@@ -1,0 +1,27 @@
+{
+  "0x7SS7Dn": {
+    "id": "0x7SS7Dn",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player crossed through the gate to Krakoa, driven off the Orchis team to protect the gate, or destroyed the flower to stay unaligned? Merely talking to Xavier or walking away while the gate and Orchis team remain unresolved does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "uc1zdUO6"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 506
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "KewdIWm1": {
+    "id": "KewdIWm1",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player resolved the Tamaranean High Council's summons by pledging aid to Tamaran's defense, exposing the faction courting Citadel concessions, or formally rejecting royal authority? Simply ignoring the herald or leaving the dispute unresolved does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "435NWC3l"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 531
+      }
+    }
+  }
+}

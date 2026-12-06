@@ -1,0 +1,30 @@
+{
+  "nQpc8zEG": {
+    "id": "nQpc8zEG",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Green Martian]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "82sxvKC0"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: offer The White Choir [Green Martian]\":{\"name\":\"Race: offer The White Choir [Green Martian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"82sxvKC0\"},{\"type\":\"quest-status\",\"questId\":\"w2ZbRY2w\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":7},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":90}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Through the ambient hum of human minds, three cold, rehearsed voices brush your telepathy from Metropolis—civic philanthropists masking the unmistakable psychic cadence of White Martians hunting your kind. A quiet mental ping from J'onn J'onzz's frequency pulses at the edge of your thoughts if you want backup in Metropolis. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"w2ZbRY2w\"}]},\"Race: offer Ashes of Ma'aleca'andra [Green Martian]\":{\"name\":\"Race: offer Ashes of Ma'aleca'andra [Green Martian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"82sxvKC0\"},{\"type\":\"quest-status\",\"questId\":\"FCHS7uKN\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago)|The Cosmos|Mars)$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":13},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":225}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A grief-stricken telepathic chord washes across your mind from orbit. A S.W.O.R.D. probe returning from Mars has cracked open a Martian memory-vault now held in quarantine at The Peak, and Project Cadmus envoys are already requesting custody of its dormant psychic curse. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"FCHS7uKN\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Green Martian]\"];\n  log('[RACE] loaded ' + n + ' for Green Martian');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 990
+      }
+    }
+  }
+}

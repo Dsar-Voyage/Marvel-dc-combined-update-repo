@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Gravity Shear",
-        "bonus": 11,
-        "cooldown": 18,
-        "description": "Twist local force and mass balance just enough to drag, stagger, pin, or throw nearby enemies out of position.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You pull a brief harmonic of stellar mass through your conduit, twisting local gravity to wrench nearby foes off their footing. Effect: Knocks back or knocks down a group of enemies.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Cosmic Channel"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

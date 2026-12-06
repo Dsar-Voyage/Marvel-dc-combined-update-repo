@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Starbolt Ignition",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Merge starbolt spectrum with fire control into solar-thermal output. Starbolt charge and combustion reinforce each other into flame that burns hotter and sticks harder than fire control alone. Ordinary fire-dampening underperforms because the solar charge component bypasses it. Costs from both reserves per use; depleting either drops the merged output immediately.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You fuse blazing Tamaranean ultraviolet starbolts into roaring controlled flames, firing a white-hot solar lance that melts straight through heavy cover. Effect: Hits hard and ignores armor, cover or shields. Damage type: fire.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Fire Control"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "power_control"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

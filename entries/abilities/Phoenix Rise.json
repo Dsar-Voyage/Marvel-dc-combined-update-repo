@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Phoenix Rise",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Explode outward in a larger bloom of fire that can clear space, punish swarms, or turn desperation into immediate pressure.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You release your restraint in a blinding bloom of wildfire that erupts outward, risking smoke and collateral damage as the sudden blast clears the space around you. Effect: Hits every enemy in the area and knocks the group back. Damage type: fire.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

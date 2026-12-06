@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Conflagration Wave",
-        "bonus": 12,
-        "cooldown": 18,
-        "description": "Release a sweeping wave of cosmic fire across a wide area - devastating, hard to contain, and likely to cause real collateral damage. Damage type: cosmic.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You let the Phoenix roar out in blinding raptor wings of stellar fire, sweeping the field in searing light that strains your grip on the bond. Effect: Hits every enemy in the area and breaks a defense such as a barrier or force field. Damage type: cosmic.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

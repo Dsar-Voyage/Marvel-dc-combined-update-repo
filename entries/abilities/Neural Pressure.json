@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Neural Pressure",
-        "bonus": 9,
-        "cooldown": 20,
-        "description": "Apply focused collective pressure to distract or stagger a resistant NPC mind without automatic control.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You focus the hive's collective psychic weight onto one mind in a jarring wave of neural static that never forces permanent control. Effect: Stuns or staggers one target so it loses its next action. Damage type: psychic.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Sequid Hive-Mind"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "psionics"
           }
         ]
       },

@@ -5,6 +5,56 @@ Each published update lists the sections and entries it changed, so you can copy
 
 ---
 
+## 12.06 — The RPG Update (2026-12-06)
+
+Powers that grow, races that matter, and a cast that acts like itself: every powerset is a four-step ladder, every
+race has its own abilities, a living state and two hidden quests, and all named characters got a living rewrite.
+Machine list: [`releases/12.06.changes.md`](releases/12.06.changes.md).
+
+**What changed and why**
+- **Powers that grow** (`abilities`: +95 -401 ~492; `traits`): all 80 powersets became a 4-step ladder (320 steps).
+  Step 1 comes with the powerset; steps 2-4 open when that power's skill reaches 15, 30 and 45 (step 4 also needs
+  level 20). Bonuses rise with the step (15, 20, 25, 32) and so do cooldowns. Every ability ends with one concrete
+  `Effect:` line that the narrator applies on a success (`aiInstructions`: `generateActionInfo` reads it).
+- **Combos that matter** (`abilities`): 121 combos (70 powerset + powerset, 30 race + powerset, 21 discipline +
+  powerset) unlock at level 10 and do something neither half can. They replace 364 small flavor combos, which is
+  why the ability count fell from 1,154 to 848.
+- **Natural Strength** (`itemTypes`: 17 new `Natural Strength: <race or power>` accessories; `traits`: starting items):
+  super-strong races and powers start with an item that raises the damage of every blow, +4 for Kryptonian and
+  Daxamite, +3 for Viltrumite, Asgardian, New God, Unopan, Super Strength and Gamma, +2 for the other strong races
+  and hybrids. It is the character's own body, auto-equipped into a free accessory slot. Thanks NoahPologies and
+  Creshosk.
+- **Your race matters** (`abilities`: 146 race abilities; `traits`: +55 race states; `quests`: +110;
+  `triggerDefinitions`: 55 new `Race: load [<race>]` loaders, the `Power: ... onset/recovery` pairs): each of the 55
+  races has a living state the story can tip you into and out of (Kryptonian Solar Depleted, Atlantean Parched,
+  Mutant Flagged X-Gene, Amazon Oath-Shadowed and 51 more), and two race-only quests.
+- **A cast that feels alive** (`npcs`: ~731): every personality line kept in meaning and order but written as
+  behavior, plus a `Bonds:` line (stranger, friend, devoted; villains bond their own way). Relationships play at
+  their stage and by that line (`aiInstructions`: `generateStory`, `generateDialogue`); people keep secrets, bets,
+  loans and promises exact (`summarization`).
+- **Sharper narration** (`narratorStyle`, `aiInstructions`: `generateStory`): a prose pass that won blind
+  side-by-side games against the old narrator; a greeting stays a greeting, and an NPC's question to the player
+  character can end the turn.
+- **You start where you wrote** (`aiInstructions`: `generateInitialStart`; `triggerDefinitions`: `Setup: opening
+  place`, `Setup: cleanup`; `storyStarts`: Write Your Own): a Write Your Own start opens in the place it names, even
+  with a Random starting location, districts, landmarks and LexCorp / Oscorp / Wayne Enterprises included. A stray
+  phrase ("test pilot", "the moon") can no longer move the party to a hidden place.
+- **A place of your own** (`areas`: Hell's Kitchen Walk-Ups, Burnley Apartments, Eastside Apartments;
+  `locations`: New York City, Gotham City, Los Angeles; `triggerDefinitions`: `Travel: go home [<city>]`): "go home"
+  in those cities before you have a base leads to a rented flat, never another family's home.
+- **The clock keeps the date** (`triggerDefinitions`: `Clock: Night Catch-up`, `Clock: Time Line`, `Clock: Time Cue`,
+  `Clock: opening time`): a closing line dated tomorrow before midnight is the narrator's slip and no longer moves
+  the day (a calendar day was lost); Russian and 24-hour time lines are read. Thanks Nich1b0tsu.
+- **Images:** none changed.
+
+**What to copy**
+
+Start a new game: this update replaces most abilities, adds race states, quests and loaders, and rewrites the cast.
+For a running save, turn on **Game → Advanced → "Auto-update world settings"** to pick up the narrator rules and text;
+abilities, traits, quests and triggers don't update that way (see the UPDATE_GUIDE).
+
+---
+
 ## 12.03 — Fights That Fight Back (2026-12-03)
 
 Smarter fights, calmer conversations, a world clock that keeps up with the story, and the world moved onto Voyage's

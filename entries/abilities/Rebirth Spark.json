@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Rebirth Spark",
-        "bonus": 10,
-        "cooldown": 20,
-        "description": "Draw on the Force regenerative spark to knit wounds, shake off near-defeat, and pull yourself back from the edge of collapse.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "Wings of golden fire briefly flare across your shoulders as you draw on the Force's spark of renewal, knitting torn flesh while resisting its appetite. Effect: Heals you or one ally, returning health now.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Phoenix Force"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

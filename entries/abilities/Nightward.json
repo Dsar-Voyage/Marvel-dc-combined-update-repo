@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Nightward",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Anchor spellwork into shadow itself: wards that activate in darkness, binding spells that require light to break, or rituals that run inside concealed space with no visible casting tell. The magic is present and functional but appears to be nothing. Costs more to maintain in environments where light levels keep disrupting the shadow anchor the spell is built into.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You weave invisible arcane sigils into pooling shadows, snapping dark chains around a foe while sealing the room's lanes. Effect: Pins one target until it breaks free and controls the field.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Arcane Sorcery"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "sorcery"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

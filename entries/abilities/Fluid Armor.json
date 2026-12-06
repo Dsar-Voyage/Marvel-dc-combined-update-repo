@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Fluid Armor",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Density Control handles how solid your form is; Shapeshifting handles what your form is. Combined, shape and density shift simultaneously — reforming around incoming strikes while becoming more resilient at the exact point of impact, or becoming light and malleable enough to slip through a grapple while retaining sufficient mass to still generate force. Neither system alone creates this adaptive loop: density change without form change is a binary toggle, and shape change without density change still takes the full hit. Concentrating both transformation systems simultaneously taxes willpower significantly and cannot be sustained indefinitely.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You ripple like liquid around an incoming strike and spike to diamond density mid-impact, rebounding the attacker's own force back. Effect: Shields you and turns an attack back on its maker.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Shapeshifting"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "power_control"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

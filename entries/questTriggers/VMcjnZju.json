@@ -1,0 +1,27 @@
+{
+  "VMcjnZju": {
+    "id": "VMcjnZju",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Did the player answer General Kregg's envoy's ultimatum by surviving the imperial proving trial, driving the envoy off alone or alongside Earth's young heroes, or outmaneuvering them through their own prejudice? Merely retreating from the initial confrontation or ignoring the deadline does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "GfyYIt54"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 545
+      }
+    }
+  }
+}

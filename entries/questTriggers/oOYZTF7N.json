@@ -1,0 +1,27 @@
+{
+  "oOYZTF7N": {
+    "id": "oOYZTF7N",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player resolved the Washington, D.C. Skrull cell's fate by purging them for Hala, turning them over to Earth intelligence, or securing their escape from Kree pursuit? Ignoring the beacon, walking away, or scouting the site without resolving their fate does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "3OSCdFuD"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 498
+      }
+    }
+  }
+}

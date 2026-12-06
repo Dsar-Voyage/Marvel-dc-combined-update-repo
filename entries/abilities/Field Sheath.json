@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Field Sheath",
-        "bonus": 14,
-        "cooldown": 16,
-        "description": "Wrap yourself in a shifting magnetic field that blunts fragments, skews metal attacks, and reinforces your footing.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You wrap yourself or an ally in a humming magnetic field that skews gunfire and shrapnel aside. Effect: Shields you or one ally so the next attack is blocked or greatly reduced, though nonmetallic or arcane blows bypass it.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Magnetic Control"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

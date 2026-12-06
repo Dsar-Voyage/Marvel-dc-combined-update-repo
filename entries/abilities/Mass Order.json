@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Mass Order",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Project command across multiple targets at once, forcing a crowd, squad, or firing line to freeze, pivot, or lose initiative together.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You rasp out a thunderous command across the room, the sonic weight driving every hearing foe to their knees while deaf ears stay untouched. Effect: Hits every enemy in the area and knocks the group down. Damage type: sonic.",
         "requirements": [
           {
             "type": "trait",
@@ -17,6 +17,10 @@
             "type": "skill",
             "amount": 45,
             "variable": "leadership"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

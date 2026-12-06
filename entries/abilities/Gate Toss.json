@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Gate Toss",
-        "bonus": 14,
-        "cooldown": 16,
-        "description": "Use a portal edge to redirect a thrown object, attack line, or moving target from one angle into another. Damage type: force.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You snap a tight spatial rim across an incoming strike or projectile, venting its momentum straight out of a twin tear aimed at the attacker. Effect: Turns an attack back on its maker. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Portal Walking"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

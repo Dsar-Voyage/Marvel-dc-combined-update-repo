@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Plague of Conscience",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Flood targets with guilt and dread, breaking nerve and will across an area.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You unleash an Old Testament wave of spectral dread and searing verdict that forces sinners to their knees while your conscience fights for restraint. Effect: Hits every enemy in the area and knocks them down, sparing the innocent. Damage type: divine.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

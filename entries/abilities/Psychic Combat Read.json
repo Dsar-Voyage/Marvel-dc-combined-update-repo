@@ -4,24 +4,23 @@
     "components": {
       "Ability": {
         "name": "Psychic Combat Read",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Your psionic access to surface thought and unconscious motor signal gives you combat foreknowledge that no training alone produces. You do not just react — you respond to intent before it completes. The combination of mental access and martial training makes this a combat system, not just detection.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You skim an attacker's surface thoughts as their muscles twitch, slipping inside their telegraphed blow to redirect the strike back into them and rattle their guard. Effect: Turns an attack back on its maker and staggers one target so it loses its next action.",
         "requirements": [
-          {
-            "type": "trait",
-            "amount": 1,
-            "variable": "Psionics"
-          },
           {
             "type": "trait",
             "amount": 1,
             "variable": "Striking Arts"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "psionics"
+            "type": "trait",
+            "amount": 1,
+            "variable": "Psionics"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

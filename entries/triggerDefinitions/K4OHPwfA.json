@@ -1,0 +1,30 @@
+{
+  "K4OHPwfA": {
+    "id": "K4OHPwfA",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Human-Kryptonian Hybrid]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "KdxB50PA"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: offer The Cadmus File [Human-Kryptonian Hybrid]\":{\"name\":\"Race: offer The Cadmus File [Human-Kryptonian Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"KdxB50PA\"},{\"type\":\"quest-status\",\"questId\":\"64WVu0qs\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":100},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Two unmarked black SUVs pull up outside as a burner message from a Daily Planet reporter flashes on the player's phone: Project Cadmus just bought their Metropolis bloodwork, and LexCorp's cleaners are already closing in—meet on the nearest rooftop before either team grabs them. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"64WVu0qs\"}]},\"Race: offer Red Lamp Protocol [Human-Kryptonian Hybrid]\":{\"name\":\"Race: offer Red Lamp Protocol [Human-Kryptonian Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"KdxB50PA\"},{\"type\":\"quest-status\",\"questId\":\"swfZ6ask\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":9},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":240},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Air snaps apart in a blue teleport flash as gray-haired GDA director Cecil Stedman steps forward holding a lead-lined dossier, flanked by agents whose rifles hum with crimson red-sun emitters. He insists on a debriefing at GDA Headquarters over the player's lineage and offers protection in exchange for oversight. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"swfZ6ask\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Human-Kryptonian Hybrid]\"];\n  log('[RACE] loaded ' + n + ' for Human-Kryptonian Hybrid');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 995
+      }
+    }
+  }
+}

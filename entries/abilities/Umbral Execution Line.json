@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Umbral Execution Line",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Move a precise disabling or lethal line through supernatural shadow, preserving target selection and player intent rather than allowing darkness to attack indiscriminately. Damage type: slashing.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You dissolve into your target's own shadow and slash straight up from the dark along an unguarded seam, biting cleanly beneath heavy armor and wards. Effect: Ignores armor, cover or shields and hits hard. Damage type: shadow.",
         "requirements": [
           {
             "type": "trait",
@@ -17,6 +17,10 @@
             "type": "trait",
             "amount": 1,
             "variable": "Shadow Arts"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

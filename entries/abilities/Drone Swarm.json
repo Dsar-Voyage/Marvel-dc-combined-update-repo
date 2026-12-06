@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Drone Swarm",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Command a cluster of compact drones, turrets, or improvised helper machines to harry targets, scout angles, and turn preparation into battlefield control.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You loose a buzzing pack of welded micro-drones spitting arc pulses and strobe flares across the room, burning through your kit's reserve power. Effect: Hits every enemy in the area and disorients them so their next attacks are badly off. Damage type: lightning.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
-            "variable": "engineering"
+            "amount": 45,
+            "variable": "gadgeteering"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

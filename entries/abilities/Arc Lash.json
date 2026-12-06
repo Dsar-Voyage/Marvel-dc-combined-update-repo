@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Arc Lash",
-        "bonus": 14,
-        "cooldown": 16,
-        "description": "Shape projected energy into a flexible strike that can bend, rake, or tag targets more effectively than a straight blast. Damage type: force.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You bend projected energy into a whipping ribbon of light that snakes past barricades and guards, risking scorched collateral nearby. Effect: Ignores armor, cover, or shields against one target. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Energy Projection"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

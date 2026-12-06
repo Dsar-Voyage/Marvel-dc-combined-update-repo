@@ -1,0 +1,30 @@
+{
+  "fzX0LOAs": {
+    "id": "fzX0LOAs",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Inhuman]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "YuOlqsee"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Marked by the Genetic Council [Inhuman]\":{\"name\":\"Race: Marked by the Genetic Council [Inhuman]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"YuOlqsee\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"rwbFJved\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Inhuman|Attilan|Kree|Accuser|Royal|[Ee]nclav|[Cc]ollat|[Ee]xpos|[Cc]rowd|[Pp]ublic|Terrig\"},{\"type\":\"story\",\"query\":\"Did the player just cause major public collateral damage with Inhuman powers, expose a hidden Inhuman enclave or identity to outsiders, or openly defy an Attilan envoy, Royal Guard officer, or Kree Accuser? Discreet power use, private disagreements, or collateral harm caused solely by enemies does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A metallic Terrigen chime resonates in the Inhuman's marrow as an Attilan tracking pulse—or a fading Lockjaw teleportation flash nearby—confirms the Genetic Council has formally flagged them, applying Marked by the Genetic Council.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"rwbFJved\"}]},\"Race: Marked by the Genetic Council ends [Inhuman]\":{\"name\":\"Race: Marked by the Genetic Council ends [Inhuman]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"rwbFJved\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Attilan|Inhuman|Kree|Royal|[Ss]ummon|[Rr]estit|[Rr]escu|[Aa]rtifact|[Bb]eacon|[Ss]ever\"},{\"type\":\"story\",\"query\":\"Did the player just clear their standing by answering Attilan's summons, completing a rite of restitution or Royal Family directive, rescuing a displaced Inhuman, recovering a Kree genetic artifact, or severing the Kree tracking beacon? Mere promises or hiding without resolving the mark does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The sub-audible Terrigen chime falls silent as the Council's warrant clears or the Kree tracker dies, lifting Marked by the Genetic Council.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"rwbFJved\"}]},\"Race: offer Ashes of the Cloud [Inhuman]\":{\"name\":\"Race: offer Ashes of the Cloud [Inhuman]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"YuOlqsee\"},{\"type\":\"quest-status\",\"questId\":\"4aIvrd1b\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":45},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Right now in this scene, an Attilan courier carrying Medusa's royal seal reaches the player with urgent news—a pocket of violet Terrigen Mist has settled over New York City, raising cocoons as an X-Men strike team drops in to neutralize the cloud before mutants die. The envoy asks the Inhuman to step into New York City and settle the standoff. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"4aIvrd1b\"}]},\"Race: offer The Kree Ledger [Inhuman]\":{\"name\":\"Race: offer The Kree Ledger [Inhuman]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"YuOlqsee\"},{\"type\":\"quest-status\",\"questId\":\"afXTa3fG\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":10},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":225}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Right now in this scene, an ancient Kree pulse burns through the player's Terrigen bloodline as two conflicting messages arrive from Attilan: Gorgon warns that a Kree Accuser cruiser has awakened a buried Sentry vault beneath Attilan to draft Inhumans as weapons, while Maximus whispers an offer to turn the vault's power outward for Inhuman freedom. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"afXTa3fG\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Inhuman]\"];\n  log('[RACE] loaded ' + n + ' for Inhuman');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 997
+      }
+    }
+  }
+}

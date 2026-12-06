@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Tech Jacket Armor",
-        "bonus": 14,
-        "cooldown": 16,
-        "description": "Deploy the bonded Geldarian suit for strength assistance, armor, sensors, and combat support.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "Living metallic plates thicken and lock along the impact vector, humming with alien energy to brace you or a nearby ally against a heavy blow. Effect: Shields you or one ally so the next attack is blocked or greatly reduced.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Tech Jacket Bond"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "alien_technology"
           }
         ]
       },

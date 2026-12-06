@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Ghost Shell",
-        "bonus": 13,
-        "cooldown": 18,
-        "description": "Partially phase your body to reduce incoming physical impact and kinetic force damage for one exchange. The partial state does not negate energy, psychic, magical, or electrical attacks — those categories hit normally through the phase.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You drop partially out of phase as a physical strike arrives, letting blades, punches, or bullets slip mostly past while energy and magic still threaten you. Effect: Shields you against the next physical attack.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Intangibility"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

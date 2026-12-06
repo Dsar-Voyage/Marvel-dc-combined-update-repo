@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Adrenal Overdrive",
-        "bonus": 15,
-        "cooldown": 18,
-        "description": "Force your enhanced conditioning into a short burst of power, speed, and impact that can swing a close exchange.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "Forcing your peak conditioning into a sharp burst of leverage and speed, you execute a fight-ending throw or counterstrike that taxes your stamina afterward. Effect: Stuns one target so it loses its next action. Damage type: bludgeoning.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Super-Soldier Training"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "tactics"
           }
         ]
       },

@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Infernal Binding",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Two magical traditions that should not complement each other — ordered arcane law and chaos-adjacent demonic force — used together to trap something at their intersection. The binding is stronger than either tradition alone because it uses both frameworks simultaneously. Very hard to break from inside.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "Ordered runes lock together with searing hellfire chains, shattering protective wards and trussing your target in blazing iron. Effect: Breaks a defense and pins one target until it breaks free. Damage type: fire.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Demonic Sorcery"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "sorcery"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

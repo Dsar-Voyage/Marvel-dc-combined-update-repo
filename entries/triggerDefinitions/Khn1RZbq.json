@@ -1,0 +1,30 @@
+{
+  "Khn1RZbq": {
+    "id": "Khn1RZbq",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Synthetic Being]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "3cEdDE3J"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Degraded Subsystems [Synthetic Being]\":{\"name\":\"Race: Degraded Subsystems [Synthetic Being]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"3cEdDE3J\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"lxB2OC1r\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"EMP|[Ee]lectr|[Ll]ightn|[Cc]hassis|[Ss]truct|[Cc]ircuit|[Mm]alf|[Dd]ays|[Cc]harg|[Dd]rain\"},{\"type\":\"story\",\"query\":\"Did the Synthetic Being character just take electromagnetic pulse or lightning damage, suffer severe structural impacts leaving their chassis critically damaged, or go three full days without a power recharge or maintenance cycle? Minor scuffs, routine energy expenditure, or normal rest do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A crisp chime pings inside the character's head as a relay pops behind their shoulder plating: structural integrity is below threshold, non-essential actuators throttle down, and internal diagnostics flag a mandatory repair cycle.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"lxB2OC1r\"}]},\"Race: Degraded Subsystems ends [Synthetic Being]\":{\"name\":\"Race: Degraded Subsystems ends [Synthetic Being]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"lxB2OC1r\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Rr]epair|[Cc]hassis|[Tt]ool|[Ee]ngin|[Cc]harg|[Pp]ower|[Dd]iagnos|[Mm]ainten|[Ww]eld\"},{\"type\":\"story\",\"query\":\"Did the player character just complete repairs on their synthetic chassis using proper tools or an engineer's help, or finish a full high-capacity power-core diagnostic recharge? Biological medical aid, brief field patches without tools, or interrupted attempts do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Fault logs clear to green as the last patched relay clicks online; full power flows through the character's actuators, restoring nominal chassis diagnostics.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"lxB2OC1r\"}]},\"Race: offer Property or Person [Synthetic Being]\":{\"name\":\"Race: offer Property or Person [Synthetic Being]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"3cEdDE3J\"},{\"type\":\"quest-status\",\"questId\":\"I3IW6MIb\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":40}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: An encrypted summons pings the character's comms from a federal tribunal in Washington, D.C.: citing Ultron and Amazo, A.R.G.U.S. and Cecil Stedman's G.D.A. claim them as unregistered hardware. Moments later, S.T.A.R. Labs ethicist Dr. Miriam Vance sends a separate channel offering to sponsor their legal defense for personhood if they show up or counter-file. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"I3IW6MIb\"}]},\"Race: offer Ghost in the Firmware [Synthetic Being]\":{\"name\":\"Race: offer Ghost in the Firmware [Synthetic Being]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"3cEdDE3J\"},{\"type\":\"quest-status\",\"questId\":\"FV5RRAO3\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":8},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":75}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A faint diagnostic ping matching the character's own boot-code echoes across their internal receiver. Tracing the handshake reveals a half-awakened synthetic prototype repeating an unfinished consciousness test from a shuttered A.I.M. and T.O. Morrow cold-storage vault on A.I.M. Atlantic Research Island—just as A.I.M. recovery transports vector toward the site. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"FV5RRAO3\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Synthetic Being]\"];\n  log('[RACE] loaded ' + n + ' for Synthetic Being');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1016
+      }
+    }
+  }
+}

@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Crushing Grip",
-        "bonus": 9,
-        "cooldown": 18,
-        "description": "Apply controlled stone strength to restrain, break armor, or deform durable objects.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You clamp immense mineralized hands onto an opponent, using raw stone weight and relentless leverage to lock them in place. Effect: Pins one target until it breaks free.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Living Stone Physiology"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "durability"
           }
         ]
       },

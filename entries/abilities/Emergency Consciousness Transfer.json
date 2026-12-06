@@ -4,14 +4,23 @@
     "components": {
       "Ability": {
         "name": "Emergency Consciousness Transfer",
-        "bonus": 14,
-        "cooldown": 22,
-        "description": "Move the controlling identity from a failing shell to a prepared backup path when infrastructure and time permit.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "As danger closes in, you shunt your command feed across an intact relay into a staged backup shell, letting the abandoned body absorb the blow while trauma lingers. Effect: Moves you instantly to escape or reposition and shields you so the next attack is blocked or greatly reduced.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Synthetic Body Network"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "hacking"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

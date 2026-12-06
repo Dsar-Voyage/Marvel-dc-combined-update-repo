@@ -1,0 +1,27 @@
+{
+  "9RkMdT_Q": {
+    "id": "9RkMdT_Q",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Did the player infiltrate or confront Project Cadmus and resolve the leaked genetic scan by purging the files, extracting the whistleblower with the data, or turning the research to their own ends? Merely reading the burner message, ignoring the warning, or fleeing without addressing the Cadmus scan does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "h5ImqLtc"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 542
+      }
+    }
+  }
+}

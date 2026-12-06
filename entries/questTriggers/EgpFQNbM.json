@@ -1,0 +1,27 @@
+{
+  "EgpFQNbM": {
+    "id": "EgpFQNbM",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player met the Flaxan vanguard in Chicago and supplied real intelligence for the invasion, sabotaged or exposed their rift beacon, or persuaded their officer to stand down? Ignoring the radio chirp or walking away without resolving the cell's mission does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "OWJCkU9Z"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 470
+      }
+    }
+  }
+}

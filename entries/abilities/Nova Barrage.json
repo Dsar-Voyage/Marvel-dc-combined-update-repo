@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Nova Barrage",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Unleash sustained volleys of concentrated energy instead of a single blast, turning raw output into layered destructive pressure. Damage type: force.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You pour stamina into relentless volleys of blinding force that tear through walls and light up the whole block. Effect: Hits every enemy in the area and breaks barriers or cover in the blast. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

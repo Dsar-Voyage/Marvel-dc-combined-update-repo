@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Hope Infusion",
-        "bonus": 14,
-        "cooldown": 14,
-        "description": "Channel blue light into yourself or an ally to steady panic, reinforce resolve, and keep someone standing through pressure that would otherwise break posture, shield integrity, or morale.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "Warm blue light pours from your ring into frayed nerves and torn flesh, mending wounds wherever genuine faith in a better outcome still holds. Effect: Heals you or one ally, restoring health now.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Blue Lantern Bearer"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "leadership"
           }
         ]
       },

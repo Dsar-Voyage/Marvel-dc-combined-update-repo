@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Controlled Breach",
-        "bonus": 14,
-        "cooldown": 18,
-        "description": "Place a precise charge that opens a door, wall, vehicle, or restraint while limiting unnecessary spread.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You press your palm to a door, restraint, or defensive barrier and pack a tight directional charge that blows the obstacle clean apart. Effect: Breaks a defense such as a barrier, force field, or lock. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Kinetic Charge"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Disruption Touch",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Phase a hand or limb into a target or object and release a disruption pulse from within, damaging or destabilizing the material from an angle physical defense cannot intercept. Living targets require significantly more focus and energy than inert matter. Damage type: force.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You phase a hand straight inside a target or machine and release a focused molecular pulse from within, demanding heavy concentration against living foes. Effect: Ignores armor, cover, or shields against one target. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Intangibility"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

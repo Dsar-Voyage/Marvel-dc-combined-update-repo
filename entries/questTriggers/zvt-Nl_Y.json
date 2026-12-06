@@ -1,0 +1,27 @@
+{
+  "zvt-Nl_Y": {
+    "id": "zvt-Nl_Y",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Did the player reach the Martian memory crystal inside Project Cadmus and decisively claim, share, secure, or destroy it? Merely sensing the crystal's call, scouting the exterior, or walking away without resolving the archive's fate does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "bnAiKF5k"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 519
+      }
+    }
+  }
+}

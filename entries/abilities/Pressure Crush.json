@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Pressure Crush",
-        "bonus": 15,
-        "cooldown": 16,
-        "description": "Concentrate crushing water pressure into a bind, slam, or localized burst that punishes anything caught inside it. Damage type: force.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You call the crushing weight of the ocean abyss around a foe, locking them in a vise of dense water that thins in drought. Effect: Pins, holds or restrains one target until it breaks free. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Sea Lord"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

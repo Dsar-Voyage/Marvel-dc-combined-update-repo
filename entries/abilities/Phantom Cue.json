@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Phantom Cue",
-        "bonus": 12,
-        "cooldown": 14,
-        "description": "Plant a false sound, silhouette, or afterimage in the wrong place to pull attention off the real threat.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You plant a crisp footstep, whisper, or darting shadow just out of reach, pulling a foe's certainty toward a threat that is not there. Effect: Bends a mind so one target hesitates or believes the false cue, never easily overcoming an iron will or touch test.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Illusion Weaving"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "deception"
           }
         ]
       },

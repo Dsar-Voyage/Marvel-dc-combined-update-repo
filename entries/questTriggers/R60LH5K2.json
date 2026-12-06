@@ -1,0 +1,27 @@
+{
+  "R60LH5K2": {
+    "id": "R60LH5K2",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player resolved the Coalition audit by submitting to Talescria's study, exposing the mole leaking Unopan telemetry to Viltrumite hunters, or winning formal independence from the review team? Simply stalling the shuttle crew or walking away unresolved does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "3iXzqWzt"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 537
+      }
+    }
+  }
+}

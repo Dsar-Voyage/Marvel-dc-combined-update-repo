@@ -1,0 +1,27 @@
+{
+  "Y0w36DBu": {
+    "id": "Y0w36DBu",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the Knowhere Port auction been resolved with the Monster of Badoon bioweapon destroyed, secured for a faction, or stolen by the player? Declining the broker's chip or never reaching Knowhere does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "13KKYPnl"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 447
+      }
+    }
+  }
+}

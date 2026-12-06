@@ -1,0 +1,30 @@
+{
+  "LmVg_p7r": {
+    "id": "LmVg_p7r",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Oan]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "0XVbFpXX"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Fractured Detachment [Oan]\":{\"name\":\"Race: Fractured Detachment [Oan]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"0XVbFpXX\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"n_37ohZM\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Rr]ag[ei]|[Ff]ur[iy]|[Aa]ngr|[Pp]anic|[Vv]enge|[Pp]assion|[Bb]etray|[Ee]mot|[Pp]sych\"},{\"type\":\"story\",\"query\":\"Did the player act out of raw rage, panic, vengeance, or reckless passion instead of measured reason, or suffer a severe personal betrayal, emotional-spectrum surge, or psychic shock? Does NOT count for calm debate, dry annoyance, or disciplined tactical action.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A hairline crack runs through centuries of cultivated stillness. Raw, unedited feeling—anger, dread, longing—floods the player's mind all at once, blurring the cold geometry of Oan thought.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"n_37ohZM\"}]},\"Race: Fractured Detachment ends [Oan]\":{\"name\":\"Race: Fractured Detachment ends [Oan]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"n_37ohZM\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Mm]edit|[Ss]olitud|[Ll]ogic|[Rr]estrain|[Ww]illpow|[Cc]enter|[Cc]alm|[Dd]iscipl|[Rr]eason\"},{\"type\":\"story\",\"query\":\"Has the player meditated in solitude, resolved a crisis through cold logic and restraint, or re-centered their mind on pure willpower? Does NOT count if they are still acting impulsively or giving in to emotional outbursts.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The surge of ancient emotion recedes behind walls of quiet geometry. Clinical stillness settles back over the player's mind.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"n_37ohZM\"}]},\"Race: offer Ghost of Sector 666 [Oan]\":{\"name\":\"Race: offer Ghost of Sector 666 [Oan]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"0XVbFpXX\"},{\"type\":\"quest-status\",\"questId\":\"YeJg5wKQ\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":7},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":45},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: An archaic Maltusian signal chirps inside the player's skull: 'No man escapes the Manhunters.' An antique Guardians android has awakened in a hidden vault beneath Coast City, locking onto the player's Oan biosignature while both a Green Lantern veteran and a wrathful Red Lantern close in on its pulse. Present the choice to bury the mistake, call the Corps, or face the Red Lantern. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"YeJg5wKQ\"}]},\"Race: offer The Trial of Oa [Oan]\":{\"name\":\"Race: offer The Trial of Oa [Oan]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"0XVbFpXX\"},{\"type\":\"quest-status\",\"questId\":\"Ql8RteC_\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":12},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":90},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago)|The Cosmos|Oa|Hala)$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A silver summons disk materializes before the player right now, stamped with Kree Accuser and Zamaron emissary seals demanding an Oan answer at the Arbitration Vault for the Guardians' oldest crimes across the emotional spectrum and galactic treaties. Present the choice to stand trial for Oan law, renounce the Guardians, or investigate who really bought the tribunal. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"Ql8RteC_\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Oan]\"];\n  log('[RACE] loaded ' + n + ' for Oan');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1008
+      }
+    }
+  }
+}

@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Themysciran Rite",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Draw on the magical tradition of your people: prayer-infused spellwork with Olympian backing rather than purely scholarly casting. The divine connection changes how binding effects land and how wards carry weight in supernatural confrontations. Requires genuine invocation; mechanical shortcuts or emotional disconnection reduce effectiveness noticeably.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You weave an Olympian war-prayer into gleaming arcane sigils, snapping up a radiant Themysciran ward that catches an enemy strike and hurls it back. Effect: Shields you or one ally and turns an attack back on its maker.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Arcane Sorcery"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "sorcery"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

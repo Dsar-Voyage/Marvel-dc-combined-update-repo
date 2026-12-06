@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Venombloom",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Command plant growth to serve as a precision toxin delivery network: vines seek contact, spores carry chosen chemical compounds, and organic barriers introduce toxin on touch. The toxin gives botanical growth purpose and direction; the plant gives the toxin autonomous reach, coverage, and a delivery mechanism that survives beyond the moment of release. What contact venom alone cannot achieve at range, Venombloom reaches with living infrastructure. Effective only where plant matter can be established — barren terrain, sealed spaces, and anti-toxin systems specifically calibrated for botanical-chemical delivery cut both axes simultaneously.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "Barbed vines burst from the floor and coil tightly around your foe, pumping custom venom straight through every thorn. Effect: Pins one target until it breaks free and hits hard. Damage type: poison.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Toxin Mastery"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "survival"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

@@ -1,0 +1,30 @@
+{
+  "RDn_oZgT": {
+    "id": "RDn_oZgT",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Klyntar]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "CkDAqszs"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Starving Biomass [Klyntar]\":{\"name\":\"Race: Starving Biomass [Klyntar]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"CkDAqszs\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"RGezd6sU\"},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":15},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Hh]ung[er]|[Ss]tarv|[Ff]eed|[Bb]iomass|[Rr]egen|[Ss]ymbio|[Hh]ost|[Cc]rav|[Tt]endril\"},{\"type\":\"story\",\"query\":\"Has the Klyntar character gone a long stretch without feeding, or just expended heavy biomass in combat, regenerated severe injury, or endured prolonged stress while unhosted without feeding in this scene? Casual travel right after eating, normal conversation, or resting with a willing host does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A hollow ache knots through the Klyntar's biomass as every nearby pulse sharpens into an unmistakable scent. Convey that it needs phenethylamine from chocolate, raw sustenance, or a willing bonded host before hunger starts making choices for it.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"RGezd6sU\"}]},\"Race: Starving Biomass ends [Klyntar]\":{\"name\":\"Race: Starving Biomass ends [Klyntar]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"RGezd6sU\"},{\"type\":\"action-text\",\"operator\":\"regex\",\"value\":\"[Cc]hoco|[Ff]eed|[Dd]evour|[Cc]onsum|[Ff]lesh|[Mm]eat|[Pp]rey|[Hh]ost|[Ff]ood|[Ee]at\"},{\"type\":\"action\",\"query\":\"Does the player's action have the Klyntar consume phenethylamine-rich food such as chocolate, feed on living prey or raw tissue, or draw steady sustenance from a willing bonded host? Merely thinking about food, intimidating someone without feeding, or forcing an unwilling victim without actually feeding does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Warmth floods back through the Klyntar's biomass as the hollow ache subsides. Its hide thickens, its tendrils settle, and clear thought returns.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"RGezd6sU\"}]},\"Race: offer Containment Breach at the Life Foundation [Klyntar]\":{\"name\":\"Race: offer Containment Breach at the Life Foundation [Klyntar]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"CkDAqszs\"},{\"type\":\"quest-status\",\"questId\":\"MzBdbfOa\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":36},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A jagged psychic static slices through the Klyntar's thoughts right now—three captive Klyntar offshoots screaming across the hive-mind from beneath a Life Foundation biotech tower in San Francisco while A.R.G.U.S.-backed technicians test acoustic dampeners around their vault. Present the distress call clearly and hint that S.W.O.R.D. would pay dearly for proof of the lab. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"MzBdbfOa\"}]},\"Race: offer Echoes of the Hive [Klyntar]\":{\"name\":\"Race: offer Echoes of the Hive [Klyntar]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"CkDAqszs\"},{\"type\":\"quest-status\",\"questId\":\"uBduiBdt\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":10},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":160},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: In the quiet between heartbeats, a vast black chorus from the Klyntar Hive-Mind whispers down from beyond the moon, offering strength without hunger, while a rival symbiote hunter's unmistakable scent closes on the player's trail toward New York City. Have the Hive's echo press for an answer as the hunter's presence looms nearby. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"uBduiBdt\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Klyntar]\"];\n  log('[RACE] loaded ' + n + ' for Klyntar');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1000
+      }
+    }
+  }
+}

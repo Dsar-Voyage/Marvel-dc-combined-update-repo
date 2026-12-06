@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Portal Thread",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Open a narrow spatial seam for short-range repositioning, extraction, object transfer, or a brief magical escape route.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You stitch a narrow, humming spatial seam through exact incantations and step across before the unstable geometry snaps shut behind you. Effect: Moves you instantly to reposition, escape, or reach any clear point in sight.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Arcane Sorcery"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "sorcery"
           }
         ]
       },

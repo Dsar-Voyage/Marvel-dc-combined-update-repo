@@ -1,0 +1,30 @@
+{
+  "6JcMtHPS": {
+    "id": "6JcMtHPS",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Kryptonian]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "_009UlZZ"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: offer The Lead-Lined Invitation [Kryptonian]\":{\"name\":\"Race: offer The Lead-Lined Invitation [Kryptonian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"_009UlZZ\"},{\"type\":\"quest-status\",\"questId\":\"FDWawKuS\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":40}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: In this scene, a black GDA sedan idles nearby with a summons from Cecil Stedman to the Pentagon, a LexCorp courier extends a lead-lined invitation from Lex Luthor in Metropolis, and your super-hearing catches Clark Kent waiting quietly on an overhead ledge to warn you both sides have cages ready. Present these competing approaches clearly now. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"FDWawKuS\"}]},\"Race: offer Ghosts of Kandor, Shadow of Viltrum [Kryptonian]\":{\"name\":\"Race: offer Ghosts of Kandor, Shadow of Viltrum [Kryptonian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"_009UlZZ\"},{\"type\":\"quest-status\",\"questId\":\"M_pAbFld\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago)|The Cosmos)$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":12},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":95}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: In this scene, a high-frequency Kryptonian distress chime pierces your super-hearing from Earth Orbit—an escape pod carrying a Phantom Zone convict and a Sunstone crystal. Right behind it tears a shockwave no Earth craft makes: a lone Viltrumite scout closing to test a child of Krypton, while Kara or Clark can be hailed for backup. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"M_pAbFld\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Kryptonian]\"];\n  log('[RACE] loaded ' + n + ' for Kryptonian');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1003
+      }
+    }
+  }
+}

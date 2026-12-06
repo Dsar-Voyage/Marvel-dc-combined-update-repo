@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Aegis Pulse",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Release a brief protective wave of force that can blunt incoming damage, catch a dangerous strike, or give yourself or an ally a survivable second.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You flare a brief shell of compressed light to cover a fragile flank before the output drains your stamina. Effect: Shields you or one ally so the next attack is blocked or greatly reduced.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Energy Projection"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

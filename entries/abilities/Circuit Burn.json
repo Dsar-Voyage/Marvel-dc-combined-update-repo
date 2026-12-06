@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Circuit Burn",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Send a disruptive signal through a connected system to disable, overload, or permanently damage targeted electronics. Isolated, shielded, EMP-hardened, or fully analog systems cannot be reached and are unaffected. Damage type: emp.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You drive a screaming feedback spike through connected electronics, implants, or powered gear, blowing relays in a burst of sparks while analog and shielded hardware stay untouched. Effect: Hits hard against one tech-reliant target. Damage type: emp.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Technopathy"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

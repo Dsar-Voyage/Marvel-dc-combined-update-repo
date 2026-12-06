@@ -4,14 +4,23 @@
     "components": {
       "Ability": {
         "name": "Nuclear Flare",
-        "bonus": 10,
-        "cooldown": 20,
-        "description": "Release a disciplined burst of stored nuclear energy as heat, force, or radiation against a defined target.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You convert a pocket of inert matter into a directed flash of scorching atomic energy before capping the reaction. Effect: Hits every enemy in the area and blinds the group, though a botched pull risks local contamination. Damage type: radiation.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Molecular Transmutation"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "science"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

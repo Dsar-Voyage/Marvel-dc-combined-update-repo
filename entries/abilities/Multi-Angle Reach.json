@@ -4,14 +4,23 @@
     "components": {
       "Ability": {
         "name": "Multi-Angle Reach",
-        "bonus": 10,
-        "cooldown": 22,
-        "description": "Coordinate several extended limbs or body sections to manipulate multiple nearby objects or opponents at once.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You unspool your frame into a whirling web of stretched limbs, trading fine precision for sheer coverage to sweep the whole room at once. Effect: Hits every enemy in the area and knocks them down. Damage type: bludgeoning.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Elastic Physiology"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

@@ -4,14 +4,23 @@
     "components": {
       "Ability": {
         "name": "Storm Call",
-        "bonus": 13,
-        "cooldown": 18,
-        "description": "Summon and shape a localized weather system — rain, wind, temperature drop, and rising atmospheric pressure — that reshapes the battlefield in your favor. Requires open sky access; enclosed spaces prevent large-scale weather generation.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "Under open sky, you drag barometric pressure into a full localized tempest of lashing gale, hail, and arcing thunderheads. Effect: Controls the field to block or channel foes and hits every enemy in the area, leaving lingering weather momentum. Damage type: lightning.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Weather Control"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "meteorology"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

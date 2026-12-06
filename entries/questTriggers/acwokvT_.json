@@ -1,0 +1,27 @@
+{
+  "acwokvT_": {
+    "id": "acwokvT_",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the Kryptonian confronted, negotiated with, or definitively answered at least one of the GDA, LexCorp, or Clark Kent's circle to establish their standing with Earth's power brokers? Does NOT count: merely declining the street courier, flying away without engaging any side, or deferring the summons."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "FDWawKuS"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 502
+      }
+    }
+  }
+}

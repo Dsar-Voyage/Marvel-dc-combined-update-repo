@@ -1,0 +1,27 @@
+{
+  "7f4u1VJg": {
+    "id": "7f4u1VJg",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the stolen raw Nth metal cache from the auction been returned to Thanagar, turned over to Earth's defenders, or destroyed? Simply ignoring the retrieval order, walking away, or leaving the auction unresolved does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "1pgQS0M7"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 532
+      }
+    }
+  }
+}

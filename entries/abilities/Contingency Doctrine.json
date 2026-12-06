@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Contingency Doctrine",
-        "bonus": 19,
-        "cooldown": 30,
-        "description": "Take preparation time and everything you have actually gathered, and build the answer to one named problem: a countermeasure, a trap, a predictive read, or a plan the rest of the team can run. Requires real hours and real information obtained in play — it cannot be assembled mid-fight, and a doctrine built on guesses, or on data an opponent has already poisoned, fails at the exact moment it is trusted. It answers one specific subject and degrades once that subject changes behaviour, changes hands, or learns the plan exists. Building one leaves focus badly drained. It also does not make anyone agree to it: the plan still has to be sold, funded, and staffed by people who are allowed to say no.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "Springing a prepared countermeasure built from gathered intel on a studied threat, useless if unprepped or fed poisoned data, you trigger planned traps and misdirection. Effect: Controls the field to channel enemies and disorients a group so their next attack is badly off.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 20,
-            "variable": "science"
+            "amount": 45,
+            "variable": "investigation"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

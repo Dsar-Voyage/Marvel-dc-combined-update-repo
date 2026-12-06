@@ -1,0 +1,30 @@
+{
+  "Oh89dXJ5": {
+    "id": "Oh89dXJ5",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Kree]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "2h0Yb0J-"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Marked Deserter of Hala [Kree]\":{\"name\":\"Race: Marked Deserter of Hala [Kree]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"2h0Yb0J-\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"zaSnO7g1\"},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":10},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Kree|Hala|Accuser|Skrull|S.W.O.R.D|SWORD|GDA|SHIELD|[Ss]urveil|[Tt]reason|[Ii]ntel|Empire\"},{\"type\":\"story\",\"query\":\"Has the Kree character openly defied Kree Empire orders, knowingly spared or aided a Skrull operative, or handed Kree technology or intelligence to Earth agencies like S.W.O.R.D. or the GDA in a way Kree surveillance could detect? Routine off-duty talk, undercover deception approved by Hala, or fighting Skrulls does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: An encrypted Kree comm-burst scrapes across the character's neural band—short, cold, and stamped with the Accuser seal. Deliver Hala's verdict: their clearance is stripped and their coordinates are logged for imperial recovery.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"zaSnO7g1\"}]},\"Race: Marked Deserter of Hala ends [Kree]\":{\"name\":\"Race: Marked Deserter of Hala ends [Kree]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"zaSnO7g1\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Kree|Hala|Accuser|[Rr]einstat|[Pp]ardon|[Bb]uoy|[Bb]eacon|[Nn]etwork|[Dd]isman|[Cc]ommand\"},{\"type\":\"story\",\"query\":\"Has the Kree character earned formal reinstatement from a Kree commander or Accuser, or dismantled the local Kree command network and tracking buoys hunting them? Merely evading a single patrol, hiding temporarily, or arguing with a Kree officer without clearance restored or the network broken does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The red Accuser alert clears from the Kree's comm-band—either replaced by restored imperial clearance or silenced for good as the local tracking network goes dark.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"zaSnO7g1\"}]},\"Race: offer The Skrull Cell in Plain Sight [Kree]\":{\"name\":\"Race: offer The Skrull Cell in Plain Sight [Kree]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"2h0Yb0J-\"},{\"type\":\"quest-status\",\"questId\":\"3OSCdFuD\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":6},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":36},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A dormant Kree sleeper pulse blinks onto the character's visor right now: an orbital Kree frigate confirms Skrull bio-signatures inside a joint S.W.O.R.D. and A.R.G.U.S. defense lab in Washington, D.C., paired with an Accuser purge order. Note that encrypted sub-channels hint some targets may be noncombatant refugees. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"3OSCdFuD\"}]},\"Race: offer Judged by the Accuser [Kree]\":{\"name\":\"Race: offer Judged by the Accuser [Kree]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"2h0Yb0J-\"},{\"type\":\"quest-status\",\"questId\":\"bKju81KS\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":12},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":180},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago)|The Cosmos)$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A Kree shuttle drops silently behind lunar cover and hails the character now on a priority Accuser band: Ronan the Accuser's imperial envoy waits on The Moon, demanding a full tactical dossier on Earth's meta-human and Viltrumite defenders by nightfall or an immediate trial for going native. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"bKju81KS\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Kree]\"];\n  log('[RACE] loaded ' + n + ' for Kree');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1001
+      }
+    }
+  }
+}

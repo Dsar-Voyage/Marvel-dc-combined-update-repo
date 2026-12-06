@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Regenerative Evolution",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Convert completed regeneration from a severe injury into a bounded lasting adaptation against that broad harm category.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "Your wounds seal on the spot as your cells rewrite themselves against the last assault, hardening your frame for the next blow. Effect: Heals you and shields you.",
         "requirements": [
           {
             "type": "trait",
@@ -17,6 +17,10 @@
             "type": "trait",
             "amount": 1,
             "variable": "Adaptive Evolution"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

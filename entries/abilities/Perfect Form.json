@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Perfect Form",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Enhanced sensory input feeds weapon timing with data no training program alone generates: muscle tension maps the opening, heat signatures locate the structural target beneath armor, micro-movements telegraph the counter before it launches. Martial Weapon Master provides the technical execution to act on that data precisely; Enhanced Senses provides real-time intelligence the technique requires. The combination does not make the weapon faster — it makes every strike arrive at the specific moment and angle where it produces maximum damage. Sensory overload conditions that disrupt Enhanced Senses degrade the data feed and reduce Perfect Form to standard weapon mastery. Damage type: slashing.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You read heartbeat, breath, and armor seams in a split second, driving your weapon straight into the single flaw that breaks their stance. Effect: Reveals a weakness and hits hard. Damage type: slashing.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Martial Weapon Master"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "melee"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

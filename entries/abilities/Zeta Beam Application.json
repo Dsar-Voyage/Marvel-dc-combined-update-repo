@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Zeta Beam Application",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Direct Rannian Zeta-physics through energy projection: teleportation-adjacent beam applications, displacement shots, or directional scrambling at Zeta frequency. Creates effects most opponents have not encountered and cannot easily counter. Requires Rannian energy source materials for full Zeta output; approximations deliver standard energy projection with reduced special properties.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You tune projected energy to Rannian Zeta frequencies, firing a violet displacement blast that jolts your foe while blinking you across the battlefield. Effect: Hits hard and moves you instantly. Damage type: radiation.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Energy Projection"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "power_control"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

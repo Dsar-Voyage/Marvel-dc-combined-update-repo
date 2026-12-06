@@ -1,0 +1,27 @@
+{
+  "kQORNcMc": {
+    "id": "kQORNcMc",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player resolved the Annihilation Wave incursion in Earth Orbit and established how they stand with both the Nova Centurion and the Green Lantern patrol? Ignoring the distress beacon or walking away before the threat is handled does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "99xLkHss"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 510
+      }
+    }
+  }
+}

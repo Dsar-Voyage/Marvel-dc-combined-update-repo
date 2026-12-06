@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Velocity Vortex",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Run a tight circle fast enough to generate a contained tornado or vacuum pocket. Redirects projectiles, grounds flyers in the area, creates a contained force barrier, or provides cover for repositioning. Area control and utility produced entirely from raw speed.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You whip around the battlefield in a tight ring until friction and wind howl into a contained cyclone, burning through stamina and demanding clear ground to hold the track. Effect: Controls the field with a wind wall that channels enemies and knocks down the group inside.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 20,
+            "amount": 45,
             "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

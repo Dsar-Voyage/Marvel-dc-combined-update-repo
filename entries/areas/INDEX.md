@@ -1,4 +1,4 @@
-# areas: 1643 entries (12.03)
+# areas: 1646 entries (12.06)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -186,6 +186,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Bugle Roof Access | `Bugle Roof Access` | [Bugle Roof Access.json](<Bugle Roof Access.json>) |
 | Burial Vaults | `Burial Vaults` | [Burial Vaults.json](<Burial Vaults.json>) |
 | Burning Slips | `Burning Slips` | [Burning Slips.json](<Burning Slips.json>) |
+| Burnley Apartments | `936XcLeG` | [936XcLeG.json](<936XcLeG.json>) |
 | Buyer Concourse | `Buyer Concourse` | [Buyer Concourse.json](<Buyer Concourse.json>) |
 | Cadet Quarters | `Cadet Quarters` | [Cadet Quarters.json](<Cadet Quarters.json>) |
 | Cadet Roosts | `Cadet Roosts` | [Cadet Roosts.json](<Cadet Roosts.json>) |
@@ -460,6 +461,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Dry Reservoir | `Dry Reservoir` | [Dry Reservoir.json](<Dry Reservoir.json>) |
 | East Academic Wing | `East Academic Wing` | [East Academic Wing.json](<East Academic Wing.json>) |
 | East End Docks | `East End Docks` | [East End Docks.json](<East End Docks.json>) |
+| Eastside Apartments | `xH5w8s8N` | [xH5w8s8N.json](<xH5w8s8N.json>) |
 | Eastside Blocks | `Eastside Blocks` | [Eastside Blocks.json](<Eastside Blocks.json>) |
 | Echo Hollow | `Echo Hollow` | [Echo Hollow.json](<Echo Hollow.json>) |
 | Editing Bay | `Editing Bay` | [Editing Bay.json](<Editing Bay.json>) |
@@ -681,6 +683,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Helicarrier Medical Bay | `Helicarrier Medical Bay` | [Helicarrier Medical Bay.json](<Helicarrier Medical Bay.json>) |
 | Helicarrier Security Spine | `Helicarrier Security Spine` | [Helicarrier Security Spine.json](<Helicarrier Security Spine.json>) |
 | Hell's Kitchen | `Hell's Kitchen` | [Hell's Kitchen.json](<Hell's Kitchen.json>) |
+| Hell's Kitchen Walk-Ups | `XSt1zNOy` | [XSt1zNOy.json](<XSt1zNOy.json>) |
 | Hellfire Club | `0OXcMEqG` | [0OXcMEqG.json](<0OXcMEqG.json>) |
 | Hellfire Club Card Room | `Hellfire Club Card Room` | [Hellfire Club Card Room.json](<Hellfire Club Card Room.json>) |
 | Helmet Vault | `Helmet Vault` | [Helmet Vault.json](<Helmet Vault.json>) |

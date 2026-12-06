@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Telekinetic Redirect",
-        "bonus": 14,
-        "cooldown": 16,
-        "description": "Catch and reroute momentum with psychic force, pushing bodies, turning projectiles, or throwing a target off line.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "With a sharp glance and a flare of mental strain, you catch an incoming projectile or lunging strike already in motion and twist its momentum onto its source. Effect: Turns an attack back on its maker.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Psionics"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "psionics"
           }
         ]
       },

@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Mist Veil",
-        "bonus": 9,
-        "cooldown": 18,
-        "description": "Spread concealment through vapor, spray, and suspended moisture to blur sightlines and break target certainty.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You flash surrounding water into a rolling bank of dense vapor and spray that swallows sightlines across the fight. Effect: Blinds or disorients enemies in the area so their next attack is badly off, dissipating rapidly in parched heat.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Water Control"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

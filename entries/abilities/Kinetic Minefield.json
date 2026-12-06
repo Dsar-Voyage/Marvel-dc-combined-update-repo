@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Kinetic Minefield",
-        "bonus": 10,
-        "cooldown": 22,
-        "description": "Prepare several small charges across a controlled area to shape enemy movement.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You touch and prime a bounded cluster of loose objects across the ground, creating a glowing perimeter of live charges that force foes off direct routes. Effect: Controls the field, blocking or channeling enemies.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Kinetic Charge"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

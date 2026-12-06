@@ -1,0 +1,30 @@
+{
+  "hkjh42X5": {
+    "id": "hkjh42X5",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Invincible-Setting Martian]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Yme5vI8E"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Blown Cover [Invincible-Setting Martian]\":{\"name\":\"Race: Blown Cover [Invincible-Setting Martian]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"Yme5vI8E\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"ow5aPVGi\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ss]hapesh|[Ee]last|[Ss]tretc|Martian|[Dd]isgu|[Ww]itnes|[Ee]xpos|[Ff]ire|[Ff]lam|[Cc]over\"},{\"type\":\"story\",\"query\":\"Did the player just blow their cover by openly shapeshifting or exposing elastic Martian anatomy before witnesses, failing an identity or disguise check under scrutiny, or taking fire damage in public view? Shapeshifting in private, among trusted allies who already know their nature, or routine subtle mimicry does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A witness freezes as the Martian's posture stretches a fraction too far, and agency or Martian quarantine alerts lock onto the mismatch—applying Blown Cover.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"ow5aPVGi\"}]},\"Race: Blown Cover ends [Invincible-Setting Martian]\":{\"name\":\"Race: Blown Cover ends [Invincible-Setting Martian]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"ow5aPVGi\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ii]dentit|[Aa]lias|[Cc]over|[Dd]isgu|[Ee]vad|[Ee]scap|[Hh]id[ei]|[Rr]eloc|[Pp]ursu\"},{\"type\":\"story\",\"query\":\"Did the player just shed their compromised identity, evade active pursuit, and lay low or establish a convincing new cover away from agency and Martian scrutiny? Simply changing faces mid-chase in view of pursuers or intending to lay low later does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Under a clean persona far from prying scanners, the watchlists go cold and the Martian's borrowed skin settles seamlessly, ending Blown Cover.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"ow5aPVGi\"}]},\"Race: offer The Quarantine Breaker [Invincible-Setting Martian]\":{\"name\":\"Race: offer The Quarantine Breaker [Invincible-Setting Martian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"Yme5vI8E\"},{\"type\":\"quest-status\",\"questId\":\"zHmpDd-M\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":36},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Right now in this scene, an encrypted Martian Empire quarantine alert spikes through the player's mind at the same instant a leaked GDA dispatch flags a missing Mars shuttle astronaut hiding in Chicago. Martian executioners are closing in, Cecil Stedman's agents want to recruit the runaway, and Martian sensors warn a dormant Sequid may have hitched a ride on the shuttle. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"zHmpDd-M\"}]},\"Race: offer Two Red Worlds [Invincible-Setting Martian]\":{\"name\":\"Race: offer Two Red Worlds [Invincible-Setting Martian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"Yme5vI8E\"},{\"type\":\"quest-status\",\"questId\":\"bj1zuZId\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":9},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":210}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Right now in this scene, an emergency Martian Empire war-channel locks onto the player: a Sequid hive-ship has struck Watchtower, and the Martian Emperor has ordered the orbital station glassed before the swarm breaks free. Across the same frequency, Martian Manhunter J'onn J'onzz pleads for time to rescue the trapped crew and purge the hive from within. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"bj1zuZId\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Invincible-Setting Martian]\"];\n  log('[RACE] loaded ' + n + ' for Invincible-Setting Martian');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 998
+      }
+    }
+  }
+}

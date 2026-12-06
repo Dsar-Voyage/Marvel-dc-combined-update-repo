@@ -1,0 +1,27 @@
+{
+  "-PSdxYca": {
+    "id": "-PSdxYca",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player met the Lemurian emissary and decisively pledged support to Warlord Kro, submitted to High Priest Ghaur's priesthood, or broken free of Lemuria's factions through confrontation or severance? Ignoring the token, delaying the meeting, or walking away undecided does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "kxZLeWeT"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 464
+      }
+    }
+  }
+}

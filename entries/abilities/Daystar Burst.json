@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Daystar Burst",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Flash out with enough concentrated light to erase concealment, blind weaker opposition, and hit like a compact sunrise. Damage type: radiant.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You flare like a compact sunrise, flooding the whole area in searing radiant waves that leave harsh spots burning across every unprotected eye. Effect: Hits every enemy in the area and blinds them so their next attack is badly off. Damage type: radiant.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

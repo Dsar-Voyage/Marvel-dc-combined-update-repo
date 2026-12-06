@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Bulwark Wall",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Lift a sturdier barrier of packed earth or stone to block movement, shield allies, or reshape the battlefield.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You heave a thick rampart of cracked pavement and bedrock from the earth, reshaping the street with loud, civic-scale permanence. Effect: Controls the field by raising a stone wall that blocks or channels enemies.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Earth Control"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

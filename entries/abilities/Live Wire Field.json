@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Live Wire Field",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Maintain a persistent low-level electrical field around your body that punishes physical contact with a shock, deterring close-range grapples and unarmed approach. Sustained charge drains energy and can arc to conducting surfaces if not managed.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You sheath your skin in crackling bio-electric current that taxes your reserves and jolts anyone who makes uninsulated contact. Effect: Turns a close-range attack back on its maker. Damage type: lightning.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Bio-Electric"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

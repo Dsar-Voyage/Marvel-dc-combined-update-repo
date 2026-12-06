@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Chain Bolt",
-        "bonus": 15,
-        "cooldown": 16,
-        "description": "Send electrical force leaping between nearby targets or conductive surfaces in a crackling path of damage and disruption. Damage type: lightning.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You loose a jagged, thunderous discharge that leaps from target to target along bodies and conductive surfaces, announcing your position for miles. Effect: Hits every enemy in the area. Damage type: lightning.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Lightning Control"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

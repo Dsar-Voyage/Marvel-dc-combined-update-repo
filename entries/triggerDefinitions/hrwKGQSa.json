@@ -1,0 +1,31 @@
+{
+  "hrwKGQSa": {
+    "id": "hrwKGQSa",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Version check: build 2026-11-16.9ee99e",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-string",
+            "key": "buildV",
+            "operator": "notEquals",
+            "value": "2026-11-16.9ee99e"
+          }
+        ],
+        "effects": [
+          {
+            "type": "write-string",
+            "key": "buildV",
+            "operator": "set",
+            "value": "2026-11-16.9ee99e"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 0
+      }
+    }
+  }
+}

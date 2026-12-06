@@ -1,0 +1,30 @@
+{
+  "IyAPgKrt": {
+    "id": "IyAPgKrt",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Viltrumite Hybrid]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "9lPHFaoe"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Hunted Anomaly [Viltrumite Hybrid]\":{\"name\":\"Race: Hunted Anomaly [Viltrumite Hybrid]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"9lPHFaoe\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"HJq4jdyb\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Viltrum|GDA|SHIELD|S.H.I.E.L.D|Cadmus|Coalition|[Ss]can|[Bb]lood|DNA|[Ww]itnes|[Cc]amera\"},{\"type\":\"story\",\"query\":\"Did the player expose their uncataloged Viltrumite hybrid nature through a major public display of Viltrumite flight or strength before witnesses, leave blood or tissue in hostile hands, or get bio-scanned by an advanced agency such as the GDA, S.H.I.E.L.D., Cadmus, the Coalition, or imperial scouts? Discreet actions, unrecorded spars, or routine disguise use do NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: An intercepted alert confirms your bio-signature has been flagged across orbital and black-site networks as an uncataloged Viltrumite hybrid. Specimen hunters and imperial recruiters are already moving on your last known position.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"HJq4jdyb\"}]},\"Race: Hunted Anomaly ends [Viltrumite Hybrid]\":{\"name\":\"Race: Hunted Anomaly ends [Viltrumite Hybrid]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"HJq4jdyb\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Pp]urg|[Ee]ras|[Dd]elet|[Gg]enet|DNA|[Rr]ecord|[Ee]xtract|[Hh]unt|[Dd]iplom|[Ss]overeign\"},{\"type\":\"story\",\"query\":\"Did the player purge or destroy the leaked genetic records on their bloodline, neutralize or drive off the pursuing extraction unit, or secure formal sovereign or diplomatic backing that deters hunters? Merely slipping out of sight for one scene or changing disguises without addressing the leak does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The covert bounties tied to your bio-signature go dark. With the genetic trail burned or hunters checked, you can move freely again.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"HJq4jdyb\"}]},\"Race: offer The Specimen Warrant [Viltrumite Hybrid]\":{\"name\":\"Race: offer The Specimen Warrant [Viltrumite Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"9lPHFaoe\"},{\"type\":\"quest-status\",\"questId\":\"h5ImqLtc\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":75}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A burner message pings in right now from a frightened Project Cadmus lab tech. They warn that Cadmus bought a scan of your hybrid DNA ahead of the High Evolutionary's collectors and dispatched a sonic-armed unit; the tech offers a back door into Project Cadmus if you extract them. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"h5ImqLtc\"}]},\"Race: offer Measured Against Viltrum [Viltrumite Hybrid]\":{\"name\":\"Race: offer Measured Against Viltrum [Viltrumite Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"9lPHFaoe\"},{\"type\":\"quest-status\",\"questId\":\"NRtN6RkA\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":9},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":165}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Two encrypted signals lock onto you right now: a Coalition scout requesting your presence at Coalition Command Station on Talescria for Thaedus's Scourge Virus research, and a Viltrumite bloodline patrol leader challenging your mixed heritage to single combat by dusk. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"NRtN6RkA\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Viltrumite Hybrid]\"];\n  log('[RACE] loaded ' + n + ' for Viltrumite Hybrid');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1023
+      }
+    }
+  }
+}

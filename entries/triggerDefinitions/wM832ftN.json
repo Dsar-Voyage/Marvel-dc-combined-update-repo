@@ -1,0 +1,30 @@
+{
+  "wM832ftN": {
+    "id": "wM832ftN",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Flaxan]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "52fOdPch"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Temporal Drift [Flaxan]\":{\"name\":\"Race: Temporal Drift [Flaxan]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"52fOdPch\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"An36QGjq\"},{\"type\":\"party-realm\",\"operator\":\"notEquals\",\"value\":\"Flaxan Dimension\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Tt]empor|[Ss]tabil|EMP|[Ee]lectrom|[Nn]ullif|[Cc]onfisc|[Dd]rain|[Dd]ays|[Aa]ging|Flaxan\"},{\"type\":\"story\",\"query\":\"Was the player's temporal stabilizer damaged, drained, confiscated, or disrupted by electromagnetic pulse or nullification, or have several days passed off-world without recalibrating or charging it? Routine wear, brief non-disruptive scuffles, or intact gear maintained recently do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A sharp whine dies inside the player's temporal stabilizer as phase-lock slips—outside the Flaxan Dimension, mismatched time bites into their bones and grays their scales within heartbeats.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"An36QGjq\"}]},\"Race: Temporal Drift ends [Flaxan]\":{\"name\":\"Race: Temporal Drift ends [Flaxan]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"An36QGjq\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Rr]epair|[Cc]harg|[Rr]ecalib|[Rr]eplac|[Tt]empor|[Ss]tabil|Flaxan|[Cc]ache|[Dd]imens\"},{\"type\":\"story\",\"query\":\"Has the player repaired, recharged, recalibrated, or replaced their temporal stabilizer using real tech, power, or a Flaxan supply cache, or returned to the Flaxan Dimension? Resting without fixing the unit, crude makeshift patching without parts, or merely planning repairs do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The phase-lock hum steadies—or home-dimension time washes over the player—halting the rapid aging as Temporal Drift fades.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"An36QGjq\"}]},\"Race: offer The Next Wave's Vanguard [Flaxan]\":{\"name\":\"Race: offer The Next Wave's Vanguard [Flaxan]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"52fOdPch\"},{\"type\":\"quest-status\",\"questId\":\"OWJCkU9Z\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":55}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A coded Flaxan field-chirp cuts through nearby radio static, broadcasting coordinates to an abandoned rail yard in Chicago. Centuries have turned at home, and an advance Flaxan vanguard officer demands the player's field dossier on the Guardians of the Globe, Avengers, and Justice League before the next rift opens. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"OWJCkU9Z\"}]},\"Race: offer Ghost of the Viltrumite Scourge [Flaxan]\":{\"name\":\"Race: offer Ghost of the Viltrumite Scourge [Flaxan]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"52fOdPch\"},{\"type\":\"quest-status\",\"questId\":\"vF4FCh8X\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":9},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":150}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A scarred Flaxan engineer corners the player in this scene, displaying stolen GDA and S.H.I.E.L.D. sonic schematics. Hidden in a Los Angeles workshop, their cell is finishing a prototype weapon built to bleed a Viltrumite—even if testing it wrecks a crowded block—and they want a fellow veteran to back the build. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"vF4FCh8X\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Flaxan]\"];\n  log('[RACE] loaded ' + n + ' for Flaxan');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 987
+      }
+    }
+  }
+}

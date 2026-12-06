@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Mobile Bastion",
-        "bonus": 12,
-        "cooldown": 18,
-        "description": "Move a shaped force barrier as a combat shield, angling it to escort allies, split hostile lines, and redirect incoming attacks. It does not make a full-area invulnerable dome.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You lock a shaped force barrier onto your shield guard and pivot its glowing plane across the line, escorting an ally while funneling enemies aside. Effect: Shields one ally from the next attack and controls the field to block hostile approaches.",
         "requirements": [
           {
             "type": "trait",
@@ -17,6 +17,10 @@
             "type": "trait",
             "amount": 1,
             "variable": "Force Field"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

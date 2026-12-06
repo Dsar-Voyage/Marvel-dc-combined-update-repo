@@ -1,0 +1,30 @@
+{
+  "8xsVMrz3": {
+    "id": "8xsVMrz3",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Eternal]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "RUof9jeO"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Mahd Wy'ry [Eternal]\":{\"name\":\"Race: Mahd Wy'ry [Eternal]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"RUof9jeO\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"O5NpkQFW\"},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":15},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Pp]sych|[Tt]elep|[Cc]osmic|[Nn]ullif|[Tt]rauma|[Dd]efeat|[Pp]rincipl|Mahd|Wy'ry|[Mm]emor\"},{\"type\":\"story\",\"query\":\"Did the player just suffer severe psychic, cosmic, or nullification trauma, endure a crushing personal defeat, or knowingly violate one of the Eternal Principles in a way that destabilizes millennia of memory? Minor damage, brief telepathic contact, routine setbacks, or ordinary stress do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The present shimmers into sun-baked bronze and ash as millennia of unfiled memory crash over the player, pulling them into Mahd Wy'ry.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"O5NpkQFW\"}]},\"Race: Mahd Wy'ry ends [Eternal]\":{\"name\":\"Race: Mahd Wy'ry ends [Eternal]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"O5NpkQFW\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Mahd|Wy'ry|[Gg]round|[Mm]editat|[Ss]anctu|Uni-Mind|Machine|[Rr]ecalib|[Aa]nchor|[Cc]ommun\"},{\"type\":\"story\",\"query\":\"Has the player grounded themselves out of Mahd Wy'ry through meditation at an Eternal sanctuary, Uni-Mind communion, Machine recalibration, or a deliberate present-day anchor with a trusted ally? Distraction in combat, casual conversation, or hurried rest without true grounding do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Ancient bronze and ash recede into sharp modern light as the player's memories settle back into order and Mahd Wy'ry releases its grip.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"O5NpkQFW\"}]},\"Race: offer The Ledger of the Machine [Eternal]\":{\"name\":\"Race: offer The Ledger of the Machine [Eternal]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"RUof9jeO\"},{\"type\":\"quest-status\",\"questId\":\"1AbMbPlv\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":6},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":65}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A low harmonic thrum rises from the ground as the Machine That Is Earth relays a private plea from an Olympian archivist. A fault inside a hidden subterranean node beneath the San Andreas Fault Network has leaked the mortal cost of Eternal resurrection, and the archivist begs the player to reach it before outsiders or rebels do. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"1AbMbPlv\"}]},\"Race: offer Correct Excess Deviation [Eternal]\":{\"name\":\"Race: offer Correct Excess Deviation [Eternal]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"RUof9jeO\"},{\"type\":\"quest-status\",\"questId\":\"xvLhr4CJ\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":10},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":170}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A cold Principle directive chimes behind the player's eyes across the Eternal network: traditionalist warriors from Olympia are descending on a shelter of peaceful Deviant outcasts and mutants in San Francisco under the Excess Deviation mandate. In the same breath, a sympathetic Eternal whispers that obeying will ignite war with Earth's heroes. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"xvLhr4CJ\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Eternal]\"];\n  log('[RACE] loaded ' + n + ' for Eternal');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 986
+      }
+    }
+  }
+}

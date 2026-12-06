@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Cityline Blitz",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Chain web lines, speed, and acrobatics together into a relentless traversal-combat burst that turns the environment into your weapon.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You chain rapid swings, wall-kicks, and weighted web-slings into a blinding aerial assault that weaponizes the whole block. Effect: Hits every enemy in the area and knocks them down, provided you have height, anchors, and reserves to spend. Damage type: bludgeoning.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "acrobatics"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

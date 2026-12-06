@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Snap Strike",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Shift from low density to maximum in a single blow, generating force far greater than your frame should produce at that moment. Cannot chain immediately — the density transition requires a breath to stabilize before the next extreme shift. Damage type: force.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You rush in nearly weightless and snap to crushing density at the instant of impact, straining your stamina to deliver an impossible shock. Effect: Stuns and staggers one target so it loses its next action. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Density Control"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

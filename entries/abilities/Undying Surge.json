@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Undying Surge",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Force a frightening regenerative spike that keeps you present through trauma, blood loss, and punishment that should drop you.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "Shattered bones snap back and deep wounds seal in seconds as you rise from punishment that should have dropped you. Effect: Heals you so health returns now and disorients nearby enemies so their next attacks are badly off, leaving heavy exhaustion.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "survival"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

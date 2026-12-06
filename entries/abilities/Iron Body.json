@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Iron Body",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Harden your stance and reinforce your body with disciplined internal force, helping you absorb impact and keep fighting.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You root your stance and draw disciplined chi tight beneath your skin, hardening your frame against incoming trauma while your focus holds. Effect: Shields you, blocking or greatly reducing the next attack.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Chi Mastery"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "brawling"
           }
         ]
       },

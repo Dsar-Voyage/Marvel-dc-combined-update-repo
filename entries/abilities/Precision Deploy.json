@@ -4,24 +4,23 @@
     "components": {
       "Ability": {
         "name": "Precision Deploy",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Purpose-built equipment meets precision fire technique. You deploy a custom device not as a gadget but as a calibrated weapon system — engineered for this specific shot, distance, or target. The combination of technical precision and firearms discipline produces accuracy that standard weapons cannot replicate. Damage type: piercing.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You snap a custom micro-payload onto your barrel and thread a calibrated shot past barricades, frying a target's weapon or gadget right in their grip. Effect: Ignores cover and disarms one target.",
         "requirements": [
-          {
-            "type": "trait",
-            "amount": 1,
-            "variable": "Gadgeteer"
-          },
           {
             "type": "trait",
             "amount": 1,
             "variable": "Tactical Shooting"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "engineering"
+            "type": "trait",
+            "amount": 1,
+            "variable": "Gadgeteer"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Maelstrom Crown",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Call the sea around you into a more sovereign display of crushing current, command presence, and battlefield denial. Damage type: force.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "Crowned in roaring tides, you summon nearby waters into a sovereign maelstrom that batters foes and seals off escape lanes, weakening far inland. Effect: Hits every enemy in the area and controls the field to block or channel enemies. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

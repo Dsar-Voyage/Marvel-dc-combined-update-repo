@@ -1,0 +1,27 @@
+{
+  "NygAXy8F": {
+    "id": "NygAXy8F",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Did the player locate the stolen Scourge Virus vial and conclusively destroy it or deliver it into the custody of the Coalition of Planets, the GDA, or the Viltrumite Empire? Merely hearing Allen's broadcast, declining involvement, or investigating leads without resolving the vial's fate does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "bacnsoeg"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 539
+      }
+    }
+  }
+}

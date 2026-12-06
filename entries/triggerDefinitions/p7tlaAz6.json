@@ -1,0 +1,30 @@
+{
+  "p7tlaAz6": {
+    "id": "p7tlaAz6",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Asgardian-Blooded]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "D_N2nNg1"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Claimed by the Nine [Asgardian-Blooded]\":{\"name\":\"Race: Claimed by the Nine [Asgardian-Blooded]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"D_N2nNg1\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"dc0WfqO8\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Asgard|Odin|Aesir|Uru|[Rr]ealm|[Rr]elic|[Rr]un[ei]|[Bb]loodl|[Ll]ethal|[Ff]atal|[Mm]yth\"},{\"type\":\"story\",\"query\":\"Did the player wield a Nine Realms relic, survive lethal trauma in front of mythic witnesses, or openly invoke their Asgardian bloodline? Private thoughts, ordinary mortal fights, or passing mentions of Norse myths do NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: An old heat wakes beneath the Asgardian-Blooded's breastbone as distant eyes turn toward Midgard. Somewhere in the Nine Realms, a herald—or an old enemy of their ancestor—just learned their name.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"dc0WfqO8\"}]},\"Race: Claimed by the Nine ends [Asgardian-Blooded]\":{\"name\":\"Race: Claimed by the Nine ends [Asgardian-Blooded]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"dc0WfqO8\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Asgard|Odin|[Rr]ealm|[Bb]loodl|[Pp]arley|[Rr]epay|[Dd]ebt|[Rr]enounc|[Ss]ettl|[Aa]lleg\"},{\"type\":\"story\",\"query\":\"Did the player settle the active Nine Realms claim on their bloodline through parley, repayment, or decisive deed, or formally renounce Nine Realms allegiance before an Asgardian witness? Merely hiding, fleeing, or ignoring messengers does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The ancestral heat beneath their ribs subsides to a quiet ember. The Nine Realms' watchful gaze turns elsewhere, leaving the Asgardian-Blooded free on Midgard again.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"dc0WfqO8\"}]},\"Race: offer The Bastard's Inheritance [Asgardian-Blooded]\":{\"name\":\"Race: offer The Bastard's Inheritance [Asgardian-Blooded]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"D_N2nNg1\"},{\"type\":\"quest-status\",\"questId\":\"MXwcC49v\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":45},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: An estate courier arrives now with a frost-rimmed lockbox from a slain New York City antique dealer, addressed to the character's Asgardian bloodline rather than their mortal name, while a stern Valkyrie and a veiled agent of Enchantress watch from across the street. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"MXwcC49v\"}]},\"Race: offer Debt of a Dead Einherjar [Asgardian-Blooded]\":{\"name\":\"Race: offer Debt of a Dead Einherjar [Asgardian-Blooded]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"D_N2nNg1\"},{\"type\":\"quest-status\",\"questId\":\"Pe91kC2G\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":9},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":75},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A towering Nornheim Rock Troll steps from the shadows now, tapping a bronze tally-stick carved with the character's ancestral Nordic patronymic. He demands blood in ritual combat—or help smuggling a captive Dwarf smith past S.H.I.E.L.D. at the Triskelion—to clear the debt. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"Pe91kC2G\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Asgardian-Blooded]\"];\n  log('[RACE] loaded ' + n + ' for Asgardian-Blooded');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 973
+      }
+    }
+  }
+}

@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Psychic Screen",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Raise a disciplined mental barrier against telepathy, panic, emotional pressure, and concentration-breaking interference.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You lock a cool, disciplined lattice of mental static around yourself or an ally, turning aside psychic intrusion and hostile impact alike. Effect: Shields you or one ally, blocking or greatly reducing the next attack.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Psionics"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "psionics"
           }
         ]
       },

@@ -4,14 +4,23 @@
     "components": {
       "Ability": {
         "name": "Chain Charge",
-        "bonus": 10,
-        "cooldown": 20,
-        "description": "Link several nearby charged objects so one detonation triggers the next in a planned sequence. Damage type: force.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You link several touched objects across the battlefield into a cascading sequence of bright kinetic blasts that erupt across the whole zone. Effect: Hits every enemy in the area and knocks them down. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Kinetic Charge"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

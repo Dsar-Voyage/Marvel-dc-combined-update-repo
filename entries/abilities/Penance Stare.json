@@ -4,14 +4,23 @@
     "components": {
       "Ability": {
         "name": "Penance Stare",
-        "bonus": 13,
-        "cooldown": 16,
-        "description": "Force a target to feel every ounce of pain they have ever caused, all at once.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "Locking eyes with a guilty foe, you force them to relive every agony they ever inflicted, though the gaze spares the innocent and pulls the Rider closer to the wheel. Effect: Ignores armor, cover or shields and stuns one target so it loses its next action. Damage type: psychic.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Spirit of Vengeance"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Centurion Barrage",
-        "bonus": 11,
-        "cooldown": 16,
-        "description": "Pour sustained Nova Force fire onto a target or area, trading control for overwhelming volume.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You open the Nova Force throttle near Redline, unleashing a blinding storm of golden gravimetric beams as heat blisters your conduit. Effect: Hits every enemy in the area and knocks them back or down. Damage type: cosmic.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

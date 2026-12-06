@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Ghost Ledger",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Mark every route, weakness, and witness in one cold internal accounting, then strike like you already know how the scene ends. Damage type: slashing.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You tally every exit, witness, and flaw in one cold breath, then carve a surgical stroke straight through guard and plate as if the fight were already over. Effect: Hits hard and ignores armor, cover, or shields against one target. Damage type: slashing.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "stealth"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

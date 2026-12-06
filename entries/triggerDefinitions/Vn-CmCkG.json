@@ -1,0 +1,30 @@
+{
+  "Vn-CmCkG": {
+    "id": "Vn-CmCkG",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Badoon]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "GwMjiWJi"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Marked as a Raider [Badoon]\":{\"name\":\"Race: Marked as a Raider [Badoon]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"GwMjiWJi\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"uvT7H3KQ\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Badoon|Brotherh|[Dd]isguis|[Hh]ologr|[Rr]eptil|[Ww]itness|[Rr]aid|[Ee]xpos|[Cc]rowd\"},{\"type\":\"story\",\"query\":\"Did the player appear undisguised as a Badoon in a populated Earth or civilized cosmic hub, openly invoke Brotherhood of Badoon authority, or leave surviving witnesses to a brutal raid? Wearing an intact disguise, staying in lawless wilds, or private talks with allies do NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A bystander freezes at the sight of the Badoon's scaled jaw, and a comm-link clicks open down the block. Across Earth and the stars alike, one Badoon is never treated as just one.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"uvT7H3KQ\"}]},\"Race: Marked as a Raider ends [Badoon]\":{\"name\":\"Race: Marked as a Raider ends [Badoon]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"uvT7H3KQ\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Vv]ouch|[Ww]arrant|[Ii]nformant|[Hh]ologr|[Dd]isgu|[Rr]eloc|[Aa]lias|[Dd]efend|[Cc]over\"},{\"type\":\"story\",\"query\":\"Did the player clear their name or earn formal vouching from local authorities, publicly defend locals against a shared threat, relocate to a new region under fresh holographic cover, or eliminate the warrant or informant tracking them? Ducking into a nearby alley or empty threats do NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The patrol chatter dies down and the bounty ping fades from local feeds. Whether through steel, cover, or earned trust, the sector stops hunting a Badoon raider.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"uvT7H3KQ\"}]},\"Race: offer The Sisterhood's Defector [Badoon]\":{\"name\":\"Race: offer The Sisterhood's Defector [Badoon]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"GwMjiWJi\"},{\"type\":\"quest-status\",\"questId\":\"nK3DSmkH\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":45}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: An encrypted Badoon cipher crackles over the character's comm right now—a Sisterhood envoy from Moord hiding at Embassy Halo, offering stolen Brotherhood star-charts for an impending raid on a Coalition colony before imperial killers cut her down. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"nK3DSmkH\"}]},\"Race: offer Caged Monster of Badoon [Badoon]\":{\"name\":\"Race: offer Caged Monster of Badoon [Badoon]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"GwMjiWJi\"},{\"type\":\"quest-status\",\"questId\":\"13KKYPnl\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":10},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":80}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A bounty broker approaches now and slides a Knowhere Port holo-chip across: a Collector-aligned smuggler is auctioning a dormant Monster of Badoon to A.I.M. scientists and a Viltrumite scout, and only a Badoon's bloodline can unlock its stasis seal. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"13KKYPnl\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Badoon]\"];\n  log('[RACE] loaded ' + n + ' for Badoon');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 975
+      }
+    }
+  }
+}

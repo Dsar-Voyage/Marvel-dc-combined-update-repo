@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Phase Discharge",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Phase through a target's physical form and release a focused energy discharge on the far side, so the projection travels through the intangible carrier and strikes from an interior angle that physical defense cannot intercept. The target experiences the energy from an angle inside their own guard. This costs both active phasing concentration and energy reserves simultaneously, making multiple attempts in one exchange genuinely unrealistic. If the phase state collapses before the discharge completes, the energy releases inside the carrier instead — which is catastrophic for the user. Damage type: force.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You ghost straight through armor and cover to release a point-blank energy burst from inside your target's guard. Effect: Ignores armor, cover, or shields and stuns one target. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Energy Projection"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "power_control"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

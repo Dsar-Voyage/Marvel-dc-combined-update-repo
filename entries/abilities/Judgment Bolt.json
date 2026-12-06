@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Judgment Bolt",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Channel divine lightning through supernatural judgment, requiring proportionality and a valid target.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "A pillar of wrathful sky-fire descends on the guilty, burning straight through mortal armor, cover, and mystical wards alike. Effect: Hits hard and ignores armor, cover, or shields. Damage type: divine.",
         "requirements": [
           {
             "type": "trait",
@@ -17,6 +17,10 @@
             "type": "trait",
             "amount": 1,
             "variable": "Divine Lightning Channeling"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

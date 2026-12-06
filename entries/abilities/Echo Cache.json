@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Echo Cache",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Absorb incoming sonic attacks — what would be a debilitating resonance frequency becomes stored charge. Sonic Mastery converts that charge back into weaponized sound at controlled frequency, intensity, and precise targeting rather than a raw burst release. Sonic weapons become the fuel for sonic counterattacks. Stored sound degrades if held too long — resonance dissipates over time, meaning discharge must follow absorption within a short window to retain full potency. The combination does not work against attacks that are not sonic in origin; physical and energy impacts cannot be stored through this method.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You swallow an incoming blast into your frame and release it as a tuned sonic pulse that shatters barriers and armor. Effect: Shields you and breaks a defense. Damage type: sonic.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Sonic Mastery"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "power_control"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

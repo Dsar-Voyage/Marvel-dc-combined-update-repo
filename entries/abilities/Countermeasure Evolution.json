@@ -4,14 +4,23 @@
     "components": {
       "Ability": {
         "name": "Countermeasure Evolution",
-        "bonus": 10,
-        "cooldown": 22,
-        "description": "After observing a repeated attack, reconfigure armor systems to reduce its effectiveness without becoming immune.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "Having analyzed a foe's repeated strikes, your scarab reconfigures mid-fight to deflect their assault and unleash a tailored burst that shatters defenses. Effect: Turns an attack back on its maker and breaks a defense such as a barrier or force field. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Scarab Bond"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "alien_technology"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

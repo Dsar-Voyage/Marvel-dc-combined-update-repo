@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Threat Imprint",
-        "bonus": 13,
-        "cooldown": 18,
-        "description": "Retain a precise biological memory of a damaging environment or attack category for future adaptation.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "Your biological memory replays a hazard or blow you have already endured, surfacing the rhythm and stress point behind similar attacks. Effect: Reveals a weakness in one enemy or environmental threat.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Adaptive Evolution"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "durability"
           }
         ]
       },

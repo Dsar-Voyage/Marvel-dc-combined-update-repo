@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Fog Wall",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Generate a rapid blanket of thick fog that obscures sightlines, disrupts targeting, and creates disorientation across a wide zone. Dissipates quickly in high wind and cannot be indefinitely maintained against active atmospheric pressure.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You crash the local dew point to roll a thick, chill blanket of fog across the block, erasing sightlines and bearings. Effect: Blinds or disorients enemies in the area so their next attack is badly off, though strong winds scatter it fast.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Weather Control"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "meteorology"
           }
         ]
       },

@@ -1,0 +1,30 @@
+{
+  "-2-Ig61H": {
+    "id": "-2-Ig61H",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Skrull Hybrid]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "VkcjQB1c"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Slipping Mask [Skrull Hybrid]\":{\"name\":\"Race: Slipping Mask [Skrull Hybrid]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"VkcjQB1c\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"4vDoYaQa\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ww]ound|[Ii]njur|[Bb]lood|[Ss]hock|[Tt]rauma|[Ss]train|[Dd]isgu|[Ss]hapesh|[Ff]licker\"},{\"type\":\"story\",\"query\":\"Did the Skrull Hybrid character just take heavy damage or become gravely wounded in combat, suffer an extreme emotional shock, or strain to hold a demanding disguise across back-to-back high-pressure scenes? Minor scratches, brief casual illusions, or calm conversation do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A jolt of strain snaps the character's concentration; for three endless seconds their jawline ridges and skin flashes mossy green before snapping back, leaving them fighting to pin the mask down.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"4vDoYaQa\"}]},\"Race: Slipping Mask ends [Skrull Hybrid]\":{\"name\":\"Race: Slipping Mask ends [Skrull Hybrid]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"4vDoYaQa\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Rr]est|[Ss]le[ep]|[Nn]ight|[Ss]afe|[Pp]rivat|[Dd]isgu|[Cc]enter|Skrull|[Qq]uiet|[Mm]orn\"},{\"type\":\"story\",\"query\":\"Did the player character just complete an undisturbed rest in a safe private place—dropping their disguise to recenter their half-Skrull form or sleeping safely through the night without combat? Resting in public, staying in combat, or rushing without dropping the strain does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Alone and unhurried, the character lets their hybrid frame settle; the green undertone fades, their jawline smooths, and their human mask locks cleanly back into place.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"4vDoYaQa\"}]},\"Race: offer Blood of Two Worlds [Skrull Hybrid]\":{\"name\":\"Race: offer Blood of Two Worlds [Skrull Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"VkcjQB1c\"},{\"type\":\"quest-status\",\"questId\":\"dkgaRWw-\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":36}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A folded envelope is slipped to the character containing a pirated Project Cadmus DNA alert with their photo and a note signed by a Skrull recruiter named Krell. The message warns that Cadmus analysts outside Washington have flagged their hybrid genome and offers to meet tonight with proof of their alien parent's bloodline and sanctuary if they help burn the file. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"dkgaRWw-\"}]},\"Race: offer The Unclaimed [Skrull Hybrid]\":{\"name\":\"Race: offer The Unclaimed [Skrull Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"VkcjQB1c\"},{\"type\":\"quest-status\",\"questId\":\"dKEV-Bde\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":7},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":75}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Crackle from a nearby police band reports a panicked shapeshifting teenager—a half-Skrull kid named Devon—cornered in a closed New York City subway tunnel. Black A.R.G.U.S. containment vans and two eerily calm militant Skrull retrievers are already converging on the station from opposite entrances. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"dKEV-Bde\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Skrull Hybrid]\"];\n  log('[RACE] loaded ' + n + ' for Skrull Hybrid');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1015
+      }
+    }
+  }
+}

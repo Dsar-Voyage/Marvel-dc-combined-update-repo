@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Multi-Shell Feint",
-        "bonus": 10,
-        "cooldown": 22,
-        "description": "Briefly coordinate a decoy or secondary shell while preserving one clear primary consciousness.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "Over a clear uplink, you briefly route bandwidth into a secondary decoy shell that flashes false telemetry and flanks a foe to ruin their targeting. Effect: Blinds or disorients one target so its next attack is badly off.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Synthetic Body Network"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "hacking"
           }
         ]
       },

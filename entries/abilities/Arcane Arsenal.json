@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Arcane Arsenal",
-        "bonus": 14,
-        "cooldown": 16,
-        "description": "Shift your conjured weapon into a more useful magical shape for range, defense, piercing, or battlefield control.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You shift your conjured blade mid-swing into a rune-etched maul or lance built to crack wards and fortified cover. Effect: Breaks a defense such as a magical barrier, force field, or sealed obstruction.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Mystic Armory"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "melee"
           }
         ]
       },

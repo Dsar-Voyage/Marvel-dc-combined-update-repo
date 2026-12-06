@@ -1,0 +1,30 @@
+{
+  "EYrzbLWM": {
+    "id": "EYrzbLWM",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Human-Martian Hybrid]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "hEH7lWMN"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: offer The Blood Between Worlds [Human-Martian Hybrid]\":{\"name\":\"Race: offer The Blood Between Worlds [Human-Martian Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"hEH7lWMN\"},{\"type\":\"quest-status\",\"questId\":\"AhSYMi0H\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":36},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Right now in this scene, a faint Martian chime brushes the player's mind—too subtle for humans—carrying J'onn J'onzz's telepathic warning and coordinates to Project Cadmus. He explains Cadmus is cloning human-Martian tissue from stolen blood, and D.E.O. agents are already closing in on the vault; he asks the hybrid to infiltrate Project Cadmus and settle its fate. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"AhSYMi0H\"}]},\"Race: offer White Fire, Pale Shadow [Human-Martian Hybrid]\":{\"name\":\"Race: offer White Fire, Pale Shadow [Human-Martian Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"hEH7lWMN\"},{\"type\":\"quest-status\",\"questId\":\"EllrDGDW\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":8},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":180},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Right now in this scene, a passerby blinks sideways with pale double eyelids and drops a scorching telepathic image into the player's mind: a hideout in Gotham City and an invitation from a rogue White Martian cell promising deeper Martian power. A heartbeat later, Miss Martian's urgent psychic voice breaks in, warning that their blood-rite kills or enslaves hybrids. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"EllrDGDW\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Human-Martian Hybrid]\"];\n  log('[RACE] loaded ' + n + ' for Human-Martian Hybrid');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 996
+      }
+    }
+  }
+}

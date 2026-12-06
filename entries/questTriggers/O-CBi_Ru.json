@@ -1,0 +1,27 @@
+{
+  "O-CBi_Ru": {
+    "id": "O-CBi_Ru",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player resolved the federal asset-classification writ in Washington through tribunal testimony, covertly erasing their registry file, or signing a binding agency charter? Simply ignoring the summons without resolving the registry threat does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "I3IW6MIb"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 528
+      }
+    }
+  }
+}

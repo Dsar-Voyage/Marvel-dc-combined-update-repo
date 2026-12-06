@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Propulsion Wings",
-        "bonus": 13,
-        "cooldown": 16,
-        "description": "Deploy wing-like thrusters for agile atmospheric flight, braking, hovering, and rapid rescue movement.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "Chitinous wing-thrusters unfold from your back, launching you into agile atmospheric flight to intercept danger, rescue an ally, or seize high ground. Effect: Moves you instantly to reposition, escape, or reach anyone in sight.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Scarab Bond"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "alien_technology"
           }
         ]
       },

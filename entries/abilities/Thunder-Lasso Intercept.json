@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Thunder-Lasso Intercept",
-        "bonus": 13,
-        "cooldown": 20,
-        "description": "Run living lightning through a held binding line or weapon to interrupt a powerful charge and pull the attacker off their chosen path. The lightning remains magical and energy costs apply.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You whip a lightning-wreathed binding line across a charging powerhouse, wrapping their stride in Amazon war-knots as a divine surge locks their muscles cold. Effect: Pins one target until it breaks free and stuns it so it loses its next action. Damage type: lightning.",
         "requirements": [
           {
             "type": "trait",
@@ -17,6 +17,10 @@
             "type": "trait",
             "amount": 1,
             "variable": "Divine Lightning Channeling"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

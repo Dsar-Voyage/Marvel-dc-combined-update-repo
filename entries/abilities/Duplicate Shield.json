@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Duplicate Shield",
-        "bonus": 9,
-        "cooldown": 18,
-        "description": "Use one body to intercept, carry, or protect another without treating that duplicate as disposable or consequence-free.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "A real duplicate darts into the line of fire to brace or haul an ally clear, absorbing the brunt of the blow at genuine personal risk. Effect: Shields you or one ally so the next attack is blocked or greatly reduced.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Self-Duplication"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

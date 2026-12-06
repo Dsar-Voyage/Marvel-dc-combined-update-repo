@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Hellgate Flicker",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Open a violent slit of infernal passage just long enough for a short jump, extraction, or terrifying spatial feint.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "Blocked only by holy ground, you slice a sulfurous tear in reality and step through the brimstone haze, leaving a trail for hunters. Effect: Moves you instantly to reposition, escape, or reach anyone in sight.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Demonic Sorcery"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "sorcery"
           }
         ]
       },

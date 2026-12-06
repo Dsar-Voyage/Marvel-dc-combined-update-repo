@@ -4,14 +4,23 @@
     "components": {
       "Ability": {
         "name": "Deathless Return",
-        "bonus": 11,
-        "cooldown": 30,
-        "description": "Return after genuine death when enough of the body or an established mechanism remains and the cooldown has elapsed.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "Dragging your intact body back from a seemingly fatal wound, your flesh snaps shut in a violent surge of life that rattles the foe who thought you finished. Effect: Heals you and staggers one target so it loses its next action.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Immortal Physiology"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "durability"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

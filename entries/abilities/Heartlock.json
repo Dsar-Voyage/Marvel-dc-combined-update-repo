@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Heartlock",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Power love-spectrum constructs with active empathic targeting. Violet light shapes to the emotional fault lines of the target, exploiting grief, longing, or guilt rather than applying uniform force. A target's own emotional weight can make the binding literally stronger. Cannot be used cold; requires genuinely feeling something toward the target to activate.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "Violet crystal snaps shut around a target's emotional fault lines, binding them tight while laying bare their true motives. Effect: Pins one target until it breaks free and reveals a lie.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Empathic Influence"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "persuasion"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

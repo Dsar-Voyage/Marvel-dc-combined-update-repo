@@ -1,0 +1,30 @@
+{
+  "QeqnaE7s": {
+    "id": "QeqnaE7s",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Geldarian]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "BV4p6erL"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Suit Desynchronized [Geldarian]\":{\"name\":\"Race: Suit Desynchronized [Geldarian]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"BV4p6erL\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"912ugKNs\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"EMP|[Ee]lectrom|[Cc]yber|[Hh]ack|[Tt]echnop|[Oo]verload|Jacket|[Mm]alf|[Ss]pace|[Tt]rauma\"},{\"type\":\"story\",\"query\":\"Did the player just take EMP damage, suffer hostile cyber-intrusion or technopathy against their Tech Jacket, or endure severe combat trauma or extreme deep-space strain that overloads the suit? Minor scrapes, routine flight, or normal energy expenditure do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Warning glyphs cascade across your visor as the Tech Jacket vents pale sparks and locks into limp mode. Without its humming muscle, your slender Geldarian frame suddenly feels dangerously fragile.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"912ugKNs\"}]},\"Race: Suit Desynchronized ends [Geldarian]\":{\"name\":\"Race: Suit Desynchronized ends [Geldarian]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"912ugKNs\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Rr]ecalib|[Rr]epair|[Cc]harg|Jacket|[Ee]ngineer|[Tt]ool|[Dd]owntim|[Rr]est|[Ss]le[ep]\"},{\"type\":\"story\",\"query\":\"Did the player spend safe downtime recalibrating, repairing, or recharging their Tech Jacket with engineering tools, an external power source, or undamaged rest? Active combat, hasty adjustments under fire, or lacking safe time do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Symbiotic relays chime green across your visor as the Tech Jacket locks back onto your neural pulse, restoring full plating, flight thrusters, and weapon power.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"912ugKNs\"}]},\"Race: offer Salvage Rights on Geldaria [Geldarian]\":{\"name\":\"Race: offer Salvage Rights on Geldaria [Geldarian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"BV4p6erL\"},{\"type\":\"quest-status\",\"questId\":\"djluc6lF\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago)|The Cosmos|jTlCbl_S)$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":60}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Your Tech Jacket's comm-band crackles to life with a faint Geldarian distress cipher relayed by a Coalition of Planets scout. An A.I.M. salvage freighter drifting in Earth Orbit is cutting open a dormant bonded suit for drone tech, and a Viltrumite listening post is locking onto the signal. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"djluc6lF\"}]},\"Race: offer The Coalition's Ledger [Geldarian]\":{\"name\":\"Race: offer The Coalition's Ledger [Geldarian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"BV4p6erL\"},{\"type\":\"quest-status\",\"questId\":\"8QA-eAFT\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago)|The Cosmos|jTlCbl_S)$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":11},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":180}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: An encrypted Coalition of Planets burst decrypts across your visor from Allen the Alien. He has traced two captive Geldarian armorers forced to service a hidden Viltrumite supply cache in Viltrum Orbit, and he needs someone who knows their tech to slip in for a rescue or blow the Imperial stockpile sky-high. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"8QA-eAFT\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Geldarian]\"];\n  log('[RACE] loaded ' + n + ' for Geldarian');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 989
+      }
+    }
+  }
+}

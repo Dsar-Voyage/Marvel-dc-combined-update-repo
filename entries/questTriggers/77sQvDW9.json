@@ -1,0 +1,27 @@
+{
+  "77sQvDW9": {
+    "id": "77sQvDW9",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player delivered a readiness evaluation of Earth's defenders to the Coalition, forged a peaceful intelligence pact instead of a combat test, or formally defied Talescria's directive? Simply putting off the message or walking away undecided does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "CpsHORji"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 536
+      }
+    }
+  }
+}

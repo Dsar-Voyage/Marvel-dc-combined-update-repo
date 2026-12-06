@@ -1,0 +1,30 @@
+{
+  "tk_juOT4": {
+    "id": "tk_juOT4",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Human-Atlantean Hybrid]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "LQhQeIrh"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Parched Hybrid [Human-Atlantean Hybrid]\":{\"name\":\"Race: Parched Hybrid [Human-Atlantean Hybrid]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"LQhQeIrh\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"Hddt7q5-\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ff]ire|[Ff]lam|[Hh]eat|[Bb]urn|[Dd]esert|[Dd]ehydr|[Pp]arch|[Dd]ry|[Ii]nland|[Dd]ays\"},{\"type\":\"story\",\"query\":\"Has the player spent two or more days inland without immersing in water, or just suffered heavy exposure to desert heat, fire attacks, or severely dehydrating conditions? Mild warm weather, ordinary indoor scenes, or a brief spark of flame does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The player's throat rasps in the dry air and the dense muscle beneath their skin turns leaden. They can endure ashore far longer than a pure Atlantean, yet their hybrid body is demanding deep water soon.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"Hddt7q5-\"}]},\"Race: Parched Hybrid ends [Human-Atlantean Hybrid]\":{\"name\":\"Race: Parched Hybrid ends [Human-Atlantean Hybrid]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"Hddt7q5-\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ww]ater|[Oo]cean|[Rr]iver|[Rr]ain|[Pp]ool|[Ss]ubmerg|[Ss]oak|[Bb]ath|[Aa]quat|[Ss]wim\"},{\"type\":\"story\",\"query\":\"Did the player just submerge in a body of water, enter an aquatic or undersea location, or take a full soak in a bath or drenching rainstorm? Merely taking a drink, washing their face, or viewing water from dry land does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Cool water floods over the player's skin and eases the tight gill-lines at their neck. Dense Atlantean strength surges back through their limbs as the dryness breaks.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"Hddt7q5-\"}]},\"Race: offer Blood in the Harbor [Human-Atlantean Hybrid]\":{\"name\":\"Race: offer Blood in the Harbor [Human-Atlantean Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"LQhQeIrh\"},{\"type\":\"quest-status\",\"questId\":\"V0XDtiP2\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":3},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":30},{\"type\":\"party-region\",\"operator\":\"regex\",\"value\":\"Hero C|Federal|Delaware|Academi|Undersea|Poseid|Dome G|Everg|Caribb|am H|am D|ven D|Hob's|Upper N\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A faint sheen of crude fouls the incoming tide before an urgent Atlantean distress pulse hammers the player's inner ear. Word flashes across harbor channels too: a Roxxon Energy rig off Amnesty Bay has ruptured over a patrol trench, trapping an injured Atlantean scout between Coast Guard cutters and Orm's approaching loyalists. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"V0XDtiP2\"}]},\"Race: offer Between Two Thrones [Human-Atlantean Hybrid]\":{\"name\":\"Race: offer Between Two Thrones [Human-Atlantean Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"LQhQeIrh\"},{\"type\":\"quest-status\",\"questId\":\"j7vpbjwc\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":7},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":150},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A soaked Atlantean courier slips out of the shadows and presses a carved shell token into the player's hand before vanishing. Encoded hydro-script reveals that Black Manta is auctioning stolen Atlantean armory weapons tonight at the Blüdhaven Blackline Warehouse, and envoys for both Queen Mera and King Namor want a half-blood inside. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"j7vpbjwc\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Human-Atlantean Hybrid]\"];\n  log('[RACE] loaded ' + n + ' for Human-Atlantean Hybrid');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 993
+      }
+    }
+  }
+}

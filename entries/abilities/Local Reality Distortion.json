@@ -4,14 +4,23 @@
     "components": {
       "Ability": {
         "name": "Local Reality Distortion",
-        "bonus": 11,
-        "cooldown": 30,
-        "description": "Temporarily alter one bounded environmental fact such as distance, orientation, material behavior, or access without rewriting history.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You court magical strain to twist a bounded patch of space, warping stone and distance while volatile hex-fire lashes everyone inside without rewriting history. Effect: Controls the field with warped terrain and hits every enemy in the area. Damage type: arcane.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Chaos Hexcraft"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "sorcery"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

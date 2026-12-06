@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Apex Metamorph",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Force a deeper bodily rewrite that grants a more dangerous hybrid form built for survival, violence, or infiltration under pressure.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You force a total cellular rewrite into a monstrous hybrid form, knitting torn flesh shut as sweeping bone blades carve through everyone nearby. Effect: Heals you immediately and hits every enemy in the area, though prolonged shifting risks eroding your identity. Damage type: slashing.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
-            "variable": "deception"
+            "amount": 45,
+            "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

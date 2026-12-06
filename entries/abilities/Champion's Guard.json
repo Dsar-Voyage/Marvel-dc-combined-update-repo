@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Champion's Guard",
-        "bonus": 14,
-        "cooldown": 18,
-        "description": "Brace body and spirit with divine energy to protect yourself or interpose against a powerful attack.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You flare with radiant stormlight and interpose your empowered frame, wrapping the moment in your patron's oath-bound ward. Effect: Shields you or one ally so the next attack is blocked or greatly reduced.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Divine Lightning Channeling"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

@@ -1,0 +1,27 @@
+{
+  "-MLW9gS9": {
+    "id": "-MLW9gS9",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the Jotunheim breach been sealed and the Frost Giant raiding party defeated, captured for Asgard, or parleyed into retreat with the Casket fragment resolved? Ignoring Heimdall's call or walking away does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "cXSZkQhJ"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 440
+      }
+    }
+  }
+}

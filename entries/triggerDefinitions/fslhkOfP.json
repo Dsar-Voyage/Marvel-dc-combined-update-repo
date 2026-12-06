@@ -1,0 +1,30 @@
+{
+  "fslhkOfP": {
+    "id": "fslhkOfP",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Nova-Bound]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "_ima6ekF"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Nova Burnout [Nova-Bound]\":{\"name\":\"Race: Nova Burnout [Nova-Bound]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"_ima6ekF\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"8BXzOQn9\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Nova|Worldmind|[Ll]imit|[Oo]verrid|[Oo]verload|[Ee]xhaust|[Dd]rain|[Nn]ullif|[Gg]ravimet\"},{\"type\":\"story\",\"query\":\"Did the player push the Nova Force past safe limits, override Worldmind limiters, exhaust their energy in intense combat, or suffer heavy nullification damage? Does NOT count for routine flight, light energy blasts, or normal combat without overexertion.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A harsh Xandarian chime rings inside the player's skull as golden static arcs off their collarbones—conduit overdraw at critical threshold. The Worldmind cuts in, clipped and urgent, throttling the Nova Force before the player burns out.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"8BXzOQn9\"}]},\"Race: Nova Burnout ends [Nova-Bound]\":{\"name\":\"Race: Nova Burnout ends [Nova-Bound]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"8BXzOQn9\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Rr]est|[Vv]ent|Xandar|Worldmind|[Rr]elay|[Dd]iagnos|[Ss]ync|[Ss]le[ep]|[Qq]uiet|[Cc]alm\"},{\"type\":\"story\",\"query\":\"Has the player rested to vent gravimetric buildup, synced with a Xandarian relay or Worldmind diagnostic, or completed a full scene without flaring the Nova Force? Does NOT count if they kept firing Nova blasts or stayed in heated combat.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The golden static dies down and the Worldmind's warning glyphs shift back to steady blue. Conduit telemetry is balanced again.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"8BXzOQn9\"}]},\"Race: offer Jurisdiction: Sector 2814 [Nova-Bound]\":{\"name\":\"Race: offer Jurisdiction: Sector 2814 [Nova-Bound]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"_ima6ekF\"},{\"type\":\"quest-status\",\"questId\":\"99xLkHss\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":6},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":40},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago)|The Cosmos)$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The Xandarian Worldmind chimes inside the player's skull with a Nova Centurion's distress cipher from an Annihilation Wave scout incursion in Earth Orbit. At the same instant, a Green Lantern patrol officer cuts across the band to warn the player off their sector. Offer the choice to cooperate with the Lantern, claim Xandarian jurisdiction, or extract the Centurion quietly. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"99xLkHss\"}]},\"Race: offer Ghost of Xandar [Nova-Bound]\":{\"name\":\"Race: offer Ghost of Xandar [Nova-Bound]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"_ima6ekF\"},{\"type\":\"quest-status\",\"questId\":\"nc9oFDm8\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":12},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":85},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago)|The Cosmos|Xandar)$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A ghost-frequency Xandarian ping breaks into the player's Nova link, tracing a Worldmind backup shard inside a wrecked freighter off Knowhere Port. Telemetry flags Ravager salvagers and a lone Viltrumite scout closing on the hull. Offer the choice to restore the shard to the Corps, wipe its Centurion roster, or bind it into their own conduit. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"nc9oFDm8\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Nova-Bound]\"];\n  log('[RACE] loaded ' + n + ' for Nova-Bound');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1007
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "-G72dJc9": {
+    "id": "-G72dJc9",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player recovered the encrypted Brainiac data-shard and either delivered it to allied scientists, permanently purged it, or decrypted and kept it? Merely ignoring the probe's cipher or leaving the shard unclaimed does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "fo5Tmfxz"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 454
+      }
+    }
+  }
+}

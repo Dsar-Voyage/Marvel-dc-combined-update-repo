@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Cutting Gust",
-        "bonus": 14,
-        "cooldown": 16,
-        "description": "Shape compressed air into a slicing burst or forceful stream that pressures targets at range.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You fold ambient wind into a whistling, razor-edged crescent that threads past loose debris to carve cleanly into your mark. Effect: Hits hard against one target. Damage type: slashing.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Air Control"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

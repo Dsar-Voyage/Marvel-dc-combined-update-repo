@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Stellar Overdrive",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Channel a denser burst of cosmic throughput that makes your next act feel like it came from somewhere much larger than you.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You open your conduit wide to a roaring stellar tide that sears your veins and draws distant notice, flooding the area in blinding cosmic fire. Effect: Hits every enemy in the area and blinds the group so their next attacks go badly off. Damage type: cosmic.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

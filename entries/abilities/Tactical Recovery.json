@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Tactical Recovery",
-        "bonus": 9,
-        "cooldown": 16,
-        "description": "Reset your breathing, posture, and combat rhythm with professional efficiency to recover momentum mid-conflict.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You snap your breathing, posture, and combat rhythm back into disciplined alignment mid-exchange to weather the grind of attrition. Effect: Heals you, returning health now.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Super-Soldier Training"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "tactics"
           }
         ]
       },

@@ -1,0 +1,30 @@
+{
+  "XNlIlMEZ": {
+    "id": "XNlIlMEZ",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Meta-Human]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "qRTODIWU"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Meta-Gene Overdrive [Meta-Human]\":{\"name\":\"Race: Meta-Gene Overdrive [Meta-Human]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"qRTODIWU\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"01z9ty91\"},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":10},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ii]njur|[Ww]ound|[Bb]lood|[Ss]hock|[Tt]rauma|[Gg]rief|[Ll]imit|[Oo]ver[el]|[Ss]train\"},{\"type\":\"story\",\"query\":\"Has the Meta-Human character just suffered heavy injury, experienced severe emotional shock, or pushed their powers past safe limits during a high-stakes crisis? Casual power use, minor scrapes, or routine training does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A sharp spike runs down the character's spine as their meta-gene slips its leash. Describe their power surging hotter than intended, crackling at the edges of control, leaving visible environmental fallout, and drawing every eye nearby.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"01z9ty91\"}]},\"Race: Meta-Gene Overdrive ends [Meta-Human]\":{\"name\":\"Race: Meta-Gene Overdrive ends [Meta-Human]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"01z9ty91\"},{\"type\":\"action-text\",\"operator\":\"regex\",\"value\":\"[Rr]est|[Ss]le[ep]|[Gg]round|[Cc]alm|[Bb]reath|[Vv]ent|[Mm]edic|[Ss]tabil|S.T.A.R|STAR\"},{\"type\":\"action\",\"query\":\"Does the player's action have the Meta-Human rest and ground themselves out of combat, safely vent their excess power away from danger, or receive medical or S.T.A.R. Labs stabilization treatment? Continuing to fight, pushing powers harder, or merely taking a quick breath mid-battle does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The static behind the character's teeth fades as the volatile surge bleeds off. Their pulse steadies, their meta-gene settles, and fine control returns.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"01z9ty91\"}]},\"Race: offer The Cadmus Offer [Meta-Human]\":{\"name\":\"Race: offer The Cadmus Offer [Meta-Human]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"qRTODIWU\"},{\"type\":\"quest-status\",\"questId\":\"stv7qJEU\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":36},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A black sedan idles at the curb right now; a clean-cut Project Cadmus recruiter backed by quiet GDA consultants steps out holding the character's activation hospital chart and a mobile clinic pass linked to Project Cadmus. They claim their meta-gene is destabilizing and offer stabilization tech and legal cover for tissue samples and consultant call-ups. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"stv7qJEU\"}]},\"Race: offer The Dampener Black Market [Meta-Human]\":{\"name\":\"Race: offer The Dampener Black Market [Meta-Human]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"qRTODIWU\"},{\"type\":\"quest-status\",\"questId\":\"DIhkihEv\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":10},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":130},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A hollow pulse makes the character's knees buckle and their meta-gene flicker—word flashes across local channels and street chatter that an underworld arms crew just test-fired a wide-band meta-gene nullifier bomb built from stolen S.T.A.R. Labs and A.R.G.U.S. collars inside a Central City industrial warehouse before its live city-block blast. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"DIhkihEv\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Meta-Human]\"];\n  log('[RACE] loaded ' + n + ' for Meta-Human');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1004
+      }
+    }
+  }
+}

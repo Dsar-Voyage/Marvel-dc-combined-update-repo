@@ -1,4 +1,4 @@
-# triggerDefinitions: 972 entries (12.03)
+# triggerDefinitions: 1030 entries (12.06)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -591,6 +591,61 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Power: Solar depletion onset [Kryptonian] | `Power: Solar depletion onset [Kryptonian]` | [Power_ Solar depletion onset [Kryptonian].json](<Power_ Solar depletion onset [Kryptonian].json>) |
 | Power: Solar depletion onset [Tamaranean] | `Power: Solar depletion onset [Tamaranean]` | [Power_ Solar depletion onset [Tamaranean].json](<Power_ Solar depletion onset [Tamaranean].json>) |
 | Power: Solar depletion recovery | `Power: Solar depletion recovery` | [Power_ Solar depletion recovery.json](<Power_ Solar depletion recovery.json>) |
+| Race: load [Amazon] | `90r5DROV` | [90r5DROV.json](<90r5DROV.json>) |
+| Race: load [Asgardian-Blooded] | `p7tlaAz6` | [p7tlaAz6.json](<p7tlaAz6.json>) |
+| Race: load [Asgardian] | `4TCDr8Xe` | [4TCDr8Xe.json](<4TCDr8Xe.json>) |
+| Race: load [Atlantean] | `6QfaM92j` | [6QfaM92j.json](<6QfaM92j.json>) |
+| Race: load [Badoon] | `Vn-CmCkG` | [Vn-CmCkG.json](<Vn-CmCkG.json>) |
+| Race: load [Brood] | `VYRp00E_` | [VYRp00E_.json](<VYRp00E_.json>) |
+| Race: load [Centaurian] | `ZZ995JdV` | [ZZ995JdV.json](<ZZ995JdV.json>) |
+| Race: load [Chitauri] | `OdfwB28o` | [OdfwB28o.json](<OdfwB28o.json>) |
+| Race: load [Coluan] | `PuvGWp8M` | [PuvGWp8M.json](<PuvGWp8M.json>) |
+| Race: load [Cotati] | `aLaVLwGW` | [aLaVLwGW.json](<aLaVLwGW.json>) |
+| Race: load [Czarnian Hybrid] | `GZkDyuQD` | [GZkDyuQD.json](<GZkDyuQD.json>) |
+| Race: load [Daxamite] | `Kg1vTs8I` | [Kg1vTs8I.json](<Kg1vTs8I.json>) |
+| Race: load [Demigod] | `D4FvD0lv` | [D4FvD0lv.json](<D4FvD0lv.json>) |
+| Race: load [Deviant] | `RwyHZLR3` | [RwyHZLR3.json](<RwyHZLR3.json>) |
+| Race: load [Dominator] | `4Mk9ZxdL` | [4Mk9ZxdL.json](<4Mk9ZxdL.json>) |
+| Race: load [Eternal] | `8xsVMrz3` | [8xsVMrz3.json](<8xsVMrz3.json>) |
+| Race: load [Flaxan] | `wM832ftN` | [wM832ftN.json](<wM832ftN.json>) |
+| Race: load [Frost Giant] | `Pic_qoe1` | [Pic_qoe1.json](<Pic_qoe1.json>) |
+| Race: load [Geldarian] | `QeqnaE7s` | [QeqnaE7s.json](<QeqnaE7s.json>) |
+| Race: load [Green Martian] | `nQpc8zEG` | [nQpc8zEG.json](<nQpc8zEG.json>) |
+| Race: load [Human-Amazonian Hybrid] | `F44WCiay` | [F44WCiay.json](<F44WCiay.json>) |
+| Race: load [Human-Atlantean Hybrid] | `tk_juOT4` | [tk_juOT4.json](<tk_juOT4.json>) |
+| Race: load [Human-Inhuman Hybrid] | `XNLa77Aw` | [XNLa77Aw.json](<XNLa77Aw.json>) |
+| Race: load [Human-Kryptonian Hybrid] | `K4OHPwfA` | [K4OHPwfA.json](<K4OHPwfA.json>) |
+| Race: load [Human-Martian Hybrid] | `EYrzbLWM` | [EYrzbLWM.json](<EYrzbLWM.json>) |
+| Race: load [Human] | `zscGB3Xr` | [zscGB3Xr.json](<zscGB3Xr.json>) |
+| Race: load [Inhuman] | `fzX0LOAs` | [fzX0LOAs.json](<fzX0LOAs.json>) |
+| Race: load [Invincible-Setting Martian] | `hkjh42X5` | [hkjh42X5.json](<hkjh42X5.json>) |
+| Race: load [Khund] | `deK5jjvj` | [deK5jjvj.json](<deK5jjvj.json>) |
+| Race: load [Klyntar] | `RDn_oZgT` | [RDn_oZgT.json](<RDn_oZgT.json>) |
+| Race: load [Kree Hybrid] | `Ql315qMZ` | [Ql315qMZ.json](<Ql315qMZ.json>) |
+| Race: load [Kree] | `Oh89dXJ5` | [Oh89dXJ5.json](<Oh89dXJ5.json>) |
+| Race: load [Kryptonian] | `6JcMtHPS` | [6JcMtHPS.json](<6JcMtHPS.json>) |
+| Race: load [Meta-Human] | `XNlIlMEZ` | [XNlIlMEZ.json](<XNlIlMEZ.json>) |
+| Race: load [Mutant] | `ZxQ7x9Q4` | [ZxQ7x9Q4.json](<ZxQ7x9Q4.json>) |
+| Race: load [New God] | `3Ml-l9ZL` | [3Ml-l9ZL.json](<3Ml-l9ZL.json>) |
+| Race: load [Nova-Bound] | `fslhkOfP` | [fslhkOfP.json](<fslhkOfP.json>) |
+| Race: load [Oan] | `LmVg_p7r` | [LmVg_p7r.json](<LmVg_p7r.json>) |
+| Race: load [Rannian] | `0QoJoikB` | [0QoJoikB.json](<0QoJoikB.json>) |
+| Race: load [Reaniman Conversion] | `CTxYNF3W` | [CTxYNF3W.json](<CTxYNF3W.json>) |
+| Race: load [Red Martian] | `bhK02r-a` | [bhK02r-a.json](<bhK02r-a.json>) |
+| Race: load [Sequid Host] | `DX7AGo2u` | [DX7AGo2u.json](<DX7AGo2u.json>) |
+| Race: load [Shi'ar] | `Wt8gZBHS` | [Wt8gZBHS.json](<Wt8gZBHS.json>) |
+| Race: load [Skrull Hybrid] | `-2-Ig61H` | [-2-Ig61H.json](<-2-Ig61H.json>) |
+| Race: load [Skrull] | `3Y9IPKgV` | [3Y9IPKgV.json](<3Y9IPKgV.json>) |
+| Race: load [Synthetic Being] | `Khn1RZbq` | [Khn1RZbq.json](<Khn1RZbq.json>) |
+| Race: load [Tamaranean] | `F4OLi6iw` | [F4OLi6iw.json](<F4OLi6iw.json>) |
+| Race: load [Thanagarian] | `eQJwBcZC` | [eQJwBcZC.json](<eQJwBcZC.json>) |
+| Race: load [Thraxan] | `zadbuTs0` | [zadbuTs0.json](<zadbuTs0.json>) |
+| Race: load [Unopan] | `CR54JSO0` | [CR54JSO0.json](<CR54JSO0.json>) |
+| Race: load [Viltrumite Hybrid] | `IyAPgKrt` | [IyAPgKrt.json](<IyAPgKrt.json>) |
+| Race: load [Viltrumite-Human Hybrid] | `3wV1fKHx` | [3wV1fKHx.json](<3wV1fKHx.json>) |
+| Race: load [Viltrumite-Thraxan Hybrid] | `oW-yAMrD` | [oW-yAMrD.json](<oW-yAMrD.json>) |
+| Race: load [Viltrumite] | `ViIQqqE0` | [ViIQqqE0.json](<ViIQqqE0.json>) |
+| Race: load [White Martian] | `FoU2UpaB` | [FoU2UpaB.json](<FoU2UpaB.json>) |
 | Reader: divergence | `Reader: divergence` | [Reader_ divergence.json](<Reader_ divergence.json>) |
 | Reader: foreknowledge spent | `Reader: foreknowledge spent` | [Reader_ foreknowledge spent.json](<Reader_ foreknowledge spent.json>) |
 | Reader: identity slip | `Reader: identity slip` | [Reader_ identity slip.json](<Reader_ identity slip.json>) |
@@ -904,7 +959,10 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Travel: go home | `Travel: go home` | [Travel_ go home.json](<Travel_ go home.json>) |
 | Travel: go home [base] | `Travel: go home [base]` | [Travel_ go home [base].json](<Travel_ go home [base].json>) |
 | Travel: go home [Chicago] | `Travel: go home [Chicago]` | [Travel_ go home [Chicago].json](<Travel_ go home [Chicago].json>) |
+| Travel: go home [Gotham City] | `stJrvqu4` | [stJrvqu4.json](<stJrvqu4.json>) |
+| Travel: go home [Los Angeles] | `y8OTVHBE` | [y8OTVHBE.json](<y8OTVHBE.json>) |
 | Travel: go home [Metropolis] | `Travel: go home [Metropolis]` | [Travel_ go home [Metropolis].json](<Travel_ go home [Metropolis].json>) |
+| Travel: go home [New York City] | `t55dh_OY` | [t55dh_OY.json](<t55dh_OY.json>) |
 | Travel: resolver | `Travel: resolver` | [Travel_ resolver.json](<Travel_ resolver.json>) |
 | Travel: resolver [layers] | `Travel: resolver [layers]` | [Travel_ resolver [layers].json](<Travel_ resolver [layers].json>) |
 | Travel: table | `Travel: table` | [Travel_ table.json](<Travel_ table.json>) |
@@ -975,4 +1033,4 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Travel: way wayStars [Yellow Ring Bearer] | `Travel: way wayStars [Yellow Ring Bearer]` | [Travel_ way wayStars [Yellow Ring Bearer].json](<Travel_ way wayStars [Yellow Ring Bearer].json>) |
 | Travel: wilderness | `Travel: wilderness` | [Travel_ wilderness.json](<Travel_ wilderness.json>) |
 | Turn: watch | `Turn: watch` | [Turn_ watch.json](<Turn_ watch.json>) |
-| Version check: build 2026-11-16.72b6d1 | `Us3tizDY` | [Us3tizDY.json](<Us3tizDY.json>) |
+| Version check: build 2026-11-16.9ee99e | `hrwKGQSa` | [hrwKGQSa.json](<hrwKGQSa.json>) |

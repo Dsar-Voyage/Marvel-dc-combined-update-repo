@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Shatter Note",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Hit the exact frequency needed to crack fragile structures, destabilize constructs, or rupture an enemy's composure through violent vibration. Damage type: sonic.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You hold a pure, rising pitch until it locks onto a target's resonant frequency and snaps rigid materials apart in a violent crack. Effect: Breaks a defense such as a barrier, force field, or sealed lock, risking nearby glass and your own ears.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Sonic Mastery"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

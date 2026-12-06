@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "EMP Pulse",
-        "bonus": 13,
-        "cooldown": 18,
-        "description": "Emit a short-range electromagnetic pulse that disrupts electronics, disables communication devices, and temporarily burns out unshielded systems in a small radius. Affects friendly tech in range equally — this does not discriminate by allegiance.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You dump stored charge in a short-range electromagnetic surge that scrambles unshielded electronics indiscriminately, friendly gear included. Effect: Disarms a close target of unshielded gadgets or tech weapons. Damage type: emp.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Bio-Electric"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

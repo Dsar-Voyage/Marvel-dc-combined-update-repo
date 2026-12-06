@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Web Net",
-        "bonus": 9,
-        "cooldown": 16,
-        "description": "Deploy a wide-spread web net that tangles multiple targets in an area simultaneously. Less precise than a single Web Shot but covers far more ground — ideal for crowd control, blocking an exit path, or slowing a large group without lethal force.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You fan a dense lattice of anchored web lines across an alley, doorway, or stairwell to seal lanes and snare advancing foes. Effect: Controls the field with sticky web barriers that block or channel enemies, demanding anchor points and heavy web supply.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Web-Slinging"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "acrobatics"
           }
         ]
       },

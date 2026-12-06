@@ -1,0 +1,27 @@
+{
+  "KAayxCUw": {
+    "id": "KAayxCUw",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Did the player resolve the Blüdhaven metahuman extraction job by siding with the GDA, siding with Amanda Waller's fixer, playing both agencies against each other, or warning the target? Simply burning both dossiers without intervening or ignoring the offers does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "qz4_Mjjy"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 478
+      }
+    }
+  }
+}

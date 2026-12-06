@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Orbital Cage",
-        "bonus": 15,
-        "cooldown": 30,
-        "description": "Apply cosmic orbital mechanics at local range, generating a gravitational field that pins and compresses through genuine stellar physics rather than a personal power's approximation. Strength cannot push against actual mass physics. Continuously expensive to maintain at close range; the cosmic alignment required for orbital density drains focus reserves each round it holds.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "Miniature stellar gravity locks around your enemy, crushing them inside a glowing orbital ring that defies raw strength. Effect: Pins one target until it breaks free and hits hard. Damage type: cosmic.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Cosmic Channel"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "power_control"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

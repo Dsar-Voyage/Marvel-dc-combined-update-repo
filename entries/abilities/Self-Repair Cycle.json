@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Self-Repair Cycle",
-        "bonus": 9,
-        "cooldown": 20,
-        "description": "Redirect power into damaged armor systems after immediate pressure eases, restoring function over meaningful time.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You divert reserve power into damaged suit systems after taking punishment, letting nanotech plates seal breaches and stabilize your body while leaving scorch scars behind. Effect: Heals you now.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Tech Jacket Bond"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "alien_technology"
           }
         ]
       },

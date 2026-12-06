@@ -1,0 +1,27 @@
+{
+  "QtOfklwj": {
+    "id": "QtOfklwj",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player ended the Kree retrieval threat by destroying their tracking beacon, defeating the Kree sentry unit, or securing lasting protection from Attilan, S.H.I.E.L.D., or the GDA? Simply escaping one drone while the hunt continues does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "BefDTK6p"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 485
+      }
+    }
+  }
+}

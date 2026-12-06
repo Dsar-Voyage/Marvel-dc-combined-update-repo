@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Hellstorm Pact",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Open a broader infernal channel for one vicious exchange, trading safety for scale as hell-power floods the scene around you.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You draw deep on your infernal ledger, flooding the area with roaring brimstone flames that scorch sinners and choke every lane in fire. Effect: Hits every enemy in the area and controls the field with walls of flame that block and channel movement. Damage type: fire.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "sorcery"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

@@ -1,0 +1,27 @@
+{
+  "sd4mPnWO": {
+    "id": "sd4mPnWO",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player entered the mist-choked district in New York City and resolved the Terrigen incident by securing the cocoons for Attilan, dispersing the mist with the X-Men, or brokering a containment truce between both sides? Walking away, ignoring the summons, or merely observing from afar does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "4aIvrd1b"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 490
+      }
+    }
+  }
+}

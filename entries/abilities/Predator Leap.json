@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Predator Leap",
-        "bonus": 14,
-        "cooldown": 16,
-        "description": "Explode into motion with a sudden lunge, pounce, or wall-assisted launch that closes distance brutally fast.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You coil like a cornered beast and launch off walls or rubble in an explosive pounce that crosses the battlefield in a heartbeat. Effect: Moves you instantly to reposition, escape, or reach anyone in sight.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Feral Mutation"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "brawling"
           }
         ]
       },

@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Regenerative Attrition",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Deliberately accept a survivable injury to secure a decisive grip, angle, or counter, relying on accelerated healing afterward. The original damage applies and regeneration takes time. Damage type: slashing.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You step deliberately inside an enemy's swing, letting rapidly knitting flesh absorb the clash while you trap their limb and carve a brutal point-blank counter. Effect: Heals you now and hits hard. Damage type: slashing.",
         "requirements": [
           {
             "type": "trait",
@@ -17,6 +17,10 @@
             "type": "trait",
             "amount": 1,
             "variable": "Healing Factor"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

@@ -1,0 +1,30 @@
+{
+  "XNLa77Aw": {
+    "id": "XNLa77Aw",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Human-Inhuman Hybrid]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "wuY6tcf3"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Terrigen Overdrive [Human-Inhuman Hybrid]\":{\"name\":\"Race: Terrigen Overdrive [Human-Inhuman Hybrid]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"wuY6tcf3\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"dC1DTDA-\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Terrigen|Kree|Inhuman|Attilan|[Gg]enet|[Oo]ver[eu]|[Ll]imit|[Ss]train|[Ee]xhaust|[Mm]ist \"},{\"type\":\"story\",\"query\":\"Did the player just push or repeatedly overuse their Terrigen ability past safe limits in combat, or suffer direct exposure to Terrigen Mist or active Kree genetic technology? Routine light use of powers, ordinary injuries, or merely discussing Inhumans or Kree does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A sharp crystalline fever shoots down the player's spine as Terrigen markers flare beneath their skin. Their unfinished transformation surges hotter than their human frame wants to hold—potent for now, yet loud to anyone scanning for Inhumans.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"dC1DTDA-\"}]},\"Race: Terrigen Overdrive ends [Human-Inhuman Hybrid]\":{\"name\":\"Race: Terrigen Overdrive ends [Human-Inhuman Hybrid]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"dC1DTDA-\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Attilan|Terrigen|[Mm]edic|[Ss]tabil|[Gg]enet|[Qq]uiet|[Rr]est|[Ss]le[ep]|[Dd]ay|[Hh]eal\"},{\"type\":\"story\",\"query\":\"Did the player just complete focused medical or Attilan stabilization for their Terrigen genetics, or pass a full quiet day without straining their altered abilities? Catching a brief breath mid-fight or continuing to fire Terrigen powers does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The crystalline heat beneath the player's veins cools back to a steady hum. Their half-awakened Terrigenesis settles into quiet equilibrium once more.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"dC1DTDA-\"}]},\"Race: offer The Unfinished Cocoon [Human-Inhuman Hybrid]\":{\"name\":\"Race: offer The Unfinished Cocoon [Human-Inhuman Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"wuY6tcf3\"},{\"type\":\"quest-status\",\"questId\":\"PkbdfTfB\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":36},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A trembling teenager whose fingertips crackle with unstable static ducks out of a side alley and grabs the player's sleeve, recognizing the same half-turned Terrigen pulse. Smugglers on the New York City waterfront are peddling diluted crystals, and Karnak's New Attilan Royal Guard drones are already sweeping for unregistered hybrids. They beg for help. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"PkbdfTfB\"}]},\"Race: offer Kree Harvest [Human-Inhuman Hybrid]\":{\"name\":\"Race: offer Kree Harvest [Human-Inhuman Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"wuY6tcf3\"},{\"type\":\"quest-status\",\"questId\":\"BefDTK6p\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":8},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":180},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The player's phone scrambles into glowing blue Kree glyphs as a hunter drone pings their Terrigen pulse from overhead. At the same instant, an encrypted Attilan frequency opens—Queen Medusa's envoys warn that a Kree sentry unit is harvesting hybrids and offer extraction to Attilan in exchange for an oath of fealty. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"BefDTK6p\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Human-Inhuman Hybrid]\"];\n  log('[RACE] loaded ' + n + ' for Human-Inhuman Hybrid');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 994
+      }
+    }
+  }
+}

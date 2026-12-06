@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Magma Surge",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Force stone and heat into each other until rock liquefies into directed magma or superheated rubble, output that burns on contact, sticks, and stays hot long after delivery. Slower to generate than raw fire output and requires geological material to work from. Collapsed terrain, rock, concrete, or mineral-rich soil provide source material; aerial environments offer nothing.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You superheat torn bedrock into a glowing river of molten stone that melts cover and seals the ground in lava. Effect: Breaks a defense and controls the field. Damage type: fire.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Fire Control"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "power_control"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

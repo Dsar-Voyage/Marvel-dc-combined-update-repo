@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Modular Combat Frame",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Interface your synthetic chassis directly with your own gadgeteer work: self-installing upgrades mid-fight, using your body as a mounting platform for field-assembled tools, or running equipment diagnostics through your own processing. Faster than external tech integration. Failed gadgeteer work creates feedback that affects your body, not just the equipment.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "Your synthetic chassis snaps open mid-clash to self-assemble custom gadgetry, snatching an enemy's weapon with a magnetic pulse while raising an integrated ward. Effect: Disarms one target and shields you.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Gadgeteer"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "engineering"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Reinforced Frame",
-        "bonus": 14,
-        "cooldown": 18,
-        "description": "Lock internal braces and armor around vital systems to withstand severe impact and structural stress.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You clamp internal steel braces and armored plating over your vitals, taking the brunt of a blow for yourself or an ally with a harsh metallic clang. Effect: Shields you or one ally, blocking or greatly reducing the next attack.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Reanimen Augmentation"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "durability"
           }
         ]
       },

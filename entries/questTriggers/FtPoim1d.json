@@ -1,0 +1,27 @@
+{
+  "FtPoim1d": {
+    "id": "FtPoim1d",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Did the player defeat or banish the escaped Tartarus beast in Boston and make a clear declaration of allegiance regarding the pantheon, the Amazons, or mortal independence? Refusing the herald and letting the beast run unchecked does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "ia0CxNut"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 462
+      }
+    }
+  }
+}

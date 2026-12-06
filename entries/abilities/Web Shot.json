@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Web Shot",
-        "bonus": 13,
-        "cooldown": 14,
-        "description": "Fire a fast line of webbing to restrain, disarm, anchor, interrupt movement, or create an improvised traversal point.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You fire a tight, rapid strand of high-tensile webbing to lash a target's limbs or anchor them straight to the nearest surface. Effect: Pins or restrains one target until it breaks free, though slick rain or spent reserves cut your grip.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Web-Slinging"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "acrobatics"
           }
         ]
       },

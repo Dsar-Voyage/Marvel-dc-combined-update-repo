@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Hall of Lies",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Layer overlapping illusions so thoroughly that enemies waste force, trust false openings, and lose control of the battlefield's logic.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You overwrite the battlefield with layered corridors, phantom doorways, and shifting decoys until nobody trusts their own eyes. Effect: Controls the field to channel enemies and disorients a group so their next attacks are badly off, demanding fierce focus.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 60,
+            "amount": 45,
             "variable": "deception"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

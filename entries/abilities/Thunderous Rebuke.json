@@ -4,14 +4,23 @@
     "components": {
       "Ability": {
         "name": "Thunderous Rebuke",
-        "bonus": 10,
-        "cooldown": 20,
-        "description": "Release a close-range divine shockwave that drives back enemies and disrupts hostile magic.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You unleash a roaring shockwave of sacred lightning, courting divine overextension as thunder blasts foes back and unravels hostile wards. Effect: Knocks back a group of nearby enemies and breaks a barrier or force field. Damage type: lightning.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Divine Lightning Channeling"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

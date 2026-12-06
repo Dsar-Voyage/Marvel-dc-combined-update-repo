@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Polar Cataclysm",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Rip metal, current, and momentum into one ugly magnetic event that distorts the whole space around the fight.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You wrench every girder, blade, and loose scrap nearby into a shrieking magnetic storm that scrambles electronics across the fight. Effect: Hits every enemy in the area and knocks down the group where metal is abundant. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

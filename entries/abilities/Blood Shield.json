@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Blood Shield",
-        "bonus": 15,
-        "cooldown": 16,
-        "description": "Wrap yourself in seething red force that lets you bull through pain, hold momentum, and look more dangerous than sane.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "Seething crimson light hardens over your body like arterial armor, letting you bull through incoming punishment while fury clouds restraint. Effect: Shields you so the next attack is blocked or greatly reduced.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Red Ring Bearer"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

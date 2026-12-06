@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Astral Seal",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Stamp a larger arcane seal into the scene to lock movement, reinforce wards, or turn a contested space into your ritual ground.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You stamp a costly ritual circle across the floor, unleashing disciplined mystic fire across trespassers while clamping runic bindings onto a key foe. Effect: Hits every enemy in the area and pins one target until it breaks free. Damage type: arcane.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "sorcery"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

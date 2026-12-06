@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Sovereign Overdrive",
-        "bonus": 19,
-        "cooldown": 30,
-        "description": "Force your cardiovascular system into overdrive, flooding muscle and brain with oxygen and bio-energy at once. Strength, speed, and stamina surge from your own attributes rather than replacing them, so the burst rewards a body that was already trained. Activation cannot be concealed or bluffed. Cost escalates within a scene: the first use spends blood and stamina, a second use in the same scene costs double and leaves you visibly failing, and a third forces cardiac collapse — health drops to a floor of 1 and stops there, you are incapacitated for the rest of the scene, and a lasting heart injury halves overdrive duration until real medical care treats it. The collapse never kills and never ends the run. Cold, blood already lost, anticoagulants, dampening fields, and any open wound shorten the window or stop the surge before it starts.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "Draining heavy blood in an unmistakable crimson surge that risks collapse if pushed again, you blur across the field and slam a foe senseless. Effect: Moves you instantly to reach anyone in sight and stuns one target so it loses its next action. Damage type: bludgeoning.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 20,
+            "amount": 45,
             "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

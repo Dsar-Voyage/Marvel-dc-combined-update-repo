@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Absolute Zero Lock",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Drag a target or space toward lethal stillness, freezing momentum and making resistance feel slower by the second. Damage type: cold.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You strip warmth from the air in a sudden wave of frost, locking your focal foe in creaking stillness while bitter cold sweeps everyone nearby. Effect: Hits every enemy in the area and stuns one target so it loses its next action, risking cold bystanders. Damage type: cold.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

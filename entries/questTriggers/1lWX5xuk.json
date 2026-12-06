@@ -1,0 +1,27 @@
+{
+  "1lWX5xuk": {
+    "id": "1lWX5xuk",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Did the player resolve the Jotunheim warband's plot against the Stark-Asgardian relay at the Bifrost Gate by aiding the sabotage, exposing them to Thor's wardens, or brokering a quiet retreat? Declining, ignoring the summons, or walking away does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "DoN--tR2"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 473
+      }
+    }
+  }
+}

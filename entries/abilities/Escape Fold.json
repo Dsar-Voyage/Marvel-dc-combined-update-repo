@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Escape Fold",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Collapse a dangerous position behind you by stepping through space at the last second, denying an enemy the finish they thought they had.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You fold a thin slip of empty space in front of yourself or an ally at the last heartbeat, bleeding a lethal strike into harmless nowhere. Effect: Shields you or one ally, blocking or greatly reducing the next attack.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Portal Walking"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Shame Spike",
-        "bonus": 11,
-        "cooldown": 18,
-        "description": "Drive a hard point of ultraviolet force into the moment, turning buried self-disgust and denial into a vicious tactical opening.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You drive a needle of invisible ultraviolet light straight into a target's deepest denial, locking them in sudden self-disgust. Effect: Stuns or staggers one target so it loses its next action, failing against honest, unguarded resolve. Damage type: psychic.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Ultraviolet Ring Bearer"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "deception"
           }
         ]
       },

@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Cold Snap",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Drop the local temperature sharply enough to punish exposed enemies, freeze surfaces, and change how the scene moves.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You flash-chill the space between heartbeats, glazing floors in black ice and raising sculpted frost barricades to dictate every lane. Effect: Controls the field with slick terrain and ice walls that block or channel enemies, risking brittle cover and cold bystanders.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Ice Control"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Predatory Shift",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Push your form into a more aggressive, efficient, or dangerous configuration built for violence, pursuit, or survival.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You reshape your arms into dense, razor-thin bone blades that snake cleanly through defensive guards and narrow armor seams. Effect: Ignores armor, cover, or shields against one target. Damage type: slashing.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Shapeshifting"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

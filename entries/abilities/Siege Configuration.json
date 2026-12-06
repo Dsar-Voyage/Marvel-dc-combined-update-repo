@@ -4,14 +4,23 @@
     "components": {
       "Ability": {
         "name": "Siege Configuration",
-        "bonus": 11,
-        "cooldown": 30,
-        "description": "Commit substantial energy to heavier armor and artillery for a major objective, reducing speed and flexibility until disengaged.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "Your suit bulks into a slow, heavily armored artillery platform and pours deep reserves into a sweeping barrage that shatters fortifications across the battlefield. Effect: Hits every enemy in the area and breaks a defense. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Tech Jacket Bond"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "alien_technology"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

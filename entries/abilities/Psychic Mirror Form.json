@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Psychic Mirror Form",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Read a target's mind and reshape your body to match not just appearance but behavioral tells, voice cadence, and the micro-movements actual colleagues recognize. The result is an infiltration form built from inside knowledge rather than external observation. Holds as long as you maintain psychic contact with the target memory. Physical injury or psionic disruption breaks both layers.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "Reading a target's mind as your body shifts into their trusted ally, you catch them completely off guard, leaving them reeling and open to a sharp command. Effect: Stuns one target and bends a mind.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Shapeshifting"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "deception"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

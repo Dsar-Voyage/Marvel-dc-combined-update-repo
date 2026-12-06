@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Event Crush",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Increase local gravity hard enough to wreck footing, compress motion, and make the whole encounter feel heavier and meaner.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You snap local gravity into a violent downward surge across the encounter, buckling pavement and driving everyone off their feet. Effect: Hits every enemy in the area and knocks them down, endangering nearby structures if sloppy. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

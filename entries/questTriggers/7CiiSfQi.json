@@ -1,0 +1,27 @@
+{
+  "7CiiSfQi": {
+    "id": "7CiiSfQi",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player secured the Worldmind backup shard from the wrecked freighter and either uploaded it to the Nova Corps, wiped its roster to protect surviving Centurions, or bound it into their own conduit? Leaving the shard unclaimed or losing it without resolution does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "nc9oFDm8"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 511
+      }
+    }
+  }
+}

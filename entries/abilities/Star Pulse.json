@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Star Pulse",
-        "bonus": 15,
-        "cooldown": 18,
-        "description": "Emit a more controlled stellar burst for ranged pressure, anti-formation disruption, and heavy supernatural impact.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You loose a razor-bright lance of borrowed stellar fire that hums with distant harmonics and slices cleanly past physical cover and plating. Effect: Ignores armor, cover, or shields on one target. Damage type: cosmic.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Cosmic Channel"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

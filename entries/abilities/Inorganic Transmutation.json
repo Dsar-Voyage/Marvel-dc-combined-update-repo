@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Inorganic Transmutation",
-        "bonus": 14,
-        "cooldown": 18,
-        "description": "Convert a limited quantity of nonliving material into another understood substance while conserving plausible mass and energy.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You reconstruct understood nonliving rubble, pavement, or steel into dense barricades or slick channels while conserving mass. Effect: Controls the field with shaped inorganic walls or terrain that block or channel foes, faltering on alien tech.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Molecular Transmutation"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "science"
           }
         ]
       },

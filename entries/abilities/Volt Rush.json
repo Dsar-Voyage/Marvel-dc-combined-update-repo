@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Volt Rush",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Accelerate to the threshold where kinetic friction alone generates significant atmospheric charge, then direct that buildup through Lightning Control discipline into a targeted strike. The combination delivers speed and electrical force simultaneously — faster than most response windows, more damaging than either system alone. The electrical component follows the kinetic approach path, meaning obstacles that stop the charge also absorb the discharge. Only available while in active high-speed movement on a viable surface — standing still or frictionless terrain prevents kinetic charge generation entirely. Damage type: lightning.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You accelerate into a crackling arc of speed-born lightning, flashing across the room to deliver a thunderous point-blank blow. Effect: Moves you instantly and hits hard. Damage type: lightning.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Lightning Control"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "athletics"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

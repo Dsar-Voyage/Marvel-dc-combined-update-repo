@@ -1,0 +1,30 @@
+{
+  "4TCDr8Xe": {
+    "id": "4TCDr8Xe",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Asgardian]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "tvmgdKtS"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Oath-Tarnished [Asgardian]\":{\"name\":\"Race: Oath-Tarnished [Asgardian]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"tvmgdKtS\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"HQEgYxvO\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Oo]ath|[Vv]ow|[Pp]ledg|Asgard|Odin|[Ss]ummon|[Tt]hron|[Cc]oward|[Ff]le[ed]|[Aa]bandon\"},{\"type\":\"story\",\"query\":\"Did the player break a sworn oath, openly refuse a direct summons from Asgard's throne, or flee in cowardice from an ally they pledged to defend? Tactical retreats while protecting allies, declining rumors, or casual boasts do NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Far across the Nine Realms, Heimdall's golden eyes narrow, and the faint hum of the Bifrost vanishes from the Asgardian's blood. Their name has been spoken with disappointment in the halls of Asgard.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"HQEgYxvO\"}]},\"Race: Oath-Tarnished ends [Asgardian]\":{\"name\":\"Race: Oath-Tarnished ends [Asgardian]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"HQEgYxvO\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Asgard|Odin|[Hh]onou?r|[Oo]ath|[Tt]rial|[Dd]uel|[Pp]ardon|[Rr]edeem|[Tt]hron|[Dd]efeat\"},{\"type\":\"story\",\"query\":\"Did the player redeem their Asgardian honor by fulfilling a costly sworn oath, defeating a mythic-tier threat in open combat, winning a formal trial by combat, or answering Asgard's throne to receive pardon? Minor skirmishes or unkept promises do NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A distant chime of golden horn answers in the Asgardian's chest as the Bifrost's hum returns. Heimdall sees the stain washed clean in deed and blood.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"HQEgYxvO\"}]},\"Race: offer Frost on Midgard's Door [Asgardian]\":{\"name\":\"Race: offer Frost on Midgard's Door [Asgardian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"tvmgdKtS\"},{\"type\":\"quest-status\",\"questId\":\"cXSZkQhJ\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":60},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Heimdall's voice rings in the Asgardian's skull like struck brass right now: rogue Frost Giants have breached Midgard in northern Canada, raiding a S.H.I.E.L.D. outpost before Department H in Ottawa reacts, and the All-Father expects quiet steel over a Casket relic. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"cXSZkQhJ\"}]},\"Race: offer A Seat in Broxton's Council [Asgardian]\":{\"name\":\"Race: offer A Seat in Broxton's Council [Asgardian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"tvmgdKtS\"},{\"type\":\"quest-status\",\"questId\":\"-QwA_Oyh\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":11},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":80},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A black raven bearing Asgard's seal lands in the scene and drops a rune-carved summons from Valkyrie: Broxton's council faces an Olympian herald and a Global Defense Agency liaison from the Pentagon Complex over an exiled Dark Elf accused of smuggling Uru ore, and she calls on the Asgardian to judge. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"-QwA_Oyh\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Asgardian]\"];\n  log('[RACE] loaded ' + n + ' for Asgardian');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 972
+      }
+    }
+  }
+}

@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Spore Cloud",
-        "bonus": 13,
-        "cooldown": 18,
-        "description": "Release a targeted biological spore dispersal that disorients, blinds, or delivers contact compounds across a zone. Wind patterns, enclosed ventilation, and gas-filtering armor reduce spread and delivery effectiveness significantly.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You burst swollen seed pods into a drifting haze of stinging pollen and biological spores across an area. Effect: Blinds or disorients a group so their next attacks are badly off, though sealed masks or stiff winds spoil the cloud.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Nature Control"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

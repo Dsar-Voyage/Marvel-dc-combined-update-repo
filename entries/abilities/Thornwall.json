@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Thornwall",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Grow a rapid barricade of dense, thorned plant mass to block passage, shield a position, or slow a charge. Requires soil, organic debris, or carried seed matter — sealed or paved environments prevent wall generation.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You force soil-anchored roots and iron-hard brambles into a dense, tangled rampart bristling with thorns. Effect: Controls the field with a living wall that blocks or channels enemies, vulnerable to fire and useless on bare pavement.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Nature Control"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

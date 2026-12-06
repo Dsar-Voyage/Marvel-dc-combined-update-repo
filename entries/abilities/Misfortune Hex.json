@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Misfortune Hex",
-        "bonus": 13,
-        "cooldown": 18,
-        "description": "Tilt a near-term outcome against one target, turning clean execution into a plausible stumble, jam, mistiming, or exposed opening.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You flick a sly crimson hex at a target's footing and gear, twisting local probability into a sudden stumble or jam before they can land a clean blow. Effect: Disorients one target so its next attack is badly off.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Chaos Hexcraft"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "sorcery"
           }
         ]
       },

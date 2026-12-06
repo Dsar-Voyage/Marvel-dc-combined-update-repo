@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Yaka Precision Art",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Apply technical weapon mastery to Centaurian whistling weaponry, transforming instinct-based arrow control into a disciplined precision system. The Yaka arrow becomes predictable at a level outsiders cannot read, with weapon-angle reading applied to sonic trajectories most fighters never account for in defensive calculations. Fails if whistling is disrupted or voice loss takes the control medium offline.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You loose a piercing Centaurian whistle that guides your weapon on a razor-sharp geometric arc, ripping gear away as it cuts through the line. Effect: Hits every enemy in a line and disarms one target. Damage type: piercing.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Martial Weapon Master"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "melee"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

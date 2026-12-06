@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Undertow Grasp",
-        "bonus": 14,
-        "cooldown": 16,
-        "description": "Drag at a target with flowing water force, ruining footing and pulling them into a worse position.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You surge pooled or piped water around a target's legs in a coiling riptide that drags them off balance and holds them fast. Effect: Pins or restrains one target until it breaks free, requiring an accessible water source.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Water Control"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

@@ -1,0 +1,30 @@
+{
+  "Wt8gZBHS": {
+    "id": "Wt8gZBHS",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Shi'ar]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "3PfKN4z8"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Disgraced by the Aerie [Shi'ar]\":{\"name\":\"Race: Disgraced by the Aerie [Shi'ar]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"3PfKN4z8\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"QZagVNaw\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Shi'?ar|Chandilar|Imperi|Kree|Brood|[Ss]ummon|[Ss]ham[ei]|Majest|Gladiator|[Tt]reason\"},{\"type\":\"story\",\"query\":\"Did the Shi'ar player character just publicly shame the Shi'ar Imperium, actively aid an Imperial enemy such as the Kree Empire or the Brood, or openly defy or ignore an official Chandilar or Imperial Guard summons? Minor private complaints, routine diplomacy with neutral Terrans, or tactical retreats do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A coded tight-beam chime from Chandilar cuts across the character's comms: their conduct has been logged as beneath the Imperium, and their standing at the Aerie is suspended until they answer for it.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"QZagVNaw\"}]},\"Race: Disgraced by the Aerie ends [Shi'ar]\":{\"name\":\"Race: Disgraced by the Aerie ends [Shi'ar]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"QZagVNaw\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Shi'?ar|Chandilar|Imperi|[Ss]ummon|[Ee]nvoy|[Dd]irectiv|[Rr]ede[em]|[Pp]ardon|[Tt]hron\"},{\"type\":\"story\",\"query\":\"Did the player character just answer a Chandilar summons, clear their name before a Shi'ar Imperial envoy, fulfill a Chandilar directive, or earn formal redemption recognized by the Shi'ar throne? Unwitnessed heroics or unverified claims do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A sealed Chandilar cipher clears the character's dossier; their crest is restored at the Aerie, and Imperial channels once again answer their call.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"QZagVNaw\"}]},\"Race: offer The Chandilar Dispatch [Shi'ar]\":{\"name\":\"Race: offer The Chandilar Dispatch [Shi'ar]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"3PfKN4z8\"},{\"type\":\"quest-status\",\"questId\":\"x8HcNJYm\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":36}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A hooded courier steps out of the crowd, flashes a Shi'ar Imperial Guard signet, and speaks in native Shi'ar. Introducing themselves as Scout Talyn from S.W.O.R.D.-watched airspace, they say Chandilar wants quiet eyes on a Phoenix-adjacent cosmic flare at Project P.E.G.A.S.U.S. in the Adirondacks before Terran agencies, the Kree, or the Lanterns blunder in. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"x8HcNJYm\"}]},\"Race: offer Feathers of the Starjammers [Shi'ar]\":{\"name\":\"Race: offer Feathers of the Starjammers [Shi'ar]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"3PfKN4z8\"},{\"type\":\"quest-status\",\"questId\":\"TcZNPfUx\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":8},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":90}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The character's sharp eyes spot a bruised Shi'ar defector named Korak slipping into cover nearby, trailed by two armored hunters in Deathbird's colors. Korak flashes a Starjammer token and whispers that flight logs exposing an illegal Shi'ar weapons pipeline are stashed at Madripoor's docks, begging for help before Deathbird's team closes in. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"TcZNPfUx\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Shi'ar]\"];\n  log('[RACE] loaded ' + n + ' for Shi'ar');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1013
+      }
+    }
+  }
+}

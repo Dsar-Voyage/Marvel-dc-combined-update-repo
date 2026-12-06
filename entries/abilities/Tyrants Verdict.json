@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Tyrants Verdict",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Bring yellow light down with enough conviction to break morale, pin resistance, and make fear itself enforce your will.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You bring a towering monolith of screaming yellow hard-light down over the battle, demanding submission from every trembling witness. Effect: Hits every enemy in the area and bends a chosen foe's mind to hesitate or flee, though courageous wills and Green light resist. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
-            "variable": "power_control"
+            "amount": 45,
+            "variable": "intimidation"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

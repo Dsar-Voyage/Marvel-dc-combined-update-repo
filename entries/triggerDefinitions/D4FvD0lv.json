@@ -1,0 +1,30 @@
+{
+  "D4FvD0lv": {
+    "id": "D4FvD0lv",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Demigod]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "j4g5B-10"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Marked by the Pantheon [Demigod]\":{\"name\":\"Race: Marked by the Pantheon [Demigod]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"j4g5B-10\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"zYUbIq3E\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Gg]od|[Dd]ivin|[Mm]yth|Olymp|[Pp]riest|[Oo]men|[Oo]racl|[Ss]acred|[Tt]empl|[Ii]nvok\"},{\"type\":\"story\",\"query\":\"Did the Demigod player just perform a dramatic public mythic feat, loudly invoke their divine parentage in battle, or openly defy a god, priest, or sacred omen? Quiet everyday heroism, private prayer, or routine brawls with no mythic spectacle do NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A sudden hush falls as an unmistakable omen crosses the player's path. Their deeds have drawn the open gaze of the pantheon, lending mythic awe and radiant grace while stirring immortal envy and divine peril until the claim is settled.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"zYUbIq3E\"}]},\"Race: Marked by the Pantheon ends [Demigod]\":{\"name\":\"Race: Marked by the Pantheon ends [Demigod]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"zYUbIq3E\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ss]acr|[Ll]abou?r|[Oo]men|[Tt]empl|[Ss]hrin|[Oo]ffer|[Aa]ltar|[Hh]umbl|[Mm]ortal|[Dd]ays\"},{\"type\":\"story\",\"query\":\"Did the Demigod player just complete a sacred labor or divine omen, make a sincere temple offering, or spend several days living humbly among mortals so the pantheon's intense gaze turns away? Simply leaving a temple or briefly laying low for a single scene does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The weight of divine omens eases as the pantheon's direct gaze shifts elsewhere. Marked by the Pantheon ends, returning a measure of mortal quiet.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"zYUbIq3E\"}]},\"Race: offer The Bloodline Labor [Demigod]\":{\"name\":\"Race: offer The Bloodline Labor [Demigod]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"j4g5B-10\"},{\"type\":\"quest-status\",\"questId\":\"ia0CxNut\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":55},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A bronze-cloaked Olympian herald steps from the crowd while a wary Themysciran Amazon watches nearby and a sharp-eyed figure resembling Loki smiles from across the street. The herald proclaims a sacred labor: a beast escaped from Tartarus is tearing up Boston's waterfront, and the gods demand you claim the kill in your divine parent's name. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"ia0CxNut\"}]},\"Race: offer Debt of an Immortal Parent [Demigod]\":{\"name\":\"Race: offer Debt of an Immortal Parent [Demigod]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"j4g5B-10\"},{\"type\":\"quest-status\",\"questId\":\"De4yOSoS\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":9},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":60},{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"zYUbIq3E\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: An iron spearhead bound in cursed laurel lands at the player's feet, carrying a whispered summons from Ares's war-cult and a Circe-aligned coven gathered at a hidden blood-altar in Washington, D.C. They declare your divine parent broke an ancient oath and demand you settle the blood-debt in person—or watch their mythic vendetta fall on those you protect. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"De4yOSoS\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Demigod]\"];\n  log('[RACE] loaded ' + n + ' for Demigod');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 983
+      }
+    }
+  }
+}

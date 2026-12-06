@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Quick Deploy",
-        "bonus": 13,
-        "cooldown": 14,
-        "description": "Rapidly deploy a prepared gadget, launcher, drone, shield, or tool kit to answer an immediate problem before the enemy can settle into control.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You snap a soldered magnetic snatcher or shock pod from dwindling pouch stock, yanking or frying a foe's gear before they can settle into a rhythm. Effect: Disarms one target so its weapon or gadget is gone.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Gadgeteer"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "gadgeteering"
           }
         ]
       },

@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Bent Trajectory",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Fire energy through a portal so the beam arrives from an impossible angle: from behind cover, from above, or from a position you are not occupying. The target cannot simply block the line between you because that line no longer exists. Requires holding both the projection and the gate simultaneously; dropping either collapses the geometry and the shot misses or goes wide. Damage type: force.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You fire a concentrated beam through a snapping micro-portal so it erupts from an impossible angle behind enemy shields. Effect: Hits hard and ignores armor, cover, or shields. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Portal Walking"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "power_control"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

@@ -1,0 +1,30 @@
+{
+  "oW-yAMrD": {
+    "id": "oW-yAMrD",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Viltrumite-Thraxan Hybrid]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "Viltrumite-Thraxan Hybrid"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Outpaced Restraint [Viltrumite-Thraxan Hybrid]\":{\"name\":\"Race: Outpaced Restraint [Viltrumite-Thraxan Hybrid]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"Viltrumite-Thraxan Hybrid\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"y5436u8s\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ii]mpati|[Rr]eckless|[Ll]ethal|[Bb]rutal|[Cc]ollat|[Ww]arn|[Ss]low|[Cc]harg|[Ee]scalat\"},{\"type\":\"story\",\"query\":\"Did the player escalate to excessive or lethal force out of impatience, dismiss an ally's cautious warning as too slow, or charge through a crisis alone while ignoring collateral harm? Necessary self-defense, coordinated teamwork, or brief irritation without reckless action does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Everything around you suddenly feels agonizingly slow. Thraxan urgency and Viltrumite certainty surge together in your chest—why wait for fragile rules when you could end the problem right now?\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"y5436u8s\"}]},\"Race: Outpaced Restraint ends [Viltrumite-Thraxan Hybrid]\":{\"name\":\"Race: Outpaced Restraint ends [Viltrumite-Thraxan Hybrid]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"y5436u8s\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Cc]ounsel|[Aa]polog|[Bb]ond|[Rr]estra|[Gg]uidan|[Mm]entor|[Pp]atien|[Cc]ommun|[Ss]acrif\"},{\"type\":\"story\",\"query\":\"Did the player genuinely slow down to counsel with allies and mend a strained bond, protect a vulnerable community at personal cost, or accept honest restraint and guidance from a trusted mentor? Passing politeness or pausing only because a threat already ended does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Your racing pulse finally matches the rhythm of the people beside you. Patience returns, steadying your hand before strength outruns wisdom.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"y5436u8s\"}]},\"Race: offer Debt of Two Lifespans [Viltrumite-Thraxan Hybrid]\":{\"name\":\"Race: offer Debt of Two Lifespans [Viltrumite-Thraxan Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"Viltrumite-Thraxan Hybrid\"},{\"type\":\"quest-status\",\"questId\":\"4wTLtzz6\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":75}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A crackling Coalition relay breaks into the scene with a Thraxan elder's hurried plea, already aged by brief seasons. A Viltrumite scout is shadowing a Thraxan supply convoy nearing Thraxa, and their short lives leave no time to delay an escort or call for Coalition or Green Lantern backup. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"4wTLtzz6\"}]},\"Race: offer Unworthy Blood [Viltrumite-Thraxan Hybrid]\":{\"name\":\"Race: offer Unworthy Blood [Viltrumite-Thraxan Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"Viltrumite-Thraxan Hybrid\"},{\"type\":\"quest-status\",\"questId\":\"GfyYIt54\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":9},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":150}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A Viltrumite envoy drops into your path right now, sneering at your Thraxan features while delivering General Kregg's ultimatum: report to Viltrumite Warship Dominion by sunset to survive a proving trial, or be culled. On your comm, the Teen Titans and Champions signal they will stand with you if you refuse. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"GfyYIt54\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Viltrumite-Thraxan Hybrid]\"];\n  log('[RACE] loaded ' + n + ' for Viltrumite-Thraxan Hybrid');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1024
+      }
+    }
+  }
+}

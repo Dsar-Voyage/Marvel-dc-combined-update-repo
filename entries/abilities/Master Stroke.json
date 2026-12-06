@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Master Stroke",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Deliver a fully committed weapon sequence built on timing, reach, and perfect angle rather than wasted motion.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You commit fully to a single flawless sequence, threading the exact seam in a target's guard and armor with razor timing. Effect: Ignores armor, cover, or shields and staggers one target so it loses its next action. Damage type: slashing.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "melee"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

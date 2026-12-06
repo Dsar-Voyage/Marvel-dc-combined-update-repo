@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Jinx Thread",
-        "bonus": 14,
-        "cooldown": 18,
-        "description": "Push misfortune toward a target so footing slips, timing breaks, equipment falters, or confidence cracks at exactly the wrong moment.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You weave subtle bad luck into a target's footing, timing, and gear so everything snags at the worst heartbeat. Effect: Blinds or disorients one target, making its next attack badly off.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Probability Weaving"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

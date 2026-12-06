@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Panic Cascade",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Turn one crack in morale into a spreading chain reaction of fear, distrust, or social collapse.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You turn one crack in morale into a contagious wave of dread, riding the crowd's riptide while psychic shields and sociopaths stand untouched. Effect: Blinds and disorients a group so their next attacks go wide, and controls the field as scattering figures block and channel movement.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 60,
-            "variable": "deception"
+            "amount": 45,
+            "variable": "persuasion"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

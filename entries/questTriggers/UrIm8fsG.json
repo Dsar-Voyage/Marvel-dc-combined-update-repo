@@ -1,0 +1,27 @@
+{
+  "UrIm8fsG": {
+    "id": "UrIm8fsG",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player secured the rogue Mother Box and resolved its fate by returning it to New Genesis, destroying it, or claiming it while keeping it out of Apokolips's hands? Walking away or leaving the Mother Box contested does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "8PKbpxFs"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 508
+      }
+    }
+  }
+}

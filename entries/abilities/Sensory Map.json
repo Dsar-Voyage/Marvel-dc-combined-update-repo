@@ -4,14 +4,23 @@
     "components": {
       "Ability": {
         "name": "Sensory Map",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Build a complete three-dimensional read of a location using sound echo, heat signature, vibration, and scent mapping. Effective in complete darkness and through opaque barriers. High-decibel environments and sensory flooding collapse the read rapidly.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You open every sense at once into a full spatial read of echo, heat, vibration, and scent, risking sudden overload if the room erupts in noise. Effect: Reveals every hidden enemy, weakness, and route in the area and shields you or one ally from the next attack.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Enhanced Senses"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "perception"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

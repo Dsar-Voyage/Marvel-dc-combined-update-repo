@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Pain Push",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Ignore injury signals, pain accumulation, and stamina debt for one brutal exchange, pushing through damage that would stop most combatants. Does not prevent the injury — it delays registration. The cost arrives after the push is done.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You force your body past injury signals and stamina debt through a brutal exchange, knowing the delayed physical toll arrives the moment it ends. Effect: Shields you so the next attack is blocked or greatly reduced.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Super Strength"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

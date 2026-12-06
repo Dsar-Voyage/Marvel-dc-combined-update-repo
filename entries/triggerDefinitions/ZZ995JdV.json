@@ -1,0 +1,30 @@
+{
+  "ZZ995JdV": {
+    "id": "ZZ995JdV",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Centaurian]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "9gALrnD4"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Dead-Air Static [Centaurian]\":{\"name\":\"Race: Dead-Air Static [Centaurian]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"9gALrnD4\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"Jlw8j7WK\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Cc]oncret|[Uu]rban|[Ii]ndust|[Ss]teril|[Hh]ull|[Ff]acil|[Ww]ildl|[Dd]espoil|[Ss]laught\"},{\"type\":\"story\",\"query\":\"Has the player just spent an extended stretch inside enclosed urban concrete, industrial facilities, or sterile starship hulls without open natural ground, OR wantonly despoiled a natural site or slaughtered wildlife without cause? Brief indoor visits, urban travel after recent outdoor time, or honorable hunting does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The dead hum of steel, concrete, or wounded ground finally drowns out the living pulse around the player. Their head-fin aches with static and instincts turn sluggish until they can touch open wild ground again.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"Jlw8j7WK\"}]},\"Race: Dead-Air Static ends [Centaurian]\":{\"name\":\"Race: Dead-Air Static ends [Centaurian]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"Jlw8j7WK\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ff]orest|[Ww]ood|[Ww]ild|[Nn]atur|[Ss]oil|[Gg]rass|[Cc]oast|[Tt]ree|[Hh]unt|[Cc]ommun\"},{\"type\":\"story\",\"query\":\"Did the player just step onto open natural ground, wilderness, forest, coast, or living wild terrain and pause to breathe, track, hunt honorably, or quietly commune with the living land? Passing through city streets, sterile hulls, or rushing in combat without reconnecting does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Open air and living earth quiet the static in the player's head-fin. Instinct snaps back into effortless clarity.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"Jlw8j7WK\"}]},\"Race: offer Echoes of the First Survey [Centaurian]\":{\"name\":\"Race: offer Echoes of the First Survey [Centaurian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"9gALrnD4\"},{\"type\":\"quest-status\",\"questId\":\"RiyJgJXy\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":60},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago)|The Cosmos)$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A scarred Ravager broker intercepts the player right now—in person or via a cracked commlink—whispering that an underground corporate syndicate in Madripoor is auctioning original Centauri IV yaka survey charts alongside a stolen Zatoan burial horn. The broker offers entry credentials for a cut, leaving the player to raid the vault, tip off cosmic peacekeepers, or negotiate. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"RiyJgJXy\"}]},\"Race: offer The Silent Fin [Centaurian]\":{\"name\":\"Race: offer The Silent Fin [Centaurian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"9gALrnD4\"},{\"type\":\"quest-status\",\"questId\":\"mqDiM6VU\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":8},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":120},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater .+|The Cosmos|Xandar|Spartax|VmMZkZa-|jTlCbl_S|Hala|Oa|Tamaran)$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A scarred Centaurian exile named Vael corners the player right now and presses a notched yaka fletching into their palm. Vael warns that a Badoon forward scout operating out of Knowhere Port is mapping Centauri IV's outer moons while local Ravagers try to sell the intel, and pleads for help hunting the spy or rallying a defense. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"mqDiM6VU\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Centaurian]\"];\n  log('[RACE] loaded ' + n + ' for Centaurian');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 977
+      }
+    }
+  }
+}

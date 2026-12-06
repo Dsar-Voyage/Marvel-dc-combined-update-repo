@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Dragon Pulse",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Drive disciplined chi through your body in a punishing surge that cracks guards, steadies breath, and hits far above normal body limits. Damage type: force.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You exhale into glowing focus and pour disciplined chi through one decisive strike that bypasses guards to rattle a foe's core at heavy spiritual cost. Effect: Ignores armor, cover, or shields and stuns one target so it loses its next action. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "brawling"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

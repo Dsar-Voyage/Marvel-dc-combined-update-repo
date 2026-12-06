@@ -1,0 +1,30 @@
+{
+  "ViIQqqE0": {
+    "id": "ViIQqqE0",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Viltrumite]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "NiXAhGeX"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Marked by Viltrum [Viltrumite]\":{\"name\":\"Race: Marked by Viltrum [Viltrumite]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"NiXAhGeX\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"ybMEaS10\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Viltrum|Coalition|GDA|[Ii]mperi|[Dd]irectiv|[Ss]ummon|[Mm]ercy|[Tt]reason|[Oo]verseer\"},{\"type\":\"story\",\"query\":\"Did the player openly defy a Viltrumite directive, actively aid the Coalition of Planets or GDA against imperial interests, show mercy that visibly ruined an imperial objective, or ignore an explicit imperial check-in summons? Private doubts, minor hesitation, or routine unmonitored travel do NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A tight-beam signal bearing Viltrum's three-bar seal cuts through every frequency in range. Your defiance or silence has been logged by imperial monitors; an overseer expects your report, or an executioner will collect it in person.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"ybMEaS10\"}]},\"Race: Marked by Viltrum ends [Viltrumite]\":{\"name\":\"Race: Marked by Viltrum ends [Viltrumite]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"ybMEaS10\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Viltrum|Coalition|GDA|[Ii]mperi|[Dd]irectiv|[Oo]verseer|[Ee]nforc|[Ss]ever|[Cc]ounterm\"},{\"type\":\"story\",\"query\":\"Did the player complete an imperial directive to an overseer's satisfaction, defeat or drive off a dispatched Viltrumite enforcer, or formally sever Viltrumite tracking using Coalition or GDA countermeasures? Merely hiding briefly, promising compliance later, or planning countermeasures does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The tight-beam lock drops off your frequencies. Whether through compliance, blood, or Coalition and GDA jamming, Viltrum's immediate watch over you lifts.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"ybMEaS10\"}]},\"Race: offer The Overseer's Audit [Viltrumite]\":{\"name\":\"Race: offer The Overseer's Audit [Viltrumite]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"NiXAhGeX\"},{\"type\":\"quest-status\",\"questId\":\"Iva7CGS3\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":6},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":75}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: An imperial transponder pings your inner ear from upper atmosphere right now. Anissa has arrived in Earth Orbit to audit the GDA, Avengers, Justice League, and Earth's Kryptonian defender, and she expects you above the cloud line within the hour. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"Iva7CGS3\"}]},\"Race: offer Blood of the Scourge [Viltrumite]\":{\"name\":\"Race: offer Blood of the Scourge [Viltrumite]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"NiXAhGeX\"},{\"type\":\"quest-status\",\"questId\":\"bacnsoeg\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":10},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":180}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: An encrypted Coalition beacon flickers into this scene with Allen the Alien's urgent voice. He warns that A.I.M. and Intergang are auctioning a degraded vial of the Scourge Virus at A.I.M. Atlantic Research Island, and that Cecil Stedman's GDA, Thaedus's Coalition, and Viltrum all want it first. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"bacnsoeg\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Viltrumite]\"];\n  log('[RACE] loaded ' + n + ' for Viltrumite');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1021
+      }
+    }
+  }
+}

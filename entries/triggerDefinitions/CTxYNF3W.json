@@ -1,0 +1,30 @@
+{
+  "CTxYNF3W": {
+    "id": "CTxYNF3W",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Reaniman Conversion]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "JFGVnqva"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Directive Lock [Reaniman Conversion]\":{\"name\":\"Race: Directive Lock [Reaniman Conversion]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"JFGVnqva\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"uWaCuefe\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"EMP|[Ee]lectr|[Ll]ightn|GDA|Sinclair|[Oo]verrid|[Bb]roadc|[Cc]hassis|[Tt]rauma|[Mm]alf\"},{\"type\":\"story\",\"query\":\"Did the player just take EMP or lightning damage, get exposed to a GDA or D.A. Sinclair override broadcast, or suffer severe chassis trauma that could trip fallback combat routines? Minor scrapes, mundane dialogue, or ordinary physical hits that do not seriously damage the chassis do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A sharp metallic whine spikes behind the player's optic nerve as D.A. Sinclair's command chip snaps active, painting everyone nearby in stark target-or-handler telemetry and forcing obedience subroutines over their thoughts.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"uWaCuefe\"}]},\"Race: Directive Lock ends [Reaniman Conversion]\":{\"name\":\"Race: Directive Lock ends [Reaniman Conversion]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"uWaCuefe\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ee]ngin|[Ss]crambl|[Ss]hield|[Cc]hip|Sinclair|[Dd]irectiv|[Ww]illpow|[Gg]round|[Rr]est\"},{\"type\":\"story\",\"query\":\"Did an engineer scramble or shield the player's command chip, did the player escape override broadcast range and complete a grounding rest, or did the player break Sinclair's directive through a decisive act of willpower? Merely wishing to resist while still actively obeying or under active broadcast without overcoming it does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The target overlays flicker out behind the player's optics as Sinclair's command chip desyncs, returning quiet autonomy and clear human judgment.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"uWaCuefe\"}]},\"Race: offer The Maker's Frequency [Reaniman Conversion]\":{\"name\":\"Race: offer The Maker's Frequency [Reaniman Conversion]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"JFGVnqva\"},{\"type\":\"quest-status\",\"questId\":\"QoF-_bQQ\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":65},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Right now, static hisses across the player's optic feed as a black GDA van brakes nearby. A retrieval handler from Cecil Stedman's GDA Headquarters — Pentagon Complex steps out with a live shutdown transponder and reads their chassis tag, while an underground cybernetics clinic pings with an offer of risky chip extraction. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"QoF-_bQQ\"}]},\"Race: offer Ghost in the Cadaver [Reaniman Conversion]\":{\"name\":\"Race: offer Ghost in the Cadaver [Reaniman Conversion]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"JFGVnqva\"},{\"type\":\"quest-status\",\"questId\":\"jflifj-n\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":8},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":130},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Right now, a grieving bystander who knew the player before Sinclair's surgery freezes nearby and whispers their old human name, sparking a flash of pre-conversion memory. In the same heartbeat, a garbled distress ping from a malfunctioning Reaniman tears through their receiver, tracing to Chicago Underbridge Chop Shop where it battles a live kill order. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"jflifj-n\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Reaniman Conversion]\"];\n  log('[RACE] loaded ' + n + ' for Reaniman Conversion');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1010
+      }
+    }
+  }
+}

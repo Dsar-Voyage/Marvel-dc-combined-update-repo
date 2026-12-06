@@ -1,0 +1,27 @@
+{
+  "aPKlBU6p": {
+    "id": "aPKlBU6p",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Did the player resolve the fate of the salvaged Geldarian Tech Jacket aboard the A.I.M. freighter by reclaiming it for Geldarians, purging and destroying it, or turning it over to the Coalition of Planets? Simply declining or ignoring the distress cipher does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "djluc6lF"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 474
+      }
+    }
+  }
+}

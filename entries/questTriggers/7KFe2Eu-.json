@@ -1,0 +1,27 @@
+{
+  "7KFe2Eu-": {
+    "id": "7KFe2Eu-",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Did the player survive or neutralize the joint containment squad and resolve Dr. Faulkner's S.T.A.R. Labs anti-lead offer—by exposing the black-ops unit, dismantling it, or refusing her deal after confronting them? Fleeing without resolving the squad or offer does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "nc9R23xx"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 460
+      }
+    }
+  }
+}

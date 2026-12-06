@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Morphic Disguise",
-        "bonus": 14,
-        "cooldown": 16,
-        "description": "Reshape your appearance for infiltration, social deception, concealment, or tactical confusion in public spaces.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You wear a trusted face and borrowed voice, slipping inside a foe's guard before subtle seams or emotion crack the performance. Effect: Bends a mind so one target hesitates or believes you until verification or strong will breaks the act.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Shapeshifting"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Venom Pact",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Symbiote biology adapts to host chemistry; Toxin Mastery gives the alien mass a precise delivery compound to work with and distribute. The bonded symbiote learns the toxin profile and delivers compounds through extended tendrils at range, beyond what contact alone could reach. The resulting output carries both organic and alien-biology markers simultaneously, making standard antitoxin calibration unreliable — no single countermeasure covers both simultaneously. The symbiote absorbs some production overhead but requires stable bonding; disrupting the bond severs the distribution channel and reverts both systems to independent operation.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "Your symbiote adapts to your deadliest compound and lashes barbed tendrils across the room to inject venom straight into a foe. Effect: Hits hard and blinds or disorients one target. Damage type: toxic.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Symbiote Bond"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "survival"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

@@ -1,0 +1,30 @@
+{
+  "FoU2UpaB": {
+    "id": "FoU2UpaB",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [White Martian]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "LhFHpSyt"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Marked: White Martian [White Martian]\":{\"name\":\"Race: Marked: White Martian [White Martian]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"LhFHpSyt\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"hHeFuNg6\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Martian|[Pp]ale|[Ss]hapesh|[Mm]orph|[Tt]elep|[Pp]sych|[Ss]urveil|[Cc]amera|[Ww]itnes\"},{\"type\":\"story\",\"query\":\"Did an unallied witness, surveillance system, or telepath just observe the player's true pale White Martian form, blatant unnatural shapeshifting, or aggressive telepathy in a way that blows their cover? Does NOT count if only trusted allies saw it, if the disguise held cleanly, or if no one could report or spread the sighting.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A witness catches the bone-white truth beneath the player's shifting skin as a sharp psychic tremor ripples through nearby minds. Someone just flagged a White Martian sighting under Hyperclan protocols, and the alarm is spreading fast.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"hHeFuNg6\"}]},\"Race: Marked: White Martian ends [White Martian]\":{\"name\":\"Race: Marked: White Martian ends [White Martian]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"hHeFuNg6\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ee]ras|[Ww]ip[ei]|[Ss]crub|[Cc]over|[Ii]dent|[Aa]lias|[Rr]eloc|[Vv]ouch|[Hh]ero|[Tt]elep\"},{\"type\":\"story\",\"query\":\"Did the player clear their White Martian heat by erasing witness trails and establishing a clean cover identity in a new location, or by earning public vouching from a respected hero or telepath? Does NOT count if merely hiding briefly in the same area, fighting off one pursuer, or making an unverified claim.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The Hyperclan alerts fade as the trail goes cold or trusted backing clears the player's name, letting them move unchallenged behind a clean cover once more.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"hHeFuNg6\"}]},\"Race: offer Whispers of the Hyperclan [White Martian]\":{\"name\":\"Race: offer Whispers of the Hyperclan [White Martian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"LhFHpSyt\"},{\"type\":\"quest-status\",\"questId\":\"n7wqkWhf\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":60},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Right now, a sharp telepathic ping cuts through Earth's mental static in dead Martian dialect. A Hyperclan sleeper cell beneath Metropolis calls the player kin and summons them to its buried psychic beacon, while J'onn J'onzz scans the signal from the Watchtower. They can answer the cell, warn the Martian Manhunter, or silence it alone. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"n7wqkWhf\"}]},\"Race: offer The Pale Dossier [White Martian]\":{\"name\":\"Race: offer The Pale Dossier [White Martian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"LhFHpSyt\"},{\"type\":\"quest-status\",\"questId\":\"CdOm97FX\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":10},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":120},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Right now, a frantic Martian psychic cry tears through the player's mind. An unarmed White Martian refugee is held in a fire-lined vault at the GDA Black Site — Stasis Annex, where Cecil Stedman's GDA is compiling a dossier closing in on the player's cover. They can rescue the captive, bargain with Stedman, or erase the files. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"CdOm97FX\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [White Martian]\"];\n  log('[RACE] loaded ' + n + ' for White Martian');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1025
+      }
+    }
+  }
+}

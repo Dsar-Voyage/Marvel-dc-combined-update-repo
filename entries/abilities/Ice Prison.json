@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Ice Prison",
-        "bonus": 14,
-        "cooldown": 16,
-        "description": "Lock a target or zone in restraining cold, trapping movement and making escape costly or slow.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "Rime races up your target's limbs in a heartbeat, sculpting a fitted shell of solid frost that locks their joints without freezing their lungs. Effect: Pins one target until it breaks free, though fire or intense heat melts the hold fast.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Ice Control"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

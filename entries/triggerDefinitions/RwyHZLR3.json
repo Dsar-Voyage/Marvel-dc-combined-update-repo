@@ -1,0 +1,30 @@
+{
+  "RwyHZLR3": {
+    "id": "RwyHZLR3",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Deviant]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "OBPsqxS8"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Excess Deviation [Deviant]\":{\"name\":\"Race: Excess Deviation [Deviant]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"OBPsqxS8\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"eIFxv427\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Mm]utat|[Rr]egen|[Rr]adiat|[Cc]osmic|[Ss]urg|[Tt]rauma|[Dd]estab|[Ss]train|[Ww]ound\"},{\"type\":\"story\",\"query\":\"Did the player push their Deviant mutations or regeneration to an extreme under heavy combat stress, absorb a dangerous surge of radiation or cosmic energy, or suffer severe physical trauma that destabilizes their biology? Routine combat, minor wounds, casual shapeshifting, or brief non-combat strain do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The player's bones crack and reset as unstable Celestial genetics slip their leash, surging into Excess Deviation—larger, fiercer, and impossible for mortals or nearby Eternals to ignore.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"eIFxv427\"}]},\"Race: Excess Deviation ends [Deviant]\":{\"name\":\"Race: Excess Deviation ends [Deviant]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"eIFxv427\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Rr]est|[Ss]le[ep]|[Ss]eclu|[Gg]enet|[Mm]edic|[Ss]tabil|[Dd]ays|[Ss]ettl|[Hh]eal|[Mm]utat\"},{\"type\":\"story\",\"query\":\"Has the player rested undisturbed in true seclusion, received dedicated genetic or medical stabilization, or completed at least two calm days free of combat and cosmic or radiation exposure to settle their mutations? Brief pauses between fights, surface concealment, or unstabilized rest in danger do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The runaway mutation finally subsides, bone and sinew settling back into the player's controlled Deviant form as Excess Deviation fades.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"eIFxv427\"}]},\"Race: offer The Lemurian Summons [Deviant]\":{\"name\":\"Race: offer The Lemurian Summons [Deviant]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"OBPsqxS8\"},{\"type\":\"quest-status\",\"questId\":\"kxZLeWeT\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":60}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: In this scene, a hooded Lemurian courier with mismatched amber eyes slips a carved coral token beside the player's gear. Speaking for both Warlord Kro's reformists and High Priest Ghaur's priesthood, the envoy orders the player to meet their delegation at the coastal conduit to Lemuria before Olympia's Eternals catch their scent. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"kxZLeWeT\"}]},\"Race: offer The Excess Mandate [Deviant]\":{\"name\":\"Race: offer The Excess Mandate [Deviant]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"OBPsqxS8\"},{\"type\":\"quest-status\",\"questId\":\"15oiyOBA\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":8},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":150}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Urgent Deviant distress clicks echo from a nearby storm grate as a wounded scout from the New York City subterranean enclave begs for help. An Eternal hunter from Olympia and armored bio-harvesters are converging on their hidden tunnels beneath New York City, and the refugees need someone who can fight, negotiate, or lead an evacuation. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"15oiyOBA\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Deviant]\"];\n  log('[RACE] loaded ' + n + ' for Deviant');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 984
+      }
+    }
+  }
+}

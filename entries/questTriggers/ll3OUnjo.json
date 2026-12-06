@@ -1,0 +1,27 @@
+{
+  "ll3OUnjo": {
+    "id": "ll3OUnjo",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Did the player confront Cecil Stedman at the GDA Pentagon Complex or a follow-up meeting and either accept GDA oversight, broker an independent arrangement, or explicitly reject his terms to his face? Merely fleeing the initial corner encounter or ignoring the dossier without facing Cecil does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "RI1CDewK"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 540
+      }
+    }
+  }
+}

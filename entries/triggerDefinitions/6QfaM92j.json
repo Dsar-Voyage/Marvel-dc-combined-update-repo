@@ -1,0 +1,30 @@
+{
+  "6QfaM92j": {
+    "id": "6QfaM92j",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Atlantean]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "kpg-1eQQ"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Parched [Atlantean]\":{\"name\":\"Race: Parched [Atlantean]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"kpg-1eQQ\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"8lulfoWg\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ff]ire|[Ff]lam|[Hh]eat|[Bb]urn|[Dd]esert|[Aa]rid|[Dd]ehydr|[Pp]arch|[Dd]ry|[Tt]hirst\"},{\"type\":\"story\",\"query\":\"Has the Atlantean either spent a prolonged stretch (a full day or long overland journey) completely away from water, or just suffered fire, intense heat, or harsh arid exposure without water? Does NOT count: brief time ashore, rain or damp conditions, minor warmth, or being underwater or in coastal water.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The Atlantean becomes Parched. Describe their throat scraping dry, gills aching, and surface air turning heavy as dry-world gravity drags at their limbs—making clear their deep-sea strength and resilience are slipping away until they submerge in water.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"8lulfoWg\"}]},\"Race: Parched ends [Atlantean]\":{\"name\":\"Race: Parched ends [Atlantean]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"8lulfoWg\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ww]ater|[Oo]cean|[Rr]iver|[Rr]ain|[Pp]ool|[Ss]ubmerg|[Dd]rench|[Ss]oak|[Ss]wim|[Ll]ake\"},{\"type\":\"story\",\"query\":\"Did the Atlantean just enter underwater or coastal waters, or submerge or thoroughly drench themselves in water (such as an ocean, river, rainstorm, pool, or ruptured main)? Does NOT count: taking a small sip, holding a water bottle, or merely looking at or approaching water.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Water restores the Atlantean, ending Parched. Describe moisture reviving their gills and skin as heavy fatigue lifts and their deep-sea strength surges back.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"8lulfoWg\"}]},\"Race: offer Blood in the Trench [Atlantean]\":{\"name\":\"Race: offer Blood in the Trench [Atlantean]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"kpg-1eQQ\"},{\"type\":\"quest-status\",\"questId\":\"44BmzjyS\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":45}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: In this scene, an Atlantean courier emerges from nearby water or slips out of the shadows with two wax-sealed shells—one stamped with Arthur Curry's trident, the other with a war-red blade from Orm's faction and Namor's scouts. They explain that a joint Roxxon-LexCorp thermal rig is drilling above The Trench and both sides demand your answer before blood spills. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"44BmzjyS\"}]},\"Race: offer The Surface Ledger [Atlantean]\":{\"name\":\"Race: offer The Surface Ledger [Atlantean]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"kpg-1eQQ\"},{\"type\":\"quest-status\",\"questId\":\"Zj4HpToV\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":10},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":80}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: In this scene, a coded Atlantean sonar pulse vibrates through nearby pipes or water with a summons from the Atlantean council. An archivist is detained at a joint GDA and S.H.I.E.L.D. black site near Amnesty Bay over ancient hydro-arcane charts; the council demands recovery, while a hidden sub-harmonic carries the scholar's plea. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"Zj4HpToV\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Atlantean]\"];\n  log('[RACE] loaded ' + n + ' for Atlantean');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 974
+      }
+    }
+  }
+}

@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Gamma Recovery",
-        "bonus": 13,
-        "cooldown": 20,
-        "description": "Accelerate healing from trauma and radiation exposure once immediate danger eases; this restores function over time rather than erasing the hit.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "Gamma heat surges through torn muscle and bruised bone, knitting your wounds closed while draining your stamina reserves. Effect: Heals you so health returns now, leaving lingering exhaustion if pushed repeatedly.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Gamma-Enhanced Physiology"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

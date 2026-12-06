@@ -1,0 +1,30 @@
+{
+  "PuvGWp8M": {
+    "id": "PuvGWp8M",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Coluan]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "qiBZmnoW"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Suspected Collector [Coluan]\":{\"name\":\"Race: Suspected Collector [Coluan]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"qiBZmnoW\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"0NXefVHP\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Brainiac|Colua|[Hh]ack|[Ii]nfrast|[Ss]pecimen|[Dd]ata|[Rr]uthl|[Cc]alcul|[Gg]rid|[Ss]eiz\"},{\"type\":\"story\",\"query\":\"Did the player just display ruthless cold calculus, hack or seize major civic infrastructure, or collect specimens or sensitive data in front of witnesses, OR was Brainiac or Coluan tech just linked to a local crisis? Routine research, transparent collaboration, or quiet problem-solving with consent does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Whispered comparisons to Brainiac begin trailing the player's work. Local security teams and defenders quietly open a contingency file with the player's face on the cover, watching every calculation with cold suspicion.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"0NXefVHP\"}]},\"Race: Suspected Collector ends [Coluan]\":{\"name\":\"Race: Suspected Collector ends [Coluan]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"0NXefVHP\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ss]av[ei]|[Rr]escu|[Pp]ublic|[Cc]ivil|[Ss]har[ei]|[Tt]ech|[Tt]ranspar|[Hh]ero|[Cc]ommun\"},{\"type\":\"story\",\"query\":\"Did the player just publicly save lives or neutralize a major threat without keeping the spoils, or share critical technology transparently at personal risk to earn a trusted hero's or community's backing? Private excuses, clever debates, or self-serving favors do NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Visible restraint and selfless action finally dispel the Brainiac shadow. Defenders lower their guard and shelve the contingency file.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"0NXefVHP\"}]},\"Race: offer The Kandor Protocol [Coluan]\":{\"name\":\"Race: offer The Kandor Protocol [Coluan]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"qiBZmnoW\"},{\"type\":\"quest-status\",\"questId\":\"fo5Tmfxz\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":75},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A dormant Brainiac scout probe wakes in orbit right now and beams a Coluan cipher directly into the player's mind, pinpointing an unguarded archive of stolen worlds and shrinking tech. Seconds later, an urgent priority channel from researchers at the Baxter Building and S.T.A.R. Labs confirms they tracked the signal and want the shard secured. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"fo5Tmfxz\"}]},\"Race: offer Summons of the Computer Tyrants [Coluan]\":{\"name\":\"Race: offer Summons of the Computer Tyrants [Coluan]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"qiBZmnoW\"},{\"type\":\"quest-status\",\"questId\":\"SOFGGyp-\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":9},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":150},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater .+|The Cosmos|Colu|Oa|Xandar|jTlCbl_S|VmMZkZa-|Hala)$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A sleek Coluan emissary drone descends right now bearing a formal recall citation from the Computer Tyrants' remnants on Colu Prime, branding the player's unmonitored twelfth-level mind an unauthorized variable and demanding a cognitive sync. Simultaneously, a L.E.G.I.O.N. contact slips a covert virus packet onto the player's comms to blind the Tyrants' net. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"SOFGGyp-\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Coluan]\"];\n  log('[RACE] loaded ' + n + ' for Coluan');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 979
+      }
+    }
+  }
+}

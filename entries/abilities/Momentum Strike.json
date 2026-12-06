@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Momentum Strike",
-        "bonus": 13,
-        "cooldown": 18,
-        "description": "Convert running velocity into a single kinetic strike that transfers approach momentum as bone-rattling force, staggering or repositioning a target. Cannot be initiated from standing still or on frictionless surfaces — no approach means no kinetic transfer. Damage type: force.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You build a full sprint across solid ground and unload that kinetic debt into a bone-rattling blow, useless from a standstill or on frictionless footing. Effect: Staggers one target so it loses its next action. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Speed Force"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

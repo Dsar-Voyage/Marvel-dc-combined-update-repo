@@ -1,0 +1,38 @@
+{
+  "y8OTVHBE": {
+    "id": "y8OTVHBE",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: go home [Los Angeles]",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "Los Angeles"
+          },
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b(go(es)?|heads?|walks?|rides?|gets?|returns?|fl(y|ies)|drives?)( \\w+){0,3} home\\b"
+          },
+          {
+            "type": "quests-completed",
+            "operator": "notContains",
+            "value": "Open for Business"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: with no other home on record, the player character rents a flat in Eastside Apartments, Los Angeles; going home ends there, named as Eastside Apartments, never at anyone else's house."
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 202.75
+      }
+    }
+  }
+}

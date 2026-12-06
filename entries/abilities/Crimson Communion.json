@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Crimson Communion",
-        "bonus": 14,
-        "cooldown": 22,
-        "description": "Work your own blood into food, drink, or a treated wound and get it swallowed. It does not digest — it crosses into the bloodstream and settles into the nervous system until obeying feels like the subject's own idea. Against NPCs this is real control. Against another player character it is only an attempt that player answers; never narrate a player character as taken. Hold one subject below power_control 20, three at power_control 20, five at power_control 40, and five is the hard ceiling. Each held subject drains focus every turn; running out of focus releases all of them at once. The dose must actually be swallowed, so tasters, sealed rations, and plain refusal are a complete defense. Blood screens, transfusion, dialysis, purifying magic, strong telepathy, and dampening fields break the hold, and an order against something core to the subject can shake it loose. Every dose spends your own blood and nothing here puts it back.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "Slipping a dose of your finite blood into food or drink to be swallowed, you seed a target's nerves with sinister compliance that players may always refuse. Effect: Bends a mind so one target hesitates, believes, or obeys a simple order until shaken loose.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Sanguine Sovereignty"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

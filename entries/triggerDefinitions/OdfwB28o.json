@@ -1,0 +1,30 @@
+{
+  "OdfwB28o": {
+    "id": "OdfwB28o",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Chitauri]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "n3TX4FUr"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Hive Recall Lock [Chitauri]\":{\"name\":\"Race: Hive Recall Lock [Chitauri]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"n3TX4FUr\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"rzQ74Bjj\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Chitaur|Leviathan|EMP|[Nn]eural|[Pp]sych|[Ff]leet|[Ii]nvas|[Cc]ommand|[Rr]elay|[Aa]lien\"},{\"type\":\"story\",\"query\":\"Did the player just come near active Chitauri, Leviathan, or alien fleet command tech, suffer an EMP or psychic disruption to their neural lace, or obey alien invasion doctrine or military command? Casual mention of alien tech, ordinary human electronics, or resisting conditioning does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Static snaps across the player's neural lace as a dormant Chitauri command carrier locks onto their transponder, painting old invasion targeting brackets over every face in the room and tugging at their trigger discipline.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"rzQ74Bjj\"}]},\"Race: Hive Recall Lock ends [Chitauri]\":{\"name\":\"Race: Hive Recall Lock ends [Chitauri]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"rzQ74Bjj\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Oo]verrid|[Hh]ive|[Dd]irectiv|[Jj]am|[Ff]irew|[Ss]ever|[Ff]requen|[Rr]elay|[Ss]ignal\"},{\"type\":\"story\",\"query\":\"Did the player just override a hive directive at a critical moment to protect someone, deploy a tech jammer or firewall to sever the carrier frequency, or destroy the broadcasting alien relay? Merely stepping away from combat, resting, or following orders does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The carrier targeting brackets shatter into snow across the player's vision. Their neural lace goes quiet and self-command returns.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"rzQ74Bjj\"}]},\"Race: offer Salvage of Midtown [Chitauri]\":{\"name\":\"Race: offer Salvage of Midtown [Chitauri]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"n3TX4FUr\"},{\"type\":\"quest-status\",\"questId\":\"ToYPYVzg\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":60},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A Battle of New York distress code pings the player's neural lace right now alongside a breached Damage Control alert. Intergang arms dealers have cracked a vault tied to Damage Control Headquarters and are waking a Chitauri Leviathan core. The emergency trace beckons the player to sabotage the core, tip off Earth's heroes, or claim it themselves. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"ToYPYVzg\"}]},\"Race: offer Ghost in the Fleet [Chitauri]\":{\"name\":\"Race: offer Ghost in the Fleet [Chitauri]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"n3TX4FUr\"},{\"type\":\"quest-status\",\"questId\":\"_aijz4Z7\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":8},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":135},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago)|The Cosmos)$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: An encrypted G.D.A. drop arrives right now from a covert handler offering full amnesty if the player hunts down three Chitauri sleepers embedded aboard The Peak in orbit. Seconds later, an old Chitauri unit cipher piggybacks on the signal—the trapped squadmates begging for extraction before a quiet purge wipes them out. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"_aijz4Z7\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Chitauri]\"];\n  log('[RACE] loaded ' + n + ' for Chitauri');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 978
+      }
+    }
+  }
+}

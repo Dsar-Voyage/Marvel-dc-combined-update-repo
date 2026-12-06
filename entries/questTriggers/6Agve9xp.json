@@ -1,0 +1,27 @@
+{
+  "6Agve9xp": {
+    "id": "6Agve9xp",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player resolved who holds the Ares-blessed relic in Gateway City and taken a clear stance toward Themyscira and the Bana-Mighdall? Simply hearing both sides, declining the job, or walking away without settling the relic's fate does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "cBNXG9zi"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 480
+      }
+    }
+  }
+}

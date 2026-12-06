@@ -1,0 +1,30 @@
+{
+  "Pic_qoe1": {
+    "id": "Pic_qoe1",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Frost Giant]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "0n3OQf11"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Marked by the Bifrost [Frost Giant]\":{\"name\":\"Race: Marked by the Bifrost [Frost Giant]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"0n3OQf11\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"G75oi4My\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago)|Asgard)$\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Jotun|Asgard|[Ff]rost|[Gg]iant|[Ff]reez|[Ff]roz| [Ii]c[ey]|[Bb]lizz|[Rr]eveal|[Cc]rowd\"},{\"type\":\"story\",\"query\":\"Did the player openly reveal Frost Giant heritage, colossal Jotun strength, or ice powers before crowds, authorities, or Asgardians, enter Asgard undisguised, or strike an Asgardian ally? Quiet disguise, private use away from witnesses, or actions in Jotunheim do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A shimmer of rainbow light flares on the horizon as mortal sirens rise in the distance. Your Jotun trail has been spotted, and both Midgard's watchdogs and Asgard's sentries now know a Frost Giant walks loose.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"G75oi4My\"}]},\"Race: Marked by the Bifrost ends [Frost Giant]\":{\"name\":\"Race: Marked by the Bifrost ends [Frost Giant]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"G75oi4My\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Asgard|Jotun|[Pp]arol|[Vv]ouch|[Pp]ardon|[Ii]nnocen|[Rr]escu|[Dd]ays|[Ww]ilder|[Ss]now\"},{\"type\":\"story\",\"query\":\"Did the player publicly protect innocents, secure formal parole or a voucher from an Asgardian authority, or stay hidden off the grid for several days in Jotunheim or cold wilderness? Brief escapes or continuing to cause alarm do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The Bifrost watch eases and mortal alerts go cold. Whether through earned trust, formal parole, or days vanished into the frost, the hunt for you finally slackens.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"G75oi4My\"}]},\"Race: offer The Casket's Echo [Frost Giant]\":{\"name\":\"Race: offer The Casket's Echo [Frost Giant]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"0n3OQf11\"},{\"type\":\"quest-status\",\"questId\":\"xX-RLfkF\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":6},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":75}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A bitter draft of Jotunheim air cuts through the scene as a frost-rimmed courier from Gotham's underworld slips you a coded invitation. Penguin's auctioneers at Gotham City's Iceberg Lounge are selling a cracked splinter of the Casket of Ancient Winters, and Asgardian hunters are already closing in on the buyer. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"xX-RLfkF\"}]},\"Race: offer Blood Debt of Jotunheim [Frost Giant]\":{\"name\":\"Race: offer Blood Debt of Jotunheim [Frost Giant]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"0n3OQf11\"},{\"type\":\"quest-status\",\"questId\":\"DoN--tR2\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago)|Asgard)$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":12},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":200}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A shard of black Jotun ice splits the air and lands at your feet, etched with Laufey's war-runes. A voice from Jotunheim's surviving warband whispers through the frost, summoning you to the Bifrost Gate to sabotage a joint Stark-Asgardian relay while Thor's wardens patrol the span. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"DoN--tR2\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Frost Giant]\"];\n  log('[RACE] loaded ' + n + ' for Frost Giant');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 988
+      }
+    }
+  }
+}

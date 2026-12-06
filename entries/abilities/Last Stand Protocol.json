@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Last Stand Protocol",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Push your altered body into peak combat condition, refusing collapse long enough to dominate the exchange through grit and conditioning.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "Refusing collapse through drilled grit and combat doctrine, you anchor your stance to blunt the assault and sweep surrounding hostiles off their feet. Effect: Shields you so the next attack is blocked or greatly reduced and knocks down a group. Damage type: bludgeoning.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
-            "variable": "brawling"
+            "amount": 45,
+            "variable": "tactics"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

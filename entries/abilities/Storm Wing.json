@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Storm Wing",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Thanagarian flight merged with active air control. Your body moves through manipulated currents rather than against them, turning wind shear into cover and storm conditions into home field advantage. Lets you fight inside weather patterns other fliers retreat from. Requires natural flight for full effect; ground-locked air control loses the navigational integration entirely.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "Your Nth-metal wings slice through shaped gale currents, slingshotting you across the sky inside a shrieking vortex that blinds foes below. Effect: Moves you instantly and blinds or disorients a group.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Air Control"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "power_control"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

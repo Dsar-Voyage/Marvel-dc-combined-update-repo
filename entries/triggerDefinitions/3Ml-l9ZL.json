@@ -1,0 +1,30 @@
+{
+  "3Ml-l9ZL": {
+    "id": "3Ml-l9ZL",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [New God]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "XPLeQCaf"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Claimed by the Fourth World [New God]\":{\"name\":\"Race: Claimed by the Fourth World [New God]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"XPLeQCaf\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"5v8e_8R1\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Parademon|Boom [Tt]ub|Apokolip|Genesis|Darkseid|Highfath|Mother Box|[Cc]osmic|[Dd]ivin\"},{\"type\":\"story\",\"query\":\"Did the player unleash overt cosmic or divine power on a mortal world, clash with Parademons or Boom Tube traffic, or openly defy an envoy of New Genesis or Apokolips? Does NOT count if the player used subtle strength, kept powers hidden, or only spoke about the Fourth World.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The sky splits with a muffled thunderclap as a distant Boom Tube seals shut—far enough to hide from mortals, close enough to rattle the player's bones. Someone in the Fourth World has logged the player's coordinates.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"5v8e_8R1\"}]},\"Race: Claimed by the Fourth World ends [New God]\":{\"name\":\"Race: Claimed by the Fourth World ends [New God]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"5v8e_8R1\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Highfath|Darkseid|Apokolip|Genesis|Fourth World|[Ee]nvoy|[Bb]eacon|[Ss]ummon|[Oo]blig\"},{\"type\":\"story\",\"query\":\"Has the player answered an envoy of Highfather or Darkseid, fulfilled a Fourth World obligation, or destroyed an Apokoliptian tracking beacon pursuing them? Does NOT count if they merely fled, hid temporarily, or ignored the summons.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The harmonic hum beneath the player's ribs fades to silence. Fourth World sensors drop the lock, leaving the player free to walk unshadowed again.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"5v8e_8R1\"}]},\"Race: offer Echoes of the Pact [New God]\":{\"name\":\"Race: offer Echoes of the Pact [New God]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"XPLeQCaf\"},{\"type\":\"quest-status\",\"questId\":\"8PKbpxFs\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":8},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":50},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A jagged Boom Tube splits the sky overhead as a wounded courier tumbles down from Earth Orbit. The player feels a rogue Mother Box's dying ping nearby while Highfather's emissary demands its return to Supertown and Granny Goodness's Female Furies plunge from the clouds. Present the choice to deliver it to New Genesis, smash it, or claim it alone. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"8PKbpxFs\"}]},\"Race: offer The Radion Ledger [New God]\":{\"name\":\"Race: offer The Radion Ledger [New God]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"XPLeQCaf\"},{\"type\":\"quest-status\",\"questId\":\"8Bha6_NX\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":90},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Word reaches the player in this scene—through a street tip or intercepted police band—that a glowing Radion slug, lethal to New Gods, has turned up at an Intergang crime scene in Metropolis with a faint Boom Tube trace still clinging to the casing. Darkseid's quartermasters are clearly testing the black market to flush out hidden New Gods. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"8Bha6_NX\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [New God]\"];\n  log('[RACE] loaded ' + n + ' for New God');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1006
+      }
+    }
+  }
+}

@@ -19,7 +19,7 @@
           }
         ],
         "effects": [],
-        "script": "(function () {\nvar n = 0;\nfor (var k in triggers) if (k.indexOf('Setup: ') === 0 && k !== 'Setup: cleanup') { delete triggers[k]; n++; }\nstorage.setupClean = true;\neffects.push({type: 'write-boolean', key: 'setupClean', operator: 'set', value: true});\nlog('[SETUP] removed ' + n);\n})();"
+        "script": "(function () {\nvar n = 0;\nfor (var k in triggers) if (k.indexOf('Setup: ') === 0 && k !== 'Setup: cleanup') { delete triggers[k]; n++; }\nvar r = 0;\nfor (var k2 in triggers) if (k2.indexOf('Race: load [') === 0) { delete triggers[k2]; r++; }\nstorage.setupClean = true;\neffects.push({type: 'write-boolean', key: 'setupClean', operator: 'set', value: true});\nlog('[SETUP] removed ' + n + ', race loaders ' + r);\n})();"
       },
       "Template": {},
       "Order": {

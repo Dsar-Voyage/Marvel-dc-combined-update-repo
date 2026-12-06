@@ -4,14 +4,23 @@
     "components": {
       "Ability": {
         "name": "Colossus Form",
-        "bonus": 13,
-        "cooldown": 18,
-        "description": "Expand to building scale for devastating physical presence and structural force. Dense or enclosed environments become active hazards at this size, stealth becomes impossible, and precision on smaller targets drops substantially.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You expand to building scale and bring a sweeping blow crashing across the battlefield, shaking the ground beneath everyone nearby. Effect: Hits every enemy in the area and knocks them down, leaving you slow, exposed, and dangerous indoors. Damage type: bludgeoning.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Size Manipulation"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

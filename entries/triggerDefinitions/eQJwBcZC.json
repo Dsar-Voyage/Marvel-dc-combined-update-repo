@@ -1,0 +1,30 @@
+{
+  "eQJwBcZC": {
+    "id": "eQJwBcZC",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Thanagarian]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "fPlsRO7x"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Marked Oathbreaker [Thanagarian]\":{\"name\":\"Race: Marked Oathbreaker [Thanagarian]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"fPlsRO7x\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"9c8dxCGm\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Thanagar|Wingm|Nth|Rann|[Dd]irectiv|[Ss]urrend|[Tt]reason|[Tt]raitor|[Rr]efus|Hawk\"},{\"type\":\"story\",\"query\":\"Has the Thanagarian character publicly defied Thanagarian authority, refused an active Wingman directive, surrendered Nth metal to outsiders, or openly sided with Earth or Rann against Thanagar? Private doubts, quiet grumbling, or fighting unrelated foes without breaking Thanagarian orders does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A burst of Thanagarian command static cracks across nearby comms. The character's Wingman registry has been burned, flagging their wings with a live capture warrant. Patrols and border trackers now see an oathbreaker, sharpening their hunter's edge at a steep social cost.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"9c8dxCGm\"}]},\"Race: Marked Oathbreaker ends [Thanagarian]\":{\"name\":\"Race: Marked Oathbreaker ends [Thanagarian]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"9c8dxCGm\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Thanagar|Wingm|Nth|[Mm]artial|[Ff]ugit|[Vv]indic|[Pp]ardon|[Cc]aptur|[Aa]rrest|[Cc]ommand\"},{\"type\":\"story\",\"query\":\"Has the Thanagarian character restored their standing with Thanagar by upholding Thanagarian martial law, recovering stolen Nth metal for Thanagar, defeating a high-priority fugitive, or receiving formal vindication from Wingman command? Merely laying low, winning an unrelated fight, or apologizing without action does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: An encrypted Wingman chime clears the crimson warrant on the character's transponder. Thanagar lifts the oathbreaker mark, restoring their standing among the skies.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"9c8dxCGm\"}]},\"Race: offer The Nth Metal Smugglers [Thanagarian]\":{\"name\":\"Race: offer The Nth Metal Smugglers [Thanagarian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"fPlsRO7x\"},{\"type\":\"quest-status\",\"questId\":\"1pgQS0M7\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":55},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: In this scene, the player's skin prickles with the anti-gravity hum of raw Nth metal as a sleek Thanagarian courier drone swoops down and drops an encrypted Wingman retrieval order at their feet. The directive names an imminent A.I.M. and Intergang auction in Metropolis and demands recovery by lethal force without regard for bystanders. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"1pgQS0M7\"}]},\"Race: offer Shadow of the Stargate [Thanagarian]\":{\"name\":\"Race: offer Shadow of the Stargate [Thanagarian]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"fPlsRO7x\"},{\"type\":\"quest-status\",\"questId\":\"zQRtWX2k\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":11},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":160},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A cloaked Thanagarian Shadow War patrol drops onto a nearby rooftop or ledge, hailing the player in Old Wingman cant. Their squad commander reveals a covert hyperspace bypass beacon hidden beneath Midway City, claiming Earth must serve as a staging ground against Kree-Skrull and Viltrumite forces, and asks the player to help calibrate it. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"zQRtWX2k\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Thanagarian]\"];\n  log('[RACE] loaded ' + n + ' for Thanagarian');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1018
+      }
+    }
+  }
+}

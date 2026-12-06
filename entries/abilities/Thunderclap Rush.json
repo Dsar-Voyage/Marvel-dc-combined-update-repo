@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Thunderclap Rush",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Become the strike instead of merely throwing it, closing distance in a blast of speed, light, and concussive force. Damage type: lightning.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You become the lightning bolt itself, flashing across the battlefield in an instant and slamming down in a deafening thunderclap of electric force. Effect: Moves you instantly to anyone in sight and knocks down every enemy around you. Damage type: lightning.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

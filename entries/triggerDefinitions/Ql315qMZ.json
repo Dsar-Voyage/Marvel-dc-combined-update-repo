@@ -1,0 +1,30 @@
+{
+  "Ql315qMZ": {
+    "id": "Ql315qMZ",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Kree Hybrid]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "5aKLlZIL"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Flagged Kree Bloodline [Kree Hybrid]\":{\"name\":\"Race: Flagged Kree Bloodline [Kree Hybrid]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"5aKLlZIL\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"uEQL9d-d\"},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":10},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Kree|Skrull|S.W.O.R.D|SWORD|GDA|[Ss]can|[Gg]enet|DNA|[Rr]adiat|[Cc]osmic|[Bb]iomet|Hala\"},{\"type\":\"story\",\"query\":\"Has the Kree Hybrid just undergone deep medical or genetic scanning, displayed unmistakable Kree physiology before Kree, Skrull, S.W.O.R.D., or GDA operatives, or publicly survived heavy radiation or cosmic trauma? Ordinary combat, mundane bruising, or private care by trusted allies does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A faint diagnostic chirp pings off a nearby scanner—not human-standard. Convey that whoever monitors that feed has just flagged Kree genetic markers in the character's blood, putting their lineage on alien and agency radar.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"uEQL9d-d\"}]},\"Race: Flagged Kree Bloodline ends [Kree Hybrid]\":{\"name\":\"Race: Flagged Kree Bloodline ends [Kree Hybrid]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"uEQL9d-d\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ee]ras|[Pp]urg|[Dd]elet|[Rr]egistr|[Gg]enet|DNA|[Mm]ask|[Rr]etriev|[Ss]anctu|[Dd]iplom\"},{\"type\":\"story\",\"query\":\"Has the Kree Hybrid erased their genetic registry entry, acquired a verified bio-masking countermeasure, neutralized the retrieval team hunting their lineage, or secured protected diplomatic sanctuary? Simply changing outfits, moving neighborhoods, or outrunning one scout without clearing the trace does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The silent pressure lifts—your genetic trail is scrubbed or shielded, and the factions hunting your Kree bloodline lose their lock on you.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"uEQL9d-d\"}]},\"Race: offer Property of Hala [Kree Hybrid]\":{\"name\":\"Race: offer Property of Hala [Kree Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"5aKLlZIL\"},{\"type\":\"quest-status\",\"questId\":\"KedLMoni\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":6},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":36},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Two Kree reclamation officers in unmarked trench coats intercept the character right now, holding a gene-cylinder humming in tune with their pulse. They claim their bloodline descends from a vanished imperial vanguard officer and summon them to a covert New York City drop-site to claim Kree citizenship, armor, and answers—in exchange for genetic registration. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"KedLMoni\"}]},\"Race: offer The Skrull Bargain [Kree Hybrid]\":{\"name\":\"Race: offer The Skrull Bargain [Kree Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"5aKLlZIL\"},{\"type\":\"quest-status\",\"questId\":\"FF3x4MD2\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":11},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":170},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A rogue Skrull intelligence broker whose face shifts slightly in the shadows approaches the character right now, sliding over a Kree keycard and photos of holding cells in a secret Madripoor black-site built for human-Kree captives. They offer an alliance to destroy the lab if the character lends their hybrid blood to open its locks. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"FF3x4MD2\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Kree Hybrid]\"];\n  log('[RACE] loaded ' + n + ' for Kree Hybrid');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1002
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "RvCWX7n-": {
+    "id": "RvCWX7n-",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player tracked down the fugitive Martian in Chicago, resolved the Sequid stowaway threat, and decisively sheltered the fugitive, handed them to Cecil Stedman's GDA, or surrendered them to the Martian Empire? Declining the alert, walking away, or leaving the Sequid unresolved does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "zHmpDd-M"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 492
+      }
+    }
+  }
+}

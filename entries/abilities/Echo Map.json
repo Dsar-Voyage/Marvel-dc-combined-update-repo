@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Echo Map",
-        "bonus": 14,
-        "cooldown": 16,
-        "description": "Read the environment through reflected sound, revealing movement, hidden spaces, weak points, and threats beyond ordinary sight.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You snap a sharp acoustic pulse across the space and read the returning echoes to map every hollow wall, heartbeat, and fracture. Effect: Reveals hidden enemies, structural weak points, or the way through even in pitch darkness, failing in vacuum.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Sonic Mastery"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

@@ -1,4 +1,4 @@
-# questTriggers: 338 entries (12.03)
+# questTriggers: 448 entries (12.06)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -339,6 +339,116 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | No Papers, No Way Home_objective | `No Papers, No Way Home_objective` | [No Papers, No Way Home_objective.json](<No Papers, No Way Home_objective.json>) |
 | Open for Business_objective | `Open for Business_objective` | [Open for Business_objective.json](<Open for Business_objective.json>) |
 | Quest progress | `1_nvAe_w` | [1_nvAe_w.json](<1_nvAe_w.json>) |
+| Quest progress | `A15tqkQU` | [A15tqkQU.json](<A15tqkQU.json>) |
+| Quest progress | `NuuTL-K8` | [NuuTL-K8.json](<NuuTL-K8.json>) |
+| Quest progress | `-MLW9gS9` | [-MLW9gS9.json](<-MLW9gS9.json>) |
+| Quest progress | `2Ik1-ozq` | [2Ik1-ozq.json](<2Ik1-ozq.json>) |
+| Quest progress | `Ki-E3N-x` | [Ki-E3N-x.json](<Ki-E3N-x.json>) |
+| Quest progress | `MBqX5yvi` | [MBqX5yvi.json](<MBqX5yvi.json>) |
+| Quest progress | `NBoIAeW1` | [NBoIAeW1.json](<NBoIAeW1.json>) |
+| Quest progress | `wSUO9hW3` | [wSUO9hW3.json](<wSUO9hW3.json>) |
+| Quest progress | `oSf-_iuk` | [oSf-_iuk.json](<oSf-_iuk.json>) |
+| Quest progress | `Y0w36DBu` | [Y0w36DBu.json](<Y0w36DBu.json>) |
+| Quest progress | `9z76koOI` | [9z76koOI.json](<9z76koOI.json>) |
+| Quest progress | `J6k5eYa4` | [J6k5eYa4.json](<J6k5eYa4.json>) |
+| Quest progress | `ojuFbjiZ` | [ojuFbjiZ.json](<ojuFbjiZ.json>) |
+| Quest progress | `ma9N_Lhi` | [ma9N_Lhi.json](<ma9N_Lhi.json>) |
+| Quest progress | `HWURmh8g` | [HWURmh8g.json](<HWURmh8g.json>) |
+| Quest progress | `C1WWJPdn` | [C1WWJPdn.json](<C1WWJPdn.json>) |
+| Quest progress | `-G72dJc9` | [-G72dJc9.json](<-G72dJc9.json>) |
+| Quest progress | `iFhpLnZ2` | [iFhpLnZ2.json](<iFhpLnZ2.json>) |
+| Quest progress | `Be81TEnn` | [Be81TEnn.json](<Be81TEnn.json>) |
+| Quest progress | `pM-WQ7ME` | [pM-WQ7ME.json](<pM-WQ7ME.json>) |
+| Quest progress | `_SB6a34J` | [_SB6a34J.json](<_SB6a34J.json>) |
+| Quest progress | `wh574DGN` | [wh574DGN.json](<wh574DGN.json>) |
+| Quest progress | `7KFe2Eu-` | [7KFe2Eu-.json](<7KFe2Eu-.json>) |
+| Quest progress | `hxFuu28w` | [hxFuu28w.json](<hxFuu28w.json>) |
+| Quest progress | `FtPoim1d` | [FtPoim1d.json](<FtPoim1d.json>) |
+| Quest progress | `Ewm6a_Pa` | [Ewm6a_Pa.json](<Ewm6a_Pa.json>) |
+| Quest progress | `-PSdxYca` | [-PSdxYca.json](<-PSdxYca.json>) |
+| Quest progress | `RVcSzea9` | [RVcSzea9.json](<RVcSzea9.json>) |
+| Quest progress | `q12sLScE` | [q12sLScE.json](<q12sLScE.json>) |
+| Quest progress | `MprObqA7` | [MprObqA7.json](<MprObqA7.json>) |
+| Quest progress | `kprQ_QiR` | [kprQ_QiR.json](<kprQ_QiR.json>) |
+| Quest progress | `pN4JUwBr` | [pN4JUwBr.json](<pN4JUwBr.json>) |
+| Quest progress | `EgpFQNbM` | [EgpFQNbM.json](<EgpFQNbM.json>) |
+| Quest progress | `5_nv4WAe` | [5_nv4WAe.json](<5_nv4WAe.json>) |
+| Quest progress | `16fvavsD` | [16fvavsD.json](<16fvavsD.json>) |
+| Quest progress | `1lWX5xuk` | [1lWX5xuk.json](<1lWX5xuk.json>) |
+| Quest progress | `aPKlBU6p` | [aPKlBU6p.json](<aPKlBU6p.json>) |
+| Quest progress | `RddSxm90` | [RddSxm90.json](<RddSxm90.json>) |
+| Quest progress | `IVo_OYNQ` | [IVo_OYNQ.json](<IVo_OYNQ.json>) |
+| Quest progress | `Iq3eVxY5` | [Iq3eVxY5.json](<Iq3eVxY5.json>) |
+| Quest progress | `KAayxCUw` | [KAayxCUw.json](<KAayxCUw.json>) |
+| Quest progress | `kWpf7Del` | [kWpf7Del.json](<kWpf7Del.json>) |
+| Quest progress | `6Agve9xp` | [6Agve9xp.json](<6Agve9xp.json>) |
+| Quest progress | `QiTGRqD_` | [QiTGRqD_.json](<QiTGRqD_.json>) |
+| Quest progress | `w1JW0n28` | [w1JW0n28.json](<w1JW0n28.json>) |
+| Quest progress | `NyUeIxcy` | [NyUeIxcy.json](<NyUeIxcy.json>) |
+| Quest progress | `6eqZWSaM` | [6eqZWSaM.json](<6eqZWSaM.json>) |
+| Quest progress | `QtOfklwj` | [QtOfklwj.json](<QtOfklwj.json>) |
+| Quest progress | `6Bv-LC3Q` | [6Bv-LC3Q.json](<6Bv-LC3Q.json>) |
+| Quest progress | `M9oO5KZl` | [M9oO5KZl.json](<M9oO5KZl.json>) |
+| Quest progress | `UV18yDFx` | [UV18yDFx.json](<UV18yDFx.json>) |
+| Quest progress | `9fY07dGK` | [9fY07dGK.json](<9fY07dGK.json>) |
+| Quest progress | `sd4mPnWO` | [sd4mPnWO.json](<sd4mPnWO.json>) |
+| Quest progress | `CHSspPhi` | [CHSspPhi.json](<CHSspPhi.json>) |
+| Quest progress | `RvCWX7n-` | [RvCWX7n-.json](<RvCWX7n-.json>) |
+| Quest progress | `RGvXXweW` | [RGvXXweW.json](<RGvXXweW.json>) |
+| Quest progress | `Pw6JT352` | [Pw6JT352.json](<Pw6JT352.json>) |
+| Quest progress | `hXQNNBJt` | [hXQNNBJt.json](<hXQNNBJt.json>) |
+| Quest progress | `zoL8TuiI` | [zoL8TuiI.json](<zoL8TuiI.json>) |
+| Quest progress | `zQIf9n8Q` | [zQIf9n8Q.json](<zQIf9n8Q.json>) |
+| Quest progress | `oOYZTF7N` | [oOYZTF7N.json](<oOYZTF7N.json>) |
+| Quest progress | `0UIX3yA-` | [0UIX3yA-.json](<0UIX3yA-.json>) |
+| Quest progress | `Z5rBt7dM` | [Z5rBt7dM.json](<Z5rBt7dM.json>) |
+| Quest progress | `SJoXczDl` | [SJoXczDl.json](<SJoXczDl.json>) |
+| Quest progress | `acwokvT_` | [acwokvT_.json](<acwokvT_.json>) |
+| Quest progress | `KI7yKxpP` | [KI7yKxpP.json](<KI7yKxpP.json>) |
+| Quest progress | `xtYPJ0tX` | [xtYPJ0tX.json](<xtYPJ0tX.json>) |
+| Quest progress | `yK1o8l12` | [yK1o8l12.json](<yK1o8l12.json>) |
+| Quest progress | `0x7SS7Dn` | [0x7SS7Dn.json](<0x7SS7Dn.json>) |
+| Quest progress | `RYqB7Zrz` | [RYqB7Zrz.json](<RYqB7Zrz.json>) |
+| Quest progress | `UrIm8fsG` | [UrIm8fsG.json](<UrIm8fsG.json>) |
+| Quest progress | `i8ZUChWt` | [i8ZUChWt.json](<i8ZUChWt.json>) |
+| Quest progress | `kQORNcMc` | [kQORNcMc.json](<kQORNcMc.json>) |
+| Quest progress | `7CiiSfQi` | [7CiiSfQi.json](<7CiiSfQi.json>) |
+| Quest progress | `oYJ0uvnk` | [oYJ0uvnk.json](<oYJ0uvnk.json>) |
+| Quest progress | `B7thRMXb` | [B7thRMXb.json](<B7thRMXb.json>) |
+| Quest progress | `_GlYmE9a` | [_GlYmE9a.json](<_GlYmE9a.json>) |
+| Quest progress | `s-aaRZhQ` | [s-aaRZhQ.json](<s-aaRZhQ.json>) |
+| Quest progress | `ymKvxcVu` | [ymKvxcVu.json](<ymKvxcVu.json>) |
+| Quest progress | `yznXc1lH` | [yznXc1lH.json](<yznXc1lH.json>) |
+| Quest progress | `5uUZYLkP` | [5uUZYLkP.json](<5uUZYLkP.json>) |
+| Quest progress | `zvt-Nl_Y` | [zvt-Nl_Y.json](<zvt-Nl_Y.json>) |
+| Quest progress | `XuyGdr4Z` | [XuyGdr4Z.json](<XuyGdr4Z.json>) |
+| Quest progress | `9Lg0ql7-` | [9Lg0ql7-.json](<9Lg0ql7-.json>) |
+| Quest progress | `Ve7fuZB5` | [Ve7fuZB5.json](<Ve7fuZB5.json>) |
+| Quest progress | `gyqC-P9F` | [gyqC-P9F.json](<gyqC-P9F.json>) |
+| Quest progress | `cZyvYOjC` | [cZyvYOjC.json](<cZyvYOjC.json>) |
+| Quest progress | `Kjv2tgoc` | [Kjv2tgoc.json](<Kjv2tgoc.json>) |
+| Quest progress | `vsiJLTl2` | [vsiJLTl2.json](<vsiJLTl2.json>) |
+| Quest progress | `fW7Iae_l` | [fW7Iae_l.json](<fW7Iae_l.json>) |
+| Quest progress | `O-CBi_Ru` | [O-CBi_Ru.json](<O-CBi_Ru.json>) |
+| Quest progress | `v-_6D2mn` | [v-_6D2mn.json](<v-_6D2mn.json>) |
+| Quest progress | `BzMccGuL` | [BzMccGuL.json](<BzMccGuL.json>) |
+| Quest progress | `KewdIWm1` | [KewdIWm1.json](<KewdIWm1.json>) |
+| Quest progress | `7f4u1VJg` | [7f4u1VJg.json](<7f4u1VJg.json>) |
+| Quest progress | `pp7M3tXz` | [pp7M3tXz.json](<pp7M3tXz.json>) |
+| Quest progress | `RH79pI3X` | [RH79pI3X.json](<RH79pI3X.json>) |
+| Quest progress | `RPGwt7MZ` | [RPGwt7MZ.json](<RPGwt7MZ.json>) |
+| Quest progress | `77sQvDW9` | [77sQvDW9.json](<77sQvDW9.json>) |
+| Quest progress | `R60LH5K2` | [R60LH5K2.json](<R60LH5K2.json>) |
+| Quest progress | `sGf9d5m_` | [sGf9d5m_.json](<sGf9d5m_.json>) |
+| Quest progress | `NygAXy8F` | [NygAXy8F.json](<NygAXy8F.json>) |
+| Quest progress | `ll3OUnjo` | [ll3OUnjo.json](<ll3OUnjo.json>) |
+| Quest progress | `q3lGa-EH` | [q3lGa-EH.json](<q3lGa-EH.json>) |
+| Quest progress | `9RkMdT_Q` | [9RkMdT_Q.json](<9RkMdT_Q.json>) |
+| Quest progress | `BnhtnsDt` | [BnhtnsDt.json](<BnhtnsDt.json>) |
+| Quest progress | `ssO8OSNG` | [ssO8OSNG.json](<ssO8OSNG.json>) |
+| Quest progress | `VMcjnZju` | [VMcjnZju.json](<VMcjnZju.json>) |
+| Quest progress | `x5sY2k8i` | [x5sY2k8i.json](<x5sY2k8i.json>) |
+| Quest progress | `0oYukk7p` | [0oYukk7p.json](<0oYukk7p.json>) |
 | Survive the First Strike_objective | `Survive the First Strike_objective` | [Survive the First Strike_objective.json](<Survive the First Strike_objective.json>) |
 | The Burner Call_objective | `The Burner Call_objective` | [The Burner Call_objective.json](<The Burner Call_objective.json>) |
 | The First Thread_objective | `The First Thread_objective` | [The First Thread_objective.json](<The First Thread_objective.json>) |

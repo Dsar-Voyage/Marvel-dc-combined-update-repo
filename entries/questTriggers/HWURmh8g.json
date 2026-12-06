@@ -1,0 +1,27 @@
+{
+  "HWURmh8g": {
+    "id": "HWURmh8g",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player located the awakened Chitauri Leviathan core and either neutralized it, turned it over to authorities or heroes, or claimed it for themselves? Merely muting the beacon or ignoring Intergang's operation does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "ToYPYVzg"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 452
+      }
+    }
+  }
+}

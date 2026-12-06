@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Sector Judgment",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Shape a larger emerald construct sequence for pursuit, restraint, and decisive intervention the way a seasoned Lantern would.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You speak the Lantern Oath and flood the scene with synchronized emerald lances and barricades of solid will. Effect: Hits every enemy in the area and controls the field to block or channel foes, announcing your presence and taxing your ring charge. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
-            "variable": "power_control"
+            "amount": 45,
+            "variable": "resolve"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

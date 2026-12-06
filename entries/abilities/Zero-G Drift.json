@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Zero-G Drift",
-        "bonus": 9,
-        "cooldown": 16,
-        "description": "Cancel or invert your local weight enough to float, redirect, or reposition with eerie smoothness in active danger.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You cancel your own weight and shift your personal horizon, drifting silently over hazards and obstacles with eerie smoothness. Effect: Moves you instantly to any clear vantage in sight, briefly taxing your sense of down.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Gravity Control"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

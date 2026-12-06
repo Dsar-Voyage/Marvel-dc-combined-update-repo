@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Force Pulse",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Release compressed barrier energy as a concussive wave that pushes back, staggers, and creates space from attackers. Using this eliminates whatever protection the active barrier was currently providing — offense and defense share the same charge.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You collapse your active barrier into a concussive shockwave that slams attackers back, sacrificing your current protection for breathing room. Effect: Knocks back or knocks down a group of nearby enemies. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Force Field"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

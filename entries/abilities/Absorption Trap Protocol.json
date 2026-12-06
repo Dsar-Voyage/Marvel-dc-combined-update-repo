@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Absorption Trap Protocol",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Bait a hostile energy attack into an absorption-ready lane, protect nearby allies, and redirect the captured output into containment or a controlled counterstrike. Capacity and overload limits still apply.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You bait a powerhouse's blast into a rehearsed containment lane, stepping in front of a threatened ally to drink the surging energy and hurl it straight back. Effect: Shields one ally from the next attack and turns an attack back on its maker.",
         "requirements": [
           {
             "type": "trait",
@@ -17,6 +17,10 @@
             "type": "trait",
             "amount": 1,
             "variable": "Energy Absorption"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

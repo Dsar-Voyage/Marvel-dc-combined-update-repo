@@ -1,0 +1,27 @@
+{
+  "CHSspPhi": {
+    "id": "CHSspPhi",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player reached the buried Kree Sentry vault at Attilan and decisively destroyed its command core, handed authority to Black Bolt and Medusa, or enacted Maximus's gambit? Declining the call, walking away, or merely discussing the Kree threat does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "afXTa3fG"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 491
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "F44WCiay": {
+    "id": "F44WCiay",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Human-Amazonian Hybrid]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "aP6VqLnN"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Themysciran Scrutiny [Human-Amazonian Hybrid]\":{\"name\":\"Race: Themysciran Scrutiny [Human-Amazonian Hybrid]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"aP6VqLnN\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"cehEP2c5\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago)|q7TTwJZO)$\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Amazon|Themysc|Olymp|[Ss]uperh|[Mm]yth|[Ww]arrior|[Cc]rowd|[Pp]ublic|[Ww]itness|[Cc]amera\"},{\"type\":\"story\",\"query\":\"Did the player just publicly display superhuman warrior prowess, openly invoke Amazon heritage, or defeat a mythic foe before witnesses? Private training, mundane street scuffles without witnesses, or merely thinking about Amazon ancestry does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A bronze-armored figure watches from a high vantage, studying how the player fights. When they look back, she has vanished—leaving an olive sprig pinned to a nearby railing. Themyscira has taken note of their unclaimed bloodline.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"cehEP2c5\"}]},\"Race: Themysciran Scrutiny ends [Human-Amazonian Hybrid]\":{\"name\":\"Race: Themysciran Scrutiny ends [Human-Amazonian Hybrid]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"cehEP2c5\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Hh]onou?r|[Dd]uel|[Hh]elpl|[Ii]nnocen|[Dd]efend|[Ss]acrif|[Hh]ospit|Themysc|Bana|Amazon\"},{\"type\":\"story\",\"query\":\"Did the player just win an honorable bout without cruelty, defend the helpless at real personal cost, or complete a rite of hospitality or formal recognition with a Themysciran or Bana-Mighdall Amazon? Empty boasts, easy victories over weak foes, or fleeing a fight does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: An unseen watcher's weight lifts from the player's shoulders. An olive branch or discreet Amazon nod confirms their honor has passed muster—for now.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"cehEP2c5\"}]},\"Race: offer Blood Without the Island [Human-Amazonian Hybrid]\":{\"name\":\"Race: offer Blood Without the Island [Human-Amazonian Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"aP6VqLnN\"},{\"type\":\"quest-status\",\"questId\":\"cBNXG9zi\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":36},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A poised woman wearing understated bronze jewelry steps into the player's path alongside a scarred operative in a weathered desert cloak. Both recognize the player's unclaimed Amazon blood. An Ares-blessed relic has just surfaced at a Gateway City museum, and Themyscira's emissary and the Bana-Mighdall agent each press the player to back their claim there. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"cBNXG9zi\"}]},\"Race: offer Circe's Harvest [Human-Amazonian Hybrid]\":{\"name\":\"Race: offer Circe's Harvest [Human-Amazonian Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"aP6VqLnN\"},{\"type\":\"quest-status\",\"questId\":\"YE4YXoJ9\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":8},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":200},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A gleaming bronze courier bird swoops down and drops a wax-sealed scroll stamped with Themyscira's eagle before vanishing skyward. The message from Wonder Woman's Amazon scouts warns that Circe is harvesting dormant Amazon bloodlines for a ritual in Washington, D.C., and the player's name is on her list. They ask the player to rally with them or strike first. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"YE4YXoJ9\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Human-Amazonian Hybrid]\"];\n  log('[RACE] loaded ' + n + ' for Human-Amazonian Hybrid');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 992
+      }
+    }
+  }
+}

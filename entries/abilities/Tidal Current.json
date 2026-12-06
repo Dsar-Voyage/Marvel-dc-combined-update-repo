@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Tidal Current",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Body-generated electricity channeled through shaped water creates a dynamic conduction network: Water Control directs the water exactly where the discharge needs to go, delivering bio-electric charge as a precision weapon rather than an ambient spread. Electricity and water merge into a ranged system that can be aimed, redirected mid-deployment, and scaled by water volume rather than limited by the body direct surface contact range. The combination requires water to be present and controllable — without a water medium, Bio-Electric reverts to direct contact range and the Water Control layer contributes nothing.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You lash a ribbon of water through enemy ranks and flood it with internal voltage that jolts every soaked target at once. Effect: Hits every enemy in a line and stuns one target. Damage type: lightning.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Water Control"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "power_control"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

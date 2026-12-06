@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Static Field",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Flood the immediate area with unstable electrical pressure that interferes with movement, electronics, and clean attacks. Damage type: lightning.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You flood the ground and nearby metal with crackling electrical pressure, turning open space into a humming hazard that forces foes off direct routes. Effect: Controls the field, blocking or channeling enemies.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Lightning Control"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

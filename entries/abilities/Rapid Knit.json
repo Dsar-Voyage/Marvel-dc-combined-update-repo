@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Rapid Knit",
-        "bonus": 13,
-        "cooldown": 16,
-        "description": "Force your body to recover at an alarming rate, stabilizing wounds and reducing the time pain can keep you down.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "Torn flesh draws tight and splinters push free on camera as your metabolism surges to stitch deep trauma shut. Effect: Heals you so health returns now, leaving sharp hunger and fatigue while suppression tech or drowning still threaten.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Healing Factor"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "survival"
           }
         ]
       },

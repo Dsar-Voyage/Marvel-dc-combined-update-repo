@@ -4,14 +4,23 @@
     "components": {
       "Ability": {
         "name": "Hydraulic Rush",
-        "bonus": 10,
-        "cooldown": 20,
-        "description": "Commit actuator power to a short burst of speed and impact at the cost of heat and system strain.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You redline every hydraulic actuator in a shrieking burst of speed and overheating steel, slamming straight through a cluster of enemies. Effect: Moves you instantly to reach anyone in sight and knocks back or knocks down a group. Damage type: bludgeoning.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Reanimen Augmentation"
+          },
+          {
+            "type": "skill",
+            "amount": 45,
+            "variable": "durability"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

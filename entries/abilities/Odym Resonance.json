@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Odym Resonance",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Broadcast a wider wave of hope that stabilizes allies, blunts despair-driven pressure, and makes your side much harder to rout.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You unleash a ringing wave of sapphire hope-light across the battlefield, driving hostile ranks back while pouring restorative warmth into a battered ally, though despair dims it. Effect: Knocks back a group of enemies and heals you or an ally now.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "leadership"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

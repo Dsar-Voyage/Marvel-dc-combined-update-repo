@@ -1,0 +1,30 @@
+{
+  "aLaVLwGW": {
+    "id": "aLaVLwGW",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Cotati]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "_mLIXPGx"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Parched and Wilting [Cotati]\":{\"name\":\"Race: Parched and Wilting [Cotati]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"_mLIXPGx\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"QtpvLGcB\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ff]ire|[Ff]lam|[Bb]urn|[Tt]oxic|[Aa]cid|[Cc]hem|[Pp]ollut|[Ss]teril|[Ss]unless|[Ss]pace\"},{\"type\":\"story\",\"query\":\"Did the Cotati player just suffer real fire, toxic, or acid damage, or spend an extended stretch without sunlight, clean water, or living soil in a sterile, sunless, polluted, or deep-space environment? Brief indoor scenes, ordinary shade, minor heat, or threats that missed do NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The player's Cotati body wilts from scorch, blight, or prolonged sunless sterility. Bark-skin cracks, leaves curl inward, and sap slows to a sluggish ache until they find open sunlight, clean water, living soil, or botanical healing.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"QtpvLGcB\"}]},\"Race: Parched and Wilting ends [Cotati]\":{\"name\":\"Race: Parched and Wilting ends [Cotati]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"QtpvLGcB\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ss]un|[Ww]ater|[Rr]ain|[Ss]oil|[Dd]irt|[Bb]otan|[Rr]oot|[Gg]arden|[Ff]orest|[Bb]loom\"},{\"type\":\"story\",\"query\":\"Did the Cotati player just absorb open sunlight, clean water, or living soil, or receive real botanical healing while away from fire and chemical blight? Merely looking at plants, passing through shade, or wishing for water does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Sunlight, clean moisture, living earth, or botanical care restores the player's Cotati frame. Curled leaves unfurl, sap flows freely, and Parched and Wilting ends.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"QtpvLGcB\"}]},\"Race: offer Ashes of Hala [Cotati]\":{\"name\":\"Race: offer Ashes of Hala [Cotati]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"_mLIXPGx\"},{\"type\":\"quest-status\",\"questId\":\"xRe37QOe\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":4},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":40},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A slow telepathic tremor rises through the soil beneath the player's feet. Elder Ruu, a Cotati root-keeper, projects an urgent plea: covert Kree scouts have traced a dormant Cotati seed-vault beneath an abandoned conservatory in New York City and plan to burn it, while a militant grove wants to loose war-spores on everyone nearby. Ruu asks the player to intervene. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"xRe37QOe\"}]},\"Race: offer Voice of the Parliament [Cotati]\":{\"name\":\"Race: offer Voice of the Parliament [Cotati]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"_mLIXPGx\"},{\"type\":\"quest-status\",\"questId\":\"-w8s2xFs\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":8},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":80},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Nearby roots, moss, or potted greenery stir as an ancient vegetable chorus brushes the player's mind. Swamp Thing speaks for Earth's Parliament of Trees, summoning this alien Cotati to the Louisiana swamps outside New Orleans to be judged—and to prove they will harmonize with the Green rather than overwrite Earth's native flora. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"-w8s2xFs\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Cotati]\"];\n  log('[RACE] loaded ' + n + ' for Cotati');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 980
+      }
+    }
+  }
+}

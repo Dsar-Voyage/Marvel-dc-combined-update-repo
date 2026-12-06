@@ -1,0 +1,30 @@
+{
+  "DX7AGo2u": {
+    "id": "DX7AGo2u",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Sequid Host]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "7Q4WZz40"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Hive Overreach [Sequid Host]\":{\"name\":\"Race: Hive Overreach [Sequid Host]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"7Q4WZz40\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"_E6iB2VP\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Sequid|[Pp]arasit|[Ss]warm|[Dd]ays|[Pp]sych|[Ss]onic|[Ff]ire|[Ff]lam|[Aa]gitat|[Hh]ost\"},{\"type\":\"story\",\"query\":\"Did the player go multiple days without soothing or feeding their Sequids, suffer psychic, sonic, or fire trauma that agitates the parasites, or repeatedly suppress the swarm near vulnerable potential hosts? Normal calm scenes or ordinary minor bruises that do not agitate the parasites do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The Sequids along the player's collar flex in ragged unison, blurring their thoughts into a hungry plural chorus that measures every nearby heartbeat as a potential new host.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"_E6iB2VP\"}]},\"Race: Hive Overreach ends [Sequid Host]\":{\"name\":\"Race: Hive Overreach ends [Sequid Host]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"_E6iB2VP\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Sequid|[Pp]arasit|[Dd]amp|[Nn]eural|[Mm]edic|[Ss]uppr|[Ff]eed|[Ww]illpow|[Cc]alm|[Ss]tabil\"},{\"type\":\"story\",\"query\":\"Did the player calm or stabilize their Sequid parasites through neural dampeners, medical suppression, controlled biological feeding, or a decisive assertion of willpower that re-establishes host boundaries? Merely wishing the swarm quiet while ignoring its agitation does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The knots of Sequid muscle slacken along the player's spine, receding from a hungry chorus into a quiet tether as their own singular voice returns.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"_E6iB2VP\"}]},\"Race: offer The Martian Stowaway [Sequid Host]\":{\"name\":\"Race: offer The Martian Stowaway [Sequid Host]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"7Q4WZz40\"},{\"type\":\"quest-status\",\"questId\":\"x8R5TkD4\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":55},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Right now, a sudden plural chorus blooms inside the player's skull as emergency feeds flash breaking news of a Martian pod crashing outside Coast City. Dormant Sequids inside the hull beg the player's parasites to free them before the Guardians of the Globe and Cecil Stedman's GDA flame crews incinerate the wreckage, though a living sample might yield a cure. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"x8R5TkD4\"}]},\"Race: offer Voice of the Prime Host [Sequid Host]\":{\"name\":\"Race: offer Voice of the Prime Host [Sequid Host]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"7Q4WZz40\"},{\"type\":\"quest-status\",\"questId\":\"uhXDJO5d\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":9},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":160},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Right now, the player's Sequids twitch in unison as Rus Livingston's lingering hive-signal breaks through from an abandoned subway nest beneath Chicago, speaking in the stolen voices of people the player cares about. The collective demands they lure a high-profile metahuman or Martian into the tunnels for its chorus—or forfeit their mind to the hive. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"uhXDJO5d\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Sequid Host]\"];\n  log('[RACE] loaded ' + n + ' for Sequid Host');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1012
+      }
+    }
+  }
+}

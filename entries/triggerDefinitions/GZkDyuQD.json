@@ -1,0 +1,30 @@
+{
+  "GZkDyuQD": {
+    "id": "GZkDyuQD",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Czarnian Hybrid]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "cs8vwE-6"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Marked Czarnian [Czarnian Hybrid]\":{\"name\":\"Race: Marked Czarnian [Czarnian Hybrid]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"cs8vwE-6\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"zNIbwouh\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Bb]rawl|[Ww]reck|[Ss]mash|[Ww]itness|[Oo]nlook|[Cc]rowd|[Rr]egen|[Rr]egrow|[Kk]ill\"},{\"type\":\"story\",\"query\":\"Did the Czarnian Hybrid player just publicly start a major brawl, wreck significant property, kill someone before witnesses, or visibly regenerate severe wounds in front of onlookers who can spread word? Private fights with no surviving witnesses, quiet self-defense, or minor scrapes do NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Witnesses recognize the player's Czarnian bloodline and healing, and a bounty ping lights up local mercenary channels and cosmic watchlists. Hunters, bartenders, and law patrols now expect trouble on sight until the contract is cleared or broken.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"zNIbwouh\"}]},\"Race: Marked Czarnian ends [Czarnian Hybrid]\":{\"name\":\"Race: Marked Czarnian ends [Czarnian Hybrid]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"zNIbwouh\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Bb]ount|[Bb]roker|[Ww]arrant|[Hh]unt|[Mm]erc|[Ii]ntimid|[Hh]id[ei]|[Dd]ays|[Cc]lear\"},{\"type\":\"story\",\"query\":\"Did the player just pay off a bounty broker, clear their name with cosmic or local law, decisively defeat and intimidate a hunter crew sent for them, or lay low for several days without incident so the active bounty goes cold? Merely leaving a room or winning a minor bar scuffle does NOT count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The active bounty on the player's Czarnian bloodline is wiped, bought off, or broken enough to cool the boards. Marked Czarnian ends, though Lobo's shadow never fully fades.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"zNIbwouh\"}]},\"Race: offer The Last Contract on Czarnia [Czarnian Hybrid]\":{\"name\":\"Race: offer The Last Contract on Czarnia [Czarnian Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"cs8vwE-6\"},{\"type\":\"quest-status\",\"questId\":\"qrqBj52d\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":55}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A battered bounty-puck slides toward the player from a nervous informant relaying a message from Broker Krell at Knowhere Port. Your face glows red on the slate: a hidden buyer is paying a fortune for live Czarnian DNA, and a hunter crew just picked up your scent. Krell offers to wipe your bounty if you bring in the buyer's courier at Knowhere Port. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"qrqBj52d\"}]},\"Race: offer Sins of the Main Man [Czarnian Hybrid]\":{\"name\":\"Race: offer Sins of the Main Man [Czarnian Hybrid]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"cs8vwE-6\"},{\"type\":\"quest-status\",\"questId\":\"fFisowOk\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":9},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":60},{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"zNIbwouh\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Emerald Lantern light flares outside while Ravager mercenaries led by Taser-Jack block the rear exit. Both the Green Lantern patrol and the Ravagers demand restitution for a wrecked outpost near Ravager Market that they blame on Lobo's bloodline, offering you one chance to answer their claim before weapons fire. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"fFisowOk\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Czarnian Hybrid]\"];\n  log('[RACE] loaded ' + n + ' for Czarnian Hybrid');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 981
+      }
+    }
+  }
+}

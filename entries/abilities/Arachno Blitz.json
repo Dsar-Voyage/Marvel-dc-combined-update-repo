@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Arachno Blitz",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Combine spider reflexes with precision web movement to ricochet through the field, bind openings, and hit from impossible angles before the target can reset. Damage type: force.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "Guided by danger-sense, you whip along intersecting web lines to yank an enemy off balance and slam them from an impossible angle. Effect: Moves you instantly and pins one target until it breaks free. Damage type: bludgeoning.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Web-Slinging"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "acrobatics"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

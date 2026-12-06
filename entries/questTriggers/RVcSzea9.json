@@ -1,0 +1,27 @@
+{
+  "RVcSzea9": {
+    "id": "RVcSzea9",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player reached the subterranean enclave and evacuated the Deviant refugees, defeated or driven off the bio-harvesters, brokered a truce with the Eternal scout, or surrendered the refugees? Merely hearing the distress call or walking away without resolving the standoff does not count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "15oiyOBA"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 465
+      }
+    }
+  }
+}

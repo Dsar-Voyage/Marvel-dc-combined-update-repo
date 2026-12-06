@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Mass Dominion",
-        "bonus": 13,
-        "cooldown": 22,
-        "description": "Size change alters mass significantly; Gravity Control gives that mass change a command structure. Expanded form with reduced gravity produces near-flight mobility at giant scale. Compressed form with gravitational intensification creates crushing force disproportionate to the visible size. Maximum density at minimum scale with amplified gravity becomes a controlled impact event. Neither system alone treats mass as a targeted weapon — this combination does, turning the physics of size into a tunable tool rather than a fixed consequence of the chosen form. Damage type: force.",
+        "bonus": 28,
+        "cooldown": 10,
+        "description": "You shift your scale while multiplying local gravity around your foe, slamming them to the floor under impossible weight. Effect: Knocks down and pins one target until it breaks free. Damage type: bludgeoning.",
         "requirements": [
           {
             "type": "trait",
@@ -19,9 +19,8 @@
             "variable": "Gravity Control"
           },
           {
-            "type": "skill",
-            "amount": 20,
-            "variable": "power_control"
+            "type": "characterLevel",
+            "amount": 10
           }
         ]
       },

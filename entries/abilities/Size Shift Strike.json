@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Size Shift Strike",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Shift size rapidly during a combat action — slamming from reduced to expanded in one blow to bypass normal reaction windows. Consumes stamina and cannot chain immediately; the body needs a breath to stabilize between rapid transitions. Damage type: force.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You lunge forward while tiny and snap back to full mass mid-swing, bypassing a foe's reaction window with sudden kinetic weight. Effect: Hits hard against one target, though you need a breath to stabilize afterward. Damage type: bludgeoning.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Size Manipulation"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

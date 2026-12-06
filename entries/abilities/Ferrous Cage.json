@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Ferrous Cage",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Close a full magnetic enclosure around a target using available metal — floor grating, rebar, structural beams, or their own equipment. Not instant and not lethal on its own, but a containment option that holds someone while you manage everything else in the fight. Damage type: force.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You bend nearby rebar, grating, or a foe's own metal gear into a locking iron snare. Effect: Pins one target until it breaks free, requiring enough metal nearby to build the restraint.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Magnetic Control"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "power_control"
           }
         ]
       },

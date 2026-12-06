@@ -1,0 +1,30 @@
+{
+  "zscGB3Xr": {
+    "id": "zscGB3Xr",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Human]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "1FXmiHhG"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Dangerous Mortal [Human]\":{\"name\":\"Race: Dangerous Mortal [Human]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"1FXmiHhG\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"fQbHTw6Y\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Ss]uper|[Mm]eta|[Aa]lien|[Mm]utant|[Uu]npow|[Cc]rowd|[Pp]ublic|[Cc]amera|[Ww]itness\"},{\"type\":\"story\",\"query\":\"Did the player publicly outsmart, wound, or defy a major superhuman, alien, or metahuman faction while visibly unpowered? Private wins with no witnesses or mundane scuffles against ordinary civilians do not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The quiet privilege of being overlooked just vanished. A baseline human keeping pace with monsters makes agencies, syndicates, and heroes alike take very careful notes.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"fQbHTw6Y\"}]},\"Race: Dangerous Mortal ends [Human]\":{\"name\":\"Race: Dangerous Mortal ends [Human]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"fQbHTw6Y\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Rr]etreat|[Cc]ivil|[Dd]ays|[Cc]redit|[Dd]eflect|[Dd]eal|[Hh]andler|[Aa]genc|[Ss]yndic\"},{\"type\":\"story\",\"query\":\"Did the player fake a retreat, lay low in ordinary civilian life for several days, successfully deflect credit for their feats, or cut a quiet deal settling terms with watching agency or syndicate handlers? Staying in the public eye does not count.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Your name slips back into the background noise of ordinary humanity. Watching handlers close their active files, giving you room to move unseen again.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"fQbHTw6Y\"}]},\"Race: offer The Baseline Offer [Human]\":{\"name\":\"Race: offer The Baseline Offer [Human]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"1FXmiHhG\"},{\"type\":\"quest-status\",\"questId\":\"qz4_Mjjy\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":75}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: Two unmarked dossiers reach you at once—one delivered by a courier carrying Cecil Stedman's GDA cipher, the other slipped over by a fixer tied to Amanda Waller's Task Force X. Both offer mortal tech and clearance for a quiet metahuman extraction in Blüdhaven, and neither wants the other to know. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"qz4_Mjjy\"}]},\"Race: offer Humanity's Margin [Human]\":{\"name\":\"Race: offer Humanity's Margin [Human]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"1FXmiHhG\"},{\"type\":\"quest-status\",\"questId\":\"VDPUPYzN\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":10},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":180}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A bruised neighborhood organizer from Hell's Kitchen corners you in urgency. After a superhuman brawl leveled three blocks of New York City, frightened residents started handing out scavenged Chitauri and Intergang blasters from a basement armory—and Wilson Fisk's lieutenants are secretly bankrolling the drop to spark a crackdown. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"VDPUPYzN\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Human]\"];\n  log('[RACE] loaded ' + n + ' for Human');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 991
+      }
+    }
+  }
+}

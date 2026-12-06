@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Totem Surge",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Push every strand of your spider-gift at once for a burst of speed, force, balance, and threat response that overwhelms ordinary timing.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You push every strand of your spider-gift at once, ricocheting off surfaces in a blur of impacts that leaves your senses ragged and raw. Effect: Hits every enemy in the area and disorients them so their next attack is badly off. Damage type: bludgeoning.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "athletics"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

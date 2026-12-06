@@ -1,0 +1,27 @@
+{
+  "iFhpLnZ2": {
+    "id": "iFhpLnZ2",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player resolved the Coluan emissary drone's summons by submitting to a bounded audit, deploying the L.E.G.I.O.N. counter-virus against the Tyrants' net, or hijacking or destroying the drone? Merely stalling or ignoring the citation does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "SOFGGyp-"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 455
+      }
+    }
+  }
+}

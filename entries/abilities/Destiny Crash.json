@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Destiny Crash",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Twist the odds hard enough that a fragile edge becomes a brutal swing in your favor right when it matters.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You wrench the odds hard enough to trigger a wild chain-reaction ricochet across the scene, risking messy backlash on nearby fixtures. Effect: Turns an attack back on its maker and knocks down a group of enemies.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
-            "variable": "deception"
+            "amount": 45,
+            "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

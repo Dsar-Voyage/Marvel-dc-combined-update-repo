@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Hidden Spectrum Cloak",
-        "bonus": 15,
-        "cooldown": 16,
-        "description": "Wrap yourself in shadowy ultraviolet force that obscures intent, blurs movement, and makes people miss what they do not want to see.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You wrap yourself in an unseen ultraviolet haze that makes onlookers gloss over your movements and intent. Effect: Blinds or disorients nearby enemies so their next attack is badly off, breaking under direct scrutiny.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Ultraviolet Ring Bearer"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "deception"
           }
         ]
       },

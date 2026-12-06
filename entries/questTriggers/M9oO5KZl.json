@@ -1,0 +1,27 @@
+{
+  "M9oO5KZl": {
+    "id": "M9oO5KZl",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player settled their standing with Cecil Stedman and the GDA by accepting conditional oversight, forcing a stand-down with an ally or show of leverage, or breaking out free of his leverage? Stalling the conversation without an outcome does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "swfZ6ask"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 487
+      }
+    }
+  }
+}

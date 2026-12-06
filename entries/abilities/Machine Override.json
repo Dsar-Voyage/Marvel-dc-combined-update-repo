@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Machine Override",
-        "bonus": 13,
-        "cooldown": 18,
-        "description": "Seize temporary control of one mechanical or electronic system and redirect its function for a short window. Hardened military systems, EMP shielding, mystic architecture, and fully analog mechanisms resist or block the connection entirely.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You speak directly into one active electronic system, coaxing security locks, force fields, or powered barriers to drop on command while analog and mystic defenses ignore you. Effect: Breaks a defense, opening a barrier, force field, or sealed electronic lock.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Technopathy"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

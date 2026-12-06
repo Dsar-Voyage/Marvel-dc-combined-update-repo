@@ -1,0 +1,27 @@
+{
+  "9z76koOI": {
+    "id": "9z76koOI",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the player located the crashed smuggler skiff and either claimed the Brood King Egg, surrendered it into secure interstellar custody, or permanently destroyed it? Merely ignoring the psychic chime, declining, or leaving the egg unresolved does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A47q7c3S"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 448
+      }
+    }
+  }
+}

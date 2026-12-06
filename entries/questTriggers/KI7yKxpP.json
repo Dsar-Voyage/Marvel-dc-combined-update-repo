@@ -1,0 +1,27 @@
+{
+  "KI7yKxpP": {
+    "id": "KI7yKxpP",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Has the Kryptonian resolved the Earth Orbit pod crisis—driving off, defeating, or parleying with the Viltrumite scout AND claiming, freeing, or destroying both the Phantom Zone convict and Sunstone crystal? Does NOT count: ignoring the distress chime, refusing to go into orbit, or leaving the pod or scout unresolved."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "M_pAbFld"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 503
+      }
+    }
+  }
+}

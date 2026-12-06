@@ -4,9 +4,9 @@
     "components": {
       "Ability": {
         "name": "Abyss Torrent",
-        "bonus": 12,
-        "cooldown": 20,
-        "description": "Drive a heavier water mass through the fight as crushing flow, drag, and relentless directional force. Damage type: force.",
+        "bonus": 32,
+        "cooldown": 15,
+        "description": "You tear open every nearby water source into a roaring, high-pressure surge that slams down the battlefield like a collapsing dam. Effect: Hits every enemy in a line and knocks them down, scaled to available water and starved in dry terrain. Damage type: force.",
         "requirements": [
           {
             "type": "trait",
@@ -15,8 +15,12 @@
           },
           {
             "type": "skill",
-            "amount": 25,
+            "amount": 45,
             "variable": "power_control"
+          },
+          {
+            "type": "characterLevel",
+            "amount": 20
           }
         ]
       },

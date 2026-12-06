@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Ocean's Call",
-        "bonus": 9,
-        "cooldown": 18,
-        "description": "Sense and influence nearby water, currents, marine life, and submerged terrain as if the sea itself is answering you.",
+        "bonus": 20,
+        "cooldown": 3,
+        "description": "You entreat local currents, groundwater, and marine life as sovereign peers, listening as the water answers across coast or harbor. Effect: Reveals hidden enemies, a weakness, or the way through.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Sea Lord"
+          },
+          {
+            "type": "skill",
+            "amount": 15,
+            "variable": "power_control"
           }
         ]
       },

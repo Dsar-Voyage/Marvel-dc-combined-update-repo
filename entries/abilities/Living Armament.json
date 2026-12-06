@@ -4,14 +4,19 @@
     "components": {
       "Ability": {
         "name": "Living Armament",
-        "bonus": 10,
-        "cooldown": 18,
-        "description": "Merge your conjured gear with your stance and body so the weapon fights like an extension of your intent rather than a separate object.",
+        "bonus": 25,
+        "cooldown": 6,
+        "description": "You merge your summoned armament into your stance so spectral steel intercepts incoming blows on instinct. Effect: Shields you or one ally so the next attack is blocked or greatly reduced, risking backlash if shattered.",
         "requirements": [
           {
             "type": "trait",
             "amount": 1,
             "variable": "Mystic Armory"
+          },
+          {
+            "type": "skill",
+            "amount": 30,
+            "variable": "melee"
           }
         ]
       },

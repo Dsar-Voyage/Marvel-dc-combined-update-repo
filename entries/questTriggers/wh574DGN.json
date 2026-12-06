@@ -1,0 +1,27 @@
+{
+  "wh574DGN": {
+    "id": "wh574DGN",
+    "components": {
+      "QuestTrigger": {
+        "name": "Quest progress",
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Did the player conclusively resolve the confrontation with the Ravager collectors and the Green Lantern patrol—by proving their independence, settling the debt, pitting the two sides against each other, or defeating them? Merely stalling or putting off their demand does NOT count."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "fFisowOk"
+          }
+        ]
+      },
+      "Template": {},
+      "Order": {
+        "order": 459
+      }
+    }
+  }
+}

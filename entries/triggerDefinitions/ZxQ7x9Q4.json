@@ -1,0 +1,30 @@
+{
+  "ZxQ7x9Q4": {
+    "id": "ZxQ7x9Q4",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Race: load [Mutant]",
+        "recurring": false,
+        "scope": "player",
+        "conditions": [
+          {
+            "type": "player-traits",
+            "operator": "contains",
+            "value": "noV3b8X8"
+          },
+          {
+            "type": "game-tick",
+            "operator": "greaterThanOrEqual",
+            "value": 1
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\n  var P = {\"Race: Flagged X-Gene [Mutant]\":{\"name\":\"Race: Flagged X-Gene [Mutant]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"noV3b8X8\"},{\"type\":\"player-traits\",\"operator\":\"notContains\",\"value\":\"L38cAZT3\"},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"[Mm]utant|X-gene|Sentinel|Purifier|MRD|[Cc]rowd|[Cc]amera|[Pp]ublic|[Aa]uthorit|[Ww]itnes\"},{\"type\":\"story\",\"query\":\"Did the player openly display mutant powers before civilian crowds, cameras, or authorities, publicly declare mutant allegiance, or clash with anti-mutant forces? Does NOT count if the act happened in secret with no witnesses or sensors, or only in private conversation.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A nearby street screen flickers with an Orchis biometric match showing the player's face under an active X-gene advisory. Phones rise across the crowd as whispers turn sharp; the city's anti-mutant networks now know the player is here.\"},{\"type\":\"player-traits\",\"operator\":\"add\",\"value\":\"L38cAZT3\"}]},\"Race: Flagged X-Gene ends [Mutant]\":{\"name\":\"Race: Flagged X-Gene ends [Mutant]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"L38cAZT3\"},{\"type\":\"story-text\",\"operator\":\"regex\",\"value\":\"Krakoa|Xavier|Institut|Morlock|[Ss]anct|[Ss]helt|[Ss]afe|[Hh]ideo|[Bb]iomet|[Gg]oodw|[Gg]rid\"},{\"type\":\"story\",\"query\":\"Has the player reached mutant sanctuary such as Krakoa, the Xavier Institute, or a Morlock shelter, scrubbed their biometric records, laid low off the grid, or earned clear public goodwill to cool anti-mutant heat? Does NOT count if they are still in active combat or open pursuit.\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The Orchis alert feed loses the player's trace. Static clears from nearby monitors, and the watchful eyes on the street finally move on.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"L38cAZT3\"}]},\"Race: Flagged X-Gene ends at sanctuary [Mutant]\":{\"name\":\"Race: Flagged X-Gene ends at sanctuary [Mutant]\",\"recurring\":true,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"L38cAZT3\"},{\"type\":\"party-location\",\"operator\":\"regex\",\"value\":\"^(Krakoa|Genosha|Xavier Institute)$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: The Orchis alert feed loses the player's trace. Static clears from nearby monitors, and the watchful eyes on the street finally move on.\"},{\"type\":\"player-traits\",\"operator\":\"remove\",\"value\":\"L38cAZT3\"}]},\"Race: offer The Krakoan Gate [Mutant]\":{\"name\":\"Race: offer The Krakoan Gate [Mutant]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"noV3b8X8\"},{\"type\":\"quest-status\",\"questId\":\"uc1zdUO6\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":5},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":35},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: In a quiet alley right off the player's current street, golden vines burst through cracked asphalt and weave into a glowing Krakoan archway. Charles Xavier's calm telepathic voice greets the player with an invitation to Krakoa, just as an Orchis strike drone sweeps overhead toward the gate's pollen trail. Present the choice to step through, defend the gate, or burn it. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"uc1zdUO6\"}]},\"Race: offer Sentinel Protocol [Mutant]\":{\"name\":\"Race: offer Sentinel Protocol [Mutant]\",\"recurring\":false,\"scope\":\"player\",\"conditions\":[{\"type\":\"player-traits\",\"operator\":\"contains\",\"value\":\"noV3b8X8\"},{\"type\":\"quest-status\",\"questId\":\"YButSjCF\",\"operator\":\"equals\",\"value\":\"hidden\"},{\"type\":\"player-level\",\"operator\":\"greaterThanOrEqual\",\"value\":10},{\"type\":\"game-tick\",\"operator\":\"greaterThanOrEqual\",\"value\":70},{\"type\":\"party-realm\",\"operator\":\"regex\",\"value\":\"^(Earth|Greater (New York|Gotham|Metropolis|Chicago))$\"}],\"effects\":[{\"type\":\"story\",\"instruction\":\"Narrator only: A bruised Morlock runner staggers from a storm grate into the scene and presses a humming Trask data drive into the player's hand, gasping that Nimrod-pattern Sentinels linked to Project Wideawake will sweep the tunnels at dawn. The runner begs the player to strike the relay, take the files to Cyclops at the Xavier Institute, or leak the Trask and A.R.G.U.S. scheme to the press. Let the player accept, bargain or decline.\"},{\"type\":\"quest-init\",\"operator\":\"set\",\"value\":\"YButSjCF\"}]}};\n  var n = 0;\n  for (var k in P) { if (!triggers[k]) triggers[k] = P[k]; n++; }\n  delete triggers[\"Race: load [Mutant]\"];\n  log('[RACE] loaded ' + n + ' for Mutant');\n})();"
+      },
+      "Template": {},
+      "Order": {
+        "order": 1005
+      }
+    }
+  }
+}
