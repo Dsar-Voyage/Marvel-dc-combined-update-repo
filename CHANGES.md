@@ -14,8 +14,8 @@ Machine list: [`releases/12.06.changes.md`](releases/12.06.changes.md).
 **What changed and why**
 - **Powers that grow** (`abilities`: +95 -401 ~492; `traits`): all 80 powersets became a 4-step ladder (320 steps).
   Step 1 comes with the powerset; steps 2-4 open when that power's skill reaches 15, 30 and 45 (step 4 also needs
-  level 20). Bonuses rise with the step (15, 20, 25, 32) and so do cooldowns. Every ability ends with one concrete
-  `Effect:` line that the narrator applies on a success (`aiInstructions`: `generateActionInfo` reads it).
+  level 20). Bonuses rise with the step (15, 20, 25, 32) and so do cooldowns. Every ladder, race and combo ability (587) ends with one
+  concrete `Effect:` line that the narrator applies on a success (fighting-style and skill abilities are unchanged) (`aiInstructions`: `generateActionInfo` reads it).
 - **Combos that matter** (`abilities`): 121 combos (70 powerset + powerset, 30 race + powerset, 21 discipline +
   powerset) unlock at level 10 and do something neither half can. They replace 364 small flavor combos, which is
   why the ability count fell from 1,154 to 848.
