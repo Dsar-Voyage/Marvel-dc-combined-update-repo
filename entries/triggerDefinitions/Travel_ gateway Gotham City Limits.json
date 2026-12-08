@@ -10,6 +10,12 @@
             "type": "party-location",
             "operator": "equals",
             "value": "Gotham City Limits"
+          },
+          {
+            "type": "read-string",
+            "key": "lastEarth",
+            "operator": "notEquals",
+            "value": "Gotham City Limits"
           }
         ],
         "effects": [
@@ -33,7 +39,8 @@
             "operator": "set",
             "value": true
           }
-        ]
+        ],
+        "phase": "planning"
       },
       "Template": {},
       "Order": {

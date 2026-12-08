@@ -1,0 +1,51 @@
+{
+  "mckTO_36": {
+    "id": "mckTO_36",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: exit Gotham Outbound",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "kpXv-9t-"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the party leaves Gotham by highway, rail or bridge and is now at Gotham City Limits, outside the city on the Earth map; name it. Any Earth place is a trip from here, and Gotham is back across the city limits."
+          },
+          {
+            "type": "party-realm",
+            "operator": "set",
+            "value": "Earth"
+          },
+          {
+            "type": "party-location",
+            "operator": "set",
+            "value": "Gotham City Limits"
+          },
+          {
+            "type": "known-entity",
+            "entity": "Gotham City Limits",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-string",
+            "key": "lastEarth",
+            "operator": "set",
+            "value": "Gotham City Limits"
+          }
+        ],
+        "phase": "planning"
+      },
+      "Template": {},
+      "Order": {
+        "order": 940.5
+      }
+    }
+  }
+}

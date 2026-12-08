@@ -1,4 +1,4 @@
-# npcTypes: 84 entries (12.06)
+# npcTypes: 84 entries (12.08)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 

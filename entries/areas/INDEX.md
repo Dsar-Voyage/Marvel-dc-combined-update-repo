@@ -1,4 +1,4 @@
-# areas: 1646 entries (12.06)
+# areas: 1654 entries (12.08)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -235,6 +235,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Champion Arena | `Champion Arena` | [Champion Arena.json](<Champion Arena.json>) |
 | Charging Ring | `Charging Ring` | [Charging Ring.json](<Charging Ring.json>) |
 | Charter Vault | `Charter Vault` | [Charter Vault.json](<Charter Vault.json>) |
+| Chicago Commuter Lot | `w52GvihQ` | [w52GvihQ.json](<w52GvihQ.json>) |
+| Chicago On-Ramp | `jSFFWGXb` | [jSFFWGXb.json](<jSFFWGXb.json>) |
 | Chinatown and Lower East Side | `Chinatown and Lower East Side` | [Chinatown and Lower East Side.json](<Chinatown and Lower East Side.json>) |
 | Choir Assembly | `Choir Assembly` | [Choir Assembly.json](<Choir Assembly.json>) |
 | Chop Shop Crash Corner | `Chop Shop Crash Corner` | [Chop Shop Crash Corner.json](<Chop Shop Crash Corner.json>) |
@@ -611,7 +613,9 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Golden City Core | `Golden City Core` | [Golden City Core.json](<Golden City Core.json>) |
 | Golden Market | `Golden Market` | [Golden Market.json](<Golden Market.json>) |
 | Gorilla City Royal Terrace | `Gorilla City Royal Terrace` | [Gorilla City Royal Terrace.json](<Gorilla City Royal Terrace.json>) |
+| Gotham Commuter Lot | `pQVqmwCi` | [pQVqmwCi.json](<pQVqmwCi.json>) |
 | Gotham Docks | `Gotham Docks` | [Gotham Docks.json](<Gotham Docks.json>) |
+| Gotham On-Ramp | `8nL8_T0k` | [8nL8_T0k.json](<8nL8_T0k.json>) |
 | Grain Elevator Yard | `Grain Elevator Yard` | [Grain Elevator Yard.json](<Grain Elevator Yard.json>) |
 | Grand Atrium | `Grand Atrium` | [Grand Atrium.json](<Grand Atrium.json>) |
 | Grand Avenue | `Grand Avenue` | [Grand Avenue.json](<Grand Avenue.json>) |
@@ -906,6 +910,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Mess Concourse | `Mess Concourse` | [Mess Concourse.json](<Mess Concourse.json>) |
 | Metahuman Wing | `Metahuman Wing` | [Metahuman Wing.json](<Metahuman Wing.json>) |
 | Metal Growth Beds | `Metal Growth Beds` | [Metal Growth Beds.json](<Metal Growth Beds.json>) |
+| Metropolis Commuter Lot | `uimQRsQO` | [uimQRsQO.json](<uimQRsQO.json>) |
+| Metropolis On-Ramp | `k1lDVN53` | [k1lDVN53.json](<k1lDVN53.json>) |
 | Midtown Grid | `Midtown Grid` | [Midtown Grid.json](<Midtown Grid.json>) |
 | Midtown Manhattan | `Midtown Manhattan` | [Midtown Manhattan.json](<Midtown Manhattan.json>) |
 | Midtown Residential Grid | `Midtown Residential Grid` | [Midtown Residential Grid.json](<Midtown Residential Grid.json>) |
@@ -955,6 +961,8 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Neutral Floor | `Neutral Floor` | [Neutral Floor.json](<Neutral Floor.json>) |
 | New Troy | `New Troy` | [New Troy.json](<New Troy.json>) |
 | New Troy Apartments | `New Troy Apartments` | [New Troy Apartments.json](<New Troy Apartments.json>) |
+| New York Commuter Lot | `9vuqCMYh` | [9vuqCMYh.json](<9vuqCMYh.json>) |
+| New York On-Ramp | `7FHEMw1_` | [7FHEMw1_.json](<7FHEMw1_.json>) |
 | Nightwing Restorations | `Nightwing Restorations` | [Nightwing Restorations.json](<Nightwing Restorations.json>) |
 | Noonan's Kitchen | `Noonan's Kitchen` | [Noonan's Kitchen.json](<Noonan's Kitchen.json>) |
 | Noonan's Street Entrance | `Noonan's Street Entrance` | [Noonan's Street Entrance.json](<Noonan's Street Entrance.json>) |

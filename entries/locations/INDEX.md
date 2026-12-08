@@ -1,4 +1,4 @@
-# locations: 274 entries (12.06)
+# locations: 278 entries (12.08)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -46,6 +46,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Checkmate Bastion | `Checkmate Bastion` | [Checkmate Bastion.json](<Checkmate Bastion.json>) |
 | Chicago | `Chicago` | [Chicago.json](<Chicago.json>) |
 | Chicago City Limits | `Chicago City Limits` | [Chicago City Limits.json](<Chicago City Limits.json>) |
+| Chicago Outbound | `pW7h1oc_` | [pW7h1oc_.json](<pW7h1oc_.json>) |
 | Chicago Underbridge Chop Shop | `Chicago Underbridge Chop Shop` | [Chicago Underbridge Chop Shop.json](<Chicago Underbridge Chop Shop.json>) |
 | Choir Docks | `Choir Docks` | [Choir Docks.json](<Choir Docks.json>) |
 | Chronopolis | `Chronopolis` | [Chronopolis.json](<Chronopolis.json>) |
@@ -92,6 +93,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Gotham City | `Gotham City` | [Gotham City.json](<Gotham City.json>) |
 | Gotham City Limits | `Gotham City Limits` | [Gotham City Limits.json](<Gotham City Limits.json>) |
 | Gotham Narrows Backroom Den | `Gotham Narrows Backroom Den` | [Gotham Narrows Backroom Den.json](<Gotham Narrows Backroom Den.json>) |
+| Gotham Outbound | `kpXv-9t-` | [kpXv-9t-.json](<kpXv-9t-.json>) |
 | Grand Foundry | `Grand Foundry` | [Grand Foundry.json](<Grand Foundry.json>) |
 | Grayson Family Residence | `Grayson Family Residence` | [Grayson Family Residence.json](<Grayson Family Residence.json>) |
 | Great Hall of Sectors | `Great Hall of Sectors` | [Great Hall of Sectors.json](<Great Hall of Sectors.json>) |
@@ -143,6 +145,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Metropolis | `Metropolis` | [Metropolis.json](<Metropolis.json>) |
 | Metropolis Beacon Loft | `Metropolis Beacon Loft` | [Metropolis Beacon Loft.json](<Metropolis Beacon Loft.json>) |
 | Metropolis City Limits | `Metropolis City Limits` | [Metropolis City Limits.json](<Metropolis City Limits.json>) |
+| Metropolis Outbound | `8bkPNbQF` | [8bkPNbQF.json](<8bkPNbQF.json>) |
 | Midway City | `Midway City` | [Midway City.json](<Midway City.json>) |
 | Mirror Wastes | `Mirror Wastes` | [Mirror Wastes.json](<Mirror Wastes.json>) |
 | Monster Isle | `Monster Isle` | [Monster Isle.json](<Monster Isle.json>) |
@@ -158,6 +161,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | New Venice | `New Venice` | [New Venice.json](<New Venice.json>) |
 | New York City | `New York City` | [New York City.json](<New York City.json>) |
 | New York City Limits | `New York City Limits` | [New York City Limits.json](<New York City Limits.json>) |
+| New York Outbound | `7HVW-TN9` | [7HVW-TN9.json](<7HVW-TN9.json>) |
 | New York Riverside Garage | `New York Riverside Garage` | [New York Riverside Garage.json](<New York Riverside Garage.json>) |
 | Noonan's Bar | `Noonan's Bar` | [Noonan's Bar.json](<Noonan's Bar.json>) |
 | Nova Command | `Nova Command` | [Nova Command.json](<Nova Command.json>) |

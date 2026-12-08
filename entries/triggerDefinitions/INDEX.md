@@ -1,4 +1,4 @@
-# triggerDefinitions: 1030 entries (12.06)
+# triggerDefinitions: 1034 entries (12.08)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -952,6 +952,10 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Stage: zv submission | `Stage: zv submission` | [Stage_ zv submission.json](<Stage_ zv submission.json>) |
 | Stage: zv war | `Stage: zv war` | [Stage_ zv war.json](<Stage_ zv war.json>) |
 | Training: progress shows | `Training: progress shows` | [Training_ progress shows.json](<Training_ progress shows.json>) |
+| Travel: exit Chicago Outbound | `2raU1EjO` | [2raU1EjO.json](<2raU1EjO.json>) |
+| Travel: exit Gotham Outbound | `mckTO_36` | [mckTO_36.json](<mckTO_36.json>) |
+| Travel: exit Metropolis Outbound | `kH5Pr0ap` | [kH5Pr0ap.json](<kH5Pr0ap.json>) |
+| Travel: exit New York Outbound | `Cg92ouI7` | [Cg92ouI7.json](<Cg92ouI7.json>) |
 | Travel: gateway Chicago City Limits | `Travel: gateway Chicago City Limits` | [Travel_ gateway Chicago City Limits.json](<Travel_ gateway Chicago City Limits.json>) |
 | Travel: gateway Gotham City Limits | `Travel: gateway Gotham City Limits` | [Travel_ gateway Gotham City Limits.json](<Travel_ gateway Gotham City Limits.json>) |
 | Travel: gateway Metropolis City Limits | `Travel: gateway Metropolis City Limits` | [Travel_ gateway Metropolis City Limits.json](<Travel_ gateway Metropolis City Limits.json>) |
@@ -1033,4 +1037,4 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Travel: way wayStars [Yellow Ring Bearer] | `Travel: way wayStars [Yellow Ring Bearer]` | [Travel_ way wayStars [Yellow Ring Bearer].json](<Travel_ way wayStars [Yellow Ring Bearer].json>) |
 | Travel: wilderness | `Travel: wilderness` | [Travel_ wilderness.json](<Travel_ wilderness.json>) |
 | Turn: watch | `Turn: watch` | [Turn_ watch.json](<Turn_ watch.json>) |
-| Version check: build 2026-11-16.9ee99e | `hrwKGQSa` | [hrwKGQSa.json](<hrwKGQSa.json>) |
+| Version check: build 2026-11-16.dd8ebe | `MAYAbKOI` | [MAYAbKOI.json](<MAYAbKOI.json>) |

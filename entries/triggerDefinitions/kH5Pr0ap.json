@@ -1,0 +1,51 @@
+{
+  "kH5Pr0ap": {
+    "id": "kH5Pr0ap",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: exit Metropolis Outbound",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "8bkPNbQF"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the party leaves Metropolis by highway, rail or bridge and is now at Metropolis City Limits, outside the city on the Earth map; name it. Any Earth place is a trip from here, and Metropolis is back across the city limits."
+          },
+          {
+            "type": "party-realm",
+            "operator": "set",
+            "value": "Earth"
+          },
+          {
+            "type": "party-location",
+            "operator": "set",
+            "value": "Metropolis City Limits"
+          },
+          {
+            "type": "known-entity",
+            "entity": "Metropolis City Limits",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-string",
+            "key": "lastEarth",
+            "operator": "set",
+            "value": "Metropolis City Limits"
+          }
+        ],
+        "phase": "planning"
+      },
+      "Template": {},
+      "Order": {
+        "order": 941.5
+      }
+    }
+  }
+}

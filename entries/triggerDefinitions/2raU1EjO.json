@@ -1,0 +1,51 @@
+{
+  "2raU1EjO": {
+    "id": "2raU1EjO",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: exit Chicago Outbound",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "pW7h1oc_"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the party leaves Chicago by highway, rail or bridge and is now at Chicago City Limits, outside the city on the Earth map; name it. Any Earth place is a trip from here, and Chicago is back across the city limits."
+          },
+          {
+            "type": "party-realm",
+            "operator": "set",
+            "value": "Earth"
+          },
+          {
+            "type": "party-location",
+            "operator": "set",
+            "value": "Chicago City Limits"
+          },
+          {
+            "type": "known-entity",
+            "entity": "Chicago City Limits",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-string",
+            "key": "lastEarth",
+            "operator": "set",
+            "value": "Chicago City Limits"
+          }
+        ],
+        "phase": "planning"
+      },
+      "Template": {},
+      "Order": {
+        "order": 942.5
+      }
+    }
+  }
+}

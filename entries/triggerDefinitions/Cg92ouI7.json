@@ -1,0 +1,51 @@
+{
+  "Cg92ouI7": {
+    "id": "Cg92ouI7",
+    "components": {
+      "TriggerDefinition": {
+        "name": "Travel: exit New York Outbound",
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "party-location",
+            "operator": "equals",
+            "value": "7HVW-TN9"
+          }
+        ],
+        "effects": [
+          {
+            "type": "story",
+            "instruction": "Narrator only: the party leaves New York by highway, rail or bridge and is now at New York City Limits, outside the city on the Earth map; name it. Any Earth place is a trip from here, and New York is back across the city limits."
+          },
+          {
+            "type": "party-realm",
+            "operator": "set",
+            "value": "Earth"
+          },
+          {
+            "type": "party-location",
+            "operator": "set",
+            "value": "New York City Limits"
+          },
+          {
+            "type": "known-entity",
+            "entity": "New York City Limits",
+            "operator": "set",
+            "value": true
+          },
+          {
+            "type": "write-string",
+            "key": "lastEarth",
+            "operator": "set",
+            "value": "New York City Limits"
+          }
+        ],
+        "phase": "planning"
+      },
+      "Template": {},
+      "Order": {
+        "order": 939.5
+      }
+    }
+  }
+}

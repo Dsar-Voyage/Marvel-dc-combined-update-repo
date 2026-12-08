@@ -5,6 +5,28 @@ Each published update lists the sections and entries it changed, so you can copy
 
 ---
 
+## 12.08 — Ways Out (2026-12-08)
+
+City exits, ordinary people rated as ordinary, and a small trait pass.
+Machine list: [`releases/12.08.changes.md`](releases/12.08.changes.md).
+
+**What changed and why**
+- **Leaving the city** (`locations`: New York Outbound, Gotham Outbound, Metropolis Outbound, Chicago Outbound on the
+  city maps; the four `<City> City Limits` places on Earth; `areas`: `<City> Commuter Lot`, `<City> On-Ramp`;
+  `triggerDefinitions`: `Travel: exit <pin>`, the city gateways, `Travel: table [earth]`, the travel resolver): every
+  city map had a way in but none out. Arriving at an Outbound pin now puts the party on the Earth map at that city's
+  City Limits and keeps it there; a trip to a city's own City Limits from inside it also goes out. The City Limits
+  text now says it is outside the city. Requested by Dsar.
+- **Ordinary people stay ordinary** (`aiInstructions`: `generateNewNPC`, `generateNPCDetails`): civilians and
+  noncombatants are rated `average` even when named or recurring; `strong` only for trained fighters, recurring
+  threats and the powered. Thanks Melynna5341304.
+- **Trait pass** (`traits`: Blade Discipline +Fencing 5 +Agility 1, Martial Weapon Master +Fencing 5, Chi Mastery
+  Martial Arts 5 instead of Brawling, Civilian +Presence 1; `abilities`: Chi Mastery's later steps unlock on Martial
+  Arts). Thanks Nich1b0tsu.
+
+**Old saves:** the rating rule comes with "Auto-update world settings"; paste the changed locations, areas,
+triggers and traits from this release, or start a new game.
+
 ## 12.06 — The RPG Update (2026-12-06)
 
 Powers that grow, races that matter, and a cast that acts like itself: every powerset is a four-step ladder, every
