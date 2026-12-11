@@ -220184,73 +220184,6 @@
         }
       }
     },
-    "Survive the First Strike_objective": {
-      "id": "Survive the First Strike_objective",
-      "components": {
-        "QuestTrigger": {
-          "name": "Survive the First Strike_objective",
-          "effects": [
-            {
-              "type": "quest-progress",
-              "questId": "Survive the First Strike"
-            },
-            {
-              "type": "quest-init",
-              "value": "Choose What Leaves Viltrum",
-              "operator": "set"
-            }
-          ],
-          "recurring": false,
-          "conditions": [
-            {
-              "type": "story",
-              "query": "On Viltrum, the player has survived Zod's opening assault, reached safety, and chosen an immediate response."
-            },
-            {
-              "type": "quest-status",
-              "questId": "Survive the First Strike",
-              "operator": "notEquals",
-              "value": "hidden"
-            }
-          ]
-        },
-        "Template": {},
-        "Order": {
-          "order": 0
-        }
-      }
-    },
-    "The First Thread_objective": {
-      "id": "The First Thread_objective",
-      "components": {
-        "QuestTrigger": {
-          "name": "The First Thread_objective",
-          "recurring": false,
-          "conditions": [
-            {
-              "type": "quest-status",
-              "questId": "The First Thread",
-              "operator": "equals",
-              "value": "accepted"
-            },
-            {
-              "type": "story",
-              "query": "Something came of the opening's first lead on screen: the party met and talked with the person the lead points to (never the one who handed the lead over in the opening scene), found the clue or thing it promised, or handled the problem it raised. Not when the party only asks about the lead, arrives, travels or plans: the meeting, the find or the result must happen in the scene."
-            }
-          ],
-          "effects": [
-            {
-              "type": "quest-progress",
-              "questId": "The First Thread"
-            }
-          ]
-        },
-        "Template": {},
-        "Order": {
-          "order": 303.5
-        }
-      }
-    },
     "First Week with Powers_objective": {
       "id": "First Week with Powers_objective",
       "components": {
@@ -220341,99 +220274,6 @@
         "Template": {},
         "Order": {
           "order": 337
-        }
-      }
-    },
-    "A Place of Our Own_objective": {
-      "id": "A Place of Our Own_objective",
-      "components": {
-        "QuestTrigger": {
-          "name": "A Place of Our Own_objective",
-          "recurring": false,
-          "conditions": [
-            {
-              "type": "quest-status",
-              "questId": "A Place of Our Own",
-              "operator": "equals",
-              "value": "accepted"
-            },
-            {
-              "type": "story",
-              "query": "The party has secured a specific site as their own base, lair or hideout on screen: a deal paid or agreed, a lease or claim settled, or a squat made safe, and the place is named. Not when they are only looking, comparing sites or planning to come back."
-            }
-          ],
-          "effects": [
-            {
-              "type": "quest-progress",
-              "questId": "A Place of Our Own"
-            }
-          ]
-        },
-        "Template": {},
-        "Order": {
-          "order": 338
-        }
-      }
-    },
-    "Make It Ours_objective": {
-      "id": "Make It Ours_objective",
-      "components": {
-        "QuestTrigger": {
-          "name": "Make It Ours_objective",
-          "recurring": false,
-          "conditions": [
-            {
-              "type": "quest-status",
-              "questId": "Make It Ours",
-              "operator": "equals",
-              "value": "accepted"
-            },
-            {
-              "type": "story",
-              "query": "All three are finished on screen in the party's base: working power, working security or concealment (locks, alarms, cameras, wards or a hidden entrance), and at least one named working room the party built or installed. Not when any of the three is still planned, priced, half done or named as the next step."
-            }
-          ],
-          "effects": [
-            {
-              "type": "quest-progress",
-              "questId": "Make It Ours"
-            }
-          ]
-        },
-        "Template": {},
-        "Order": {
-          "order": 339
-        }
-      }
-    },
-    "Open for Business_objective": {
-      "id": "Open for Business_objective",
-      "components": {
-        "QuestTrigger": {
-          "name": "Open for Business_objective",
-          "recurring": false,
-          "conditions": [
-            {
-              "type": "quest-status",
-              "questId": "Open for Business",
-              "operator": "equals",
-              "value": "accepted"
-            },
-            {
-              "type": "story",
-              "query": "A job, plea or lead that reached the party at or through their base (a visitor at the door, a message, a call, a scanner hit or a contact's referral) has a clear result on screen: the job done or refused, the person helped or turned away, the signal traced. Not when the lead has only arrived or is still being discussed."
-            }
-          ],
-          "effects": [
-            {
-              "type": "quest-progress",
-              "questId": "Open for Business"
-            }
-          ]
-        },
-        "Template": {},
-        "Order": {
-          "order": 340
         }
       }
     },
@@ -235178,6 +235018,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:civil_war"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -235222,6 +235068,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:civil_war"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -235263,6 +235115,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:civil_war"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             },
             {
               "type": "write-boolean",
@@ -235502,6 +235360,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:brainiac_collection"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -235546,6 +235410,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:brainiac_collection"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -235587,6 +235457,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:brainiac_collection"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             },
             {
               "type": "write-boolean",
@@ -235820,6 +235696,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:infinity_war"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -235864,6 +235746,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:infinity_war"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -235905,6 +235793,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:infinity_war"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             },
             {
               "type": "write-boolean",
@@ -236132,6 +236026,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:reign_of_doom"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -236176,6 +236076,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:reign_of_doom"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -236217,6 +236123,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:reign_of_doom"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             },
             {
               "type": "write-boolean",
@@ -236450,6 +236362,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:darkseid_invasion"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -236494,6 +236412,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:darkseid_invasion"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -236535,6 +236459,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:darkseid_invasion"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             },
             {
               "type": "write-boolean",
@@ -236762,6 +236692,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:krakoan_schism"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -236806,6 +236742,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:krakoan_schism"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -236847,6 +236789,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:krakoan_schism"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             },
             {
               "type": "write-boolean",
@@ -237074,6 +237022,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:extinction_protocol"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -237118,6 +237072,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:extinction_protocol"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -237159,6 +237119,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:extinction_protocol"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             },
             {
               "type": "write-boolean",
@@ -237392,6 +237358,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:invincible_war"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -237436,6 +237408,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:invincible_war"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -237477,6 +237455,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:invincible_war"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             },
             {
               "type": "write-boolean",
@@ -237704,6 +237688,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:dinosaurus_crisis"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -237748,6 +237738,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:dinosaurus_crisis"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -237789,6 +237785,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:dinosaurus_crisis"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             },
             {
               "type": "write-boolean",
@@ -238022,6 +238024,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:viltrumite_war"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -238066,6 +238074,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:viltrumite_war"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -238107,6 +238121,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:viltrumite_war"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             },
             {
               "type": "write-boolean",
@@ -238350,6 +238370,12 @@
               "key": "activeArc",
               "operator": "set",
               "value": "go:two_empires"
+            },
+            {
+              "type": "write-string",
+              "key": "evTok",
+              "operator": "set",
+              "value": "1"
             }
           ]
         },
@@ -266533,7 +266559,7 @@
             }
           ],
           "effects": [],
-          "script": "(function () {\nvar A = [[\"civil_war\",\"Civil War\",\"civilWarStage\",\"civilWarActive\",35,\"\",{\"civilWarResolved\":true},3,1,true,\"\",\"\"],[\"brainiac_collection\",\"Brainiac Collection\",\"brainiacArcStage\",\"brainiacInvasionActive\",33,\"\",{},41,2,true,\"\",\"\"],[\"infinity_war\",\"Infinity War\",\"thanosArcStage\",\"infinityWarActive\",60,\"\",{},77,2,true,\"\",\"\"],[\"reign_of_doom\",\"Reign of Doom\",\"doomReignStage\",\"doomReignActive\",45,\"\",{},140,2,true,\"\",\"\"],[\"darkseid_invasion\",\"Darkseid Invasion\",\"darkseidArcStage\",\"darkseidInvasionActive\",44,\"\",{},188,2,true,\"\",\"\"],[\"krakoan_schism\",\"Krakoan Schism\",\"schismStage\",\"krakoanSchismActive\",43,\"\",{},235,2,true,\"\",\"\"],[\"invincible_war\",\"Invincible War\",\"invincibleWarStage\",\"invincibleWarActive\",39,\"\",{},281,2,true,\"\",\"\"],[\"dinosaurus_crisis\",\"Dinosaurus: Necessary Catastrophe\",\"dinosaurusArcStage\",\"dinosaurusArcActive\",34,\"\",{},323,2,true,\"\",\"\"],[\"extinction_protocol\",\"Extinction Protocol\",\"extinctionStage\",\"extinctionProtocolActive\",50,\"\",{},360,2,true,\"\",\"\"],[\"viltrumite_war\",\"Viltrumite War\",\"viltrumiteWarStage\",\"viltrumiteWarActive\",55,\"\",{},413,2,true,\"\",\"\"],[\"two_empires\",\"War of the Two Empires\",\"zodViltrumWarStage\",\"zodViltrumWarActive\",105,\"\",{},0,0,false,\"\",\"\"],[\"urath\",\"Urath Champion Evaluation\",\"\",\"allenUrathTestActive\",15,\"\",{\"allenUrathTestComplete\":true},0,0,false,\"allenUrathTestComplete\",\"\"]], GAP = 3, STALL = 45;\nvar day = Number(storage.cDay) || 1;\nvar live = String(storage.evLive || '');\nvar ck = String(storage.arcClock || '').split(':');\nvar cid = ck[0] || '', cday = Number(ck[1]) || 0, clockSet = false;\nvar R = {}, i, r, TX = {};\ntry { TX = JSON.parse(String(storage.arcTx || '{}')); } catch (e) { TX = {}; }\nvar tx = function (x, n) { return String((TX[x[0]] || [])[n] || ''); };\nfor (i = 0; i < A.length; i++) R[A[i][0]] = A[i];\nvar out = [[], [], []];\nvar put = function (type, key, value, tier) {\nstorage[key] = value;\nfor (var t = 0; t < 3; t++) out[t] = out[t].filter(function (e) { return e.key !== key; });\nout[tier].push({type: type, key: key, operator: 'set', value: value});\n};\nvar ws = function (key, value, tier) { put('write-string', key, value, tier); };\nvar act = String(storage.activeArc || '');\nvar lock = function (v) { act = v; ws('activeArc', v, 0); };\nvar clock = function (id, d) { cid = id; cday = d; clockSet = true; };\nvar stage = function (x) { return x[2] ? String(storage[x[2]] || '') : ''; };\nvar done = function (x) { return x[2] ? (stage(x) !== '' && stage(x) !== 'due' && storage[x[3]] !== true) : storage[x[10]] === true; };\nvar D = new Date(Date.UTC(2025, 10, 16) + day * 864e5);\nvar date = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][D.getUTCDay()] + ', ' +\n['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][D.getUTCMonth()] + ' ' + D.getUTCDate() + ', ' + D.getUTCFullYear();\nvar lines = [];\nvar close = function (x, engaged, holds) {\nvar text = tx(x, 0).split('{date}').join(date);\nlines.push(engaged ? 'The ' + x[1] + ' has rolled on without the party' + (text ? ', and this is how it ended: ' + text : '.') : text);\nif (x[2]) ws(x[2], 'lapsed', 1);\nws('lastArcResolved', x[1], 2);\nif (engaged || storage[x[3]] === true) put('write-boolean', x[3], false, 1);\nif (holds) lock('none');\nvar w = x[6] || {};\nfor (var k in w) put(typeof w[k] === 'boolean' ? 'write-boolean' : 'write-string', k, w[k], 2);\n};\nif (act.indexOf('go:') === 0 && (!R[act.slice(3)] || done(R[act.slice(3)]))) lock('none');\nvar eng = null;\nfor (i = 0; i < A.length && !eng; i++) {\nr = A[i];\nif (act === r[1] || act === 'go:' + r[0] || storage[r[3]] === true) eng = r;\n}\nif (eng) {\nif (cid !== eng[0]) clock(eng[0], day);\nfor (i = 0; i < A.length; i++) if (A[i] !== eng && A[i][9] && stage(A[i]) === 'due') ws(A[i][2], '', 1);\nif (act !== 'go:' + eng[0] && storage[eng[3]] === true && day >= cday + eng[4] + STALL && live === '') {\nclose(eng, true, true);\nclock('-', day + GAP);\n}\n} else {\nvar F = cid === '-' ? cday : 0;\nif (cid && cid !== '-' && (!R[cid] || stage(R[cid]) !== 'due')) { F = day + GAP; clock('-', F); }\nvar due = [];\nfor (i = 0; i < A.length; i++) if (A[i][9] && stage(A[i]) === 'due') due.push(A[i]);\nfor (i = 1; i < due.length; i++) ws(due[i][2], '', 1);\nvar lk = act.replace(/^(due|knock):/, '');\nif (lk !== act && !(due.length && due[0][0] === lk)) lock('none');\nfor (var g = 0; g <= A.length; g++) {\nr = due.length ? due[0] : null;\nif (r) {\ndue = [];\nvar S = cid === r[0] ? cday : day;\nif (cid !== r[0]) clock(r[0], S);\nif (day >= S + r[4]) { close(r, false, true); F = S + r[4] + GAP; clock('-', F); continue; }\nvar want = (r[8] && day >= S + r[8] ? 'knock:' : 'due:') + r[0];\nif (act !== want && act !== 'knock:' + r[0]) lock(want);\nbreak;\n}\nvar h = null;\nfor (i = 0; i < A.length && !h; i++) if (A[i][9] && stage(A[i]) === '') h = A[i];\nif (!h) break;\nvar S2 = Math.max(h[7], F);\nif (day < S2) break;\nif (day >= S2 + h[4]) { close(h, false, false); F = S2 + h[4] + GAP; clock('-', F); continue; }\nws(h[2], 'due', 0);\nlock((h[8] && day >= S2 + h[8] ? 'knock:' : 'due:') + h[0]);\nclock(h[0], S2);\nvar dn = ['home ', 'home ', 'home ', 'engage ', 'knock '];\nfor (var d = 0; d < dn.length; d++) {\nvar t = triggers['Door: ' + dn[d] + h[0] + (d && d < 3 ? ' ' + (d + 1) : '')];\nif (!t || !t.conditions) continue;\nfor (var c = 0; c < t.conditions.length; c++) {\nvar q = t.conditions[c];\nif (q.type === 'read-number' && q.key === 'cDay' && q.operator === 'lessThanOrEqual') q.value = S2 + h[4] - 1;\n}\n}\nif (tx(h, 1)) lines.push(tx(h, 1));\nbreak;\n}\n}\nif (clockSet) ws('arcClock', cid + ':' + cday, 0);\nif (lines.length) {\nvar note = 'Narrator only: this is now true in the world, and it reaches the party as news when a screen, a paper or a person can carry it. It is ' + date + '.';\nfor (i = 0; i < lines.length && note.length + lines[i].length < 990; i++) note += ' ' + lines[i];\neffects.push({type: 'story', instruction: note});\n}\nfor (i = 0; i < 3; i++) for (var j = 0; j < out[i].length; j++) effects.push(out[i][j]);\nif (!effects.length) skip = true;\n})();"
+          "script": "(function () {\nvar A = [[\"civil_war\",\"Civil War\",\"civilWarStage\",\"civilWarActive\",35,\"\",{\"civilWarResolved\":true},3,1,true,\"\",\"\"],[\"brainiac_collection\",\"Brainiac Collection\",\"brainiacArcStage\",\"brainiacInvasionActive\",33,\"\",{},41,2,true,\"\",\"\"],[\"infinity_war\",\"Infinity War\",\"thanosArcStage\",\"infinityWarActive\",60,\"\",{},77,2,true,\"\",\"\"],[\"reign_of_doom\",\"Reign of Doom\",\"doomReignStage\",\"doomReignActive\",45,\"\",{},140,2,true,\"\",\"\"],[\"darkseid_invasion\",\"Darkseid Invasion\",\"darkseidArcStage\",\"darkseidInvasionActive\",44,\"\",{},188,2,true,\"\",\"\"],[\"krakoan_schism\",\"Krakoan Schism\",\"schismStage\",\"krakoanSchismActive\",43,\"\",{},235,2,true,\"\",\"\"],[\"invincible_war\",\"Invincible War\",\"invincibleWarStage\",\"invincibleWarActive\",39,\"\",{},281,2,true,\"\",\"\"],[\"dinosaurus_crisis\",\"Dinosaurus: Necessary Catastrophe\",\"dinosaurusArcStage\",\"dinosaurusArcActive\",34,\"\",{},323,2,true,\"\",\"\"],[\"extinction_protocol\",\"Extinction Protocol\",\"extinctionStage\",\"extinctionProtocolActive\",50,\"\",{},360,2,true,\"\",\"\"],[\"viltrumite_war\",\"Viltrumite War\",\"viltrumiteWarStage\",\"viltrumiteWarActive\",55,\"\",{},413,2,true,\"\",\"\"],[\"two_empires\",\"War of the Two Empires\",\"zodViltrumWarStage\",\"zodViltrumWarActive\",105,\"\",{},0,0,false,\"\",\"\"],[\"urath\",\"Urath Champion Evaluation\",\"\",\"allenUrathTestActive\",15,\"\",{\"allenUrathTestComplete\":true},0,0,false,\"allenUrathTestComplete\",\"\"]], GAP = 3, STALL = 45;\nvar day = Number(storage.cDay) || 1;\nvar live = String(storage.evLive || '');\nvar ck = String(storage.arcClock || '').split(':');\nvar cid = ck[0] || '', cday = Number(ck[1]) || 0, clockSet = false;\nvar R = {}, i, r, TX = {};\ntry { TX = JSON.parse(String(storage.arcTx || '{}')); } catch (e) { TX = {}; }\nvar tx = function (x, n) { return String((TX[x[0]] || [])[n] || ''); };\nfor (i = 0; i < A.length; i++) R[A[i][0]] = A[i];\nvar out = [[], [], []];\nvar put = function (type, key, value, tier) {\nstorage[key] = value;\nfor (var t = 0; t < 3; t++) out[t] = out[t].filter(function (e) { return e.key !== key; });\nout[tier].push({type: type, key: key, operator: 'set', value: value});\n};\nvar ws = function (key, value, tier) { put('write-string', key, value, tier); };\nvar act = String(storage.activeArc || '');\nvar lock = function (v) { act = v; ws('activeArc', v, 0); };\nvar clock = function (id, d) { cid = id; cday = d; clockSet = true; };\nvar stage = function (x) { return x[2] ? String(storage[x[2]] || '') : ''; };\nvar done = function (x) { return x[2] ? (stage(x) !== '' && stage(x) !== 'due' && storage[x[3]] !== true) : storage[x[10]] === true; };\nvar D = new Date(Date.UTC(2025, 10, 16) + day * 864e5);\nvar date = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][D.getUTCDay()] + ', ' +\n['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][D.getUTCMonth()] + ' ' + D.getUTCDate() + ', ' + D.getUTCFullYear();\nvar lines = [];\nvar close = function (x, engaged, holds) {\nvar text = tx(x, 0).split('{date}').join(date);\nlines.push(engaged ? 'The ' + x[1] + ' has rolled on without the party' + (text ? ', and this is how it ended: ' + text : '.') : text);\nif (x[2]) ws(x[2], 'lapsed', 1);\nws('lastArcResolved', x[1], 2);\nif (engaged || storage[x[3]] === true) put('write-boolean', x[3], false, 1);\nif (holds) lock('none');\nvar w = x[6] || {};\nfor (var k in w) put(typeof w[k] === 'boolean' ? 'write-boolean' : 'write-string', k, w[k], 2);\n};\nif (act.indexOf('go:') === 0 && (!R[act.slice(3)] || done(R[act.slice(3)]))) lock('none');\nvar eng = null;\nfor (i = 0; i < A.length && !eng; i++) {\nr = A[i];\nif (act === r[1] || act === 'go:' + r[0] || storage[r[3]] === true) eng = r;\n}\nif (eng) {\nif (cid !== eng[0]) clock(eng[0], day);\nif (act === 'go:' + eng[0] && /^(due)?$/.test(stage(eng))) ws('evTok', '1', 0);\nfor (i = 0; i < A.length; i++) if (A[i] !== eng && A[i][9] && stage(A[i]) === 'due') ws(A[i][2], '', 1);\nif (act !== 'go:' + eng[0] && storage[eng[3]] === true && day >= cday + eng[4] + STALL && live === '') {\nclose(eng, true, true);\nclock('-', day + GAP);\n}\n} else {\nvar F = cid === '-' ? cday : 0;\nif (cid && cid !== '-' && (!R[cid] || stage(R[cid]) !== 'due')) { F = day + GAP; clock('-', F); }\nvar due = [];\nfor (i = 0; i < A.length; i++) if (A[i][9] && stage(A[i]) === 'due') due.push(A[i]);\nfor (i = 1; i < due.length; i++) ws(due[i][2], '', 1);\nvar lk = act.replace(/^(due|knock):/, '');\nif (lk !== act && !(due.length && due[0][0] === lk)) lock('none');\nfor (var g = 0; g <= A.length; g++) {\nr = due.length ? due[0] : null;\nif (r) {\ndue = [];\nvar S = cid === r[0] ? cday : day;\nif (cid !== r[0]) clock(r[0], S);\nif (day >= S + r[4]) { close(r, false, true); F = S + r[4] + GAP; clock('-', F); continue; }\nvar want = (r[8] && day >= S + r[8] ? 'knock:' : 'due:') + r[0];\nif (act !== want && act !== 'knock:' + r[0]) lock(want);\nbreak;\n}\nvar h = null;\nfor (i = 0; i < A.length && !h; i++) if (A[i][9] && stage(A[i]) === '') h = A[i];\nif (!h) break;\nvar S2 = Math.max(h[7], F);\nif (day < S2) break;\nif (day >= S2 + h[4]) { close(h, false, false); F = S2 + h[4] + GAP; clock('-', F); continue; }\nws(h[2], 'due', 0);\nlock((h[8] && day >= S2 + h[8] ? 'knock:' : 'due:') + h[0]);\nclock(h[0], S2);\nvar dn = ['home ', 'home ', 'home ', 'engage ', 'knock '];\nfor (var d = 0; d < dn.length; d++) {\nvar t = triggers['Door: ' + dn[d] + h[0] + (d && d < 3 ? ' ' + (d + 1) : '')];\nif (!t || !t.conditions) continue;\nfor (var c = 0; c < t.conditions.length; c++) {\nvar q = t.conditions[c];\nif (q.type === 'read-number' && q.key === 'cDay' && q.operator === 'lessThanOrEqual') q.value = S2 + h[4] - 1;\n}\n}\nif (tx(h, 1)) lines.push(tx(h, 1));\nbreak;\n}\n}\nif (clockSet) ws('arcClock', cid + ':' + cday, 0);\nif (lines.length) {\nvar note = 'Narrator only: this is now true in the world, and it reaches the party as news when a screen, a paper or a person can carry it. It is ' + date + '.';\nfor (i = 0; i < lines.length && note.length + lines[i].length < 990; i++) note += ' ' + lines[i];\neffects.push({type: 'story', instruction: note});\n}\nfor (i = 0; i < 3; i++) for (var j = 0; j < out[i].length; j++) effects.push(out[i][j]);\nif (!effects.length) skip = true;\n})();"
         },
         "Template": {},
         "Order": {
@@ -298843,35 +298869,6 @@
         }
       }
     },
-    "MAYAbKOI": {
-      "id": "MAYAbKOI",
-      "components": {
-        "TriggerDefinition": {
-          "name": "Version check: build 2026-11-16.dd8ebe",
-          "recurring": true,
-          "conditions": [
-            {
-              "type": "read-string",
-              "key": "buildV",
-              "operator": "notEquals",
-              "value": "2026-11-16.dd8ebe"
-            }
-          ],
-          "effects": [
-            {
-              "type": "write-string",
-              "key": "buildV",
-              "operator": "set",
-              "value": "2026-11-16.dd8ebe"
-            }
-          ]
-        },
-        "Template": {},
-        "Order": {
-          "order": 0
-        }
-      }
-    },
     "Cg92ouI7": {
       "id": "Cg92ouI7",
       "components": {
@@ -299065,6 +299062,35 @@
         "Template": {},
         "Order": {
           "order": 942.5
+        }
+      }
+    },
+    "rLBRLwHG": {
+      "id": "rLBRLwHG",
+      "components": {
+        "TriggerDefinition": {
+          "name": "Version check: build 2026-11-16.9d96cf",
+          "recurring": true,
+          "conditions": [
+            {
+              "type": "read-string",
+              "key": "buildV",
+              "operator": "notEquals",
+              "value": "2026-11-16.9d96cf"
+            }
+          ],
+          "effects": [
+            {
+              "type": "write-string",
+              "key": "buildV",
+              "operator": "set",
+              "value": "2026-11-16.9d96cf"
+            }
+          ]
+        },
+        "Template": {},
+        "Order": {
+          "order": 0
         }
       }
     }

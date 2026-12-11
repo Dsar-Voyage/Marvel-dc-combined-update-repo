@@ -1,4 +1,4 @@
-# gameModes: 11 entries (12.08)
+# gameModes: 11 entries (12.11)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 

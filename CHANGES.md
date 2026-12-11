@@ -5,6 +5,26 @@ Each published update lists the sections and entries it changed, so you can copy
 
 ---
 
+## 12.11 — Right on Time (2026-12-11)
+
+Arcs open on the turn after the player joins them, and five quests stop counting twice.
+Machine list: [`releases/12.11.changes.md`](releases/12.11.changes.md).
+
+**What changed and why**
+- **Arcs open right away** (`triggerDefinitions`: `Arc: calendar`, `Door: engage <arc>`, `Door: home <arc>`,
+  `Door: knock <arc>`, `Door: place two_empires`): once the player engages an arc, it opens on the next turn instead of
+  up to six turns later, including when engaging crosses midnight. Civil War still arrives as news on day 3.
+  Thanks Lesaaste.
+- **Quests count once** (`questTriggers`: the `_objective` twins of A Place of Our Own, Make It Ours, Open for
+  Business, Survive the First Strike and The First Thread removed): the server already tracks these objectives, so the
+  world's own copies made progress and completion show twice.
+- **Version check** (`triggerDefinitions`): marker `9d96cf` replaces `dd8ebe`.
+
+**Old saves:** paste the changed triggers from this release and delete the five removed quest triggers, or start a
+new game. The Save Updater (https://dsar-voyage.github.io/Voyage-save-updater/) can do this for you (experimental).
+
+---
+
 ## 12.08 — Ways Out (2026-12-08)
 
 City exits, ordinary people rated as ordinary, and a small trait pass.

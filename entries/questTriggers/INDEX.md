@@ -1,4 +1,4 @@
-# questTriggers: 448 entries (12.08)
+# questTriggers: 443 entries (12.11)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -246,7 +246,6 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | __generated_quest_progress__/Whispers of the Soul | `EdWMG0lU` | [EdWMG0lU.json](<EdWMG0lU.json>) |
 | __generated_quest_progress__/Wrong Place Right Time | `zhTTkwVR` | [zhTTkwVR.json](<zhTTkwVR.json>) |
 | __generated_quest_progress__/Xandarian Distress | `iDrhJnVF` | [iDrhJnVF.json](<iDrhJnVF.json>) |
-| A Place of Our Own_objective | `A Place of Our Own_objective` | [A Place of Our Own_objective.json](<A Place of Our Own_objective.json>) |
 | chain/A Pact with the Trickster/Severed Head of a God | `chain/A Pact with the Trickster/Severed Head of a God` | [chain_A Pact with the Trickster_Severed Head of a God.json](<chain_A Pact with the Trickster_Severed Head of a God.json>) |
 | chain/A Place of Our Own/Make It Ours | `chain/A Place of Our Own/Make It Ours` | [chain_A Place of Our Own_Make It Ours.json](<chain_A Place of Our Own_Make It Ours.json>) |
 | chain/A Soul for a Soul/Thanos Has Five | `chain/A Soul for a Soul/Thanos Has Five` | [chain_A Soul for a Soul_Thanos Has Five.json](<chain_A Soul for a Soul_Thanos Has Five.json>) |
@@ -335,9 +334,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | hub/The Viltrumite War/Break the Supply Line | `hub/The Viltrumite War/Break the Supply Line` | [hub_The Viltrumite War_Break the Supply Line.json](<hub_The Viltrumite War_Break the Supply Line.json>) |
 | hub/The Viltrumite War/Coalition Intelligence Run | `hub/The Viltrumite War/Coalition Intelligence Run` | [hub_The Viltrumite War_Coalition Intelligence Run.json](<hub_The Viltrumite War_Coalition Intelligence Run.json>) |
 | hub/The Viltrumite War/Hold Earth | `hub/The Viltrumite War/Hold Earth` | [hub_The Viltrumite War_Hold Earth.json](<hub_The Viltrumite War_Hold Earth.json>) |
-| Make It Ours_objective | `Make It Ours_objective` | [Make It Ours_objective.json](<Make It Ours_objective.json>) |
 | No Papers, No Way Home_objective | `No Papers, No Way Home_objective` | [No Papers, No Way Home_objective.json](<No Papers, No Way Home_objective.json>) |
-| Open for Business_objective | `Open for Business_objective` | [Open for Business_objective.json](<Open for Business_objective.json>) |
 | Quest progress | `1_nvAe_w` | [1_nvAe_w.json](<1_nvAe_w.json>) |
 | Quest progress | `A15tqkQU` | [A15tqkQU.json](<A15tqkQU.json>) |
 | Quest progress | `NuuTL-K8` | [NuuTL-K8.json](<NuuTL-K8.json>) |
@@ -449,6 +446,4 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Quest progress | `VMcjnZju` | [VMcjnZju.json](<VMcjnZju.json>) |
 | Quest progress | `x5sY2k8i` | [x5sY2k8i.json](<x5sY2k8i.json>) |
 | Quest progress | `0oYukk7p` | [0oYukk7p.json](<0oYukk7p.json>) |
-| Survive the First Strike_objective | `Survive the First Strike_objective` | [Survive the First Strike_objective.json](<Survive the First Strike_objective.json>) |
 | The Burner Call_objective | `The Burner Call_objective` | [The Burner Call_objective.json](<The Burner Call_objective.json>) |
-| The First Thread_objective | `The First Thread_objective` | [The First Thread_objective.json](<The First Thread_objective.json>) |
