@@ -1,10 +1,10 @@
-# Sections (12.11)
+# Sections (12.14)
 
 Every section of the world, as one file in [`sections/`](sections/). The big sections are also split
 into one file per entry in [`entries/`](entries/). **content** and **settings** sections are safe to
 copy into your own save; leave **meta** sections alone.
 
-| Section | Category | What it holds | Size | Entries | Changed in 12.11 |
+| Section | Category | What it holds | Size | Entries | Changed in 12.14 |
 |---|---|---|---|---|---|
 | [abilities](sections/abilities.json) · [entries](entries/abilities/INDEX.md) | content | Every power technique and ability, with unlock levels and effects | 629,857 B | 848 | no |
 | [aiInstructions](sections/aiInstructions.json) · [entries](entries/aiInstructions/INDEX.md) | settings | Narrator and engine instruction blocks (story, NPCs, encounters, starts) | 208,532 B | 18 | no |
@@ -33,14 +33,14 @@ copy into your own save; leave **meta** sections alone.
 | [mods](sections/mods.json) | meta | Installed mods | 60 B |  | no |
 | [nameFilterSettings](sections/nameFilterSettings.json) | settings | Name filter rules | 30,432 B |  | no |
 | [narrativeEvents](sections/narrativeEvents.json) · [entries](entries/narrativeEvents/INDEX.md) | content | World arc events and side events | 183,908 B | 74 | no |
-| [narratorStyle](sections/narratorStyle.json) | settings | Narrator voice | 1,925 B |  | no |
+| [narratorStyle](sections/narratorStyle.json) | settings | Narrator voice | 2,015 B |  | **yes** |
 | [npcTypes](sections/npcTypes.json) · [entries](entries/npcTypes/INDEX.md) | content | Types used for generated NPCs | 225,409 B | 84 | no |
 | [npcs](sections/npcs.json) · [entries](entries/npcs/INDEX.md) | content | Every character: profiles, stages, looks and hidden info | 2,420,466 B | 735 | no |
 | [objectives](sections/objectives.json) · [entries](entries/objectives/INDEX.md) | content | World arc objectives (the steps of the long arcs, v38 keeps them as their own records) | 12,673 B | 67 | no |
 | [otherSettings](sections/otherSettings.json) | settings | Miscellaneous numbers | 53 B |  | no |
 | [premadeCharacters](sections/premadeCharacters.json) · [entries](entries/premadeCharacters/INDEX.md) | content | The premade player characters | 224,110 B | 92 | no |
 | [progressionSettings](sections/progressionSettings.json) | settings | Levelling cadence | 3,001 B |  | no |
-| [questTriggers](sections/questTriggers.json) · [entries](entries/questTriggers/INDEX.md) | content | Quest progress triggers | 317,397 B | 443 | **yes** |
+| [questTriggers](sections/questTriggers.json) · [entries](entries/questTriggers/INDEX.md) | content | Quest progress triggers | 317,397 B | 443 | no |
 | [quests](sections/quests.json) · [entries](entries/quests/INDEX.md) | content | Every quest | 456,499 B | 367 | no |
 | [randomNames](sections/randomNames.json) | content | Random name pools | 5,180 B |  | no |
 | [realms](sections/realms.json) · [entries](entries/realms/INDEX.md) | content | Earth, the cities, the star map, planets and dimensions | 50,794 B | 34 | no |
@@ -56,6 +56,6 @@ copy into your own save; leave **meta** sections alone.
 | [tipSettings](sections/tipSettings.json) | settings | Loading tips | 8,795 B |  | no |
 | [traitCategories](sections/traitCategories.json) · [entries](entries/traitCategories/INDEX.md) | content | Trait categories (races, powersets, roles, backgrounds ...) | 129,722 B | 13 | no |
 | [traits](sections/traits.json) · [entries](entries/traits/INDEX.md) | content | Every trait: races, powersets, roles, backgrounds and their narrator rules | 2,140,091 B | 1725 | no |
-| [triggerDefinitions](sections/triggerDefinitions.json) · [entries](entries/triggerDefinitions/INDEX.md) | content | Every trigger: the clock, world arcs, events, travel, combat ... | 1,818,139 B | 1034 | **yes** |
+| [triggerDefinitions](sections/triggerDefinitions.json) · [entries](entries/triggerDefinitions/INDEX.md) | content | Every trigger: the clock, world arcs, events, travel, combat ... | 1,818,179 B | 1034 | **yes** |
 | [worldLore](sections/worldLore.json) · [entries](entries/worldLore/INDEX.md) | content | World lore entries | 769,313 B | 460 | no |
 | [worldVoices](sections/worldVoices.json) · [entries](entries/worldVoices/INDEX.md) | settings | Voice assignments | 269,411 B | 147 | no |

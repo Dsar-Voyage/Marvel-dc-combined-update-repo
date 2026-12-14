@@ -5,6 +5,26 @@ Each published update lists the sections and entries it changed, so you can copy
 
 ---
 
+## 12.14 — One Step at a Time (2026-12-14)
+
+The narrator lets you call the plays in a getaway, and the base quest starts when you say you want a base.
+Machine list: [`releases/12.14.changes.md`](releases/12.14.changes.md).
+
+**What changed and why**
+- **Plans move one step a turn** (`narratorStyle`): allies and NPCs no longer haul a captive off, board or drive away on
+  their own in a single turn; when you give the order, it happens that turn. In tests the narrator ran a whole getaway
+  without the player 0 times in 7, against 1 in 3 before.
+- **The base quest starts on a wish** (`triggerDefinitions`: `Offer: A Place of Our Own [engage]`): saying you want,
+  need or are looking for a base, lair, hideout, safehouse or HQ of your own now offers A Place of Our Own. Before,
+  only actively setting one up counted, so "I want a base" did nothing. Mentioning or visiting an existing base still
+  doesn't start it. Thanks GridWalker.
+- **Version check** (`triggerDefinitions`): marker `579dc6` replaces `9d96cf`.
+
+**Old saves:** paste the narrator style and the changed triggers from this release, or start a new game. The Save
+Updater (https://dsar-voyage.github.io/Voyage-save-updater/) can do this for you (experimental).
+
+---
+
 ## 12.11 — Right on Time (2026-12-11)
 
 Arcs open on the turn after the player joins them, and five quests stop counting twice.
