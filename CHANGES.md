@@ -5,6 +5,31 @@ Each published update lists the sections and entries it changed, so you can copy
 
 ---
 
+## 12.15 — Powers With Rules (2026-12-15)
+
+Nine traits now come with real rules: what the power can't do, what it costs, how it grows and how it fails. The world
+is built natively for Voyage's new v39 engine and was re-checked on Voyage update 2.67.3.
+Machine list: [`releases/12.15.changes.md`](releases/12.15.changes.md).
+
+**What changed and why**
+- **Nine traits expanded** (`traits`: Kryptonian, Mutant, Meta-Human, Speed Force, Super Intellect, Gadgeteer, Blade
+  Discipline, Grappling Arts, Teenager): each trait's narrative effects now spell out its hard limits, how its abilities
+  are used, what each one costs in stamina, energy or focus, how it grows with power control and level (matching the
+  game's own ability unlocks), what happens on a bad roll or an empty tank, what counters it, and how the world reacts
+  to it. The game's numbers (resistances, abilities, unlocks) are unchanged; the narrator now plays them the same way
+  every time.
+- **Speed Force runs cost stamina** (`traits`: Speed Force): long runs used to be free. Every few minutes at top speed
+  now drains stamina, and a run of hours leaves you near empty, starving and shaking until you eat and rest.
+- **NPC intents setting** (`otherSettings`): Voyage 2.67.3 added the `alwaysRunNPCIntents` world setting; this world
+  sets it to `false`, so NPCs plan moves only in combat (as before).
+- **Version check** (`triggerDefinitions`): marker `cea8e4` replaces `579dc6`.
+
+**Old saves:** paste the changed traits from this release, or start a new game. Traits are picked at character
+creation, so an existing character keeps its old trait text unless you paste the new one. The Save Updater
+(https://dsar-voyage.github.io/Voyage-save-updater/) can do this for you (experimental).
+
+---
+
 ## 12.14 (v39 layout) — same content, Voyage's new format (2026-12-15)
 
 Voyage moved production to engine v39 on 2026-12-15 and converted every world and save to it. This re-cut of 12.14
