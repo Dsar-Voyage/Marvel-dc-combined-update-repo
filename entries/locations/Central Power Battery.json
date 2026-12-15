@@ -3,18 +3,53 @@
     "id": "Central Power Battery",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Central Power Battery",
-        "radius": 1,
-        "region": "Central Battery Plain",
-        "factions": [
-          "Green Lantern Corps"
-        ],
-        "basicInfo": "The blazing spiritual and energetic heart of the Green Lantern Corps, where order, will, and cosmic duty are concentrated. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Entry Court, Inner Sanctuary, Living Grove, Outer Verge.\n\n## LAYOUT\nA guarded approach where Lanterns feel the pull from the corridor, an oath platform for collective recitation, a Guardian observation gallery, and a containment ring added after the battery was compromised once.\n\n## WHO IS HERE\nGuardians observing as they have for billions of years, Corps members charging, and containment staff who do not discuss the occasion the ring was built for.\n\n## ACCESS\nCorps authorization. Proximity is regulated and the regulation is obeyed.\n\n## WHAT YOU CAN DO HERE\nCharge at the source. Speak the oath collectively and feel the difference. Investigate the containment ring. Discover the battery has been compromised before and the Guardians will not say when.",
+        "entryAreaId": "Battery Approach",
+        "parentRegion": "Central Battery Plain"
+      },
+      "Order": {
+        "order": 204
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Central Power Battery"
+      },
+      "Description": {
+        "text": "The blazing spiritual and energetic heart of the Green Lantern Corps, where order, will, and cosmic duty are concentrated. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Entry Court, Inner Sanctuary, Living Grove, Outer Verge.\n\n## LAYOUT\nA guarded approach where Lanterns feel the pull from the corridor, an oath platform for collective recitation, a Guardian observation gallery, and a containment ring added after the battery was compromised once.\n\n## WHO IS HERE\nGuardians observing as they have for billions of years, Corps members charging, and containment staff who do not discuss the occasion the ring was built for.\n\n## ACCESS\nCorps authorization. Proximity is regulated and the regulation is obeyed.\n\n## WHAT YOU CAN DO HERE\nCharge at the source. Speak the oath collectively and feel the difference. Investigate the containment ring. Discover the battery has been compromised before and the Guardians will not say when."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Battery is both symbol and weapon; any threat to it is a threat to the whole Corps. The Power Battery Containment Ring was built after the fear entity once imprisoned inside the Battery broke loose, and its staff still run the drills for that day. Charge queues on the Battery Approach are long because so many Lanterns are doing double sectors.\n\n## SECRET\nRings charged from the Reserve Chamber's conduit throw constructs with a thin yellow fringe. The Containment Ring's readings show the same taint rising slowly. The staff reported it to the Guardian Observation gallery; no answer came back, and the logs in the Conduit Gallery have since been sealed.\n\n## PEOPLE\n- Battery Approach: Hal Jordan, Guy Gardner and Jessica Cruz, between deployments, arguing about the charge queue.\n- Oath Platform: Lanterns reciting together at shift change.\n- Guardian Observation: a Guardian who watches and never comments.\n- Power Battery Containment Ring: technicians who do not talk about why it was built.\n\n## HOOKS\n- A ring calibration misfires mid-charge and the bearer's construct holds a yellow edge for a full minute.\n- Jessica Cruz, whose fear is part of how her ring works, notices the taint before the instruments do and asks someone she trusts to check.\n\n## REGIONAL MAP PLACEMENT\nCentral Power Battery lies in Central Battery Plain, on the map of Oa.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Battery is both symbol and weapon; any threat to it is a threat to the whole Corps. The Power Battery Containment Ring was built after the fear entity once imprisoned inside the Battery broke loose, and its staff still run the drills for that day. Charge queues on the Battery Approach are long because so many Lanterns are doing double sectors.\n\n## SECRET\nRings charged from the Reserve Chamber's conduit throw constructs with a thin yellow fringe. The Containment Ring's readings show the same taint rising slowly. The staff reported it to the Guardian Observation gallery; no answer came back, and the logs in the Conduit Gallery have since been sealed.\n\n## PEOPLE\n- Battery Approach: Hal Jordan, Guy Gardner and Jessica Cruz, between deployments, arguing about the charge queue.\n- Oath Platform: Lanterns reciting together at shift change.\n- Guardian Observation: a Guardian who watches and never comments.\n- Power Battery Containment Ring: technicians who do not talk about why it was built.\n\n## HOOKS\n- A ring calibration misfires mid-charge and the bearer's construct holds a yellow edge for a full minute.\n- Jessica Cruz, whose fear is part of how her ring works, notices the taint before the instruments do and asks someone she trusts to check.\n\n## REGIONAL MAP PLACEMENT\nCentral Power Battery lies in Central Battery Plain, on the map of Oa."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/c73f2ef9-51fe-41e8-a30b-a4208785c1cc.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 9,
+        "max": 50
+      },
+      "VisualTags": {
+        "tags": [
           "emerald light",
           "central battery",
           "circular citadel",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 9,
-          "max": 50
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/c73f2ef9-51fe-41e8-a30b-a4208785c1cc.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Battery Approach": true,
-          "Oath Platform": true,
-          "Guardian Observation": true,
-          "Power Battery Containment Ring": true,
-          "Conduit Gallery": true,
-          "Reserve Chamber": true
-        }
+        ]
       },
-      "Order": {
-        "order": 204
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Green Lantern Corps"
+        ]
       }
     }
   }

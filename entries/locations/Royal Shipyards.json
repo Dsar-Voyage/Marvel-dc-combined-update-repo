@@ -3,16 +3,53 @@
     "id": "Royal Shipyards",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Royal Shipyards",
-        "radius": 1,
-        "region": "Royal Shipyard Coast",
-        "factions": [],
-        "basicInfo": "A high-value military-commercial production district for imperial craft, luxury vessels, and strategic fleet maintenance. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Arrival Yard, Forge Line, Command Platform, Slag Works.\n\n## LAYOUT\nLuxury drydocks where finish is inspected as closely as engine, design halls where hull lines are political arguments, an industrial arc kept out of sight of the ceremonial approach, and a commission floor.\n\n## WHO IS HERE\nDesigners, shipwrights, sales staff, and Spartax labor that is not discussed. Client worlds order here and discover the terms.\n\n## ACCESS\nCommercial appointment. The industrial arc is not on the tour.\n\n## WHAT YOU CAN DO HERE\nCommission a vessel and read the financing, which is the actual product. Read a silhouette as a succession statement. Reach the industrial arc. Sabotage or steal from a drydock.",
+        "entryAreaId": "Luxury Drydocks",
+        "parentRegion": "Royal Shipyard Coast"
+      },
+      "Order": {
+        "order": 147
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Royal Shipyards"
+      },
+      "Description": {
+        "text": "A high-value military-commercial production district for imperial craft, luxury vessels, and strategic fleet maintenance. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Arrival Yard, Forge Line, Command Platform, Slag Works.\n\n## LAYOUT\nLuxury drydocks where finish is inspected as closely as engine, design halls where hull lines are political arguments, an industrial arc kept out of sight of the ceremonial approach, and a commission floor.\n\n## WHO IS HERE\nDesigners, shipwrights, sales staff, and Spartax labor that is not discussed. Client worlds order here and discover the terms.\n\n## ACCESS\nCommercial appointment. The industrial arc is not on the tour.\n\n## WHAT YOU CAN DO HERE\nCommission a vessel and read the financing, which is the actual product. Read a silhouette as a succession statement. Reach the industrial arc. Sabotage or steal from a drydock."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nSpartax ships are excellent and the financing is the actual product. Fleets seized from defaulted client worlds pass through the Shipyard Test Range under cover of sea trials.\n\n## SECRET\nThe Labour Quarter's workers are bonded to their home worlds' debts. Their contracts sit in the Industrial Arc office, and the numbers match the Debt Registry in the Crown City.\n\n## PEOPLE\nCommission Floor: sales staff who never mention the interest. Design Halls: designers who read hull lines as political loyalty. Industrial Arc and Labour Quarter: bonded workers and shift bosses who report slowdowns to the court.\n\n## HOOKS\n- A party's new ship arrives with a hidden recall beacon wired into the drive.\n- Workers ask the party to carry a copy of their contracts offworld.\n\n## REGIONAL MAP PLACEMENT\nRoyal Shipyards lies in Royal Shipyard Coast, on the map of Spartax.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nSpartax ships are excellent and the financing is the actual product. Fleets seized from defaulted client worlds pass through the Shipyard Test Range under cover of sea trials.\n\n## SECRET\nThe Labour Quarter's workers are bonded to their home worlds' debts. Their contracts sit in the Industrial Arc office, and the numbers match the Debt Registry in the Crown City.\n\n## PEOPLE\nCommission Floor: sales staff who never mention the interest. Design Halls: designers who read hull lines as political loyalty. Industrial Arc and Labour Quarter: bonded workers and shift bosses who report slowdowns to the court.\n\n## HOOKS\n- A party's new ship arrives with a hidden recall beacon wired into the drive.\n- Workers ask the party to carry a copy of their contracts offworld.\n\n## REGIONAL MAP PLACEMENT\nRoyal Shipyards lies in Royal Shipyard Coast, on the map of Spartax."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/c780858d-d79f-4597-9470-aa59ba775e81.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 35
+      },
+      "VisualTags": {
+        "tags": [
           "royal shipyards",
           "sleek drydocks",
           "luxury cruisers",
@@ -22,36 +59,10 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 35
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/c780858d-d79f-4597-9470-aa59ba775e81.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Luxury Drydocks": true,
-          "Design Halls": true,
-          "Industrial Arc": true,
-          "Commission Floor": true,
-          "Shipyard Test Range": true,
-          "Labour Quarter": true
-        }
+        ]
       },
-      "Order": {
-        "order": 147
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

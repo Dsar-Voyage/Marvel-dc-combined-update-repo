@@ -3,19 +3,53 @@
     "id": "Blue Valley",
     "components": {
       "Location": {
-        "x": -32,
-        "y": -2,
-        "name": "Blue Valley",
-        "radius": 1,
-        "region": "Central United States Hero Belt",
-        "factions": [
-          "Justice Society of America",
-          "Young Justice"
-        ],
-        "basicInfo": "A bright Midwestern town of school spirit, suburban neighborhoods, water towers, grain routes, and a civic tone that feels safer and more grounded than the giant superhero cities. Blue Valley looks like the kind of place where everyone should know everyone, which is exactly why secrets, legacy, and strange events can hide so well beneath local routine and small-town confidence.\n\n## LAYOUT\nA bright Midwestern town of suburban neighborhoods, a water tower, a high school with real school spirit, and grain routes running out of it. Compact, walkable in the center, and entirely ordinary in appearance.\n\n## WHO IS HERE\nFamilies, school staff, small-business owners, and a civic culture organized around the school calendar. Several residents have histories they have not shared with their neighbors.\n\n## ACCESS\nFully open. Social access runs through the school and the church, in that order.\n\n## WHAT YOU CAN DO HERE\nBe a teenager with a secret in a town too small to keep one. Find a retired hero living quietly. Use school structures as the social spine of a campaign. Discover a legacy has followed someone here.",
+        "entryAreaId": "Creek Path",
+        "parentRegion": "Central United States Hero Belt"
+      },
+      "Order": {
+        "order": 67
+      },
+      "Transform": {
+        "position": {
+          "x": -32,
+          "y": -2
+        }
+      },
+      "Name": {
+        "name": "Blue Valley"
+      },
+      "Description": {
+        "text": "A bright Midwestern town of school spirit, suburban neighborhoods, water towers, grain routes, and a civic tone that feels safer and more grounded than the giant superhero cities. Blue Valley looks like the kind of place where everyone should know everyone, which is exactly why secrets, legacy, and strange events can hide so well beneath local routine and small-town confidence.\n\n## LAYOUT\nA bright Midwestern town of suburban neighborhoods, a water tower, a high school with real school spirit, and grain routes running out of it. Compact, walkable in the center, and entirely ordinary in appearance.\n\n## WHO IS HERE\nFamilies, school staff, small-business owners, and a civic culture organized around the school calendar. Several residents have histories they have not shared with their neighbors.\n\n## ACCESS\nFully open. Social access runs through the school and the church, in that order.\n\n## WHAT YOU CAN DO HERE\nBe a teenager with a secret in a town too small to keep one. Find a retired hero living quietly. Use school structures as the social spine of a campaign. Discover a legacy has followed someone here."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nBlue Valley's strength is how ordinary it looks. Legacy and mystery survive here because the town still believes some things are too local to become history. A retired Justice Society hero lives on the Residential Crescent, and Young Justice members use the town as a place to lie low.\n\n## SECRET\nA crate of Justice Society equipment is buried under the County Lots, left by a hero who wanted to quit. The clue: a metal detector hobbyist keeps getting a strong reading in the same spot.\n\n## HOOKS\n- A Blue Valley High student starts showing powers after touching something found on Water Tower Road.\n\n## REGIONAL MAP PLACEMENT\nBlue Valley lies in Central United States Hero Belt, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nBlue Valley's strength is how ordinary it looks. Legacy and mystery survive here because the town still believes some things are too local to become history. A retired Justice Society hero lives on the Residential Crescent, and Young Justice members use the town as a place to lie low.\n\n## SECRET\nA crate of Justice Society equipment is buried under the County Lots, left by a hero who wanted to quit. The clue: a metal detector hobbyist keeps getting a strong reading in the same spot.\n\n## HOOKS\n- A Blue Valley High student starts showing powers after touching something found on Water Tower Road.\n\n## REGIONAL MAP PLACEMENT\nBlue Valley lies in Central United States Hero Belt, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/4ec02f93-944d-41d1-bdef-59ea291da280.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 42
+      },
+      "VisualTags": {
+        "tags": [
           "small town main street",
           "water tower",
           "football field lights",
@@ -24,36 +58,16 @@
           "tree-lined sidewalks",
           "midwestern sunset",
           "school banners"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 42
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/4ec02f93-944d-41d1-bdef-59ea291da280.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Creek Path": true,
-          "County Lots": true,
-          "Blue Valley High": true,
-          "Water Tower Road": true,
-          "Residential Crescent": true,
-          "Main Street Blue Valley": true
-        }
+        ]
       },
-      "Order": {
-        "order": 67
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Young Justice",
+          "Justice Society of America"
+        ]
       }
     }
   }

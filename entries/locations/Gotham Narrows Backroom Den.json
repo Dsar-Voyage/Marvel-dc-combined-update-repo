@@ -3,50 +3,63 @@
     "id": "Gotham Narrows Backroom Den",
     "components": {
       "Location": {
-        "x": -24,
-        "y": -20,
-        "name": "Gotham Narrows Backroom Den",
-        "radius": 1,
-        "region": "The Narrows and Tricorner Channel",
-        "factions": [],
-        "basicInfo": "A hidden criminal den tucked behind a failing storefront, useful for low-level planning, dirty money counting, and the first steps of a crew that wants to matter fast.\n\n## LAYOUT\nA back room behind a failing storefront, reached through the shop or the alley. One table, poor light, a counting machine, and a door that has been reinforced by someone who was not a carpenter.\n\n## WHO IS HERE\nA small crew and whoever they have brought. The storefront owner who takes a cut and asks nothing. Occasionally somebody senior who came in person, which is never good news.\n\n## ACCESS\nWhoever the crew lets in. Security is the neighborhood's disinterest and the alley's sightlines. Both are reliable until someone decides otherwise.\n\n## WHAT YOU CAN DO HERE\nPlan a job. Count money. Meet a fence. Have the conversation that decides whether the crew is going to be anything. Get raided, and discover which member talked.",
+        "entryAreaId": "Narrows Den War Room",
+        "parentRegion": "The Narrows and Tricorner Channel"
+      },
+      "Order": {
+        "order": 230
+      },
+      "Transform": {
+        "position": {
+          "x": -24,
+          "y": -20
+        }
+      },
+      "Name": {
+        "name": "Gotham Narrows Backroom Den"
+      },
+      "Description": {
+        "text": "A hidden criminal den tucked behind a failing storefront, useful for low-level planning, dirty money counting, and the first steps of a crew that wants to matter fast.\n\n## LAYOUT\nA back room behind a failing storefront, reached through the shop or the alley. One table, poor light, a counting machine, and a door that has been reinforced by someone who was not a carpenter.\n\n## WHO IS HERE\nA small crew and whoever they have brought. The storefront owner who takes a cut and asks nothing. Occasionally somebody senior who came in person, which is never good news.\n\n## ACCESS\nWhoever the crew lets in. Security is the neighborhood's disinterest and the alley's sightlines. Both are reliable until someone decides otherwise.\n\n## WHAT YOU CAN DO HERE\nPlan a job. Count money. Meet a fence. Have the conversation that decides whether the crew is going to be anything. Get raided, and discover which member talked."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "A safe house in The Narrows that exists only if a story opens it; it is not a public place or a default destination, and no other character's base, home or scene is ever moved here.\n\n## SITUATION\nThe storefront owner takes a cut and asks nothing. Black Mask's collectors walk the block twice a week and have noticed the extra foot traffic. The Narrows Den War Room table has a gouge where someone once stuck a knife to end an argument.\n\n## HOOKS\n- A Black Mask collector demands a share of whatever the crew is planning.\n\n## REGIONAL MAP PLACEMENT\nGotham Narrows Backroom Den lies in The Narrows and Tricorner Channel, on the map of Greater Gotham.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "A safe house in The Narrows that exists only if a story opens it; it is not a public place or a default destination, and no other character's base, home or scene is ever moved here.\n\n## SITUATION\nThe storefront owner takes a cut and asks nothing. Black Mask's collectors walk the block twice a week and have noticed the extra foot traffic. The Narrows Den War Room table has a gouge where someone once stuck a knife to end an argument.\n\n## HOOKS\n- A Black Mask collector demands a share of whatever the crew is planning.\n\n## REGIONAL MAP PLACEMENT\nGotham Narrows Backroom Den lies in The Narrows and Tricorner Channel, on the map of Greater Gotham."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/c87698b4-e8d1-4cdc-b9cf-db2a31b2a90d.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 39
+      },
+      "VisualTags": {
+        "tags": [
           "criminal backroom",
           "cheap surveillance monitors",
           "duffel stacks",
           "stained brick",
           "hidden alley exit",
           "gang hideout"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 39
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/c87698b4-e8d1-4cdc-b9cf-db2a31b2a90d.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Narrows Den War Room": true,
-          "Back Exit": true,
-          "Narrows Den Stash Cage": true,
-          "Narrows Den Crash Corner": true
-        }
+        ]
       },
-      "Order": {
-        "order": 230
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

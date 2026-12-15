@@ -3,19 +3,53 @@
     "id": "Midway City",
     "components": {
       "Location": {
-        "x": -34,
-        "y": -37,
-        "name": "Midway City",
-        "radius": 1,
-        "region": "Great Lakes, Ontario, and Rust Belt Corridor",
-        "factions": [
-          "Justice League",
-          "S.T.A.R. Labs"
-        ],
-        "basicInfo": "A broad industrial-aeronautical city of museums, rail corridors, aviation history, recovered districts, and a civic identity built around engineering, grit, and reinvention. Midway City feels practical and stubborn, less glamorous than the coastal giants but more structurally honest, with a skyline shaped by machine-era confidence and the persistent shadow of strange aerial and archaeological incidents.\n\n## LAYOUT\nA broad industrial-aeronautical city with museums, rail corridors, and aviation heritage. The museum district holds recovered artefacts with unclear provenance. Rail yards run through the center.\n\n## WHO IS HERE\nMuseum and archive staff, rail and aviation workers, municipal employees, and researchers working on collections nobody has fully cataloged.\n\n## ACCESS\nFully open. Museum collections and archives require staff sponsorship, which is usually forthcoming.\n\n## WHAT YOU CAN DO HERE\nResearch artefacts with Thanagarian or older origins. Use rail infrastructure. Find something in a museum basement that has been misfiled for decades. Meet a curator who knows exactly what they have.",
+        "entryAreaId": "Rail Spine",
+        "parentRegion": "Great Lakes, Ontario, and Rust Belt Corridor"
+      },
+      "Order": {
+        "order": 77
+      },
+      "Transform": {
+        "position": {
+          "x": -34,
+          "y": -37
+        }
+      },
+      "Name": {
+        "name": "Midway City"
+      },
+      "Description": {
+        "text": "A broad industrial-aeronautical city of museums, rail corridors, aviation history, recovered districts, and a civic identity built around engineering, grit, and reinvention. Midway City feels practical and stubborn, less glamorous than the coastal giants but more structurally honest, with a skyline shaped by machine-era confidence and the persistent shadow of strange aerial and archaeological incidents.\n\n## LAYOUT\nA broad industrial-aeronautical city with museums, rail corridors, and aviation heritage. The museum district holds recovered artefacts with unclear provenance. Rail yards run through the center.\n\n## WHO IS HERE\nMuseum and archive staff, rail and aviation workers, municipal employees, and researchers working on collections nobody has fully cataloged.\n\n## ACCESS\nFully open. Museum collections and archives require staff sponsorship, which is usually forthcoming.\n\n## WHAT YOU CAN DO HERE\nResearch artefacts with Thanagarian or older origins. Use rail infrastructure. Find something in a museum basement that has been misfiled for decades. Meet a curator who knows exactly what they have."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nMidway City's practical culture makes it resilient and also willing to treat dangerous science and relic incidents as civic life. The Midway City Museum Quarter holds Thanagarian and older artifacts, and Hawkgirl (Shayera Hol) works there as a curator. The Doom Patrol spends its days here: Elasti-Woman (Rita Farr) in the Midway City Museum Quarter, Negative Man (Larry Trainor) at the Aero District hangars, Robotman (Cliff Steele) at the South Works, Crazy Jane by the River Edge.\n\n## SECRET\nA Thanagarian relic in a Midway City Museum Quarter basement has started warming at night and transmitting a signal Hawkgirl recognizes as a call home. She has told nobody. The clue is a basement thermometer log showing the same spike at the same hour.\n\n## HOOKS\n- A museum night guard quits after seeing wings in the basement.\n- A Rail Spine freight car shows up carrying crates addressed to the museum from a dealer who does not exist.\n\n## REGIONAL MAP PLACEMENT\nMidway City lies in Great Lakes, Ontario, and Rust Belt Corridor, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nMidway City's practical culture makes it resilient and also willing to treat dangerous science and relic incidents as civic life. The Midway City Museum Quarter holds Thanagarian and older artifacts, and Hawkgirl (Shayera Hol) works there as a curator. The Doom Patrol spends its days here: Elasti-Woman (Rita Farr) in the Midway City Museum Quarter, Negative Man (Larry Trainor) at the Aero District hangars, Robotman (Cliff Steele) at the South Works, Crazy Jane by the River Edge.\n\n## SECRET\nA Thanagarian relic in a Midway City Museum Quarter basement has started warming at night and transmitting a signal Hawkgirl recognizes as a call home. She has told nobody. The clue is a basement thermometer log showing the same spike at the same hour.\n\n## HOOKS\n- A museum night guard quits after seeing wings in the basement.\n- A Rail Spine freight car shows up carrying crates addressed to the museum from a dealer who does not exist.\n\n## REGIONAL MAP PLACEMENT\nMidway City lies in Great Lakes, Ontario, and Rust Belt Corridor, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/8bba42c5-c330-484d-a7f5-47bbcf7b8594.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 2,
+        "max": 42
+      },
+      "VisualTags": {
+        "tags": [
           "aviation hangars",
           "brick towers",
           "rail corridors",
@@ -24,37 +58,16 @@
           "machine sheds",
           "broad midwestern streets",
           "factory lights"
-        ],
-        "npcLevelRange": {
-          "min": 2,
-          "max": 42
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/8bba42c5-c330-484d-a7f5-47bbcf7b8594.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Rail Spine": true,
-          "River Edge": true,
-          "South Works": true,
-          "Aero District": true,
-          "Midway City Museum Quarter": true,
-          "Downtown Midway": true,
-          "North Residential Rows": true
-        }
+        ]
       },
-      "Order": {
-        "order": 77
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Justice League",
+          "S.T.A.R. Labs"
+        ]
       }
     }
   }

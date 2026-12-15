@@ -3,20 +3,53 @@
     "id": "Muir Island",
     "components": {
       "Location": {
-        "x": 0,
-        "y": -25,
-        "name": "Muir Island",
-        "radius": 1,
-        "region": "British Isles and Muir Island",
-        "factions": [
-          "X-Men",
-          "X-Factor",
-          "Excalibur"
-        ],
-        "basicInfo": "A remote Scottish island of rough weather, research compounds, stone cottages, cliff roads, and the uneasy quiet of a place where mutant science and isolation were deliberately paired. Muir Island feels windswept, sparse, and academically severe, less a community than a protected edge of the world where difficult research could happen away from crowded politics.\n\n## LAYOUT\nA remote Scottish island of research compounds, stone cottages, cliff roads, and hard weather. The facility is substantial and the island is small. Everyone here knows everyone.\n\n## WHO IS HERE\nResearchers, medical staff, patients and research subjects with varying capacity to consent, and a handful of island residents unconnected to the facility.\n\n## ACCESS\nInvitation or clearance, and a boat or aircraft. The weather is a genuine access constraint for days at a time.\n\n## WHAT YOU CAN DO HERE\nAccess mutant genetic research. Meet a subject who wants out. Be cut off by weather with whatever is already on the island. Discover research that was ethically approved under a previous director.",
+        "entryAreaId": "Muir Cliff Road",
+        "parentRegion": "British Isles and Muir Island"
+      },
+      "Order": {
+        "order": 78
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": -25
+        }
+      },
+      "Name": {
+        "name": "Muir Island"
+      },
+      "Description": {
+        "text": "A remote Scottish island of rough weather, research compounds, stone cottages, cliff roads, and the uneasy quiet of a place where mutant science and isolation were deliberately paired. Muir Island feels windswept, sparse, and academically severe, less a community than a protected edge of the world where difficult research could happen away from crowded politics.\n\n## LAYOUT\nA remote Scottish island of research compounds, stone cottages, cliff roads, and hard weather. The facility is substantial and the island is small. Everyone here knows everyone.\n\n## WHO IS HERE\nResearchers, medical staff, patients and research subjects with varying capacity to consent, and a handful of island residents unconnected to the facility.\n\n## ACCESS\nInvitation or clearance, and a boat or aircraft. The weather is a genuine access constraint for days at a time.\n\n## WHAT YOU CAN DO HERE\nAccess mutant genetic research. Meet a subject who wants out. Be cut off by weather with whatever is already on the island. Discover research that was ethically approved under a previous director."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nMuir Island was built for distance as much as science, and care, experimentation and secrecy were never fully separate here. Its Archive Lab holds the containment files of Proteus (Kevin MacTaggert), and three groups want them: M.I.-13, X-Factor's investigators working as a research consultancy, and Excalibur, which wants them gone.\n\n## SECRET\nA previous director approved experiments on subjects without full consent. The forms sit in the Medical Annex under a different project name, and the Archive Lab log shows an M.I.-13 login from the mainland.\n\n## PEOPLE\n- Main Compound and Archive Lab: researchers, an archivist who reads every request twice.\n- Medical Annex: doctors, nurses, patients who can refuse and sometimes do; one patient is an M.I.-13 informant.\n- Cottage Row: island families unconnected to the facility, and X-Factor's rented cottage (Havok, Polaris, Siryn when on the island).\n- Signal Tower and Muir Cliff Road: the radio operator and the ferry pilot who decides when the weather allows a crossing.\n\n## HOOKS\n- A storm cuts the island off with three rival agents aboard.\n- A patient asks a visitor to witness her withdrawal of consent.\n\n## REGIONAL MAP PLACEMENT\nMuir Island lies in British Isles and Muir Island, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nMuir Island was built for distance as much as science, and care, experimentation and secrecy were never fully separate here. Its Archive Lab holds the containment files of Proteus (Kevin MacTaggert), and three groups want them: M.I.-13, X-Factor's investigators working as a research consultancy, and Excalibur, which wants them gone.\n\n## SECRET\nA previous director approved experiments on subjects without full consent. The forms sit in the Medical Annex under a different project name, and the Archive Lab log shows an M.I.-13 login from the mainland.\n\n## PEOPLE\n- Main Compound and Archive Lab: researchers, an archivist who reads every request twice.\n- Medical Annex: doctors, nurses, patients who can refuse and sometimes do; one patient is an M.I.-13 informant.\n- Cottage Row: island families unconnected to the facility, and X-Factor's rented cottage (Havok, Polaris, Siryn when on the island).\n- Signal Tower and Muir Cliff Road: the radio operator and the ferry pilot who decides when the weather allows a crossing.\n\n## HOOKS\n- A storm cuts the island off with three rival agents aboard.\n- A patient asks a visitor to witness her withdrawal of consent.\n\n## REGIONAL MAP PLACEMENT\nMuir Island lies in British Isles and Muir Island, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/b50db5d3-cbda-42d7-8484-2f79f1ac5ce9.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 4,
+        "max": 34
+      },
+      "VisualTags": {
+        "tags": [
           "windy cliffs",
           "scottish stone labs",
           "gray atlantic sea",
@@ -25,36 +58,17 @@
           "wet rock paths",
           "research compound",
           "cold coastal isolation"
-        ],
-        "npcLevelRange": {
-          "min": 4,
-          "max": 34
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/b50db5d3-cbda-42d7-8484-2f79f1ac5ce9.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Muir Cliff Road": true,
-          "Archive Lab": true,
-          "Cottage Row": true,
-          "Signal Tower": true,
-          "Main Compound": true,
-          "Medical Annex": true
-        }
+        ]
       },
-      "Order": {
-        "order": 78
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "X-Men",
+          "Excalibur",
+          "X-Factor"
+        ]
       }
     }
   }

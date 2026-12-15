@@ -3,18 +3,53 @@
     "id": "Markovia",
     "components": {
       "Location": {
-        "x": 29,
-        "y": -4,
-        "name": "Markovia",
-        "radius": 1,
-        "region": "Central European Sovereign Belt",
-        "factions": [
-          "Markovian Royal State"
-        ],
-        "basicInfo": "A tense European monarchy of royal tradition, political calculation, mountainous borders, and a national identity shaped by noble power and superhuman consequences. Markovia presents itself as orderly and dignified, but beneath its flags and palaces lies a constant strain between court politics, national sovereignty, and the disruptive reality of metahuman power in state life.\n\n## LAYOUT\nA mountainous monarchy with a royal seat, defensible borders, and a mining economy. Royal tradition is constitutionally embedded. The terrain shapes every strategic question the country has.\n\n## WHO IS HERE\nThe royal house, ministers balancing tradition against modern pressure, military officers, and a population with strong monarchist sentiment and specific grievances.\n\n## ACCESS\nBorder controls with documentation. Royal audience by protocol. The country is genuinely open to allies and genuinely closed to interference.\n\n## WHAT YOU CAN DO HERE\nNegotiate with a monarchy that has superhuman backing. Navigate a succession question. Use Markovian mineral resources or investigate who else is. Discover a royal obligation that predates the current government.",
+        "entryAreaId": "River Estates",
+        "parentRegion": "Central European Sovereign Belt"
+      },
+      "Order": {
+        "order": 28
+      },
+      "Transform": {
+        "position": {
+          "x": 29,
+          "y": -4
+        }
+      },
+      "Name": {
+        "name": "Markovia"
+      },
+      "Description": {
+        "text": "A tense European monarchy of royal tradition, political calculation, mountainous borders, and a national identity shaped by noble power and superhuman consequences. Markovia presents itself as orderly and dignified, but beneath its flags and palaces lies a constant strain between court politics, national sovereignty, and the disruptive reality of metahuman power in state life.\n\n## LAYOUT\nA mountainous monarchy with a royal seat, defensible borders, and a mining economy. Royal tradition is constitutionally embedded. The terrain shapes every strategic question the country has.\n\n## WHO IS HERE\nThe royal house, ministers balancing tradition against modern pressure, military officers, and a population with strong monarchist sentiment and specific grievances.\n\n## ACCESS\nBorder controls with documentation. Royal audience by protocol. The country is genuinely open to allies and genuinely closed to interference.\n\n## WHAT YOU CAN DO HERE\nNegotiate with a monarchy that has superhuman backing. Navigate a succession question. Use Markovian mineral resources or investigate who else is. Discover a royal obligation that predates the current government."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nToo much of Markovia's power is personal. Geo-Force (Brion Markov) holds the throne and is the only ruler in the region openly resisting Latverian influence, which makes his court rivals useful to Latveria. Most of the mines' ore goes to a Latverian state buyer, and the ministers who signed those contracts have grown rich.\n\n## SECRET\nA Markovian minister has hired a Symkarian mercenary company to remove Geo-Force. The escrow sits with a Symkarian bank, and the minister's household has quietly bought property abroad.\n\n## PEOPLE\n- Royal Citadel: Geo-Force, the royal guard, court ministers.\n- River Estates: Looker (Emily Briggs), the throne's closest ally, and old noble families.\n- Parliament Square: ministers and journalists.\n- Markovia Industrial Reach: miners and a union that remembers every broken promise.\n- Border Barracks: officers loyal to whoever pays on time.\n\n## HOOKS\n- Geo-Force asks a foreigner to find which minister hired the Symkarians.\n- A mine foreman wants to show someone what the ore sales are hiding.\n\n## REGIONAL MAP PLACEMENT\nMarkovia lies in Central European Sovereign Belt, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nToo much of Markovia's power is personal. Geo-Force (Brion Markov) holds the throne and is the only ruler in the region openly resisting Latverian influence, which makes his court rivals useful to Latveria. Most of the mines' ore goes to a Latverian state buyer, and the ministers who signed those contracts have grown rich.\n\n## SECRET\nA Markovian minister has hired a Symkarian mercenary company to remove Geo-Force. The escrow sits with a Symkarian bank, and the minister's household has quietly bought property abroad.\n\n## PEOPLE\n- Royal Citadel: Geo-Force, the royal guard, court ministers.\n- River Estates: Looker (Emily Briggs), the throne's closest ally, and old noble families.\n- Parliament Square: ministers and journalists.\n- Markovia Industrial Reach: miners and a union that remembers every broken promise.\n- Border Barracks: officers loyal to whoever pays on time.\n\n## HOOKS\n- Geo-Force asks a foreigner to find which minister hired the Symkarians.\n- A mine foreman wants to show someone what the ore sales are hiding.\n\n## REGIONAL MAP PLACEMENT\nMarkovia lies in Central European Sovereign Belt, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/c65fbfe7-0356-4c86-a0f1-cbb5271ca8ce.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 4,
+        "max": 41
+      },
+      "VisualTags": {
+        "tags": [
           "mountain monarchy",
           "stone citadel",
           "royal flags",
@@ -23,36 +58,15 @@
           "river estates",
           "industrial rail yards",
           "cold civic squares"
-        ],
-        "npcLevelRange": {
-          "min": 4,
-          "max": 41
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/c65fbfe7-0356-4c86-a0f1-cbb5271ca8ce.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "River Estates": true,
-          "Royal Citadel": true,
-          "Old Town Ridge": true,
-          "Border Barracks": true,
-          "Markovia Industrial Reach": true,
-          "Parliament Square": true
-        }
+        ]
       },
-      "Order": {
-        "order": 28
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Markovian Royal State"
+        ]
       }
     }
   }

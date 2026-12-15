@@ -3,18 +3,53 @@
     "id": "Reliquary Spires",
     "components": {
       "Location": {
-        "x": -19.1,
-        "y": -11,
-        "name": "Reliquary Spires",
-        "radius": 1,
-        "region": "Church of Truth Space",
-        "factions": [
-          "Universal Church of Truth"
-        ],
-        "basicInfo": "A towering inner district of relics, holy archives, and dangerous objects framed as proof of divine favor. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Pilgrim Way, Inner Court, Scriptorium, Silent Terrace.\n\n## LAYOUT\nA relic nave of towering shelves with recorded provenance and no consent, verification cells for testing claimed power, custodian walks, and a sealed upper tier the Church will neither display nor destroy.\n\n## WHO IS HERE\nCustodians who spend careers near items that alter the people around them, verification staff, and pilgrims viewing what was taken from their worlds.\n\n## ACCESS\nPilgrim access to the nave; the sealed tier requires authority almost nobody holds.\n\n## WHAT YOU CAN DO HERE\nTrace a relic's provenance. Have an object verified. Reach the sealed tier. Discover the Church's records are meticulous and the acquisitions were not consensual.",
+        "entryAreaId": "Relic Nave",
+        "parentRegion": "Church of Truth Space"
+      },
+      "Order": {
+        "order": 160
+      },
+      "Transform": {
+        "position": {
+          "x": -19.1,
+          "y": -11
+        }
+      },
+      "Name": {
+        "name": "Reliquary Spires"
+      },
+      "Description": {
+        "text": "A towering inner district of relics, holy archives, and dangerous objects framed as proof of divine favor. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Pilgrim Way, Inner Court, Scriptorium, Silent Terrace.\n\n## LAYOUT\nA relic nave of towering shelves with recorded provenance and no consent, verification cells for testing claimed power, custodian walks, and a sealed upper tier the Church will neither display nor destroy.\n\n## WHO IS HERE\nCustodians who spend careers near items that alter the people around them, verification staff, and pilgrims viewing what was taken from their worlds.\n\n## ACCESS\nPilgrim access to the nave; the sealed tier requires authority almost nobody holds.\n\n## WHAT YOU CAN DO HERE\nTrace a relic's provenance. Have an object verified. Reach the sealed tier. Discover the Church's records are meticulous and the acquisitions were not consensual."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nRelics taken from converted worlds are displayed as devotion to pilgrims from those same worlds. The Sealed Tier holds what the Church will neither display nor destroy.\n\n## SECRET\nA gold cocoon taken from a converted world lives in the Sealed Tier. Custodians hear it breathe at night, and Magus visits it alone.\n\n## PEOPLE\nRelic Nave: custodians and pilgrims. Verification Cells: staff testing claimed powers. Acquisition Registry: clerks recording provenance without consent. Reliquary Containment Cells: relics that alter whoever stands near them.\n\n## HOOKS\n- A pilgrim asks a party to help steal back her world's relic.\n\n## REGIONAL MAP PLACEMENT\nReliquary Spires lies in Church of Truth Space, on the star map of the Cosmos.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nRelics taken from converted worlds are displayed as devotion to pilgrims from those same worlds. The Sealed Tier holds what the Church will neither display nor destroy.\n\n## SECRET\nA gold cocoon taken from a converted world lives in the Sealed Tier. Custodians hear it breathe at night, and Magus visits it alone.\n\n## PEOPLE\nRelic Nave: custodians and pilgrims. Verification Cells: staff testing claimed powers. Acquisition Registry: clerks recording provenance without consent. Reliquary Containment Cells: relics that alter whoever stands near them.\n\n## HOOKS\n- A pilgrim asks a party to help steal back her world's relic.\n\n## REGIONAL MAP PLACEMENT\nReliquary Spires lies in Church of Truth Space, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/6441f885-0b14-4552-b3f7-ac386d5aa9ab.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 60
+      },
+      "VisualTags": {
+        "tags": [
           "reliquary towers",
           "holy vaults",
           "prayer halls",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 60
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/6441f885-0b14-4552-b3f7-ac386d5aa9ab.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Relic Nave": true,
-          "Verification Cells": true,
-          "Custodian Walk": true,
-          "Sealed Tier": true,
-          "Acquisition Registry": true,
-          "Reliquary Containment Cells": true
-        }
+        ]
       },
-      "Order": {
-        "order": 160
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Universal Church of Truth"
+        ]
       }
     }
   }

@@ -3,19 +3,53 @@
     "id": "Hall of Fate",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Hall of Fate",
-        "radius": 1,
-        "region": "Hall of Fate Steps",
-        "factions": [
-          "Justice League Dark",
-          "Masters of the Mystic Arts"
-        ],
-        "basicInfo": "An austere magical stronghold devoted to prophecy, mystic archives, cosmic order, and the burden of seeing too much. The Hall of Fate is solemn, ceremonial, and heavy with responsibility, built around the idea that magical power must be studied, guarded, and used with the knowledge that consequences often arrive long after the spell is cast.\n\n## LAYOUT\nAn austere magical stronghold of prophecy archives, mystic collections, and chambers devoted to cosmic order. The helmet is older than the building and the building has been rebuilt around it more than once.\n\n## WHO IS HERE\nWhoever currently holds the office, custodians, and the accumulated weight of prophecy that has already been recorded and cannot be altered.\n\n## ACCESS\nThe Hall admits those with business. Wards are the security. Order rather than personality governs entry.\n\n## WHAT YOU CAN DO HERE\nConsult prophecy and understand why that is dangerous. Access mystic archives. Petition an authority concerned with cosmic order rather than individual outcomes. Learn something about your own future that you cannot unlearn.",
+        "entryAreaId": "Outer Court",
+        "parentRegion": "Hall of Fate Steps"
+      },
+      "Order": {
+        "order": 99
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Hall of Fate"
+      },
+      "Description": {
+        "text": "An austere magical stronghold devoted to prophecy, mystic archives, cosmic order, and the burden of seeing too much. The Hall of Fate is solemn, ceremonial, and heavy with responsibility, built around the idea that magical power must be studied, guarded, and used with the knowledge that consequences often arrive long after the spell is cast.\n\n## LAYOUT\nAn austere magical stronghold of prophecy archives, mystic collections, and chambers devoted to cosmic order. The helmet is older than the building and the building has been rebuilt around it more than once.\n\n## WHO IS HERE\nWhoever currently holds the office, custodians, and the accumulated weight of prophecy that has already been recorded and cannot be altered.\n\n## ACCESS\nThe Hall admits those with business. Wards are the security. Order rather than personality governs entry.\n\n## WHAT YOU CAN DO HERE\nConsult prophecy and understand why that is dangerous. Access mystic archives. Petition an authority concerned with cosmic order rather than individual outcomes. Learn something about your own future that you cannot unlearn."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Hall of Fate is dangerous because certainty is dangerous: powerful people start believing prophecy excuses every decision. Doctor Fate keeps the Hall and the helmet, and has read a prophecy about the debt now being collected across the occult houses. He is not sharing it.\n\n## SECRET\nThe Observatory Dome records show the prophecy names a stranger, not John Constantine, as the one who will settle the debt. The record is shelved in the Archive Ring under a date that has not yet arrived.\n\n## PEOPLE\n- Observatory Dome: Doctor Fate.\n- Archive Ring and Watcher Gallery: custodians who copy prophecy and never comment on it.\n- Judgment Hall and Outer Court: petitioners who came for answers and got obligations.\n\n## HOOKS\n- Doctor Fate summons a visitor and tells them they are late.\n- A custodian wants to show someone the shelved record before Fate notices.\n\n## REGIONAL MAP PLACEMENT\nHall of Fate lies in Hall of Fate Steps, on the map of The Crossroads.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Hall of Fate is dangerous because certainty is dangerous: powerful people start believing prophecy excuses every decision. Doctor Fate keeps the Hall and the helmet, and has read a prophecy about the debt now being collected across the occult houses. He is not sharing it.\n\n## SECRET\nThe Observatory Dome records show the prophecy names a stranger, not John Constantine, as the one who will settle the debt. The record is shelved in the Archive Ring under a date that has not yet arrived.\n\n## PEOPLE\n- Observatory Dome: Doctor Fate.\n- Archive Ring and Watcher Gallery: custodians who copy prophecy and never comment on it.\n- Judgment Hall and Outer Court: petitioners who came for answers and got obligations.\n\n## HOOKS\n- Doctor Fate summons a visitor and tells them they are late.\n- A custodian wants to show someone the shelved record before Fate notices.\n\n## REGIONAL MAP PLACEMENT\nHall of Fate lies in Hall of Fate Steps, on the map of The Crossroads."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/c7dc05dd-0d9d-4cc2-a925-a8869901f9c7.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 52
+      },
+      "VisualTags": {
+        "tags": [
           "golden mystic hall",
           "ancient stone",
           "prophecy chamber",
@@ -24,36 +58,16 @@
           "ritual sigils",
           "solemn sanctuary",
           "arcane observatory"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 52
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/c7dc05dd-0d9d-4cc2-a925-a8869901f9c7.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Outer Court": true,
-          "Archive Ring": true,
-          "Judgment Hall": true,
-          "Meditation Vault": true,
-          "Observatory Dome": true,
-          "Watcher Gallery": true
-        }
+        ]
       },
-      "Order": {
-        "order": 99
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Masters of the Mystic Arts",
+          "Justice League Dark"
+        ]
       }
     }
   }

@@ -3,18 +3,53 @@
     "id": "Sapphire Court",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Sapphire Court",
-        "radius": 1,
-        "region": "Zamaron Sector",
-        "factions": [
-          "Star Sapphire Corps"
-        ],
-        "basicInfo": "A radiant ceremonial city where love, devotion, judgment, and emotional intensity are woven into every visible structure. The Zamarons treat love as a force to be administered, and the city is built to process it — which is a beautiful thing to see and an alarming thing to be subject to.\n\n## LAYOUT\nA crystal conversion chamber, a sealed reliquary holding the Predator's remains, oath groves where vows are cut into stone that cracks visibly when broken, and a violet judgment ring.\n\n## WHO IS HERE\nStar Sapphires, converts at various stages, oath-keepers, and rotating reliquary volunteers who never serve twice.\n\n## ACCESS\nThe Corps receives whoever it wishes, which is a broader category than most visitors would like.\n\n## WHAT YOU CAN DO HERE\nPetition a judgment on a matter of the heart and be bound by it. See an oath crack. Approach the reliquary. Refuse conversion and discover refusal is not recognized as an answer.",
+        "entryAreaId": "Petitioner Gardens",
+        "parentRegion": "Zamaron Sector"
+      },
+      "Order": {
+        "order": 136
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Sapphire Court"
+      },
+      "Description": {
+        "text": "A radiant ceremonial city where love, devotion, judgment, and emotional intensity are woven into every visible structure. The Zamarons treat love as a force to be administered, and the city is built to process it — which is a beautiful thing to see and an alarming thing to be subject to.\n\n## LAYOUT\nA crystal conversion chamber, a sealed reliquary holding the Predator's remains, oath groves where vows are cut into stone that cracks visibly when broken, and a violet judgment ring.\n\n## WHO IS HERE\nStar Sapphires, converts at various stages, oath-keepers, and rotating reliquary volunteers who never serve twice.\n\n## ACCESS\nThe Corps receives whoever it wishes, which is a broader category than most visitors would like.\n\n## WHAT YOU CAN DO HERE\nPetition a judgment on a matter of the heart and be bound by it. See an oath crack. Approach the reliquary. Refuse conversion and discover refusal is not recognized as an answer."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe court is the whole of Zamaron's power in one city. Conversions in the Conversion Chamber have increased, verdicts are being enforced off-world, and the Predator Reliquary is more active than in living memory.\n\n## SECRET\nThe reliquary volunteers' logbook shows the Predator's remains spiking whenever a newly converted Sapphire is brought into the court. The volunteers are serving shorter turns because some came out of it changed.\n\n## PEOPLE\n- Violet Judgment Ring: Carol Ferris, hearing cases on matters of the heart.\n- Conversion Chamber and Corps Quarters: Zamarons, Sapphires and new converts.\n- Predator Reliquary: the current volunteer guard.\n- Petitioner Gardens: petitioners and families of the converted.\n\n## HOOKS\n- A family demands the return of a converted daughter.\n- Carol Ferris privately asks a visitor to carry word to a Green Lantern she trusts.\n\n## REGIONAL MAP PLACEMENT\nSapphire Court lies in Zamaron Sector, on the star map of the Cosmos.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe court is the whole of Zamaron's power in one city. Conversions in the Conversion Chamber have increased, verdicts are being enforced off-world, and the Predator Reliquary is more active than in living memory.\n\n## SECRET\nThe reliquary volunteers' logbook shows the Predator's remains spiking whenever a newly converted Sapphire is brought into the court. The volunteers are serving shorter turns because some came out of it changed.\n\n## PEOPLE\n- Violet Judgment Ring: Carol Ferris, hearing cases on matters of the heart.\n- Conversion Chamber and Corps Quarters: Zamarons, Sapphires and new converts.\n- Predator Reliquary: the current volunteer guard.\n- Petitioner Gardens: petitioners and families of the converted.\n\n## HOOKS\n- A family demands the return of a converted daughter.\n- Carol Ferris privately asks a visitor to carry word to a Green Lantern she trusts.\n\n## REGIONAL MAP PLACEMENT\nSapphire Court lies in Zamaron Sector, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/7a93848a-afbe-4d87-8747-4ece0e498377.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 53
+      },
+      "VisualTags": {
+        "tags": [
           "violet towers",
           "crystal courts",
           "rose light",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 53
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/7a93848a-afbe-4d87-8747-4ece0e498377.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Petitioner Gardens": true,
-          "Conversion Chamber": true,
-          "Predator Reliquary": true,
-          "Oath Gardens": true,
-          "Violet Judgment Ring": true,
-          "Corps Quarters": true
-        }
+        ]
       },
-      "Order": {
-        "order": 136
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Star Sapphire Corps"
+        ]
       }
     }
   }

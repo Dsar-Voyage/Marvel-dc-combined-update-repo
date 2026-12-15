@@ -3,48 +3,61 @@
     "id": "Angstrom Levy Dimensional Laboratory",
     "components": {
       "Location": {
-        "x": -8,
-        "y": -28,
-        "name": "Angstrom Levy Dimensional Laboratory",
-        "radius": 1,
-        "region": "JKi4SLPU",
-        "factions": [],
-        "basicInfo": "A hidden Chicago research facility built around unstable dimensional machinery, dense cable runs, ring-shaped portal frames, mismatched computers, reinforced platforms, emergency generators, and walls scorched by realities opening where no doorway should exist. Sections of the laboratory appear subtly misaligned, as though adjacent rooms occupy slightly different versions of the same building.\n\n## LAYOUT\nA hidden facility built around unstable dimensional machinery — ring-shaped portal apparatus, dense cable runs, power distribution that draws more than the building should have, and a control area covered in notes in one handwriting.\n\n## WHO IS HERE\nWhoever is currently operating it, which may be nobody. The equipment is running regardless. Anything that has come through and not left.\n\n## ACCESS\nConcealed and unmarked. Finding it is the difficulty; entering it is not. The machinery does not care who is standing near it.\n\n## WHAT YOU CAN DO HERE\nTravel dimensionally with unreliable results. Study apparatus nobody else has built. Find records of where the portals have opened. Shut it down and discover what that strands. Arrive here from somewhere else without having chosen to.",
+        "entryAreaId": "Main Chamber",
+        "parentRegion": "JKi4SLPU"
+      },
+      "Order": {
+        "order": 245
+      },
+      "Transform": {
+        "position": {
+          "x": -8,
+          "y": -28
+        }
+      },
+      "Name": {
+        "name": "Angstrom Levy Dimensional Laboratory"
+      },
+      "Description": {
+        "text": "A hidden Chicago research facility built around unstable dimensional machinery, dense cable runs, ring-shaped portal frames, mismatched computers, reinforced platforms, emergency generators, and walls scorched by realities opening where no doorway should exist. Sections of the laboratory appear subtly misaligned, as though adjacent rooms occupy slightly different versions of the same building.\n\n## LAYOUT\nA hidden facility built around unstable dimensional machinery — ring-shaped portal apparatus, dense cable runs, power distribution that draws more than the building should have, and a control area covered in notes in one handwriting.\n\n## WHO IS HERE\nWhoever is currently operating it, which may be nobody. The equipment is running regardless. Anything that has come through and not left.\n\n## ACCESS\nConcealed and unmarked. Finding it is the difficulty; entering it is not. The machinery does not care who is standing near it.\n\n## WHAT YOU CAN DO HERE\nTravel dimensionally with unreliable results. Study apparatus nobody else has built. Find records of where the portals have opened. Shut it down and discover what that strands. Arrive here from somewhere else without having chosen to."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "basic",
-        "hiddenInfo": "## SITUATION\nAngstrom Levy's lab is hard to find because it shifts position across dimensions. The Mauler Twins helped build the first equipment before an accident fused Levy's mind with countless versions of himself. His rift is the one crossing to other versions of this world, and he uses it to drag through variants of Invincible (Mark Grayson).\n\n## SECRET\nThe Levy Lab Containment Ring holds a captured variant of Invincible (Mark Grayson) from another version of this world. The clue: the Dimensional Scanner Array logs show a living signature in the ring.\n\n## PEOPLE\n- Main Chamber: Angstrom Levy, hostile and obsessed with Invincible.\n\n## HOOKS\n- A rift opens in the south side and someone walks out who looks exactly like a local hero.\n\n## REGIONAL MAP PLACEMENT\nAngstrom Levy Dimensional Laboratory lies in South Industrial Reach, on the map of Greater Chicago.",
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nAngstrom Levy's lab is hard to find because it shifts position across dimensions. The Mauler Twins helped build the first equipment before an accident fused Levy's mind with countless versions of himself. His rift is the one crossing to other versions of this world, and he uses it to drag through variants of Invincible (Mark Grayson).\n\n## SECRET\nThe Levy Lab Containment Ring holds a captured variant of Invincible (Mark Grayson) from another version of this world. The clue: the Dimensional Scanner Array logs show a living signature in the ring.\n\n## PEOPLE\n- Main Chamber: Angstrom Levy, hostile and obsessed with Invincible.\n\n## HOOKS\n- A rift opens in the south side and someone walks out who looks exactly like a local hero.\n\n## REGIONAL MAP PLACEMENT\nAngstrom Levy Dimensional Laboratory lies in South Industrial Reach, on the map of Greater Chicago."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/fd40e513-1156-45c0-8945-398423f0af96.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 48
+      },
+      "VisualTags": {
+        "tags": [
           "main chamber",
           "dimensional scanner array",
           "containment ring",
           "generator level"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 48
-        },
-        "complexityType": "simple",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/fd40e513-1156-45c0-8945-398423f0af96.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Main Chamber": true,
-          "Generator Level": true,
-          "Levy Lab Containment Ring": true,
-          "Dimensional Scanner Array": true
-        }
+        ]
       },
-      "Order": {
-        "order": 245
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

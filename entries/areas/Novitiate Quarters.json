@@ -3,24 +3,32 @@
     "id": "Novitiate Quarters",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Choir Docks"
+      },
+      "Name": {
+        "name": "Novitiate Quarters"
+      },
+      "Description": {
+        "text": "Housing for crew drawn from recent converts, kept deliberately spartan. Zeal is considered a qualification and comfort a risk to it. Narrow cells line metal corridors under dim white light, each with a hard bed and a speaker playing the day's hymn. Possessions are limited to one box, and the box is inspected."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/ba435e19-3980-4b57-8a48-65ee519557db.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Tithe Landing",
           "Vestment Hall"
-        ],
-        "description": "Housing for crew drawn from recent converts, kept deliberately spartan. Zeal is considered a qualification and comfort a risk to it. Narrow cells line metal corridors under dim white light, each with a hard bed and a speaker playing the day's hymn. Possessions are limited to one box, and the box is inspected.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ba435e19-3980-4b57-8a48-65ee519557db.png"
-          }
-        },
-        "name": "Novitiate Quarters"
+        ]
       }
     }
   }

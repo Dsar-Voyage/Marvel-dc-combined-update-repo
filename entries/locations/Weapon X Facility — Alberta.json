@@ -3,19 +3,53 @@
     "id": "Weapon X Facility — Alberta",
     "components": {
       "Location": {
-        "x": -0.9,
-        "y": 0.1,
-        "name": "Weapon X Facility — Alberta",
-        "radius": 1,
-        "region": "Alberta Weapon X Wilderness",
-        "factions": [
-          "Weapon Plus",
-          "X-Force"
-        ],
-        "basicInfo": "A brutal covert enhancement site tied to weaponized bodies, invasive experimentation, memory damage, and the logic that people are easier to use if broken first. The facility is less a lab than a machine for converting suffering into military assets. Its visible life is shaped by clearance, containment, watchlists, compartmentalized records, custody routes, and chain-of-command pressure, especially around Perimeter Gate, Admin Block, Procedure Wing, Memory Lab, and 2 other keyed areas.\n\n## LAYOUT\nA facility built into rock and reading as terrain until close, with laboratory levels, holding, records storage, and access routes that assume nobody arrives by road in winter.\n\n## WHO IS HERE\nProgram personnel operating without acknowledgement, and whatever remains of previous subjects. A mutant strike team watches the approach.\n\n## ACCESS\nConcealed and defended. The wilderness is the outer perimeter and kills the unprepared first.\n\n## WHAT YOU CAN DO HERE\nRecover records that were mostly destroyed by people who were there. Free a subject. Encounter a memory that was altered and is now unreliable. Be noticed by the mutant watchers before the program notices you.",
+        "entryAreaId": "Perimeter Gate",
+        "parentRegion": "Alberta Weapon X Wilderness"
+      },
+      "Order": {
+        "order": 235
+      },
+      "Transform": {
+        "position": {
+          "x": -0.9,
+          "y": 0.1
+        }
+      },
+      "Name": {
+        "name": "Weapon X Facility — Alberta"
+      },
+      "Description": {
+        "text": "A brutal covert enhancement site tied to weaponized bodies, invasive experimentation, memory damage, and the logic that people are easier to use if broken first. The facility is less a lab than a machine for converting suffering into military assets. Its visible life is shaped by clearance, containment, watchlists, compartmentalized records, custody routes, and chain-of-command pressure, especially around Perimeter Gate, Admin Block, Procedure Wing, Memory Lab, and 2 other keyed areas.\n\n## LAYOUT\nA facility built into rock and reading as terrain until close, with laboratory levels, holding, records storage, and access routes that assume nobody arrives by road in winter.\n\n## WHO IS HERE\nProgram personnel operating without acknowledgement, and whatever remains of previous subjects. A mutant strike team watches the approach.\n\n## ACCESS\nConcealed and defended. The wilderness is the outer perimeter and kills the unprepared first.\n\n## WHAT YOU CAN DO HERE\nRecover records that were mostly destroyed by people who were there. Free a subject. Encounter a memory that was altered and is now unreliable. Be noticed by the mutant watchers before the program notices you."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nWeapon X survives by compartmentalizing guilt: every section is built so the people inside can pretend the worst happens somewhere else. Weapon Plus keeps a skeleton staff in the Admin Block, and Mister Sinister (Nathaniel Essex) has taken over the Memory Lab.\n\n## SECRET\nThe Memory Lab holds memory files of former subjects, including names they no longer remember, and one Holding Cell is still occupied. The clue: food deliveries for one person on a site that officially has no prisoners.\n\n## HOOKS\n- X-Force stops an outsider at the Perimeter Gate and demands an explanation.\n- Mister Sinister offers to return a stolen memory for a price.\n\n## REGIONAL MAP PLACEMENT\nWeapon X Facility — Alberta lies in Alberta Weapon X Wilderness, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nWeapon X survives by compartmentalizing guilt: every section is built so the people inside can pretend the worst happens somewhere else. Weapon Plus keeps a skeleton staff in the Admin Block, and Mister Sinister (Nathaniel Essex) has taken over the Memory Lab.\n\n## SECRET\nThe Memory Lab holds memory files of former subjects, including names they no longer remember, and one Holding Cell is still occupied. The clue: food deliveries for one person on a site that officially has no prisoners.\n\n## HOOKS\n- X-Force stops an outsider at the Perimeter Gate and demands an explanation.\n- Mister Sinister offers to return a stolen memory for a price.\n\n## REGIONAL MAP PLACEMENT\nWeapon X Facility — Alberta lies in Alberta Weapon X Wilderness, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/ee266768-521b-4d21-9708-b0bdf8ebe3bf.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 6,
+        "max": 50
+      },
+      "VisualTags": {
+        "tags": [
           "snowbound black site",
           "surgical steel",
           "searchlights",
@@ -24,36 +58,16 @@
           "armored vehicles",
           "memory-conditioning chamber",
           "remote mountain facility"
-        ],
-        "npcLevelRange": {
-          "min": 6,
-          "max": 50
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/ee266768-521b-4d21-9708-b0bdf8ebe3bf.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Perimeter Gate": true,
-          "Memory Lab": true,
-          "Admin Block": true,
-          "Vehicle Yard": true,
-          "Holding Cells": true,
-          "Procedure Wing": true
-        }
+        ]
       },
-      "Order": {
-        "order": 235
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Weapon Plus",
+          "X-Force"
+        ]
       }
     }
   }

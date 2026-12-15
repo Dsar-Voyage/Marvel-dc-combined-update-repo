@@ -3,24 +3,39 @@
     "id": "Sol Sector",
     "components": {
       "Region": {
-        "name": "Sol Sector",
-        "realm": "The Cosmos",
-        "x": 1,
-        "y": 3,
-        "basicInfo": "Brilliant white sunlight glares off a crowded orbital band of sapphire planetary glow, gray cratered rock on The Moon, and drifting satellite debris above Earth Orbit.",
-        "images": {
-          "map": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5a8af095-5150-4315-a0d8-2ffa76d1d3ed.jpg",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
+        "parentRealm": "The Cosmos",
+        "gridPosition": {
+          "x": 1,
+          "y": 3
+        }
+      },
+      "Order": {
+        "order": 336
+      },
+      "Name": {
+        "name": "Sol Sector"
+      },
+      "Description": {
+        "text": "Brilliant white sunlight glares off a crowded orbital band of sapphire planetary glow, gray cratered rock on The Moon, and drifting satellite debris above Earth Orbit."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "SceneImages": {
+        "map": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/5a8af095-5150-4315-a0d8-2ffa76d1d3ed.jpg",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
           }
-        },
-        "factions": [
+        }
+      },
+      "FactionPresence": {
+        "factionIds": [
           "Justice League",
           "S.W.O.R.D.",
           "S.H.I.E.L.D.",
@@ -29,11 +44,7 @@
           "New Gods",
           "Inhumans",
           "Reach"
-        ],
-        "initialKnown": true
-      },
-      "Order": {
-        "order": 336
+        ]
       }
     }
   }

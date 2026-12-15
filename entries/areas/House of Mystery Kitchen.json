@@ -3,25 +3,33 @@
     "id": "House of Mystery Kitchen",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "House of Mystery"
+      },
+      "Name": {
+        "name": "House of Mystery Kitchen"
+      },
+      "Description": {
+        "text": "A lived-in but unsettling domestic room of old cupboards, long conversations, and the strange comfort the house offers on its own terms. A scrubbed wooden table runs under a hanging lamp to a cast-iron stove, and a kettle whistles on it most hours. The green cupboards are chipped at the handles, and some open onto shelves nobody remembers putting up."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/45f2d23a-bc2a-4973-9537-c0951deeaa00.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "House of Mystery Entry Hall",
           "Parlor",
           "Basement Threshold"
-        ],
-        "description": "A lived-in but unsettling domestic room of old cupboards, long conversations, and the strange comfort the house offers on its own terms. A scrubbed wooden table runs under a hanging lamp to a cast-iron stove, and a kettle whistles on it most hours. The green cupboards are chipped at the handles, and some open onto shelves nobody remembers putting up.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/45f2d23a-bc2a-4973-9537-c0951deeaa00.png"
-          }
-        },
-        "name": "House of Mystery Kitchen"
+        ]
       }
     }
   }

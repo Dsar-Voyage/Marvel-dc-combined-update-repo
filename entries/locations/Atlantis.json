@@ -3,19 +3,53 @@
     "id": "Atlantis",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 25,
-        "name": "Atlantis",
-        "radius": 1,
-        "region": "Atlantic Undersea Kingdoms",
-        "factions": [
-          "Atlantean Kingdom",
-          "Xebel"
-        ],
-        "basicInfo": "A colossal undersea capital built from luminous stone, coral-grown architecture, pressure-resistant glass, ancient statues, kelp gardens, armored gates, and towers rising through blue-black ocean depth. Schools of fish, royal patrols, current-lit avenues, thermal vents, and distant surface debris emphasize that Atlantis is a living sovereign civilization rather than a submerged ruin.\n\n## LAYOUT\nA colossal undersea capital of luminous stone and coral-grown architecture, arranged around a royal core with residential and industrial districts radiating out. Pressure-resistant construction throughout. Currents are the transit system.\n\n## WHO IS HERE\nAtlantean citizens across a full social range, court officials, military, and surface envoys under permit. The city is a functioning capital rather than a wonder.\n\n## ACCESS\nRoyal permission and pressure tolerance. Approach is monitored and unauthorized descent is treated as incursion. Diplomatic access exists and is slow.\n\n## WHAT YOU CAN DO HERE\nConduct surface-undersea diplomacy. Access Atlantean archives and technology. Navigate a court with genuine factions. Discover that surface assumptions about Atlantean authority are wrong.",
+        "entryAreaId": "High Forum",
+        "parentRegion": "Atlantic Undersea Kingdoms"
+      },
+      "Order": {
+        "order": 23
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 25
+        }
+      },
+      "Name": {
+        "name": "Atlantis"
+      },
+      "Description": {
+        "text": "A colossal undersea capital built from luminous stone, coral-grown architecture, pressure-resistant glass, ancient statues, kelp gardens, armored gates, and towers rising through blue-black ocean depth. Schools of fish, royal patrols, current-lit avenues, thermal vents, and distant surface debris emphasize that Atlantis is a living sovereign civilization rather than a submerged ruin.\n\n## LAYOUT\nA colossal undersea capital of luminous stone and coral-grown architecture, arranged around a royal core with residential and industrial districts radiating out. Pressure-resistant construction throughout. Currents are the transit system.\n\n## WHO IS HERE\nAtlantean citizens across a full social range, court officials, military, and surface envoys under permit. The city is a functioning capital rather than a wonder.\n\n## ACCESS\nRoyal permission and pressure tolerance. Approach is monitored and unauthorized descent is treated as incursion. Diplomatic access exists and is slow.\n\n## WHAT YOU CAN DO HERE\nConduct surface-undersea diplomacy. Access Atlantean archives and technology. Navigate a court with genuine factions. Discover that surface assumptions about Atlantean authority are wrong."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nAquaman holds the throne. Court factions, military hawks, scholars, merchants, surface envoys and resentful districts all contest what survival requires, and many nobles treat his reign as a trial period. One misread gesture in the High Forum can become a policy shift. Atlantis remembers insult for centuries, but it also remembers who kept trade open and who honored terms.\n\n## POWER\nMera runs the Royal Palace day to day: guard rotations, the hydrokinetic wards, and who gets an audience. Namor (Namor McKenzie), an Atlantean royal who once held a crown of his own, keeps chambers in the palace and draws War Harbor officers who want a king with no surface ties. Ocean Master (Orm Marius) argues his claim in the High Forum by law and keeps a private line to the Legion of Doom.\n\n## SECRET\nA seabed collapse in the Ancient Ruins Quarter opened a sealed chamber of the first city. The Scholar Reefs archivists told only Ocean Master; their new survey charts show fresh silt where the old ones show solid floor.\n\n## PEOPLE\n- Royal Palace: Aquaman (Arthur Curry), Mera, Namor, palace guard and chamberlains.\n- High Forum: Ocean Master, noble delegates, succession clerks.\n- Grand Bazaar and Lower City: kelp farmers, current pilots, traders, and a fence who sells patrol schedules to Black Manta.\n- Embassy Reaches: surface envoys on slow permits, translators, minders.\n\n## HOOKS\n- A surface envoy carries forged Crown papers; who forged them matters more than the envoy.\n- Bazaar traders are paying in surface-made ammunition reloads.\n- A Namor loyalist at War Harbor asks a player to carry word that the officers are waiting.\n\n## REGIONAL MAP PLACEMENT\nAtlantis lies in Atlantic Undersea Kingdoms, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nAquaman holds the throne. Court factions, military hawks, scholars, merchants, surface envoys and resentful districts all contest what survival requires, and many nobles treat his reign as a trial period. One misread gesture in the High Forum can become a policy shift. Atlantis remembers insult for centuries, but it also remembers who kept trade open and who honored terms.\n\n## POWER\nMera runs the Royal Palace day to day: guard rotations, the hydrokinetic wards, and who gets an audience. Namor (Namor McKenzie), an Atlantean royal who once held a crown of his own, keeps chambers in the palace and draws War Harbor officers who want a king with no surface ties. Ocean Master (Orm Marius) argues his claim in the High Forum by law and keeps a private line to the Legion of Doom.\n\n## SECRET\nA seabed collapse in the Ancient Ruins Quarter opened a sealed chamber of the first city. The Scholar Reefs archivists told only Ocean Master; their new survey charts show fresh silt where the old ones show solid floor.\n\n## PEOPLE\n- Royal Palace: Aquaman (Arthur Curry), Mera, Namor, palace guard and chamberlains.\n- High Forum: Ocean Master, noble delegates, succession clerks.\n- Grand Bazaar and Lower City: kelp farmers, current pilots, traders, and a fence who sells patrol schedules to Black Manta.\n- Embassy Reaches: surface envoys on slow permits, translators, minders.\n\n## HOOKS\n- A surface envoy carries forged Crown papers; who forged them matters more than the envoy.\n- Bazaar traders are paying in surface-made ammunition reloads.\n- A Namor loyalist at War Harbor asks a player to carry word that the officers are waiting.\n\n## REGIONAL MAP PLACEMENT\nAtlantis lies in Atlantic Undersea Kingdoms, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/4569fde9-3084-4c8b-98de-8371232158be.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 6,
+        "max": 49
+      },
+      "VisualTags": {
+        "tags": [
           "coral spires",
           "blue bioluminescence",
           "royal domes",
@@ -24,38 +58,16 @@
           "living stone",
           "sea banners",
           "ancient submerged ruins"
-        ],
-        "npcLevelRange": {
-          "min": 6,
-          "max": 49
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/4569fde9-3084-4c8b-98de-8371232158be.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "High Forum": true,
-          "Lower City": true,
-          "War Harbor": true,
-          "Grand Bazaar": true,
-          "Royal Palace": true,
-          "Scholar Reefs": true,
-          "Embassy Reaches": true,
-          "Ancient Ruins Quarter": true
-        }
+        ]
       },
-      "Order": {
-        "order": 23
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Atlantean Kingdom",
+          "Xebel"
+        ]
       }
     }
   }

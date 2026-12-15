@@ -3,25 +3,33 @@
     "id": "Medical Lockdown",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "The Raft"
+      },
+      "Name": {
+        "name": "Medical Lockdown"
+      },
+      "Description": {
+        "text": "A restricted care and containment section used for unstable biology, severe injuries and dangerous post-capture stabilization. Treatment bays sit behind sealed glass with their own airlocks, each bed fitted with restraint points. The light is surgical white and the monitors keep up a soft, overlapping beep. Orderlies gown up twice before going in."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/59fc832b-eb7e-4c58-9944-c5d5877ca95b.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Cell Ring A",
           "Cell Ring B",
           "Transfer Hangar"
-        ],
-        "description": "A restricted care and containment section used for unstable biology, severe injuries and dangerous post-capture stabilization. Treatment bays sit behind sealed glass with their own airlocks, each bed fitted with restraint points. The light is surgical white and the monitors keep up a soft, overlapping beep. Orderlies gown up twice before going in.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/59fc832b-eb7e-4c58-9944-c5d5877ca95b.png"
-          }
-        },
-        "name": "Medical Lockdown"
+        ]
       }
     }
   }

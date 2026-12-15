@@ -3,18 +3,53 @@
     "id": "Xandar Prime",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Xandar Prime",
-        "radius": 1,
-        "region": "Xandar Prime Metropolis",
-        "factions": [
-          "Nova Corps"
-        ],
-        "basicInfo": "The shining civic heart of Xandar, where law, public confidence, and planetary administration are built into the skyline. Xandar has been destroyed and rebuilt more than once, and the city carries that openly — reconstruction is visible everywhere, and the confidence is a decision rather than an assumption.\n\n## LAYOUT\nA Nova forum where Corps business is conducted publicly on principle, a Worldmind sanctum interface chamber, a corps muster yard with posted washout rates, and a reconstruction district left deliberately unfinished.\n\n## WHO IS HERE\nNova Centurions, Worldmind technicians, recruits training visibly, and reconstruction crews who work here by choice and will tell visitors what used to stand.\n\n## ACCESS\nOpen civic access; the Worldmind sanctum requires authorization.\n\n## WHAT YOU CAN DO HERE\nAttend a public hearing you have no part in. Interface with the Worldmind. Watch a washout. Talk to a survivor in the reconstruction district and hear the unedited version.",
+        "entryAreaId": "Nova Forum",
+        "parentRegion": "Xandar Prime Metropolis"
+      },
+      "Order": {
+        "order": 112
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Xandar Prime"
+      },
+      "Description": {
+        "text": "The shining civic heart of Xandar, where law, public confidence, and planetary administration are built into the skyline. Xandar has been destroyed and rebuilt more than once, and the city carries that openly — reconstruction is visible everywhere, and the confidence is a decision rather than an assumption.\n\n## LAYOUT\nA Nova forum where Corps business is conducted publicly on principle, a Worldmind sanctum interface chamber, a corps muster yard with posted washout rates, and a reconstruction district left deliberately unfinished.\n\n## WHO IS HERE\nNova Centurions, Worldmind technicians, recruits training visibly, and reconstruction crews who work here by choice and will tell visitors what used to stand.\n\n## ACCESS\nOpen civic access; the Worldmind sanctum requires authorization.\n\n## WHAT YOU CAN DO HERE\nAttend a public hearing you have no part in. Interface with the Worldmind. Watch a washout. Talk to a survivor in the reconstruction district and hear the unedited version."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nXandar Prime's order is hard maintained. It must look stable, because too many nearby worlds depend on that image not cracking. Everything is done in public on principle, so whatever a party does here enters the record.\n\n## SECRET\nA memorial block in the Reconstruction District covers a sealed bunker from the last fall. The survivors' records inside were never claimed; a reconstruction crew chief knows the access hatch and has kept quiet out of grief.\n\n## PEOPLE\nNova Forum: civic councilors and citizens who attend hearings they have no part in. Worldmind Sanctum: interface technicians. Corps Muster Yard: recruits under the posted washout rates. Civic Archive: an archivist who resents the one sealed record in her care.\n\n## HOOKS\n- Paperwork in the Civic Archive hides a real problem: the overdraw hearing was sealed by the Corps, not the council.\n- A patrol call interrupts a public hearing just as a witness starts to speak.\n\n## REGIONAL MAP PLACEMENT\nXandar Prime lies in Xandar Prime Metropolis, on the map of Xandar.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nXandar Prime's order is hard maintained. It must look stable, because too many nearby worlds depend on that image not cracking. Everything is done in public on principle, so whatever a party does here enters the record.\n\n## SECRET\nA memorial block in the Reconstruction District covers a sealed bunker from the last fall. The survivors' records inside were never claimed; a reconstruction crew chief knows the access hatch and has kept quiet out of grief.\n\n## PEOPLE\nNova Forum: civic councilors and citizens who attend hearings they have no part in. Worldmind Sanctum: interface technicians. Corps Muster Yard: recruits under the posted washout rates. Civic Archive: an archivist who resents the one sealed record in her care.\n\n## HOOKS\n- Paperwork in the Civic Archive hides a real problem: the overdraw hearing was sealed by the Corps, not the council.\n- A patrol call interrupts a public hearing just as a witness starts to speak.\n\n## REGIONAL MAP PLACEMENT\nXandar Prime lies in Xandar Prime Metropolis, on the map of Xandar."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/36930a0d-5882-46eb-834c-245717a2734f.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 45
+      },
+      "VisualTags": {
+        "tags": [
           "sleek capital",
           "nova banners",
           "planetary forums",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 45
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/36930a0d-5882-46eb-834c-245717a2734f.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Nova Forum": true,
-          "Worldmind Sanctum": true,
-          "Corps Muster Yard": true,
-          "Reconstruction District": true,
-          "Civic Archive": true,
-          "Memorial Plaza": true
-        }
+        ]
       },
-      "Order": {
-        "order": 112
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Nova Corps"
+        ]
       }
     }
   }

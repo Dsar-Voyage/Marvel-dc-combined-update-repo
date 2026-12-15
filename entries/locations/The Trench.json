@@ -3,16 +3,53 @@
     "id": "The Trench",
     "components": {
       "Location": {
-        "x": 25,
-        "y": -25,
-        "name": "The Trench",
-        "radius": 1,
-        "region": "Atlantic Undersea Kingdoms",
-        "factions": [],
-        "basicInfo": "A brutal undersea abyss of crushing pressure, hostile currents, feral swarms, and territorial horror lurking below the cleaner politics of the known oceanic realms. The Trench is not a civilization in the ordinary sense. It is a predatory ecological threat that the rest of the sea learns to route around or contain.\n\n## LAYOUT\nA crushing abyss of hostile currents, absolute dark, and territorial hunting grounds. There is no architecture and no negotiation. Depth here exceeds what most equipment tolerates.\n\n## WHO IS HERE\nTrench populations, which are a species rather than a polity. Nothing else survives here without deliberate preparation.\n\n## ACCESS\nExtreme pressure tolerance or specialized equipment, plus a reason worth the risk. There is nothing to negotiate with.\n\n## WHAT YOU CAN DO HERE\nSurvive. Recover something lost to the depth. Discover the Trench's territorial logic. Learn that Atlantis regards this as a border problem rather than a wilderness.",
+        "entryAreaId": "Rift Maw",
+        "parentRegion": "Atlantic Undersea Kingdoms"
+      },
+      "Order": {
+        "order": 60
+      },
+      "Transform": {
+        "position": {
+          "x": 25,
+          "y": -25
+        }
+      },
+      "Name": {
+        "name": "The Trench"
+      },
+      "Description": {
+        "text": "A brutal undersea abyss of crushing pressure, hostile currents, feral swarms, and territorial horror lurking below the cleaner politics of the known oceanic realms. The Trench is not a civilization in the ordinary sense. It is a predatory ecological threat that the rest of the sea learns to route around or contain.\n\n## LAYOUT\nA crushing abyss of hostile currents, absolute dark, and territorial hunting grounds. There is no architecture and no negotiation. Depth here exceeds what most equipment tolerates.\n\n## WHO IS HERE\nTrench populations, which are a species rather than a polity. Nothing else survives here without deliberate preparation.\n\n## ACCESS\nExtreme pressure tolerance or specialized equipment, plus a reason worth the risk. There is nothing to negotiate with.\n\n## WHAT YOU CAN DO HERE\nSurvive. Recover something lost to the depth. Discover the Trench's territorial logic. Learn that Atlantis regards this as a border problem rather than a wilderness."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Trench is a species, not a polity: pack-hunting abyssal creatures that breed on the Spawning Shelf and hunt upslope when food runs short. Atlantis treats it as a border it holds, not a wilderness it explores. This season the Nest Caverns are crowded, and the swarms are testing the Feeding Pass toward inhabited depth.\n\n## SECRET\nThe swarms are moving because something below the Deep Fissure is driving them out. Pressure-crushed Atlantean patrol armor on the Bone Shelf has claw marks too large for any known Trench hunter.\n\n## PEOPLE\nNo one lives here. A player may meet an Atlantean border patrol at the Rift Maw, a Xebellian salvage crew working the Bone Shelf without permission, or surface researchers whose permit ended at a depth they passed hours ago.\n\n## HOOKS\n- A patrol stopped reporting at the Feeding Pass.\n- A salvage crew offers a share of something they found on the Bone Shelf if a player escorts them out.\n\n## REGIONAL MAP PLACEMENT\nThe Trench lies in Atlantic Undersea Kingdoms, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Trench is a species, not a polity: pack-hunting abyssal creatures that breed on the Spawning Shelf and hunt upslope when food runs short. Atlantis treats it as a border it holds, not a wilderness it explores. This season the Nest Caverns are crowded, and the swarms are testing the Feeding Pass toward inhabited depth.\n\n## SECRET\nThe swarms are moving because something below the Deep Fissure is driving them out. Pressure-crushed Atlantean patrol armor on the Bone Shelf has claw marks too large for any known Trench hunter.\n\n## PEOPLE\nNo one lives here. A player may meet an Atlantean border patrol at the Rift Maw, a Xebellian salvage crew working the Bone Shelf without permission, or surface researchers whose permit ended at a depth they passed hours ago.\n\n## HOOKS\n- A patrol stopped reporting at the Feeding Pass.\n- A salvage crew offers a share of something they found on the Bone Shelf if a player escorts them out.\n\n## REGIONAL MAP PLACEMENT\nThe Trench lies in Atlantic Undersea Kingdoms, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/48f0501c-0038-4c3b-be0c-148a770b9b36.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 6,
+        "max": 48
+      },
+      "VisualTags": {
+        "tags": [
           "abyss trench",
           "black water",
           "jagged undersea rock",
@@ -21,36 +58,10 @@
           "deep fissure",
           "crushing pressure darkness",
           "feral ocean horror"
-        ],
-        "npcLevelRange": {
-          "min": 6,
-          "max": 48
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/48f0501c-0038-4c3b-be0c-148a770b9b36.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Rift Maw": true,
-          "Bone Shelf": true,
-          "Deep Fissure": true,
-          "Feeding Pass": true,
-          "Nest Caverns": true,
-          "Spawning Shelf": true
-        }
+        ]
       },
-      "Order": {
-        "order": 60
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

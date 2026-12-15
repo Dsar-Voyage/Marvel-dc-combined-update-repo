@@ -3,25 +3,33 @@
     "id": "Hall of Justice Operations Floor",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Hall of Justice"
+      },
+      "Name": {
+        "name": "Hall of Justice Operations Floor"
+      },
+      "Description": {
+        "text": "A secure tactical level of communications stations, live feeds, crisis mapping and coordinated field command. Curved rows of consoles face a wall map of the world dotted with incident markers, and the screens give the room a steady blue light. Coordinators and liaison officers from several agencies work side by side in headsets, relaying calls in clipped voices. League members pass through between assignments to read the board. Escorted guests come in through one security door and stand behind a yellow line."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/a12c89f6-f5c9-4fc6-9d4f-b5c2ba9dd174.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Grand Atrium",
           "Secure Hangar",
           "Medical Response Wing"
-        ],
-        "description": "A secure tactical level of communications stations, live feeds, crisis mapping and coordinated field command. Curved rows of consoles face a wall map of the world dotted with incident markers, and the screens give the room a steady blue light. Coordinators and liaison officers from several agencies work side by side in headsets, relaying calls in clipped voices. League members pass through between assignments to read the board. Escorted guests come in through one security door and stand behind a yellow line.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/a12c89f6-f5c9-4fc6-9d4f-b5c2ba9dd174.png"
-          }
-        },
-        "name": "Hall of Justice Operations Floor"
+        ]
       }
     }
   }

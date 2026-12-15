@@ -3,16 +3,53 @@
     "id": "Dominion Command World",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 22,
-        "name": "Dominion Command World",
-        "radius": 1,
-        "region": "Dominion Space",
-        "factions": [],
-        "basicInfo": "A hard-edged command planet built around centralized rule, fleet logistics, and intimidating order. The Dominators sort every living thing into a caste and consider the sorting scientific. Nothing here is decorative, including the parts that look like decoration.\n\n## LAYOUT\nA fleet coordination deck tracking movements across occupied space, a compliance bureau processing quotas and dissent as paperwork, a caste registry confirming rank by physiology, and deployment yards with published schedules.\n\n## WHO IS HERE\nOfficers replaced without ceremony when they fail, compliance administrators who are polite and thorough, and registry staff whose readings have never been successfully contested.\n\n## ACCESS\nDominion documentation. Every movement is on an assigned lane.\n\n## WHAT YOU CAN DO HERE\nRead deployment schedules that subject worlds are meant to read. Contest a caste reading. Access compliance records. Discover the bureau is more frightening than the fleet.",
+        "entryAreaId": "Fleet Coordination Deck",
+        "parentRegion": "Dominion Space"
+      },
+      "Order": {
+        "order": 211
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 22
+        }
+      },
+      "Name": {
+        "name": "Dominion Command World"
+      },
+      "Description": {
+        "text": "A hard-edged command planet built around centralized rule, fleet logistics, and intimidating order. The Dominators sort every living thing into a caste and consider the sorting scientific. Nothing here is decorative, including the parts that look like decoration.\n\n## LAYOUT\nA fleet coordination deck tracking movements across occupied space, a compliance bureau processing quotas and dissent as paperwork, a caste registry confirming rank by physiology, and deployment yards with published schedules.\n\n## WHO IS HERE\nOfficers replaced without ceremony when they fail, compliance administrators who are polite and thorough, and registry staff whose readings have never been successfully contested.\n\n## ACCESS\nDominion documentation. Every movement is on an assigned lane.\n\n## WHAT YOU CAN DO HERE\nRead deployment schedules that subject worlds are meant to read. Contest a caste reading. Access compliance records. Discover the bureau is more frightening than the fleet."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Compliance Bureau runs the sphere as paperwork. Officers are replaced without ceremony, and the Broadcast Bureau writes subject-world news before it happens.\n\n## SECRET\nThe Caste Registry holds an altered reading that keeps a high-caste officer in rank. The technician who altered it kept the original as insurance and will trade it for safe passage.\n\n## PEOPLE\nCompliance Bureau: administrators who are polite, thorough, and never in a hurry. Fleet Coordination Deck: officers tracking movements across occupied space. Caste Registry: registry staff. Officer Housing: families who know a reading can change.\n\n## HOOKS\n- A Broadcast Bureau script describes an uprising on a world the party is about to visit.\n\n## REGIONAL MAP PLACEMENT\nDominion Command World lies in Dominion Space, on the star map of the Cosmos.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Compliance Bureau runs the sphere as paperwork. Officers are replaced without ceremony, and the Broadcast Bureau writes subject-world news before it happens.\n\n## SECRET\nThe Caste Registry holds an altered reading that keeps a high-caste officer in rank. The technician who altered it kept the original as insurance and will trade it for safe passage.\n\n## PEOPLE\nCompliance Bureau: administrators who are polite, thorough, and never in a hurry. Fleet Coordination Deck: officers tracking movements across occupied space. Caste Registry: registry staff. Officer Housing: families who know a reading can change.\n\n## HOOKS\n- A Broadcast Bureau script describes an uprising on a world the party is about to visit.\n\n## REGIONAL MAP PLACEMENT\nDominion Command World lies in Dominion Space, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/c28b640b-c98e-41f2-b344-e9cb6fb3bf3e.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 48
+      },
+      "VisualTags": {
+        "tags": [
           "command world",
           "war plazas",
           "fleet towers",
@@ -22,36 +59,10 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 48
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/c28b640b-c98e-41f2-b344-e9cb6fb3bf3e.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Fleet Coordination Deck": true,
-          "Compliance Bureau": true,
-          "Caste Registry": true,
-          "Deployment Yards": true,
-          "Broadcast Bureau": true,
-          "Officer Housing": true
-        }
+        ]
       },
-      "Order": {
-        "order": 211
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

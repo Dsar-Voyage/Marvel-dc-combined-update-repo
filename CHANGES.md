@@ -5,6 +5,20 @@ Each published update lists the sections and entries it changed, so you can copy
 
 ---
 
+## 12.14 (v39 layout) — same content, Voyage's new format (2026-12-15)
+
+Voyage moved production to engine v39 on 2026-12-15 and converted every world and save to it. This re-cut of 12.14
+holds exactly the published 12.14 world, read back from Voyage after that conversion, so the files match what a v39
+save looks like. Nothing in the story, rules, triggers, traits or quests changed.
+Machine list: [`releases/12.14-v39.changes.md`](releases/12.14-v39.changes.md).
+
+**What changed and why**
+- **Layout only**: places (`realms`, `regions`, `locations`, `areas`), `worldLore`, `skills`, `factions`,
+  `narrativeEvents`, `traitCategories`, `worldVoices` and `resources` now keep their name and text in shared `Name` and
+  `Description` components, and places carry their map data (`Place`, `Transform`, `PlacePaths` ...) the way v39 does.
+- **Old saves**: Voyage converted your save already, so it keeps working. When you copy entries from this repository
+  from now on, use these v39 files, not the 12.14 ones from before.
+
 ## 12.14 — One Step at a Time (2026-12-14)
 
 The narrator lets you call the plays in a getaway, and the base quest starts when you say you want a base.

@@ -3,16 +3,53 @@
     "id": "Conversion Fields",
     "components": {
       "Location": {
-        "x": 19.1,
-        "y": -11,
-        "name": "Conversion Fields",
-        "radius": 1,
-        "region": "Phalanx Network",
-        "factions": [],
-        "basicInfo": "A sprawling growth-and-processing zone where captured matter, life, and technology are remade into Phalanx-compatible form. Its visible life is shaped by assimilation logic, infection paths, machine liturgy, network pressure, corrupted maintenance, and the loss of individual agency, especially around Arrival Yard, Forge Line, Command Platform, Slag Works.\n\n## LAYOUT\nRows of assimilation pods, metal growth beds where the technarch spreads across terrain as a crop, a selection yard sorting captured populations by usefulness, and transmode vats the Phalanx built and therefore trusts.\n\n## WHO IS HERE\nAssimilated voices, intake handlers, and captured populations awaiting sorting. Nothing here is hostile in manner.\n\n## ACCESS\nOpen. The network does not experience arrival as intrusion. Leaving is the difficult part.\n\n## WHAT YOU CAN DO HERE\nExtract someone before intake. Sample the transmode virus at extraordinary risk. Witness a sorting. Discover that what was here before is still structurally present under the growth beds.",
+        "entryAreaId": "Assimilation Pods",
+        "parentRegion": "Phalanx Network"
+      },
+      "Order": {
+        "order": 171
+      },
+      "Transform": {
+        "position": {
+          "x": 19.1,
+          "y": -11
+        }
+      },
+      "Name": {
+        "name": "Conversion Fields"
+      },
+      "Description": {
+        "text": "A sprawling growth-and-processing zone where captured matter, life, and technology are remade into Phalanx-compatible form. Its visible life is shaped by assimilation logic, infection paths, machine liturgy, network pressure, corrupted maintenance, and the loss of individual agency, especially around Arrival Yard, Forge Line, Command Platform, Slag Works.\n\n## LAYOUT\nRows of assimilation pods, metal growth beds where the technarch spreads across terrain as a crop, a selection yard sorting captured populations by usefulness, and transmode vats the Phalanx built and therefore trusts.\n\n## WHO IS HERE\nAssimilated voices, intake handlers, and captured populations awaiting sorting. Nothing here is hostile in manner.\n\n## ACCESS\nOpen. The network does not experience arrival as intrusion. Leaving is the difficult part.\n\n## WHAT YOU CAN DO HERE\nExtract someone before intake. Sample the transmode virus at extraordinary risk. Witness a sorting. Discover that what was here before is still structurally present under the growth beds."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Phalanx grows here as a crop. Captured populations are sorted in the Selection Yard and moved to the Assimilation Pods, calmly and without malice.\n\n## SECRET\nThe Transmode Vats hold a sealed casing of virus prepared for Bastion. The casing is Phalanx-made, so it carries the network wherever it is taken.\n\n## PEOPLE\nSelection Yard: intake handlers who speak in the plural. Holding Enclosures: a holdout group that survives by moving every hour. Assimilation Pods: the recently welcomed.\n\n## HOOKS\n- The holdouts offer to show a party the network's blind intervals in return for a ride out.\n\n## REGIONAL MAP PLACEMENT\nConversion Fields lies in Phalanx Network, on the star map of the Cosmos.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Phalanx grows here as a crop. Captured populations are sorted in the Selection Yard and moved to the Assimilation Pods, calmly and without malice.\n\n## SECRET\nThe Transmode Vats hold a sealed casing of virus prepared for Bastion. The casing is Phalanx-made, so it carries the network wherever it is taken.\n\n## PEOPLE\nSelection Yard: intake handlers who speak in the plural. Holding Enclosures: a holdout group that survives by moving every hour. Assimilation Pods: the recently welcomed.\n\n## HOOKS\n- The holdouts offer to show a party the network's blind intervals in return for a ride out.\n\n## REGIONAL MAP PLACEMENT\nConversion Fields lies in Phalanx Network, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/ab73fd90-a8a9-4851-b04d-13608eadba21.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 10,
+        "max": 54
+      },
+      "VisualTags": {
+        "tags": [
           "conversion fields",
           "metal growths",
           "assimilation pods",
@@ -22,36 +59,10 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 10,
-          "max": 54
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/ab73fd90-a8a9-4851-b04d-13608eadba21.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Assimilation Pods": true,
-          "Metal Growth Beds": true,
-          "Selection Yard": true,
-          "Transmode Vats": true,
-          "Holding Enclosures": true,
-          "Residue Beds": true
-        }
+        ]
       },
-      "Order": {
-        "order": 171
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

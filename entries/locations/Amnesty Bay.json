@@ -3,19 +3,53 @@
     "id": "Amnesty Bay",
     "components": {
       "Location": {
-        "x": -8,
-        "y": 8,
-        "name": "Amnesty Bay",
-        "radius": 1,
-        "region": "New England and Northeastern Academies",
-        "factions": [
-          "Atlantean Kingdom",
-          "Xebel"
-        ],
-        "basicInfo": "A rugged coastal town of fishing boats, storm damage, sea walls, old docks, and a population used to living beside waters that feel deeper and stranger than they should. Amnesty Bay is small by comparison to the great metropolises, but it carries unusual weight because it sits at the unstable edge between ordinary coastal life and the undersea world.\n\n## LAYOUT\nA working coastal town of fishing docks, sea walls, and houses built to take weather. The lighthouse is a landmark and a functioning one. Storm damage is repaired rather than prevented, repeatedly.\n\n## WHO IS HERE\nFishing families, dock workers, and a small permanent population who know each other's boats. Outsiders are identified immediately and treated civilly. Nobody here is surprised by the sea producing something unusual.\n\n## ACCESS\nFully open by road and water. Local standing comes from having been here through a winter, and cannot be shortcut.\n\n## WHAT YOU CAN DO HERE\nReach Atlantis through people who have dealt with it. Find someone who saw something offshore and will only tell a neighbor. Weather a storm. Use the town as a quiet base — it works until somebody asks the harbormaster.\n\n## PRESSURE\nThe sea produces things and nobody here is surprised by that. Local standing comes from having been here through a winter and cannot be shortcut.\n\n## ORDINARY LIFE\nFishing boats out before dawn, a bar by the harbor, a diner where the regulars have a table, and a lighthouse that is a landmark and a working one. Storm damage is repaired rather than prevented, repeatedly, and everyone helps. Kids swim off the rocks in summer. The town is small, weathered, and genuinely warm to anyone who stays. A character can work a boat, tend the bar, or fix engines and be part of this place within a season.",
+        "entryAreaId": "Main Wharf",
+        "parentRegion": "New England and Northeastern Academies"
+      },
+      "Order": {
+        "order": 65
+      },
+      "Transform": {
+        "position": {
+          "x": -8,
+          "y": 8
+        }
+      },
+      "Name": {
+        "name": "Amnesty Bay"
+      },
+      "Description": {
+        "text": "A rugged coastal town of fishing boats, storm damage, sea walls, old docks, and a population used to living beside waters that feel deeper and stranger than they should. Amnesty Bay is small by comparison to the great metropolises, but it carries unusual weight because it sits at the unstable edge between ordinary coastal life and the undersea world.\n\n## LAYOUT\nA working coastal town of fishing docks, sea walls, and houses built to take weather. The lighthouse is a landmark and a functioning one. Storm damage is repaired rather than prevented, repeatedly.\n\n## WHO IS HERE\nFishing families, dock workers, and a small permanent population who know each other's boats. Outsiders are identified immediately and treated civilly. Nobody here is surprised by the sea producing something unusual.\n\n## ACCESS\nFully open by road and water. Local standing comes from having been here through a winter, and cannot be shortcut.\n\n## WHAT YOU CAN DO HERE\nReach Atlantis through people who have dealt with it. Find someone who saw something offshore and will only tell a neighbor. Weather a storm. Use the town as a quiet base — it works until somebody asks the harbormaster.\n\n## PRESSURE\nThe sea produces things and nobody here is surprised by that. Local standing comes from having been here through a winter and cannot be shortcut.\n\n## ORDINARY LIFE\nFishing boats out before dawn, a bar by the harbor, a diner where the regulars have a table, and a lighthouse that is a landmark and a working one. Storm damage is repaired rather than prevented, repeatedly, and everyone helps. Kids swim off the rocks in summer. The town is small, weathered, and genuinely warm to anyone who stays. A character can work a boat, tend the bar, or fix engines and be part of this place within a season."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nAmnesty Bay survives by treating the sea as weather and work. In truth it sits close to older sovereignties: the town is Aquaman's childhood home, the lighthouse keeper's family has always had a line to Atlantis, and fishermen leave certain coves alone without being told why. Mera visits under a plain coat and is known at the Harbor Street diner.\n\n## SECRET\nXebel scouts sent by Nereus land at Amnesty Bay Breakwater Point at night and buy fuel, charts and explosives from a fisherman who is paid in old gold coins. Nereus is preparing a strike on Atlantean interests from the surface side, where Atlantis does not watch. The clue is a gold coin stamped with a trident in the Main Wharf bar's tip jar.\n\n## HOOKS\n- A fishing boat comes back with an empty deck and a crew who will not say what pulled the nets.\n- The harbormaster asks a newcomer to help with a storm, and the storm is not natural.\n\n## REGIONAL MAP PLACEMENT\nAmnesty Bay lies in New England and Northeastern Academies, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nAmnesty Bay survives by treating the sea as weather and work. In truth it sits close to older sovereignties: the town is Aquaman's childhood home, the lighthouse keeper's family has always had a line to Atlantis, and fishermen leave certain coves alone without being told why. Mera visits under a plain coat and is known at the Harbor Street diner.\n\n## SECRET\nXebel scouts sent by Nereus land at Amnesty Bay Breakwater Point at night and buy fuel, charts and explosives from a fisherman who is paid in old gold coins. Nereus is preparing a strike on Atlantean interests from the surface side, where Atlantis does not watch. The clue is a gold coin stamped with a trident in the Main Wharf bar's tip jar.\n\n## HOOKS\n- A fishing boat comes back with an empty deck and a crew who will not say what pulled the nets.\n- The harbormaster asks a newcomer to help with a storm, and the storm is not natural.\n\n## REGIONAL MAP PLACEMENT\nAmnesty Bay lies in New England and Northeastern Academies, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/91d9c360-0137-4608-b46a-eb982b2de663.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 41
+      },
+      "VisualTags": {
+        "tags": [
           "storm coastline",
           "fishing docks",
           "sea walls",
@@ -24,36 +58,16 @@
           "rough taverns",
           "harsh surf",
           "gray atlantic horizon"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 41
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/91d9c360-0137-4608-b46a-eb982b2de663.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Main Wharf": true,
-          "Cliff Houses": true,
-          "Harbor Street": true,
-          "Town Hall Rise": true,
-          "Amnesty Bay Old Town Blocks": true,
-          "Amnesty Bay Breakwater Point": true
-        }
+        ]
       },
-      "Order": {
-        "order": 65
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Xebel",
+          "Atlantean Kingdom"
+        ]
       }
     }
   }

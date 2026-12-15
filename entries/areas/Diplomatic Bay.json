@@ -3,25 +3,33 @@
     "id": "Diplomatic Bay",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "The Peak"
+      },
+      "Name": {
+        "name": "Diplomatic Bay"
+      },
+      "Description": {
+        "text": "A guarded reception zone for alien envoys, classified briefings and the fragile business of off-world contact. The room is deliberately plain: a round table, adjustable seats and controls for gravity, light and air mix. Translators listen on headsets behind a glass partition. Guards stand at the doors, and the furniture is bolted down."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/6e5ce017-9138-4223-985c-efe699596aab.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Observation Command",
           "Operations Spine",
           "Peak Medical Isolation"
-        ],
-        "description": "A guarded reception zone for alien envoys, classified briefings and the fragile business of off-world contact. The room is deliberately plain: a round table, adjustable seats and controls for gravity, light and air mix. Translators listen on headsets behind a glass partition. Guards stand at the doors, and the furniture is bolted down.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/6e5ce017-9138-4223-985c-efe699596aab.png"
-          }
-        },
-        "name": "Diplomatic Bay"
+        ]
       }
     }
   }

@@ -3,18 +3,53 @@
     "id": "Nth Metal Foundries",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Nth Metal Foundries",
-        "radius": 1,
-        "region": "Foundry Canyons",
-        "factions": [
-          "Thanagarian Empire"
-        ],
-        "basicInfo": "A critical industrial zone of rare material processing, weapons work, and strategic military production. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Arrival Yard, Forge Line, Command Platform, Slag Works.\n\n## LAYOUT\nSecured alloy vaults inventoried against theft that would constitute war, sparking furnaces hot enough to work a metal that resists gravity, a wing fitting hall matching harnesses to individual officers, and a general war industry floor.\n\n## WHO IS HERE\nForge crews who are decorated and short-lived, fitters, inventory officers, and production staff running at wartime tempo.\n\n## ACCESS\nMilitary clearance. The inventory is the state's strategic center.\n\n## WHAT YOU CAN DO HERE\nHave a harness fitted for a career. Steal alloy and start a war. Sabotage the war industry floor. Learn why the forge crews are decorated.",
+        "entryAreaId": "Ore Receiving",
+        "parentRegion": "Foundry Canyons"
+      },
+      "Order": {
+        "order": 195
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Nth Metal Foundries"
+      },
+      "Description": {
+        "text": "A critical industrial zone of rare material processing, weapons work, and strategic military production. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Arrival Yard, Forge Line, Command Platform, Slag Works.\n\n## LAYOUT\nSecured alloy vaults inventoried against theft that would constitute war, sparking furnaces hot enough to work a metal that resists gravity, a wing fitting hall matching harnesses to individual officers, and a general war industry floor.\n\n## WHO IS HERE\nForge crews who are decorated and short-lived, fitters, inventory officers, and production staff running at wartime tempo.\n\n## ACCESS\nMilitary clearance. The inventory is the state's strategic center.\n\n## WHAT YOU CAN DO HERE\nHave a harness fitted for a career. Steal alloy and start a war. Sabotage the war industry floor. Learn why the forge crews are decorated."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe foundries process all of Thanagar's Nth metal at wartime tempo. Forge crews are decorated because the work shortens their lives. Inventory officers count everything.\n\n## SECRET\nSkimmed metal leaves through Scrap Reclamation, hidden in scrap loads bound for an off-world buyer. The loads weigh more than their manifests say, and one forge worker has noticed.\n\n## PEOPLE\n- Sparking Furnaces: forge crews.\n- Wing Fitting Hall: fitters matching harnesses to officers.\n- Alloy Vaults: inventory officers.\n- Ore Receiving and Scrap Reclamation: wingless crews.\n\n## HOOKS\n- A forge worker asks a visitor to weigh a scrap load before it ships.\n- A harness fitting goes wrong and the fitter is blamed.\n\n## REGIONAL MAP PLACEMENT\nNth Metal Foundries lies in Foundry Canyons, on the map of Thanagar.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe foundries process all of Thanagar's Nth metal at wartime tempo. Forge crews are decorated because the work shortens their lives. Inventory officers count everything.\n\n## SECRET\nSkimmed metal leaves through Scrap Reclamation, hidden in scrap loads bound for an off-world buyer. The loads weigh more than their manifests say, and one forge worker has noticed.\n\n## PEOPLE\n- Sparking Furnaces: forge crews.\n- Wing Fitting Hall: fitters matching harnesses to officers.\n- Alloy Vaults: inventory officers.\n- Ore Receiving and Scrap Reclamation: wingless crews.\n\n## HOOKS\n- A forge worker asks a visitor to weigh a scrap load before it ships.\n- A harness fitting goes wrong and the fitter is blamed.\n\n## REGIONAL MAP PLACEMENT\nNth Metal Foundries lies in Foundry Canyons, on the map of Thanagar."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/982873c9-f277-4358-b535-27144b99955c.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 45
+      },
+      "VisualTags": {
+        "tags": [
           "nth metal forges",
           "sparking furnaces",
           "alloy vaults",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 45
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/982873c9-f277-4358-b535-27144b99955c.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Ore Receiving": true,
-          "Alloy Vaults": true,
-          "Sparking Furnaces": true,
-          "Wing Fitting Hall": true,
-          "War Industry Floor": true,
-          "Scrap Reclamation": true
-        }
+        ]
       },
-      "Order": {
-        "order": 195
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Thanagarian Empire"
+        ]
       }
     }
   }

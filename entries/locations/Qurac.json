@@ -3,18 +3,53 @@
     "id": "Qurac",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 25,
-        "name": "Qurac",
-        "radius": 1,
-        "region": "Middle East and Egyptian Mystic Corridor",
-        "factions": [
-          "Brotherhood of Evil"
-        ],
-        "basicInfo": "A militarized desert state of hard borders, internal pressure, state authority, and long regional memory. Qurac carries itself like a nation under permanent readiness, with central districts built for command and symbolic unity while outer districts reveal the strain of policing, nationalism, and the fear that a softer posture would invite intervention.\n\n## LAYOUT\nA militarized desert state of hard borders, state authority, and internal pressure held down rather than resolved. Government districts are fortified. Rural areas are neglected.\n\n## WHO IS HERE\nState officials, military, security services, and a population managing a great deal of unspoken tension. Regional grievances are long-standing and specific.\n\n## ACCESS\nDocumented entry with approval, and movement is monitored. Border regions are militarized.\n\n## WHAT YOU CAN DO HERE\nOperate in a state that watches. Contact opposition figures at real risk to them. Trace regional weapons movement. Discover the internal pressure is closer to the surface than the state believes.",
+        "entryAreaId": "State Plaza",
+        "parentRegion": "Middle East and Egyptian Mystic Corridor"
+      },
+      "Order": {
+        "order": 1
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 25
+        }
+      },
+      "Name": {
+        "name": "Qurac"
+      },
+      "Description": {
+        "text": "A militarized desert state of hard borders, internal pressure, state authority, and long regional memory. Qurac carries itself like a nation under permanent readiness, with central districts built for command and symbolic unity while outer districts reveal the strain of policing, nationalism, and the fear that a softer posture would invite intervention.\n\n## LAYOUT\nA militarized desert state of hard borders, state authority, and internal pressure held down rather than resolved. Government districts are fortified. Rural areas are neglected.\n\n## WHO IS HERE\nState officials, military, security services, and a population managing a great deal of unspoken tension. Regional grievances are long-standing and specific.\n\n## ACCESS\nDocumented entry with approval, and movement is monitored. Border regions are militarized.\n\n## WHAT YOU CAN DO HERE\nOperate in a state that watches. Contact opposition figures at real risk to them. Trace regional weapons movement. Discover the internal pressure is closer to the surface than the state believes."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nQurac's internal pressure is closer to the surface than the state believes. The Command District runs the country, but its foreign policy has been bought: Madame Rouge (Laura De Mille) of the Brotherhood of Evil lives in the Foreign Compound Row and trades weapons for safe harbor. Relics from Chronopolis are surfacing in the Old Caravan Quarter.\n\n## SECRET\nMadame Rouge pays the Air Defense Road crews to leave a radar gap open on certain nights for unmarked flights. A radar technician's overtime records match the nights exactly.\n\n## PEOPLE\n- Command District and State Plaza: officers, ministers, state media.\n- Foreign Compound Row: Madame Rouge under a borrowed face, foreign contractors, minders.\n- Old Caravan Quarter: an antiques dealer with impossible stock, tea sellers, opposition figures who meet at real risk.\n- Outer Barricades and Residential Belt: conscripts and families living with checkpoints.\n\n## HOOKS\n- A dealer sells a relic a priest swears was buried last week.\n- An opposition organizer needs a document carried past the barricades.\n\n## REGIONAL MAP PLACEMENT\nQurac lies in Middle East and Egyptian Mystic Corridor, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nQurac's internal pressure is closer to the surface than the state believes. The Command District runs the country, but its foreign policy has been bought: Madame Rouge (Laura De Mille) of the Brotherhood of Evil lives in the Foreign Compound Row and trades weapons for safe harbor. Relics from Chronopolis are surfacing in the Old Caravan Quarter.\n\n## SECRET\nMadame Rouge pays the Air Defense Road crews to leave a radar gap open on certain nights for unmarked flights. A radar technician's overtime records match the nights exactly.\n\n## PEOPLE\n- Command District and State Plaza: officers, ministers, state media.\n- Foreign Compound Row: Madame Rouge under a borrowed face, foreign contractors, minders.\n- Old Caravan Quarter: an antiques dealer with impossible stock, tea sellers, opposition figures who meet at real risk.\n- Outer Barricades and Residential Belt: conscripts and families living with checkpoints.\n\n## HOOKS\n- A dealer sells a relic a priest swears was buried last week.\n- An opposition organizer needs a document carried past the barricades.\n\n## REGIONAL MAP PLACEMENT\nQurac lies in Middle East and Egyptian Mystic Corridor, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/f66352cb-f9e5-4362-853c-4481b9a0d698.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 44
+      },
+      "VisualTags": {
+        "tags": [
           "desert capital",
           "military avenues",
           "fortified roadblocks",
@@ -23,37 +58,15 @@
           "heat shimmer",
           "guard towers",
           "sand-blown civic plazas"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 44
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/f66352cb-f9e5-4362-853c-4481b9a0d698.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "State Plaza": true,
-          "Air Defense Road": true,
-          "Command District": true,
-          "Outer Barricades": true,
-          "Residential Belt": true,
-          "Old Caravan Quarter": true,
-          "Foreign Compound Row": true
-        }
+        ]
       },
-      "Order": {
-        "order": 1
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Brotherhood of Evil"
+        ]
       }
     }
   }

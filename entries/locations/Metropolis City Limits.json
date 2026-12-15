@@ -3,22 +3,37 @@
     "id": "Metropolis City Limits",
     "components": {
       "Location": {
-        "name": "Metropolis City Limits",
-        "region": "Metropolis and Delaware Bay Corridor",
-        "complexityType": "simple",
-        "detailType": "detailed",
-        "basicInfo": "The edge of Metropolis, on the Earth map: highway exits, commuter rail and bridges. Arriving here from elsewhere on Earth takes you into the city, at its center; leaving Metropolis by road, rail or bridge puts you here, outside it.",
-        "hiddenInfo": "## REGIONAL MAP PLACEMENT\nMetropolis City Limits lies in Metropolis and Delaware Bay Corridor, on the world map of Earth.",
-        "radius": 2,
-        "x": 0,
-        "y": 0,
-        "initialKnown": true,
-        "areas": {
-          "uimQRsQO": true
-        }
+        "entryAreaId": "uimQRsQO",
+        "parentRegion": "Metropolis and Delaware Bay Corridor"
       },
       "Order": {
         "order": 254
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Metropolis City Limits"
+      },
+      "Description": {
+        "text": "The edge of Metropolis, on the Earth map: highway exits, commuter rail and bridges. Arriving here from elsewhere on Earth takes you into the city, at its center; leaving Metropolis by road, rail or bridge puts you here, outside it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "## REGIONAL MAP PLACEMENT\nMetropolis City Limits lies in Metropolis and Delaware Bay Corridor, on the world map of Earth."
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

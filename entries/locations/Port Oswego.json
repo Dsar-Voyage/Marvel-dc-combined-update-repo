@@ -3,18 +3,53 @@
     "id": "Port Oswego",
     "components": {
       "Location": {
-        "x": 0,
-        "y": -32,
-        "name": "Port Oswego",
-        "radius": 1,
-        "region": "Pacific Coast Hero Corridor",
-        "factions": [
-          "Young Justice"
-        ],
-        "basicInfo": "A wet, overcast Pacific Northwest port town of container yards, forest roads, ship channels, and a lived-in relationship with rain, work, and distance. Port Oswego feels isolated even when busy, with a local identity shaped by timber routes, harbor labor, and the sense that the world beyond the coast only partly understands what life here actually requires.\n\n## LAYOUT\nA wet overcast port town of container yards, ship channels, and forest roads running inland. Everything is gray and functional. The container yard is larger than the town.\n\n## WHO IS HERE\nLongshoremen, truckers, customs staff, and a small permanent population. Nobody here is curious in public. Cargo moves through faster than anyone inspects it.\n\n## ACCESS\nOpen by road and water. Yard access runs through the longshoremen rather than the port authority, which is a distinction worth learning early.\n\n## WHAT YOU CAN DO HERE\nMove or trace cargo. Find something that came through and was never declared. Use the forest roads to arrive unobserved. Learn that the port authority's records and the yard's actual traffic do not match.",
+        "entryAreaId": "Hill Homes",
+        "parentRegion": "Pacific Coast Hero Corridor"
+      },
+      "Order": {
+        "order": 80
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": -32
+        }
+      },
+      "Name": {
+        "name": "Port Oswego"
+      },
+      "Description": {
+        "text": "A wet, overcast Pacific Northwest port town of container yards, forest roads, ship channels, and a lived-in relationship with rain, work, and distance. Port Oswego feels isolated even when busy, with a local identity shaped by timber routes, harbor labor, and the sense that the world beyond the coast only partly understands what life here actually requires.\n\n## LAYOUT\nA wet overcast port town of container yards, ship channels, and forest roads running inland. Everything is gray and functional. The container yard is larger than the town.\n\n## WHO IS HERE\nLongshoremen, truckers, customs staff, and a small permanent population. Nobody here is curious in public. Cargo moves through faster than anyone inspects it.\n\n## ACCESS\nOpen by road and water. Yard access runs through the longshoremen rather than the port authority, which is a distinction worth learning early.\n\n## WHAT YOU CAN DO HERE\nMove or trace cargo. Find something that came through and was never declared. Use the forest roads to arrive unobserved. Learn that the port authority's records and the yard's actual traffic do not match."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nPort Oswego's remoteness lets strange events stay local longer than they should; by the time the world notices, the town has usually adapted. Containers move through the Harbor Yard faster than customs can open them, and the longshoremen, not the port authority, decide what gets inspected.\n\n## SECRET\nThe 100 uses a bonded warehouse on Dock Street as an overflow for Star City cargo, including people. Young Justice tracked one shipment here and lost it. The clue is a container at Port Oswego Breakwater Point with air holes drilled from the inside.\n\n## HOOKS\n- A trucker on the Forest Edge Road picks up a hitchhiker who heals overnight.\n- A customs clerk is paid to be sick on the day a particular ship docks.\n\n## REGIONAL MAP PLACEMENT\nPort Oswego lies in Pacific Coast Hero Corridor, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nPort Oswego's remoteness lets strange events stay local longer than they should; by the time the world notices, the town has usually adapted. Containers move through the Harbor Yard faster than customs can open them, and the longshoremen, not the port authority, decide what gets inspected.\n\n## SECRET\nThe 100 uses a bonded warehouse on Dock Street as an overflow for Star City cargo, including people. Young Justice tracked one shipment here and lost it. The clue is a container at Port Oswego Breakwater Point with air holes drilled from the inside.\n\n## HOOKS\n- A trucker on the Forest Edge Road picks up a hitchhiker who heals overnight.\n- A customs clerk is paid to be sick on the day a particular ship docks.\n\n## REGIONAL MAP PLACEMENT\nPort Oswego lies in Pacific Coast Hero Corridor, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/36baecb8-aa36-48ea-8c6f-30b36f580965.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 42
+      },
+      "VisualTags": {
+        "tags": [
           "rain-soaked harbor",
           "pine forest edge",
           "container cranes",
@@ -23,36 +58,15 @@
           "dockside bars",
           "cold floodlights",
           "northwest mist"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 42
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/36baecb8-aa36-48ea-8c6f-30b36f580965.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Hill Homes": true,
-          "Dock Street": true,
-          "Harbor Yard": true,
-          "Town Square": true,
-          "Port Oswego Breakwater Point": true,
-          "Forest Edge Road": true
-        }
+        ]
       },
-      "Order": {
-        "order": 80
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Young Justice"
+        ]
       }
     }
   }

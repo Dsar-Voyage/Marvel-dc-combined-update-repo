@@ -3,25 +3,33 @@
     "id": "Medical Lab",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Baxter Building"
+      },
+      "Name": {
+        "name": "Medical Lab"
+      },
+      "Description": {
+        "text": "An advanced treatment and analysis space designed for exotic injuries, mutations, radiation effects and post-mission recovery. Scanning arches and handmade instruments crowd a bright white room, and one bed is built for someone far heavier than usual. Geiger counters click in the corners. Charts are kept on paper too, because some readings here break the software."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/b7020c7d-9cee-4fb6-acf3-1fb2713b50fc.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Baxter Residential Deck",
           "Archive Core",
           "Containment Shell"
-        ],
-        "description": "An advanced treatment and analysis space designed for exotic injuries, mutations, radiation effects and post-mission recovery. Scanning arches and handmade instruments crowd a bright white room, and one bed is built for someone far heavier than usual. Geiger counters click in the corners. Charts are kept on paper too, because some readings here break the software.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/b7020c7d-9cee-4fb6-acf3-1fb2713b50fc.png"
-          }
-        },
-        "name": "Medical Lab"
+        ]
       }
     }
   }

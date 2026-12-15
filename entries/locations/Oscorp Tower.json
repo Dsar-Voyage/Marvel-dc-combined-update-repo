@@ -3,18 +3,53 @@
     "id": "Oscorp Tower",
     "components": {
       "Location": {
-        "x": 25,
-        "y": -20,
-        "name": "Oscorp Tower",
-        "radius": 1,
-        "region": "Midtown Manhattan Skyscraper Core",
-        "factions": [
-          "Sinister Six"
-        ],
-        "basicInfo": "A powerful Manhattan corporate tower associated with biotech, weapons research, advanced engineering, and the unstable line between visionary science and catastrophic ethics failure. Oscorp Tower is ambitious, polished, and high-security, projecting modern confidence while hiding the dangerous pressure to produce breakthroughs at any cost.\n\n## LAYOUT\nCorporate frontage over research levels that get progressively harder to reach. Laboratories are compartmented and cross-referenced badly on purpose. Executive floors have their own lift bank. Some of the lower research levels are older than the building above them.\n\n## WHO IS HERE\nResearchers who are proud of their work, security with unusually specific training, executives managing liability, and a small number of people who know what is actually being developed and have signed a great deal of paperwork about it.\n\n## ACCESS\nBusiness floors are accessible; research levels require credentials that are audited. Tours exist and are carefully routed. Getting deeper means employment, invitation, or a serious breach.\n\n## WHAT YOU CAN DO HERE\nInvestigate something the company has legally disclosed and materially misrepresented. Recruit a researcher with a conscience. Acquire a sample. Discover a project that was formally canceled and continued. Be offered a job that is a containment strategy.",
+        "entryAreaId": "R&D Floors",
+        "parentRegion": "Midtown Manhattan Skyscraper Core"
+      },
+      "Order": {
+        "order": 108
+      },
+      "Transform": {
+        "position": {
+          "x": 25,
+          "y": -20
+        }
+      },
+      "Name": {
+        "name": "Oscorp Tower"
+      },
+      "Description": {
+        "text": "A powerful Manhattan corporate tower associated with biotech, weapons research, advanced engineering, and the unstable line between visionary science and catastrophic ethics failure. Oscorp Tower is ambitious, polished, and high-security, projecting modern confidence while hiding the dangerous pressure to produce breakthroughs at any cost.\n\n## LAYOUT\nCorporate frontage over research levels that get progressively harder to reach. Laboratories are compartmented and cross-referenced badly on purpose. Executive floors have their own lift bank. Some of the lower research levels are older than the building above them.\n\n## WHO IS HERE\nResearchers who are proud of their work, security with unusually specific training, executives managing liability, and a small number of people who know what is actually being developed and have signed a great deal of paperwork about it.\n\n## ACCESS\nBusiness floors are accessible; research levels require credentials that are audited. Tours exist and are carefully routed. Getting deeper means employment, invitation, or a serious breach.\n\n## WHAT YOU CAN DO HERE\nInvestigate something the company has legally disclosed and materially misrepresented. Recruit a researcher with a conscience. Acquire a sample. Discover a project that was formally canceled and continued. Be offered a job that is a containment strategy."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nOscorp's danger is its culture: results are rewarded, risk is someone else's problem, and Norman Osborn treats every canceled program as a delay rather than an ending. The company buys villain hardware at Damage Control salvage auctions and studies it in the Oscorp Containment Lab.\n\n## SECRET\nSublevel Storage, older than the tower above it, holds the performance-enhancer stock that a canceled military contract was meant to destroy, and Sinister Six members have been fitted with gear traced to this floor. The clue is a Oscorp Security Spine log showing the sublevel door opening while the floor is listed as sealed.\n\n## PEOPLE\nProud researchers on the R&D Floors and in the Biotech Labs, security on the Oscorp Security Spine with oddly specific combat training, and liability managers on the Executive Deck who sign whatever they are given.\n\n## HOOKS\n- A researcher with a conscience wants a sample carried out past the Oscorp Corporate Lobby scanners.\n- A delivery meant for the Oscorp Containment Lab is misfiled to a public floor and starts moving.\n\n## REGIONAL MAP PLACEMENT\nOscorp Tower lies in Midtown Manhattan Skyscraper Core, on the map of Greater New York.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nOscorp's danger is its culture: results are rewarded, risk is someone else's problem, and Norman Osborn treats every canceled program as a delay rather than an ending. The company buys villain hardware at Damage Control salvage auctions and studies it in the Oscorp Containment Lab.\n\n## SECRET\nSublevel Storage, older than the tower above it, holds the performance-enhancer stock that a canceled military contract was meant to destroy, and Sinister Six members have been fitted with gear traced to this floor. The clue is a Oscorp Security Spine log showing the sublevel door opening while the floor is listed as sealed.\n\n## PEOPLE\nProud researchers on the R&D Floors and in the Biotech Labs, security on the Oscorp Security Spine with oddly specific combat training, and liability managers on the Executive Deck who sign whatever they are given.\n\n## HOOKS\n- A researcher with a conscience wants a sample carried out past the Oscorp Corporate Lobby scanners.\n- A delivery meant for the Oscorp Containment Lab is misfiled to a public floor and starts moving.\n\n## REGIONAL MAP PLACEMENT\nOscorp Tower lies in Midtown Manhattan Skyscraper Core, on the map of Greater New York."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/d1b38375-9cc5-41c2-a3a0-7171f89db504.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "glass biotech tower",
           "high-security lobby",
           "research floors",
@@ -23,37 +58,15 @@
           "internal surveillance",
           "cold modern branding",
           "manhattan corporate spire"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 40
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/d1b38375-9cc5-41c2-a3a0-7171f89db504.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "R&D Floors": true,
-          "Biotech Labs": true,
-          "Executive Deck": true,
-          "Oscorp Security Spine": true,
-          "Oscorp Containment Lab": true,
-          "Oscorp Corporate Lobby": true,
-          "Sublevel Storage": true
-        }
+        ]
       },
-      "Order": {
-        "order": 108
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Sinister Six"
+        ]
       }
     }
   }

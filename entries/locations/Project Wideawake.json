@@ -3,19 +3,53 @@
     "id": "Project Wideawake",
     "components": {
       "Location": {
-        "x": 2,
-        "y": -12,
-        "name": "Project Wideawake",
-        "radius": 1,
-        "region": "Washington and Mid-Atlantic Federal Corridor",
-        "factions": [
-          "Orchis",
-          "Purifiers"
-        ],
-        "basicInfo": "A secretive anti-mutant response facility built around surveillance, robotics integration, rapid containment, and the assumption that mutation should be managed as a military problem. Wideawake is less a normal base than a standing doctrine made physical, where fear is organized into infrastructure.\n\n## LAYOUT\nA response facility built around detection and rapid deployment — surveillance floors, robotics integration bays, and launch capacity. The architecture prioritizes getting units out fast. Everything is instrumented.\n\n## WHO IS HERE\nTechnicians, surveillance analysts, robotics engineers, and command staff. Personnel are screened for sympathies. Sentinel units are maintained here rather than stored, which is a distinction the staff make carefully.\n\n## ACCESS\nHigh clearance, screened personnel, and no visitors. The facility's existence is acknowledged and its capacity is not.\n\n## WHAT YOU CAN DO HERE\nFind the authorization chain for an activation. Sabotage or disable a deployment. Recover targeting data. Discover the surveillance list and who is on it. Confront the fact that the people here believe they are preventing a catastrophe.",
+        "entryAreaId": "Security Gate",
+        "parentRegion": "Washington and Mid-Atlantic Federal Corridor"
+      },
+      "Order": {
+        "order": 174
+      },
+      "Transform": {
+        "position": {
+          "x": 2,
+          "y": -12
+        }
+      },
+      "Name": {
+        "name": "Project Wideawake"
+      },
+      "Description": {
+        "text": "A secretive anti-mutant response facility built around surveillance, robotics integration, rapid containment, and the assumption that mutation should be managed as a military problem. Wideawake is less a normal base than a standing doctrine made physical, where fear is organized into infrastructure.\n\n## LAYOUT\nA response facility built around detection and rapid deployment — surveillance floors, robotics integration bays, and launch capacity. The architecture prioritizes getting units out fast. Everything is instrumented.\n\n## WHO IS HERE\nTechnicians, surveillance analysts, robotics engineers, and command staff. Personnel are screened for sympathies. Sentinel units are maintained here rather than stored, which is a distinction the staff make carefully.\n\n## ACCESS\nHigh clearance, screened personnel, and no visitors. The facility's existence is acknowledged and its capacity is not.\n\n## WHAT YOU CAN DO HERE\nFind the authorization chain for an activation. Sabotage or disable a deployment. Recover targeting data. Discover the surveillance list and who is on it. Confront the fact that the people here believe they are preventing a catastrophe."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nWideawake's violence is procedural: it turns ideology into workflow and fear into procurement. Orchis contractors run the Sentinel Assembly and the Command Hub; Purifier donors fund staff bonuses.\n\n## SECRET\nThe Command Hub's target list includes mutants who have never been charged with anything, matched from school and hospital records. The clue: a teenager's dental record in a Sentinel targeting file.\n\n## HOOKS\n- A robotics engineer in the Assembly Hangar realizes a test target is her neighbor's child.\n- A Sentinel unit leaves the Wideawake Transit Yard without an authorization signature.\n\n## REGIONAL MAP PLACEMENT\nProject Wideawake lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nWideawake's violence is procedural: it turns ideology into workflow and fear into procurement. Orchis contractors run the Sentinel Assembly and the Command Hub; Purifier donors fund staff bonuses.\n\n## SECRET\nThe Command Hub's target list includes mutants who have never been charged with anything, matched from school and hospital records. The clue: a teenager's dental record in a Sentinel targeting file.\n\n## HOOKS\n- A robotics engineer in the Assembly Hangar realizes a test target is her neighbor's child.\n- A Sentinel unit leaves the Wideawake Transit Yard without an authorization signature.\n\n## REGIONAL MAP PLACEMENT\nProject Wideawake lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/b0764db6-0ced-4533-8c2d-24bcdd55b9b2.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 42
+      },
+      "VisualTags": {
+        "tags": [
           "anti-mutant facility",
           "assembly hangar",
           "sentinel gantries",
@@ -24,36 +58,16 @@
           "armored transit yard",
           "industrial robotics floor",
           "hard federal architecture"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 42
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/b0764db6-0ced-4533-8c2d-24bcdd55b9b2.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Security Gate": true,
-          "Command Hub": true,
-          "Wideawake Transit Yard": true,
-          "Assembly Hangar": true,
-          "Wideawake Containment Cells": true,
-          "Sentinel Assembly": true
-        }
+        ]
       },
-      "Order": {
-        "order": 174
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Orchis",
+          "Purifiers"
+        ]
       }
     }
   }

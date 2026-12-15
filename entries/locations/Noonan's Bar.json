@@ -3,16 +3,53 @@
     "id": "Noonan's Bar",
     "components": {
       "Location": {
-        "x": 26,
-        "y": -28,
-        "name": "Noonan's Bar",
-        "radius": 2,
-        "region": "East End Cauldron and Gotham Docks",
-        "factions": [],
-        "basicInfo": "A battered Gotham neighborhood bar that functions as neutral social ground for minor villains, hired muscle, failed masterminds, and people attempting to survive the city's criminal economy without attracting a legend's attention. Neon beer signs, scarred wood, mismatched stools, old television screens, a narrow kitchen, and deeply private back booths create a place where gossip, grudges, jobs, and surprisingly sincere friendships share the same tab.\n\n## LAYOUT\nA neighborhood bar with a long room, a back area for conversations, and an unspoken seating order that regulars observe. Nothing here is soundproofed and everybody knows it, which shapes what gets said.\n\n## WHO IS HERE\nMinor villains between jobs, hired muscle looking for work, failed masterminds telling the version where it nearly worked, and a bartender who has heard all of it and repeats none of it.\n\n## ACCESS\nOpen to anyone who behaves. Neutrality is enforced by the clientele's mutual interest rather than by anyone in particular, which makes it reliable until it very suddenly is not.\n\n## WHAT YOU CAN DO HERE\nHire someone. Get hired. Hear a rumor that is eighty per cent accurate. Meet an enemy socially and observe the truce. Break the truce and become the story everyone in Gotham's underworld tells for a month.\n\n## PRESSURE\nNeutrality holds because the clientele's mutual interest keeps it, not because anyone enforces it, which makes it reliable until it very suddenly is not. Everything said here is heard and everyone knows it.\n\n## ORDINARY LIFE\nIt is a neighborhood bar first. Decent beer, a pool table that lists slightly, a television nobody agrees on, and regulars with assigned stools. The bartender knows the orders and the histories and repeats neither. People come to complain about work, watch a game, mark a birthday, or sit quietly at the end of the bar. A character can be a regular for months without a single plot happening to them, and Noonan's is at its best when it is simply somewhere to be.",
+        "entryAreaId": "Noonan's Kitchen",
+        "parentRegion": "East End Cauldron and Gotham Docks"
+      },
+      "Order": {
+        "order": 103
+      },
+      "Transform": {
+        "position": {
+          "x": 26,
+          "y": -28
+        }
+      },
+      "Name": {
+        "name": "Noonan's Bar"
+      },
+      "Description": {
+        "text": "A battered Gotham neighborhood bar that functions as neutral social ground for minor villains, hired muscle, failed masterminds, and people attempting to survive the city's criminal economy without attracting a legend's attention. Neon beer signs, scarred wood, mismatched stools, old television screens, a narrow kitchen, and deeply private back booths create a place where gossip, grudges, jobs, and surprisingly sincere friendships share the same tab.\n\n## LAYOUT\nA neighborhood bar with a long room, a back area for conversations, and an unspoken seating order that regulars observe. Nothing here is soundproofed and everybody knows it, which shapes what gets said.\n\n## WHO IS HERE\nMinor villains between jobs, hired muscle looking for work, failed masterminds telling the version where it nearly worked, and a bartender who has heard all of it and repeats none of it.\n\n## ACCESS\nOpen to anyone who behaves. Neutrality is enforced by the clientele's mutual interest rather than by anyone in particular, which makes it reliable until it very suddenly is not.\n\n## WHAT YOU CAN DO HERE\nHire someone. Get hired. Hear a rumor that is eighty per cent accurate. Meet an enemy socially and observe the truce. Break the truce and become the story everyone in Gotham's underworld tells for a month.\n\n## PRESSURE\nNeutrality holds because the clientele's mutual interest keeps it, not because anyone enforces it, which makes it reliable until it very suddenly is not. Everything said here is heard and everyone knows it.\n\n## ORDINARY LIFE\nIt is a neighborhood bar first. Decent beer, a pool table that lists slightly, a television nobody agrees on, and regulars with assigned stools. The bartender knows the orders and the histories and repeats neither. People come to complain about work, watch a game, mark a birthday, or sit quietly at the end of the bar. A character can be a regular for months without a single plot happening to them, and Noonan's is at its best when it is simply somewhere to be."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nNoonan's neutrality survives because nearly everyone finds it useful. Kite Man (Charles Brown) holds court at the Main Bar and knows which minor villains are hiring; breaking the bar's informal rules closes more underworld doors than defeating any single patron.\n\n## SECRET\nThe Upstairs Office keeps a cash box of debts owed by half the regulars, and Penguin's people buy those markers. The clue: a regular who suddenly pays his tab in full and stops coming in.\n\n## HOOKS\n- A henchman from a jailed boss's crew is looking for a new crew at the Back Booths.\n- Someone starts a fight in the Main Bar on purpose to see who intervenes.\n\n## REGIONAL MAP PLACEMENT\nNoonan's Bar lies in East End Cauldron and Gotham Docks, on the map of Greater Gotham.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nNoonan's neutrality survives because nearly everyone finds it useful. Kite Man (Charles Brown) holds court at the Main Bar and knows which minor villains are hiring; breaking the bar's informal rules closes more underworld doors than defeating any single patron.\n\n## SECRET\nThe Upstairs Office keeps a cash box of debts owed by half the regulars, and Penguin's people buy those markers. The clue: a regular who suddenly pays his tab in full and stops coming in.\n\n## HOOKS\n- A henchman from a jailed boss's crew is looking for a new crew at the Back Booths.\n- Someone starts a fight in the Main Bar on purpose to see who intervenes.\n\n## REGIONAL MAP PLACEMENT\nNoonan's Bar lies in East End Cauldron and Gotham Docks, on the map of Greater Gotham."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/b66af650-0641-4626-86c3-ab2c89fb589f.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 38
+      },
+      "VisualTags": {
+        "tags": [
           "Gotham neighborhood bar",
           "scarred dark wood",
           "flickering neon signs",
@@ -21,36 +58,10 @@
           "old television screens",
           "narrow service alley",
           "underworld neutral ground"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 38
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/b66af650-0641-4626-86c3-ab2c89fb589f.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Noonan's Kitchen": true,
-          "Main Bar": true,
-          "Back Booths": true,
-          "Service Alley": true,
-          "Noonan's Street Entrance": true,
-          "Upstairs Office": true
-        }
+        ]
       },
-      "Order": {
-        "order": 103
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

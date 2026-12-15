@@ -3,24 +3,32 @@
     "id": "War Chamber",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Viltrumite Warship Dominion"
+      },
+      "Name": {
+        "name": "War Chamber"
+      },
+      "Description": {
+        "text": "A tactical planning space where Viltrumite officers assess target worlds, review agent reports and coordinate military operations. Holographic star maps and conquest timelines dominate the walls. There are no chairs, only a bare projection table in gray and white. Reports are given aloud, standing, and kept short."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/143d7191-6fba-4316-b818-e0d8b601f867.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Throne Bridge",
           "Combat Deck"
-        ],
-        "description": "A tactical planning space where Viltrumite officers assess target worlds, review agent reports and coordinate military operations. Holographic star maps and conquest timelines dominate the walls. There are no chairs, only a bare projection table in gray and white. Reports are given aloud, standing, and kept short.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/143d7191-6fba-4316-b818-e0d8b601f867.png"
-          }
-        },
-        "name": "War Chamber"
+        ]
       }
     }
   }

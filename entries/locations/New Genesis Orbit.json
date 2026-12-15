@@ -3,20 +3,36 @@
     "id": "New Genesis Orbit",
     "components": {
       "Location": {
-        "name": "New Genesis Orbit",
-        "region": "New Genesis Reach",
-        "complexityType": "simple",
-        "detailType": "detailed",
-        "basicInfo": "High above the emerald forests and drifting golden spires of New Genesis, the clear space of the New Genesis Reach hums with serene, orderly motion. Gleaming courier craft and sentinel vessels glide along luminous navigation lanes between crystalline observation platforms. Subtle energy fields and vigilant orbital pickets guard the upper atmosphere, guiding friendly travelers down toward the surface or outward into deep space.",
-        "hiddenInfo": "Harmonic sensors on an outer relay keep registering brief, scorched spatial tremors, as if a concealed Boom Tube is being tested just beyond the patrol perimeter.\n\n## REGIONAL MAP PLACEMENT\nNew Genesis Orbit lies in New Genesis Reach, on the star map of the Cosmos.",
-        "radius": 1,
-        "x": 0,
-        "y": 0,
-        "initialKnown": false,
-        "areas": {}
+        "parentRegion": "New Genesis Reach"
       },
       "Order": {
         "order": 257
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "New Genesis Orbit"
+      },
+      "Description": {
+        "text": "High above the emerald forests and drifting golden spires of New Genesis, the clear space of the New Genesis Reach hums with serene, orderly motion. Gleaming courier craft and sentinel vessels glide along luminous navigation lanes between crystalline observation platforms. Subtle energy fields and vigilant orbital pickets guard the upper atmosphere, guiding friendly travelers down toward the surface or outward into deep space."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Harmonic sensors on an outer relay keep registering brief, scorched spatial tremors, as if a concealed Boom Tube is being tested just beyond the patrol perimeter.\n\n## REGIONAL MAP PLACEMENT\nNew Genesis Orbit lies in New Genesis Reach, on the star map of the Cosmos."
+      },
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

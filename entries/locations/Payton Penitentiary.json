@@ -3,18 +3,53 @@
     "id": "Payton Penitentiary",
     "components": {
       "Location": {
-        "x": -18,
-        "y": 6,
-        "name": "Payton Penitentiary",
-        "radius": 5,
-        "region": "West Side Industrial Corridor",
-        "factions": [
-          "Global Defense Agency"
-        ],
-        "basicInfo": "A massive high-security prison complex in the Chicago region, built from layered concrete walls, armored observation towers, floodlit yards, suppression systems, and separated cell blocks for dangerous ordinary and superhuman inmates. The institution feels more industrial than civic, with transport cages, remote doors, medical isolation, and constant surveillance designed to keep criminal networks from operating through the walls.\n\n## LAYOUT\nA layered high-security complex — concrete walls, armored observation, segregated blocks, and a superhuman wing with its own power supply. Movement between sections is controlled and logged. The design assumes capability rather than violence.\n\n## WHO IS HERE\nCorrectional officers with specialist training, administrators, medical staff, and a population that includes ordinary offenders and people who require the superhuman wing.\n\n## ACCESS\nFormal process only. Legal and family visits by appointment. The superhuman wing has additional authorization and its own protocols.\n\n## WHAT YOU CAN DO HERE\nInterview someone held here. Arrange or contest a transfer. Discover the superhuman wing's population is not what the public record says. Be inside during a breach and find out which staff have a plan.",
+        "entryAreaId": "Payton Medical Ward",
+        "parentRegion": "West Side Industrial Corridor"
+      },
+      "Order": {
+        "order": 196
+      },
+      "Transform": {
+        "position": {
+          "x": -18,
+          "y": 6
+        }
+      },
+      "Name": {
+        "name": "Payton Penitentiary"
+      },
+      "Description": {
+        "text": "A massive high-security prison complex in the Chicago region, built from layered concrete walls, armored observation towers, floodlit yards, suppression systems, and separated cell blocks for dangerous ordinary and superhuman inmates. The institution feels more industrial than civic, with transport cages, remote doors, medical isolation, and constant surveillance designed to keep criminal networks from operating through the walls.\n\n## LAYOUT\nA layered high-security complex — concrete walls, armored observation, segregated blocks, and a superhuman wing with its own power supply. Movement between sections is controlled and logged. The design assumes capability rather than violence.\n\n## WHO IS HERE\nCorrectional officers with specialist training, administrators, medical staff, and a population that includes ordinary offenders and people who require the superhuman wing.\n\n## ACCESS\nFormal process only. Legal and family visits by appointment. The superhuman wing has additional authorization and its own protocols.\n\n## WHAT YOU CAN DO HERE\nInterview someone held here. Arrange or contest a transfer. Discover the superhuman wing's population is not what the public record says. Be inside during a breach and find out which staff have a plan."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nPayton's separation protocols are undermined by corrupt staff, outside crime families and inmates whose powers defeat ordinary accounting. The GDA keeps an office in the Restricted Sublevels and moves people in and out of the Superhuman Suppression Wing.\n\n## SECRET\nMulti-Paul's duplicates mean the head count in the Primary Cell Blocks never matches; one duplicate has been working as a trusty and walked out with a laundry truck. The clue: two signatures in the same handwriting on one shift log.\n\n## CUSTODY\nInmates run the blocks through crews tied to Titan, the Maggia and Intergang; some guards are bought, some are frightened, and favors trade for phone time and safety. Escape makes a prisoner a fugitive with the GDA hunting. Legal release runs through lawyers and plea deals and is slow. A contract deal comes from the GDA, with a handler and conditions. An outside break bought by Titan or Machine Head leaves a debt.\n\n## REGIONAL MAP PLACEMENT\nPayton Penitentiary lies in West Side Industrial Corridor, on the map of Greater Chicago.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nPayton's separation protocols are undermined by corrupt staff, outside crime families and inmates whose powers defeat ordinary accounting. The GDA keeps an office in the Restricted Sublevels and moves people in and out of the Superhuman Suppression Wing.\n\n## SECRET\nMulti-Paul's duplicates mean the head count in the Primary Cell Blocks never matches; one duplicate has been working as a trusty and walked out with a laundry truck. The clue: two signatures in the same handwriting on one shift log.\n\n## CUSTODY\nInmates run the blocks through crews tied to Titan, the Maggia and Intergang; some guards are bought, some are frightened, and favors trade for phone time and safety. Escape makes a prisoner a fugitive with the GDA hunting. Legal release runs through lawyers and plea deals and is slow. A contract deal comes from the GDA, with a handler and conditions. An outside break bought by Titan or Machine Head leaves a debt.\n\n## REGIONAL MAP PLACEMENT\nPayton Penitentiary lies in West Side Industrial Corridor, on the map of Greater Chicago."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/2bc13f8d-21aa-4569-a66c-248674bb624e.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 26
+      },
+      "VisualTags": {
+        "tags": [
           "fortified Chicago prison",
           "layered concrete walls",
           "armored watchtowers",
@@ -23,37 +58,15 @@
           "remote steel doors",
           "transport cages",
           "industrial surveillance"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 26
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/2bc13f8d-21aa-4569-a66c-248674bb624e.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Payton Medical Ward": true,
-          "Exercise Yard": true,
-          "Control Center": true,
-          "Arrival Complex": true,
-          "Primary Cell Blocks": true,
-          "Restricted Sublevels": true,
-          "Superhuman Suppression Wing": true
-        }
+        ]
       },
-      "Order": {
-        "order": 196
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Global Defense Agency"
+        ]
       }
     }
   }

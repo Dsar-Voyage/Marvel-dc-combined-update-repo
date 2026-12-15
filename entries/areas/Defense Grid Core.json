@@ -3,24 +3,32 @@
     "id": "Defense Grid Core",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Nova Command"
+      },
+      "Name": {
+        "name": "Defense Grid Core"
+      },
+      "Description": {
+        "text": "The control room for Xandar's planetary shielding, staffed continuously by people who remember the last time it failed. Technicians sit at a ring of consoles around a slowly turning globe of the planet wrapped in a lattice of gold light. Status tones chime in a steady rotation, one per shield sector. Jokes about the shield are not made on shift."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/9490141b-791e-4fd5-bfdb-ab2a43e2e13c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Centurion Briefing",
           "Casualty Archive"
-        ],
-        "description": "The control room for Xandar's planetary shielding, staffed continuously by people who remember the last time it failed. Technicians sit at a ring of consoles around a slowly turning globe of the planet wrapped in a lattice of gold light. Status tones chime in a steady rotation, one per shield sector. Jokes about the shield are not made on shift.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/9490141b-791e-4fd5-bfdb-ab2a43e2e13c.png"
-          }
-        },
-        "name": "Defense Grid Core"
+        ]
       }
     }
   }

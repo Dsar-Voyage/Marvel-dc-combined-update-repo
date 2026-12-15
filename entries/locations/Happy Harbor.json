@@ -3,20 +3,53 @@
     "id": "Happy Harbor",
     "components": {
       "Location": {
-        "x": -43,
-        "y": 1.1,
-        "name": "Happy Harbor",
-        "radius": 1,
-        "region": "New England and Northeastern Academies",
-        "factions": [
-          "Justice League",
-          "Titans",
-          "Young Justice"
-        ],
-        "basicInfo": "A quiet New England coastal town of marinas, rocky shorelines, old homes, small civic institutions, and the deceptive calm that often surrounds places important to heroic history. Happy Harbor feels modest and lived-in rather than grand, but that modesty makes it useful as a refuge, meeting ground, and staging point for people who do not want every move watched by the world.\n\n## LAYOUT\nA small coastal town of marinas, rocky shoreline, old homes, and a compact civic center. The lighthouse and the cliff road are the landmarks. Everything is within walking distance and everyone notices a strange car.\n\n## WHO IS HERE\nYear-round residents, marina workers, small-business owners, and a school that everyone's children attend. Summer brings visitors and the town tolerates them. Whatever operates from the cliffs is not discussed.\n\n## ACCESS\nOpen by road. Local knowledge is the real access — the cliff road and the shoreline caves are known to residents and unmarked on anything official.\n\n## WHAT YOU CAN DO HERE\nEstablish a cover identity in a town small enough to test it. Use the marina to move something quietly. Notice that the town has noticed you. Live an ordinary coastal life while something significant runs underneath it.\n\n## PRESSURE\nThe town is small enough that a cover identity is continuously tested and a strange car is noticed. What operates from the cliffs is not discussed, and that silence is itself a kind of pressure.\n\n## ORDINARY LIFE\nMarina work, a diner on the harbor, a school everyone's children attend, and a town green that hosts everything from markets to funerals. Summer brings visitors and the town tolerates them profitably. Fishing, boat repair, and the tide chart structure the working day. People know each other's cars, dogs, and grievances. A character can genuinely live here, get a job, join something, become a regular somewhere, and Happy Harbor is designed to reward that.",
+        "entryAreaId": "Happy Harbor Cliff Road",
+        "parentRegion": "New England and Northeastern Academies"
+      },
+      "Order": {
+        "order": 100
+      },
+      "Transform": {
+        "position": {
+          "x": -43,
+          "y": 1.1
+        }
+      },
+      "Name": {
+        "name": "Happy Harbor"
+      },
+      "Description": {
+        "text": "A quiet New England coastal town of marinas, rocky shorelines, old homes, small civic institutions, and the deceptive calm that often surrounds places important to heroic history. Happy Harbor feels modest and lived-in rather than grand, but that modesty makes it useful as a refuge, meeting ground, and staging point for people who do not want every move watched by the world.\n\n## LAYOUT\nA small coastal town of marinas, rocky shoreline, old homes, and a compact civic center. The lighthouse and the cliff road are the landmarks. Everything is within walking distance and everyone notices a strange car.\n\n## WHO IS HERE\nYear-round residents, marina workers, small-business owners, and a school that everyone's children attend. Summer brings visitors and the town tolerates them. Whatever operates from the cliffs is not discussed.\n\n## ACCESS\nOpen by road. Local knowledge is the real access — the cliff road and the shoreline caves are known to residents and unmarked on anything official.\n\n## WHAT YOU CAN DO HERE\nEstablish a cover identity in a town small enough to test it. Use the marina to move something quietly. Notice that the town has noticed you. Live an ordinary coastal life while something significant runs underneath it.\n\n## PRESSURE\nThe town is small enough that a cover identity is continuously tested and a strange car is noticed. What operates from the cliffs is not discussed, and that silence is itself a kind of pressure.\n\n## ORDINARY LIFE\nMarina work, a diner on the harbor, a school everyone's children attend, and a town green that hosts everything from markets to funerals. Summer brings visitors and the town tolerates them profitably. Fishing, boat repair, and the tide chart structure the working day. People know each other's cars, dogs, and grievances. A character can genuinely live here, get a job, join something, become a regular somewhere, and Happy Harbor is designed to reward that."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nHappy Harbor matters because it does not look important, which makes it ideal for regrouping and quiet planning. Young Justice lives inside the town as ordinary residents and runs operations from Mount Justice in the cliffs: Superboy (Conner Kent) and Red Robin (Tim Drake) rent rooms in the Hill Houses, Miss Martian (M'gann M'orzz) works a Marina Row shop, Impulse (Bart Allen) is always on the Town Green, Artemis (Artemis Crock) runs the Happy Harbor Cliff Road, Aqualad (Jackson Hyde) works the Harbor Center docks, and Rocket (Raquel Ervin) watches from Lighthouse Point.\n\n## SECRET\nThe town knows more than it says. The diner owner on the harbor has covered for the team's comings and goings for years and keeps a first-aid kit behind the counter for them. The clue is a ledger of \"free coffee\" for names that do not match anyone in town.\n\n## HOOKS\n- A strange car parks on the Happy Harbor Cliff Road two nights running.\n- Rocket sees a submarine wake heading for the cliffs.\n\n## REGIONAL MAP PLACEMENT\nHappy Harbor lies in New England and Northeastern Academies, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nHappy Harbor matters because it does not look important, which makes it ideal for regrouping and quiet planning. Young Justice lives inside the town as ordinary residents and runs operations from Mount Justice in the cliffs: Superboy (Conner Kent) and Red Robin (Tim Drake) rent rooms in the Hill Houses, Miss Martian (M'gann M'orzz) works a Marina Row shop, Impulse (Bart Allen) is always on the Town Green, Artemis (Artemis Crock) runs the Happy Harbor Cliff Road, Aqualad (Jackson Hyde) works the Harbor Center docks, and Rocket (Raquel Ervin) watches from Lighthouse Point.\n\n## SECRET\nThe town knows more than it says. The diner owner on the harbor has covered for the team's comings and goings for years and keeps a first-aid kit behind the counter for them. The clue is a ledger of \"free coffee\" for names that do not match anyone in town.\n\n## HOOKS\n- A strange car parks on the Happy Harbor Cliff Road two nights running.\n- Rocket sees a submarine wake heading for the cliffs.\n\n## REGIONAL MAP PLACEMENT\nHappy Harbor lies in New England and Northeastern Academies, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/2e70f1a8-ee77-4f84-9ab5-790225899ba1.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 31
+      },
+      "VisualTags": {
+        "tags": [
           "rocky harbor",
           "small marina",
           "new england houses",
@@ -25,36 +58,17 @@
           "salt-air streets",
           "quiet town green",
           "weathered docks"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 31
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/2e70f1a8-ee77-4f84-9ab5-790225899ba1.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Happy Harbor Cliff Road": true,
-          "Marina Row": true,
-          "Town Green": true,
-          "Hill Houses": true,
-          "Harbor Center": true,
-          "Lighthouse Point": true
-        }
+        ]
       },
-      "Order": {
-        "order": 100
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Justice League",
+          "Titans",
+          "Young Justice"
+        ]
       }
     }
   }

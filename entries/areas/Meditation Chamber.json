@@ -3,24 +3,32 @@
     "id": "Meditation Chamber",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Sanctum Sanctorum"
+      },
+      "Name": {
+        "name": "Meditation Chamber"
+      },
+      "Description": {
+        "text": "Disciplined practice, spiritual focus and the mental stillness required to survive greater magical pressures belong to this quieter upper room. Bare polished floorboards, a few cushions, a brass singing bowl and one window onto the rooftops make up the room. City noise barely reaches it. The boards are worn smooth in a circle where people sit."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/7914df01-7e17-4f85-b0ac-b08de4a5bc72.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Library of Seals",
           "Sanctum Grand Stair"
-        ],
-        "description": "Disciplined practice, spiritual focus and the mental stillness required to survive greater magical pressures belong to this quieter upper room. Bare polished floorboards, a few cushions, a brass singing bowl and one window onto the rooftops make up the room. City noise barely reaches it. The boards are worn smooth in a circle where people sit.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/7914df01-7e17-4f85-b0ac-b08de4a5bc72.png"
-          }
-        },
-        "name": "Meditation Chamber"
+        ]
       }
     }
   }

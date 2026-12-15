@@ -3,24 +3,32 @@
     "id": "Inquisitor Cloister",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Basilica Prime"
+      },
+      "Name": {
+        "name": "Inquisitor Cloister"
+      },
+      "Description": {
+        "text": "Working quarters for the Church's enforcement arm, plain to the point of severity. Inquisitors are recruited from recent converts, whose zeal is considered more reliable than inherited faith. Bare stone cells ring a courtyard with a dry fountain, and a single bell marks each office. Visitors are escorted from the gate."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/aefce1e7-a28c-4c12-a586-faacbeaa2e75.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Pilgrim Reliquary",
           "Catechism Halls"
-        ],
-        "description": "Working quarters for the Church's enforcement arm, plain to the point of severity. Inquisitors are recruited from recent converts, whose zeal is considered more reliable than inherited faith. Bare stone cells ring a courtyard with a dry fountain, and a single bell marks each office. Visitors are escorted from the gate.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/aefce1e7-a28c-4c12-a586-faacbeaa2e75.png"
-          }
-        },
-        "name": "Inquisitor Cloister"
+        ]
       }
     }
   }

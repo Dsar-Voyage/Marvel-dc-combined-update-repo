@@ -3,19 +3,53 @@
     "id": "The Vault — Colorado Superhuman Prison",
     "components": {
       "Location": {
-        "x": -2,
-        "y": -5,
-        "name": "The Vault — Colorado Superhuman Prison",
-        "radius": 1,
-        "region": "Central United States Hero Belt",
-        "factions": [
-          "Thunderbolts",
-          "S.H.I.E.L.D."
-        ],
-        "basicInfo": "A superhuman prison complex designed for long-term high-threat containment, extreme suppression, and the bureaucratic endurance of incarceration on a superhuman scale. The Vault — Colorado Superhuman Prison is harsher and more impersonal than many facilities, built around systems first and people a distant second.\n\n## LAYOUT\nA long-term containment complex built into mountain rock — extreme suppression infrastructure, segregated blocks, and an administrative level that is deliberately isolated from the population. Everything assumes indefinite stay.\n\n## WHO IS HERE\nCorrectional and containment specialists, medical staff, administrators, and inmates classified by threat rather than sentence. Turnover among staff is high and the reasons are documented internally.\n\n## ACCESS\nFormal transfer and federal authorization. Visits are rare, supervised, and recorded. The mountain is the outer perimeter.\n\n## WHAT YOU CAN DO HERE\nReach someone the system intends to keep. Investigate suppression practices at their most extreme. Arrange a release that requires political weight. Be inside when the suppression fails somewhere in the block.",
+        "entryAreaId": "Medical Lock",
+        "parentRegion": "Central United States Hero Belt"
+      },
+      "Order": {
+        "order": 248
+      },
+      "Transform": {
+        "position": {
+          "x": -2,
+          "y": -5
+        }
+      },
+      "Name": {
+        "name": "The Vault — Colorado Superhuman Prison"
+      },
+      "Description": {
+        "text": "A superhuman prison complex designed for long-term high-threat containment, extreme suppression, and the bureaucratic endurance of incarceration on a superhuman scale. The Vault — Colorado Superhuman Prison is harsher and more impersonal than many facilities, built around systems first and people a distant second.\n\n## LAYOUT\nA long-term containment complex built into mountain rock — extreme suppression infrastructure, segregated blocks, and an administrative level that is deliberately isolated from the population. Everything assumes indefinite stay.\n\n## WHO IS HERE\nCorrectional and containment specialists, medical staff, administrators, and inmates classified by threat rather than sentence. Turnover among staff is high and the reasons are documented internally.\n\n## ACCESS\nFormal transfer and federal authorization. Visits are rare, supervised, and recorded. The mountain is the outer perimeter.\n\n## WHAT YOU CAN DO HERE\nReach someone the system intends to keep. Investigate suppression practices at their most extreme. Arrange a release that requires political weight. Be inside when the suppression fails somewhere in the block."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Vault keeps dangerous beings inside, but its deeper function is psychological: it tells the state that absolute containment is possible, even when history says otherwise. S.H.I.E.L.D. holds authority over it, and the Thunderbolts recruit from its cells.\n\n## SECRET\nA Thunderbolts handler signs inmates out for missions that never appear in S.H.I.E.L.D.'s logs. The clue: an inmate's cell is listed as occupied while he is seen in a news report abroad.\n\n## CUSTODY\nThe Vault holds inmates by threat level, not sentence, and staff turnover is high. Inmates trade favors and information; some guards sell access. Escape means beating mountain rock and suppression fields and brings a S.H.I.E.L.D. manhunt. Legal release is rare and slow. A contract deal means joining the Thunderbolts, with a handler and an explosive leash. An outside break takes a superhuman army and makes the prisoner a target for life.\n\n## REGIONAL MAP PLACEMENT\nThe Vault — Colorado Superhuman Prison lies in Central United States Hero Belt, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Vault keeps dangerous beings inside, but its deeper function is psychological: it tells the state that absolute containment is possible, even when history says otherwise. S.H.I.E.L.D. holds authority over it, and the Thunderbolts recruit from its cells.\n\n## SECRET\nA Thunderbolts handler signs inmates out for missions that never appear in S.H.I.E.L.D.'s logs. The clue: an inmate's cell is listed as occupied while he is seen in a news report abroad.\n\n## CUSTODY\nThe Vault holds inmates by threat level, not sentence, and staff turnover is high. Inmates trade favors and information; some guards sell access. Escape means beating mountain rock and suppression fields and brings a S.H.I.E.L.D. manhunt. Legal release is rare and slow. A contract deal means joining the Thunderbolts, with a handler and an explosive leash. An outside break takes a superhuman army and makes the prisoner a target for life.\n\n## REGIONAL MAP PLACEMENT\nThe Vault — Colorado Superhuman Prison lies in Central United States Hero Belt, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/541ea00c-860c-4766-b295-dfa31ecb2f0b.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 42
+      },
+      "VisualTags": {
+        "tags": [
           "brutalist prison geometry",
           "automated doors",
           "containment rings",
@@ -24,36 +58,16 @@
           "sealed intake bay",
           "gray steel halls",
           "institutional severity"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 42
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/541ea00c-860c-4766-b295-dfa31ecb2f0b.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Medical Lock": true,
-          "Secondary Ring": true,
-          "Control Gallery": true,
-          "Arrival Platform": true,
-          "Suppression Ward": true,
-          "Primary Cell Ring": true
-        }
+        ]
       },
-      "Order": {
-        "order": 248
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Thunderbolts",
+          "S.H.I.E.L.D."
+        ]
       }
     }
   }

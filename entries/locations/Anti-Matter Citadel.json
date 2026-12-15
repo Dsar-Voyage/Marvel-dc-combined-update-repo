@@ -3,18 +3,53 @@
     "id": "Anti-Matter Citadel",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Anti-Matter Citadel",
-        "radius": 1,
-        "region": "Anti-Matter Citadel Heights",
-        "factions": [
-          "Sinestro Corps"
-        ],
-        "basicInfo": "A brutal anti-matter stronghold of fear doctrine, military pride, and engineered opposition to Oan order. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Outer Gate, Command Hall, Armory Vault, Lower Works.\n\n## LAYOUT\nWeapon walls that are structure and armament at once, a void lightning spire drawing charge from the sky, a yellow sigil hall where Qwardian politics is conducted briefly, and under-works where labor lives.\n\n## WHO IS HERE\nWeaponers, Sinestro Corps members collecting orders, and a labor population that is load-bearing and politically invisible.\n\n## ACCESS\nTransaction, membership, or breach. Fear is assessed on arrival.\n\n## WHAT YOU CAN DO HERE\nCommission a weapon. Contest authority in the sigil hall and hold it as long as you are present. Use the lightning spire. Reach the under-works and find who actually keeps Qward running.",
+        "entryAreaId": "Weapon Walls",
+        "parentRegion": "Anti-Matter Citadel Heights"
+      },
+      "Order": {
+        "order": 190
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Anti-Matter Citadel"
+      },
+      "Description": {
+        "text": "A brutal anti-matter stronghold of fear doctrine, military pride, and engineered opposition to Oan order. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Outer Gate, Command Hall, Armory Vault, Lower Works.\n\n## LAYOUT\nWeapon walls that are structure and armament at once, a void lightning spire drawing charge from the sky, a yellow sigil hall where Qwardian politics is conducted briefly, and under-works where labor lives.\n\n## WHO IS HERE\nWeaponers, Sinestro Corps members collecting orders, and a labor population that is load-bearing and politically invisible.\n\n## ACCESS\nTransaction, membership, or breach. Fear is assessed on arrival.\n\n## WHAT YOU CAN DO HERE\nCommission a weapon. Contest authority in the sigil hall and hold it as long as you are present. Use the lightning spire. Reach the under-works and find who actually keeps Qward running."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Citadel is the seat of Qwardian authority, which means it belongs to whoever holds the Yellow Sigil Hall in person. At present that is Sinestro, who uses the hall to set Qward's production priorities for his war. His lieutenants are present and watch each other more closely than they watch him.\n\n## SECRET\nThe Shield Generators that keep matter-universe visitors alive are maintained by conscripts from the Under-Works, who can switch them off section by section. They have not done it yet because they have not decided whom to kill first.\n\n## PEOPLE\n- Yellow Sigil Hall: Sinestro; Arkillo, his drill master and enforcer; Lyssa Drak, keeper of the Corps' scripture of fear; Despotellis, Kryb and Tri-Eye awaiting orders.\n- Weaponer Halls: Weaponers taking commissions.\n- Under-Works: conscripted labor that actually keeps the Citadel running.\n\n## HOOKS\n- A superior stages an example in the hall, and the person chosen is a visitor's contact.\n- Reading who in the hall is actually afraid gives a visitor a window: Arkillo fears losing Sinestro's favor more than he fears any enemy.\n\n## REGIONAL MAP PLACEMENT\nAnti-Matter Citadel lies in Anti-Matter Citadel Heights, on the map of Qward.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Citadel is the seat of Qwardian authority, which means it belongs to whoever holds the Yellow Sigil Hall in person. At present that is Sinestro, who uses the hall to set Qward's production priorities for his war. His lieutenants are present and watch each other more closely than they watch him.\n\n## SECRET\nThe Shield Generators that keep matter-universe visitors alive are maintained by conscripts from the Under-Works, who can switch them off section by section. They have not done it yet because they have not decided whom to kill first.\n\n## PEOPLE\n- Yellow Sigil Hall: Sinestro; Arkillo, his drill master and enforcer; Lyssa Drak, keeper of the Corps' scripture of fear; Despotellis, Kryb and Tri-Eye awaiting orders.\n- Weaponer Halls: Weaponers taking commissions.\n- Under-Works: conscripted labor that actually keeps the Citadel running.\n\n## HOOKS\n- A superior stages an example in the hall, and the person chosen is a visitor's contact.\n- Reading who in the hall is actually afraid gives a visitor a window: Arkillo fears losing Sinestro's favor more than he fears any enemy.\n\n## REGIONAL MAP PLACEMENT\nAnti-Matter Citadel lies in Anti-Matter Citadel Heights, on the map of Qward."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/6e793b9a-bc09-4803-90aa-238bac6bfb06.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 7,
+        "max": 42
+      },
+      "VisualTags": {
+        "tags": [
           "anti-matter towers",
           "yellow sigils",
           "weapon walls",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 7,
-          "max": 42
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/6e793b9a-bc09-4803-90aa-238bac6bfb06.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Weapon Walls": true,
-          "Void Lightning Spire": true,
-          "Yellow Sigil Hall": true,
-          "Under-Works": true,
-          "Shield Generators": true,
-          "Weaponer Halls": true
-        }
+        ]
       },
-      "Order": {
-        "order": 190
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Sinestro Corps"
+        ]
       }
     }
   }

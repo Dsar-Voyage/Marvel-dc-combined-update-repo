@@ -3,18 +3,53 @@
     "id": "Slabside Penitentiary",
     "components": {
       "Location": {
-        "x": -16,
-        "y": -14,
-        "name": "Slabside Penitentiary",
-        "radius": 1,
-        "region": "Outer Bay and Slabside Reef",
-        "factions": [
-          "A.R.G.U.S."
-        ],
-        "basicInfo": "A brutal island prison built to remove dangerous inmates from the mainland and keep them buried under layers of isolation, stone, and state force. Slabside is harsher and less politically polished than more advanced sites, making it feared even by people who have never seen it.\n\n## LAYOUT\nAn island prison arranged in descending levels, with isolation deepest. Everything is concrete, steel, and distance from anywhere. Transport is scheduled, logged, and the only route. The design assumes the inmates are the threat and the geography is the answer.\n\n## WHO IS HERE\nCorrectional officers on long rotations, a small administrative staff, and inmates the state has decided to remove rather than rehabilitate. Nobody here is trying anything ambitious.\n\n## ACCESS\nFormal transfer or official visit only. There is no informal access and the island's isolation is the primary security feature.\n\n## WHAT YOU CAN DO HERE\nInterview someone the system has buried. Arrange a transfer. Discover an inmate who should not be here. Trigger a lockdown and find out how little the geography helps once it starts.",
+        "entryAreaId": "Dock Gate",
+        "parentRegion": "Outer Bay and Slabside Reef"
+      },
+      "Order": {
+        "order": 209
+      },
+      "Transform": {
+        "position": {
+          "x": -16,
+          "y": -14
+        }
+      },
+      "Name": {
+        "name": "Slabside Penitentiary"
+      },
+      "Description": {
+        "text": "A brutal island prison built to remove dangerous inmates from the mainland and keep them buried under layers of isolation, stone, and state force. Slabside is harsher and less politically polished than more advanced sites, making it feared even by people who have never seen it.\n\n## LAYOUT\nAn island prison arranged in descending levels, with isolation deepest. Everything is concrete, steel, and distance from anywhere. Transport is scheduled, logged, and the only route. The design assumes the inmates are the threat and the geography is the answer.\n\n## WHO IS HERE\nCorrectional officers on long rotations, a small administrative staff, and inmates the state has decided to remove rather than rehabilitate. Nobody here is trying anything ambitious.\n\n## ACCESS\nFormal transfer or official visit only. There is no informal access and the island's isolation is the primary security feature.\n\n## WHAT YOU CAN DO HERE\nInterview someone the system has buried. Arrange a transfer. Discover an inmate who should not be here. Trigger a lockdown and find out how little the geography helps once it starts."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nSlabside does not try to look humane. Its real function is disappearance under a legal name: inmates the state wants removed are moved here and lose contact with the mainland.\n\n## SECRET\nA.R.G.U.S. holds transfer authority over the High Risk Tier and pulls inmates out for deniable missions without paperwork reaching a court. The clue: the Dock Gate log shows boats leaving at night with no destination recorded.\n\n## PEOPLE\n- Slabside Guard Spine: correctional officers on long rotations who trade news for goods.\n- Main Blocks and Yard Ring: inmates who have outlived their lawyers.\n- Slabside Medical Ward: a tired prison doctor who keeps her own records.\n\n## CUSTODY\nIsolation is the security: inmates run small crews, guards are bored rather than bought, and contraband is rare and valuable. Escape requires a boat and a storm and makes the escapee a federal fugitive. Legal release is slow and needs an outside lawyer willing to fight. A contract deal comes from A.R.G.U.S. and owns the inmate afterward. An outside break would take a superhuman team and leaves a large debt.\n\n## REGIONAL MAP PLACEMENT\nSlabside Penitentiary lies in Outer Bay and Slabside Reef, on the map of Greater Gotham.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nSlabside does not try to look humane. Its real function is disappearance under a legal name: inmates the state wants removed are moved here and lose contact with the mainland.\n\n## SECRET\nA.R.G.U.S. holds transfer authority over the High Risk Tier and pulls inmates out for deniable missions without paperwork reaching a court. The clue: the Dock Gate log shows boats leaving at night with no destination recorded.\n\n## PEOPLE\n- Slabside Guard Spine: correctional officers on long rotations who trade news for goods.\n- Main Blocks and Yard Ring: inmates who have outlived their lawyers.\n- Slabside Medical Ward: a tired prison doctor who keeps her own records.\n\n## CUSTODY\nIsolation is the security: inmates run small crews, guards are bored rather than bought, and contraband is rare and valuable. Escape requires a boat and a storm and makes the escapee a federal fugitive. Legal release is slow and needs an outside lawyer willing to fight. A contract deal comes from A.R.G.U.S. and owns the inmate afterward. An outside break would take a superhuman team and leaves a large debt.\n\n## REGIONAL MAP PLACEMENT\nSlabside Penitentiary lies in Outer Bay and Slabside Reef, on the map of Greater Gotham."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/32bb0eec-ed5f-4369-b6b2-a5ff68c573d4.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 4,
+        "max": 39
+      },
+      "VisualTags": {
+        "tags": [
           "island prison",
           "storm-dark dock",
           "concrete tiers",
@@ -23,36 +58,15 @@
           "floodlights",
           "punitive yard",
           "cold sea walls"
-        ],
-        "npcLevelRange": {
-          "min": 4,
-          "max": 39
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/32bb0eec-ed5f-4369-b6b2-a5ff68c573d4.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Dock Gate": true,
-          "Yard Ring": true,
-          "Slabside Guard Spine": true,
-          "Main Blocks": true,
-          "Slabside Medical Ward": true,
-          "High Risk Tier": true
-        }
+        ]
       },
-      "Order": {
-        "order": 209
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "A.R.G.U.S."
+        ]
       }
     }
   }

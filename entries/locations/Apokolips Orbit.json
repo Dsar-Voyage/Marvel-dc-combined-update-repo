@@ -3,20 +3,36 @@
     "id": "Apokolips Orbit",
     "components": {
       "Location": {
-        "name": "Apokolips Orbit",
-        "region": "Apokolips Reach",
-        "complexityType": "simple",
-        "detailType": "detailed",
-        "basicInfo": "Below this choked gravity well churns the blackened crust of Apokolips, split by roaring fire pits that throw orange glare across the void of the Apokolips Reach. Heavy dreadnoughts, armored barges and slave transports drift through clouds of ash and orbital slag, while automated defense batteries and swarms of flying patrols scan every approaching hull before allowing descent into the smog or departure toward distant stars.",
-        "hiddenInfo": "An unmarked dreadnought sits dark in the ash shadow, its docking bays cycling cargo pods that emit a faint, rhythmic distress pulse on banned frequencies.\n\n## REGIONAL MAP PLACEMENT\nApokolips Orbit lies in Apokolips Reach, on the star map of the Cosmos.",
-        "radius": 1,
-        "x": 0,
-        "y": 0,
-        "initialKnown": false,
-        "areas": {}
+        "parentRegion": "Apokolips Reach"
       },
       "Order": {
         "order": 256
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Apokolips Orbit"
+      },
+      "Description": {
+        "text": "Below this choked gravity well churns the blackened crust of Apokolips, split by roaring fire pits that throw orange glare across the void of the Apokolips Reach. Heavy dreadnoughts, armored barges and slave transports drift through clouds of ash and orbital slag, while automated defense batteries and swarms of flying patrols scan every approaching hull before allowing descent into the smog or departure toward distant stars."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "An unmarked dreadnought sits dark in the ash shadow, its docking bays cycling cargo pods that emit a faint, rhythmic distress pulse on banned frequencies.\n\n## REGIONAL MAP PLACEMENT\nApokolips Orbit lies in Apokolips Reach, on the star map of the Cosmos."
+      },
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

@@ -3,18 +3,53 @@
     "id": "Imperial Guard Hall",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Imperial Guard Hall",
-        "radius": 1,
-        "region": "Imperial Guard Citadel Heights",
-        "factions": [
-          "Imperial Guard"
-        ],
-        "basicInfo": "A prestigious command and barracks complex for the empire's elite super-powered defenders. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Reception Hall, Operations Core, Archive Vault, Transit Bay.\n\n## LAYOUT\nAn honor hall the current roster passes daily, succession trial chambers where a fallen member's title is contested lethally often enough to matter, praetor quarters within sight of each other, and a loyalty assay.\n\n## WHO IS HERE\nImperial Guard members, candidates for vacant titles, and assay staff running tests everyone knows in advance and passes anyway.\n\n## ACCESS\nGuard standing or summons. The hall is not a public building.\n\n## WHAT YOU CAN DO HERE\nContest a title. Pass an assay whose result is predetermined and whose point is submission. Read the honor hall. Discover a praetor whose loyalty is to the seat rather than whoever holds it.",
+        "entryAreaId": "Honor Hall",
+        "parentRegion": "Imperial Guard Citadel Heights"
+      },
+      "Order": {
+        "order": 194
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Imperial Guard Hall"
+      },
+      "Description": {
+        "text": "A prestigious command and barracks complex for the empire's elite super-powered defenders. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Reception Hall, Operations Core, Archive Vault, Transit Bay.\n\n## LAYOUT\nAn honor hall the current roster passes daily, succession trial chambers where a fallen member's title is contested lethally often enough to matter, praetor quarters within sight of each other, and a loyalty assay.\n\n## WHO IS HERE\nImperial Guard members, candidates for vacant titles, and assay staff running tests everyone knows in advance and passes anyway.\n\n## ACCESS\nGuard standing or summons. The hall is not a public building.\n\n## WHAT YOU CAN DO HERE\nContest a title. Pass an assay whose result is predetermined and whose point is submission. Read the honor hall. Discover a praetor whose loyalty is to the seat rather than whoever holds it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Hall reinforces loyalty because the empire needs its icons to believe in themselves first. With the succession unresolved, every Guard member knows that loyalty to the throne may soon mean choosing a sister.\n\n## SECRET\nOne Guard member failed the Loyalty Assay last cycle, and the failure was erased from the record. Smasher saw it and has told no one.\n\n## PEOPLE\nPraetor Quarters: Gladiator, Praetor, strong as his confidence and loyal to whoever sits the throne. Loyalty Assay: Smasher (Izzy Kane), the Guard's human member, watching. Succession Trials: candidates for vacant titles. Fallen Standards: keepers of dead members' banners.\n\n## HOOKS\n- A vacant title is contested, and the challenger is backed by Deathbird.\n\n## REGIONAL MAP PLACEMENT\nImperial Guard Hall lies in Imperial Guard Citadel Heights, on the map of Chandilar.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Hall reinforces loyalty because the empire needs its icons to believe in themselves first. With the succession unresolved, every Guard member knows that loyalty to the throne may soon mean choosing a sister.\n\n## SECRET\nOne Guard member failed the Loyalty Assay last cycle, and the failure was erased from the record. Smasher saw it and has told no one.\n\n## PEOPLE\nPraetor Quarters: Gladiator, Praetor, strong as his confidence and loyal to whoever sits the throne. Loyalty Assay: Smasher (Izzy Kane), the Guard's human member, watching. Succession Trials: candidates for vacant titles. Fallen Standards: keepers of dead members' banners.\n\n## HOOKS\n- A vacant title is contested, and the challenger is backed by Deathbird.\n\n## REGIONAL MAP PLACEMENT\nImperial Guard Hall lies in Imperial Guard Citadel Heights, on the map of Chandilar."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/281f9df0-6cdc-453a-b420-3823fec51b88.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 9,
+        "max": 53
+      },
+      "VisualTags": {
+        "tags": [
           "elite barracks",
           "honor hall",
           "training vaults",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 9,
-          "max": 53
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/281f9df0-6cdc-453a-b420-3823fec51b88.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Honor Hall": true,
-          "Succession Trials": true,
-          "Praetor Quarters": true,
-          "Loyalty Assay": true,
-          "Training Amphitheatre": true,
-          "Fallen Standards": true
-        }
+        ]
       },
-      "Order": {
-        "order": 194
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Imperial Guard"
+        ]
       }
     }
   }

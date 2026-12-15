@@ -3,18 +3,53 @@
     "id": "Ivy Town",
     "components": {
       "Location": {
-        "x": 34,
-        "y": -13,
-        "name": "Ivy Town",
-        "radius": 1,
-        "region": "New England and Northeastern Academies",
-        "factions": [
-          "S.T.A.R. Labs"
-        ],
-        "basicInfo": "A scholarly river city built around university life, scientific research, lecture halls, laboratories, and the peculiar intensity of a place where intellectual curiosity regularly runs ahead of caution. Ivy Town feels quieter than the giant superhero metropolises, but it is one of the most important centers of theoretical science on Earth, with a long history of breakthroughs, accidents, and discoveries that change far more than the town itself.\n\n## LAYOUT\nA compact river city organized around the university — lecture halls, laboratories, faculty housing, and a downtown that exists to serve it. Research buildings hold equipment disproportionate to the town's size.\n\n## WHO IS HERE\nFaculty, graduate researchers, undergraduates, and townspeople whose livelihoods depend on the institution. Physics and materials research here punches far above the town's weight and attracts unusual visitors.\n\n## ACCESS\nOpen town, credentialed campus. Laboratory access requires sponsorship. The most interesting equipment is behind a faculty relationship rather than a lock.\n\n## WHAT YOU CAN DO HERE\nConsult on a problem requiring serious physics. Use laboratory equipment that exists in three places worldwide. Find a researcher whose work has attracted the wrong attention. Discover an experiment that has been running longer than its grant.",
+        "entryAreaId": "River Steps",
+        "parentRegion": "New England and Northeastern Academies"
+      },
+      "Order": {
+        "order": 25
+      },
+      "Transform": {
+        "position": {
+          "x": 34,
+          "y": -13
+        }
+      },
+      "Name": {
+        "name": "Ivy Town"
+      },
+      "Description": {
+        "text": "A scholarly river city built around university life, scientific research, lecture halls, laboratories, and the peculiar intensity of a place where intellectual curiosity regularly runs ahead of caution. Ivy Town feels quieter than the giant superhero metropolises, but it is one of the most important centers of theoretical science on Earth, with a long history of breakthroughs, accidents, and discoveries that change far more than the town itself.\n\n## LAYOUT\nA compact river city organized around the university — lecture halls, laboratories, faculty housing, and a downtown that exists to serve it. Research buildings hold equipment disproportionate to the town's size.\n\n## WHO IS HERE\nFaculty, graduate researchers, undergraduates, and townspeople whose livelihoods depend on the institution. Physics and materials research here punches far above the town's weight and attracts unusual visitors.\n\n## ACCESS\nOpen town, credentialed campus. Laboratory access requires sponsorship. The most interesting equipment is behind a faculty relationship rather than a lock.\n\n## WHAT YOU CAN DO HERE\nConsult on a problem requiring serious physics. Use laboratory equipment that exists in three places worldwide. Find a researcher whose work has attracted the wrong attention. Discover an experiment that has been running longer than its grant."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nIvy Town's danger is curiosity, not malice: too many people here believe that whatever can be understood should be pushed one step further. The Atom (Ray Palmer) teaches physics in the University Core and runs a size-change lab that only he fully understands.\n\n## SECRET\nA Science Annex experiment has run longer than its grant. A graduate team funded by S.T.A.R. Labs has been copying the Atom's shrinking research from discarded samples, and one of them has already gone small and not come back. The clue is a lab notebook entry that stops mid-sentence and a faint voice in the Science Annex vents.\n\n## PEOPLE\nFaculty, graduate researchers, undergraduates on the Old Quadrangle, and townspeople on the River Steps whose jobs depend on the university.\n\n## HOOKS\n- A student asks for help finding a lab partner who has not been seen in three days but whose phone still pings from the lab.\n- The Observatory Hill telescope records a signal that repeats a lecture given last week.\n\n## REGIONAL MAP PLACEMENT\nIvy Town lies in New England and Northeastern Academies, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nIvy Town's danger is curiosity, not malice: too many people here believe that whatever can be understood should be pushed one step further. The Atom (Ray Palmer) teaches physics in the University Core and runs a size-change lab that only he fully understands.\n\n## SECRET\nA Science Annex experiment has run longer than its grant. A graduate team funded by S.T.A.R. Labs has been copying the Atom's shrinking research from discarded samples, and one of them has already gone small and not come back. The clue is a lab notebook entry that stops mid-sentence and a faint voice in the Science Annex vents.\n\n## PEOPLE\nFaculty, graduate researchers, undergraduates on the Old Quadrangle, and townspeople on the River Steps whose jobs depend on the university.\n\n## HOOKS\n- A student asks for help finding a lab partner who has not been seen in three days but whose phone still pings from the lab.\n- The Observatory Hill telescope records a signal that repeats a lecture given last week.\n\n## REGIONAL MAP PLACEMENT\nIvy Town lies in New England and Northeastern Academies, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/11f26d73-a8c2-42ee-8f7f-eaa51238ee0f.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 42
+      },
+      "VisualTags": {
+        "tags": [
           "ivy-covered campus",
           "brick lecture halls",
           "research towers",
@@ -23,36 +58,15 @@
           "academic courtyards",
           "quiet science town",
           "autumn trees"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 42
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/11f26d73-a8c2-42ee-8f7f-eaa51238ee0f.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "River Steps": true,
-          "Rail Commons": true,
-          "Science Annex": true,
-          "Old Quadrangle": true,
-          "University Core": true,
-          "Observatory Hill": true
-        }
+        ]
       },
-      "Order": {
-        "order": 25
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "S.T.A.R. Labs"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Forward Command",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "War Camp Theta"
+      },
+      "Name": {
+        "name": "Forward Command"
+      },
+      "Description": {
+        "text": "A dug-in operations post within artillery range of the Badoon line, moved whenever it is ranged accurately. Officers work around a map table under a hooded lamp, with radios crackling along a wall of sandbags and timber. Runners come and go day and night. Everything inside is kept packed to move within the hour."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/c9cac2bd-5b3d-42f2-81f3-ba93896498cc.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Casualty Station",
           "Ammunition Cut"
-        ],
-        "description": "A dug-in operations post within artillery range of the Badoon line, moved whenever it is ranged accurately. Officers work around a map table under a hooded lamp, with radios crackling along a wall of sandbags and timber. Runners come and go day and night. Everything inside is kept packed to move within the hour.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c9cac2bd-5b3d-42f2-81f3-ba93896498cc.png"
-          }
-        },
-        "name": "Forward Command"
+        ]
       }
     }
   }

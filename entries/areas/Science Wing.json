@@ -3,25 +3,33 @@
     "id": "Science Wing",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "D.E.O. Headquarters"
+      },
+      "Name": {
+        "name": "Science Wing"
+      },
+      "Description": {
+        "text": "A secure laboratory section of atmospheric studies, xenobiology labs, signal analysis suites and recovered-material examination rooms. Glass-walled labs with airlocks and glove boxes line a white corridor. Xenobiologists work under shadowless light to the whine of centrifuges. Every sample carries two barcodes and a case number."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/2c9f298f-babe-42e1-8cc9-789e010df200.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Operations Core",
           "D.E.O. Records Vault",
           "D.E.O. Medical Isolation"
-        ],
-        "description": "A secure laboratory section of atmospheric studies, xenobiology labs, signal analysis suites and recovered-material examination rooms. Glass-walled labs with airlocks and glove boxes line a white corridor. Xenobiologists work under shadowless light to the whine of centrifuges. Every sample carries two barcodes and a case number.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/2c9f298f-babe-42e1-8cc9-789e010df200.png"
-          }
-        },
-        "name": "Science Wing"
+        ]
       }
     }
   }

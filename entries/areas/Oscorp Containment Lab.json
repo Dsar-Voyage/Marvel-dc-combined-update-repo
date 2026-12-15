@@ -3,25 +3,33 @@
     "id": "Oscorp Containment Lab",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Oscorp Tower"
+      },
+      "Name": {
+        "name": "Oscorp Containment Lab"
+      },
+      "Description": {
+        "text": "A restricted chamber cluster for unstable tests, dangerous specimens and the things the company cannot admit it built. Observation cells and airlocks ring a control room under hard white light, each threshold striped with hazard tape. Alarms test themselves each morning with a short wail. Those cleared to enter sign a fresh nondisclosure agreement every time."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/f8ccdb38-d79e-4cd3-ba6f-d827458386cb.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Biotech Labs",
           "R&D Floors",
           "Sublevel Storage"
-        ],
-        "description": "A restricted chamber cluster for unstable tests, dangerous specimens and the things the company cannot admit it built. Observation cells and airlocks ring a control room under hard white light, each threshold striped with hazard tape. Alarms test themselves each morning with a short wail. Those cleared to enter sign a fresh nondisclosure agreement every time.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/f8ccdb38-d79e-4cd3-ba6f-d827458386cb.png"
-          }
-        },
-        "name": "Oscorp Containment Lab"
+        ]
       }
     }
   }

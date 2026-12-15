@@ -3,46 +3,62 @@
     "id": "Test",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Test",
-        "radius": 1,
-        "region": "XU2kByc1",
-        "factions": [],
-        "basicInfo": "A hidden validator-support location inside Crab Land used only for reference-only settings records, deprecated placeholders, and non-spawning support objects. It is not a normal destination and should not appear during ordinary play.",
+        "entryAreaId": "Archive Shelf",
+        "parentRegion": "XU2kByc1"
+      },
+      "Order": {
+        "order": 0
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Test"
+      },
+      "Description": {
+        "text": "A hidden validator-support location inside Crab Land used only for reference-only settings records, deprecated placeholders, and non-spawning support objects. It is not a normal destination and should not appear during ordinary play."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "Reference-only holding location for settings records and deferred characters such as Oliver Grayson, who waits on the Archive Shelf until his arc is opened. It is not a destination and no party, character or scene is ever moved here.\n\n## REGIONAL MAP PLACEMENT\nTest lies in Test, on the map of Crab Land.",
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Reference-only holding location for settings records and deferred characters such as Oliver Grayson, who waits on the Archive Shelf until his arc is opened. It is not a destination and no party, character or scene is ever moved here.\n\n## REGIONAL MAP PLACEMENT\nTest lies in Test, on the map of Crab Land."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/4fef21ae-0819-4b9a-b105-f7b87b1d8199.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 35
+      },
+      "VisualTags": {
+        "tags": [
           "hidden support location",
           "validator storage",
           "crab land archive",
           "not for normal play",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 35
-        },
-        "complexityType": "simple",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/4fef21ae-0819-4b9a-b105-f7b87b1d8199.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Archive Shelf": true
-        }
+        ]
       },
-      "Order": {
-        "order": 0
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

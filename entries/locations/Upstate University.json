@@ -3,16 +3,53 @@
     "id": "Upstate University",
     "components": {
       "Location": {
-        "x": 16,
-        "y": 14,
-        "name": "Upstate University",
-        "radius": 5,
-        "region": "North Shore Campus District",
-        "factions": [],
-        "basicInfo": "A spacious university campus outside central Chicago, combining mature trees, open lawns, red-brick academic halls, modern glass research wings, dormitory blocks, sports facilities, and busy student plazas. Bicycles, food carts, campus buses, banners, and outdoor seating create a relaxed collegiate surface, while older utility tunnels and sealed concrete sublevels descend into spaces never intended for public access.\n\n## LAYOUT\nA spacious campus of red-brick halls, open lawns, and a sports complex, with student housing at the perimeter. The architecture building has studio spaces that run late. Beneath one wing, sublevels that appear on no student map.\n\n## WHO IS HERE\nStudents carrying full course loads and part-time work, faculty with research obligations, and campus staff. Nobody takes attendance at lectures, which shapes everything about student life here.\n\n## ACCESS\nOpen campus. Buildings lock overnight. Labs and studios require enrollment. The sublevels require credentials that the university's own administration cannot issue.\n\n## WHAT YOU CAN DO HERE\nDisappear into a large student body. Miss weeks and discover the consequence arrives all at once. Use university facilities and expertise. Find what is under the Sinclair wing. Be a student with a double life and learn how much of a degree depends on turning up.",
+        "entryAreaId": "Campus Green",
+        "parentRegion": "North Shore Campus District"
+      },
+      "Order": {
+        "order": 189
+      },
+      "Transform": {
+        "position": {
+          "x": 16,
+          "y": 14
+        }
+      },
+      "Name": {
+        "name": "Upstate University"
+      },
+      "Description": {
+        "text": "A spacious university campus outside central Chicago, combining mature trees, open lawns, red-brick academic halls, modern glass research wings, dormitory blocks, sports facilities, and busy student plazas. Bicycles, food carts, campus buses, banners, and outdoor seating create a relaxed collegiate surface, while older utility tunnels and sealed concrete sublevels descend into spaces never intended for public access.\n\n## LAYOUT\nA spacious campus of red-brick halls, open lawns, and a sports complex, with student housing at the perimeter. The architecture building has studio spaces that run late. Beneath one wing, sublevels that appear on no student map.\n\n## WHO IS HERE\nStudents carrying full course loads and part-time work, faculty with research obligations, and campus staff. Nobody takes attendance at lectures, which shapes everything about student life here.\n\n## ACCESS\nOpen campus. Buildings lock overnight. Labs and studios require enrollment. The sublevels require credentials that the university's own administration cannot issue.\n\n## WHAT YOU CAN DO HERE\nDisappear into a large student body. Miss weeks and discover the consequence arrives all at once. Use university facilities and expertise. Find what is under the Sinclair wing. Be a student with a double life and learn how much of a degree depends on turning up."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nD.A. Sinclair's old research rooms lie under ordinary university systems. The Sinclair Sublevels hold evidence of Reaniman experiments, sealed equipment and routes that someone with the right access or obsession can reopen.\n\n## SECRET\nSome Reaniman bodies were never removed from the Sinclair Sublevels. The clue: a utility tunnel door under the Architecture Building that is warm to the touch.\n\n## HOOKS\n- A student working late in the Architecture Building hears footsteps beneath the floor.\n\n## SCHEDULE\nThis location runs a fixed timetable. See the world lore entry \"Upstate University — Weekly Schedule\" for the full weekly structure and apply it consistently: scheduled blocks happen whether or not the player attends, absence is noticed by the people whose job it is to notice, and the administrative consequence arrives later rather than immediately.\n\n## REGIONAL MAP PLACEMENT\nUpstate University lies in North Shore Campus District, on the map of Greater Chicago.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nD.A. Sinclair's old research rooms lie under ordinary university systems. The Sinclair Sublevels hold evidence of Reaniman experiments, sealed equipment and routes that someone with the right access or obsession can reopen.\n\n## SECRET\nSome Reaniman bodies were never removed from the Sinclair Sublevels. The clue: a utility tunnel door under the Architecture Building that is warm to the touch.\n\n## HOOKS\n- A student working late in the Architecture Building hears footsteps beneath the floor.\n\n## SCHEDULE\nThis location runs a fixed timetable. See the world lore entry \"Upstate University — Weekly Schedule\" for the full weekly structure and apply it consistently: scheduled blocks happen whether or not the player attends, absence is noticed by the people whose job it is to notice, and the administrative consequence arrives later rather than immediately.\n\n## REGIONAL MAP PLACEMENT\nUpstate University lies in North Shore Campus District, on the map of Greater Chicago."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/8471abd1-0377-49c4-a511-15e13576a76f.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 29
+      },
+      "VisualTags": {
+        "tags": [
           "Midwestern university campus",
           "red brick academic halls",
           "glass research wings",
@@ -21,38 +58,10 @@
           "student bicycles",
           "dormitory blocks",
           "sealed concrete sublevels"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 29
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/8471abd1-0377-49c4-a511-15e13576a76f.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Campus Green": true,
-          "Lecture Halls": true,
-          "Sports Complex": true,
-          "Memorial Square": true,
-          "Campus Restaurant": true,
-          "Sinclair Sublevels": true,
-          "Student Dormitories": true,
-          "Architecture Building": true
-        }
+        ]
       },
-      "Order": {
-        "order": 189
+      "CircleCollider2D": {
+        "radius": 5
       }
     }
   }

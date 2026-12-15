@@ -3,19 +3,53 @@
     "id": "Gateway City",
     "components": {
       "Location": {
-        "x": -35,
-        "y": -20,
-        "name": "Gateway City",
-        "radius": 1,
-        "region": "Southern California Superhuman Coast",
-        "factions": [
-          "Justice League",
-          "Themysciran Amazons"
-        ],
-        "basicInfo": "A refined Pacific-facing city of pale stone museums, diplomatic buildings, biotech towers, old hillside districts, landscaped civic plazas, and a sheltered harbor. Classical facades and contemporary glass share the skyline, giving the city a cultured public identity that supports archaeology, international politics, corporate science, and Wonder Woman's broader civic world.\n\n## LAYOUT\nA refined Pacific-facing city of pale stone museums, diplomatic buildings, biotech towers, and hillside residential districts. Civic architecture is deliberate and the waterfront is preserved rather than developed.\n\n## WHO IS HERE\nMuseum and academic staff, diplomatic personnel, biotech researchers, and old residential families. The city has a genuine cultural establishment and a serious antiquities trade.\n\n## ACCESS\nFully open. Museums and institutions are publicly accessible; their collections and research wings are not. Diplomatic buildings run on accreditation.\n\n## WHAT YOU CAN DO HERE\nResearch antiquities and their provenance. Use diplomatic channels informally. Find an artefact whose acquisition record is falsified. Move in a cultural establishment where reputation is the currency.",
+        "entryAreaId": "Civic Crown",
+        "parentRegion": "Southern California Superhuman Coast"
+      },
+      "Order": {
+        "order": 96
+      },
+      "Transform": {
+        "position": {
+          "x": -35,
+          "y": -20
+        }
+      },
+      "Name": {
+        "name": "Gateway City"
+      },
+      "Description": {
+        "text": "A refined Pacific-facing city of pale stone museums, diplomatic buildings, biotech towers, old hillside districts, landscaped civic plazas, and a sheltered harbor. Classical facades and contemporary glass share the skyline, giving the city a cultured public identity that supports archaeology, international politics, corporate science, and Wonder Woman's broader civic world.\n\n## LAYOUT\nA refined Pacific-facing city of pale stone museums, diplomatic buildings, biotech towers, and hillside residential districts. Civic architecture is deliberate and the waterfront is preserved rather than developed.\n\n## WHO IS HERE\nMuseum and academic staff, diplomatic personnel, biotech researchers, and old residential families. The city has a genuine cultural establishment and a serious antiquities trade.\n\n## ACCESS\nFully open. Museums and institutions are publicly accessible; their collections and research wings are not. Diplomatic buildings run on accreditation.\n\n## WHAT YOU CAN DO HERE\nResearch antiquities and their provenance. Use diplomatic channels informally. Find an artefact whose acquisition record is falsified. Move in a cultural establishment where reputation is the currency."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nGateway City's elegance makes it excellent at moving artifacts, influence and unofficial diplomacy. The Themysciran embassy on the Embassy Coast is Wonder Woman's civic base on this coast, and the museums on Museum Terrace hold antiquities whose acquisition records are thinner than their labels.\n\n## SECRET\nA Museum Terrace curator launders looted antiquities through donor loans, and some of the pieces are Amazon relics stolen from Themyscira's outer shrines. Giganta (Doris Zeul) has been paid to move crates for the same curator. The clue is a crate in the Gateway City Harbor Gate customs shed listed as reproduction statuary that weighs as much as stone.\n\n## PEOPLE\nMuseum and academic staff, embassy aides on the Embassy Coast, biotech researchers commuting to Cale-Anderson Tower, and old families in North Heights who sit on every museum board.\n\n## HOOKS\n- An embassy aide asks for discreet help recovering a relic before Hippolyta hears it was stolen.\n- A gala on Museum Terrace has a security gap exactly the width of a giant.\n\n## REGIONAL MAP PLACEMENT\nGateway City lies in Southern California Superhuman Coast, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nGateway City's elegance makes it excellent at moving artifacts, influence and unofficial diplomacy. The Themysciran embassy on the Embassy Coast is Wonder Woman's civic base on this coast, and the museums on Museum Terrace hold antiquities whose acquisition records are thinner than their labels.\n\n## SECRET\nA Museum Terrace curator launders looted antiquities through donor loans, and some of the pieces are Amazon relics stolen from Themyscira's outer shrines. Giganta (Doris Zeul) has been paid to move crates for the same curator. The clue is a crate in the Gateway City Harbor Gate customs shed listed as reproduction statuary that weighs as much as stone.\n\n## PEOPLE\nMuseum and academic staff, embassy aides on the Embassy Coast, biotech researchers commuting to Cale-Anderson Tower, and old families in North Heights who sit on every museum board.\n\n## HOOKS\n- An embassy aide asks for discreet help recovering a relic before Hippolyta hears it was stolen.\n- A gala on Museum Terrace has a security gap exactly the width of a giant.\n\n## REGIONAL MAP PLACEMENT\nGateway City lies in Southern California Superhuman Coast, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/11441cb8-5800-41ad-9595-0fb4c57c0be7.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 2,
+        "max": 38
+      },
+      "VisualTags": {
+        "tags": [
           "coastal stone skyline",
           "embassy flags",
           "museum steps",
@@ -24,36 +58,16 @@
           "salt-air avenues",
           "gallery district",
           "sunlit civic monuments"
-        ],
-        "npcLevelRange": {
-          "min": 2,
-          "max": 38
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/11441cb8-5800-41ad-9595-0fb4c57c0be7.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Civic Crown": true,
-          "Gateway City Harbor Gate": true,
-          "Embassy Coast": true,
-          "North Heights": true,
-          "Museum Terrace": true,
-          "Old Stone Quarter": true
-        }
+        ]
       },
-      "Order": {
-        "order": 96
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Justice League",
+          "Themysciran Amazons"
+        ]
       }
     }
   }

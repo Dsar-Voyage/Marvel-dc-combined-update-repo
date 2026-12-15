@@ -3,18 +3,53 @@
     "id": "Tamaranean Palace",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Tamaranean Palace",
-        "radius": 1,
-        "region": "Royal Palace Cliffs",
-        "factions": [
-          "Tamaranean Crown"
-        ],
-        "basicInfo": "A radiant royal complex of dynastic authority, emotional openness, and the symbolic heart of Tamaranean identity. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Outer Stair, Throne Hall, Inner Vault, Sky Terrace.\n\n## LAYOUT\nA court of light open to the amber sky, royal gardens where informal negotiation happens, ancestral galleries recording the line including its exiles and hostages, and a star vault holding crown relics and treaty seals.\n\n## WHO IS HERE\nThe Crown, court factions divided on offworld contact, gardeners who are also negotiators, and envoys.\n\n## ACCESS\nRoyal, diplomatic, or emergency access. The court conducts governance with visible emotion.\n\n## WHAT YOU CAN DO HERE\nPetition the Crown. Negotiate among the flowers, where more is decided than in the hall. Read the ancestral galleries, including the difficult chapters that are displayed rather than edited. Reach the star vault.",
+        "entryAreaId": "Court of Light",
+        "parentRegion": "Royal Palace Cliffs"
+      },
+      "Order": {
+        "order": 181
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Tamaranean Palace"
+      },
+      "Description": {
+        "text": "A radiant royal complex of dynastic authority, emotional openness, and the symbolic heart of Tamaranean identity. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Outer Stair, Throne Hall, Inner Vault, Sky Terrace.\n\n## LAYOUT\nA court of light open to the amber sky, royal gardens where informal negotiation happens, ancestral galleries recording the line including its exiles and hostages, and a star vault holding crown relics and treaty seals.\n\n## WHO IS HERE\nThe Crown, court factions divided on offworld contact, gardeners who are also negotiators, and envoys.\n\n## ACCESS\nRoyal, diplomatic, or emergency access. The court conducts governance with visible emotion.\n\n## WHAT YOU CAN DO HERE\nPetition the Crown. Negotiate among the flowers, where more is decided than in the hall. Read the ancestral galleries, including the difficult chapters that are displayed rather than edited. Reach the star vault."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Palace is beautiful because Tamaran expects rulership to be visible and personal. The court is divided over how open Tamaran should be. Komand'r, passed over for the throne, works the Royal Gardens and courts the hardliners.\n\n## SECRET\nIn the Line of Koriand'r gallery, a portrait panel was swapped for a copy that leaves out part of Koriand'r's claim. The original is hidden in Komand'r's quarters.\n\n## PEOPLE\n- Royal Gardens: Komand'r and courtiers.\n- Court of Light and Petition Terrace: the Crown's officials and petitioners.\n- Guard Hall: royal guards loyal to the Crown.\n\n## HOOKS\n- Komand'r invites a visitor into a conversation that is an offer.\n- The Star Vault is missing a treaty seal, and the guards are looking for a culprit.\n\n## REGIONAL MAP PLACEMENT\nTamaranean Palace lies in Royal Palace Cliffs, on the map of Tamaran.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Palace is beautiful because Tamaran expects rulership to be visible and personal. The court is divided over how open Tamaran should be. Komand'r, passed over for the throne, works the Royal Gardens and courts the hardliners.\n\n## SECRET\nIn the Line of Koriand'r gallery, a portrait panel was swapped for a copy that leaves out part of Koriand'r's claim. The original is hidden in Komand'r's quarters.\n\n## PEOPLE\n- Royal Gardens: Komand'r and courtiers.\n- Court of Light and Petition Terrace: the Crown's officials and petitioners.\n- Guard Hall: royal guards loyal to the Crown.\n\n## HOOKS\n- Komand'r invites a visitor into a conversation that is an offer.\n- The Star Vault is missing a treaty seal, and the guards are looking for a culprit.\n\n## REGIONAL MAP PLACEMENT\nTamaranean Palace lies in Royal Palace Cliffs, on the map of Tamaran."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/ee6ec96a-beb0-4f72-abfe-b7930c441c01.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 7,
+        "max": 49
+      },
+      "VisualTags": {
+        "tags": [
           "sunlit palace",
           "organic towers",
           "royal gardens",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 7,
-          "max": 49
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/ee6ec96a-beb0-4f72-abfe-b7930c441c01.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Court of Light": true,
-          "Royal Gardens": true,
-          "Line of Koriand'r": true,
-          "Star Vault": true,
-          "Guard Hall": true,
-          "Petition Terrace": true
-        }
+        ]
       },
-      "Order": {
-        "order": 181
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Tamaranean Crown"
+        ]
       }
     }
   }

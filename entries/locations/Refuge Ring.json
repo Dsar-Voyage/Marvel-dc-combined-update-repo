@@ -3,16 +3,53 @@
     "id": "Refuge Ring",
     "components": {
       "Location": {
-        "x": 22,
-        "y": 0,
-        "name": "Refuge Ring",
-        "radius": 1,
-        "region": "Vega System",
-        "factions": [],
-        "basicInfo": "A makeshift refuge station of displaced crews, barter economies, and survival politics in orbit around larger wars. Its visible life is shaped by salvage rights, dock favors, cheap repairs, contraband, crew politics, rumors, and survival outside clean jurisdiction, especially around Dock Spine, Trade Row, Back Warrens, Signal Mast.\n\n## LAYOUT\nA makeshift market of people selling what they carried, habitats extended past design capacity, a registry post keeping a list that has outlived several administrations, and a watch mast facing the Vega approaches.\n\n## WHO IS HERE\nRefugees from a dozen failed worlds, registry keepers, volunteer watchers who know exactly what they are watching for, and traders pricing desperation on both sides.\n\n## ACCESS\nOpen. The ring takes people in past the point of safety.\n\n## WHAT YOU CAN DO HERE\nTrade with people who have nothing. Search the registry for a name. Stand watch. Discover the habitats are structurally suspect and continuously occupied anyway.",
+        "entryAreaId": "Makeshift Market",
+        "parentRegion": "Vega System"
+      },
+      "Order": {
+        "order": 83
+      },
+      "Transform": {
+        "position": {
+          "x": 22,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Refuge Ring"
+      },
+      "Description": {
+        "text": "A makeshift refuge station of displaced crews, barter economies, and survival politics in orbit around larger wars. Its visible life is shaped by salvage rights, dock favors, cheap repairs, contraband, crew politics, rumors, and survival outside clean jurisdiction, especially around Dock Spine, Trade Row, Back Warrens, Signal Mast.\n\n## LAYOUT\nA makeshift market of people selling what they carried, habitats extended past design capacity, a registry post keeping a list that has outlived several administrations, and a watch mast facing the Vega approaches.\n\n## WHO IS HERE\nRefugees from a dozen failed worlds, registry keepers, volunteer watchers who know exactly what they are watching for, and traders pricing desperation on both sides.\n\n## ACCESS\nOpen. The ring takes people in past the point of safety.\n\n## WHAT YOU CAN DO HERE\nTrade with people who have nothing. Search the registry for a name. Stand watch. Discover the habitats are structurally suspect and continuously occupied anyway."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe ring shelters refugees from a dozen failed worlds past the point of safety. The registry keepers hold the only list of who is alive and where.\n\n## SECRET\nA registry clerk at the Registry Post is selling convoy times to the old occupiers because her family is being held hostage. The Water Reclamation system is also failing faster than reported.\n\n## PEOPLE\n- Registry Post: registry keepers.\n- Makeshift Market: refugees trading what they carried.\n- Watch Mast: volunteer watchers.\n\n## HOOKS\n- A clerk asks a visitor to search for a name.\n- The water runs short.\n\n## REGIONAL MAP PLACEMENT\nRefuge Ring lies in Vega System, on the star map of the Cosmos.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe ring shelters refugees from a dozen failed worlds past the point of safety. The registry keepers hold the only list of who is alive and where.\n\n## SECRET\nA registry clerk at the Registry Post is selling convoy times to the old occupiers because her family is being held hostage. The Water Reclamation system is also failing faster than reported.\n\n## PEOPLE\n- Registry Post: registry keepers.\n- Makeshift Market: refugees trading what they carried.\n- Watch Mast: volunteer watchers.\n\n## HOOKS\n- A clerk asks a visitor to search for a name.\n- The water runs short.\n\n## REGIONAL MAP PLACEMENT\nRefuge Ring lies in Vega System, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/150b5c0f-601d-4df1-9a7c-fcfd917e202e.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 32
+      },
+      "VisualTags": {
+        "tags": [
           "ring station",
           "makeshift markets",
           "patched habitats",
@@ -22,36 +59,10 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 32
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/150b5c0f-601d-4df1-9a7c-fcfd917e202e.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Makeshift Market": true,
-          "Patched Habitats": true,
-          "Registry Post": true,
-          "Watch Mast": true,
-          "Water Reclamation": true,
-          "Schooling Deck": true
-        }
+        ]
       },
-      "Order": {
-        "order": 83
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

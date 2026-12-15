@@ -3,16 +3,53 @@
     "id": "Embassy Halo",
     "components": {
       "Location": {
-        "x": -19.1,
-        "y": -11,
-        "name": "Embassy Halo",
-        "radius": 1,
-        "region": "Council Nexus",
-        "factions": [],
-        "basicInfo": "A ring of guarded embassies, secure residences, and tightly controlled hospitality built around protocol and leverage. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Arrival Concourse, Embassy Hall, Council Chamber, Security Ring.\n\n## LAYOUT\nAn ambassador ring with no first position, a credential office that can end a government's access overnight, neutral commons where envoys meet without staff, and sealed legations for delegations under dispute.\n\n## WHO IS HERE\nAmbassadors, credential officers, envoys off duty, and disputed delegations insulated at their own request.\n\n## ACCESS\nAccreditation, or invitation to the commons. Seating disputes are settled by lottery.\n\n## WHAT YOU CAN DO HERE\nEstablish or challenge diplomatic standing. Learn more in the commons than in any session. Have a credential revoked. Use a sealed legation as sanctuary.",
+        "entryAreaId": "Ambassador Ring",
+        "parentRegion": "Council Nexus"
+      },
+      "Order": {
+        "order": 94
+      },
+      "Transform": {
+        "position": {
+          "x": -19.1,
+          "y": -11
+        }
+      },
+      "Name": {
+        "name": "Embassy Halo"
+      },
+      "Description": {
+        "text": "A ring of guarded embassies, secure residences, and tightly controlled hospitality built around protocol and leverage. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Arrival Concourse, Embassy Hall, Council Chamber, Security Ring.\n\n## LAYOUT\nAn ambassador ring with no first position, a credential office that can end a government's access overnight, neutral commons where envoys meet without staff, and sealed legations for delegations under dispute.\n\n## WHO IS HERE\nAmbassadors, credential officers, envoys off duty, and disputed delegations insulated at their own request.\n\n## ACCESS\nAccreditation, or invitation to the commons. Seating disputes are settled by lottery.\n\n## WHAT YOU CAN DO HERE\nEstablish or challenge diplomatic standing. Learn more in the commons than in any session. Have a credential revoked. Use a sealed legation as sanctuary."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nA ring of embassies with no first position, where seating disputes are settled by lottery and access can be ended overnight by the Credential Office.\n\n## SECRET\nThe Sealed Legation's disputed delegation is a Skrull deep-cover team using diplomatic seals to move identities. Its staff never visit the Envoy Infirmary, where a scan would show it.\n\n## PEOPLE\nAmbassador Ring: ambassadors and their staffs. Credential Office: officers, some of whom take instruction from whichever delegation paid last. Neutral Commons: envoys meeting without staff. Envoy Infirmary: a physician who notices who never comes in.\n\n## HOOKS\n- A revocation order against a Coalition delegation has already been drafted and dated in advance.\n\n## REGIONAL MAP PLACEMENT\nEmbassy Halo lies in Council Nexus, on the star map of the Cosmos.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nA ring of embassies with no first position, where seating disputes are settled by lottery and access can be ended overnight by the Credential Office.\n\n## SECRET\nThe Sealed Legation's disputed delegation is a Skrull deep-cover team using diplomatic seals to move identities. Its staff never visit the Envoy Infirmary, where a scan would show it.\n\n## PEOPLE\nAmbassador Ring: ambassadors and their staffs. Credential Office: officers, some of whom take instruction from whichever delegation paid last. Neutral Commons: envoys meeting without staff. Envoy Infirmary: a physician who notices who never comes in.\n\n## HOOKS\n- A revocation order against a Coalition delegation has already been drafted and dated in advance.\n\n## REGIONAL MAP PLACEMENT\nEmbassy Halo lies in Council Nexus, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/620e818e-e389-4ce7-89f2-eb01bf638fce.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 32
+      },
+      "VisualTags": {
+        "tags": [
           "embassy ring",
           "secure residences",
           "neutral causeways",
@@ -22,36 +59,10 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 32
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/620e818e-e389-4ce7-89f2-eb01bf638fce.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Ambassador Ring": true,
-          "Credential Office": true,
-          "Neutral Commons": true,
-          "Sealed Legation": true,
-          "Envoy Infirmary": true,
-          "Cultural Annex": true
-        }
+        ]
       },
-      "Order": {
-        "order": 94
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

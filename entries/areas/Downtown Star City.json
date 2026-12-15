@@ -3,25 +3,33 @@
     "id": "Downtown Star City",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Star City"
+      },
+      "Name": {
+        "name": "Downtown Star City"
+      },
+      "Description": {
+        "text": "A busy urban center of government towers, office blocks, nightlife, protest spaces and visible class contrasts. Mirrored towers rise over older stone blocks, and tents line underpasses within sight of marble lobbies. Traffic, buskers and the odd rally chant echo between the buildings. Office doorways that empty at five are full of sleepers by midnight."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/7ddd4363-4c17-46c8-ac03-f7ca7e570f9a.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Queen Tower District",
           "The Glades",
           "Star Harbor"
-        ],
-        "description": "A busy urban center of government towers, office blocks, nightlife, protest spaces and visible class contrasts. Mirrored towers rise over older stone blocks, and tents line underpasses within sight of marble lobbies. Traffic, buskers and the odd rally chant echo between the buildings. Office doorways that empty at five are full of sleepers by midnight.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/7ddd4363-4c17-46c8-ac03-f7ca7e570f9a.png"
-          }
-        },
-        "name": "Downtown Star City"
+        ]
       }
     }
   }

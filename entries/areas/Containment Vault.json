@@ -3,24 +3,32 @@
     "id": "Containment Vault",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Martian Underground City"
+      },
+      "Name": {
+        "name": "Containment Vault"
+      },
+      "Description": {
+        "text": "A hardened biosecurity complex of isolated cells, fire systems, sonic disruptors and independent airlocks built for suspected Sequid organisms and compromised hosts. Red-lit corridors link cells lined against fire. Disruptor emitters tick through their tests on a fixed cycle. Staff enter in pairs and leave through decontamination, every time."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/ac7e98b1-25e7-49bd-bec2-936a03fa3f0d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Quarantine Gate",
           "Telepathic Forum"
-        ],
-        "description": "A hardened biosecurity complex of isolated cells, fire systems, sonic disruptors and independent airlocks built for suspected Sequid organisms and compromised hosts. Red-lit corridors link cells lined against fire. Disruptor emitters tick through their tests on a fixed cycle. Staff enter in pairs and leave through decontamination, every time.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ac7e98b1-25e7-49bd-bec2-936a03fa3f0d.png"
-          }
-        },
-        "name": "Containment Vault"
+        ]
       }
     }
   }

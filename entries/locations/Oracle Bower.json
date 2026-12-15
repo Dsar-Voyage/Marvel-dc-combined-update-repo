@@ -3,18 +3,53 @@
     "id": "Oracle Bower",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Oracle Bower",
-        "radius": 1,
-        "region": "Oracle Bower Hollows",
-        "factions": [
-          "Spider Society"
-        ],
-        "basicInfo": "A quieter advisory enclave of suspended chambers, silk screens, and meditative platforms where pattern-reading matters more than speed. Its visible life is shaped by strand traffic, anomaly triage, webway repair, identity confusion, mission routing, and the fear that one loose thread becomes many crises, especially around Silk Grove, Vision Chamber, Quiet Perch, Training Nets.\n\n## LAYOUT\nA grown chamber where the Web's patterns are read, with attendants stationed at the reading faces and a quiet that the rest of the Nexus lacks.\n\n## WHO IS HERE\nOracle attendants, and whoever has come to ask about a pattern they are part of.\n\n## ACCESS\nSociety standing and a genuine question.\n\n## WHAT YOU CAN DO HERE\nRead a pattern and learn your place in it. Ask about canon pressure and dislike the answer. Consult before acting, which the Society considers mandatory and members frequently skip.",
+        "entryAreaId": "Silk Grove",
+        "parentRegion": "Oracle Bower Hollows"
+      },
+      "Order": {
+        "order": 107
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Oracle Bower"
+      },
+      "Description": {
+        "text": "A quieter advisory enclave of suspended chambers, silk screens, and meditative platforms where pattern-reading matters more than speed. Its visible life is shaped by strand traffic, anomaly triage, webway repair, identity confusion, mission routing, and the fear that one loose thread becomes many crises, especially around Silk Grove, Vision Chamber, Quiet Perch, Training Nets.\n\n## LAYOUT\nA grown chamber where the Web's patterns are read, with attendants stationed at the reading faces and a quiet that the rest of the Nexus lacks.\n\n## WHO IS HERE\nOracle attendants, and whoever has come to ask about a pattern they are part of.\n\n## ACCESS\nSociety standing and a genuine question.\n\n## WHAT YOU CAN DO HERE\nRead a pattern and learn your place in it. Ask about canon pressure and dislike the answer. Consult before acting, which the Society considers mandatory and members frequently skip."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe quiet center of the Nexus, where patterns are read before anyone acts. The Society treats consultation as mandatory, and members skip it constantly.\n\n## SECRET\nMadame Web has foreseen a death among the Society's members and has been rearranging assignments to delay it. The pattern of her changes, posted at the Reading Alcoves, points at one name.\n\n## PEOPLE\nVision Chamber: Madame Web (Cassandra Webb), blind, precise, kind in a way that does not soften the answer. Pattern Loom and Reading Alcoves: attendants who read alongside her. Training Nets: new members learning to fall safely.\n\n## HOOKS\n- Madame Web asks a party to keep one member off a mission without saying why.\n\n## REGIONAL MAP PLACEMENT\nOracle Bower lies in Oracle Bower Hollows, on the map of Web of Life.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe quiet center of the Nexus, where patterns are read before anyone acts. The Society treats consultation as mandatory, and members skip it constantly.\n\n## SECRET\nMadame Web has foreseen a death among the Society's members and has been rearranging assignments to delay it. The pattern of her changes, posted at the Reading Alcoves, points at one name.\n\n## PEOPLE\nVision Chamber: Madame Web (Cassandra Webb), blind, precise, kind in a way that does not soften the answer. Pattern Loom and Reading Alcoves: attendants who read alongside her. Training Nets: new members learning to fall safely.\n\n## HOOKS\n- Madame Web asks a party to keep one member off a mission without saying why.\n\n## REGIONAL MAP PLACEMENT\nOracle Bower lies in Oracle Bower Hollows, on the map of Web of Life."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/6d17fd1e-fd38-4bf6-afcb-9a92e413bcaa.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 7,
+        "max": 46
+      },
+      "VisualTags": {
+        "tags": [
           "white silk curtains",
           "hanging lanterns",
           "suspended platforms",
@@ -27,36 +62,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 7,
-          "max": 46
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/6d17fd1e-fd38-4bf6-afcb-9a92e413bcaa.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Silk Grove": true,
-          "Quiet Perch": true,
-          "Training Nets": true,
-          "Vision Chamber": true,
-          "Pattern Loom": true,
-          "Reading Alcoves": true
-        }
+        ]
       },
-      "Order": {
-        "order": 107
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Spider Society"
+        ]
       }
     }
   }

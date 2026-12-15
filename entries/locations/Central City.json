@@ -3,20 +3,53 @@
     "id": "Central City",
     "components": {
       "Location": {
-        "x": -25,
-        "y": 18,
-        "name": "Central City",
-        "radius": 1,
-        "region": "Central United States Hero Belt",
-        "factions": [
-          "Justice League",
-          "S.T.A.R. Labs",
-          "A.R.G.U.S."
-        ],
-        "basicInfo": "A sleek Midwestern metropolis of scientific ambition, reliable public infrastructure, and civic optimism built around the belief that problems can be solved if people move fast enough and think clearly enough. That optimism is genuine, but it lives beside temporal accidents, experimental fallout, mirror-born threats, and a citywide habit of treating the impossible like tomorrow's maintenance problem.\n\n## LAYOUT\nA sleek metropolis of clean infrastructure, science facilities, and civic optimism, laid out on a grid with a river separating it from Keystone. Public transit works. The scientific establishment is unusually well-funded.\n\n## WHO IS HERE\nResearchers, municipal staff, police with a metahuman task force, and a population that trusts its institutions and its local hero. Twin-city rivalry with Keystone is real and mostly good-natured.\n\n## ACCESS\nFully open and easy to move through. Research facilities gate by credential. Police cooperation is available to anyone with standing.\n\n## WHAT YOU CAN DO HERE\nMove very fast on very good infrastructure. Use scientific facilities and cooperative police. Investigate a particle-science accident. Discover that civic optimism makes the city slow to believe something is wrong.",
+        "entryAreaId": "Flash Museum",
+        "parentRegion": "Central United States Hero Belt"
+      },
+      "Order": {
+        "order": 91
+      },
+      "Transform": {
+        "position": {
+          "x": -25,
+          "y": 18
+        }
+      },
+      "Name": {
+        "name": "Central City"
+      },
+      "Description": {
+        "text": "A sleek Midwestern metropolis of scientific ambition, reliable public infrastructure, and civic optimism built around the belief that problems can be solved if people move fast enough and think clearly enough. That optimism is genuine, but it lives beside temporal accidents, experimental fallout, mirror-born threats, and a citywide habit of treating the impossible like tomorrow's maintenance problem.\n\n## LAYOUT\nA sleek metropolis of clean infrastructure, science facilities, and civic optimism, laid out on a grid with a river separating it from Keystone. Public transit works. The scientific establishment is unusually well-funded.\n\n## WHO IS HERE\nResearchers, municipal staff, police with a metahuman task force, and a population that trusts its institutions and its local hero. Twin-city rivalry with Keystone is real and mostly good-natured.\n\n## ACCESS\nFully open and easy to move through. Research facilities gate by credential. Police cooperation is available to anyone with standing.\n\n## WHAT YOU CAN DO HERE\nMove very fast on very good infrastructure. Use scientific facilities and cooperative police. Investigate a particle-science accident. Discover that civic optimism makes the city slow to believe something is wrong."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nCentral City looks stable because its institutions are used to impossible disruptions. Its scientific optimism keeps creating openings for accidents, time distortion and specialized criminals. The Flash works from the CCPD Precinct Core as a forensic scientist and hero.\n\n## SECRET\nReverse-Flash (Eobard Thawne) works at the Flash Museum under a false identity, studying The Flash's every public appearance. The clue: a speed-force residue at the museum that matches an unsolved case file at the CCPD Precinct Core.\n\n## PEOPLE\n- Iron Heights Approach: Captain Cold (Leonard Snart) and Heat Wave (Mick Rory), planning a break.\n- Mercury Park: Black Flash, which appears when a speedster is close to death.\n- S.T.A.R. Labs Central Campus: researchers and an after-hours security crew.\n\n## HOOKS\n- In S.T.A.R. Labs After Hours a particle test fails and gives a night-shift worker powers.\n- Black Flash is seen in Mercury Park, and every speedster in town gets nervous.\n\n## REGIONAL MAP PLACEMENT\nCentral City lies in Central United States Hero Belt, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nCentral City looks stable because its institutions are used to impossible disruptions. Its scientific optimism keeps creating openings for accidents, time distortion and specialized criminals. The Flash works from the CCPD Precinct Core as a forensic scientist and hero.\n\n## SECRET\nReverse-Flash (Eobard Thawne) works at the Flash Museum under a false identity, studying The Flash's every public appearance. The clue: a speed-force residue at the museum that matches an unsolved case file at the CCPD Precinct Core.\n\n## PEOPLE\n- Iron Heights Approach: Captain Cold (Leonard Snart) and Heat Wave (Mick Rory), planning a break.\n- Mercury Park: Black Flash, which appears when a speedster is close to death.\n- S.T.A.R. Labs Central Campus: researchers and an after-hours security crew.\n\n## HOOKS\n- In S.T.A.R. Labs After Hours a particle test fails and gives a night-shift worker powers.\n- Black Flash is seen in Mercury Park, and every speedster in town gets nervous.\n\n## REGIONAL MAP PLACEMENT\nCentral City lies in Central United States Hero Belt, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/278dda22-5238-4788-91c8-555bcc70a49f.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 2,
+        "max": 60
+      },
+      "VisualTags": {
+        "tags": [
           "clean skyline",
           "glass towers",
           "light rail",
@@ -25,38 +58,17 @@
           "public plazas",
           "river bridges",
           "bright city lighting"
-        ],
-        "npcLevelRange": {
-          "min": 2,
-          "max": 60
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/278dda22-5238-4788-91c8-555bcc70a49f.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Flash Museum": true,
-          "Mercury Park": true,
-          "Downtown Central": true,
-          "CCPD Precinct Core": true,
-          "Central Riverfront": true,
-          "Iron Heights Approach": true,
-          "S.T.A.R. Labs Central Campus": true,
-          "Saints & Sinners": true
-        }
+        ]
       },
-      "Order": {
-        "order": 91
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Justice League",
+          "S.T.A.R. Labs",
+          "A.R.G.U.S."
+        ]
       }
     }
   }

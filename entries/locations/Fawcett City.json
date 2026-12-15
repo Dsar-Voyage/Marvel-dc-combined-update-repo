@@ -3,20 +3,53 @@
     "id": "Fawcett City",
     "components": {
       "Location": {
-        "x": 15,
-        "y": 18,
-        "name": "Fawcett City",
-        "radius": 1,
-        "region": "Central United States Hero Belt",
-        "factions": [
-          "Justice League",
-          "Justice Society of America",
-          "Kobra Cult"
-        ],
-        "basicInfo": "A bright Midwestern city of museums, broad avenues, radio-era civic pride, and magical undercurrents concealed beneath wholesome public ritual. Its optimism is real, which is exactly why its stranger secrets and mythic disturbances hit with such uncanny force.\n\n## LAYOUT\nA bright Midwestern city of museums, broad avenues, and radio-era civic architecture that has been maintained rather than replaced. Beneath the civic pride runs a magical undercurrent that residents half-know about.\n\n## WHO IS HERE\nMuseum staff, municipal employees, families, and a population with an old-fashioned civic culture. A small number of residents know exactly what the undercurrent is and do not discuss it.\n\n## ACCESS\nFully open. The magical layer is gated by relationship and by having been noticed, not by security.\n\n## WHAT YOU CAN DO HERE\nInvestigate magic in a place that treats it as folklore. Use civic institutions that are genuinely helpful. Find a child who has been handed something enormous. Access a mystic site through a museum's collection.",
+        "entryAreaId": "Fawcett City Museum Mile",
+        "parentRegion": "Central United States Hero Belt"
+      },
+      "Order": {
+        "order": 95
+      },
+      "Transform": {
+        "position": {
+          "x": 15,
+          "y": 18
+        }
+      },
+      "Name": {
+        "name": "Fawcett City"
+      },
+      "Description": {
+        "text": "A bright Midwestern city of museums, broad avenues, radio-era civic pride, and magical undercurrents concealed beneath wholesome public ritual. Its optimism is real, which is exactly why its stranger secrets and mythic disturbances hit with such uncanny force.\n\n## LAYOUT\nA bright Midwestern city of museums, broad avenues, and radio-era civic architecture that has been maintained rather than replaced. Beneath the civic pride runs a magical undercurrent that residents half-know about.\n\n## WHO IS HERE\nMuseum staff, municipal employees, families, and a population with an old-fashioned civic culture. A small number of residents know exactly what the undercurrent is and do not discuss it.\n\n## ACCESS\nFully open. The magical layer is gated by relationship and by having been noticed, not by security.\n\n## WHAT YOU CAN DO HERE\nInvestigate magic in a place that treats it as folklore. Use civic institutions that are genuinely helpful. Find a child who has been handed something enormous. Access a mystic site through a museum's collection."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nFawcett City looks wholesome, which lets magical corruption and conspiracies hide behind normalcy. Shazam (Billy Batson) and Mary Marvel (Mary Batson) are children who become adult heroes by speaking one word. The Kobra Cult has set up a training camp on an abandoned farm outside town.\n\n## SECRET\nMister Mind, a telepathic worm, lives in a Fawcett City Museum Mile display case and controls Doctor Sivana's broadcasts. The clue: visitors to the exhibit forget a few minutes of their day.\n\n## PEOPLE\n- Downtown Fawcett: Shazam. Civic Gardens: Mary Marvel.\n- Whiz Media Row: Doctor Sivana, buying airtime.\n- Fawcett City Southside Blocks: a community center that is a Kobra Cult recruiting front.\n\n## HOOKS\n- A teenager recruited by the community center wants to leave the Kobra camp.\n\n## REGIONAL MAP PLACEMENT\nFawcett City lies in Central United States Hero Belt, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nFawcett City looks wholesome, which lets magical corruption and conspiracies hide behind normalcy. Shazam (Billy Batson) and Mary Marvel (Mary Batson) are children who become adult heroes by speaking one word. The Kobra Cult has set up a training camp on an abandoned farm outside town.\n\n## SECRET\nMister Mind, a telepathic worm, lives in a Fawcett City Museum Mile display case and controls Doctor Sivana's broadcasts. The clue: visitors to the exhibit forget a few minutes of their day.\n\n## PEOPLE\n- Downtown Fawcett: Shazam. Civic Gardens: Mary Marvel.\n- Whiz Media Row: Doctor Sivana, buying airtime.\n- Fawcett City Southside Blocks: a community center that is a Kobra Cult recruiting front.\n\n## HOOKS\n- A teenager recruited by the community center wants to leave the Kobra camp.\n\n## REGIONAL MAP PLACEMENT\nFawcett City lies in Central United States Hero Belt, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/4aa614dd-6565-4e82-bb02-2ebd3ef9e9f3.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 2,
+        "max": 50
+      },
+      "VisualTags": {
+        "tags": [
           "golden-age skyline",
           "broad avenues",
           "museum steps",
@@ -25,37 +58,17 @@
           "classic theaters",
           "midwestern rooftops",
           "sunlit civic stone"
-        ],
-        "npcLevelRange": {
-          "min": 2,
-          "max": 50
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/4aa614dd-6565-4e82-bb02-2ebd3ef9e9f3.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Fawcett City Museum Mile": true,
-          "Civic Gardens": true,
-          "Rail Yard Edge": true,
-          "Whiz Media Row": true,
-          "Riverfront Park": true,
-          "Downtown Fawcett": true,
-          "Fawcett City Southside Blocks": true
-        }
+        ]
       },
-      "Order": {
-        "order": 95
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Justice League",
+          "Justice Society of America",
+          "Kobra Cult"
+        ]
       }
     }
   }

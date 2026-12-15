@@ -3,19 +3,53 @@
     "id": "Ravencroft Institute",
     "components": {
       "Location": {
-        "x": -15,
-        "y": -20,
-        "name": "Ravencroft Institute",
-        "radius": 1,
-        "region": "East River and Westchester Approach",
-        "factions": [
-          "S.H.I.E.L.D.",
-          "Sinister Six"
-        ],
-        "basicInfo": "A grim psychiatric and superhuman containment facility built to hold criminal minds, unstable powers, and the dangerous overlap between trauma and monstrosity. Ravencroft carries the atmosphere of old medicine wrapped around modern suppression technology, with a public face of treatment and a deeper reality of fear, experimentation, and breakdown.\n\n## LAYOUT\nA secure psychiatric facility with genuine clinical infrastructure and containment fitted around it. Treatment wings, secure wings, and an administrative block that mediates between them badly. The architecture is older than the security and it shows.\n\n## WHO IS HERE\nClinicians who are genuinely trying, security staff who are underfunded, administrators managing liability, and patients whose conditions and capabilities do not separate cleanly. Researchers visit with permissions that are reviewed too rarely.\n\n## ACCESS\nClinical and legal visits by appointment with supervision. Research access requires institutional sponsorship. Security is real and has failed before, which everyone here is aware of.\n\n## WHAT YOU CAN DO HERE\nInterview a patient whose testimony matters. Access clinical records that explain a pattern. Find a research program that should have been stopped. Watch treatment and containment pull in opposite directions. Be committed here, which is easier than it should be.",
+        "entryAreaId": "Front Admissions",
+        "parentRegion": "East River and Westchester Approach"
+      },
+      "Order": {
+        "order": 202
+      },
+      "Transform": {
+        "position": {
+          "x": -15,
+          "y": -20
+        }
+      },
+      "Name": {
+        "name": "Ravencroft Institute"
+      },
+      "Description": {
+        "text": "A grim psychiatric and superhuman containment facility built to hold criminal minds, unstable powers, and the dangerous overlap between trauma and monstrosity. Ravencroft carries the atmosphere of old medicine wrapped around modern suppression technology, with a public face of treatment and a deeper reality of fear, experimentation, and breakdown.\n\n## LAYOUT\nA secure psychiatric facility with genuine clinical infrastructure and containment fitted around it. Treatment wings, secure wings, and an administrative block that mediates between them badly. The architecture is older than the security and it shows.\n\n## WHO IS HERE\nClinicians who are genuinely trying, security staff who are underfunded, administrators managing liability, and patients whose conditions and capabilities do not separate cleanly. Researchers visit with permissions that are reviewed too rarely.\n\n## ACCESS\nClinical and legal visits by appointment with supervision. Research access requires institutional sponsorship. Security is real and has failed before, which everyone here is aware of.\n\n## WHAT YOU CAN DO HERE\nInterview a patient whose testimony matters. Access clinical records that explain a pattern. Find a research program that should have been stopped. Watch treatment and containment pull in opposite directions. Be committed here, which is easier than it should be."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nRavencroft encourages the belief that containment and understanding are the same thing; they rarely are. Clinicians in the Clinical Core are genuinely trying, the security budget is short, and the Isolation Level holds patients whose powers outgrew their diagnoses. S.H.I.E.L.D. keeps a liaison here to collect anything useful.\n\n## SECRET\nThe Ravencroft Research Annex runs an Oscorp-funded study that draws blood and tissue from powered patients without signed consent, and a Sinister Six associate visits under a researcher's badge. The clue is the Front Admissions log, where the same badge enters twice in one hour.\n\n## CUSTODY\nPatients are sorted by risk, not sentence; the Patient Wing trades medication, privileges and gossip, and the Isolation Level is the threat everyone understands. Some orderlies are kind, some are bought, some are afraid. Four ways out: escape during a transfer or power failure (a fugitive for good), clinical discharge after review (slow, and the record follows), a research or agency deal that trades freedom for being studied or used, or an outside break that leaves a debt.\n\n## HOOKS\n- A patient whose testimony matters wants to trade it for a transfer.\n\n## REGIONAL MAP PLACEMENT\nRavencroft Institute lies in East River and Westchester Approach, on the map of Greater New York.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nRavencroft encourages the belief that containment and understanding are the same thing; they rarely are. Clinicians in the Clinical Core are genuinely trying, the security budget is short, and the Isolation Level holds patients whose powers outgrew their diagnoses. S.H.I.E.L.D. keeps a liaison here to collect anything useful.\n\n## SECRET\nThe Ravencroft Research Annex runs an Oscorp-funded study that draws blood and tissue from powered patients without signed consent, and a Sinister Six associate visits under a researcher's badge. The clue is the Front Admissions log, where the same badge enters twice in one hour.\n\n## CUSTODY\nPatients are sorted by risk, not sentence; the Patient Wing trades medication, privileges and gossip, and the Isolation Level is the threat everyone understands. Some orderlies are kind, some are bought, some are afraid. Four ways out: escape during a transfer or power failure (a fugitive for good), clinical discharge after review (slow, and the record follows), a research or agency deal that trades freedom for being studied or used, or an outside break that leaves a debt.\n\n## HOOKS\n- A patient whose testimony matters wants to trade it for a transfer.\n\n## REGIONAL MAP PLACEMENT\nRavencroft Institute lies in East River and Westchester Approach, on the map of Greater New York."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/19654fb2-7905-4502-a8ec-8e1419b4fc27.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 4,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "gothic asylum facade",
           "reinforced treatment wing",
           "institutional corridors",
@@ -24,36 +58,16 @@
           "security doors",
           "old psychiatric architecture",
           "locked research annex"
-        ],
-        "npcLevelRange": {
-          "min": 4,
-          "max": 40
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/19654fb2-7905-4502-a8ec-8e1419b4fc27.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Front Admissions": true,
-          "Patient Wing": true,
-          "Clinical Core": true,
-          "Security Hall": true,
-          "Ravencroft Research Annex": true,
-          "Isolation Level": true
-        }
+        ]
       },
-      "Order": {
-        "order": 202
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "S.H.I.E.L.D.",
+          "Sinister Six"
+        ]
       }
     }
   }

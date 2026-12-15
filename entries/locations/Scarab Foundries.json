@@ -3,18 +3,53 @@
     "id": "Scarab Foundries",
     "components": {
       "Location": {
-        "x": -19.1,
-        "y": -11,
-        "name": "Scarab Foundries",
-        "radius": 1,
-        "region": "Reach Border Zone",
-        "factions": [
-          "Reach"
-        ],
-        "basicInfo": "A secretive production network for bio-tech implants, control systems, and the tools of disguised conquest. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Arrival Yard, Forge Line, Command Platform, Slag Works.\n\n## LAYOUT\nBio-tech vats culturing scarab units, a carapace line shaping blue alloy around living cores, compatibility screening bays, and a deep production hive at a scale the Reach does not admit publicly.\n\n## WHO IS HERE\nReach technicians working quickly because an unbonded scarab becomes difficult, screeners, and candidate hosts being assessed.\n\n## ACCESS\nReach clearance. Local governments hold no authority over the deep hive.\n\n## WHAT YOU CAN DO HERE\nSteal or destroy a scarab before bonding. Undergo or falsify compatibility screening. Reach the production hive and count. Discover a rejection recorded as medical and treated as political.",
+        "entryAreaId": "Bio-Tech Vats",
+        "parentRegion": "Reach Border Zone"
+      },
+      "Order": {
+        "order": 162
+      },
+      "Transform": {
+        "position": {
+          "x": -19.1,
+          "y": -11
+        }
+      },
+      "Name": {
+        "name": "Scarab Foundries"
+      },
+      "Description": {
+        "text": "A secretive production network for bio-tech implants, control systems, and the tools of disguised conquest. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Arrival Yard, Forge Line, Command Platform, Slag Works.\n\n## LAYOUT\nBio-tech vats culturing scarab units, a carapace line shaping blue alloy around living cores, compatibility screening bays, and a deep production hive at a scale the Reach does not admit publicly.\n\n## WHO IS HERE\nReach technicians working quickly because an unbonded scarab becomes difficult, screeners, and candidate hosts being assessed.\n\n## ACCESS\nReach clearance. Local governments hold no authority over the deep hive.\n\n## WHAT YOU CAN DO HERE\nSteal or destroy a scarab before bonding. Undergo or falsify compatibility screening. Reach the production hive and count. Discover a rejection recorded as medical and treated as political."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe foundries culture and bond scarabs. Technicians work quickly because an unbonded scarab becomes difficult. The Production Hive is far larger than the Reach admits.\n\n## SECRET\nThe Rejection Ward does not release rejected hosts. They are kept for study, and families on the client worlds are told they are receiving treatment.\n\n## PEOPLE\n- Bio-Tech Vats and Carapace Line: Reach technicians.\n- Compatibility Screening: screeners and candidate hosts.\n- Rejection Ward: rejected hosts.\n\n## HOOKS\n- A visitor is screened as compatible.\n- A family asks a visitor to find a rejected host.\n\n## REGIONAL MAP PLACEMENT\nScarab Foundries lies in Reach Border Zone, on the star map of the Cosmos.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe foundries culture and bond scarabs. Technicians work quickly because an unbonded scarab becomes difficult. The Production Hive is far larger than the Reach admits.\n\n## SECRET\nThe Rejection Ward does not release rejected hosts. They are kept for study, and families on the client worlds are told they are receiving treatment.\n\n## PEOPLE\n- Bio-Tech Vats and Carapace Line: Reach technicians.\n- Compatibility Screening: screeners and candidate hosts.\n- Rejection Ward: rejected hosts.\n\n## HOOKS\n- A visitor is screened as compatible.\n- A family asks a visitor to find a rejected host.\n\n## REGIONAL MAP PLACEMENT\nScarab Foundries lies in Reach Border Zone, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/704c803a-80b7-4677-8e15-1e8e8adddb81.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 6,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "scarab foundries",
           "bio-tech vats",
           "blue carapace metal",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 6,
-          "max": 40
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/704c803a-80b7-4677-8e15-1e8e8adddb81.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Bio-Tech Vats": true,
-          "Carapace Line": true,
-          "Compatibility Screening": true,
-          "Production Hive": true,
-          "Rejection Ward": true,
-          "Dormant Racks": true
-        }
+        ]
       },
-      "Order": {
-        "order": 162
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Reach"
+        ]
       }
     }
   }

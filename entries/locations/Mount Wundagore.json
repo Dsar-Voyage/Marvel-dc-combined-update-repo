@@ -3,19 +3,53 @@
     "id": "Mount Wundagore",
     "components": {
       "Location": {
-        "x": -28,
-        "y": -34,
-        "name": "Mount Wundagore",
-        "radius": 1,
-        "region": "Central European Sovereign Belt",
-        "factions": [
-          "Masters of the Mystic Arts",
-          "Brotherhood of Mutants"
-        ],
-        "basicInfo": "A remote mountain stronghold of ancient stone, occult resonance, unstable heritage, and the feeling that the landscape itself remembers crimes committed in pursuit of power. Wundagore is isolated, dramatic, and spiritually heavy, a place where science, sorcery, mutation, and madness have all left scars that never quite close.\n\n## LAYOUT\nA remote mountain stronghold of ancient stone with occult resonance in the structure itself. Weather around the peak does not behave. What has been built here has been rebuilt several times on the same foundations.\n\n## WHO IS HERE\nWhoever currently holds it, which changes. Older presences that predate any current occupant. Mountain communities below who guide and warn and are rarely thanked.\n\n## ACCESS\nA difficult climb and a difficult welcome. The mountain admits people and does not always release them unchanged.\n\n## WHAT YOU CAN DO HERE\nReach something very old. Investigate a heritage that several parties claim. Find records of what was done here before. Leave different from how you arrived, which is the mountain's consistent behavior.",
+        "entryAreaId": "Outer Keep",
+        "parentRegion": "Central European Sovereign Belt"
+      },
+      "Order": {
+        "order": 146
+      },
+      "Transform": {
+        "position": {
+          "x": -28,
+          "y": -34
+        }
+      },
+      "Name": {
+        "name": "Mount Wundagore"
+      },
+      "Description": {
+        "text": "A remote mountain stronghold of ancient stone, occult resonance, unstable heritage, and the feeling that the landscape itself remembers crimes committed in pursuit of power. Wundagore is isolated, dramatic, and spiritually heavy, a place where science, sorcery, mutation, and madness have all left scars that never quite close.\n\n## LAYOUT\nA remote mountain stronghold of ancient stone with occult resonance in the structure itself. Weather around the peak does not behave. What has been built here has been rebuilt several times on the same foundations.\n\n## WHO IS HERE\nWhoever currently holds it, which changes. Older presences that predate any current occupant. Mountain communities below who guide and warn and are rarely thanked.\n\n## ACCESS\nA difficult climb and a difficult welcome. The mountain admits people and does not always release them unchanged.\n\n## WHAT YOU CAN DO HERE\nReach something very old. Investigate a heritage that several parties claim. Find records of what was done here before. Leave different from how you arrived, which is the mountain's consistent behavior."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nToo many traditions have used Wundagore for forbidden work, and the mountain does not separate science from sorcery when it remembers harm. Something bound beneath the High Chapel has woken since a relic was taken from it, and its storms now reach the valleys. A Darkhold cult works the Lower Caverns; a Brotherhood cell uses the Mountain Pass to move people across borders.\n\n## SECRET\nThe cult is copying pages from a Darkhold fragment in the Lower Caverns and feeding the thing under the High Chapel. Fresh candle wax and a copy-desk in the caves show they are working in shifts.\n\n## PEOPLE\n- Mountain Pass: villagers who guide and warn, and Brotherhood smugglers.\n- Laboratory Ruins and Beast Warrens: the descendants of experiments left here long ago, wary of everyone.\n- High Chapel and Lower Caverns: cultists, and whatever answers them.\n- A Masters of the Mystic Arts watcher in the Outer Keep, sent to observe and not to act.\n\n## HOOKS\n- A climber returns speaking an older language.\n- The mystic watcher wants someone to take the relic back from Castle Doom.\n\n## REGIONAL MAP PLACEMENT\nMount Wundagore lies in Central European Sovereign Belt, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nToo many traditions have used Wundagore for forbidden work, and the mountain does not separate science from sorcery when it remembers harm. Something bound beneath the High Chapel has woken since a relic was taken from it, and its storms now reach the valleys. A Darkhold cult works the Lower Caverns; a Brotherhood cell uses the Mountain Pass to move people across borders.\n\n## SECRET\nThe cult is copying pages from a Darkhold fragment in the Lower Caverns and feeding the thing under the High Chapel. Fresh candle wax and a copy-desk in the caves show they are working in shifts.\n\n## PEOPLE\n- Mountain Pass: villagers who guide and warn, and Brotherhood smugglers.\n- Laboratory Ruins and Beast Warrens: the descendants of experiments left here long ago, wary of everyone.\n- High Chapel and Lower Caverns: cultists, and whatever answers them.\n- A Masters of the Mystic Arts watcher in the Outer Keep, sent to observe and not to act.\n\n## HOOKS\n- A climber returns speaking an older language.\n- The mystic watcher wants someone to take the relic back from Castle Doom.\n\n## REGIONAL MAP PLACEMENT\nMount Wundagore lies in Central European Sovereign Belt, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/0bf857db-fef1-454b-89da-d43d82bb7fcf.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 42
+      },
+      "VisualTags": {
+        "tags": [
           "storm mountain",
           "ancient keep",
           "ritual chapel",
@@ -24,36 +58,16 @@
           "occult symbols",
           "wind-cut passes",
           "dark cavern mouths"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 42
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/0bf857db-fef1-454b-89da-d43d82bb7fcf.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Outer Keep": true,
-          "High Chapel": true,
-          "Lower Caverns": true,
-          "Mountain Pass": true,
-          "Laboratory Ruins": true,
-          "Beast Warrens": true
-        }
+        ]
       },
-      "Order": {
-        "order": 146
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Masters of the Mystic Arts",
+          "Brotherhood of Mutants"
+        ]
       }
     }
   }

@@ -3,16 +3,53 @@
     "id": "Gorilla City",
     "components": {
       "Location": {
-        "x": -25,
-        "y": -25,
-        "name": "Gorilla City",
-        "radius": 1,
-        "region": "Hidden African Nations",
-        "factions": [],
-        "basicInfo": "A hidden African city of impossible engineering, psychic discipline, monumental design, and an advanced simian civilization that has deliberately remained apart from most human politics. Gorilla City feels ancient and futuristic at once, with immense stone structures, controlled civic order, and a social rhythm built around intelligence, memory, and the management of enormous physical power.\n\n## LAYOUT\nA hidden city of monumental engineering and psychic discipline, built to a scale and standard that outclasses most human capitals. Design is deliberate throughout. Concealment is technological and psychic.\n\n## WHO IS HERE\nCitizens of a species with its own science, politics, and grievances about contact. The council is divided and the division is substantive.\n\n## ACCESS\nConcealment must be passed and permission granted. Psychic screening is part of entry. Uninvited arrival is detected before it is close.\n\n## WHAT YOU CAN DO HERE\nNegotiate with a civilization that considers humanity a risk rather than a peer. Access science developed along a separate line. Encounter the contact debate. Be read psychically as a condition of entry.",
+        "entryAreaId": "Gorilla City Royal Terrace",
+        "parentRegion": "Hidden African Nations"
+      },
+      "Order": {
+        "order": 97
+      },
+      "Transform": {
+        "position": {
+          "x": -25,
+          "y": -25
+        }
+      },
+      "Name": {
+        "name": "Gorilla City"
+      },
+      "Description": {
+        "text": "A hidden African city of impossible engineering, psychic discipline, monumental design, and an advanced simian civilization that has deliberately remained apart from most human politics. Gorilla City feels ancient and futuristic at once, with immense stone structures, controlled civic order, and a social rhythm built around intelligence, memory, and the management of enormous physical power.\n\n## LAYOUT\nA hidden city of monumental engineering and psychic discipline, built to a scale and standard that outclasses most human capitals. Design is deliberate throughout. Concealment is technological and psychic.\n\n## WHO IS HERE\nCitizens of a species with its own science, politics, and grievances about contact. The council is divided and the division is substantive.\n\n## ACCESS\nConcealment must be passed and permission granted. Psychic screening is part of entry. Uninvited arrival is detected before it is close.\n\n## WHAT YOU CAN DO HERE\nNegotiate with a civilization that considers humanity a risk rather than a peer. Access science developed along a separate line. Encounter the contact debate. Be read psychically as a condition of entry."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nGorilla City's council is divided on contact with humans, and the division is substantive. Its worst problem is internal: Gorilla Grodd, outlawed by his own people, is back inside the city and hiding in the Memory Archives, using the city's records and his telepathy to prepare a coup.\n\n## SECRET\nArchivists come back from the lower stacks of the Memory Archives unable to remember why they went down. The visitor logs at the Scholar Courts list Grodd's admission under a scholar's name.\n\n## PEOPLE\n- Gorilla City Royal Terrace: council members who speak for contact and against it.\n- Scholar Courts and Memory Archives: archivists, and Gorilla Grodd in the lower stacks.\n- Outer Canopy Gate and Jungle Observatory: guards who screen every visitor psychically.\n\n## HOOKS\n- A gorilla scholar flees and asks a human for asylum.\n- A council member wants an outsider's mind read for proof that Grodd is inside.\n\n## REGIONAL MAP PLACEMENT\nGorilla City lies in Hidden African Nations, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nGorilla City's council is divided on contact with humans, and the division is substantive. Its worst problem is internal: Gorilla Grodd, outlawed by his own people, is back inside the city and hiding in the Memory Archives, using the city's records and his telepathy to prepare a coup.\n\n## SECRET\nArchivists come back from the lower stacks of the Memory Archives unable to remember why they went down. The visitor logs at the Scholar Courts list Grodd's admission under a scholar's name.\n\n## PEOPLE\n- Gorilla City Royal Terrace: council members who speak for contact and against it.\n- Scholar Courts and Memory Archives: archivists, and Gorilla Grodd in the lower stacks.\n- Outer Canopy Gate and Jungle Observatory: guards who screen every visitor psychically.\n\n## HOOKS\n- A gorilla scholar flees and asks a human for asylum.\n- A council member wants an outsider's mind read for proof that Grodd is inside.\n\n## REGIONAL MAP PLACEMENT\nGorilla City lies in Hidden African Nations, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/25b16613-4a72-4c00-b87a-19c4b5878db3.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 7,
+        "max": 43
+      },
+      "VisualTags": {
+        "tags": [
           "monumental stone towers",
           "hidden jungle city",
           "psychic geometry",
@@ -21,36 +58,10 @@
           "ancient-futurist architecture",
           "sunlit high walls",
           "emerald city center"
-        ],
-        "npcLevelRange": {
-          "min": 7,
-          "max": 43
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/25b16613-4a72-4c00-b87a-19c4b5878db3.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Gorilla City Royal Terrace": true,
-          "Grand Causeway": true,
-          "Scholar Courts": true,
-          "Memory Archives": true,
-          "Outer Canopy Gate": true,
-          "Jungle Observatory": true
-        }
+        ]
       },
-      "Order": {
-        "order": 97
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

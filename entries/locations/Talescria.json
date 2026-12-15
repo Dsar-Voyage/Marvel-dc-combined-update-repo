@@ -3,47 +3,58 @@
     "id": "Talescria",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Talescria",
-        "radius": 2,
-        "region": "Talescria Capital Valley",
-        "factions": [
-          "Coalition of Planets"
-        ],
-        "basicInfo": "The Coalition of Planets' administrative seat, deliberately unremarkable. Civic architecture is built to resemble nobody's homeworld, gravity and atmosphere are adjusted district by district to accommodate member species, and the forum is ringed by fleetworks, evaluation campuses, and refugee terraces that have been temporary for a long time. Everything is clean, functional, and slightly too small for the volume of people using it.\n\n## LAYOUT\nA Coalition forum where process happens and nothing is decided, an evaluation campus, fleetworks representing the Coalition's actual military capacity, and refugee terraces extended past design capacity.\n\n## WHO IS HERE\nDelegates, evaluators, fleet staff, and displaced populations with their own leadership and well-earned skepticism about Coalition timelines.\n\n## ACCESS\nCredentials for the forum; the terraces are open and rarely visited by delegates.\n\n## WHAT YOU CAN DO HERE\nPetition the Coalition and wait. Observe an evaluation. Estimate real fleet strength from the works. Organize with terrace leadership who have outlasted four administrators.\n\n## PRESSURE\nThe Coalition is structurally slow, and the slowness has cost lives that its members can each individually justify. Every scene involves something that should already have been decided and a member world that will delay it.\n\n## ORDINARY LIFE\nDistricts adjusted for a dozen physiologies, which makes the shared spaces genuinely strange and genuinely convivial. Food halls serving a dozen cuisines badly and enthusiastically. Delegate families live here, children attend mixed-species schools, and the refugee terraces run their own markets, kitchens, and music. Off-duty staff drink together across species lines and complain about committees. A character can live in the terraces or work the fleetworks and have an ordinary, crowded, sociable life.",
-        "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Coalition is slow, and the slowness is structural rather than incompetent. Any decision needs member agreement, any member can delay, and the hesitation has cost lives each member can individually justify. The Refugee Terraces are the consequence: populations displaced by Viltrumite expansion, Flaxan incursion, and internal collapse, with their own leadership and well-earned skepticism toward Coalition timelines. Fleetworks is smaller than Coalition statements imply. The Coalition of Planets story opens here.\n\n## SECRET\nThe Talescria Records Vault holds a shelved observer report recommending evacuation planning for Thraxa, and a records gap in Thaedus' arrival file that a careful archivist has noticed.\n\n## PEOPLE\nCoalition Forum: delegates who delay what costs them. Evaluation Campus: evaluators and candidates. Fleetworks: fleet staff who know the true ship count. Refugee Terraces: terrace leaders who negotiate as blocs. Talescria Records Vault: an archivist who asks too many questions.\n\n## HOOKS\n- A terrace leader asks a party to carry a petition past the queue.\n\n## REGIONAL MAP PLACEMENT\nTalescria lies in Talescria Capital Valley, on the map of Talescria.",
-        "visualTags": [],
-        "npcLevelRange": {
-          "min": 7,
-          "max": 43
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/58c4a8ad-2aee-419b-8516-763cf1b43869.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Fleetworks": true,
-          "Coalition Forum": true,
-          "Refugee Terraces": true,
-          "Evaluation Campus": true,
-          "Delegate Residences": true,
-          "Talescria Records Vault": true
-        }
+        "entryAreaId": "Fleetworks",
+        "parentRegion": "Talescria Capital Valley"
       },
       "Order": {
         "order": 42
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Talescria"
+      },
+      "Description": {
+        "text": "The Coalition of Planets' administrative seat, deliberately unremarkable. Civic architecture is built to resemble nobody's homeworld, gravity and atmosphere are adjusted district by district to accommodate member species, and the forum is ringed by fleetworks, evaluation campuses, and refugee terraces that have been temporary for a long time. Everything is clean, functional, and slightly too small for the volume of people using it.\n\n## LAYOUT\nA Coalition forum where process happens and nothing is decided, an evaluation campus, fleetworks representing the Coalition's actual military capacity, and refugee terraces extended past design capacity.\n\n## WHO IS HERE\nDelegates, evaluators, fleet staff, and displaced populations with their own leadership and well-earned skepticism about Coalition timelines.\n\n## ACCESS\nCredentials for the forum; the terraces are open and rarely visited by delegates.\n\n## WHAT YOU CAN DO HERE\nPetition the Coalition and wait. Observe an evaluation. Estimate real fleet strength from the works. Organize with terrace leadership who have outlasted four administrators.\n\n## PRESSURE\nThe Coalition is structurally slow, and the slowness has cost lives that its members can each individually justify. Every scene involves something that should already have been decided and a member world that will delay it.\n\n## ORDINARY LIFE\nDistricts adjusted for a dozen physiologies, which makes the shared spaces genuinely strange and genuinely convivial. Food halls serving a dozen cuisines badly and enthusiastically. Delegate families live here, children attend mixed-species schools, and the refugee terraces run their own markets, kitchens, and music. Off-duty staff drink together across species lines and complain about committees. A character can live in the terraces or work the fleetworks and have an ordinary, crowded, sociable life."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Coalition is slow, and the slowness is structural rather than incompetent. Any decision needs member agreement, any member can delay, and the hesitation has cost lives each member can individually justify. The Refugee Terraces are the consequence: populations displaced by Viltrumite expansion, Flaxan incursion, and internal collapse, with their own leadership and well-earned skepticism toward Coalition timelines. Fleetworks is smaller than Coalition statements imply. The Coalition of Planets story opens here.\n\n## SECRET\nThe Talescria Records Vault holds a shelved observer report recommending evacuation planning for Thraxa, and a records gap in Thaedus' arrival file that a careful archivist has noticed.\n\n## PEOPLE\nCoalition Forum: delegates who delay what costs them. Evaluation Campus: evaluators and candidates. Fleetworks: fleet staff who know the true ship count. Refugee Terraces: terrace leaders who negotiate as blocs. Talescria Records Vault: an archivist who asks too many questions.\n\n## HOOKS\n- A terrace leader asks a party to carry a petition past the queue.\n\n## REGIONAL MAP PLACEMENT\nTalescria lies in Talescria Capital Valley, on the map of Talescria."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/58c4a8ad-2aee-419b-8516-763cf1b43869.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 7,
+        "max": 43
+      },
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Coalition of Planets"
+        ]
       }
     }
   }

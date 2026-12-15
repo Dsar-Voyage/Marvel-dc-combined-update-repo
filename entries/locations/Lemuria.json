@@ -3,16 +3,53 @@
     "id": "Lemuria",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Lemuria",
-        "radius": 1,
-        "region": "Lemuria — Indian Ocean Deep",
-        "factions": [],
-        "basicInfo": "An ancient undersea civilization of abyssal ruins, territorial survival, old bloodlines, and a hostile relationship with surface assumptions about who truly rules the oceans. Lemuria feels older and harsher than Atlantis, less polished and more brutal, shaped by conquest, adaptation, and the pressure of deep ocean power.\n\n## LAYOUT\nDeep trench architecture built to a scale assuming nobody walks, pressure-adapted structures, volcanic vents, and ruins from an era with no surface record.\n\n## WHO IS HERE\nLemurian citizens, military, and court, plus the very few outsiders permitted to remain.\n\n## ACCESS\nExtreme pressure tolerance or specialized vessels. Atlantean permission means nothing here and citing it is an insult.\n\n## WHAT YOU CAN DO HERE\nNegotiate as an equal or not at all. Access records predating any surface history. Investigate vent activity that has uncovered something. Discover Lemuria regards surface urgency as a character flaw.",
+        "entryAreaId": "Deep Shrine",
+        "parentRegion": "Lemuria — Indian Ocean Deep"
+      },
+      "Order": {
+        "order": 17
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Lemuria"
+      },
+      "Description": {
+        "text": "An ancient undersea civilization of abyssal ruins, territorial survival, old bloodlines, and a hostile relationship with surface assumptions about who truly rules the oceans. Lemuria feels older and harsher than Atlantis, less polished and more brutal, shaped by conquest, adaptation, and the pressure of deep ocean power.\n\n## LAYOUT\nDeep trench architecture built to a scale assuming nobody walks, pressure-adapted structures, volcanic vents, and ruins from an era with no surface record.\n\n## WHO IS HERE\nLemurian citizens, military, and court, plus the very few outsiders permitted to remain.\n\n## ACCESS\nExtreme pressure tolerance or specialized vessels. Atlantean permission means nothing here and citing it is an insult.\n\n## WHAT YOU CAN DO HERE\nNegotiate as an equal or not at all. Access records predating any surface history. Investigate vent activity that has uncovered something. Discover Lemuria regards surface urgency as a character flaw."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nLemuria is older than Atlantis and shrinking, and its court keeps attention on the old rivalry rather than on the empty halls of the Spine Tunnels. The Sunken Throne mocks Atlantis's new king as a surface man in a borrowed crown. Merchants in the Ruin Bazaar trade quietly with Xebel.\n\n## SECRET\nVent activity near the Fissure Gate has uncovered a sealed chamber older than Lemuria. The Deep Shrine forbade entry; fresh tool marks on its seal show someone ignored the order.\n\n## PEOPLE\n- Sunken Throne: the ruler, courtiers, and envoys who expect visitors to wait days.\n- Deep Shrine: priests who keep the bloodline tablets.\n- Abyss Barracks: commanders and patrols who decide what a surface intruder is worth.\n- Ruin Bazaar: salvage traders and a Xebellian arms dealer.\n\n## HOOKS\n- A surface submersible is stuck in the vent field with its crew alive.\n- A priest wants an outsider to read one tablet.\n\n## REGIONAL MAP PLACEMENT\nLemuria lies in Lemuria — Indian Ocean Deep, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nLemuria is older than Atlantis and shrinking, and its court keeps attention on the old rivalry rather than on the empty halls of the Spine Tunnels. The Sunken Throne mocks Atlantis's new king as a surface man in a borrowed crown. Merchants in the Ruin Bazaar trade quietly with Xebel.\n\n## SECRET\nVent activity near the Fissure Gate has uncovered a sealed chamber older than Lemuria. The Deep Shrine forbade entry; fresh tool marks on its seal show someone ignored the order.\n\n## PEOPLE\n- Sunken Throne: the ruler, courtiers, and envoys who expect visitors to wait days.\n- Deep Shrine: priests who keep the bloodline tablets.\n- Abyss Barracks: commanders and patrols who decide what a surface intruder is worth.\n- Ruin Bazaar: salvage traders and a Xebellian arms dealer.\n\n## HOOKS\n- A surface submersible is stuck in the vent field with its crew alive.\n- A priest wants an outsider to read one tablet.\n\n## REGIONAL MAP PLACEMENT\nLemuria lies in Lemuria — Indian Ocean Deep, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/89609c73-4e76-4648-a229-dcf2835a8fae.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 32
+      },
+      "VisualTags": {
+        "tags": [
           "abyssal ruins",
           "dark undersea throne",
           "broken ancient columns",
@@ -21,36 +58,10 @@
           "ruined bazaar",
           "ritual abyss shrine",
           "predatory ocean city"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 32
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/89609c73-4e76-4648-a229-dcf2835a8fae.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Deep Shrine": true,
-          "Ruin Bazaar": true,
-          "Fissure Gate": true,
-          "Spine Tunnels": true,
-          "Sunken Throne": true,
-          "Abyss Barracks": true
-        }
+        ]
       },
-      "Order": {
-        "order": 17
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Main Wharf",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Amnesty Bay"
+      },
+      "Name": {
+        "name": "Main Wharf"
+      },
+      "Description": {
+        "text": "The working waterfront of trawlers, repair docks, bait houses and the rough labor that keeps the town fed and afloat. Rusted trawlers tie up at weathered pilings beside stacked traps and coiled line. Winches and diesel engines start before dawn under the dock lights, and gulls work the bait bins. The boats come back to a line of waiting trucks."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/8a7adbaf-0c18-4879-906e-06f22c57af18.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Harbor Street",
           "Amnesty Bay Breakwater Point",
           "Amnesty Bay Old Town Blocks"
-        ],
-        "description": "The working waterfront of trawlers, repair docks, bait houses and the rough labor that keeps the town fed and afloat. Rusted trawlers tie up at weathered pilings beside stacked traps and coiled line. Winches and diesel engines start before dawn under the dock lights, and gulls work the bait bins. The boats come back to a line of waiting trucks.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/8a7adbaf-0c18-4879-906e-06f22c57af18.png"
-          }
-        },
-        "name": "Main Wharf"
+        ]
       }
     }
   }

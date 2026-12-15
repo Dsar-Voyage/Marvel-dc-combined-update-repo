@@ -3,25 +3,33 @@
     "id": "Rail Terminal District",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Keystone City"
+      },
+      "Name": {
+        "name": "Rail Terminal District"
+      },
+      "Description": {
+        "text": "A transportation hub of freight stations, commuter platforms, switching yards and the city pulse of arrivals and departures. Announcements echo under the brick terminal's dome while freight cars clank in the yards behind it day and night. Retired railmen sit on the plaza benches and watch the yard as if it were still their shift."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/e8902ac2-bd86-4b5a-a65c-07ff12381cf6.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Downtown Keystone",
           "Foundry Mile",
           "Old Market Blocks"
-        ],
-        "description": "A transportation hub of freight stations, commuter platforms, switching yards and the city pulse of arrivals and departures. Announcements echo under the brick terminal's dome while freight cars clank in the yards behind it day and night. Retired railmen sit on the plaza benches and watch the yard as if it were still their shift.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/e8902ac2-bd86-4b5a-a65c-07ff12381cf6.png"
-          }
-        },
-        "name": "Rail Terminal District"
+        ]
       }
     }
   }

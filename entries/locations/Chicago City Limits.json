@@ -3,22 +3,37 @@
     "id": "Chicago City Limits",
     "components": {
       "Location": {
-        "name": "Chicago City Limits",
-        "region": "Chicago and Invincible Metropolitan Zone",
-        "complexityType": "simple",
-        "detailType": "detailed",
-        "basicInfo": "The edge of Chicago, on the Earth map: highway exits, commuter rail and bridges. Arriving here from elsewhere on Earth takes you into the city, at its center; leaving Chicago by road, rail or bridge puts you here, outside it.",
-        "hiddenInfo": "## REGIONAL MAP PLACEMENT\nChicago City Limits lies in Chicago and Invincible Metropolitan Zone, on the world map of Earth.",
-        "radius": 2,
-        "x": 0,
-        "y": 0,
-        "initialKnown": true,
-        "areas": {
-          "w52GvihQ": true
-        }
+        "entryAreaId": "w52GvihQ",
+        "parentRegion": "Chicago and Invincible Metropolitan Zone"
       },
       "Order": {
         "order": 255
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Chicago City Limits"
+      },
+      "Description": {
+        "text": "The edge of Chicago, on the Earth map: highway exits, commuter rail and bridges. Arriving here from elsewhere on Earth takes you into the city, at its center; leaving Chicago by road, rail or bridge puts you here, outside it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "## REGIONAL MAP PLACEMENT\nChicago City Limits lies in Chicago and Invincible Metropolitan Zone, on the world map of Earth."
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

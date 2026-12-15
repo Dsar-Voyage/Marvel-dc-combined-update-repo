@@ -3,25 +3,33 @@
     "id": "D.E.O. Medical Isolation",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "D.E.O. Headquarters"
+      },
+      "Name": {
+        "name": "D.E.O. Medical Isolation"
+      },
+      "Description": {
+        "text": "A sealed treatment block built for contamination, alien pathogens, physiological anomalies and field casualties that human hospitals cannot safely process. Patients lie in white-lit sealed rooms behind double airlocks, watched by suited staff. Decontamination showers hiss at every exit. Charts note the species line first, and it is often blank."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/6b9ced9c-387a-4baf-ab6d-43ce16db5842.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Science Wing",
           "Containment Hall",
           "D.E.O. Records Vault"
-        ],
-        "description": "A sealed treatment block built for contamination, alien pathogens, physiological anomalies and field casualties that human hospitals cannot safely process. Patients lie in white-lit sealed rooms behind double airlocks, watched by suited staff. Decontamination showers hiss at every exit. Charts note the species line first, and it is often blank.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/6b9ced9c-387a-4baf-ab6d-43ce16db5842.png"
-          }
-        },
-        "name": "D.E.O. Medical Isolation"
+        ]
       }
     }
   }

@@ -3,23 +3,53 @@
     "id": "Gotham City",
     "components": {
       "Location": {
-        "x": -18,
-        "y": 24,
-        "name": "Gotham City",
-        "radius": 1,
-        "region": "Old Gotham and Wayne Tower District",
-        "factions": [
-          "Court of Owls",
-          "Penguin Crime Network",
-          "Black Mask Syndicate",
-          "League of Assassins",
-          "Intergang",
-          "Religion of Crime"
-        ],
-        "basicInfo": "A dense coastal metropolis of gothic towers, soot-dark stone, elevated rail, wet avenues, gargoyles, old industrial bridges, crowded tenements, grand civic buildings, and newer glass districts built over older corruption. Fog, rain, sodium streetlight, steam, and deep architectural shadow make even daylight feel watchful, while each neighborhood carries its own history of wealth, neglect, crime, and resistance.\n\n## LAYOUT\nVertical gothic architecture over an older buried city, with elevated rail cutting between districts and bridges connecting islands that were separate settlements. Neighborhoods have hard boundaries that residents observe and outsiders do not notice until they cross one.\n\n## WHO IS HERE\nA population practiced at knowing when to be indoors. GCPD officers on every point of the honesty spectrum. Crime crews with territory and history. Old families whose influence predates the city government. Everyone knows someone who was there for something.\n\n## ACCESS\nOpen to anyone. Gotham is unfriendly to newcomers culturally rather than legally, and the Narrows in particular grants nothing to people who have not stayed.\n\n## WHAT YOU CAN DO HERE\nInvestigate something the institutions will obstruct. Find buried architecture that explains a present problem. Earn standing in a neighborhood by staying. Discover the Court's involvement without proof. Use fear on people who are already afraid, and find out what that costs.\n\n## PRESSURE\nNothing here is fixed by winning. The Court predates the city government, crime families replace each other faster than they can be dismantled, and Arkham returns its inmates on a schedule. Fear works on people who are already afraid, which is most of them.\n\n## ORDINARY LIFE\nGotham has diners that never close, church basements running food programs, boxing gyms where the coach knew your father, and bars where the same eight people hold the same argument. People organize: tenant associations, mutual aid, a woman on every block who knows which kids need feeding. Children play in the street until the light goes. The Narrows runs on reciprocity because nothing formal has worked in fifty years, and that reciprocity is warm rather than grim. A character can build a life here and be happy in it. Gotham's darkness is institutional, not personal.",
+        "entryAreaId": "Old Gotham",
+        "parentRegion": "Old Gotham and Wayne Tower District"
+      },
+      "Order": {
+        "order": 74
+      },
+      "Transform": {
+        "position": {
+          "x": -18,
+          "y": 24
+        }
+      },
+      "Name": {
+        "name": "Gotham City"
+      },
+      "Description": {
+        "text": "A dense coastal metropolis of gothic towers, soot-dark stone, elevated rail, wet avenues, gargoyles, old industrial bridges, crowded tenements, grand civic buildings, and newer glass districts built over older corruption. Fog, rain, sodium streetlight, steam, and deep architectural shadow make even daylight feel watchful, while each neighborhood carries its own history of wealth, neglect, crime, and resistance.\n\n## LAYOUT\nVertical gothic architecture over an older buried city, with elevated rail cutting between districts and bridges connecting islands that were separate settlements. Neighborhoods have hard boundaries that residents observe and outsiders do not notice until they cross one.\n\n## WHO IS HERE\nA population practiced at knowing when to be indoors. GCPD officers on every point of the honesty spectrum. Crime crews with territory and history. Old families whose influence predates the city government. Everyone knows someone who was there for something.\n\n## ACCESS\nOpen to anyone. Gotham is unfriendly to newcomers culturally rather than legally, and the Narrows in particular grants nothing to people who have not stayed.\n\n## WHAT YOU CAN DO HERE\nInvestigate something the institutions will obstruct. Find buried architecture that explains a present problem. Earn standing in a neighborhood by staying. Discover the Court's involvement without proof. Use fear on people who are already afraid, and find out what that costs.\n\n## PRESSURE\nNothing here is fixed by winning. The Court predates the city government, crime families replace each other faster than they can be dismantled, and Arkham returns its inmates on a schedule. Fear works on people who are already afraid, which is most of them.\n\n## ORDINARY LIFE\nGotham has diners that never close, church basements running food programs, boxing gyms where the coach knew your father, and bars where the same eight people hold the same argument. People organize: tenant associations, mutual aid, a woman on every block who knows which kids need feeding. Children play in the street until the light goes. The Narrows runs on reciprocity because nothing formal has worked in fifty years, and that reciprocity is warm rather than grim. A character can build a life here and be happy in it. Gotham's darkness is institutional, not personal."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nGotham's visible crime is the first layer; the city keeps its real records in stone as much as paper. Lincoln March is campaigning for mayor from the Wayne Tower District; Penguin and Black Mask are fighting over the Docks and The Narrows; Commissioner Gordon holds the GCPD together with Renee Montoya and Harvey Bullock while knowing half his command answers to someone else.\n\n## SECRET\nOld Gotham's sealed tunnels connect Court of Owls vaults to the cornerstones of City Hall, the bridges and Wayne Tower. Talon sleeps in one of them. The clue: a brass owl stamped in the mortar of a bricked-up alcove, and a city survey from 1890 that lists rooms no current plan shows.\n\n## PEOPLE\n- Downtown: Commissioner Gordon, Harvey Bullock, Renee Montoya, Two-Face (Harvey Dent). Wayne Tower District: Lincoln March, Hush, Riddler, Stephanie Brown.\n- Crime Alley: Leslie Thompkins's clinic, Batgirl (Barbara Gordon), Huntress, Red Hood (Jason Todd), Professor Pyg.\n- The Narrows: Bane, Killer Croc, Victor Zsasz, Deacon Blackfire. Old Gotham: Catwoman, Talon, Clayface, Mad Hatter, Mr. Freeze, Ragman, Whisper A'Daire.\n- Iceberg Lounge: Penguin, Black Mask. Gotham Docks: Deathstroke, Firefly. Robinson Park: Poison Ivy, Harley Quinn, Swamp Thing. Arkham Island: Joker, Scarecrow.\n\n## CUSTODY\nArrests go to GCPD holding, then Blackgate Penitentiary or Arkham Asylum, where crews mirror the street and guards sell access. Escape brings a manhunt; legal release runs through plea deals and testimony; an A.R.G.U.S. contract comes with a handler; an outside break bought by Penguin or Black Mask is always collected.\n\n## HOOKS\n- At Gotham Docks a handler misses a pickup, a shipment arrives light, or a dockworker slips the player a name and asks for nothing yet.\n- A Lincoln March volunteer hands out flyers with an owl watermark visible only under streetlight.\n\n## REGIONAL MAP PLACEMENT\nGotham City lies in Old Gotham and Wayne Tower District, on the map of Greater Gotham.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nGotham's visible crime is the first layer; the city keeps its real records in stone as much as paper. Lincoln March is campaigning for mayor from the Wayne Tower District; Penguin and Black Mask are fighting over the Docks and The Narrows; Commissioner Gordon holds the GCPD together with Renee Montoya and Harvey Bullock while knowing half his command answers to someone else.\n\n## SECRET\nOld Gotham's sealed tunnels connect Court of Owls vaults to the cornerstones of City Hall, the bridges and Wayne Tower. Talon sleeps in one of them. The clue: a brass owl stamped in the mortar of a bricked-up alcove, and a city survey from 1890 that lists rooms no current plan shows.\n\n## PEOPLE\n- Downtown: Commissioner Gordon, Harvey Bullock, Renee Montoya, Two-Face (Harvey Dent). Wayne Tower District: Lincoln March, Hush, Riddler, Stephanie Brown.\n- Crime Alley: Leslie Thompkins's clinic, Batgirl (Barbara Gordon), Huntress, Red Hood (Jason Todd), Professor Pyg.\n- The Narrows: Bane, Killer Croc, Victor Zsasz, Deacon Blackfire. Old Gotham: Catwoman, Talon, Clayface, Mad Hatter, Mr. Freeze, Ragman, Whisper A'Daire.\n- Iceberg Lounge: Penguin, Black Mask. Gotham Docks: Deathstroke, Firefly. Robinson Park: Poison Ivy, Harley Quinn, Swamp Thing. Arkham Island: Joker, Scarecrow.\n\n## CUSTODY\nArrests go to GCPD holding, then Blackgate Penitentiary or Arkham Asylum, where crews mirror the street and guards sell access. Escape brings a manhunt; legal release runs through plea deals and testimony; an A.R.G.U.S. contract comes with a handler; an outside break bought by Penguin or Black Mask is always collected.\n\n## HOOKS\n- At Gotham Docks a handler misses a pickup, a shipment arrives light, or a dockworker slips the player a name and asks for nothing yet.\n- A Lincoln March volunteer hands out flyers with an owl watermark visible only under streetlight.\n\n## REGIONAL MAP PLACEMENT\nGotham City lies in Old Gotham and Wayne Tower District, on the map of Greater Gotham."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/da26e06e-3f66-4fff-8ab0-32d702be7223.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 2,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "gothic skyline",
           "rain-slick streets",
           "neon haze",
@@ -28,52 +58,20 @@
           "cathedrals",
           "elevated rail",
           "industrial waterfront"
-        ],
-        "npcLevelRange": {
-          "min": 2,
-          "max": 40
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/da26e06e-3f66-4fff-8ab0-32d702be7223.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Old Gotham": true,
-          "Crime Alley": true,
-          "The Narrows": true,
-          "Gotham Docks": true,
-          "Arkham Island": true,
-          "Robinson Park": true,
-          "Iceberg Lounge": true,
-          "Downtown Gotham": true,
-          "Wayne Tower District": true,
-          "Blackgate Isle": true,
-          "GCPD Headquarters": true,
-          "Tunnels Under the Narrows": true,
-          "Empty Tea Shop": true,
-          "Clock Tower": true,
-          "Free Clinic": true,
-          "Court of Owls Labyrinth": true,
-          "Condemned Warehouse": true,
-          "Waterfront Warehouses": true,
-          "Robinson Park Conservatory": true,
-          "Old Vaudeville Theater": true,
-          "Private Detective Office": true,
-          "936XcLeG": true
-        }
+        ]
       },
-      "Order": {
-        "order": 74
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Penguin Crime Network",
+          "Black Mask Syndicate",
+          "Intergang",
+          "Court of Owls",
+          "Religion of Crime",
+          "League of Assassins"
+        ]
       }
     }
   }

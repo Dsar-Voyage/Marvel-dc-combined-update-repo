@@ -3,19 +3,53 @@
     "id": "Platinum Flats",
     "components": {
       "Location": {
-        "x": 3.9,
-        "y": -15.4,
-        "name": "Platinum Flats",
-        "radius": 1,
-        "region": "Southern California Superhuman Coast",
-        "factions": [
-          "Birds of Prey",
-          "LexCorp"
-        ],
-        "basicInfo": "A gleaming California city of luxury towers, private development, media polish, and aggressively curated urban style. Platinum Flats feels newer and more manufactured than many older cities, full of high-end districts, image-conscious wealth, and carefully engineered glamour that can hide just as much ruthlessness as decay hides elsewhere.\n\n## LAYOUT\nA gleaming planned city of luxury towers, private development, and curated public space. Everything is new, clean, and monitored. Streets are quiet because the population is smaller than the architecture implies.\n\n## WHO IS HERE\nWealthy residents, private security, service staff who commute from elsewhere, and technology firms that chose the city for its regulatory environment. Municipal government is small and closely aligned with developers.\n\n## ACCESS\nOpen but conspicuous — anyone who does not belong is identified quickly by private security rather than police. Private developments gate hard.\n\n## WHAT YOU CAN DO HERE\nInvestigate a company with municipal protection. Move through wealth that notices strangers. Find that the city's surveillance is privately owned and comprehensively integrated. Use money as the access mechanism, because nothing else works here.",
+        "entryAreaId": "Luxury Mile",
+        "parentRegion": "Southern California Superhuman Coast"
+      },
+      "Order": {
+        "order": 134
+      },
+      "Transform": {
+        "position": {
+          "x": 3.9,
+          "y": -15.4
+        }
+      },
+      "Name": {
+        "name": "Platinum Flats"
+      },
+      "Description": {
+        "text": "A gleaming California city of luxury towers, private development, media polish, and aggressively curated urban style. Platinum Flats feels newer and more manufactured than many older cities, full of high-end districts, image-conscious wealth, and carefully engineered glamour that can hide just as much ruthlessness as decay hides elsewhere.\n\n## LAYOUT\nA gleaming planned city of luxury towers, private development, and curated public space. Everything is new, clean, and monitored. Streets are quiet because the population is smaller than the architecture implies.\n\n## WHO IS HERE\nWealthy residents, private security, service staff who commute from elsewhere, and technology firms that chose the city for its regulatory environment. Municipal government is small and closely aligned with developers.\n\n## ACCESS\nOpen but conspicuous — anyone who does not belong is identified quickly by private security rather than police. Private developments gate hard.\n\n## WHAT YOU CAN DO HERE\nInvestigate a company with municipal protection. Move through wealth that notices strangers. Find that the city's surveillance is privately owned and comprehensively integrated. Use money as the access mechanism, because nothing else works here."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nPlatinum Flats is built to look harmlessly glamorous, which makes it ideal for laundering influence and for crimes that prefer expensive lighting. The municipal government is small and answers to developers, and the largest of them is LexCorp, whose West Coast office sits in Platinum Core.\n\n## SECRET\nPlatinum Security Operations, run by a private contractor, feeds every city camera to a LexCorp server before the police see it. The Birds of Prey keep a quiet cell here to watch LexCorp and have tapped that feed. The clue is a two-second delay on the police monitors.\n\n## PEOPLE\nWealthy residents of the Hill Estates, private security patrols that stop anyone on foot, service staff who commute in by bus, and media executives on the Media Promenade.\n\n## HOOKS\n- A housekeeper on the Luxury Mile finds a recording device in her employer's study and does not know whose it is.\n- A LexCorp executive's yacht at Skyline Harbor is hosting a meeting nobody invited the press to.\n\n## REGIONAL MAP PLACEMENT\nPlatinum Flats lies in Southern California Superhuman Coast, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nPlatinum Flats is built to look harmlessly glamorous, which makes it ideal for laundering influence and for crimes that prefer expensive lighting. The municipal government is small and answers to developers, and the largest of them is LexCorp, whose West Coast office sits in Platinum Core.\n\n## SECRET\nPlatinum Security Operations, run by a private contractor, feeds every city camera to a LexCorp server before the police see it. The Birds of Prey keep a quiet cell here to watch LexCorp and have tapped that feed. The clue is a two-second delay on the police monitors.\n\n## PEOPLE\nWealthy residents of the Hill Estates, private security patrols that stop anyone on foot, service staff who commute in by bus, and media executives on the Media Promenade.\n\n## HOOKS\n- A housekeeper on the Luxury Mile finds a recording device in her employer's study and does not know whose it is.\n- A LexCorp executive's yacht at Skyline Harbor is hosting a meeting nobody invited the press to.\n\n## REGIONAL MAP PLACEMENT\nPlatinum Flats lies in Southern California Superhuman Coast, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/cbf39032-010b-45a7-89fb-ad1fff8374ec.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 38
+      },
+      "VisualTags": {
+        "tags": [
           "luxury towers",
           "coastal marina",
           "glass promenades",
@@ -24,36 +58,16 @@
           "high-end nightlife",
           "polished skyline",
           "california opulence"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 38
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/cbf39032-010b-45a7-89fb-ad1fff8374ec.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Luxury Mile": true,
-          "Hill Estates": true,
-          "Platinum Core": true,
-          "Skyline Harbor": true,
-          "Media Promenade": true,
-          "Platinum Security Operations": true
-        }
+        ]
       },
-      "Order": {
-        "order": 134
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Birds of Prey",
+          "LexCorp"
+        ]
       }
     }
   }

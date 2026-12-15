@@ -3,24 +3,32 @@
     "id": "Terms Chamber",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Reach Embassy Hive"
+      },
+      "Name": {
+        "name": "Terms Chamber"
+      },
+      "Description": {
+        "text": "Where agreements are signed. The documents are readable, complete, and understood by nobody who signs them. A single long table of polished white shell fills a round, bright room, and the terms appear on luminous sheets in the signer's own script. A soft tone confirms each signature. Reading time is offered without limit, and almost nobody uses it."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/d74512f7-84de-4c89-9395-d8185a361b41.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Diplomatic Hive",
           "Observation Cells"
-        ],
-        "description": "Where agreements are signed. The documents are readable, complete, and understood by nobody who signs them. A single long table of polished white shell fills a round, bright room, and the terms appear on luminous sheets in the signer's own script. A soft tone confirms each signature. Reading time is offered without limit, and almost nobody uses it.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/d74512f7-84de-4c89-9395-d8185a361b41.png"
-          }
-        },
-        "name": "Terms Chamber"
+        ]
       }
     }
   }

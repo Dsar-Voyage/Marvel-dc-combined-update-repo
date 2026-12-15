@@ -3,16 +3,53 @@
     "id": "War Camp Theta",
     "components": {
       "Location": {
-        "x": -19.1,
-        "y": -11,
-        "name": "War Camp Theta",
-        "radius": 1,
-        "region": "Badoon Front",
-        "factions": [],
-        "basicInfo": "A hardened forward camp of occupation forces, brutal discipline, and constant readiness for expansion. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Forward Lines, Command Pit, Supply Trenches, Rear Batteries.\n\n## LAYOUT\nA dug-in forward command within artillery range, a casualty station working at the pace of the fighting, covered supply trenches that flood and collapse, and rotation billets where nobody sleeps well.\n\n## WHO IS HERE\nResistance units on rotation, field medics making triage calls in seconds, convoy crews, and officers moving the command post whenever it is ranged accurately.\n\n## ACCESS\nConvoy route with escort, or arrival across contested ground with no support.\n\n## WHAT YOU CAN DO HERE\nJoin or supply a resistance unit. Work a casualty station. Move along the supply trenches under fire. Bring medical capability and buy standing instantly.",
+        "entryAreaId": "Forward Command",
+        "parentRegion": "Badoon Front"
+      },
+      "Order": {
+        "order": 140
+      },
+      "Transform": {
+        "position": {
+          "x": -19.1,
+          "y": -11
+        }
+      },
+      "Name": {
+        "name": "War Camp Theta"
+      },
+      "Description": {
+        "text": "A hardened forward camp of occupation forces, brutal discipline, and constant readiness for expansion. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Forward Lines, Command Pit, Supply Trenches, Rear Batteries.\n\n## LAYOUT\nA dug-in forward command within artillery range, a casualty station working at the pace of the fighting, covered supply trenches that flood and collapse, and rotation billets where nobody sleeps well.\n\n## WHO IS HERE\nResistance units on rotation, field medics making triage calls in seconds, convoy crews, and officers moving the command post whenever it is ranged accurately.\n\n## ACCESS\nConvoy route with escort, or arrival across contested ground with no support.\n\n## WHAT YOU CAN DO HERE\nJoin or supply a resistance unit. Work a casualty station. Move along the supply trenches under fire. Bring medical capability and buy standing instantly."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe resistance's forward camp, dug in within artillery range. The command post moves whenever it is ranged accurately, which happens often enough that officers suspect a leak.\n\n## SECRET\nThe Signal Dugout's code was broken months ago and the Badoon let some traffic through on purpose. A signals operator noticed the enemy never reacts to two kinds of message and does not know what that means yet.\n\n## PEOPLE\nForward Command: the camp's commanding officer, exhausted and stubborn. Casualty Station: medics who triage in seconds. Supply Trenches: convoy crews and a quartermaster who routes every load. Rotation Billets: soldiers who sleep in shifts and trade cigarettes for news.\n\n## HOOKS\n- The quartermaster asks a party to escort the next convoy on a route he swears nobody else knows.\n- Scraped paint on an ammunition crate shows a Spartax yard mark.\n\n## REGIONAL MAP PLACEMENT\nWar Camp Theta lies in Badoon Front, on the star map of the Cosmos.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe resistance's forward camp, dug in within artillery range. The command post moves whenever it is ranged accurately, which happens often enough that officers suspect a leak.\n\n## SECRET\nThe Signal Dugout's code was broken months ago and the Badoon let some traffic through on purpose. A signals operator noticed the enemy never reacts to two kinds of message and does not know what that means yet.\n\n## PEOPLE\nForward Command: the camp's commanding officer, exhausted and stubborn. Casualty Station: medics who triage in seconds. Supply Trenches: convoy crews and a quartermaster who routes every load. Rotation Billets: soldiers who sleep in shifts and trade cigarettes for news.\n\n## HOOKS\n- The quartermaster asks a party to escort the next convoy on a route he swears nobody else knows.\n- Scraped paint on an ammunition crate shows a Spartax yard mark.\n\n## REGIONAL MAP PLACEMENT\nWar Camp Theta lies in Badoon Front, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/476d5760-4da5-4b9c-9469-90b40c4d67a7.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 7,
+        "max": 43
+      },
+      "VisualTags": {
+        "tags": [
           "war camp",
           "razor wire",
           "armored towers",
@@ -22,36 +59,10 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 7,
-          "max": 43
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/476d5760-4da5-4b9c-9469-90b40c4d67a7.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Forward Command": true,
-          "Casualty Station": true,
-          "Supply Trenches": true,
-          "Rotation Billets": true,
-          "Signal Dugout": true,
-          "Ammunition Cut": true
-        }
+        ]
       },
-      "Order": {
-        "order": 140
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

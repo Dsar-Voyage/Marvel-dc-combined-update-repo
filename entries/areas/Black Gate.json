@@ -3,24 +3,32 @@
     "id": "Black Gate",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Black Crypt"
+      },
+      "Name": {
+        "name": "Black Gate"
+      },
+      "Description": {
+        "text": "A grim threshold of warning symbols, silence and the sense that entry itself is a concession. Two towering slabs of black stone stand just wide enough apart to pass, carved with warnings in a script no living people use. Beyond them the light turns violet-black and the silence is so complete that a visitor hears their own pulse. Nothing guards the gate."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/ddffd857-ec2e-43b3-aadb-f4ed06b5d599.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Tomb Way",
           "Outer Ossuary"
-        ],
-        "description": "A grim threshold of warning symbols, silence and the sense that entry itself is a concession. Two towering slabs of black stone stand just wide enough apart to pass, carved with warnings in a script no living people use. Beyond them the light turns violet-black and the silence is so complete that a visitor hears their own pulse. Nothing guards the gate.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ddffd857-ec2e-43b3-aadb-f4ed06b5d599.png"
-          }
-        },
-        "name": "Black Gate"
+        ]
       }
     }
   }

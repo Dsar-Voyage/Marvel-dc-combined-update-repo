@@ -3,18 +3,53 @@
     "id": "Darkseid's Palace",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Darkseid's Palace",
-        "radius": 1,
-        "region": "Darkseid's Palace Heights",
-        "factions": [
-          "Darkseid's Elite"
-        ],
-        "basicInfo": "A monstrous throne-complex of black geometry, total command, and architecture built to make obedience feel inevitable. Its visible life is shaped by obedience, fear, forced labor, divine tyranny, production quotas, punishment rituals, and architecture that teaches submission, especially around Outer Stair, Throne Hall, Inner Vault, Sky Terrace.\n\n## LAYOUT\nAn omega dais sited so anyone approaching is in line of sight the entire walk, a kneeling floor worn into grooves, tribute vaults holding what was taken and never used, and a muster ground for the Elite.\n\n## WHO IS HERE\nDarkseid's war leaders, the Female Furies, palace guard, and petitioners who have been permitted. Darkseid himself should almost never appear personally.\n\n## ACCESS\nSummons only. Nobody arrives here uninvited and survives the approach unnoticed.\n\n## WHAT YOU CAN DO HERE\nBe summoned and negotiate from an impossible position. Access tribute records. Witness the Elite's internal competition. Understand that the apparatus is the antagonist and the throne is rarely the obstacle.",
+        "entryAreaId": "Omega Dais",
+        "parentRegion": "Darkseid's Palace Heights"
+      },
+      "Order": {
+        "order": 172
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Darkseid's Palace"
+      },
+      "Description": {
+        "text": "A monstrous throne-complex of black geometry, total command, and architecture built to make obedience feel inevitable. Its visible life is shaped by obedience, fear, forced labor, divine tyranny, production quotas, punishment rituals, and architecture that teaches submission, especially around Outer Stair, Throne Hall, Inner Vault, Sky Terrace.\n\n## LAYOUT\nAn omega dais sited so anyone approaching is in line of sight the entire walk, a kneeling floor worn into grooves, tribute vaults holding what was taken and never used, and a muster ground for the Elite.\n\n## WHO IS HERE\nDarkseid's war leaders, the Female Furies, palace guard, and petitioners who have been permitted. Darkseid himself should almost never appear personally.\n\n## ACCESS\nSummons only. Nobody arrives here uninvited and survives the approach unnoticed.\n\n## WHAT YOU CAN DO HERE\nBe summoned and negotiate from an impossible position. Access tribute records. Witness the Elite's internal competition. Understand that the apparatus is the antagonist and the throne is rarely the obstacle."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Palace is a machine for projecting inevitability. Darkseid sits the Omega Dais and almost never acts in person; Desaad stands beside him and acts for him. Raiding parties and agents bound for Earth leave by Boom Tube from the Elite Muster, opened by Desaad's technicians.\n\n## SECRET\nThe Tribute Vaults hold a living Mother Box taken from New Genesis. It is the reason Desaad can open tubes New Genesis cannot trace, and it is aware of where it is.\n\n## PEOPLE\n- Omega Dais: Darkseid and Desaad.\n- Elite Muster: war leaders and tube technicians.\n- Fury Training Floor: the Female Furies' recruits.\n- Audience Antechamber: permitted petitioners, waiting.\n\n## HOOKS\n- Desaad summons an Earth visitor who arrived by tube.\n- The stolen Mother Box reaches out to anyone carrying another.\n\n## REGIONAL MAP PLACEMENT\nDarkseid's Palace lies in Darkseid's Palace Heights, on the map of Apokolips.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Palace is a machine for projecting inevitability. Darkseid sits the Omega Dais and almost never acts in person; Desaad stands beside him and acts for him. Raiding parties and agents bound for Earth leave by Boom Tube from the Elite Muster, opened by Desaad's technicians.\n\n## SECRET\nThe Tribute Vaults hold a living Mother Box taken from New Genesis. It is the reason Desaad can open tubes New Genesis cannot trace, and it is aware of where it is.\n\n## PEOPLE\n- Omega Dais: Darkseid and Desaad.\n- Elite Muster: war leaders and tube technicians.\n- Fury Training Floor: the Female Furies' recruits.\n- Audience Antechamber: permitted petitioners, waiting.\n\n## HOOKS\n- Desaad summons an Earth visitor who arrived by tube.\n- The stolen Mother Box reaches out to anyone carrying another.\n\n## REGIONAL MAP PLACEMENT\nDarkseid's Palace lies in Darkseid's Palace Heights, on the map of Apokolips."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/5a2d91a2-a89d-40d1-8533-bb24b22539e4.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 12,
+        "max": 59
+      },
+      "VisualTags": {
+        "tags": [
           "black palace",
           "fire-lit halls",
           "obsidian throne",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 12,
-          "max": 59
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/5a2d91a2-a89d-40d1-8533-bb24b22539e4.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Omega Dais": true,
-          "Kneeling Floor": true,
-          "Tribute Vaults": true,
-          "Elite Muster": true,
-          "Audience Antechamber": true,
-          "Fury Training Floor": true
-        }
+        ]
       },
-      "Order": {
-        "order": 172
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Darkseid's Elite"
+        ]
       }
     }
   }

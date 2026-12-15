@@ -3,20 +3,53 @@
     "id": "Dakota City",
     "components": {
       "Location": {
-        "x": 29,
-        "y": -5,
-        "name": "Dakota City",
-        "radius": 1,
-        "region": "Central United States Hero Belt",
-        "factions": [
-          "Outsiders",
-          "Intergang",
-          "S.T.A.R. Labs"
-        ],
-        "basicInfo": "A major urban center of civic tension, layered neighborhoods, industrial history, public transit, media pressure, and communities shaped by unequal distribution of power. Dakota City feels immediate and lived-in, with strong local identity and a political atmosphere where every public problem is also a question of who is being protected and who is being left exposed.\n\n## LAYOUT\nA major urban center with layered neighborhoods, industrial history, working transit, and visible civic tension between districts. Media presence is significant and adversarial.\n\n## WHO IS HERE\nA diverse urban population, community organizations with real influence, municipal officials under scrutiny, and a metahuman population created by a specific local event that the city has not finished processing.\n\n## ACCESS\nFully open. Community standing is the real access and it is earned neighborhood by neighborhood.\n\n## WHAT YOU CAN DO HERE\nWork a case where community trust decides everything. Encounter metahumans whose origin is a shared civic trauma. Navigate media attention that is genuinely investigative. Build standing that does not transfer across district lines.",
+        "entryAreaId": "Downtown Dakota",
+        "parentRegion": "Central United States Hero Belt"
+      },
+      "Order": {
+        "order": 73
+      },
+      "Transform": {
+        "position": {
+          "x": 29,
+          "y": -5
+        }
+      },
+      "Name": {
+        "name": "Dakota City"
+      },
+      "Description": {
+        "text": "A major urban center of civic tension, layered neighborhoods, industrial history, public transit, media pressure, and communities shaped by unequal distribution of power. Dakota City feels immediate and lived-in, with strong local identity and a political atmosphere where every public problem is also a question of who is being protected and who is being left exposed.\n\n## LAYOUT\nA major urban center with layered neighborhoods, industrial history, working transit, and visible civic tension between districts. Media presence is significant and adversarial.\n\n## WHO IS HERE\nA diverse urban population, community organizations with real influence, municipal officials under scrutiny, and a metahuman population created by a specific local event that the city has not finished processing.\n\n## ACCESS\nFully open. Community standing is the real access and it is earned neighborhood by neighborhood.\n\n## WHAT YOU CAN DO HERE\nWork a case where community trust decides everything. Encounter metahumans whose origin is a shared civic trauma. Navigate media attention that is genuinely investigative. Build standing that does not transfer across district lines."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nDakota City's fractures are social before they are superhuman. A gas-exposure event in the city created a generation of young metahumans, and the city has not finished dealing with it. Outside factions exploit the cracks that were already there.\n\n## SECRET\nThe Outsiders run deniable missions out of a S.T.A.R. Labs annex in the Dakota City Industrial Reach. The clue: equipment requisitions signed by an annex that has no researchers.\n\n## PEOPLE\n- Paris Island Quarter: Static (Virgil Hawkins), teenager and local hero.\n- Union Rail Spine: Hardware (Curtis Metcalf), at war with a corporation that stole his work.\n- Lakefront Promenade: Icon (Augustus Freeman), an alien who has lived as a human for over a century.\n- Dakota City Industrial Reach: Holocaust, who runs the metahuman gangs.\n\n## HOOKS\n- Intergang offers metahuman gang members alien weapons in exchange for territory.\n\n## REGIONAL MAP PLACEMENT\nDakota City lies in Central United States Hero Belt, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nDakota City's fractures are social before they are superhuman. A gas-exposure event in the city created a generation of young metahumans, and the city has not finished dealing with it. Outside factions exploit the cracks that were already there.\n\n## SECRET\nThe Outsiders run deniable missions out of a S.T.A.R. Labs annex in the Dakota City Industrial Reach. The clue: equipment requisitions signed by an annex that has no researchers.\n\n## PEOPLE\n- Paris Island Quarter: Static (Virgil Hawkins), teenager and local hero.\n- Union Rail Spine: Hardware (Curtis Metcalf), at war with a corporation that stole his work.\n- Lakefront Promenade: Icon (Augustus Freeman), an alien who has lived as a human for over a century.\n- Dakota City Industrial Reach: Holocaust, who runs the metahuman gangs.\n\n## HOOKS\n- Intergang offers metahuman gang members alien weapons in exchange for territory.\n\n## REGIONAL MAP PLACEMENT\nDakota City lies in Central United States Hero Belt, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/2c4a86be-65f1-4508-a3b4-44e0f555b201.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 2,
+        "max": 48
+      },
+      "VisualTags": {
+        "tags": [
           "dense city grid",
           "elevated transit",
           "lakefront skyline",
@@ -25,36 +58,17 @@
           "industrial lots",
           "neighborhood storefronts",
           "protest-heavy avenues"
-        ],
-        "npcLevelRange": {
-          "min": 2,
-          "max": 48
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/2c4a86be-65f1-4508-a3b4-44e0f555b201.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Downtown Dakota": true,
-          "Dakota City Industrial Reach": true,
-          "Union Rail Spine": true,
-          "Dakota City North Housing Grid": true,
-          "Lakefront Promenade": true,
-          "Paris Island Quarter": true
-        }
+        ]
       },
-      "Order": {
-        "order": 73
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Outsiders",
+          "Intergang",
+          "S.T.A.R. Labs"
+        ]
       }
     }
   }

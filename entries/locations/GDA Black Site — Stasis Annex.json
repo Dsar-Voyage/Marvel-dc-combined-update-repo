@@ -3,56 +3,68 @@
     "id": "GDA Black Site — Stasis Annex",
     "components": {
       "Location": {
-        "x": -8.1,
-        "y": 20.2,
-        "name": "GDA Black Site — Stasis Annex",
-        "radius": 3,
-        "region": "Southern California Superhuman Coast",
-        "factions": [
-          "Global Defense Agency"
-        ],
-        "basicInfo": "A buried Global Defense Agency facility beneath an unremarkable surface cover building. A security descent leads to a containment spine of stasis cells, flanked by medical stabilization, an evidence vault, and a laboratory that is not on the facility schematic. Lighting is uniform and cold, corridors are deliberately featureless, and an emergency transit node stands ready at the deepest level.\n\n## LAYOUT\nA surface cover facility over a security descent leading to a containment spine of stasis cells, with medical stabilization, an evidence vault, a laboratory absent from the schematics, and an emergency transit node at the deepest level.\n\n## WHO IS HERE\nCompartmentalised staff who mostly do not know who is in the neighboring cells, medical personnel, and detainees held without charge or review.\n\n## ACCESS\nGDA clearance and escorted descent.\n\n## WHAT YOU CAN DO HERE\nFree a detainee whose placement had no process. Reach the Reanimen laboratory. Recover what was taken from detainees. Trigger a breach and discover the transit node exists because the GDA planned for this.",
+        "entryAreaId": "Service Core",
+        "parentRegion": "Southern California Superhuman Coast"
+      },
+      "Order": {
+        "order": 241
+      },
+      "Transform": {
+        "position": {
+          "x": -8.1,
+          "y": 20.2
+        }
+      },
+      "Name": {
+        "name": "GDA Black Site — Stasis Annex"
+      },
+      "Description": {
+        "text": "A buried Global Defense Agency facility beneath an unremarkable surface cover building. A security descent leads to a containment spine of stasis cells, flanked by medical stabilization, an evidence vault, and a laboratory that is not on the facility schematic. Lighting is uniform and cold, corridors are deliberately featureless, and an emergency transit node stands ready at the deepest level.\n\n## LAYOUT\nA surface cover facility over a security descent leading to a containment spine of stasis cells, with medical stabilization, an evidence vault, a laboratory absent from the schematics, and an emergency transit node at the deepest level.\n\n## WHO IS HERE\nCompartmentalised staff who mostly do not know who is in the neighboring cells, medical personnel, and detainees held without charge or review.\n\n## ACCESS\nGDA clearance and escorted descent.\n\n## WHAT YOU CAN DO HERE\nFree a detainee whose placement had no process. Reach the Reanimen laboratory. Recover what was taken from detainees. Trigger a breach and discover the transit node exists because the GDA planned for this."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Annex holds superhumans the GDA has not charged, cannot charge or has decided not to charge. Stasis is called humane containment inside the agency and works as indefinite detention without review. Staff are compartmentalized and rarely know who sleeps in the cell beside the one they service.\n\n## SECRET\nThe Reanimen Laboratory is why the site is buried: D.A. Sinclair rebuilds the dead into Reanimen soldiers here under an authorization Cecil Stedman can deny. Its staff accepted terms that make leaving difficult. The clue is a medical intake in Black Site Medical Stabilization for a body logged as already deceased.\n\n## PEOPLE\nThe Surface Cover Facility is the visible lie: an office park with a reception desk. Security Descent is the real perimeter. Containment Spine technicians, Black Site Medical Stabilization nurses, and Evidence Vault clerks who catalog what was taken from detainees.\n\n## CUSTODY\nDetainees wake rarely, and only for testing or interrogation. Ways out: escape during a wake cycle (fugitive, with the GDA hunting); legal release through someone outside proving the detainee exists (slow); a GDA contract that trades freedom for service; or an outside break, which the Emergency Transit Node was built to survive.\n\n## HOOKS\n- A breach is a political event as much as a security one; the detainees have names, and several were placed here by a process nobody wants examined.\n\n## REGIONAL MAP PLACEMENT\nGDA Black Site — Stasis Annex lies in Southern California Superhuman Coast, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Annex holds superhumans the GDA has not charged, cannot charge or has decided not to charge. Stasis is called humane containment inside the agency and works as indefinite detention without review. Staff are compartmentalized and rarely know who sleeps in the cell beside the one they service.\n\n## SECRET\nThe Reanimen Laboratory is why the site is buried: D.A. Sinclair rebuilds the dead into Reanimen soldiers here under an authorization Cecil Stedman can deny. Its staff accepted terms that make leaving difficult. The clue is a medical intake in Black Site Medical Stabilization for a body logged as already deceased.\n\n## PEOPLE\nThe Surface Cover Facility is the visible lie: an office park with a reception desk. Security Descent is the real perimeter. Containment Spine technicians, Black Site Medical Stabilization nurses, and Evidence Vault clerks who catalog what was taken from detainees.\n\n## CUSTODY\nDetainees wake rarely, and only for testing or interrogation. Ways out: escape during a wake cycle (fugitive, with the GDA hunting); legal release through someone outside proving the detainee exists (slow); a GDA contract that trades freedom for service; or an outside break, which the Emergency Transit Node was built to survive.\n\n## HOOKS\n- A breach is a political event as much as a security one; the detainees have names, and several were placed here by a process nobody wants examined.\n\n## REGIONAL MAP PLACEMENT\nGDA Black Site — Stasis Annex lies in Southern California Superhuman Coast, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/78b49e1e-44a8-4aaa-8683-adf1196a8f80.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 48
+      },
+      "VisualTags": {
+        "tags": [
           "classified desert annex",
           "white containment spine",
           "dark observation glass",
           "Reanimen laboratory",
           "evidence vault",
           "teleport evacuation chamber"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 48
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/78b49e1e-44a8-4aaa-8683-adf1196a8f80.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Service Core": true,
-          "Evidence Vault": true,
-          "Security Descent": true,
-          "Containment Spine": true,
-          "Reanimen Laboratory": true,
-          "Black Site Medical Stabilization": true,
-          "Emergency Transit Node": true,
-          "Surface Cover Facility": true
-        }
+        ]
       },
-      "Order": {
-        "order": 241
+      "CircleCollider2D": {
+        "radius": 3
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Global Defense Agency"
+        ]
       }
     }
   }

@@ -3,25 +3,33 @@
     "id": "Press Briefing Hall",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Daily Planet Building"
+      },
+      "Name": {
+        "name": "Press Briefing Hall"
+      },
+      "Description": {
+        "text": "A formal media room for statements, high-profile briefings and the controlled performance of public information. Rows of chairs face a raised lectern bristling with microphones, with camera risers along the back wall. Television lights warm the front rows, and shutters click at every pause. Seats go by outlet, and the front row is fought over."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/d1f012fb-ff42-4815-9c21-c1bfef45f627.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Lobby Rotunda",
           "Archive Level",
           "Broadcast Annex"
-        ],
-        "description": "A formal media room for statements, high-profile briefings and the controlled performance of public information. Rows of chairs face a raised lectern bristling with microphones, with camera risers along the back wall. Television lights warm the front rows, and shutters click at every pause. Seats go by outlet, and the front row is fought over.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/d1f012fb-ff42-4815-9c21-c1bfef45f627.png"
-          }
-        },
-        "name": "Press Briefing Hall"
+        ]
       }
     }
   }

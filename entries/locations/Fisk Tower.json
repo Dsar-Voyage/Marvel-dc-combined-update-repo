@@ -3,18 +3,53 @@
     "id": "Fisk Tower",
     "components": {
       "Location": {
-        "x": -25,
-        "y": 10,
-        "name": "Fisk Tower",
-        "radius": 1,
-        "region": "Midtown Manhattan Skyscraper Core",
-        "factions": [
-          "Kingpin's Network"
-        ],
-        "basicInfo": "A sleek Manhattan high-rise of luxury offices, private security, shadow finance, and criminal influence polished into corporate respectability. Fisk Tower is a monument to the idea that organized crime no longer needs to look dirty to remain predatory. Its visible life is shaped by research pressure, grants, patents, safety protocols, prototype instability, containment tags, and proprietary control, especially around Lobby Atrium, Executive Floor, Legal Suite, Fisk Records Vault, and 2 other keyed areas.\n\n## LAYOUT\nLower floors are genuinely corporate — reception, legal, acquisitions — and staffed by people who believe they work for a property firm. Upper floors narrow into private offices with separate lifts and separate security. The building's records are meticulous and split across two systems.\n\n## WHO IS HERE\nExecutives, lawyers, and analysts doing real work. Private security who are better trained than their uniforms suggest. Fisk's personal staff on the upper floors. Visitors are logged, offered coffee, and watched.\n\n## ACCESS\nThe public floors are open during business hours to anyone with an appointment. Above that requires invitation, and the invitation is itself a message. Fisk receives people he wants something from and is unfailingly civil.\n\n## WHAT YOU CAN DO HERE\nNegotiate with someone who will keep his word and destroy you inside it. Find the seam between the legitimate business and what it launders. Recruit or turn an employee who has started noticing. Be offered a deal that is genuinely good and permanently compromising.",
+        "entryAreaId": "Legal Suite",
+        "parentRegion": "Midtown Manhattan Skyscraper Core"
+      },
+      "Order": {
+        "order": 50
+      },
+      "Transform": {
+        "position": {
+          "x": -25,
+          "y": 10
+        }
+      },
+      "Name": {
+        "name": "Fisk Tower"
+      },
+      "Description": {
+        "text": "A sleek Manhattan high-rise of luxury offices, private security, shadow finance, and criminal influence polished into corporate respectability. Fisk Tower is a monument to the idea that organized crime no longer needs to look dirty to remain predatory. Its visible life is shaped by research pressure, grants, patents, safety protocols, prototype instability, containment tags, and proprietary control, especially around Lobby Atrium, Executive Floor, Legal Suite, Fisk Records Vault, and 2 other keyed areas.\n\n## LAYOUT\nLower floors are genuinely corporate — reception, legal, acquisitions — and staffed by people who believe they work for a property firm. Upper floors narrow into private offices with separate lifts and separate security. The building's records are meticulous and split across two systems.\n\n## WHO IS HERE\nExecutives, lawyers, and analysts doing real work. Private security who are better trained than their uniforms suggest. Fisk's personal staff on the upper floors. Visitors are logged, offered coffee, and watched.\n\n## ACCESS\nThe public floors are open during business hours to anyone with an appointment. Above that requires invitation, and the invitation is itself a message. Fisk receives people he wants something from and is unfailingly civil.\n\n## WHAT YOU CAN DO HERE\nNegotiate with someone who will keep his word and destroy you inside it. Find the seam between the legitimate business and what it launders. Recruit or turn an employee who has started noticing. Be offered a deal that is genuinely good and permanently compromising."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nFisk Tower does not need to look criminal to dominate. Kingpin (Wilson Fisk) owns the building through a property company whose lower-floor staff believe they work for a legitimate landlord. Upstairs, the same company launders the city's rackets through construction, carting and Damage Control subcontracts.\n\n## SECRET\nThe Fisk Records Vault keeps two systems. The second ledger lists every judge, inspector and union delegate on retainer, keyed to buildings rather than names. The clue is a building permit approved in a single day.\n\n## PEOPLE\nLawyers in the Legal Suite who never say Fisk's name on the phone; a security chief in Fisk Security Operations who used to be a police captain; drivers in the Private Garage who know where every meeting happened. Fisk himself usually stays at his Upper East Side residence and comes to the Executive Floor when someone is worth meeting.\n\n## HOOKS\n- An analyst in the Lobby Atrium wants to hand over a drive and get out of the city.\n- An invitation to the Executive Floor arrives the morning after a hero embarrasses one of Fisk's crews.\n\n## REGIONAL MAP PLACEMENT\nFisk Tower lies in Midtown Manhattan Skyscraper Core, on the map of Greater New York.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nFisk Tower does not need to look criminal to dominate. Kingpin (Wilson Fisk) owns the building through a property company whose lower-floor staff believe they work for a legitimate landlord. Upstairs, the same company launders the city's rackets through construction, carting and Damage Control subcontracts.\n\n## SECRET\nThe Fisk Records Vault keeps two systems. The second ledger lists every judge, inspector and union delegate on retainer, keyed to buildings rather than names. The clue is a building permit approved in a single day.\n\n## PEOPLE\nLawyers in the Legal Suite who never say Fisk's name on the phone; a security chief in Fisk Security Operations who used to be a police captain; drivers in the Private Garage who know where every meeting happened. Fisk himself usually stays at his Upper East Side residence and comes to the Executive Floor when someone is worth meeting.\n\n## HOOKS\n- An analyst in the Lobby Atrium wants to hand over a drive and get out of the city.\n- An invitation to the Executive Floor arrives the morning after a hero embarrasses one of Fisk's crews.\n\n## REGIONAL MAP PLACEMENT\nFisk Tower lies in Midtown Manhattan Skyscraper Core, on the map of Greater New York."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/1c3de406-c2c2-4e78-9e3c-5cf781baaba9.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 4,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "luxury corporate tower",
           "marble atrium",
           "private boardrooms",
@@ -23,36 +58,15 @@
           "manhattan skyline",
           "high-end legal offices",
           "criminal respectability"
-        ],
-        "npcLevelRange": {
-          "min": 4,
-          "max": 40
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/1c3de406-c2c2-4e78-9e3c-5cf781baaba9.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Legal Suite": true,
-          "Lobby Atrium": true,
-          "Fisk Records Vault": true,
-          "Private Garage": true,
-          "Executive Floor": true,
-          "Fisk Security Operations": true
-        }
+        ]
       },
-      "Order": {
-        "order": 50
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Kingpin's Network"
+        ]
       }
     }
   }

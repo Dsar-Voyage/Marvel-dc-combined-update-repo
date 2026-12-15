@@ -3,18 +3,53 @@
     "id": "Dread Citadel",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Dread Citadel",
-        "radius": 1,
-        "region": "Dread Citadel Wastes",
-        "factions": [
-          "Dark Dimension Cults"
-        ],
-        "basicInfo": "A towering seat of predatory power, warped law, and magical corruption holding dominion over surrounding nightmare space. Its visible life is shaped by wards, thresholds, ritual rules, names, relic custody, old debts, and consequences normal law cannot hold, especially around Outer Gate, Command Hall, Armory Vault, Lower Works.\n\n## LAYOUT\nFloating masonry in violated geometry with routes that change unannounced, a corrupt flame hall lit by fire that consumes without heat, bound servant levels, and a guarded reality breach.\n\n## WHO IS HERE\nBound servants who are not prisoners in any sense they would recognize, and whatever holds the citadel.\n\n## ACCESS\nThe citadel permits passage or does not. The breach is its greatest asset and only real vulnerability.\n\n## WHAT YOU CAN DO HERE\nPetition the realm's ruler. Free a bound servant and learn they do not want it. Reach the breach. Navigate architecture that rearranges while you are inside it.",
+        "entryAreaId": "Floating Masonry",
+        "parentRegion": "Dread Citadel Wastes"
+      },
+      "Order": {
+        "order": 114
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Dread Citadel"
+      },
+      "Description": {
+        "text": "A towering seat of predatory power, warped law, and magical corruption holding dominion over surrounding nightmare space. Its visible life is shaped by wards, thresholds, ritual rules, names, relic custody, old debts, and consequences normal law cannot hold, especially around Outer Gate, Command Hall, Armory Vault, Lower Works.\n\n## LAYOUT\nFloating masonry in violated geometry with routes that change unannounced, a corrupt flame hall lit by fire that consumes without heat, bound servant levels, and a guarded reality breach.\n\n## WHO IS HERE\nBound servants who are not prisoners in any sense they would recognize, and whatever holds the citadel.\n\n## ACCESS\nThe citadel permits passage or does not. The breach is its greatest asset and only real vulnerability.\n\n## WHAT YOU CAN DO HERE\nPetition the realm's ruler. Free a bound servant and learn they do not want it. Reach the breach. Navigate architecture that rearranges while you are inside it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Dread Citadel is Dormammu's seat. Dormammu stands at the Reality Breach and is widening it toward Earth's dimension.\n\n## SECRET\nThe breach is being widened from both sides. On the Earth side it is anchored by a sigil a cult cell keeps, and the Trophy Gallery holds a map of where that cell meets.\n\n## PEOPLE\n- Reality Breach: Dormammu.\n- Bound Servant Levels: bound servants.\n- Petitioner Landing: petitioners.\n\n## HOOKS\n- Dormammu receives a visitor and offers a bargain.\n- A bound servant asks a visitor not to free them.\n\n## REGIONAL MAP PLACEMENT\nDread Citadel lies in Dread Citadel Wastes, on the map of Dark Dimension.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Dread Citadel is Dormammu's seat. Dormammu stands at the Reality Breach and is widening it toward Earth's dimension.\n\n## SECRET\nThe breach is being widened from both sides. On the Earth side it is anchored by a sigil a cult cell keeps, and the Trophy Gallery holds a map of where that cell meets.\n\n## PEOPLE\n- Reality Breach: Dormammu.\n- Bound Servant Levels: bound servants.\n- Petitioner Landing: petitioners.\n\n## HOOKS\n- Dormammu receives a visitor and offers a bargain.\n- A bound servant asks a visitor not to free them.\n\n## REGIONAL MAP PLACEMENT\nDread Citadel lies in Dread Citadel Wastes, on the map of Dark Dimension."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/bf80aa28-efde-4f86-988b-0b6c4c938504.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 12,
+        "max": 65
+      },
+      "VisualTags": {
+        "tags": [
           "warped citadel",
           "violet-black sky",
           "floating masonry",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 12,
-          "max": 65
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/bf80aa28-efde-4f86-988b-0b6c4c938504.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Floating Masonry": true,
-          "Corrupt Flame Hall": true,
-          "Bound Servant Levels": true,
-          "Reality Breach": true,
-          "Petitioner Landing": true,
-          "Trophy Gallery": true
-        }
+        ]
       },
-      "Order": {
-        "order": 114
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Dark Dimension Cults"
+        ]
       }
     }
   }

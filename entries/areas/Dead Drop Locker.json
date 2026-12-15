@@ -3,23 +3,31 @@
     "id": "Dead Drop Locker",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Rebel Drift"
+      },
+      "Name": {
+        "name": "Dead Drop Locker"
+      },
+      "Description": {
+        "text": "A wall of unmarked compartments where messages and goods are exchanged without the parties meeting. The doors are scuffed grey steel, hundreds of them, under one flickering strip light, and latches clack open and shut in a steady trickle. Compartment assignments rotate and knowing the current scheme is the membership test."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Signal Blind",
           "Scrub Room"
-        ],
-        "description": "A wall of unmarked compartments where messages and goods are exchanged without the parties meeting. The doors are scuffed grey steel, hundreds of them, under one flickering strip light, and latches clack open and shut in a steady trickle. Compartment assignments rotate and knowing the current scheme is the membership test.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "name": "Dead Drop Locker"
+        ]
       }
     }
   }

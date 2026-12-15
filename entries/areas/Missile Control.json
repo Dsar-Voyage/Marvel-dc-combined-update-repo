@@ -3,24 +3,32 @@
     "id": "Missile Control",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Wyoming Missile Base"
+      },
+      "Name": {
+        "name": "Missile Control"
+      },
+      "Description": {
+        "text": "Dual-key consoles, launch-status lights, secure safes and thick wiring conduits occupy a windowless chamber built for catastrophic decisions. The two key stations sit too far apart for one person to reach both, and the ventilation is the only constant sound. Crews drill the procedure until they could do it blind."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/8ae1b23d-c977-487b-895f-5c529c693129.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Missile Base Command Bunker",
           "Silo Access"
-        ],
-        "description": "Dual-key consoles, launch-status lights, secure safes and thick wiring conduits occupy a windowless chamber built for catastrophic decisions. The two key stations sit too far apart for one person to reach both, and the ventilation is the only constant sound. Crews drill the procedure until they could do it blind.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/8ae1b23d-c977-487b-895f-5c529c693129.png"
-          }
-        },
-        "name": "Missile Control"
+        ]
       }
     }
   }

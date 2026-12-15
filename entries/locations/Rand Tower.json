@@ -3,18 +3,53 @@
     "id": "Rand Tower",
     "components": {
       "Location": {
-        "x": 10,
-        "y": -20,
-        "name": "Rand Tower",
-        "radius": 1,
-        "region": "Hell's Kitchen and Hudson Yards",
-        "factions": [
-          "Heroes for Hire"
-        ],
-        "basicInfo": "A major corporate tower in Manhattan tied to global finance, logistics, infrastructure, and the kind of respectable power that can hide major conflict behind ordinary business language. Rand Tower is polished, controlled, and highly networked, but it also sits at the overlap of corporate ambition, martial legacy, and street-level consequences.\n\n## LAYOUT\nA corporate headquarters with a working executive floor, a substantial legal department, and a private upper level that does not appear on the directory. Logistics and infrastructure divisions occupy most of the building and generate most of the paperwork worth reading.\n\n## WHO IS HERE\nCorporate staff, board members with competing agendas, security who are aware the CEO is unusual, and occasional visitors from K'un-Lun who are handled discreetly by people who have stopped asking.\n\n## ACCESS\nBusiness hours for the public floors; executive access by appointment. The mystical layer is gated by relationship rather than security, and the security staff would not know what to do about it anyway.\n\n## WHAT YOU CAN DO HERE\nUse corporate reach — shipping manifests, subsidiary records, and logistics data cover most of the world. Leverage a board conflict. Reach the ninja cult behind it through what they have been quietly moving through Rand supply chains. Ask for help and get a boardroom answer instead.",
+        "entryAreaId": "Rand Main Lobby",
+        "parentRegion": "Hell's Kitchen and Hudson Yards"
+      },
+      "Order": {
+        "order": 56
+      },
+      "Transform": {
+        "position": {
+          "x": 10,
+          "y": -20
+        }
+      },
+      "Name": {
+        "name": "Rand Tower"
+      },
+      "Description": {
+        "text": "A major corporate tower in Manhattan tied to global finance, logistics, infrastructure, and the kind of respectable power that can hide major conflict behind ordinary business language. Rand Tower is polished, controlled, and highly networked, but it also sits at the overlap of corporate ambition, martial legacy, and street-level consequences.\n\n## LAYOUT\nA corporate headquarters with a working executive floor, a substantial legal department, and a private upper level that does not appear on the directory. Logistics and infrastructure divisions occupy most of the building and generate most of the paperwork worth reading.\n\n## WHO IS HERE\nCorporate staff, board members with competing agendas, security who are aware the CEO is unusual, and occasional visitors from K'un-Lun who are handled discreetly by people who have stopped asking.\n\n## ACCESS\nBusiness hours for the public floors; executive access by appointment. The mystical layer is gated by relationship rather than security, and the security staff would not know what to do about it anyway.\n\n## WHAT YOU CAN DO HERE\nUse corporate reach — shipping manifests, subsidiary records, and logistics data cover most of the world. Leverage a board conflict. Reach the ninja cult behind it through what they have been quietly moving through Rand supply chains. Ask for help and get a boardroom answer instead."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nRand Tower is plausible, and that is its strength. Iron Fist (Danny Rand) owns the controlling share but spends more time with Heroes for Hire in Chinatown than in board meetings, and the board runs the company in his absence. K'un-Lun envoys use the Private Elevators and are logged as consultants.\n\n## SECRET\nThe Hand uses a Rand logistics subsidiary to move sealed containers through the port, and a board member signs the customs exemptions. The clue sits in the Rand Records Vault: container weights that change between departure and arrival.\n\n## PEOPLE\nBoard members on the Executive Corridor with competing plans for the company; Rand Main Lobby security who have learned not to ask about the owner's odd visitors; analysts in the Operations Suites who can trace any shipment on Earth.\n\n## HOOKS\n- A shipping clerk notices a container listed as empty that needs a forklift.\n- Iron Fist (Danny Rand) asks someone outside the company to audit his own board.\n\n## REGIONAL MAP PLACEMENT\nRand Tower lies in Hell's Kitchen and Hudson Yards, on the map of Greater New York.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nRand Tower is plausible, and that is its strength. Iron Fist (Danny Rand) owns the controlling share but spends more time with Heroes for Hire in Chinatown than in board meetings, and the board runs the company in his absence. K'un-Lun envoys use the Private Elevators and are logged as consultants.\n\n## SECRET\nThe Hand uses a Rand logistics subsidiary to move sealed containers through the port, and a board member signs the customs exemptions. The clue sits in the Rand Records Vault: container weights that change between departure and arrival.\n\n## PEOPLE\nBoard members on the Executive Corridor with competing plans for the company; Rand Main Lobby security who have learned not to ask about the owner's odd visitors; analysts in the Operations Suites who can trace any shipment on Earth.\n\n## HOOKS\n- A shipping clerk notices a container listed as empty that needs a forklift.\n- Iron Fist (Danny Rand) asks someone outside the company to audit his own board.\n\n## REGIONAL MAP PLACEMENT\nRand Tower lies in Hell's Kitchen and Hudson Yards, on the map of Greater New York."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/01f154e0-4ed6-4323-b1be-7fbc0487f59e.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "corporate tower",
           "polished lobby",
           "private elevators",
@@ -23,36 +58,15 @@
           "records vault",
           "manhattan finance skyline",
           "controlled security lighting"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 40
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/01f154e0-4ed6-4323-b1be-7fbc0487f59e.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Rand Main Lobby": true,
-          "Rand Records Vault": true,
-          "Private Offices": true,
-          "Operations Suites": true,
-          "Private Elevators": true,
-          "Executive Corridor": true
-        }
+        ]
       },
-      "Order": {
-        "order": 56
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Heroes for Hire"
+        ]
       }
     }
   }

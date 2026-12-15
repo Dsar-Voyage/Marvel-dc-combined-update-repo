@@ -3,18 +3,53 @@
     "id": "K'un-Lun",
     "components": {
       "Location": {
-        "x": -25,
-        "y": -25,
-        "name": "K'un-Lun",
-        "radius": 1,
-        "region": "Himalayan Hidden Realms",
-        "factions": [
-          "The Hand"
-        ],
-        "basicInfo": "A hidden mountain city of sacred martial tradition, ritual discipline, mystical gates, and old power guarded through lineage and trial. K'un-Lun feels both timeless and tense, a place of beauty and severe expectation where every courtyard, gate, and temple is shaped by the belief that spiritual power and physical mastery must never drift apart.\n\n## LAYOUT\nA hidden mountain city of sacred martial tradition — training grounds, ritual spaces, mystical gates, and architecture maintained across centuries. The city does not connect to the outside continuously.\n\n## WHO IS HERE\nMartial orders with lineage-based authority, instructors, students, and an administration that answers to tradition rather than any state.\n\n## ACCESS\nThe gates open on their own schedule and cannot be hurried. Entry outside that requires exceptional means and is remembered.\n\n## WHAT YOU CAN DO HERE\nTrain under a tradition that measures in decades. Compete in a trial with real stakes. Access martial and mystic knowledge. Discover the city's schedule has changed and what that implies.",
+        "entryAreaId": "Jade Gate",
+        "parentRegion": "Himalayan Hidden Realms"
+      },
+      "Order": {
+        "order": 26
+      },
+      "Transform": {
+        "position": {
+          "x": -25,
+          "y": -25
+        }
+      },
+      "Name": {
+        "name": "K'un-Lun"
+      },
+      "Description": {
+        "text": "A hidden mountain city of sacred martial tradition, ritual discipline, mystical gates, and old power guarded through lineage and trial. K'un-Lun feels both timeless and tense, a place of beauty and severe expectation where every courtyard, gate, and temple is shaped by the belief that spiritual power and physical mastery must never drift apart.\n\n## LAYOUT\nA hidden mountain city of sacred martial tradition — training grounds, ritual spaces, mystical gates, and architecture maintained across centuries. The city does not connect to the outside continuously.\n\n## WHO IS HERE\nMartial orders with lineage-based authority, instructors, students, and an administration that answers to tradition rather than any state.\n\n## ACCESS\nThe gates open on their own schedule and cannot be hurried. Entry outside that requires exceptional means and is remembered.\n\n## WHAT YOU CAN DO HERE\nTrain under a tradition that measures in decades. Compete in a trial with real stakes. Access martial and mystic knowledge. Discover the city's schedule has changed and what that implies."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nK'un-Lun is protected by selective openness as much as by secrecy. Its gate has opened off schedule for the first time in living memory, and the lineage councils of the Warrior Courts and the Temple of Balance are arguing about why instead of closing it. The Hand and the Chaste both act inside the city, against each other, and neither trusts the councils.\n\n## SECRET\nA lantern-keeper in the Market of Lanterns was bribed by the Hand to break a gate ward. The cracked ward stone is hidden behind his stall.\n\n## PEOPLE\n- Jade Gate: gate wardens, and a Chaste sentinel who challenges every outsider.\n- Warrior Courts: instructors and students who measure progress in decades.\n- Temple of Balance: elders who keep the gate rites.\n- Market of Lanterns: traders, and Hand agents posing as pilgrims.\n\n## HOOKS\n- An outsider arriving through the open gate is challenged to a trial.\n- The Hand wants the gate held open one more night.\n\n## REGIONAL MAP PLACEMENT\nK'un-Lun lies in Himalayan Hidden Realms, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nK'un-Lun is protected by selective openness as much as by secrecy. Its gate has opened off schedule for the first time in living memory, and the lineage councils of the Warrior Courts and the Temple of Balance are arguing about why instead of closing it. The Hand and the Chaste both act inside the city, against each other, and neither trusts the councils.\n\n## SECRET\nA lantern-keeper in the Market of Lanterns was bribed by the Hand to break a gate ward. The cracked ward stone is hidden behind his stall.\n\n## PEOPLE\n- Jade Gate: gate wardens, and a Chaste sentinel who challenges every outsider.\n- Warrior Courts: instructors and students who measure progress in decades.\n- Temple of Balance: elders who keep the gate rites.\n- Market of Lanterns: traders, and Hand agents posing as pilgrims.\n\n## HOOKS\n- An outsider arriving through the open gate is challenged to a trial.\n- The Hand wants the gate held open one more night.\n\n## REGIONAL MAP PLACEMENT\nK'un-Lun lies in Himalayan Hidden Realms, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/d5c1b3c2-7dfd-49e2-86a4-0f003dc45daf.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 6,
+        "max": 43
+      },
+      "VisualTags": {
+        "tags": [
           "jade stone",
           "mountain temples",
           "training courts",
@@ -23,36 +58,15 @@
           "sacred banners",
           "terraced gardens",
           "hidden city walls"
-        ],
-        "npcLevelRange": {
-          "min": 6,
-          "max": 43
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/d5c1b3c2-7dfd-49e2-86a4-0f003dc45daf.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Jade Gate": true,
-          "High Gardens": true,
-          "Shrouded Pass": true,
-          "Warrior Courts": true,
-          "Temple of Balance": true,
-          "Market of Lanterns": true
-        }
+        ]
       },
-      "Order": {
-        "order": 26
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "The Hand"
+        ]
       }
     }
   }

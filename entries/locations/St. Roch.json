@@ -3,19 +3,53 @@
     "id": "St. Roch",
     "components": {
       "Location": {
-        "x": 25,
-        "y": -25,
-        "name": "St. Roch",
-        "radius": 1,
-        "region": "Louisiana Gulf Coast",
-        "factions": [
-          "Thanagarian Empire",
-          "Justice League"
-        ],
-        "basicInfo": "A Gulf Coast city of museums, excavation culture, trade routes, restored brick districts, and a fascination with ancient history that borders on obsession. St. Roch feels scholarly and weathered at once, shaped by river commerce, old architecture, and the uneasy fact that too much of its local prestige depends on digging up things better left buried.\n\n## LAYOUT\nA Gulf Coast city of museums, restored brick districts, excavation infrastructure, and trade routes running inland. The archaeology sector is unusually large for the city's size.\n\n## WHO IS HERE\nMuseum and university archaeologists, restoration workers, traders, and old families whose collections are private and extensive.\n\n## ACCESS\nFully open. Collections and dig sites require academic or family sponsorship, and the families matter more.\n\n## WHAT YOU CAN DO HERE\nResearch artefacts and their provenance. Access a private collection. Find something excavated and never cataloged. Encounter Thanagarian material in a museum that does not know what it holds.",
+        "entryAreaId": "Old Port",
+        "parentRegion": "Louisiana Gulf Coast"
+      },
+      "Order": {
+        "order": 29
+      },
+      "Transform": {
+        "position": {
+          "x": 25,
+          "y": -25
+        }
+      },
+      "Name": {
+        "name": "St. Roch"
+      },
+      "Description": {
+        "text": "A Gulf Coast city of museums, excavation culture, trade routes, restored brick districts, and a fascination with ancient history that borders on obsession. St. Roch feels scholarly and weathered at once, shaped by river commerce, old architecture, and the uneasy fact that too much of its local prestige depends on digging up things better left buried.\n\n## LAYOUT\nA Gulf Coast city of museums, restored brick districts, excavation infrastructure, and trade routes running inland. The archaeology sector is unusually large for the city's size.\n\n## WHO IS HERE\nMuseum and university archaeologists, restoration workers, traders, and old families whose collections are private and extensive.\n\n## ACCESS\nFully open. Collections and dig sites require academic or family sponsorship, and the families matter more.\n\n## WHAT YOU CAN DO HERE\nResearch artefacts and their provenance. Access a private collection. Find something excavated and never cataloged. Encounter Thanagarian material in a museum that does not know what it holds."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nSt. Roch's history culture makes it easy to normalize moving dangerous relics. Many people here can date an artifact; few ask whether it should be here at all. Thanagarian relics keep surfacing in the Excavation Quarter, and Tivan Enterprise buyers pay well for them.\n\n## SECRET\nByth, a Thanagarian shapeshifter, poses as a visiting archaeologist and collects Nth metal from the digs for the Thanagarian Empire. The clue: dig crews report that one archaeologist never eats with them and never gets cold.\n\n## PEOPLE\n- St. Roch Museum Mile: Hawkman (Carter Hall), curator and hero, who recognizes some relics from his past lives.\n\n## HOOKS\n- A dig worker sells a winged relic to a stranger and then disappears.\n\n## REGIONAL MAP PLACEMENT\nSt. Roch lies in Louisiana Gulf Coast, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nSt. Roch's history culture makes it easy to normalize moving dangerous relics. Many people here can date an artifact; few ask whether it should be here at all. Thanagarian relics keep surfacing in the Excavation Quarter, and Tivan Enterprise buyers pay well for them.\n\n## SECRET\nByth, a Thanagarian shapeshifter, poses as a visiting archaeologist and collects Nth metal from the digs for the Thanagarian Empire. The clue: dig crews report that one archaeologist never eats with them and never gets cold.\n\n## PEOPLE\n- St. Roch Museum Mile: Hawkman (Carter Hall), curator and hero, who recognizes some relics from his past lives.\n\n## HOOKS\n- A dig worker sells a winged relic to a stranger and then disappears.\n\n## REGIONAL MAP PLACEMENT\nSt. Roch lies in Louisiana Gulf Coast, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/746a334e-b6fd-44a7-a6ec-4d8868af533f.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 38
+      },
+      "VisualTags": {
+        "tags": [
           "museum facades",
           "river port brickwork",
           "artifact vaults",
@@ -24,36 +58,16 @@
           "balcony-lined streets",
           "archaeological crates",
           "old trade roads"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 38
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/746a334e-b6fd-44a7-a6ec-4d8868af533f.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Old Port": true,
-          "St. Roch Museum Mile": true,
-          "French Blocks": true,
-          "Cathedral Blocks": true,
-          "Rail Depot Spine": true,
-          "Excavation Quarter": true
-        }
+        ]
       },
-      "Order": {
-        "order": 29
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Thanagarian Empire",
+          "Justice League"
+        ]
       }
     }
   }

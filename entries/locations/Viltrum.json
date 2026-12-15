@@ -3,47 +3,58 @@
     "id": "Viltrum",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Viltrum",
-        "radius": 2,
-        "region": "Viltrum Capital Ruins",
-        "factions": [
-          "Viltrumite Empire"
-        ],
-        "basicInfo": "The Viltrumite homeworld, austere and monumental. Stone-and-metal citadels rise from open training plains, war monuments record victories rather than losses, and the orbital defense ring is visible from the surface as a slow band of moving light. Vast districts stand empty and swept clean. The architecture assumes bodies that do not tire, so stairs are steep, gaps are unbridged, and nothing is built for a guest.\n\n## LAYOUT\nCouncil chambers, an imperial citadel controlling access to everything else, open training grounds worn to bedrock, and an orbital defense ring maintained beyond what the remaining population can sustain.\n\n## WHO IS HERE\nServing officers, campaign veterans, trainers, breeding-program administrators, and a small maintained civilian population. Everyone here knows exactly what they are.\n\n## ACCESS\nCapture, summons, infiltration, or being Viltrumite. There is no civilian traffic.\n\n## WHAT YOU CAN DO HERE\nBe assessed physically on sight. Reach the council chamber where the population secret is managed as policy. Count personnel. Train somewhere that assumes you cannot be hurt.",
-        "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe planet was badly damaged in the civil war that reduced the Viltrumite population, and the core is unstable, a closely guarded secret. The empty districts are the visible evidence and nobody discusses them. The Empire rules by reputation: fewer than fifty full-blooded Viltrumites remain in active service, and every projection of strength is calculated to stop outsiders doing that arithmetic. Captured outsiders are a problem, not an asset. Viltrumite strength is genuine; age, accumulated injury, numbers, sonic disruption, and specialized counters still work. The Wrong Place, Two Empires story opens here.\n\n## SECRET\nA sealed vault beneath the Memorial Grounds holds the names of the civil war's dead, and its count gives away the population secret. Seismic monitors in the Imperial Citadel's lower levels record the core getting worse.\n\n## PEOPLE\nViltrum Training Grounds: Thula (homeworld administrator, precise, unimpressed by anyone) and Vidor (young warrior, eager to prove himself). Imperial Citadel: engineers forbidden to share their readings. Council Chamber: clerks who keep the breeding-program index. Orbital Defense Ring: stations crewed by one Viltrumite each.\n\n## HOOKS\n- An old veteran in the Recovery Halls asks a prisoner to describe a world he conquered, because he has forgotten it.\n\n## REGIONAL MAP PLACEMENT\nViltrum lies in Viltrum Capital Ruins, on the map of Viltrum.",
-        "visualTags": [],
-        "npcLevelRange": {
-          "max": 70,
-          "min": 15
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/e24c6d96-1a30-4ddb-a901-4b826bf33895.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Council Chamber": true,
-          "Imperial Citadel": true,
-          "Viltrum Training Grounds": true,
-          "Orbital Defense Ring": true,
-          "Recovery Halls": true,
-          "Memorial Grounds": true
-        }
+        "entryAreaId": "Council Chamber",
+        "parentRegion": "Viltrum Capital Ruins"
       },
       "Order": {
         "order": 19
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Viltrum"
+      },
+      "Description": {
+        "text": "The Viltrumite homeworld, austere and monumental. Stone-and-metal citadels rise from open training plains, war monuments record victories rather than losses, and the orbital defense ring is visible from the surface as a slow band of moving light. Vast districts stand empty and swept clean. The architecture assumes bodies that do not tire, so stairs are steep, gaps are unbridged, and nothing is built for a guest.\n\n## LAYOUT\nCouncil chambers, an imperial citadel controlling access to everything else, open training grounds worn to bedrock, and an orbital defense ring maintained beyond what the remaining population can sustain.\n\n## WHO IS HERE\nServing officers, campaign veterans, trainers, breeding-program administrators, and a small maintained civilian population. Everyone here knows exactly what they are.\n\n## ACCESS\nCapture, summons, infiltration, or being Viltrumite. There is no civilian traffic.\n\n## WHAT YOU CAN DO HERE\nBe assessed physically on sight. Reach the council chamber where the population secret is managed as policy. Count personnel. Train somewhere that assumes you cannot be hurt."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe planet was badly damaged in the civil war that reduced the Viltrumite population, and the core is unstable, a closely guarded secret. The empty districts are the visible evidence and nobody discusses them. The Empire rules by reputation: fewer than fifty full-blooded Viltrumites remain in active service, and every projection of strength is calculated to stop outsiders doing that arithmetic. Captured outsiders are a problem, not an asset. Viltrumite strength is genuine; age, accumulated injury, numbers, sonic disruption, and specialized counters still work. The Wrong Place, Two Empires story opens here.\n\n## SECRET\nA sealed vault beneath the Memorial Grounds holds the names of the civil war's dead, and its count gives away the population secret. Seismic monitors in the Imperial Citadel's lower levels record the core getting worse.\n\n## PEOPLE\nViltrum Training Grounds: Thula (homeworld administrator, precise, unimpressed by anyone) and Vidor (young warrior, eager to prove himself). Imperial Citadel: engineers forbidden to share their readings. Council Chamber: clerks who keep the breeding-program index. Orbital Defense Ring: stations crewed by one Viltrumite each.\n\n## HOOKS\n- An old veteran in the Recovery Halls asks a prisoner to describe a world he conquered, because he has forgotten it.\n\n## REGIONAL MAP PLACEMENT\nViltrum lies in Viltrum Capital Ruins, on the map of Viltrum."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/e24c6d96-1a30-4ddb-a901-4b826bf33895.png"
+        }
+      },
+      "NPCLevelRange": {
+        "max": 70,
+        "min": 15
+      },
+      "CircleCollider2D": {
+        "radius": 2
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Viltrumite Empire"
+        ]
       }
     }
   }

@@ -3,16 +3,53 @@
     "id": "Moscow",
     "components": {
       "Location": {
-        "x": 0,
-        "y": -25,
-        "name": "Moscow",
-        "radius": 1,
-        "region": "Eastern Europe and Black Sea Shadow Corridor",
-        "factions": [],
-        "basicInfo": "A monumental Eurasian capital of state power, intelligence layers, old imperial architecture, security theater, and cold strategic memory. Moscow feels immense, disciplined, and politically heavy, with broad avenues and fortified compounds built to project permanence even when every institution within them is worried about leverage, loyalty, or hidden weakness.\n\n## LAYOUT\nA monumental capital of state architecture, layered intelligence infrastructure, and imperial-era buildings in current government use. Winter dominates. Security presence is constant and unremarkable to residents.\n\n## WHO IS HERE\nState officials, intelligence personnel across several competing services, ordinary residents, and superhuman assets under state programs that are not acknowledged.\n\n## ACCESS\nDocumented entry with monitoring. Official channels function and are slow. Assume observation by more than one service.\n\n## WHAT YOU CAN DO HERE\nOperate under surveillance by rivals who also watch each other. Contact a state program asset. Trace an arms movement. Discover two services running the same source.",
+        "entryAreaId": "Red Square Axis",
+        "parentRegion": "Eastern Europe and Black Sea Shadow Corridor"
+      },
+      "Order": {
+        "order": 8
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": -25
+        }
+      },
+      "Name": {
+        "name": "Moscow"
+      },
+      "Description": {
+        "text": "A monumental Eurasian capital of state power, intelligence layers, old imperial architecture, security theater, and cold strategic memory. Moscow feels immense, disciplined, and politically heavy, with broad avenues and fortified compounds built to project permanence even when every institution within them is worried about leverage, loyalty, or hidden weakness.\n\n## LAYOUT\nA monumental capital of state architecture, layered intelligence infrastructure, and imperial-era buildings in current government use. Winter dominates. Security presence is constant and unremarkable to residents.\n\n## WHO IS HERE\nState officials, intelligence personnel across several competing services, ordinary residents, and superhuman assets under state programs that are not acknowledged.\n\n## ACCESS\nDocumented entry with monitoring. Official channels function and are slow. Assume observation by more than one service.\n\n## WHAT YOU CAN DO HERE\nOperate under surveillance by rivals who also watch each other. Contact a state program asset. Trace an arms movement. Discover two services running the same source."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nMoscow's power is concentrated and arranged to feel immovable, which makes every internal compromise more dangerous than it looks from outside. Its security services compete with each other more than with foreigners. Leviathan, a Soviet-era sleeper network officially dissolved long ago, has agents inside several of them and is reactivating state-program superhumans to sell to private buyers.\n\n## SECRET\nA closed laboratory under the Scientific Bloc, which officially stopped reporting years ago, still draws power and receives deliveries. A former cleaner in the Moscow Residential Ring knows where its entrance is.\n\n## PEOPLE\n- Ministry Quarter: officials and officers from rival services, some of them Leviathan sleepers.\n- Scientific Bloc: researchers who do not discuss their work.\n- Red Square Axis: tourists, guards, plainclothes watchers.\n- Industrial South: factory workers, arms brokers with respectable fronts.\n- Moscow Residential Ring and River Embankment: ordinary residents who assume they are recorded.\n\n## HOOKS\n- A state-program superhuman wants to defect before she is sold.\n- Two services ask the same visitor to inform on the same official.\n\n## REGIONAL MAP PLACEMENT\nMoscow lies in Eastern Europe and Black Sea Shadow Corridor, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nMoscow's power is concentrated and arranged to feel immovable, which makes every internal compromise more dangerous than it looks from outside. Its security services compete with each other more than with foreigners. Leviathan, a Soviet-era sleeper network officially dissolved long ago, has agents inside several of them and is reactivating state-program superhumans to sell to private buyers.\n\n## SECRET\nA closed laboratory under the Scientific Bloc, which officially stopped reporting years ago, still draws power and receives deliveries. A former cleaner in the Moscow Residential Ring knows where its entrance is.\n\n## PEOPLE\n- Ministry Quarter: officials and officers from rival services, some of them Leviathan sleepers.\n- Scientific Bloc: researchers who do not discuss their work.\n- Red Square Axis: tourists, guards, plainclothes watchers.\n- Industrial South: factory workers, arms brokers with respectable fronts.\n- Moscow Residential Ring and River Embankment: ordinary residents who assume they are recorded.\n\n## HOOKS\n- A state-program superhuman wants to defect before she is sold.\n- Two services ask the same visitor to inform on the same official.\n\n## REGIONAL MAP PLACEMENT\nMoscow lies in Eastern Europe and Black Sea Shadow Corridor, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/dd292cd7-a02d-4643-b743-2ae764ff68b1.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 2,
+        "max": 18
+      },
+      "VisualTags": {
+        "tags": [
           "fortified walls",
           "broad avenues",
           "cold skyline",
@@ -21,36 +58,10 @@
           "research institutes",
           "rail yards",
           "imperial stone"
-        ],
-        "npcLevelRange": {
-          "min": 2,
-          "max": 18
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/dd292cd7-a02d-4643-b743-2ae764ff68b1.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Red Square Axis": true,
-          "Scientific Bloc": true,
-          "Industrial South": true,
-          "Ministry Quarter": true,
-          "Moscow Residential Ring": true,
-          "River Embankment": true
-        }
+        ]
       },
-      "Order": {
-        "order": 8
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

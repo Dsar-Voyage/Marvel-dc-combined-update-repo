@@ -3,16 +3,53 @@
     "id": "Breach Trenches",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 22,
-        "name": "Breach Trenches",
-        "radius": 1,
-        "region": "Badoon Front",
-        "factions": [],
-        "basicInfo": "A scarred assault belt of defensive cuts, artillery lines, and the ugly mechanics of holding captured ground. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Forward Lines, Command Pit, Supply Trenches, Rear Batteries.\n\n## LAYOUT\nThe breach itself, held by neither side, counter-battery pits firing on coordinates rather than sight, mined and marked wire ground between the lines, and a listening post close enough to hear the other side talking.\n\n## WHO IS HERE\nTwo soldiers at a time in the listening post, gun crews, and whoever currently occupies the forward positions. The breach changes hands and neither side holds it.\n\n## ACCESS\nTrench approach only. Crossing the wire ground is possible and deliberate.\n\n## WHAT YOU CAN DO HERE\nHold or take the breach and understand it will not stay taken. Listen to the enemy. Cross the wire. Discover what both sides have decided is acceptable loss.",
+        "entryAreaId": "The Breach",
+        "parentRegion": "Badoon Front"
+      },
+      "Order": {
+        "order": 143
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 22
+        }
+      },
+      "Name": {
+        "name": "Breach Trenches"
+      },
+      "Description": {
+        "text": "A scarred assault belt of defensive cuts, artillery lines, and the ugly mechanics of holding captured ground. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Forward Lines, Command Pit, Supply Trenches, Rear Batteries.\n\n## LAYOUT\nThe breach itself, held by neither side, counter-battery pits firing on coordinates rather than sight, mined and marked wire ground between the lines, and a listening post close enough to hear the other side talking.\n\n## WHO IS HERE\nTwo soldiers at a time in the listening post, gun crews, and whoever currently occupies the forward positions. The breach changes hands and neither side holds it.\n\n## ACCESS\nTrench approach only. Crossing the wire ground is possible and deliberate.\n\n## WHAT YOU CAN DO HERE\nHold or take the breach and understand it will not stay taken. Listen to the enemy. Cross the wire. Discover what both sides have decided is acceptable loss."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe breach changes hands and neither side holds it. Gun crews fire by coordinates, and the Listening Post is close enough to hear the other side talk.\n\n## SECRET\nTwo Badoon soldiers across the Wire Ground want to defect with a map of the Occupation Spire's Interrogation Levels. They have been signaling with a shuttered lamp from the Sap Head.\n\n## PEOPLE\nListening Post: two soldiers at a time, one of whom understands Badoon. Counter-Battery Pits: gun crews. Corpse Ground: recovery teams who go out at night.\n\n## HOOKS\n- A white rag rises from the Badoon line at dawn.\n\n## REGIONAL MAP PLACEMENT\nBreach Trenches lies in Badoon Front, on the star map of the Cosmos.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe breach changes hands and neither side holds it. Gun crews fire by coordinates, and the Listening Post is close enough to hear the other side talk.\n\n## SECRET\nTwo Badoon soldiers across the Wire Ground want to defect with a map of the Occupation Spire's Interrogation Levels. They have been signaling with a shuttered lamp from the Sap Head.\n\n## PEOPLE\nListening Post: two soldiers at a time, one of whom understands Badoon. Counter-Battery Pits: gun crews. Corpse Ground: recovery teams who go out at night.\n\n## HOOKS\n- A white rag rises from the Badoon line at dawn.\n\n## REGIONAL MAP PLACEMENT\nBreach Trenches lies in Badoon Front, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/5d0f8b64-7c93-4282-bed1-7c47b8a47bc5.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 6,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "breach trenches",
           "smoke barrages",
           "forward guns",
@@ -22,36 +59,10 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 6,
-          "max": 40
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/5d0f8b64-7c93-4282-bed1-7c47b8a47bc5.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "The Breach": true,
-          "Counter-Battery Pits": true,
-          "Wire Ground": true,
-          "Listening Post": true,
-          "Sap Head": true,
-          "Corpse Ground": true
-        }
+        ]
       },
-      "Order": {
-        "order": 143
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

@@ -3,18 +3,53 @@
     "id": "Lantern Harbor",
     "components": {
       "Location": {
-        "x": 0,
-        "y": -22,
-        "name": "Lantern Harbor",
-        "radius": 1,
-        "region": "Odym Sector",
-        "factions": [
-          "Blue Lantern Corps"
-        ],
-        "basicInfo": "A serene port of disciplined departures, diplomatic arrivals, and relief missions launched into troubled sectors. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Dock Ring, Trade Deck, Crew Quarter, Signal Spire.\n\n## LAYOUT\nMercy berths built without weapon mounts, a wide unfortified open-water approach, a hope beacon amplifying willpower nearby, and sanctuary quarters for evacuees.\n\n## WHO IS HERE\nRelief crews, refugees from failing worlds, and Green Lanterns timing arrivals to catch the beacon.\n\n## ACCESS\nOpen approach with no defenses at all, by design.\n\n## WHAT YOU CAN DO HERE\nBring or receive refugees. Time an arrival for the beacon. Crew a relief ship with no armament. Attack a harbor that will not defend itself and learn what that means.",
+        "entryAreaId": "Mercy Berths",
+        "parentRegion": "Odym Sector"
+      },
+      "Order": {
+        "order": 132
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": -22
+        }
+      },
+      "Name": {
+        "name": "Lantern Harbor"
+      },
+      "Description": {
+        "text": "A serene port of disciplined departures, diplomatic arrivals, and relief missions launched into troubled sectors. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Dock Ring, Trade Deck, Crew Quarter, Signal Spire.\n\n## LAYOUT\nMercy berths built without weapon mounts, a wide unfortified open-water approach, a hope beacon amplifying willpower nearby, and sanctuary quarters for evacuees.\n\n## WHO IS HERE\nRelief crews, refugees from failing worlds, and Green Lanterns timing arrivals to catch the beacon.\n\n## ACCESS\nOpen approach with no defenses at all, by design.\n\n## WHAT YOU CAN DO HERE\nBring or receive refugees. Time an arrival for the beacon. Crew a relief ship with no armament. Attack a harbor that will not defend itself and learn what that means."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe harbor launches relief ships into failing systems and receives the people they bring back. It has no weapon mounts and no traffic control. Mogo, the living planet that serves in the Green Lantern Corps, has been holding near the Hope Beacon, and its presence is what gives blue rings here their full strength.\n\n## SECRET\nSomeone has been copying relief-ship departure schedules from a console in the Signal Loft, at hours when only the night relief crew is on shift. The copies are reaching raiders.\n\n## PEOPLE\n- Hope Beacon: Mogo, vast and patient, in near orbit.\n- Mercy Berths and Evacuee Berths: relief crews, Blue Lantern escorts, arriving refugees.\n- Signal Loft: the relief-crew signal operators.\n\n## HOOKS\n- A relief ship returns with more passengers than it reported.\n- Mogo is called away to another sector, and the harbor's crews ask whether anyone will stand watch while it is gone.\n\n## REGIONAL MAP PLACEMENT\nLantern Harbor lies in Odym Sector, on the star map of the Cosmos.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe harbor launches relief ships into failing systems and receives the people they bring back. It has no weapon mounts and no traffic control. Mogo, the living planet that serves in the Green Lantern Corps, has been holding near the Hope Beacon, and its presence is what gives blue rings here their full strength.\n\n## SECRET\nSomeone has been copying relief-ship departure schedules from a console in the Signal Loft, at hours when only the night relief crew is on shift. The copies are reaching raiders.\n\n## PEOPLE\n- Hope Beacon: Mogo, vast and patient, in near orbit.\n- Mercy Berths and Evacuee Berths: relief crews, Blue Lantern escorts, arriving refugees.\n- Signal Loft: the relief-crew signal operators.\n\n## HOOKS\n- A relief ship returns with more passengers than it reported.\n- Mogo is called away to another sector, and the harbor's crews ask whether anyone will stand watch while it is gone.\n\n## REGIONAL MAP PLACEMENT\nLantern Harbor lies in Odym Sector, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/90201a62-1f00-466c-bf6b-e1066fa112d5.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 7,
+        "max": 66
+      },
+      "VisualTags": {
+        "tags": [
           "blue harbor lights",
           "curved docks",
           "mercy ships",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 7,
-          "max": 66
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/90201a62-1f00-466c-bf6b-e1066fa112d5.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Mercy Berths": true,
-          "Open Water Approach": true,
-          "Hope Beacon": true,
-          "Sanctuary Quarters": true,
-          "Evacuee Berths": true,
-          "Signal Loft": true
-        }
+        ]
       },
-      "Order": {
-        "order": 132
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Blue Lantern Corps"
+        ]
       }
     }
   }

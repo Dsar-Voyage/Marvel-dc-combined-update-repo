@@ -3,25 +3,33 @@
     "id": "Hangar Grid",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Helicarrier"
+      },
+      "Name": {
+        "name": "Hangar Grid"
+      },
+      "Description": {
+        "text": "A deep internal bay of aircraft storage, maintenance platforms, launch prep and moving hardware inside the carrier body. Quinjets and transports sit in marked bays under overhead cranes. Mechanics work on rolling scaffolds in sodium light while tugs whine between bays. Everything is chained down, because the floor moves."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/65f9356a-00b9-4252-9ccd-0a2f4706434d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Flight Deck",
           "Helicarrier Engineering Core",
           "Helicarrier Security Spine"
-        ],
-        "description": "A deep internal bay of aircraft storage, maintenance platforms, launch prep and moving hardware inside the carrier body. Quinjets and transports sit in marked bays under overhead cranes. Mechanics work on rolling scaffolds in sodium light while tugs whine between bays. Everything is chained down, because the floor moves.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/65f9356a-00b9-4252-9ccd-0a2f4706434d.png"
-          }
-        },
-        "name": "Hangar Grid"
+        ]
       }
     }
   }

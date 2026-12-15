@@ -3,20 +3,53 @@
     "id": "Salem Center",
     "components": {
       "Location": {
-        "x": 12,
-        "y": -12,
-        "name": "Salem Center",
-        "radius": 1,
-        "region": "New England and Northeastern Academies",
-        "factions": [
-          "X-Men",
-          "Purifiers",
-          "Orchis"
-        ],
-        "basicInfo": "A prosperous Westchester town of private roads, old estates, public schools, upscale shopping, and the careful quiet of a place that likes to think nothing extraordinary ever happens nearby. Salem Center feels suburban, wealthy, and controlled, but the town lives in the orbit of mutant history, private schools, hidden tensions, and the political pressure of being close to something many outsiders fear more than they understand.\n\n## LAYOUT\nA prosperous Westchester town of private roads, estates set back behind trees, a walkable center with upscale shops, and public schools that are genuinely good. The Institute's grounds border the town without joining it.\n\n## WHO IS HERE\nAffluent residents, service staff who commute in, shopkeepers, and school families. Opinions about the Institute range from proud to hostile and are held strongly. Local politics touches the school constantly.\n\n## ACCESS\nFully open. Private roads are private and locals notice a car that does not belong. Social access runs on money and length of residence.\n\n## WHAT YOU CAN DO HERE\nEncounter anti-mutant sentiment in its polite form. Shop, eat, and be an ordinary teenager away from campus. Find a local official whose position on the Institute is about to matter. Watch town and school collide over something small.",
+        "entryAreaId": "Estate Road",
+        "parentRegion": "New England and Northeastern Academies"
+      },
+      "Order": {
+        "order": 109
+      },
+      "Transform": {
+        "position": {
+          "x": 12,
+          "y": -12
+        }
+      },
+      "Name": {
+        "name": "Salem Center"
+      },
+      "Description": {
+        "text": "A prosperous Westchester town of private roads, old estates, public schools, upscale shopping, and the careful quiet of a place that likes to think nothing extraordinary ever happens nearby. Salem Center feels suburban, wealthy, and controlled, but the town lives in the orbit of mutant history, private schools, hidden tensions, and the political pressure of being close to something many outsiders fear more than they understand.\n\n## LAYOUT\nA prosperous Westchester town of private roads, estates set back behind trees, a walkable center with upscale shops, and public schools that are genuinely good. The Institute's grounds border the town without joining it.\n\n## WHO IS HERE\nAffluent residents, service staff who commute in, shopkeepers, and school families. Opinions about the Institute range from proud to hostile and are held strongly. Local politics touches the school constantly.\n\n## ACCESS\nFully open. Private roads are private and locals notice a car that does not belong. Social access runs on money and length of residence.\n\n## WHAT YOU CAN DO HERE\nEncounter anti-mutant sentiment in its polite form. Shop, eat, and be an ordinary teenager away from campus. Find a local official whose position on the Institute is about to matter. Watch town and school collide over something small."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nSalem Center's normalcy is its strongest defense and its biggest hypocrisy: the town lives under the Institute's protection while breeding fear of the people who provide it. Purifier organizers hold monthly meetings in a church hall off the Town Center, and the rezoning fight over the Institute's border is the local political story of the year.\n\n## SECRET\nA town councilor passes Institute visitor and vehicle patterns, taken from the Commuter Station cameras, to Orchis in exchange for campaign money routed through a civic foundation. The clue is a foundation grant to the station for a camera upgrade it did not need.\n\n## PEOPLE\nShopkeepers on the North Shops, school families on the School Green, estate staff on Estate Road, and students from the Institute who come into town to be ordinary.\n\n## HOOKS\n- Dorm mix-ups, club invitations, a faculty member needing a runner, or a training-room curiosity spill into town.\n- Anti-mutant pressure reaches the Institute gates during a school event.\n\n## REGIONAL MAP PLACEMENT\nSalem Center lies in New England and Northeastern Academies, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nSalem Center's normalcy is its strongest defense and its biggest hypocrisy: the town lives under the Institute's protection while breeding fear of the people who provide it. Purifier organizers hold monthly meetings in a church hall off the Town Center, and the rezoning fight over the Institute's border is the local political story of the year.\n\n## SECRET\nA town councilor passes Institute visitor and vehicle patterns, taken from the Commuter Station cameras, to Orchis in exchange for campaign money routed through a civic foundation. The clue is a foundation grant to the station for a camera upgrade it did not need.\n\n## PEOPLE\nShopkeepers on the North Shops, school families on the School Green, estate staff on Estate Road, and students from the Institute who come into town to be ordinary.\n\n## HOOKS\n- Dorm mix-ups, club invitations, a faculty member needing a runner, or a training-room curiosity spill into town.\n- Anti-mutant pressure reaches the Institute gates during a school event.\n\n## REGIONAL MAP PLACEMENT\nSalem Center lies in New England and Northeastern Academies, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/064d037a-6427-4094-8cc2-3015f48555b2.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 2,
+        "max": 41
+      },
+      "VisualTags": {
+        "tags": [
           "tree-lined suburb",
           "stone walls",
           "commuter rail",
@@ -25,36 +58,17 @@
           "school fields",
           "fall foliage",
           "upscale storefronts"
-        ],
-        "npcLevelRange": {
-          "min": 2,
-          "max": 41
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/064d037a-6427-4094-8cc2-3015f48555b2.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Estate Road": true,
-          "North Shops": true,
-          "Town Center": true,
-          "School Green": true,
-          "Woodline Trail": true,
-          "Commuter Station": true
-        }
+        ]
       },
-      "Order": {
-        "order": 109
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "X-Men",
+          "Purifiers",
+          "Orchis"
+        ]
       }
     }
   }

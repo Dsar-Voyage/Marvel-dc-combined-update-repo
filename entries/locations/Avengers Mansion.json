@@ -3,18 +3,53 @@
     "id": "Avengers Mansion",
     "components": {
       "Location": {
-        "x": 20,
-        "y": -10,
-        "name": "Avengers Mansion",
-        "radius": 1,
-        "region": "Upper Manhattan and Fifth Avenue",
-        "factions": [
-          "Avengers"
-        ],
-        "basicInfo": "A historic hero headquarters embedded in Manhattan, blending old wealth architecture, secure operations, emergency logistics, and the symbolic legacy of one of Earth's most visible super-teams. More intimate than the largest command complexes but still strategically important, Avengers Mansion functions as a residence, meeting ground, command post, and staging site where the public image of heroism and the practical work of managing crises often collide.\n\n## LAYOUT\nAn old-money townhouse with operational infrastructure fitted into architecture that was not designed for it. Grand rooms above, hardened facilities below. The contrast between the ballroom and the hangar is not reconciled and nobody has tried.\n\n## WHO IS HERE\nResidents, long-serving staff, and the institutional memory of a team that has changed roster many times. Alumni visit. The building holds records and trophies that constitute an unofficial history of superhuman activity in America.\n\n## ACCESS\nFormal reception with genuine hospitality. Operational access requires standing. The staff decide who gets past the entrance hall and have been doing so for a very long time.\n\n## WHAT YOU CAN DO HERE\nConsult the archive. Meet someone retired who knows why a current problem is not new. Attend something formal where the guest list is the actual content. Discover that the mansion remembers a decision the current team does not know about.",
+        "entryAreaId": "Avengers Mansion Front Hall",
+        "parentRegion": "Upper Manhattan and Fifth Avenue"
+      },
+      "Order": {
+        "order": 151
+      },
+      "Transform": {
+        "position": {
+          "x": 20,
+          "y": -10
+        }
+      },
+      "Name": {
+        "name": "Avengers Mansion"
+      },
+      "Description": {
+        "text": "A historic hero headquarters embedded in Manhattan, blending old wealth architecture, secure operations, emergency logistics, and the symbolic legacy of one of Earth's most visible super-teams. More intimate than the largest command complexes but still strategically important, Avengers Mansion functions as a residence, meeting ground, command post, and staging site where the public image of heroism and the practical work of managing crises often collide.\n\n## LAYOUT\nAn old-money townhouse with operational infrastructure fitted into architecture that was not designed for it. Grand rooms above, hardened facilities below. The contrast between the ballroom and the hangar is not reconciled and nobody has tried.\n\n## WHO IS HERE\nResidents, long-serving staff, and the institutional memory of a team that has changed roster many times. Alumni visit. The building holds records and trophies that constitute an unofficial history of superhuman activity in America.\n\n## ACCESS\nFormal reception with genuine hospitality. Operational access requires standing. The staff decide who gets past the entrance hall and have been doing so for a very long time.\n\n## WHAT YOU CAN DO HERE\nConsult the archive. Meet someone retired who knows why a current problem is not new. Attend something formal where the guest list is the actual content. Discover that the mansion remembers a decision the current team does not know about."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nAvengers Mansion is both institution and home, which makes it resilient in some crises and fragile when enemies attack the symbol instead of the people. Edwin Jarvis runs it from the Avengers Mansion Front Hall and decides who gets past it, as he has through many rosters. She-Hulk (Jennifer Walters) uses the Assembly Chamber as her office for Avengers legal business.\n\n## SECRET\nThe Avengers Mansion Communications Room keeps the original charter files and the minutes of every vote, including a sealed decision by an earlier roster to hide a dangerous former member's location. The clue is a locked file Jarvis dusts but never opens.\n\n## PEOPLE\nRetired members visiting the Residential Wing, a medical officer in the Avengers Mansion Medical Suite, and mechanics at Garage Access who maintain vehicles nobody has driven in years.\n\n## HOOKS\n- A formal dinner's guest list includes someone the current team has never heard of.\n- An alumnus arrives at the Avengers Mansion Front Hall asking for a file that was supposed to be destroyed.\n\n## REGIONAL MAP PLACEMENT\nAvengers Mansion lies in Upper Manhattan and Fifth Avenue, on the map of Greater New York.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nAvengers Mansion is both institution and home, which makes it resilient in some crises and fragile when enemies attack the symbol instead of the people. Edwin Jarvis runs it from the Avengers Mansion Front Hall and decides who gets past it, as he has through many rosters. She-Hulk (Jennifer Walters) uses the Assembly Chamber as her office for Avengers legal business.\n\n## SECRET\nThe Avengers Mansion Communications Room keeps the original charter files and the minutes of every vote, including a sealed decision by an earlier roster to hide a dangerous former member's location. The clue is a locked file Jarvis dusts but never opens.\n\n## PEOPLE\nRetired members visiting the Residential Wing, a medical officer in the Avengers Mansion Medical Suite, and mechanics at Garage Access who maintain vehicles nobody has driven in years.\n\n## HOOKS\n- A formal dinner's guest list includes someone the current team has never heard of.\n- An alumnus arrives at the Avengers Mansion Front Hall asking for a file that was supposed to be destroyed.\n\n## REGIONAL MAP PLACEMENT\nAvengers Mansion lies in Upper Manhattan and Fifth Avenue, on the map of Greater New York."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/efa5fe22-85ce-4f4a-bbc3-21363062fded.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 38
+      },
+      "VisualTags": {
+        "tags": [
           "manhattan mansion",
           "heroic statuary",
           "marble hall",
@@ -23,38 +58,15 @@
           "old-money exterior",
           "armory vault",
           "urban headquarters"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 38
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/efa5fe22-85ce-4f4a-bbc3-21363062fded.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Avengers Mansion Front Hall": true,
-          "Avengers Mansion Armory Vault": true,
-          "Garage Access": true,
-          "Avengers Mansion Medical Suite": true,
-          "Avengers Mansion Training Hall": true,
-          "Assembly Chamber": true,
-          "Residential Wing": true,
-          "Avengers Mansion Communications Room": true
-        }
+        ]
       },
-      "Order": {
-        "order": 151
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Avengers"
+        ]
       }
     }
   }

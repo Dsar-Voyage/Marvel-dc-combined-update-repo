@@ -3,18 +3,53 @@
     "id": "Castle Doom",
     "components": {
       "Location": {
-        "x": -20.9,
-        "y": -3.1,
-        "name": "Castle Doom",
-        "radius": 1,
-        "region": "Central European Sovereign Belt",
-        "factions": [
-          "Latverian State"
-        ],
-        "basicInfo": "A looming mountain fortress above Latveria, combining royal authority, advanced laboratories, weapon systems, old stone grandeur, and the personal will of absolute rule. Castle Doom is both residence and machine: an architectural declaration that intellect, sovereignty, and intimidation should all live under one roof.\n\n## LAYOUT\nA mountain fortress above Latveria — throne wing, private study, war lab tower, vault gallery, iron gate court for petitioners, and lower catacombs. Royal architecture and advanced laboratory occupy the same structure without apology.\n\n## WHO IS HERE\nDoom, or a Doombot, and the household and technical staff who serve either without distinguishing. Petitioners wait in the gate court. The vault gallery holds acquisitions with histories.\n\n## ACCESS\nInvitation or summons. Safe conduct offered here is honored exactly. Uninvited entry is possible for the extremely capable and is the definition of a diplomatic incident.\n\n## WHAT YOU CAN DO HERE\nMeet a head of state who is precise about terms and does not repeat himself. Access technology and artefacts held nowhere else. Petition and be answered. Discover you spoke to a Doombot and cannot prove which.",
+        "entryAreaId": "Iron Gate Court",
+        "parentRegion": "Central European Sovereign Belt"
+      },
+      "Order": {
+        "order": 69
+      },
+      "Transform": {
+        "position": {
+          "x": -20.9,
+          "y": -3.1
+        }
+      },
+      "Name": {
+        "name": "Castle Doom"
+      },
+      "Description": {
+        "text": "A looming mountain fortress above Latveria, combining royal authority, advanced laboratories, weapon systems, old stone grandeur, and the personal will of absolute rule. Castle Doom is both residence and machine: an architectural declaration that intellect, sovereignty, and intimidation should all live under one roof.\n\n## LAYOUT\nA mountain fortress above Latveria — throne wing, private study, war lab tower, vault gallery, iron gate court for petitioners, and lower catacombs. Royal architecture and advanced laboratory occupy the same structure without apology.\n\n## WHO IS HERE\nDoom, or a Doombot, and the household and technical staff who serve either without distinguishing. Petitioners wait in the gate court. The vault gallery holds acquisitions with histories.\n\n## ACCESS\nInvitation or summons. Safe conduct offered here is honored exactly. Uninvited entry is possible for the extremely capable and is the definition of a diplomatic incident.\n\n## WHAT YOU CAN DO HERE\nMeet a head of state who is precise about terms and does not repeat himself. Access technology and artefacts held nowhere else. Petition and be answered. Discover you spoke to a Doombot and cannot prove which."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nCastle Doom is designed to turn paranoia into architecture; every room assumes power will be contested. Doctor Doom receives petitioners in the Iron Gate Court and honors safe conduct exactly. Staff serve him or a Doombot without distinguishing.\n\n## SECRET\nOne artifact in the Vault Gallery is a relic taken from Mount Wundagore's High Chapel. Its theft is what woke the mountain, and a Darkhold cult wants it back. The gallery's catalog lists it as \"stone, origin local.\"\n\n## PEOPLE\n- Throne Wing and Private Study: Doctor Doom, when he is here, and his ministers.\n- War Lab Tower: technicians who never discuss their work, even with each other.\n- Iron Gate Court: petitioners waiting days for an answer.\n- Lower Catacombs: guards, and the servants' route to the castle's lower vaults.\n\n## HOOKS\n- A petitioner is offered advancement with strings attached.\n- A household servant's name vanishes from the roster.\n- A visitor cannot prove whether they spoke to Doom or a Doombot.\n\n## REGIONAL MAP PLACEMENT\nCastle Doom lies in Central European Sovereign Belt, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nCastle Doom is designed to turn paranoia into architecture; every room assumes power will be contested. Doctor Doom receives petitioners in the Iron Gate Court and honors safe conduct exactly. Staff serve him or a Doombot without distinguishing.\n\n## SECRET\nOne artifact in the Vault Gallery is a relic taken from Mount Wundagore's High Chapel. Its theft is what woke the mountain, and a Darkhold cult wants it back. The gallery's catalog lists it as \"stone, origin local.\"\n\n## PEOPLE\n- Throne Wing and Private Study: Doctor Doom, when he is here, and his ministers.\n- War Lab Tower: technicians who never discuss their work, even with each other.\n- Iron Gate Court: petitioners waiting days for an answer.\n- Lower Catacombs: guards, and the servants' route to the castle's lower vaults.\n\n## HOOKS\n- A petitioner is offered advancement with strings attached.\n- A household servant's name vanishes from the roster.\n- A visitor cannot prove whether they spoke to Doom or a Doombot.\n\n## REGIONAL MAP PLACEMENT\nCastle Doom lies in Central European Sovereign Belt, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/76376813-3060-43f7-9522-42c28dce189e.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 7,
+        "max": 42
+      },
+      "VisualTags": {
+        "tags": [
           "mountain fortress",
           "iron gate court",
           "gothic-tech tower",
@@ -23,36 +58,15 @@
           "hidden catacombs",
           "royal laboratory",
           "castle silhouette"
-        ],
-        "npcLevelRange": {
-          "min": 7,
-          "max": 42
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/76376813-3060-43f7-9522-42c28dce189e.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Iron Gate Court": true,
-          "Throne Wing": true,
-          "Private Study": true,
-          "Vault Gallery": true,
-          "War Lab Tower": true,
-          "Lower Catacombs": true
-        }
+        ]
       },
-      "Order": {
-        "order": 69
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Latverian State"
+        ]
       }
     }
   }

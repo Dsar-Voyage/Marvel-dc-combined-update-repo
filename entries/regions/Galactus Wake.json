@@ -3,27 +3,36 @@
     "id": "Galactus Wake",
     "components": {
       "Region": {
-        "name": "Galactus Wake",
-        "realm": "The Cosmos",
-        "x": 11,
-        "y": 1,
-        "basicInfo": "Fiery red-orange dust lanes choked with shattered planetary cores, cooling slag, and stripped atmospheric gases trail across a dark stretch of eastern space.",
-        "images": {
-          "map": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b4fa7f0e-6fd3-4ccc-b193-cadb17923af6.jpg",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true
+        "parentRealm": "The Cosmos",
+        "gridPosition": {
+          "x": 11,
+          "y": 1
+        }
       },
       "Order": {
         "order": 370
+      },
+      "Name": {
+        "name": "Galactus Wake"
+      },
+      "Description": {
+        "text": "Fiery red-orange dust lanes choked with shattered planetary cores, cooling slag, and stripped atmospheric gases trail across a dark stretch of eastern space."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "SceneImages": {
+        "map": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/b4fa7f0e-6fd3-4ccc-b193-cadb17923af6.jpg",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
       }
     }
   }

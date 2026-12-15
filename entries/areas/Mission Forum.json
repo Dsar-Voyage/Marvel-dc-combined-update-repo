@@ -3,25 +3,33 @@
     "id": "Mission Forum",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Great Loom"
+      },
+      "Name": {
+        "name": "Mission Forum"
+      },
+      "Description": {
+        "text": "A command floor of route maps, live breach reports, patrol assignments and tense briefings delivered faster than most people can process them. Holographic strand maps hang above a circular floor, flickering red wherever a breach is live. Coordinators call assignments over the chatter of comm channels. Teams leave mid-sentence and nobody takes offense."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/1ad4f736-aece-4b2b-8a99-1509347c7a95.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Intake Strand",
           "Loom Core",
           "Watch Balconies"
-        ],
-        "description": "A command floor of route maps, live breach reports, patrol assignments and tense briefings delivered faster than most people can process them. Holographic strand maps hang above a circular floor, flickering red wherever a breach is live. Coordinators call assignments over the chatter of comm channels. Teams leave mid-sentence and nobody takes offense.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/1ad4f736-aece-4b2b-8a99-1509347c7a95.png"
-          }
-        },
-        "name": "Mission Forum"
+        ]
       }
     }
   }

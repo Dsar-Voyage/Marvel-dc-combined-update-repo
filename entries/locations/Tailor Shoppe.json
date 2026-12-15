@@ -3,16 +3,53 @@
     "id": "Tailor Shoppe",
     "components": {
       "Location": {
-        "x": -26,
-        "y": -20,
-        "name": "Tailor Shoppe",
-        "radius": 2,
-        "region": "Southwest Residential Neighborhoods",
-        "factions": [],
-        "basicInfo": "An unassuming Chicago tailor shop with a narrow storefront, warm display windows, dark wood counters, fabric rolls, mirrors, fitting platforms, and the careful quiet of a long-established neighborhood business. Behind ordinary alterations and formalwear, reinforced workrooms contain specialized materials, hidden armor panels, discreet measurements, and the tools Art Rosenbaum uses to build costumes for people who cannot buy clothing off a rack.\n\n## LAYOUT\nA narrow storefront with warm display windows, dark wood counters, and rolls of fabric — and a workroom behind it that does considerably more than alterations. The front is genuine and the tailoring is good.\n\n## WHO IS HERE\nThe tailor, who is discreet, skilled, and knows exactly who his clientele are. Ordinary customers collecting ordinary suits. Occasionally someone with a costume that needs work and a reason not to explain it.\n\n## ACCESS\nWalk in during business hours. The back room is by relationship only, and the relationship is built by being sent by someone the tailor trusts.\n\n## WHAT YOU CAN DO HERE\nHave a costume made, repaired, or reinforced without questions. Pass a message. Meet someone in a place nobody watches. Discover the tailor keeps records, which is either reassuring or catastrophic depending on who is asking.",
+        "entryAreaId": "Tailor Shoppe Street Entrance",
+        "parentRegion": "Southwest Residential Neighborhoods"
+      },
+      "Order": {
+        "order": 124
+      },
+      "Transform": {
+        "position": {
+          "x": -26,
+          "y": -20
+        }
+      },
+      "Name": {
+        "name": "Tailor Shoppe"
+      },
+      "Description": {
+        "text": "An unassuming Chicago tailor shop with a narrow storefront, warm display windows, dark wood counters, fabric rolls, mirrors, fitting platforms, and the careful quiet of a long-established neighborhood business. Behind ordinary alterations and formalwear, reinforced workrooms contain specialized materials, hidden armor panels, discreet measurements, and the tools Art Rosenbaum uses to build costumes for people who cannot buy clothing off a rack.\n\n## LAYOUT\nA narrow storefront with warm display windows, dark wood counters, and rolls of fabric — and a workroom behind it that does considerably more than alterations. The front is genuine and the tailoring is good.\n\n## WHO IS HERE\nThe tailor, who is discreet, skilled, and knows exactly who his clientele are. Ordinary customers collecting ordinary suits. Occasionally someone with a costume that needs work and a reason not to explain it.\n\n## ACCESS\nWalk in during business hours. The back room is by relationship only, and the relationship is built by being sent by someone the tailor trusts.\n\n## WHAT YOU CAN DO HERE\nHave a costume made, repaired, or reinforced without questions. Pass a message. Meet someone in a place nobody watches. Discover the tailor keeps records, which is either reassuring or catastrophic depending on who is asking."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nArt Rosenbaum protects more secret identities than most intelligence services. The Reinforced Workshop and Fabric Archive hold designs adapted to speed, heat, impact, flight and unusual anatomy, and he has made suits for the Guardians of the Globe and Invincible (Mark Grayson).\n\n## SECRET\nThe Fabric Archive holds a measurement card for every hero Art Rosenbaum has fitted, with civilian names. The clue: the cards are filed by birthday, not by codename.\n\n## HOOKS\n- A stranger asks Art Rosenbaum for a copy of an existing hero's suit.\n- A customer leaves a damaged costume with blood that is not human.\n\n## REGIONAL MAP PLACEMENT\nTailor Shoppe lies in Southwest Residential Neighborhoods, on the map of Greater Chicago.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nArt Rosenbaum protects more secret identities than most intelligence services. The Reinforced Workshop and Fabric Archive hold designs adapted to speed, heat, impact, flight and unusual anatomy, and he has made suits for the Guardians of the Globe and Invincible (Mark Grayson).\n\n## SECRET\nThe Fabric Archive holds a measurement card for every hero Art Rosenbaum has fitted, with civilian names. The clue: the cards are filed by birthday, not by codename.\n\n## HOOKS\n- A stranger asks Art Rosenbaum for a copy of an existing hero's suit.\n- A customer leaves a damaged costume with blood that is not human.\n\n## REGIONAL MAP PLACEMENT\nTailor Shoppe lies in Southwest Residential Neighborhoods, on the map of Greater Chicago."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/da3b241e-1a96-4aef-9c86-966452d3ae8a.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 28
+      },
+      "VisualTags": {
+        "tags": [
           "Chicago neighborhood storefront",
           "warm display windows",
           "dark wood counters",
@@ -21,36 +58,10 @@
           "hidden costume workshop",
           "reinforced textiles",
           "discreet heroic tailoring"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 28
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/da3b241e-1a96-4aef-9c86-966452d3ae8a.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Tailor Shoppe Street Entrance": true,
-          "Back Office": true,
-          "Fitting Room": true,
-          "Design Studio": true,
-          "Fabric Archive": true,
-          "Reinforced Workshop": true
-        }
+        ]
       },
-      "Order": {
-        "order": 124
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

@@ -3,27 +3,36 @@
     "id": "Great Dark",
     "components": {
       "Region": {
-        "name": "Great Dark",
-        "realm": "The Cosmos",
-        "x": 0,
-        "y": 0,
-        "basicInfo": "Pitch-black void stretches across the southwestern rim where stars thin out to lonely, freezing pinpricks millions of miles apart.",
-        "images": {
-          "map": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/871a3998-dbae-49fe-8e09-6309c9ca75b6.jpg",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true
+        "parentRealm": "The Cosmos",
+        "gridPosition": {
+          "x": 0,
+          "y": 0
+        }
       },
       "Order": {
         "order": 371
+      },
+      "Name": {
+        "name": "Great Dark"
+      },
+      "Description": {
+        "text": "Pitch-black void stretches across the southwestern rim where stars thin out to lonely, freezing pinpricks millions of miles apart."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "SceneImages": {
+        "map": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/871a3998-dbae-49fe-8e09-6309c9ca75b6.jpg",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
       }
     }
   }

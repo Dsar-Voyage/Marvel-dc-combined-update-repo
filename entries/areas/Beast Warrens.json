@@ -3,22 +3,30 @@
     "id": "Beast Warrens",
     "components": {
       "Area": {
-        "paths": [
-          "Outer Keep"
-        ],
-        "description": "Tunnels beneath the stronghold housing what previous occupants made and did not dispose of. Low passages wind through the rock, walls scored by claws and alcoves lined with straw and rags. A lamp beam sometimes catches eyes, and something moves just ahead with a soft scrape. The warrens are extensive, partly mapped, and not fully abandoned.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
+        "parentLocation": "Mount Wundagore"
+      },
+      "Name": {
         "name": "Beast Warrens"
+      },
+      "Description": {
+        "text": "Tunnels beneath the stronghold housing what previous occupants made and did not dispose of. Low passages wind through the rock, walls scored by claws and alcoves lined with straw and rags. A lamp beam sometimes catches eyes, and something moves just ahead with a soft scrape. The warrens are extensive, partly mapped, and not fully abandoned."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Outer Keep"
+        ]
       }
     }
   }

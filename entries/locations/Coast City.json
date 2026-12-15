@@ -3,20 +3,53 @@
     "id": "Coast City",
     "components": {
       "Location": {
-        "x": 28,
-        "y": 0,
-        "name": "Coast City",
-        "radius": 1,
-        "region": "Pacific Coast Hero Corridor",
-        "factions": [
-          "Justice League",
-          "Green Lantern Corps",
-          "S.T.A.R. Labs"
-        ],
-        "basicInfo": "A bright coastal city of aviation history, aerospace money, clean public design, and civic optimism tied to technology, defense, and open sky. Its disasters feel especially shocking because the city genuinely believes in forward motion, visible competence, and a future that is supposed to stay orderly.\n\n## LAYOUT\nA bright coastal city of aviation history and aerospace industry, rebuilt in clean new stone beside blocks that were never rebuilt. Airfields on the outskirts. The reconstruction seam is visible from anywhere elevated.\n\n## WHO IS HERE\nAerospace workers, pilots, municipal staff, and a population that measures time from the destruction. Emergency services here are fast, well drilled, and take everything seriously.\n\n## ACCESS\nFully open with an unusually responsive civic apparatus. Airfields and aerospace facilities gate by credential.\n\n## WHAT YOU CAN DO HERE\nUse aviation and aerospace resources. Encounter a city that responds hard and fast to anything resembling a repeat. Find survivors who never left the unrebuilt blocks. Discover the reconstruction money's origin.",
+        "entryAreaId": "Glass Pier",
+        "parentRegion": "Pacific Coast Hero Corridor"
+      },
+      "Order": {
+        "order": 46
+      },
+      "Transform": {
+        "position": {
+          "x": 28,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Coast City"
+      },
+      "Description": {
+        "text": "A bright coastal city of aviation history, aerospace money, clean public design, and civic optimism tied to technology, defense, and open sky. Its disasters feel especially shocking because the city genuinely believes in forward motion, visible competence, and a future that is supposed to stay orderly.\n\n## LAYOUT\nA bright coastal city of aviation history and aerospace industry, rebuilt in clean new stone beside blocks that were never rebuilt. Airfields on the outskirts. The reconstruction seam is visible from anywhere elevated.\n\n## WHO IS HERE\nAerospace workers, pilots, municipal staff, and a population that measures time from the destruction. Emergency services here are fast, well drilled, and take everything seriously.\n\n## ACCESS\nFully open with an unusually responsive civic apparatus. Airfields and aerospace facilities gate by credential.\n\n## WHAT YOU CAN DO HERE\nUse aviation and aerospace resources. Encounter a city that responds hard and fast to anything resembling a repeat. Find survivors who never left the unrebuilt blocks. Discover the reconstruction money's origin."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nCoast City's optimism is real, and it makes tragedy feel more visible and personal when it strikes. Emergency services drill weekly; the Aviation Quarter's aircraft company is where Hal Jordan test-flies when he is on Earth, and his ring is the city's unofficial insurance.\n\n## SECRET\nBlack Hand runs a mortuary contract out of the Old Shipyards and has been taking remains of the disaster dead from Memorial Park at night, preparing them for the Black Lantern Corps. The clue is a plot in Memorial Park with fresh soil and no burial on the register.\n\n## PEOPLE\nPilots and engineers in the Aviation Quarter, survivors who never left the unrebuilt blocks near the Harbor Arc, and S.T.A.R. Labs researchers on the Glass Pier who study ring energy readings.\n\n## HOOKS\n- A survivor in the old blocks swears they saw a dead neighbor walking near the shipyards.\n- The anniversary vigil at Memorial Park loses power.\n\n## REGIONAL MAP PLACEMENT\nCoast City lies in Pacific Coast Hero Corridor, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nCoast City's optimism is real, and it makes tragedy feel more visible and personal when it strikes. Emergency services drill weekly; the Aviation Quarter's aircraft company is where Hal Jordan test-flies when he is on Earth, and his ring is the city's unofficial insurance.\n\n## SECRET\nBlack Hand runs a mortuary contract out of the Old Shipyards and has been taking remains of the disaster dead from Memorial Park at night, preparing them for the Black Lantern Corps. The clue is a plot in Memorial Park with fresh soil and no burial on the register.\n\n## PEOPLE\nPilots and engineers in the Aviation Quarter, survivors who never left the unrebuilt blocks near the Harbor Arc, and S.T.A.R. Labs researchers on the Glass Pier who study ring energy readings.\n\n## HOOKS\n- A survivor in the old blocks swears they saw a dead neighbor walking near the shipyards.\n- The anniversary vigil at Memorial Park loses power.\n\n## REGIONAL MAP PLACEMENT\nCoast City lies in Pacific Coast Hero Corridor, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/9ba7afb5-1aaa-4325-b80c-b95bdc8663d4.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 2,
+        "max": 42
+      },
+      "VisualTags": {
+        "tags": [
           "coastal skyline",
           "sunlit glass towers",
           "airfields",
@@ -25,37 +58,17 @@
           "memorial plazas",
           "west coast blue sky",
           "aerospace hangars"
-        ],
-        "npcLevelRange": {
-          "min": 2,
-          "max": 42
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/9ba7afb5-1aaa-4325-b80c-b95bdc8663d4.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Glass Pier": true,
-          "Harbor Arc": true,
-          "Memorial Park": true,
-          "Old Shipyards": true,
-          "Aviation Quarter": true,
-          "Downtown Coast City": true,
-          "North Residential Ridge": true
-        }
+        ]
       },
-      "Order": {
-        "order": 46
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Justice League",
+          "Green Lantern Corps",
+          "S.T.A.R. Labs"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Command Beacons",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Fleet Anchorage"
+      },
+      "Name": {
+        "name": "Command Beacons"
+      },
+      "Description": {
+        "text": "Traffic control towers that assign approach vectors by rank. Their crowns pulse with coloured light, one colour to a lane, visible across the whole anchorage, and the controllers inside speak in brief coded calls. Higher lanes clear first. A ship held in a low lane knows precisely what it is being told."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/98e89d8e-1ff1-4350-be22-731d8c78d052.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Armored Drydocks",
           "Requisition Deck"
-        ],
-        "description": "Traffic control towers that assign approach vectors by rank. Their crowns pulse with coloured light, one colour to a lane, visible across the whole anchorage, and the controllers inside speak in brief coded calls. Higher lanes clear first. A ship held in a low lane knows precisely what it is being told.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/98e89d8e-1ff1-4350-be22-731d8c78d052.png"
-          }
-        },
-        "name": "Command Beacons"
+        ]
       }
     }
   }

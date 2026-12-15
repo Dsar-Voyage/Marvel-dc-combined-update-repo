@@ -3,23 +3,31 @@
     "id": "Repair Bay",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Darkstar Bastion"
+      },
+      "Name": {
+        "name": "Repair Bay"
+      },
+      "Description": {
+        "text": "Where damaged exosuits are worked on with the officer still inside, because separation is a medical procedure. Each station is half workshop and half operating table, with welding arms and surgical lamps on the same gantry and monitors beeping beside the cutting tools. Technicians here are also trained as surgeons."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Steel Barracks",
           "Debrief Cells"
-        ],
-        "description": "Where damaged exosuits are worked on with the officer still inside, because separation is a medical procedure. Each station is half workshop and half operating table, with welding arms and surgical lamps on the same gantry and monitors beeping beside the cutting tools. Technicians here are also trained as surgeons.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "name": "Repair Bay"
+        ]
       }
     }
   }

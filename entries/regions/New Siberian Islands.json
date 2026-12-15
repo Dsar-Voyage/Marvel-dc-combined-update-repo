@@ -3,27 +3,36 @@
     "id": "New Siberian Islands",
     "components": {
       "Region": {
-        "name": "New Siberian Islands",
-        "basicInfo": "Low, ice-covered islands and frozen mud shoals sit stranded off the Siberian coast in a white wasteland of permafrost cliffs, pack ice, and bitter fog.",
-        "realm": "Earth",
-        "x": 8,
-        "y": 5,
-        "images": {
-          "map": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c1fcf384-b30e-412d-8b51-993d008eda22.jpg",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true
+        "parentRealm": "Earth",
+        "gridPosition": {
+          "x": 8,
+          "y": 5
+        }
       },
       "Order": {
         "order": 20
+      },
+      "Name": {
+        "name": "New Siberian Islands"
+      },
+      "Description": {
+        "text": "Low, ice-covered islands and frozen mud shoals sit stranded off the Siberian coast in a white wasteland of permafrost cliffs, pack ice, and bitter fog."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "SceneImages": {
+        "map": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/c1fcf384-b30e-412d-8b51-993d008eda22.jpg",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
       }
     }
   }

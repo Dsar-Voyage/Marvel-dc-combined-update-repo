@@ -3,18 +3,53 @@
     "id": "Temple of Khonshu",
     "components": {
       "Location": {
-        "x": -25,
-        "y": -25,
-        "name": "Temple of Khonshu",
-        "radius": 1,
-        "region": "Middle East and Egyptian Mystic Corridor",
-        "factions": [
-          "Midnight Sons"
-        ],
-        "basicInfo": "A moon-haunted sacred site of old stone, ritual silence, fractured devotion, and the uneasy overlap between divine calling and mortal instability. The Temple of Khonshu is a place of judgment, memory, and watchfulness, where faith can feel protective one moment and predatory the next.\n\n## LAYOUT\nA moon-haunted sacred site of old stone, ritual chambers, and silence maintained by practice. Devotion here is fractured between traditions that disagree. The overlap between service and possession is not clean.\n\n## WHO IS HERE\nPriests and devotees of differing schools, avatars past and present, and the god's own attention, which is direct and inconsistent.\n\n## ACCESS\nStanding with a priesthood, or the god's interest, which is not the same thing and is harder to refuse.\n\n## WHAT YOU CAN DO HERE\nSeek an avatar's obligation or its release. Consult a priesthood that disagrees internally. Attract divine attention. Discover a service arrangement with terms nobody explained fully.",
+        "entryAreaId": "Pillar Hall",
+        "parentRegion": "Middle East and Egyptian Mystic Corridor"
+      },
+      "Order": {
+        "order": 182
+      },
+      "Transform": {
+        "position": {
+          "x": -25,
+          "y": -25
+        }
+      },
+      "Name": {
+        "name": "Temple of Khonshu"
+      },
+      "Description": {
+        "text": "A moon-haunted sacred site of old stone, ritual silence, fractured devotion, and the uneasy overlap between divine calling and mortal instability. The Temple of Khonshu is a place of judgment, memory, and watchfulness, where faith can feel protective one moment and predatory the next.\n\n## LAYOUT\nA moon-haunted sacred site of old stone, ritual chambers, and silence maintained by practice. Devotion here is fractured between traditions that disagree. The overlap between service and possession is not clean.\n\n## WHO IS HERE\nPriests and devotees of differing schools, avatars past and present, and the god's own attention, which is direct and inconsistent.\n\n## ACCESS\nStanding with a priesthood, or the god's interest, which is not the same thing and is harder to refuse.\n\n## WHAT YOU CAN DO HERE\nSeek an avatar's obligation or its release. Consult a priesthood that disagrees internally. Attract divine attention. Discover a service arrangement with terms nobody explained fully."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Temple is most unsettling when it is quiet; it makes devotion feel like obligation and obligation feel like judgment. Right now it is crowded. Khonshu has demanded his avatar find whoever is robbing the corridor's burial vaults, and the Midnight Sons have gathered here to hunt it.\n\n## SECRET\nThe Archive Crypt holds the scroll of every avatar's terms of service. Moon Knight's carries a clause he has never been shown, and the crypt keeper knows which shelf.\n\n## PEOPLE\n- Moon Chamber: Moon Knight (Marc Spector), who speaks for the god; Daimon Hellstrom.\n- Outer Courtyard: Blade (Eric Brooks) and Elsa Bloodstone, sharpening and arguing.\n- Shrine Steps: Ghost Rider (Johnny Blaze).\n- Burial Vaults: Werewolf by Night (Jack Russell) on watch.\n- Pillar Hall and Archive Crypt: priests of differing schools and the crypt keeper.\n\n## HOOKS\n- A vault thief vanishes mid-struggle, leaving a coin from no known mint.\n- Khonshu takes an interest in a visitor who came only to look.\n\n## REGIONAL MAP PLACEMENT\nTemple of Khonshu lies in Middle East and Egyptian Mystic Corridor, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Temple is most unsettling when it is quiet; it makes devotion feel like obligation and obligation feel like judgment. Right now it is crowded. Khonshu has demanded his avatar find whoever is robbing the corridor's burial vaults, and the Midnight Sons have gathered here to hunt it.\n\n## SECRET\nThe Archive Crypt holds the scroll of every avatar's terms of service. Moon Knight's carries a clause he has never been shown, and the crypt keeper knows which shelf.\n\n## PEOPLE\n- Moon Chamber: Moon Knight (Marc Spector), who speaks for the god; Daimon Hellstrom.\n- Outer Courtyard: Blade (Eric Brooks) and Elsa Bloodstone, sharpening and arguing.\n- Shrine Steps: Ghost Rider (Johnny Blaze).\n- Burial Vaults: Werewolf by Night (Jack Russell) on watch.\n- Pillar Hall and Archive Crypt: priests of differing schools and the crypt keeper.\n\n## HOOKS\n- A vault thief vanishes mid-struggle, leaving a coin from no known mint.\n- Khonshu takes an interest in a visitor who came only to look.\n\n## REGIONAL MAP PLACEMENT\nTemple of Khonshu lies in Middle East and Egyptian Mystic Corridor, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/f994ebd7-e8fc-4bdd-b125-4290ea22028c.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 44
+      },
+      "VisualTags": {
+        "tags": [
           "moonlit temple stone",
           "desert shrine court",
           "ritual pillars",
@@ -23,36 +58,15 @@
           "pale chamber light",
           "ancient carvings",
           "sacred desert silence"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 44
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/f994ebd7-e8fc-4bdd-b125-4290ea22028c.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Pillar Hall": true,
-          "Moon Chamber": true,
-          "Shrine Steps": true,
-          "Archive Crypt": true,
-          "Burial Vaults": true,
-          "Outer Courtyard": true
-        }
+        ]
       },
-      "Order": {
-        "order": 182
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Midnight Sons"
+        ]
       }
     }
   }

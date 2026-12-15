@@ -3,16 +3,53 @@
     "id": "Fleet Anchorage",
     "components": {
       "Location": {
-        "x": 19.1,
-        "y": -11,
-        "name": "Fleet Anchorage",
-        "radius": 1,
-        "region": "Dominion Space",
-        "factions": [],
-        "basicInfo": "A massive military harbor of warship berths, repair gantries, and rapid-deployment staging. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Dock Ring, Trade Deck, Crew Quarter, Signal Spire.\n\n## LAYOUT\nArmoured drydocks running to a published schedule, command beacons assigning approach vectors by rank, a requisition deck supplied from subject-world production, and conscript berthing segregated biologically.\n\n## WHO IS HERE\nFleet crews, repair staff, requisition officers, and conscripts assigned by caste reading rather than record.\n\n## ACCESS\nDocumented approach on an assigned vector. A ship held in a low lane knows precisely what it is being told.\n\n## WHAT YOU CAN DO HERE\nRequisition supplies and see which world paid. Trace fleet movements from repair schedules. Discover a caste assignment contested. Delay a drydock slot and cause a disciplinary event.",
+        "entryAreaId": "Armored Drydocks",
+        "parentRegion": "Dominion Space"
+      },
+      "Order": {
+        "order": 144
+      },
+      "Transform": {
+        "position": {
+          "x": 19.1,
+          "y": -11
+        }
+      },
+      "Name": {
+        "name": "Fleet Anchorage"
+      },
+      "Description": {
+        "text": "A massive military harbor of warship berths, repair gantries, and rapid-deployment staging. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Dock Ring, Trade Deck, Crew Quarter, Signal Spire.\n\n## LAYOUT\nArmoured drydocks running to a published schedule, command beacons assigning approach vectors by rank, a requisition deck supplied from subject-world production, and conscript berthing segregated biologically.\n\n## WHO IS HERE\nFleet crews, repair staff, requisition officers, and conscripts assigned by caste reading rather than record.\n\n## ACCESS\nDocumented approach on an assigned vector. A ship held in a low lane knows precisely what it is being told.\n\n## WHAT YOU CAN DO HERE\nRequisition supplies and see which world paid. Trace fleet movements from repair schedules. Discover a caste assignment contested. Delay a drydock slot and cause a disciplinary event."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe anchorage runs to a published schedule, and approach vectors are assigned by rank. One fleet group is listed under a coded sector name, and the code means Earth.\n\n## SECRET\nRequisition Deck orders for the coded fleet group include atmospheric filters tuned for Earth air, visible in any supply manifest.\n\n## PEOPLE\nArmored Drydocks: repair crews working to the timetable. Requisition Deck: officers who note which subject world paid for each load. Conscript Berthing: conscripts assigned by caste reading. Inspection Ramp: inspectors who search by caste, lightly for the high and thoroughly for the low.\n\n## HOOKS\n- A conscript in Conscript Berthing asks the party to carry word home.\n\n## REGIONAL MAP PLACEMENT\nFleet Anchorage lies in Dominion Space, on the star map of the Cosmos.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe anchorage runs to a published schedule, and approach vectors are assigned by rank. One fleet group is listed under a coded sector name, and the code means Earth.\n\n## SECRET\nRequisition Deck orders for the coded fleet group include atmospheric filters tuned for Earth air, visible in any supply manifest.\n\n## PEOPLE\nArmored Drydocks: repair crews working to the timetable. Requisition Deck: officers who note which subject world paid for each load. Conscript Berthing: conscripts assigned by caste reading. Inspection Ramp: inspectors who search by caste, lightly for the high and thoroughly for the low.\n\n## HOOKS\n- A conscript in Conscript Berthing asks the party to carry word home.\n\n## REGIONAL MAP PLACEMENT\nFleet Anchorage lies in Dominion Space, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/99b439af-8b9e-45b3-a30a-6452fb5d0f5d.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 35
+      },
+      "VisualTags": {
+        "tags": [
           "war fleet harbor",
           "repair docks",
           "armored gantries",
@@ -22,36 +59,10 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 35
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/99b439af-8b9e-45b3-a30a-6452fb5d0f5d.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Armored Drydocks": true,
-          "Command Beacons": true,
-          "Requisition Deck": true,
-          "Conscript Berthing": true,
-          "Inspection Ramp": true,
-          "Fuel Rig": true
-        }
+        ]
       },
-      "Order": {
-        "order": 144
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

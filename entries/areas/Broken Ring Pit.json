@@ -3,23 +3,31 @@
     "id": "Broken Ring Pit",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Red Throne Crater"
+      },
+      "Name": {
+        "name": "Broken Ring Pit"
+      },
+      "Description": {
+        "text": "Where rings that have failed their bearers are discarded. They are not collected and they are not entirely inert. A shallow bowl of cinders at the crater's edge lies strewn with dull red rings. A few still flicker faintly, and now and then one twitches with a dry click against the stone. Even the corps gives the bowl a wide berth."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ash Terraces",
           "Blood Ocean Shore"
-        ],
-        "description": "Where rings that have failed their bearers are discarded. They are not collected and they are not entirely inert. A shallow bowl of cinders at the crater's edge lies strewn with dull red rings. A few still flicker faintly, and now and then one twitches with a dry click against the stone. Even the corps gives the bowl a wide berth.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "name": "Broken Ring Pit"
+        ]
       }
     }
   }

@@ -3,53 +3,67 @@
     "id": "GDA Headquarters — Pentagon Complex",
     "components": {
       "Location": {
-        "x": 14.9,
-        "y": -41.2,
-        "name": "GDA Headquarters — Pentagon Complex",
-        "radius": 1,
-        "region": "Washington and Mid-Atlantic Federal Corridor",
-        "factions": [
-          "Global Defense Agency"
-        ],
-        "basicInfo": "A vast clandestine command complex buried beneath the Pentagon and connected to secured federal tunnels. Heavy concrete, brushed steel, white illuminated corridors, dark observation glass, biometric checkpoints, military elevators, medical wards, research laboratories, containment levels, and enormous operations chambers filled with blue tactical displays allow the facility to function through invasion, political collapse, or the failure of Earth's strongest defenders.\n\n## LAYOUT\nA clandestine command complex beneath the Pentagon, connected by secured tunnels. Command floor, analysis bays, teleport pads on standby, medical, and holding. Everything is efficient, compartmentalized, and quieter than the volume of activity suggests.\n\n## WHO IS HERE\nGDA agents and analysts, teleport technicians, medical staff, and Cecil Stedman, who is present more often than his schedule implies. Personnel are compartmentalized and most do not know the full scope.\n\n## ACCESS\nClearance issued by Cecil personally or by his designate. Teleport insertion is the normal method of arrival and departure. There is no walking route in for anyone without authorization.\n\n## WHAT YOU CAN DO HERE\nReceive an assignment delivered in the order Cecil wants it received. Access threat assessment nobody else holds. Be deployed instantly. Refuse an order and find out what the GDA does about that. Discover a program you were not read into.",
+        "entryAreaId": "GDA Medical Bay",
+        "parentRegion": "Washington and Mid-Atlantic Federal Corridor"
+      },
+      "Order": {
+        "order": 247
+      },
+      "Transform": {
+        "position": {
+          "x": 14.9,
+          "y": -41.2
+        }
+      },
+      "Name": {
+        "name": "GDA Headquarters — Pentagon Complex"
+      },
+      "Description": {
+        "text": "A vast clandestine command complex buried beneath the Pentagon and connected to secured federal tunnels. Heavy concrete, brushed steel, white illuminated corridors, dark observation glass, biometric checkpoints, military elevators, medical wards, research laboratories, containment levels, and enormous operations chambers filled with blue tactical displays allow the facility to function through invasion, political collapse, or the failure of Earth's strongest defenders.\n\n## LAYOUT\nA clandestine command complex beneath the Pentagon, connected by secured tunnels. Command floor, analysis bays, teleport pads on standby, medical, and holding. Everything is efficient, compartmentalized, and quieter than the volume of activity suggests.\n\n## WHO IS HERE\nGDA agents and analysts, teleport technicians, medical staff, and Cecil Stedman, who is present more often than his schedule implies. Personnel are compartmentalized and most do not know the full scope.\n\n## ACCESS\nClearance issued by Cecil personally or by his designate. Teleport insertion is the normal method of arrival and departure. There is no walking route in for anyone without authorization.\n\n## WHAT YOU CAN DO HERE\nReceive an assignment delivered in the order Cecil wants it received. Access threat assessment nobody else holds. Be deployed instantly. Refuse an order and find out what the GDA does about that. Discover a program you were not read into."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe facility goes deeper than official blueprints. Cecil Stedman runs it from the Command Floor with Donald Ferguson; Sergeant Steel and Brit lead Field Operations; D.A. Sinclair builds Reanimen in the GDA Research Wing; Rus Livingston watches the Containment Level. Sam Lane sits in as D.E.O. liaison. Several self-destruct protocols exist.\n\n## SECRET\nSub-basements hold contingency vaults, prototype weapons and countermeasures for every major hero, from Superman to the Guardians of the Globe. The clue: a requisition for a weapon rated against a Kryptonian-class target.\n\n## PEOPLE\n- Containment Level: Damien Darkblood, Dinosaurus (David Anders), Sequid Prime, The Mauler Twins.\n\n## HOOKS\n- In GDA Field Agent a mission briefing leaves out the fact that the target is a former Guardian.\n- The Mauler Twins offer information for a better cell.\n\n## REGIONAL MAP PLACEMENT\nGDA Headquarters — Pentagon Complex lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe facility goes deeper than official blueprints. Cecil Stedman runs it from the Command Floor with Donald Ferguson; Sergeant Steel and Brit lead Field Operations; D.A. Sinclair builds Reanimen in the GDA Research Wing; Rus Livingston watches the Containment Level. Sam Lane sits in as D.E.O. liaison. Several self-destruct protocols exist.\n\n## SECRET\nSub-basements hold contingency vaults, prototype weapons and countermeasures for every major hero, from Superman to the Guardians of the Globe. The clue: a requisition for a weapon rated against a Kryptonian-class target.\n\n## PEOPLE\n- Containment Level: Damien Darkblood, Dinosaurus (David Anders), Sequid Prime, The Mauler Twins.\n\n## HOOKS\n- In GDA Field Agent a mission briefing leaves out the fact that the target is a former Guardian.\n- The Mauler Twins offer information for a better cell.\n\n## REGIONAL MAP PLACEMENT\nGDA Headquarters — Pentagon Complex lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/ba22d7fd-75b3-4467-aa29-4660abc6f1ef.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 9,
+        "max": 50
+      },
+      "VisualTags": {
+        "tags": [
           "command floor",
           "research wing",
           "containment level",
           "field operations",
           "medical bay"
-        ],
-        "npcLevelRange": {
-          "min": 9,
-          "max": 50
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/ba22d7fd-75b3-4467-aa29-4660abc6f1ef.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "GDA Medical Bay": true,
-          "Command Floor": true,
-          "GDA Research Wing": true,
-          "Field Operations": true,
-          "Containment Level": true,
-          "Teleport Bay": true
-        }
+        ]
       },
-      "Order": {
-        "order": 247
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Global Defense Agency"
+        ]
       }
     }
   }

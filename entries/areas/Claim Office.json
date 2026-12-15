@@ -3,23 +3,31 @@
     "id": "Claim Office",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Scrapmoon Market"
+      },
+      "Name": {
+        "name": "Claim Office"
+      },
+      "Description": {
+        "text": "Where salvage territory is registered and disputed, run by an assessor whose rulings are respected because the alternative is worse. A converted cargo container holds a counter, a bench and hand-drawn claim maps under a single bulb. Rival families wait at opposite ends. Each ruling is stamped twice, and the thump of the stamp ends the matter."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Cutter Bays",
           "Pressure Sheds"
-        ],
-        "description": "Where salvage territory is registered and disputed, run by an assessor whose rulings are respected because the alternative is worse. A converted cargo container holds a counter, a bench and hand-drawn claim maps under a single bulb. Rival families wait at opposite ends. Each ruling is stamped twice, and the thump of the stamp ends the matter.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "name": "Claim Office"
+        ]
       }
     }
   }

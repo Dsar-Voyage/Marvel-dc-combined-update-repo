@@ -3,19 +3,53 @@
     "id": "Hall of Doom",
     "components": {
       "Location": {
-        "x": -40,
-        "y": 49,
-        "name": "Hall of Doom",
-        "radius": 1,
-        "region": "Cape York and Gulf of Carpentaria",
-        "factions": [
-          "Legion of Doom",
-          "Injustice League"
-        ],
-        "basicInfo": "A sinister Earthside stronghold designed as a villain command hub, alliance site, and operational symbol of large-scale super-criminal coordination. The Hall of Doom is built to intimidate as much as to function, combining heavy fortification, dark prestige, and the architectural certainty that those inside believe conquest is a logistical problem, not a moral one.\n\n## LAYOUT\nA stronghold designed as a command hub and alliance site — meeting chamber, operations areas, secure holding, and departure infrastructure. Built to be defensible and to impress the people invited to it.\n\n## WHO IS HERE\nWhoever is currently allied, their retinues, and staff who have signed something binding. Alliances here are temporary and everybody attends knowing that.\n\n## ACCESS\nInvitation to an alliance meeting, or membership. Security is substantial and the guest list is the actual control.\n\n## WHAT YOU CAN DO HERE\nAttend an alliance negotiation where everyone present is planning a betrayal. Propose an operation. Discover who is actually financing the coalition. Be the one betrayed, or arrange it first.",
+        "entryAreaId": "Hangar Vault",
+        "parentRegion": "Cape York and Gulf of Carpentaria"
+      },
+      "Order": {
+        "order": 98
+      },
+      "Transform": {
+        "position": {
+          "x": -40,
+          "y": 49
+        }
+      },
+      "Name": {
+        "name": "Hall of Doom"
+      },
+      "Description": {
+        "text": "A sinister Earthside stronghold designed as a villain command hub, alliance site, and operational symbol of large-scale super-criminal coordination. The Hall of Doom is built to intimidate as much as to function, combining heavy fortification, dark prestige, and the architectural certainty that those inside believe conquest is a logistical problem, not a moral one.\n\n## LAYOUT\nA stronghold designed as a command hub and alliance site — meeting chamber, operations areas, secure holding, and departure infrastructure. Built to be defensible and to impress the people invited to it.\n\n## WHO IS HERE\nWhoever is currently allied, their retinues, and staff who have signed something binding. Alliances here are temporary and everybody attends knowing that.\n\n## ACCESS\nInvitation to an alliance meeting, or membership. Security is substantial and the guest list is the actual control.\n\n## WHAT YOU CAN DO HERE\nAttend an alliance negotiation where everyone present is planning a betrayal. Propose an operation. Discover who is actually financing the coalition. Be the one betrayed, or arrange it first."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Hall of Doom projects unity among people who believe betrayal is a tactical option. Circe and Gorilla Grodd share the agenda and each expects the other to be gone soon. Cheetah (Barbara Minerva) runs the War Room's field planning; Prometheus runs Hall security and quietly sells pieces of it.\n\n## SECRET\nThe Hall of Doom Data Core holds a copy of every alliance contract signed in the Grand Chamber. Prometheus has a backdoor into it. The access log shows logins at hours when the Hall was empty.\n\n## PEOPLE\n- Hall of Doom War Room: Cheetah, Prometheus, and lieutenants of members who did not come in person.\n- Private Suites: Circe and the guests she chooses to receive.\n- Hangar Vault and Armory Sector: contracted pilots and quartermasters who have signed binding confidentiality terms and are afraid of them.\n- Hall of Doom Containment Cells: whoever the coalition is holding for ransom or leverage this month.\n\n## HOOKS\n- A rival cell wants leverage on another member and will pay for a copy of one contract.\n- Hall security fails in a useful direction for a single night, because someone arranged it.\n- A prisoner in the Hall of Doom Containment Cells turns out to be much easier to move than the plan said, which should worry whoever moves them.\n\n## REGIONAL MAP PLACEMENT\nHall of Doom lies in Cape York and Gulf of Carpentaria, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Hall of Doom projects unity among people who believe betrayal is a tactical option. Circe and Gorilla Grodd share the agenda and each expects the other to be gone soon. Cheetah (Barbara Minerva) runs the War Room's field planning; Prometheus runs Hall security and quietly sells pieces of it.\n\n## SECRET\nThe Hall of Doom Data Core holds a copy of every alliance contract signed in the Grand Chamber. Prometheus has a backdoor into it. The access log shows logins at hours when the Hall was empty.\n\n## PEOPLE\n- Hall of Doom War Room: Cheetah, Prometheus, and lieutenants of members who did not come in person.\n- Private Suites: Circe and the guests she chooses to receive.\n- Hangar Vault and Armory Sector: contracted pilots and quartermasters who have signed binding confidentiality terms and are afraid of them.\n- Hall of Doom Containment Cells: whoever the coalition is holding for ransom or leverage this month.\n\n## HOOKS\n- A rival cell wants leverage on another member and will pay for a copy of one contract.\n- Hall security fails in a useful direction for a single night, because someone arranged it.\n- A prisoner in the Hall of Doom Containment Cells turns out to be much easier to move than the plan said, which should worry whoever moves them.\n\n## REGIONAL MAP PLACEMENT\nHall of Doom lies in Cape York and Gulf of Carpentaria, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/8a4fa2d9-636e-4c47-97e6-55be424bc7e6.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 49
+      },
+      "VisualTags": {
+        "tags": [
           "ominous black fortress",
           "villain council chamber",
           "hangar vault",
@@ -24,37 +58,16 @@
           "containment cells",
           "harsh red lighting",
           "monumental intimidation architecture"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 49
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/8a4fa2d9-636e-4c47-97e6-55be424bc7e6.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Hangar Vault": true,
-          "Hall of Doom War Room": true,
-          "Hall of Doom Data Core": true,
-          "Armory Sector": true,
-          "Grand Chamber": true,
-          "Private Suites": true,
-          "Hall of Doom Containment Cells": true
-        }
+        ]
       },
-      "Order": {
-        "order": 98
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Legion of Doom",
+          "Injustice League"
+        ]
       }
     }
   }

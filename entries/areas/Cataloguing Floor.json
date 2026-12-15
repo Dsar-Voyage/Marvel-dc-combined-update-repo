@@ -3,23 +3,31 @@
     "id": "Cataloguing Floor",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Vault of Tribute"
+      },
+      "Name": {
+        "name": "Cataloguing Floor"
+      },
+      "Description": {
+        "text": "Incoming tribute is measured, identified, and assigned a reliquary here. The clerks are precise, unhurried, and entirely aware of what each item represents. Long tables stand under bright white light, scanning arms over crowns, bundles of letters and machine parts. A scanner chirps at each entry. Everything is handled in gloves, whatever it is."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Ledger Hall",
           "Interrogation Cells"
-        ],
-        "description": "Incoming tribute is measured, identified, and assigned a reliquary here. The clerks are precise, unhurried, and entirely aware of what each item represents. Long tables stand under bright white light, scanning arms over crowns, bundles of letters and machine parts. A scanner chirps at each entry. Everything is handled in gloves, whatever it is.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "name": "Cataloguing Floor"
+        ]
       }
     }
   }

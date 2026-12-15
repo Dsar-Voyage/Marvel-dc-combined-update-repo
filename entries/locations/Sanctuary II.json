@@ -3,18 +3,53 @@
     "id": "Sanctuary II",
     "components": {
       "Location": {
-        "x": 0,
-        "y": -22,
-        "name": "Sanctuary II",
-        "radius": 1,
-        "region": "Knowhere Expanse",
-        "factions": [
-          "The Cabal"
-        ],
-        "basicInfo": "A colossal warship-fortress built for conquest, planetary assault, and the personal command style of a ruler who treats whole civilizations as pieces on a board. Sanctuary II is less a vessel than a moving empire core of troops, engines, prisons, and annihilation-scale firepower.\n\n## LAYOUT\nA vast warship interior repurposed as a base — command spaces, holds, and crew areas built for a force larger than currently occupies it. Everything is scaled beyond its inhabitants.\n\n## WHO IS HERE\nWhoever currently holds the ship and their retinue. Empty sections outnumber occupied ones and the emptiness is audible.\n\n## ACCESS\nShip-borne approach with authorization, or boarding. There is no civil access.\n\n## WHAT YOU CAN DO HERE\nBoard a capital ship. Access records of what it has carried. Use the empty sections. Discover the crew complement does not match the vessel's design.",
+        "entryAreaId": "War Deck",
+        "parentRegion": "Knowhere Expanse"
+      },
+      "Order": {
+        "order": 110
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": -22
+        }
+      },
+      "Name": {
+        "name": "Sanctuary II"
+      },
+      "Description": {
+        "text": "A colossal warship-fortress built for conquest, planetary assault, and the personal command style of a ruler who treats whole civilizations as pieces on a board. Sanctuary II is less a vessel than a moving empire core of troops, engines, prisons, and annihilation-scale firepower.\n\n## LAYOUT\nA vast warship interior repurposed as a base — command spaces, holds, and crew areas built for a force larger than currently occupies it. Everything is scaled beyond its inhabitants.\n\n## WHO IS HERE\nWhoever currently holds the ship and their retinue. Empty sections outnumber occupied ones and the emptiness is audible.\n\n## ACCESS\nShip-borne approach with authorization, or boarding. There is no civil access.\n\n## WHAT YOU CAN DO HERE\nBoard a capital ship. Access records of what it has carried. Use the empty sections. Discover the crew complement does not match the vessel's design."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThanos' flagship holds station in the drift outside Knowhere. Command, punishment, and invasion preparation happen within sight of one another, and the crew is far smaller than the ship was built for. Thanos is here personally, waiting for Gamora and Adam Warlock to come to him.\n\n## SECRET\nThanos sits on the Cabal, a secret council of villains. Its traffic reaches the Command Dais through a relay hidden in Knowhere Port's Bone Deeps, and the flagship's signal logs show a burst each time the relay speaks.\n\n## PEOPLE\nCommand Dais: Thanos, still, courteous, and absolutely sure. War Deck: a skeleton crew of Black Order staff and conscripts. Prison Hold: prisoners taken in the drift, including a Ravager crew. Engine Cathedral: engineers who keep a ship this size running with a tenth of its crew.\n\n## CUSTODY\nThe Prison Hold is run by conscript jailers more afraid of Thanos than of any prisoner. Inmates trade rations and news, and the Ravager crew holds the best cell block by code and numbers. Thanos sometimes visits to talk; prisoners treat those visits as auditions.\nWays out: escape through the empty sections, which are vast, airless in places, and patrolled by nothing but the ship's own systems; release, which Thanos grants to those who will carry a message or a betrayal for him; a deal with a conscript jailer, paid in a promise to carry their family off a conquered world; or an outside break, which means boarding a flagship that can turn its guns on Knowhere.\n\n## HOOKS\n- Thanos invites a party to dinner on the War Deck to make them an offer.\n\n## REGIONAL MAP PLACEMENT\nSanctuary II lies in Knowhere Expanse, on the star map of the Cosmos.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThanos' flagship holds station in the drift outside Knowhere. Command, punishment, and invasion preparation happen within sight of one another, and the crew is far smaller than the ship was built for. Thanos is here personally, waiting for Gamora and Adam Warlock to come to him.\n\n## SECRET\nThanos sits on the Cabal, a secret council of villains. Its traffic reaches the Command Dais through a relay hidden in Knowhere Port's Bone Deeps, and the flagship's signal logs show a burst each time the relay speaks.\n\n## PEOPLE\nCommand Dais: Thanos, still, courteous, and absolutely sure. War Deck: a skeleton crew of Black Order staff and conscripts. Prison Hold: prisoners taken in the drift, including a Ravager crew. Engine Cathedral: engineers who keep a ship this size running with a tenth of its crew.\n\n## CUSTODY\nThe Prison Hold is run by conscript jailers more afraid of Thanos than of any prisoner. Inmates trade rations and news, and the Ravager crew holds the best cell block by code and numbers. Thanos sometimes visits to talk; prisoners treat those visits as auditions.\nWays out: escape through the empty sections, which are vast, airless in places, and patrolled by nothing but the ship's own systems; release, which Thanos grants to those who will carry a message or a betrayal for him; a deal with a conscript jailer, paid in a promise to carry their family off a conquered world; or an outside break, which means boarding a flagship that can turn its guns on Knowhere.\n\n## HOOKS\n- Thanos invites a party to dinner on the War Deck to make them an offer.\n\n## REGIONAL MAP PLACEMENT\nSanctuary II lies in Knowhere Expanse, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/db520f83-6c07-4133-9fdf-51bae72162dc.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 11,
+        "max": 56
+      },
+      "VisualTags": {
+        "tags": [
           "void warship",
           "obsidian hull",
           "army hangars",
@@ -27,36 +62,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 11,
-          "max": 56
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/db520f83-6c07-4133-9fdf-51bae72162dc.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "War Deck": true,
-          "Prison Hold": true,
-          "Command Dais": true,
-          "Hangar Spine": true,
-          "Engine Cathedral": true,
-          "Sanctuary Hangar Deck": true
-        }
+        ]
       },
-      "Order": {
-        "order": 110
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "The Cabal"
+        ]
       }
     }
   }

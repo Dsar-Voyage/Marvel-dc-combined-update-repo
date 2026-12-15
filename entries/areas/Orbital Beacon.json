@@ -3,23 +3,31 @@
     "id": "Orbital Beacon",
     "components": {
       "Area": {
-        "paths": [
-          "Visitor Concourse"
-        ],
-        "description": "Rotating transponder rings, docking lights, sensor vanes and civilian traffic surround a bronze-and-white orbital control platform. Inside, controllers watch the approach lanes while the system's terms loop to every incoming ship. A steady tone pulses with each broadcast. Ships that stray from the lanes are recorded before anyone speaks to them.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/6465c789-0b4a-4190-853b-4c9aa41e6e47.png"
-          }
-        },
+        "parentLocation": "Urath"
+      },
+      "Name": {
         "name": "Orbital Beacon"
+      },
+      "Description": {
+        "text": "Rotating transponder rings, docking lights, sensor vanes and civilian traffic surround a bronze-and-white orbital control platform. Inside, controllers watch the approach lanes while the system's terms loop to every incoming ship. A steady tone pulses with each broadcast. Ships that stray from the lanes are recorded before anyone speaks to them."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/6465c789-0b4a-4190-853b-4c9aa41e6e47.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Visitor Concourse"
+        ]
       }
     }
   }

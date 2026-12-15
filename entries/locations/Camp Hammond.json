@@ -3,19 +3,53 @@
     "id": "Camp Hammond",
     "components": {
       "Location": {
-        "x": 14.4,
-        "y": 37.7,
-        "name": "Camp Hammond",
-        "radius": 1,
-        "region": "New England and Northeastern Academies",
-        "factions": [
-          "S.H.I.E.L.D.",
-          "Thunderbolts"
-        ],
-        "basicInfo": "A federal training installation built to process, evaluate, and weaponize the potential of young or newly recruited superhumans under state supervision. The camp combines military discipline, screening culture, institutional optimism, and the quiet threat that patriotism here may be designed more than earned.\n\n## LAYOUT\nA federal training installation with a parade ground, barracks cluster, training fields, a command school, medical evaluation, and a containment annex. Everything is arranged for processing intakes efficiently. The annex is at the perimeter for a reason.\n\n## WHO IS HERE\nTrainees under continuous assessment, instructors drawn from active service, medical staff running more evaluations than trainees realize, and federal observers deciding deployments.\n\n## ACCESS\nFederal credentials or enrollment. Trainees cannot leave the base during a program without authorization. Visitors are rare and escorted.\n\n## WHAT YOU CAN DO HERE\nTrain under supervision and be graded on it. Access federal instruction on jurisdiction and rules of engagement. Wash out and lose an assignment. Discover the medical evaluations are collecting more than health data. Be assigned a team you did not pick.",
+        "entryAreaId": "Hammond Mess Hall",
+        "parentRegion": "New England and Northeastern Academies"
+      },
+      "Order": {
+        "order": 90
+      },
+      "Transform": {
+        "position": {
+          "x": 14.4,
+          "y": 37.7
+        }
+      },
+      "Name": {
+        "name": "Camp Hammond"
+      },
+      "Description": {
+        "text": "A federal training installation built to process, evaluate, and weaponize the potential of young or newly recruited superhumans under state supervision. The camp combines military discipline, screening culture, institutional optimism, and the quiet threat that patriotism here may be designed more than earned.\n\n## LAYOUT\nA federal training installation with a parade ground, barracks cluster, training fields, a command school, medical evaluation, and a containment annex. Everything is arranged for processing intakes efficiently. The annex is at the perimeter for a reason.\n\n## WHO IS HERE\nTrainees under continuous assessment, instructors drawn from active service, medical staff running more evaluations than trainees realize, and federal observers deciding deployments.\n\n## ACCESS\nFederal credentials or enrollment. Trainees cannot leave the base during a program without authorization. Visitors are rare and escorted.\n\n## WHAT YOU CAN DO HERE\nTrain under supervision and be graded on it. Access federal instruction on jurisdiction and rules of engagement. Wash out and lose an assignment. Discover the medical evaluations are collecting more than health data. Be assigned a team you did not pick."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nCamp Hammond treats idealism as something that can be standardized, and assumes power and obedience mature at the same pace. S.H.I.E.L.D. runs the training; the Thunderbolts take the washouts who are too dangerous to release, through a transfer out of the Containment Annex.\n\n## SECRET\nThe Medical Evaluation office takes more blood than any physical requires. A medical contractor ships the extra vials to a mailbox address that forwards to Orchis. The clue is a cold-chain shipping label in the Hammond Mess Hall trash with no lab name on it.\n\n## SCHEDULE\nThis location runs a fixed timetable. See the world lore entry \"Camp Hammond — Weekly Schedule\" for the full weekly structure and apply it consistently: scheduled blocks happen whether or not the player attends, absence is noticed by the people whose job it is to notice, and the administrative consequence arrives later rather than immediately.\n\n## PEOPLE\nDrill instructors on the Entry Parade Ground, Command School officers who teach jurisdiction and rules of engagement, medics in Medical Evaluation, trainees in the Barracks Cluster, and federal observers deciding deployments.\n\n## HOOKS\n- A trainee's power flares during a blood draw.\n- A washout is moved to the Containment Annex instead of being sent home.\n\n## REGIONAL MAP PLACEMENT\nCamp Hammond lies in New England and Northeastern Academies, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nCamp Hammond treats idealism as something that can be standardized, and assumes power and obedience mature at the same pace. S.H.I.E.L.D. runs the training; the Thunderbolts take the washouts who are too dangerous to release, through a transfer out of the Containment Annex.\n\n## SECRET\nThe Medical Evaluation office takes more blood than any physical requires. A medical contractor ships the extra vials to a mailbox address that forwards to Orchis. The clue is a cold-chain shipping label in the Hammond Mess Hall trash with no lab name on it.\n\n## SCHEDULE\nThis location runs a fixed timetable. See the world lore entry \"Camp Hammond — Weekly Schedule\" for the full weekly structure and apply it consistently: scheduled blocks happen whether or not the player attends, absence is noticed by the people whose job it is to notice, and the administrative consequence arrives later rather than immediately.\n\n## PEOPLE\nDrill instructors on the Entry Parade Ground, Command School officers who teach jurisdiction and rules of engagement, medics in Medical Evaluation, trainees in the Barracks Cluster, and federal observers deciding deployments.\n\n## HOOKS\n- A trainee's power flares during a blood draw.\n- A washout is moved to the Containment Annex instead of being sent home.\n\n## REGIONAL MAP PLACEMENT\nCamp Hammond lies in New England and Northeastern Academies, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/b0ba51bf-d42d-4d38-bb79-ea116a8a415d.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 41
+      },
+      "VisualTags": {
+        "tags": [
           "military superhuman camp",
           "parade ground",
           "training fields",
@@ -24,37 +58,16 @@
           "medical screening wing",
           "federal hero program",
           "contained annex"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 41
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/b0ba51bf-d42d-4d38-bb79-ea116a8a415d.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Hammond Mess Hall": true,
-          "Command School": true,
-          "Training Fields": true,
-          "Barracks Cluster": true,
-          "Containment Annex": true,
-          "Medical Evaluation": true,
-          "Entry Parade Ground": true
-        }
+        ]
       },
-      "Order": {
-        "order": 90
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "S.H.I.E.L.D.",
+          "Thunderbolts"
+        ]
       }
     }
   }

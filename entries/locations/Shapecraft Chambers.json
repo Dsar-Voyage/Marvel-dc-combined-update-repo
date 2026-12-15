@@ -3,18 +3,53 @@
     "id": "Shapecraft Chambers",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Shapecraft Chambers",
-        "radius": 1,
-        "region": "Shapecraft Valleys",
-        "factions": [
-          "Skrull Empire"
-        ],
-        "basicInfo": "A controlled internal district of biological study, disguise training, and the refinement of infiltration as statecraft. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Intake Dock, Main Lab, Archive Wing, Containment Shell.\n\n## LAYOUT\nMorphology labs pushing shapeshifting past natural limits, deep cover conditioning suites, a sample vault of preserved biological templates, and a failure ward for operatives whose shape has destabilized.\n\n## WHO IS HERE\nResearchers, well-compensated volunteers, conditioning staff, and operatives in the ward whom the Empire does not abandon and does not release.\n\n## ACCESS\nImperial research clearance.\n\n## WHAT YOU CAN DO HERE\nUndergo or sabotage conditioning. Steal a template from the sample vault. Reach the failure ward. Learn what holding a form through injury, sleep, and death actually costs.",
+        "entryAreaId": "Morphology Labs",
+        "parentRegion": "Shapecraft Valleys"
+      },
+      "Order": {
+        "order": 197
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Shapecraft Chambers"
+      },
+      "Description": {
+        "text": "A controlled internal district of biological study, disguise training, and the refinement of infiltration as statecraft. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Intake Dock, Main Lab, Archive Wing, Containment Shell.\n\n## LAYOUT\nMorphology labs pushing shapeshifting past natural limits, deep cover conditioning suites, a sample vault of preserved biological templates, and a failure ward for operatives whose shape has destabilized.\n\n## WHO IS HERE\nResearchers, well-compensated volunteers, conditioning staff, and operatives in the ward whom the Empire does not abandon and does not release.\n\n## ACCESS\nImperial research clearance.\n\n## WHAT YOU CAN DO HERE\nUndergo or sabotage conditioning. Steal a template from the sample vault. Reach the failure ward. Learn what holding a form through injury, sleep, and death actually costs."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Empire refines infiltration as statecraft here. Under Veranke's orders the labs are building deep-cover templates of Earth's heroes that ordinary scans cannot catch.\n\n## SECRET\nThe Sample Vault and Template Cold Store hold Earth hero templates. A conditioning technician in Deep Cover Conditioning has started to dream in an Earth language and fears what that means.\n\n## PEOPLE\nMorphology Labs: researchers. Deep Cover Conditioning: conditioning staff and volunteers. Failure Ward: operatives whose shapes destabilized, whom the Empire neither abandons nor releases.\n\n## HOOKS\n- A template wakes early and leaves wearing an Earth hero's face.\n\n## REGIONAL MAP PLACEMENT\nShapecraft Chambers lies in Shapecraft Valleys, on the map of Tarnax.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Empire refines infiltration as statecraft here. Under Veranke's orders the labs are building deep-cover templates of Earth's heroes that ordinary scans cannot catch.\n\n## SECRET\nThe Sample Vault and Template Cold Store hold Earth hero templates. A conditioning technician in Deep Cover Conditioning has started to dream in an Earth language and fears what that means.\n\n## PEOPLE\nMorphology Labs: researchers. Deep Cover Conditioning: conditioning staff and volunteers. Failure Ward: operatives whose shapes destabilized, whom the Empire neither abandons nor releases.\n\n## HOOKS\n- A template wakes early and leaves wearing an Earth hero's face.\n\n## REGIONAL MAP PLACEMENT\nShapecraft Chambers lies in Shapecraft Valleys, on the map of Tarnax."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/772ccaf4-5a11-412f-8078-422e12d3a1ce.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 46
+      },
+      "VisualTags": {
+        "tags": [
           "bio-chambers",
           "morphic labs",
           "identity vaults",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 46
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/772ccaf4-5a11-412f-8078-422e12d3a1ce.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Morphology Labs": true,
-          "Deep Cover Conditioning": true,
-          "Sample Vault": true,
-          "Failure Ward": true,
-          "Volunteer Ward": true,
-          "Template Cold Store": true
-        }
+        ]
       },
-      "Order": {
-        "order": 197
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Skrull Empire"
+        ]
       }
     }
   }

@@ -3,24 +3,32 @@
     "id": "Fleet Coordination Deck",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Dominion Command World"
+      },
+      "Name": {
+        "name": "Fleet Coordination Deck"
+      },
+      "Description": {
+        "text": "A war floor tracking Dominion movements across occupied space. Stepped tiers of consoles face a vast chart of occupied systems, each tier one caste above the tier below, under hard white light. Every update is spoken in clipped, formal phrases. Officers report to a caste above them and are replaced without ceremony when they fail."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/cdaadec8-c96b-493c-ba58-4fdbf0546c34.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Compliance Bureau",
           "Officer Housing"
-        ],
-        "description": "A war floor tracking Dominion movements across occupied space. Stepped tiers of consoles face a vast chart of occupied systems, each tier one caste above the tier below, under hard white light. Every update is spoken in clipped, formal phrases. Officers report to a caste above them and are replaced without ceremony when they fail.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/cdaadec8-c96b-493c-ba58-4fdbf0546c34.png"
-          }
-        },
-        "name": "Fleet Coordination Deck"
+        ]
       }
     }
   }

@@ -3,23 +3,31 @@
     "id": "Silence Chamber",
     "components": {
       "Area": {
-        "paths": [
-          "Tomb Way"
-        ],
-        "description": "An inner void of ritual, judgment or waiting where sound and motion feel unwelcome. The chamber is a dome of polished black stone, lit only by a thin violet glow along its rim. Speech dies a hand's width from the mouth. The reanimated stand around that rim without moving, sometimes for a very long time.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/d459b9fd-beb2-4c0a-8a9d-9a8a8310f3d0.png"
-          }
-        },
+        "parentLocation": "Black Crypt"
+      },
+      "Name": {
         "name": "Silence Chamber"
+      },
+      "Description": {
+        "text": "An inner void of ritual, judgment or waiting where sound and motion feel unwelcome. The chamber is a dome of polished black stone, lit only by a thin violet glow along its rim. Speech dies a hand's width from the mouth. The reanimated stand around that rim without moving, sometimes for a very long time."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/d459b9fd-beb2-4c0a-8a9d-9a8a8310f3d0.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
+          "Tomb Way"
+        ]
       }
     }
   }

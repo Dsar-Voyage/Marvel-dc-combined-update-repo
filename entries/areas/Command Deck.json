@@ -3,25 +3,33 @@
     "id": "Command Deck",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Watchtower"
+      },
+      "Name": {
+        "name": "Command Deck"
+      },
+      "Description": {
+        "text": "The operational heart of the station, lined with tactical displays, planetary tracking systems, alert stations and mission control infrastructure. A curved wall of screens shows Earth overlaid with incident markers, facing the monitor chair. Alerts arrive as soft tones that rise with priority. Monitor duty runs in long shifts, mostly spent watching nothing happen."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/57a0e9b8-68c0-4792-aa0c-d47f846a737f.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Observation Ring",
           "Teleport Hub",
           "Hangar Spoke"
-        ],
-        "description": "The operational heart of the station, lined with tactical displays, planetary tracking systems, alert stations and mission control infrastructure. A curved wall of screens shows Earth overlaid with incident markers, facing the monitor chair. Alerts arrive as soft tones that rise with priority. Monitor duty runs in long shifts, mostly spent watching nothing happen.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/57a0e9b8-68c0-4792-aa0c-d47f846a737f.png"
-          }
-        },
-        "name": "Command Deck"
+        ]
       }
     }
   }

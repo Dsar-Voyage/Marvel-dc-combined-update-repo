@@ -3,18 +3,53 @@
     "id": "LexCorp Tower",
     "components": {
       "Location": {
-        "x": -28,
-        "y": -12,
-        "name": "LexCorp Tower",
-        "radius": 1,
-        "region": "New Troy Tomorrow District",
-        "factions": [
-          "LexCorp"
-        ],
-        "basicInfo": "A monumental corporate headquarters in Metropolis representing industrial ambition, technological power, elite influence, and carefully managed public image. LexCorp Tower is less a single office building than a vertical command machine where commerce, research, legal strategy, and private power all rise together.\n\n## LAYOUT\nA monumental headquarters with public lobbies, corporate floors, R&D levels, and an executive summit reached by a separate lift. Security tightens by floor rather than by door. The building is genuinely a workplace for thousands of people who know nothing unusual.\n\n## WHO IS HERE\nExecutives, engineers, legal staff, and security who are exceptionally well trained. Luthor's personal staff operate on their own floor and their own terms. Visitors are received graciously and recorded thoroughly.\n\n## ACCESS\nPublic lobbies during business hours; corporate floors by appointment. The summit requires Luthor's interest, which is obtainable by having something he wants. He receives almost anyone once.\n\n## WHAT YOU CAN DO HERE\nNegotiate with someone who never lies and never tells you everything. Trace a subsidiary. Recruit an employee who has started reading the contracts. Discover a project that is legal, documented, and monstrous. Be offered employment as a containment strategy.",
+        "entryAreaId": "LexCorp Public Atrium",
+        "parentRegion": "New Troy Tomorrow District"
+      },
+      "Order": {
+        "order": 118
+      },
+      "Transform": {
+        "position": {
+          "x": -28,
+          "y": -12
+        }
+      },
+      "Name": {
+        "name": "LexCorp Tower"
+      },
+      "Description": {
+        "text": "A monumental corporate headquarters in Metropolis representing industrial ambition, technological power, elite influence, and carefully managed public image. LexCorp Tower is less a single office building than a vertical command machine where commerce, research, legal strategy, and private power all rise together.\n\n## LAYOUT\nA monumental headquarters with public lobbies, corporate floors, R&D levels, and an executive summit reached by a separate lift. Security tightens by floor rather than by door. The building is genuinely a workplace for thousands of people who know nothing unusual.\n\n## WHO IS HERE\nExecutives, engineers, legal staff, and security who are exceptionally well trained. Luthor's personal staff operate on their own floor and their own terms. Visitors are received graciously and recorded thoroughly.\n\n## ACCESS\nPublic lobbies during business hours; corporate floors by appointment. The summit requires Luthor's interest, which is obtainable by having something he wants. He receives almost anyone once.\n\n## WHAT YOU CAN DO HERE\nNegotiate with someone who never lies and never tells you everything. Trace a subsidiary. Recruit an employee who has started reading the contracts. Discover a project that is legal, documented, and monstrous. Be offered employment as a containment strategy."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nLexCorp Tower makes domination look like innovation. Most of the building does legal work for honest employees; Legal and Compliance exists to make sure the rest stays insulated. Lex Luthor's interest is the only real key to the LexCorp Executive Floors.\n\n## SECRET\nThe LexCorp Containment Lab under Sublevel Security holds Kryptonian blood from a fight-site cleanup, and the Sky Lab is building a weapon tuned to it. The clue: a purchase order for kryptonite shielding filed under \"medical imaging.\"\n\n## PEOPLE\n- LexCorp Public Atrium: receptionists and well-trained security who photograph every visitor.\n- Research Division: engineers who suspect what their work is for.\n- Legal and Compliance: lawyers who answer questions with contracts.\n\n## HOOKS\n- In Corporate Power Play a junior executive offers the player a job that is really a nondisclosure agreement.\n- A Research Division engineer wants to leak a file and needs a way past the Sublevel Security scanners.\n\n## REGIONAL MAP PLACEMENT\nLexCorp Tower lies in New Troy Tomorrow District, on the map of Greater Metropolis.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nLexCorp Tower makes domination look like innovation. Most of the building does legal work for honest employees; Legal and Compliance exists to make sure the rest stays insulated. Lex Luthor's interest is the only real key to the LexCorp Executive Floors.\n\n## SECRET\nThe LexCorp Containment Lab under Sublevel Security holds Kryptonian blood from a fight-site cleanup, and the Sky Lab is building a weapon tuned to it. The clue: a purchase order for kryptonite shielding filed under \"medical imaging.\"\n\n## PEOPLE\n- LexCorp Public Atrium: receptionists and well-trained security who photograph every visitor.\n- Research Division: engineers who suspect what their work is for.\n- Legal and Compliance: lawyers who answer questions with contracts.\n\n## HOOKS\n- In Corporate Power Play a junior executive offers the player a job that is really a nondisclosure agreement.\n- A Research Division engineer wants to leak a file and needs a way past the Sublevel Security scanners.\n\n## REGIONAL MAP PLACEMENT\nLexCorp Tower lies in New Troy Tomorrow District, on the map of Greater Metropolis."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/06dab01d-d42e-4d3b-9508-2d12feffe20b.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 38
+      },
+      "VisualTags": {
+        "tags": [
           "gleaming corporate tower",
           "polished atrium",
           "executive skyline offices",
@@ -23,37 +58,15 @@
           "legal boardrooms",
           "metropolis skyline",
           "cold corporate lighting"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 38
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/06dab01d-d42e-4d3b-9508-2d12feffe20b.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "LexCorp Public Atrium": true,
-          "Sky Lab": true,
-          "LexCorp Containment Lab": true,
-          "LexCorp Executive Floors": true,
-          "Research Division": true,
-          "Sublevel Security": true,
-          "Legal and Compliance": true
-        }
+        ]
       },
-      "Order": {
-        "order": 118
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "LexCorp"
+        ]
       }
     }
   }

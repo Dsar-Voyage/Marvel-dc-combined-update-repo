@@ -3,24 +3,32 @@
     "id": "Living Dungeon",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Annihilus Negative Zone Throne"
+      },
+      "Name": {
+        "name": "Living Dungeon"
+      },
+      "Description": {
+        "text": "A horrifying organic prison of living chitin and secreted resin where captured enemies are contained for study or consumption. Cells are hollows in slowly flexing walls, sealed with amber resin. A dim glow seeps through the resin, and the walls creak as they breathe. Nothing here is built; all of it grew."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/18361bef-d076-4596-b404-e0fde75bdb04.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Rift Core",
           "Weapon Pits"
-        ],
-        "description": "A horrifying organic prison of living chitin and secreted resin where captured enemies are contained for study or consumption. Cells are hollows in slowly flexing walls, sealed with amber resin. A dim glow seeps through the resin, and the walls creak as they breathe. Nothing here is built; all of it grew.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/18361bef-d076-4596-b404-e0fde75bdb04.png"
-          }
-        },
-        "name": "Living Dungeon"
+        ]
       }
     }
   }

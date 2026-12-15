@@ -3,18 +3,53 @@
     "id": "Avengers Tower",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 32,
-        "name": "Avengers Tower",
-        "radius": 1,
-        "region": "Midtown Manhattan Skyscraper Core",
-        "factions": [
-          "Avengers"
-        ],
-        "basicInfo": "A high-profile Manhattan headquarters built for rapid deployment, media visibility, elite logistics, and the symbolism of modern public heroism. It is engineered to look like certainty even while serving as a staging ground for some of the world's messiest emergencies.\n\n## LAYOUT\nA high-profile headquarters designed to be seen — public-facing lower floors, media-managed access, and operational levels above. Hangar and launch facilities on the upper structure. Residential floors are separate from operations, which is a policy that gets tested.\n\n## WHO IS HERE\nActive roster members, support staff, liaisons from three different agencies, and a media presence that is managed rather than excluded. Everyone here is aware of being watched and most have made peace with it.\n\n## ACCESS\nPublic reception exists and is genuinely public. Operational levels require membership, sponsorship, or a formal request. The building's visibility is deliberate and its security accounts for that.\n\n## WHAT YOU CAN DO HERE\nRequest assistance through official channels and get a real answer, eventually. Meet a member without an appointment by being interesting enough. Watch a deployment leave. Be interviewed. Discover that the team's public position and private one differ.",
+        "entryAreaId": "Dormant Bay",
+        "parentRegion": "Midtown Manhattan Skyscraper Core"
+      },
+      "Order": {
+        "order": 126
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 32
+        }
+      },
+      "Name": {
+        "name": "Avengers Tower"
+      },
+      "Description": {
+        "text": "A high-profile Manhattan headquarters built for rapid deployment, media visibility, elite logistics, and the symbolism of modern public heroism. It is engineered to look like certainty even while serving as a staging ground for some of the world's messiest emergencies.\n\n## LAYOUT\nA high-profile headquarters designed to be seen — public-facing lower floors, media-managed access, and operational levels above. Hangar and launch facilities on the upper structure. Residential floors are separate from operations, which is a policy that gets tested.\n\n## WHO IS HERE\nActive roster members, support staff, liaisons from three different agencies, and a media presence that is managed rather than excluded. Everyone here is aware of being watched and most have made peace with it.\n\n## ACCESS\nPublic reception exists and is genuinely public. Operational levels require membership, sponsorship, or a formal request. The building's visibility is deliberate and its security accounts for that.\n\n## WHAT YOU CAN DO HERE\nRequest assistance through official channels and get a real answer, eventually. Meet a member without an appointment by being interesting enough. Watch a deployment leave. Be interviewed. Discover that the team's public position and private one differ."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nAvengers Tower is a magnet by design. Vendors, press drones, investors and rival operators watch it for hints of who is inside and what crisis is coming, so an internal argument becomes a public story if the wrong elevator opens. Iron Man (Tony Stark) owns the building, Pepper Potts runs it from the Avengers Tower Operations Floor, and Happy Hogan decides who gets past the Entry Forum.\n\n## SECRET\nThe Dormant Bay holds what the team will not destroy and cannot use, including Lumina Major's recharge cradle and a sealed armor Iron Man built for the day a teammate goes rogue. The clue is a power draw on the bay that never drops to zero.\n\n## PEOPLE\nCaptain America (Steve Rogers), Captain Marvel (Carol Danvers), Thor, Falcon (Sam Wilson), War Machine (James Rhodes) and Monica Rambeau plan in the Briefing Chamber. Black Widow (Natasha Romanoff), Hawkeye (Clint Barton), Ant-Man (Scott Lang), Wasp (Janet van Dyne) and Winter Soldier (Bucky Barnes) spar in the Avengers Tower Training Hall. Hulk (Bruce Banner) and Hank Pym share the Avengers Tower Medical Wing. Scarlet Witch (Wanda Maximoff), Quicksilver (Pietro Maximoff) and The Vision live on the Avengers Tower Residential Deck; Robin often bunks in the Dormant Bay.\n\n## HOOKS\n- A Stark employee is asked to carry a sealed case to the Avengers Tower Armory Vault and not open it.\n- A press drone catches two Avengers arguing on the Hangar Level.\n\n## REGIONAL MAP PLACEMENT\nAvengers Tower lies in Midtown Manhattan Skyscraper Core, on the map of Greater New York.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nAvengers Tower is a magnet by design. Vendors, press drones, investors and rival operators watch it for hints of who is inside and what crisis is coming, so an internal argument becomes a public story if the wrong elevator opens. Iron Man (Tony Stark) owns the building, Pepper Potts runs it from the Avengers Tower Operations Floor, and Happy Hogan decides who gets past the Entry Forum.\n\n## SECRET\nThe Dormant Bay holds what the team will not destroy and cannot use, including Lumina Major's recharge cradle and a sealed armor Iron Man built for the day a teammate goes rogue. The clue is a power draw on the bay that never drops to zero.\n\n## PEOPLE\nCaptain America (Steve Rogers), Captain Marvel (Carol Danvers), Thor, Falcon (Sam Wilson), War Machine (James Rhodes) and Monica Rambeau plan in the Briefing Chamber. Black Widow (Natasha Romanoff), Hawkeye (Clint Barton), Ant-Man (Scott Lang), Wasp (Janet van Dyne) and Winter Soldier (Bucky Barnes) spar in the Avengers Tower Training Hall. Hulk (Bruce Banner) and Hank Pym share the Avengers Tower Medical Wing. Scarlet Witch (Wanda Maximoff), Quicksilver (Pietro Maximoff) and The Vision live on the Avengers Tower Residential Deck; Robin often bunks in the Dormant Bay.\n\n## HOOKS\n- A Stark employee is asked to carry a sealed case to the Avengers Tower Armory Vault and not open it.\n- A press drone catches two Avengers arguing on the Hangar Level.\n\n## REGIONAL MAP PLACEMENT\nAvengers Tower lies in Midtown Manhattan Skyscraper Core, on the map of Greater New York."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/066f527e-0929-4ebb-ad73-8a8a2c5cff83.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 43
+      },
+      "VisualTags": {
+        "tags": [
           "heroic skyscraper",
           "hangar deck",
           "operations floor",
@@ -23,39 +58,15 @@
           "city skyline launch point",
           "armory vault",
           "advanced residential deck"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 43
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/066f527e-0929-4ebb-ad73-8a8a2c5cff83.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Dormant Bay": true,
-          "Entry Forum": true,
-          "Avengers Tower Armory Vault": true,
-          "Hangar Level": true,
-          "Avengers Tower Medical Wing": true,
-          "Avengers Tower Training Hall": true,
-          "Briefing Chamber": true,
-          "Avengers Tower Operations Floor": true,
-          "Avengers Tower Residential Deck": true
-        }
+        ]
       },
-      "Order": {
-        "order": 126
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Avengers"
+        ]
       }
     }
   }

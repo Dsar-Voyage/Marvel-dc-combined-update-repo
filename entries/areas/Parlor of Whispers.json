@@ -3,25 +3,33 @@
     "id": "Parlor of Whispers",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "House of Secrets"
+      },
+      "Name": {
+        "name": "Parlor of Whispers"
+      },
+      "Description": {
+        "text": "A quiet sitting room of worn chairs, low lamps, and conversations that seem to linger after no one is present. Faded wine-coloured wingback chairs face each other in pairs under fringed lamps turned low. The heavy curtains are never opened. Voices murmur at the edge of hearing, and the cushions keep the shape of whoever sat there last."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/e43423b9-6631-4c54-bee4-3472cc12a23e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "House of Secrets Entry Hall",
           "Story Stair",
           "Archive Room"
-        ],
-        "description": "A quiet sitting room of worn chairs, low lamps, and conversations that seem to linger after no one is present. Faded wine-coloured wingback chairs face each other in pairs under fringed lamps turned low. The heavy curtains are never opened. Voices murmur at the edge of hearing, and the cushions keep the shape of whoever sat there last.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/e43423b9-6631-4c54-bee4-3472cc12a23e.png"
-          }
-        },
-        "name": "Parlor of Whispers"
+        ]
       }
     }
   }

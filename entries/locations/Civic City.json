@@ -3,18 +3,53 @@
     "id": "Civic City",
     "components": {
       "Location": {
-        "x": 29,
-        "y": -23,
-        "name": "Civic City",
-        "radius": 1,
-        "region": "Central United States Hero Belt",
-        "factions": [
-          "Justice Society of America"
-        ],
-        "basicInfo": "A legacy-minded American city of civic monuments, museums, old neighborhoods, and historical pride shaped by earlier eras of organized heroism. Civic City feels older in spirit than many modern super-cities, with a strong attachment to institutions, memory, and the idea that public virtue should look visible and durable.\n\n## LAYOUT\nA legacy-minded American city of monuments, museums, and old neighborhoods laid out around a civic core. The architecture is proud and the maintenance budget is not. Historical pride is a functioning civic force.\n\n## WHO IS HERE\nLongtime residents, municipal staff, museum and historical society people, and a population that takes the city's past seriously. Legacy hero history is local heritage here rather than trivia.\n\n## ACCESS\nFully open. Historical collections and civic archives require staff sponsorship, which is freely given to anyone who seems respectful.\n\n## WHAT YOU CAN DO HERE\nResearch legacy hero history from primary sources. Find a monument that commemorates something inaccurately. Work with a historical society that knows more than any agency. Inherit a legacy and discover what the city expects of it.",
+        "entryAreaId": "Civic Plaza",
+        "parentRegion": "Central United States Hero Belt"
+      },
+      "Order": {
+        "order": 45
+      },
+      "Transform": {
+        "position": {
+          "x": 29,
+          "y": -23
+        }
+      },
+      "Name": {
+        "name": "Civic City"
+      },
+      "Description": {
+        "text": "A legacy-minded American city of civic monuments, museums, old neighborhoods, and historical pride shaped by earlier eras of organized heroism. Civic City feels older in spirit than many modern super-cities, with a strong attachment to institutions, memory, and the idea that public virtue should look visible and durable.\n\n## LAYOUT\nA legacy-minded American city of monuments, museums, and old neighborhoods laid out around a civic core. The architecture is proud and the maintenance budget is not. Historical pride is a functioning civic force.\n\n## WHO IS HERE\nLongtime residents, municipal staff, museum and historical society people, and a population that takes the city's past seriously. Legacy hero history is local heritage here rather than trivia.\n\n## ACCESS\nFully open. Historical collections and civic archives require staff sponsorship, which is freely given to anyone who seems respectful.\n\n## WHAT YOU CAN DO HERE\nResearch legacy hero history from primary sources. Find a monument that commemorates something inaccurately. Work with a historical society that knows more than any agency. Inherit a legacy and discover what the city expects of it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nCivic City's strength is continuity, which can turn into rigidity. Some of those who defend its legacy are really defending their right to define it alone. The Justice Society keeps its institutional memory here.\n\n## SECRET\nThe Historical Society holds wartime JSA files that are still politically dangerous, including an operation that ended badly for civilians. The clue: a gap in the archive index for 1944.\n\n## PEOPLE\n- Legacy Museum Row: Mister Terrific (Michael Holt), helping the museum with a JSA exhibit.\n- University Green: Stargirl (Courtney Whitmore), student and active hero.\n\n## HOOKS\n- A monument unveiling on Civic Plaza is disrupted by someone claiming the honored hero was a fraud.\n\n## REGIONAL MAP PLACEMENT\nCivic City lies in Central United States Hero Belt, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nCivic City's strength is continuity, which can turn into rigidity. Some of those who defend its legacy are really defending their right to define it alone. The Justice Society keeps its institutional memory here.\n\n## SECRET\nThe Historical Society holds wartime JSA files that are still politically dangerous, including an operation that ended badly for civilians. The clue: a gap in the archive index for 1944.\n\n## PEOPLE\n- Legacy Museum Row: Mister Terrific (Michael Holt), helping the museum with a JSA exhibit.\n- University Green: Stargirl (Courtney Whitmore), student and active hero.\n\n## HOOKS\n- A monument unveiling on Civic Plaza is disrupted by someone claiming the honored hero was a fraud.\n\n## REGIONAL MAP PLACEMENT\nCivic City lies in Central United States Hero Belt, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/5de644b5-9546-4512-a912-9d530a5f252b.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 43
+      },
+      "VisualTags": {
+        "tags": [
           "civic monuments",
           "museum district",
           "brick main streets",
@@ -23,36 +58,15 @@
           "old american towers",
           "public statuary",
           "legacy city atmosphere"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 43
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/5de644b5-9546-4512-a912-9d530a5f252b.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Civic Plaza": true,
-          "River Terrace": true,
-          "Civic City Old Town Blocks": true,
-          "University Green": true,
-          "Legacy Museum Row": true,
-          "Historical Society": true
-        }
+        ]
       },
-      "Order": {
-        "order": 45
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Justice Society of America"
+        ]
       }
     }
   }

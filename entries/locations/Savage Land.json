@@ -3,16 +3,53 @@
     "id": "Savage Land",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Savage Land",
-        "radius": 1,
-        "region": "Savage Land Antarctic Basin",
-        "factions": [],
-        "basicInfo": "A hidden Antarctic basin where steaming jungle, colossal ferns, volcanic cliffs, broad rivers, prehistoric animals, ruined temples, and mist-covered mountains survive beneath a sealed climate system. Tropical light and humid color end abruptly at icebound access corridors, making the region feel physically impossible and dangerously self-contained.\n\n## LAYOUT\nA geothermal basin ringed by ice walls, jungle over river systems, prehistoric megafauna, and technology of unknown origin maintaining the entire arrangement.\n\n## WHO IS HERE\nIndigenous human cultures with territory and treaties, mutate populations, poachers and corporate survey teams, and the fauna, which are a persistent condition rather than an encounter.\n\n## ACCESS\nThrough the ice ring, over it, or by routes the local cultures use. Departure is harder than arrival.\n\n## WHAT YOU CAN DO HERE\nNegotiate with sovereign peoples. Find the maintaining technology. Survive predation as a constant. Interrupt an extraction operation dressed as research.",
+        "entryAreaId": "Steam Marsh",
+        "parentRegion": "Savage Land Antarctic Basin"
+      },
+      "Order": {
+        "order": 85
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Savage Land"
+      },
+      "Description": {
+        "text": "A hidden Antarctic basin where steaming jungle, colossal ferns, volcanic cliffs, broad rivers, prehistoric animals, ruined temples, and mist-covered mountains survive beneath a sealed climate system. Tropical light and humid color end abruptly at icebound access corridors, making the region feel physically impossible and dangerously self-contained.\n\n## LAYOUT\nA geothermal basin ringed by ice walls, jungle over river systems, prehistoric megafauna, and technology of unknown origin maintaining the entire arrangement.\n\n## WHO IS HERE\nIndigenous human cultures with territory and treaties, mutate populations, poachers and corporate survey teams, and the fauna, which are a persistent condition rather than an encounter.\n\n## ACCESS\nThrough the ice ring, over it, or by routes the local cultures use. Departure is harder than arrival.\n\n## WHAT YOU CAN DO HERE\nNegotiate with sovereign peoples. Find the maintaining technology. Survive predation as a constant. Interrupt an extraction operation dressed as research."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe basin's warm center is shrinking: ice is creeping in at the Ice Rift Edge, pushing herds and predators toward inhabited ground. The council of elders at the Tribal Clearing blames outsiders and is mostly right. A Roxxon survey camp on the Stone Plateau calls itself a climate study and is drilling toward the vents.\n\n## SECRET\nOne machine housing in the Ancient Ruin Fields has been opened and a component removed with modern tools. The cold began the season it happened, and the camp's warm \"ice core\" crates are part of the trail.\n\n## PEOPLE\n- Tribal Clearing: elders, hunters, and river traders who speak for their villages.\n- Steam Marsh: mutate settlements, wary of everyone.\n- Stone Plateau: Roxxon contractors, a camp doctor, a driller who wants out.\n- Ice Rift Edge: poachers waiting on a supply flight.\n\n## HOOKS\n- A herd tramples a village garden, and the elders ask an outsider to find who broke the machine.\n- A juvenile megafauna is caged at the Ice Rift Edge, waiting for a buyer.\n\n## REGIONAL MAP PLACEMENT\nSavage Land lies in Savage Land Antarctic Basin, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe basin's warm center is shrinking: ice is creeping in at the Ice Rift Edge, pushing herds and predators toward inhabited ground. The council of elders at the Tribal Clearing blames outsiders and is mostly right. A Roxxon survey camp on the Stone Plateau calls itself a climate study and is drilling toward the vents.\n\n## SECRET\nOne machine housing in the Ancient Ruin Fields has been opened and a component removed with modern tools. The cold began the season it happened, and the camp's warm \"ice core\" crates are part of the trail.\n\n## PEOPLE\n- Tribal Clearing: elders, hunters, and river traders who speak for their villages.\n- Steam Marsh: mutate settlements, wary of everyone.\n- Stone Plateau: Roxxon contractors, a camp doctor, a driller who wants out.\n- Ice Rift Edge: poachers waiting on a supply flight.\n\n## HOOKS\n- A herd tramples a village garden, and the elders ask an outsider to find who broke the machine.\n- A juvenile megafauna is caged at the Ice Rift Edge, waiting for a buyer.\n\n## REGIONAL MAP PLACEMENT\nSavage Land lies in Savage Land Antarctic Basin, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/fc0ccbfb-a904-4697-97b4-ab7d8cb6ff7b.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 32
+      },
+      "VisualTags": {
+        "tags": [
           "prehistoric jungle",
           "steam vents",
           "stone ruins",
@@ -21,36 +58,10 @@
           "dinosaur trails",
           "tribal fires",
           "hidden valley atmosphere"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 32
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/fc0ccbfb-a904-4697-97b4-ab7d8cb6ff7b.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Steam Marsh": true,
-          "Jungle Basin": true,
-          "Ice Rift Edge": true,
-          "Stone Plateau": true,
-          "Tribal Clearing": true,
-          "Ancient Ruin Fields": true
-        }
+        ]
       },
-      "Order": {
-        "order": 85
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

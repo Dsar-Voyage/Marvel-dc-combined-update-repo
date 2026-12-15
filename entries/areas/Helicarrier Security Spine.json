@@ -3,25 +3,33 @@
     "id": "Helicarrier Security Spine",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Helicarrier"
+      },
+      "Name": {
+        "name": "Helicarrier Security Spine"
+      },
+      "Description": {
+        "text": "A hardened internal corridor of checkpoints, emergency response teams, weapons lockers and rapid lockdown access. A narrow steel passage runs the length of the carrier, lit white and broken every fifty meters by a blast door. Response teams sit ready beside open lockers. Boots ring on the grating at every shift change."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/c93914b3-0676-45dd-8ee0-f05f9ade00e5.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Flight Deck",
           "Hangar Grid",
           "Helicarrier Detention Cells"
-        ],
-        "description": "A hardened internal corridor of checkpoints, emergency response teams, weapons lockers and rapid lockdown access. A narrow steel passage runs the length of the carrier, lit white and broken every fifty meters by a blast door. Response teams sit ready beside open lockers. Boots ring on the grating at every shift change.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c93914b3-0676-45dd-8ee0-f05f9ade00e5.png"
-          }
-        },
-        "name": "Helicarrier Security Spine"
+        ]
       }
     }
   }

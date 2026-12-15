@@ -3,20 +3,53 @@
     "id": "Arkham Asylum",
     "components": {
       "Location": {
-        "x": -18,
-        "y": 6,
-        "name": "Arkham Asylum",
-        "radius": 1,
-        "region": "North Gotham and Arkham Island",
-        "factions": [
-          "Black Mask Syndicate",
-          "Penguin Crime Network",
-          "Intergang"
-        ],
-        "basicInfo": "A notorious psychiatric institution on the outskirts of Gotham, infamous for unstable inmates, compromised treatment ethics, catastrophic breaches, and the uneasy overlap of medicine, spectacle, and horror. Arkham looks like a decaying Gothic hospital clinging to legitimacy, but inside it functions as a revolving threshold between containment and collapse.\n\n## LAYOUT\nAn institution built in stages across a century, with the seams visible. Treatment wings, secure wings, administrative blocks, and older sections that are sealed rather than repurposed. The building's layout is not fully documented and staff learn it by working here.\n\n## WHO IS HERE\nClinicians of widely varying ethics, orderlies who are underpaid and outmatched, administrators managing a reputation, and inmates whose treatment and containment have never been successfully separated.\n\n## ACCESS\nLegal, clinical, and family visits by appointment. Everything else requires credentials that Arkham is bad at checking. The security has failed repeatedly and the failures are institutional rather than accidental.\n\n## WHAT YOU CAN DO HERE\nInterview an inmate. Access records that show a pattern of releases. Find the sealed section. Watch a breach begin and understand that the schedule was predictable. Be admitted, which is easier than being released.",
+        "entryAreaId": "Front Reception",
+        "parentRegion": "North Gotham and Arkham Island"
+      },
+      "Order": {
+        "order": 113
+      },
+      "Transform": {
+        "position": {
+          "x": -18,
+          "y": 6
+        }
+      },
+      "Name": {
+        "name": "Arkham Asylum"
+      },
+      "Description": {
+        "text": "A notorious psychiatric institution on the outskirts of Gotham, infamous for unstable inmates, compromised treatment ethics, catastrophic breaches, and the uneasy overlap of medicine, spectacle, and horror. Arkham looks like a decaying Gothic hospital clinging to legitimacy, but inside it functions as a revolving threshold between containment and collapse.\n\n## LAYOUT\nAn institution built in stages across a century, with the seams visible. Treatment wings, secure wings, administrative blocks, and older sections that are sealed rather than repurposed. The building's layout is not fully documented and staff learn it by working here.\n\n## WHO IS HERE\nClinicians of widely varying ethics, orderlies who are underpaid and outmatched, administrators managing a reputation, and inmates whose treatment and containment have never been successfully separated.\n\n## ACCESS\nLegal, clinical, and family visits by appointment. Everything else requires credentials that Arkham is bad at checking. The security has failed repeatedly and the failures are institutional rather than accidental.\n\n## WHAT YOU CAN DO HERE\nInterview an inmate. Access records that show a pattern of releases. Find the sealed section. Watch a breach begin and understand that the schedule was predictable. Be admitted, which is easier than being released."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nArkham turns pathology, spectacle and bureaucracy into one self-perpetuating system. Hugo Strange runs the Administration Hall and treats patients as experiments. Releases follow a schedule that suits donors, not doctors.\n\n## SECRET\nThe Arkham Archive Basement holds release orders signed by Hugo Strange that line up with donations from Court of Owls family trusts. The clue: three discharges in the same week, each followed by a gift to the asylum foundation.\n\n## PEOPLE\n- Administration Hall: Hugo Strange and administrators protecting the asylum's reputation.\n- Patient Ward A and B, Isolation Block: overworked orderlies, inmates who know the building better than the staff.\n- Front Reception: intake nurses during Arkham Night Intake.\n\n## CUSTODY\nPatients run the wards as much as staff do: some orderlies are bought, some are scared, and favors trade for medication, phone time and information. Escape is common but makes a patient a fugitive hunted by the GCPD. Legal release runs through review boards and lawyers and takes months. A contract deal comes from A.R.G.U.S. or Hugo Strange's research. An outside break is bought by a crime boss and comes with a debt.\n\n## REGIONAL MAP PLACEMENT\nArkham Asylum lies in North Gotham and Arkham Island, on the map of Greater Gotham.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nArkham turns pathology, spectacle and bureaucracy into one self-perpetuating system. Hugo Strange runs the Administration Hall and treats patients as experiments. Releases follow a schedule that suits donors, not doctors.\n\n## SECRET\nThe Arkham Archive Basement holds release orders signed by Hugo Strange that line up with donations from Court of Owls family trusts. The clue: three discharges in the same week, each followed by a gift to the asylum foundation.\n\n## PEOPLE\n- Administration Hall: Hugo Strange and administrators protecting the asylum's reputation.\n- Patient Ward A and B, Isolation Block: overworked orderlies, inmates who know the building better than the staff.\n- Front Reception: intake nurses during Arkham Night Intake.\n\n## CUSTODY\nPatients run the wards as much as staff do: some orderlies are bought, some are scared, and favors trade for medication, phone time and information. Escape is common but makes a patient a fugitive hunted by the GCPD. Legal release runs through review boards and lawyers and takes months. A contract deal comes from A.R.G.U.S. or Hugo Strange's research. An outside break is bought by a crime boss and comes with a debt.\n\n## REGIONAL MAP PLACEMENT\nArkham Asylum lies in North Gotham and Arkham Island, on the map of Greater Gotham."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/836693ae-21e4-4bc7-a57b-3f5ef3eddc66.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 38
+      },
+      "VisualTags": {
+        "tags": [
           "gothic asylum facade",
           "storm-lit windows",
           "reinforced wards",
@@ -25,38 +58,17 @@
           "institutional gloom",
           "iron gates",
           "basement archives"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 38
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/836693ae-21e4-4bc7-a57b-3f5ef3eddc66.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Front Reception": true,
-          "Therapy Wing": true,
-          "Patient Ward A": true,
-          "Patient Ward B": true,
-          "Isolation Block": true,
-          "Arkham Archive Basement": true,
-          "Security Corridor": true,
-          "Administration Hall": true
-        }
+        ]
       },
-      "Order": {
-        "order": 113
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Intergang",
+          "Black Mask Syndicate",
+          "Penguin Crime Network"
+        ]
       }
     }
   }

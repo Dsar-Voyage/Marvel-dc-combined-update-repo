@@ -3,24 +3,32 @@
     "id": "Sector Assembly",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Great Hall of Sectors"
+      },
+      "Name": {
+        "name": "Sector Assembly"
+      },
+      "Description": {
+        "text": "Where representatives of Guardian-overseen space convene. Attendance is expected and the Guardians rarely attend themselves. Tiered benches rise under a pale green dome around a speaking floor, each delegation beneath its own numbered marker. Translators murmur in dozens of languages at once. The highest row of seats stays empty and is never reassigned."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/afd41bb7-5a45-4ef2-a58e-fd8fc841255d.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Grievance Floor",
           "Delegate Lounge"
-        ],
-        "description": "Where representatives of Guardian-overseen space convene. Attendance is expected and the Guardians rarely attend themselves. Tiered benches rise under a pale green dome around a speaking floor, each delegation beneath its own numbered marker. Translators murmur in dozens of languages at once. The highest row of seats stays empty and is never reassigned.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/afd41bb7-5a45-4ef2-a58e-fd8fc841255d.png"
-          }
-        },
-        "name": "Sector Assembly"
+        ]
       }
     }
   }

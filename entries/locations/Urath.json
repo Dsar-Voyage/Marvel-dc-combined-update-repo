@@ -3,42 +3,54 @@
     "id": "Urath",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Urath",
-        "radius": 12,
-        "region": "Urath System",
-        "factions": [
-          "Coalition of Planets"
-        ],
-        "basicInfo": "An independent inhabited world organized around a civic ring of assessment halls and an open champion arena. Recovery wards, sponsor boxes, and a visitor concourse built for offworld observers surround the evaluation grounds. Weather is managed lightly. An orbital beacon announces the system's terms before an approaching ship is close enough to argue with them, and the whole planet is arranged so that what happens in the arena is visible.\n\n## LAYOUT\nA civic ring of assessment halls, an open champion arena, evaluation grounds, recovery hall, visitor concourse, and an orbital beacon announcing terms before a ship can argue.\n\n## WHO IS HERE\nEvaluators, sponsors, medical staff, competing champions from a dozen worlds, and a civilian population that follows the evaluations closely.\n\n## ACCESS\nPublished approach lanes, politely enforced. Arriving incorrectly becomes part of the permanent record.\n\n## WHAT YOU CAN DO HERE\nCompete and be recorded. Accept or refuse a sponsor and live with either. Recover in the only room without an audience. Discover your result has preceded you offworld.",
-        "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nUrath's champion evaluations are a real institution with legal weight, not a tournament. Results are recorded, sent to the Coalition, and follow a competitor out of the system permanently. Sponsorship is the political layer: backers attach to promising candidates early, and a sponsored champion owes appearances, alignment, and discretion. Refusing a sponsor is possible and closes doors that do not reopen. Arriving incorrectly is met with escort rather than fire, and the incident is added to the record.\n\n## SECRET\nA Urath Civic Ring records clerk copies every result before transmission and is paid through a sponsor house with no champions. The copies go to a courier registered at the Orbital Beacon to no world, and several top-scoring champions have vanished within a year.\n\n## PEOPLE\nUrath Civic Ring: assessors and archive clerks. Evaluation Grounds: an evaluator who quietly lowers the scores of the strongest candidates to protect them. Champion Arena: competing champions from a dozen worlds. Recovery Hall: medical staff, and the only room without an audience. Visitor Concourse: sponsors and Coalition liaisons.\n\n## HOOKS\n- A nurse in Recovery Hall holds a message from a vanished champion.\n- A sponsor's contract includes a clause allowing it to transfer the champion's obligations to an unnamed party.\n\n## REGIONAL MAP PLACEMENT\nUrath lies in Urath System, on the star map of the Cosmos.",
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/40406c41-daf4-43ff-8395-7d84f3ca3274.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Urath Civic Ring": true,
-          "Recovery Hall": true,
-          "Champion Arena": true,
-          "Orbital Beacon": true,
-          "Visitor Concourse": true,
-          "Evaluation Grounds": true
-        }
+        "entryAreaId": "Urath Civic Ring",
+        "parentRegion": "Urath System"
       },
       "Order": {
         "order": 3
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Urath"
+      },
+      "Description": {
+        "text": "An independent inhabited world organized around a civic ring of assessment halls and an open champion arena. Recovery wards, sponsor boxes, and a visitor concourse built for offworld observers surround the evaluation grounds. Weather is managed lightly. An orbital beacon announces the system's terms before an approaching ship is close enough to argue with them, and the whole planet is arranged so that what happens in the arena is visible.\n\n## LAYOUT\nA civic ring of assessment halls, an open champion arena, evaluation grounds, recovery hall, visitor concourse, and an orbital beacon announcing terms before a ship can argue.\n\n## WHO IS HERE\nEvaluators, sponsors, medical staff, competing champions from a dozen worlds, and a civilian population that follows the evaluations closely.\n\n## ACCESS\nPublished approach lanes, politely enforced. Arriving incorrectly becomes part of the permanent record.\n\n## WHAT YOU CAN DO HERE\nCompete and be recorded. Accept or refuse a sponsor and live with either. Recover in the only room without an audience. Discover your result has preceded you offworld."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nUrath's champion evaluations are a real institution with legal weight, not a tournament. Results are recorded, sent to the Coalition, and follow a competitor out of the system permanently. Sponsorship is the political layer: backers attach to promising candidates early, and a sponsored champion owes appearances, alignment, and discretion. Refusing a sponsor is possible and closes doors that do not reopen. Arriving incorrectly is met with escort rather than fire, and the incident is added to the record.\n\n## SECRET\nA Urath Civic Ring records clerk copies every result before transmission and is paid through a sponsor house with no champions. The copies go to a courier registered at the Orbital Beacon to no world, and several top-scoring champions have vanished within a year.\n\n## PEOPLE\nUrath Civic Ring: assessors and archive clerks. Evaluation Grounds: an evaluator who quietly lowers the scores of the strongest candidates to protect them. Champion Arena: competing champions from a dozen worlds. Recovery Hall: medical staff, and the only room without an audience. Visitor Concourse: sponsors and Coalition liaisons.\n\n## HOOKS\n- A nurse in Recovery Hall holds a message from a vanished champion.\n- A sponsor's contract includes a clause allowing it to transfer the champion's obligations to an unnamed party.\n\n## REGIONAL MAP PLACEMENT\nUrath lies in Urath System, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/40406c41-daf4-43ff-8395-7d84f3ca3274.png"
+        }
+      },
+      "CircleCollider2D": {
+        "radius": 12
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Coalition of Planets"
+        ]
       }
     }
   }

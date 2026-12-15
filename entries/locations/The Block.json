@@ -3,18 +3,53 @@
     "id": "The Block",
     "components": {
       "Location": {
-        "x": -31,
-        "y": 3.6,
-        "name": "The Block",
-        "radius": 5,
-        "region": "Southern California Superhuman Coast",
-        "factions": [
-          "Global Defense Agency"
-        ],
-        "basicInfo": "A classified GDA containment complex buried miles beneath the Mojave Desert, reached through disguised service infrastructure and a hardened vertical descent. Sun-bleached rock and empty military roads conceal a colossal underground prison of steel, concrete, magnetic locks, observation galleries, independent power systems, and a central containment cage engineered for beings capable of surviving ordinary superhuman prisons.\n\n## LAYOUT\nA classified containment complex miles beneath the Mojave, reached through disguised surface access. Descent levels, containment spine, service core, and medical. Everything is buried, redundant, and designed on the assumption that depth is the primary defense.\n\n## WHO IS HERE\nGDA containment staff on long rotations, medical personnel, and detainees held under authority that is administrative rather than judicial. Staff are compartmentalized and most do not know the full roster.\n\n## ACCESS\nGDA clearance and escorted descent. The surface access is disguised and monitored. There is no route out that does not pass the full descent.\n\n## WHAT YOU CAN DO HERE\nInterview or extract a detainee. Access records of who was placed here and by what process. Discover someone held without charge. Be inside during a containment failure at the bottom of a very long shaft.",
+        "entryAreaId": "Outer Security Ring",
+        "parentRegion": "Southern California Superhuman Coast"
+      },
+      "Order": {
+        "order": 43
+      },
+      "Transform": {
+        "position": {
+          "x": -31,
+          "y": 3.6
+        }
+      },
+      "Name": {
+        "name": "The Block"
+      },
+      "Description": {
+        "text": "A classified GDA containment complex buried miles beneath the Mojave Desert, reached through disguised service infrastructure and a hardened vertical descent. Sun-bleached rock and empty military roads conceal a colossal underground prison of steel, concrete, magnetic locks, observation galleries, independent power systems, and a central containment cage engineered for beings capable of surviving ordinary superhuman prisons.\n\n## LAYOUT\nA classified containment complex miles beneath the Mojave, reached through disguised surface access. Descent levels, containment spine, service core, and medical. Everything is buried, redundant, and designed on the assumption that depth is the primary defense.\n\n## WHO IS HERE\nGDA containment staff on long rotations, medical personnel, and detainees held under authority that is administrative rather than judicial. Staff are compartmentalized and most do not know the full roster.\n\n## ACCESS\nGDA clearance and escorted descent. The surface access is disguised and monitored. There is no route out that does not pass the full descent.\n\n## WHAT YOU CAN DO HERE\nInterview or extract a detainee. Access records of who was placed here and by what process. Discover someone held without charge. Be inside during a containment failure at the bottom of a very long shaft."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Block holds detainees the GDA judges too strong for any ordinary superhuman prison. Its depth and mass make rescue almost impossible, and they also turn a power failure, sabotage or a structural breach into a disaster with no ordinary evacuation route: the Descent Elevator is the only way up, and the Desert Access Shaft is sealed from the Outer Security Ring.\n\n## SECRET\nThe Main Containment Cage is kept powered and empty, rated for a Viltrumite. Cecil Stedman built it expecting one to need holding, not hoping. The clue is a Power Core maintenance schedule booked years ahead.\n\n## CUSTODY\nDetainees are held by administrative order, not sentence; there is no yard and no trial date. Guards on long rotations are mostly straight, a few are afraid, and none know the full roster. Ways out: escape means beating the cage and the climb with help inside (fugitive for good); legal release needs a lawyer who can learn the detainee exists (rare and slow); a GDA contract trades freedom for service with a handler; an outside break means someone powerful spent a great deal, and will collect.\n\n## HOOKS\n- The Observation Deck crew notices a detainee has stopped breathing on schedule.\n\n## REGIONAL MAP PLACEMENT\nThe Block lies in Southern California Superhuman Coast, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Block holds detainees the GDA judges too strong for any ordinary superhuman prison. Its depth and mass make rescue almost impossible, and they also turn a power failure, sabotage or a structural breach into a disaster with no ordinary evacuation route: the Descent Elevator is the only way up, and the Desert Access Shaft is sealed from the Outer Security Ring.\n\n## SECRET\nThe Main Containment Cage is kept powered and empty, rated for a Viltrumite. Cecil Stedman built it expecting one to need holding, not hoping. The clue is a Power Core maintenance schedule booked years ahead.\n\n## CUSTODY\nDetainees are held by administrative order, not sentence; there is no yard and no trial date. Guards on long rotations are mostly straight, a few are afraid, and none know the full roster. Ways out: escape means beating the cage and the climb with help inside (fugitive for good); legal release needs a lawyer who can learn the detainee exists (rare and slow); a GDA contract trades freedom for service with a handler; an outside break means someone powerful spent a great deal, and will collect.\n\n## HOOKS\n- The Observation Deck crew notices a detainee has stopped breathing on schedule.\n\n## REGIONAL MAP PLACEMENT\nThe Block lies in Southern California Superhuman Coast, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/86596f0e-0b34-432a-963f-7855f330bd63.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 38
+      },
+      "VisualTags": {
+        "tags": [
           "Mojave Desert surface",
           "disguised military access",
           "deep vertical elevator",
@@ -23,37 +58,15 @@
           "underground observation deck",
           "independent reactor power",
           "catastrophic detainee prison"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 38
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/86596f0e-0b34-432a-963f-7855f330bd63.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Outer Security Ring": true,
-          "Power Core": true,
-          "Descent Elevator": true,
-          "Observation Deck": true,
-          "Desert Access Shaft": true,
-          "Main Containment Cage": true,
-          "Emergency Lockdown Corridor": true
-        }
+        ]
       },
-      "Order": {
-        "order": 43
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Global Defense Agency"
+        ]
       }
     }
   }

@@ -3,18 +3,53 @@
     "id": "Weapon Forges of Qward",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Weapon Forges of Qward",
-        "radius": 1,
-        "region": "Weaponers' Forges",
-        "factions": [
-          "Sinestro Corps"
-        ],
-        "basicInfo": "A nightmarish production complex where anti-matter technologies and fear-fueled armaments are built in relentless volume. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Arrival Yard, Forge Line, Command Platform, Slag Works.\n\n## LAYOUT\nBlack furnaces consuming what they are fed entirely, plasma draw channels with posted exposure limits, a proving void facing the anti-matter waste, and armorer gantries finishing pieces for the Corps.\n\n## WHO IS HERE\nQwardian smiths who measure success by what fails to survive the process, and clients waiting on orders.\n\n## ACCESS\nCommission or infiltration. Exposure limits are honest and enforced by physics.\n\n## WHAT YOU CAN DO HERE\nHave something forged that should not exist. Sabotage a production run. Test in the proving void. Learn that the Weaponers sell to anyone, which makes them everyone's supplier and nobody's ally.",
+        "entryAreaId": "Black Furnaces",
+        "parentRegion": "Weaponers' Forges"
+      },
+      "Order": {
+        "order": 215
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Weapon Forges of Qward"
+      },
+      "Description": {
+        "text": "A nightmarish production complex where anti-matter technologies and fear-fueled armaments are built in relentless volume. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Arrival Yard, Forge Line, Command Platform, Slag Works.\n\n## LAYOUT\nBlack furnaces consuming what they are fed entirely, plasma draw channels with posted exposure limits, a proving void facing the anti-matter waste, and armorer gantries finishing pieces for the Corps.\n\n## WHO IS HERE\nQwardian smiths who measure success by what fails to survive the process, and clients waiting on orders.\n\n## ACCESS\nCommission or infiltration. Exposure limits are honest and enforced by physics.\n\n## WHAT YOU CAN DO HERE\nHave something forged that should not exist. Sabotage a production run. Test in the proving void. Learn that the Weaponers sell to anyone, which makes them everyone's supplier and nobody's ally."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe forges are running conscript shifts back to back to fill the Sinestro Corps order. Weaponers measure a piece by what fails to survive it. The Proving Void has been in constant use.\n\n## SECRET\nThe Design Vault holds sheets for a weapon meant to crack a power battery, filed under a buyer's mark that is not Sinestro's. Lantern Low has seen them and is waiting to learn who will pay most to know.\n\n## PEOPLE\n- Black Furnaces: Murr the Melting Man, who handles feed stock nobody else can touch.\n- Plasma Draw: Slushh and Tekik, overseeing the draw lines.\n- Armorer Gantries: Lantern Low, finishing pieces for the Corps and listening to everything.\n- Conscript Pens: laborers from occupied worlds, counting days.\n\n## HOOKS\n- A terrified conscript offers the production schedule for a way off Qward.\n- A production run fails in the Proving Void, and someone will be blamed in front of everyone.\n\n## REGIONAL MAP PLACEMENT\nWeapon Forges of Qward lies in Weaponers' Forges, on the map of Qward.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe forges are running conscript shifts back to back to fill the Sinestro Corps order. Weaponers measure a piece by what fails to survive it. The Proving Void has been in constant use.\n\n## SECRET\nThe Design Vault holds sheets for a weapon meant to crack a power battery, filed under a buyer's mark that is not Sinestro's. Lantern Low has seen them and is waiting to learn who will pay most to know.\n\n## PEOPLE\n- Black Furnaces: Murr the Melting Man, who handles feed stock nobody else can touch.\n- Plasma Draw: Slushh and Tekik, overseeing the draw lines.\n- Armorer Gantries: Lantern Low, finishing pieces for the Corps and listening to everything.\n- Conscript Pens: laborers from occupied worlds, counting days.\n\n## HOOKS\n- A terrified conscript offers the production schedule for a way off Qward.\n- A production run fails in the Proving Void, and someone will be blamed in front of everyone.\n\n## REGIONAL MAP PLACEMENT\nWeapon Forges of Qward lies in Weaponers' Forges, on the map of Qward."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/36366799-6ee5-4c9f-9133-c5e2a38511bc.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 6,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "black furnaces",
           "yellow plasma",
           "industrial void",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 6,
-          "max": 40
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/36366799-6ee5-4c9f-9133-c5e2a38511bc.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Black Furnaces": true,
-          "Plasma Draw": true,
-          "Proving Void": true,
-          "Armorer Gantries": true,
-          "Design Vault": true,
-          "Conscript Pens": true
-        }
+        ]
       },
-      "Order": {
-        "order": 215
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Sinestro Corps"
+        ]
       }
     }
   }

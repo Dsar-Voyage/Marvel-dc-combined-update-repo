@@ -3,19 +3,53 @@
     "id": "Project P.E.G.A.S.U.S. — Adirondack Facility",
     "components": {
       "Location": {
-        "x": 30,
-        "y": 9,
-        "name": "Project P.E.G.A.S.U.S. — Adirondack Facility",
-        "radius": 1,
-        "region": "New England and Northeastern Academies",
-        "factions": [
-          "S.H.I.E.L.D.",
-          "A.I.M."
-        ],
-        "basicInfo": "A heavily secured federal-energy research and containment installation built to study, isolate, and exploit dangerous power sources, alien artifacts, and unstable technologies. P.E.G.A.S.U.S. is less a normal laboratory than a national risk-management engine, where scientific ambition and strategic fear are fused into one permanent emergency. P.E.G.A.S.U.S. is defined by its federal containment facility, reactor chambers, reinforced vaults, and armored checkpoints, giving the place a contained silhouette that stands out immediately against its surroundings.\n\n## LAYOUT\nA federal energy research and containment installation set deep in forest — research levels, containment chambers rated for exotic phenomena, and a surface presence that looks like a utility site. Power draw is the facility's least concealable feature.\n\n## WHO IS HERE\nFederal researchers, containment engineers, security cleared for the specific subjects held, and administrators managing an installation whose contents outrank its oversight.\n\n## ACCESS\nHigh clearance and escort. Nothing here is publicly acknowledged in detail. The forest is the outer perimeter and is monitored.\n\n## WHAT YOU CAN DO HERE\nAccess research on energy phenomena nobody else studies. Find something contained that should have been destroyed or released. Recover a subject. Trigger a containment event and discover the facility's protocols are genuinely good and insufficient.",
+        "entryAreaId": "Outer Checkpoint",
+        "parentRegion": "New England and Northeastern Academies"
+      },
+      "Order": {
+        "order": 249
+      },
+      "Transform": {
+        "position": {
+          "x": 30,
+          "y": 9
+        }
+      },
+      "Name": {
+        "name": "Project P.E.G.A.S.U.S. — Adirondack Facility"
+      },
+      "Description": {
+        "text": "A heavily secured federal-energy research and containment installation built to study, isolate, and exploit dangerous power sources, alien artifacts, and unstable technologies. P.E.G.A.S.U.S. is less a normal laboratory than a national risk-management engine, where scientific ambition and strategic fear are fused into one permanent emergency. P.E.G.A.S.U.S. is defined by its federal containment facility, reactor chambers, reinforced vaults, and armored checkpoints, giving the place a contained silhouette that stands out immediately against its surroundings.\n\n## LAYOUT\nA federal energy research and containment installation set deep in forest — research levels, containment chambers rated for exotic phenomena, and a surface presence that looks like a utility site. Power draw is the facility's least concealable feature.\n\n## WHO IS HERE\nFederal researchers, containment engineers, security cleared for the specific subjects held, and administrators managing an installation whose contents outrank its oversight.\n\n## ACCESS\nHigh clearance and escort. Nothing here is publicly acknowledged in detail. The forest is the outer perimeter and is monitored.\n\n## WHAT YOU CAN DO HERE\nAccess research on energy phenomena nobody else studies. Find something contained that should have been destroyed or released. Recover a subject. Trigger a containment event and discover the facility's protocols are genuinely good and insufficient."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nP.E.G.A.S.U.S. exists because powerful institutions dislike unknown energy sources outside a filing system, and its history shows filing is not control. S.H.I.E.L.D. holds security; a federal arms-research board, A.R.M.O.R., holds the research budget; the two disagree about what may be tested.\n\n## SECRET\nThe Deep Vault holds a Cosmic Cube fragment logged as inert, and it is warming. An A.I.M. sleeper on the Energy Lab Block has been feeding it power in small, scheduled draws. The clue is a power draw on the facility meter that rises every Tuesday night by the same amount.\n\n## PEOPLE\nFederal researchers in the Energy Lab Block, containment engineers on the Pegasus Containment Ring, Outer Checkpoint guards who watch the forest, and administrators in the Command Core.\n\n## HOOKS\n- A Pegasus Transit Yard delivery driver notices a crate going in that is heavier than its manifest.\n\n## REGIONAL MAP PLACEMENT\nProject P.E.G.A.S.U.S. — Adirondack Facility lies in New England and Northeastern Academies, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nP.E.G.A.S.U.S. exists because powerful institutions dislike unknown energy sources outside a filing system, and its history shows filing is not control. S.H.I.E.L.D. holds security; a federal arms-research board, A.R.M.O.R., holds the research budget; the two disagree about what may be tested.\n\n## SECRET\nThe Deep Vault holds a Cosmic Cube fragment logged as inert, and it is warming. An A.I.M. sleeper on the Energy Lab Block has been feeding it power in small, scheduled draws. The clue is a power draw on the facility meter that rises every Tuesday night by the same amount.\n\n## PEOPLE\nFederal researchers in the Energy Lab Block, containment engineers on the Pegasus Containment Ring, Outer Checkpoint guards who watch the forest, and administrators in the Command Core.\n\n## HOOKS\n- A Pegasus Transit Yard delivery driver notices a crate going in that is heavier than its manifest.\n\n## REGIONAL MAP PLACEMENT\nProject P.E.G.A.S.U.S. — Adirondack Facility lies in New England and Northeastern Academies, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/25b12666-234c-4dd5-b52d-4964e1955292.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 41
+      },
+      "VisualTags": {
+        "tags": [
           "federal containment facility",
           "reactor chambers",
           "reinforced vaults",
@@ -24,36 +58,16 @@
           "hazmat transport yard",
           "sealed test cells",
           "brutalist security architecture"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 41
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/25b12666-234c-4dd5-b52d-4964e1955292.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Outer Checkpoint": true,
-          "Deep Vault": true,
-          "Command Core": true,
-          "Pegasus Transit Yard": true,
-          "Pegasus Containment Ring": true,
-          "Energy Lab Block": true
-        }
+        ]
       },
-      "Order": {
-        "order": 249
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "S.H.I.E.L.D.",
+          "A.I.M."
+        ]
       }
     }
   }

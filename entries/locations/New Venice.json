@@ -3,19 +3,53 @@
     "id": "New Venice",
     "components": {
       "Location": {
-        "x": 24.7,
-        "y": -14.4,
-        "name": "New Venice",
-        "radius": 1,
-        "region": "Caribbean Villain Archipelago",
-        "factions": [
-          "Atlantean Kingdom",
-          "Xebel"
-        ],
-        "basicInfo": "A partially submerged Florida coastal city of flooded canals, seawalls, stilted districts, marine salvage, and uneasy coexistence between surface adaptation and undersea influence. New Venice feels half-abandoned and half-reinvented, its beauty inseparable from the constant reminder that the sea has already taken more than the land intends to admit.\n\n## LAYOUT\nA partly submerged coastal city of flooded canals, seawalls, stilted districts, and marina infrastructure. Boats are the practical transport. Ground floors are abandoned throughout.\n\n## WHO IS HERE\nResidents who adapted rather than left, marina operators, salvage crews, and a criminal economy that suits waterborne logistics perfectly.\n\n## ACCESS\nOpen by boat. Road access is partial and unreliable. Local navigation knowledge is genuinely necessary.\n\n## WHAT YOU CAN DO HERE\nMove by water through a city that assumes it. Trace smuggling that uses the canals. Find something in a flooded ground floor. Use a city where the infrastructure itself is the concealment.",
+        "entryAreaId": "Canal Center",
+        "parentRegion": "Caribbean Villain Archipelago"
+      },
+      "Order": {
+        "order": 54
+      },
+      "Transform": {
+        "position": {
+          "x": 24.7,
+          "y": -14.4
+        }
+      },
+      "Name": {
+        "name": "New Venice"
+      },
+      "Description": {
+        "text": "A partially submerged Florida coastal city of flooded canals, seawalls, stilted districts, marine salvage, and uneasy coexistence between surface adaptation and undersea influence. New Venice feels half-abandoned and half-reinvented, its beauty inseparable from the constant reminder that the sea has already taken more than the land intends to admit.\n\n## LAYOUT\nA partly submerged coastal city of flooded canals, seawalls, stilted districts, and marina infrastructure. Boats are the practical transport. Ground floors are abandoned throughout.\n\n## WHO IS HERE\nResidents who adapted rather than left, marina operators, salvage crews, and a criminal economy that suits waterborne logistics perfectly.\n\n## ACCESS\nOpen by boat. Road access is partial and unreliable. Local navigation knowledge is genuinely necessary.\n\n## WHAT YOU CAN DO HERE\nMove by water through a city that assumes it. Trace smuggling that uses the canals. Find something in a flooded ground floor. Use a city where the infrastructure itself is the concealment."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nNew Venice survives by accepting what drier cities deny, and that acceptance leaves it exposed to anyone who treats the sea's advance as leverage. The flooded ground floors are the city's warehouses, hideouts and graves. Atlantean patrols come up the outer canals at dusk; the city tolerates them because they are the only ones who chase smugglers underwater.\n\n## SECRET\nThe Sunken Quarter is Hydra's mainland transfer point. Several flooded ground floors there have new steel doors under the waterline, and their hinges are cleaner than anything else in the district.\n\n## PEOPLE\n- Market Piers: salvage crews, fish sellers, a harbor master who logs every hull for whoever pays.\n- Canal Center and Harbor Towers: water-taxi pilots, stilted-block residents, a parish volunteer on the Old Basilica Steps who runs the flood shelter.\n- Sea Wall District: maintenance crews who know which sections are failing.\n\n## HOOKS\n- A salvage crew has hauled up a crate with a Hydra serial and does not know who to sell it to.\n- A section of the sea wall is failing, and somebody has paid the crew not to report it.\n\n## REGIONAL MAP PLACEMENT\nNew Venice lies in Caribbean Villain Archipelago, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nNew Venice survives by accepting what drier cities deny, and that acceptance leaves it exposed to anyone who treats the sea's advance as leverage. The flooded ground floors are the city's warehouses, hideouts and graves. Atlantean patrols come up the outer canals at dusk; the city tolerates them because they are the only ones who chase smugglers underwater.\n\n## SECRET\nThe Sunken Quarter is Hydra's mainland transfer point. Several flooded ground floors there have new steel doors under the waterline, and their hinges are cleaner than anything else in the district.\n\n## PEOPLE\n- Market Piers: salvage crews, fish sellers, a harbor master who logs every hull for whoever pays.\n- Canal Center and Harbor Towers: water-taxi pilots, stilted-block residents, a parish volunteer on the Old Basilica Steps who runs the flood shelter.\n- Sea Wall District: maintenance crews who know which sections are failing.\n\n## HOOKS\n- A salvage crew has hauled up a crate with a Hydra serial and does not know who to sell it to.\n- A section of the sea wall is failing, and somebody has paid the crew not to report it.\n\n## REGIONAL MAP PLACEMENT\nNew Venice lies in Caribbean Villain Archipelago, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/7526e47a-1ed1-4bab-b955-7093c72bf815.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 54
+      },
+      "VisualTags": {
+        "tags": [
           "flooded canals",
           "sea walls",
           "stilted towers",
@@ -24,36 +58,16 @@
           "boat traffic",
           "storm-worn basilica",
           "tropical floodlight haze"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 54
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/7526e47a-1ed1-4bab-b955-7093c72bf815.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Canal Center": true,
-          "Market Piers": true,
-          "Harbor Towers": true,
-          "Sunken Quarter": true,
-          "Sea Wall District": true,
-          "Old Basilica Steps": true
-        }
+        ]
       },
-      "Order": {
-        "order": 54
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Atlantean Kingdom",
+          "Xebel"
+        ]
       }
     }
   }

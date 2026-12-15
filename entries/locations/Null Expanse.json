@@ -3,18 +3,53 @@
     "id": "Null Expanse",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Null Expanse",
-        "radius": 1,
-        "region": "pkeNItk5",
-        "factions": [
-          "Sons of Zod"
-        ],
-        "basicInfo": "A vast emptiness of drifting debris, spatial distortion, and the suffocating monotony of endless suspended exile. Its visible life is shaped by exile physics, unstable memory, broken routes, stranded prisoners, time distortion, and the problem of identity under isolation, especially around Entry Verge, Central Wilds, Relic Field, Boundary Ridge.\n\n## LAYOUT\nA silence verge where sound and signal fail, an open drift field of objects that arrived and never left, a dead relay still broadcasting on a loop, and a collapse ridge advancing slowly and never reversing.\n\n## WHO IS HERE\nAlmost nothing. Travelers turn back at the verge or stop being reachable.\n\n## ACCESS\nDeliberate navigation into a volume everyone else avoids.\n\n## WHAT YOU CAN DO HERE\nCross and lose contact. Investigate the dead relay and fail to date its abandonment. Salvage from the drift field. Watch the collapse ridge and understand it has never reversed.",
+        "entryAreaId": "Silence Verge",
+        "parentRegion": "pkeNItk5"
+      },
+      "Order": {
+        "order": 105
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Null Expanse"
+      },
+      "Description": {
+        "text": "A vast emptiness of drifting debris, spatial distortion, and the suffocating monotony of endless suspended exile. Its visible life is shaped by exile physics, unstable memory, broken routes, stranded prisoners, time distortion, and the problem of identity under isolation, especially around Entry Verge, Central Wilds, Relic Field, Boundary Ridge.\n\n## LAYOUT\nA silence verge where sound and signal fail, an open drift field of objects that arrived and never left, a dead relay still broadcasting on a loop, and a collapse ridge advancing slowly and never reversing.\n\n## WHO IS HERE\nAlmost nothing. Travelers turn back at the verge or stop being reachable.\n\n## ACCESS\nDeliberate navigation into a volume everyone else avoids.\n\n## WHAT YOU CAN DO HERE\nCross and lose contact. Investigate the dead relay and fail to date its abandonment. Salvage from the drift field. Watch the collapse ridge and understand it has never reversed."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Null Expanse is the empty part of the Zone where signal fails and travelers stop being reachable. The Sons of Zod avoid it. Dev-Em keeps to the Silence Verge, nominally loyal to Zod and in practice alone.\n\n## SECRET\nGalactus is present at the Silence Verge. Nobody in the Zone knows how he came to be here, and the Collapse Ridge has been advancing faster since he arrived.\n\n## PEOPLE\n- Silence Verge: Dev-Em, and Galactus.\n- Drift Field and Wreck Line: salvage of objects that arrived and never left.\n- Dead Relay: a broadcasting loop nobody has dated.\n\n## HOOKS\n- Dev-Em asks a new arrival to carry a message to Zod he will not deliver himself.\n- The Dead Relay changes its loop for the first time.\n\n## REGIONAL MAP PLACEMENT\nNull Expanse lies in Null Expanse, on the map of Phantom Zone.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Null Expanse is the empty part of the Zone where signal fails and travelers stop being reachable. The Sons of Zod avoid it. Dev-Em keeps to the Silence Verge, nominally loyal to Zod and in practice alone.\n\n## SECRET\nGalactus is present at the Silence Verge. Nobody in the Zone knows how he came to be here, and the Collapse Ridge has been advancing faster since he arrived.\n\n## PEOPLE\n- Silence Verge: Dev-Em, and Galactus.\n- Drift Field and Wreck Line: salvage of objects that arrived and never left.\n- Dead Relay: a broadcasting loop nobody has dated.\n\n## HOOKS\n- Dev-Em asks a new arrival to carry a message to Zod he will not deliver himself.\n- The Dead Relay changes its loop for the first time.\n\n## REGIONAL MAP PLACEMENT\nNull Expanse lies in Null Expanse, on the map of Phantom Zone."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/b8a38606-2b9a-4fd5-937d-461b4ce4bc47.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 10,
+        "max": 53
+      },
+      "VisualTags": {
+        "tags": [
           "void expanse",
           "ghost terrain",
           "frozen storm",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 10,
-          "max": 53
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/b8a38606-2b9a-4fd5-937d-461b4ce4bc47.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Silence Verge": true,
-          "Drift Field": true,
-          "Dead Relay": true,
-          "Collapse Ridge": true,
-          "Anchor Point": true,
-          "Wreck Line": true
-        }
+        ]
       },
-      "Order": {
-        "order": 105
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Sons of Zod"
+        ]
       }
     }
   }

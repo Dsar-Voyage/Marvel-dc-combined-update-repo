@@ -3,50 +3,63 @@
     "id": "Los Angeles Boardwalk Drop House",
     "components": {
       "Location": {
-        "x": 4.9,
-        "y": -40.7,
-        "name": "Los Angeles Boardwalk Drop House",
-        "radius": 1,
-        "region": "Southern California Superhuman Coast",
-        "factions": [],
-        "basicInfo": "A weather-beaten safehouse tucked above a fading boardwalk business, suited for low-profile smuggling, fast meets, and plotting crimes that feel bigger than the room they were born in.\n\n## LAYOUT\nA weather-beaten safehouse above a fading boardwalk business — two rooms, a back stair, and a window onto the walk. Salt has got into everything. The business below is genuine and struggling.\n\n## WHO IS HERE\nWhoever is using it, plus the owner downstairs who takes cash and asks nothing. Boardwalk regulars who notice everything and report nothing to anyone official.\n\n## ACCESS\nBack stair and a key. Security is obscurity and a neighborhood that dislikes police. Both are real and neither is robust.\n\n## WHAT YOU CAN DO HERE\nMove something quietly. Lie low where nobody looks. Meet a contact in a place with a crowd and an exit. Discover the owner downstairs has been keeping notes.",
+        "entryAreaId": "Drop House War Room",
+        "parentRegion": "Southern California Superhuman Coast"
+      },
+      "Order": {
+        "order": 242
+      },
+      "Transform": {
+        "position": {
+          "x": 4.9,
+          "y": -40.7
+        }
+      },
+      "Name": {
+        "name": "Los Angeles Boardwalk Drop House"
+      },
+      "Description": {
+        "text": "A weather-beaten safehouse tucked above a fading boardwalk business, suited for low-profile smuggling, fast meets, and plotting crimes that feel bigger than the room they were born in.\n\n## LAYOUT\nA weather-beaten safehouse above a fading boardwalk business — two rooms, a back stair, and a window onto the walk. Salt has got into everything. The business below is genuine and struggling.\n\n## WHO IS HERE\nWhoever is using it, plus the owner downstairs who takes cash and asks nothing. Boardwalk regulars who notice everything and report nothing to anyone official.\n\n## ACCESS\nBack stair and a key. Security is obscurity and a neighborhood that dislikes police. Both are real and neither is robust.\n\n## WHAT YOU CAN DO HERE\nMove something quietly. Lie low where nobody looks. Meet a contact in a place with a crowd and an exit. Discover the owner downstairs has been keeping notes."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "This drop house is a safe house that exists only if a story opens it; it is not a public place or a default destination, and no other character's base, home or scene is ever moved here.\n\n## SITUATION\nThe owner of the struggling surf shop downstairs takes cash and asks nothing, but keeps a notebook of every face that climbs the Rear Stair. The Drop House Stash Cage is chain-link and padlock; the Drop House War Room table is a door on two crates. Boardwalk regulars notice everything and tell nobody official.\n\n## HOOKS\n- The notebook goes missing.\n\n## REGIONAL MAP PLACEMENT\nLos Angeles Boardwalk Drop House lies in Southern California Superhuman Coast, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "This drop house is a safe house that exists only if a story opens it; it is not a public place or a default destination, and no other character's base, home or scene is ever moved here.\n\n## SITUATION\nThe owner of the struggling surf shop downstairs takes cash and asks nothing, but keeps a notebook of every face that climbs the Rear Stair. The Drop House Stash Cage is chain-link and padlock; the Drop House War Room table is a door on two crates. Boardwalk regulars notice everything and tell nobody official.\n\n## HOOKS\n- The notebook goes missing.\n\n## REGIONAL MAP PLACEMENT\nLos Angeles Boardwalk Drop House lies in Southern California Superhuman Coast, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/962efb33-84e2-464c-83f0-2c53b0dcf257.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 2,
+        "max": 38
+      },
+      "VisualTags": {
+        "tags": [
           "boardwalk safehouse",
           "salt-stained wood",
           "hidden lockboxes",
           "shuttered arcade lights",
           "coastal criminal loft",
           "foggy waterfront"
-        ],
-        "npcLevelRange": {
-          "min": 2,
-          "max": 38
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/962efb33-84e2-464c-83f0-2c53b0dcf257.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Drop House War Room": true,
-          "Rear Stair": true,
-          "Drop House Stash Cage": true,
-          "Drop House Crash Corner": true
-        }
+        ]
       },
-      "Order": {
-        "order": 242
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

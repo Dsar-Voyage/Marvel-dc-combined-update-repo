@@ -3,18 +3,53 @@
     "id": "A.I.M. Atlantic Research Island",
     "components": {
       "Location": {
-        "x": 30,
-        "y": 25,
-        "name": "A.I.M. Atlantic Research Island",
-        "radius": 1,
-        "region": "Caribbean Villain Archipelago",
-        "factions": [
-          "A.I.M."
-        ],
-        "basicInfo": "A fortified research island of experimental energy work, black-budget labs, autonomous defenses, and scientific ambition stripped of ethical restraint. A.I.M. Atlantic Research Island feels clinical from a distance and deranged up close, a place built by people who mistake technical success for moral permission. The island is defined by private science island, reactor hall, yellow-black tech motifs, and blast walls, giving the place a layered silhouette that stands out immediately against its surroundings.\n\n## LAYOUT\nA fortified research island of experimental energy work, black-budget laboratories, and autonomous defenses. Research is the point; the fortification exists to protect it from interruption rather than to project power.\n\n## WHO IS HERE\nScientists who are brilliant, arrogant, and genuinely enthusiastic about their work. Security technicians. Administrators managing funding that comes from places they do not examine.\n\n## ACCESS\nInvitation for a demonstration, employment, or breach. The autonomous defenses do not distinguish between categories of intruder.\n\n## WHAT YOU CAN DO HERE\nAttend a demonstration of something that should not exist. Recruit a scientist by taking their work seriously. Sabotage a project. Discover what the research is actually funded to produce.",
+        "entryAreaId": "Dock Perimeter",
+        "parentRegion": "Caribbean Villain Archipelago"
+      },
+      "Order": {
+        "order": 239
+      },
+      "Transform": {
+        "position": {
+          "x": 30,
+          "y": 25
+        }
+      },
+      "Name": {
+        "name": "A.I.M. Atlantic Research Island"
+      },
+      "Description": {
+        "text": "A fortified research island of experimental energy work, black-budget labs, autonomous defenses, and scientific ambition stripped of ethical restraint. A.I.M. Atlantic Research Island feels clinical from a distance and deranged up close, a place built by people who mistake technical success for moral permission. The island is defined by private science island, reactor hall, yellow-black tech motifs, and blast walls, giving the place a layered silhouette that stands out immediately against its surroundings.\n\n## LAYOUT\nA fortified research island of experimental energy work, black-budget laboratories, and autonomous defenses. Research is the point; the fortification exists to protect it from interruption rather than to project power.\n\n## WHO IS HERE\nScientists who are brilliant, arrogant, and genuinely enthusiastic about their work. Security technicians. Administrators managing funding that comes from places they do not examine.\n\n## ACCESS\nInvitation for a demonstration, employment, or breach. The autonomous defenses do not distinguish between categories of intruder.\n\n## WHAT YOU CAN DO HERE\nAttend a demonstration of something that should not exist. Recruit a scientist by taking their work seriously. Sabotage a project. Discover what the research is actually funded to produce."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe island exists because money and secrecy can make people feel exempt from consequence. It answers to M.O.D.O.K. and his research leads; Monica Rappaccini approves the budget. Buyers come by invitation for demonstrations in the Reactor Hall, and every buyer's device is quietly copied at the Dock Perimeter.\n\n## SECRET\nReactor waste goes out through the Dock Perimeter on night barges and is dumped in Atlantean water. Atlantean patrols already have one barrel; its lot number matches the Security Vault inventory.\n\n## PEOPLE\n- Lab Spine and Reactor Hall: brilliant, arrogant researchers and the technicians who keep their experiments from killing them.\n- Security Vault and A.I.M. Island Data Core: security staff and an administrator who does not ask where the money comes from.\n- Launch Platform: pilots and a demonstration crew who stage the show for buyers.\n\n## HOOKS\n- A buyer demonstration is the one way in without a fight.\n- A junior researcher wants out and is offering data to whoever gets them off the island.\n\n## REGIONAL MAP PLACEMENT\nA.I.M. Atlantic Research Island lies in Caribbean Villain Archipelago, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe island exists because money and secrecy can make people feel exempt from consequence. It answers to M.O.D.O.K. and his research leads; Monica Rappaccini approves the budget. Buyers come by invitation for demonstrations in the Reactor Hall, and every buyer's device is quietly copied at the Dock Perimeter.\n\n## SECRET\nReactor waste goes out through the Dock Perimeter on night barges and is dumped in Atlantean water. Atlantean patrols already have one barrel; its lot number matches the Security Vault inventory.\n\n## PEOPLE\n- Lab Spine and Reactor Hall: brilliant, arrogant researchers and the technicians who keep their experiments from killing them.\n- Security Vault and A.I.M. Island Data Core: security staff and an administrator who does not ask where the money comes from.\n- Launch Platform: pilots and a demonstration crew who stage the show for buyers.\n\n## HOOKS\n- A buyer demonstration is the one way in without a fight.\n- A junior researcher wants out and is offering data to whoever gets them off the island.\n\n## REGIONAL MAP PLACEMENT\nA.I.M. Atlantic Research Island lies in Caribbean Villain Archipelago, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/2b160572-e695-4cee-a4cc-6d3aa2a0c692.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 6,
+        "max": 60
+      },
+      "VisualTags": {
+        "tags": [
           "private science island",
           "reactor hall",
           "yellow-black tech motifs",
@@ -23,36 +58,15 @@
           "drone defenses",
           "data core",
           "storm-beaten launch pad"
-        ],
-        "npcLevelRange": {
-          "min": 6,
-          "max": 60
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/2b160572-e695-4cee-a4cc-6d3aa2a0c692.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Dock Perimeter": true,
-          "A.I.M. Island Data Core": true,
-          "Lab Spine": true,
-          "Reactor Hall": true,
-          "Security Vault": true,
-          "Launch Platform": true
-        }
+        ]
       },
-      "Order": {
-        "order": 239
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "A.I.M."
+        ]
       }
     }
   }

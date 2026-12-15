@@ -3,24 +3,32 @@
     "id": "Press Barracks",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Fear Docks"
+      },
+      "Name": {
+        "name": "Press Barracks"
+      },
+      "Description": {
+        "text": "Crew quarters for labour conscripted from occupied worlds. The doors lock from outside and nobody pretends otherwise. Bunks stand four high in long blocks under a single dim yellow strip, and the clunk of the outside bolts marks every shift change. Conscripts from one world bunk together when they can; the guards allow it because it keeps the blocks quiet."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/66bc9f07-2f7c-484d-a945-22282b7bbf32.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Weapons Manifest",
           "Yellow Quarantine"
-        ],
-        "description": "Crew quarters for labour conscripted from occupied worlds. The doors lock from outside and nobody pretends otherwise. Bunks stand four high in long blocks under a single dim yellow strip, and the clunk of the outside bolts marks every shift change. Conscripts from one world bunk together when they can; the guards allow it because it keeps the blocks quiet.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/66bc9f07-2f7c-484d-a945-22282b7bbf32.png"
-          }
-        },
-        "name": "Press Barracks"
+        ]
       }
     }
   }

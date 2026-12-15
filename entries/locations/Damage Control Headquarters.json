@@ -3,16 +3,53 @@
     "id": "Damage Control Headquarters",
     "components": {
       "Location": {
-        "x": -16,
-        "y": -7,
-        "name": "Damage Control Headquarters",
-        "radius": 1,
-        "region": "Lower Manhattan and Greenwich Village",
-        "factions": [],
-        "basicInfo": "A large reconstruction and incident-management complex built to process the aftermath of superhuman conflict, impossible science, and collateral damage on a scale normal cities cannot absorb. Part logistics hub, part emergency contractor, part evidence sink, the headquarters is where chaos becomes infrastructure again.\n\n## LAYOUT\nA logistics and processing complex built around incident intake — assessment, claims, contracting, and specialist disposal. Storage handles material nobody else will take. The building runs on paperwork and moves faster than any agency.\n\n## WHO IS HERE\nAssessors, contractors, hazardous-material specialists, insurance liaisons, and clerks who have seen everything and are not impressed. Field crews rotate through constantly. Superhumans are clients, subjects, or inconveniences depending on the file.\n\n## ACCESS\nBusiness access for anyone with a claim, a contract, or a liability. The secure storage requires clearance. Damage Control will talk to anyone who might owe them money, which is nearly everyone.\n\n## WHAT YOU CAN DO HERE\nFile or contest a claim. Trace an object through disposal records. Discover what was recovered from a site and never returned. Get invoiced. Hire the only organization equipped to clean up what you did.",
+        "entryAreaId": "Dispatch Hall",
+        "parentRegion": "Lower Manhattan and Greenwich Village"
+      },
+      "Order": {
+        "order": 229
+      },
+      "Transform": {
+        "position": {
+          "x": -16,
+          "y": -7
+        }
+      },
+      "Name": {
+        "name": "Damage Control Headquarters"
+      },
+      "Description": {
+        "text": "A large reconstruction and incident-management complex built to process the aftermath of superhuman conflict, impossible science, and collateral damage on a scale normal cities cannot absorb. Part logistics hub, part emergency contractor, part evidence sink, the headquarters is where chaos becomes infrastructure again.\n\n## LAYOUT\nA logistics and processing complex built around incident intake — assessment, claims, contracting, and specialist disposal. Storage handles material nobody else will take. The building runs on paperwork and moves faster than any agency.\n\n## WHO IS HERE\nAssessors, contractors, hazardous-material specialists, insurance liaisons, and clerks who have seen everything and are not impressed. Field crews rotate through constantly. Superhumans are clients, subjects, or inconveniences depending on the file.\n\n## ACCESS\nBusiness access for anyone with a claim, a contract, or a liability. The secure storage requires clearance. Damage Control will talk to anyone who might owe them money, which is nearly everyone.\n\n## WHAT YOU CAN DO HERE\nFile or contest a claim. Trace an object through disposal records. Discover what was recovered from a site and never returned. Get invoiced. Hire the only organization equipped to clean up what you did."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nDamage Control sees the city after everyone else leaves, so it knows which catastrophes were cleaned up and which were only covered over. Dispatch Hall sends night crews to fresh wreckage, the Claims Office invoices heroes and villains alike, and Hazard Intake processes debris that is still dangerous.\n\n## SECRET\nRecovered hardware in the Storage Hangar is not always returned or destroyed. A records clerk sells lots at a private salvage auction, and Oscorp and Kingpin's Network are the regular buyers. The clue is an Equipment Yard lot number that appears twice in the Records Archive with two different dispositions.\n\n## PEOPLE\nAssessors, hazmat specialists and contractors on rotating shifts; insurance liaisons in the Claims Office; clerks in the Records Archive who remember everything.\n\n## HOOKS\n- A night-shift crew picks up wreckage that someone else comes looking for before morning.\n- A claim lands on a hero's desk for damage they did not cause.\n\n## REGIONAL MAP PLACEMENT\nDamage Control Headquarters lies in Lower Manhattan and Greenwich Village, on the map of Greater New York.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nDamage Control sees the city after everyone else leaves, so it knows which catastrophes were cleaned up and which were only covered over. Dispatch Hall sends night crews to fresh wreckage, the Claims Office invoices heroes and villains alike, and Hazard Intake processes debris that is still dangerous.\n\n## SECRET\nRecovered hardware in the Storage Hangar is not always returned or destroyed. A records clerk sells lots at a private salvage auction, and Oscorp and Kingpin's Network are the regular buyers. The clue is an Equipment Yard lot number that appears twice in the Records Archive with two different dispositions.\n\n## PEOPLE\nAssessors, hazmat specialists and contractors on rotating shifts; insurance liaisons in the Claims Office; clerks in the Records Archive who remember everything.\n\n## HOOKS\n- A night-shift crew picks up wreckage that someone else comes looking for before morning.\n- A claim lands on a hero's desk for damage they did not cause.\n\n## REGIONAL MAP PLACEMENT\nDamage Control Headquarters lies in Lower Manhattan and Greenwich Village, on the map of Greater New York."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/7f32a8c8-d5cd-4d8c-8a65-324e307be17b.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 2,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "reconstruction depot",
           "heavy machinery yard",
           "disaster maps",
@@ -21,36 +58,10 @@
           "salvage warehouse",
           "industrial dispatch floor",
           "urban recovery center"
-        ],
-        "npcLevelRange": {
-          "min": 2,
-          "max": 40
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/7f32a8c8-d5cd-4d8c-8a65-324e307be17b.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Dispatch Hall": true,
-          "Claims Office": true,
-          "Hazard Intake": true,
-          "Equipment Yard": true,
-          "Storage Hangar": true,
-          "Records Archive": true
-        }
+        ]
       },
-      "Order": {
-        "order": 229
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

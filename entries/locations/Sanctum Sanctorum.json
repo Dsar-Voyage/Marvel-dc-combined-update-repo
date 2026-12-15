@@ -3,18 +3,53 @@
     "id": "Sanctum Sanctorum",
     "components": {
       "Location": {
-        "x": -6,
-        "y": 24,
-        "name": "Sanctum Sanctorum",
-        "radius": 1,
-        "region": "Lower Manhattan and Greenwich Village",
-        "factions": [
-          "Masters of the Mystic Arts"
-        ],
-        "basicInfo": "A warded urban stronghold where arcane defense, scholarship, and dangerous custody exist behind the facade of a residence ordinary people are meant to underestimate. Its halls are equal parts residence, archive, barricade, and controlled breach point for problems the wider city must never see clearly.\n\n## LAYOUT\nA townhouse that does not present the same interior twice. Warded thresholds at every doorway. A library that extends further than the building's footprint permits. Custody vaults hold items that are being kept rather than stored.\n\n## WHO IS HERE\nThe resident Sorcerer Supreme and their household. Occasional visiting practitioners. Whatever is in custody, which is not staff and is not scenery. Ordinary neighbors who have never found the building interesting, which is deliberate.\n\n## ACCESS\nThe Sanctum admits who it chooses. Wards are the security and they are absolute. Arriving uninvited is possible for the very capable and is noticed immediately. Ordinary people walk past without seeing it.\n\n## WHAT YOU CAN DO HERE\nConsult on something with no mundane explanation. Request custody of an object nobody should hold. Be refused for reasons that are correct and unsatisfying. Discover the Sanctum is holding something related to your problem. Learn a price before agreeing to it.",
+        "entryAreaId": "Sanctum Front Hall",
+        "parentRegion": "Lower Manhattan and Greenwich Village"
+      },
+      "Order": {
+        "order": 176
+      },
+      "Transform": {
+        "position": {
+          "x": -6,
+          "y": 24
+        }
+      },
+      "Name": {
+        "name": "Sanctum Sanctorum"
+      },
+      "Description": {
+        "text": "A warded urban stronghold where arcane defense, scholarship, and dangerous custody exist behind the facade of a residence ordinary people are meant to underestimate. Its halls are equal parts residence, archive, barricade, and controlled breach point for problems the wider city must never see clearly.\n\n## LAYOUT\nA townhouse that does not present the same interior twice. Warded thresholds at every doorway. A library that extends further than the building's footprint permits. Custody vaults hold items that are being kept rather than stored.\n\n## WHO IS HERE\nThe resident Sorcerer Supreme and their household. Occasional visiting practitioners. Whatever is in custody, which is not staff and is not scenery. Ordinary neighbors who have never found the building interesting, which is deliberate.\n\n## ACCESS\nThe Sanctum admits who it chooses. Wards are the security and they are absolute. Arriving uninvited is possible for the very capable and is noticed immediately. Ordinary people walk past without seeing it.\n\n## WHAT YOU CAN DO HERE\nConsult on something with no mundane explanation. Request custody of an object nobody should hold. Be refused for reasons that are correct and unsatisfying. Discover the Sanctum is holding something related to your problem. Learn a price before agreeing to it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Sanctum is secure the way a running reactor is secure: through constant attention and the judgment of people who know more than they can safely explain. A quiet room may be holding ten wards at once, and the greatest danger is someone misreading how much strain the house is already under.\n\n## SECRET\nThe Lower Vault holds objects kept rather than stored, and one seal is weakening: a Dark Dimension relic that Baron Mordo wants back. The clue is frost on the Sanctum Grand Stair banister that Wong wipes away each morning.\n\n## PEOPLE\nWong keeps the Sanctum Front Hall and the household. Doctor Strange studies in the Library of Seals. Clea watches other dimensions from the Window Chamber. Brother Voodoo (Jericho Drumm) keeps the dead quiet from the Meditation Chamber.\n\n## HOOKS\n- A ward asks a visitor for a favor before it will let them leave.\n- A mislabeled object starts behaving, a ghost wants something specific, or a small curse slips loose and makes the room inconveniently alive.\n\n## REGIONAL MAP PLACEMENT\nSanctum Sanctorum lies in Lower Manhattan and Greenwich Village, on the map of Greater New York.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Sanctum is secure the way a running reactor is secure: through constant attention and the judgment of people who know more than they can safely explain. A quiet room may be holding ten wards at once, and the greatest danger is someone misreading how much strain the house is already under.\n\n## SECRET\nThe Lower Vault holds objects kept rather than stored, and one seal is weakening: a Dark Dimension relic that Baron Mordo wants back. The clue is frost on the Sanctum Grand Stair banister that Wong wipes away each morning.\n\n## PEOPLE\nWong keeps the Sanctum Front Hall and the household. Doctor Strange studies in the Library of Seals. Clea watches other dimensions from the Window Chamber. Brother Voodoo (Jericho Drumm) keeps the dead quiet from the Meditation Chamber.\n\n## HOOKS\n- A ward asks a visitor for a favor before it will let them leave.\n- A mislabeled object starts behaving, a ghost wants something specific, or a small curse slips loose and makes the room inconveniently alive.\n\n## REGIONAL MAP PLACEMENT\nSanctum Sanctorum lies in Lower Manhattan and Greenwich Village, on the map of Greater New York."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/73e510eb-caa3-4d58-823b-499e77db66ab.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 44
+      },
+      "VisualTags": {
+        "tags": [
           "occult townhouse",
           "warded windows",
           "old wood interiors",
@@ -23,36 +58,15 @@
           "impossible stair geometry",
           "ritual circles",
           "sealed artifact vault"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 44
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/73e510eb-caa3-4d58-823b-499e77db66ab.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Sanctum Front Hall": true,
-          "Sanctum Grand Stair": true,
-          "Lower Vault": true,
-          "Window Chamber": true,
-          "Library of Seals": true,
-          "Meditation Chamber": true
-        }
+        ]
       },
-      "Order": {
-        "order": 176
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Masters of the Mystic Arts"
+        ]
       }
     }
   }

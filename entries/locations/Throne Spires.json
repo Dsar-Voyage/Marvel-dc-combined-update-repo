@@ -3,18 +3,53 @@
     "id": "Throne Spires",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Throne Spires",
-        "radius": 1,
-        "region": "Throne Spire Heights",
-        "factions": [
-          "Skrull Empire"
-        ],
-        "basicInfo": "A shape-shifting royal complex of dynastic politics, adaptive architecture, and imperial identity under constant recalculation. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Outer Stair, Throne Hall, Inner Vault, Sky Terrace.\n\n## LAYOUT\nA mirror hall showing every angle at once, a sealed verification chamber everyone submits to including the Empress, a succession vault of disputed lineages and confirmed impostures, and a green court where true form is law.\n\n## WHO IS HERE\nSkrull nobility holding true form, verification officers whose authority cuts across rank, and succession archivists.\n\n## ACCESS\nVerification before any audience. Refusal is the only real offense.\n\n## WHAT YOU CAN DO HERE\nSubmit to verification. Contest a succession claim with archive evidence. Hold true form in court. Discover someone passed verification who should not have.",
+        "entryAreaId": "Mirror Hall",
+        "parentRegion": "Throne Spire Heights"
+      },
+      "Order": {
+        "order": 125
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Throne Spires"
+      },
+      "Description": {
+        "text": "A shape-shifting royal complex of dynastic politics, adaptive architecture, and imperial identity under constant recalculation. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Outer Stair, Throne Hall, Inner Vault, Sky Terrace.\n\n## LAYOUT\nA mirror hall showing every angle at once, a sealed verification chamber everyone submits to including the Empress, a succession vault of disputed lineages and confirmed impostures, and a green court where true form is law.\n\n## WHO IS HERE\nSkrull nobility holding true form, verification officers whose authority cuts across rank, and succession archivists.\n\n## ACCESS\nVerification before any audience. Refusal is the only real offense.\n\n## WHAT YOU CAN DO HERE\nSubmit to verification. Contest a succession claim with archive evidence. Hold true form in court. Discover someone passed verification who should not have."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Spires are built to change because Skrull power assumes flexibility is survival. Everyone submits to verification, the Empress included, and true form is law in the Green Court.\n\n## SECRET\nThe chief verifier is Veranke's loyalist and passes her operatives without full checks. Chamber logs show identical verification times for different people, and a junior officer has noticed.\n\n## PEOPLE\nGreen Court: Veranke, Empress-prophet, sincere and certain about Earth. Verification Chamber: verifiers whose authority cuts across rank. Succession Vault and Lineage Hall: archivists who keep old copies out of habit. Ambassadorial Wing: foreign envoys waiting to be verified.\n\n## HOOKS\n- A rival claimant's agent asks a party to retrieve one old lineage copy.\n\n## REGIONAL MAP PLACEMENT\nThrone Spires lies in Throne Spire Heights, on the map of Tarnax.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Spires are built to change because Skrull power assumes flexibility is survival. Everyone submits to verification, the Empress included, and true form is law in the Green Court.\n\n## SECRET\nThe chief verifier is Veranke's loyalist and passes her operatives without full checks. Chamber logs show identical verification times for different people, and a junior officer has noticed.\n\n## PEOPLE\nGreen Court: Veranke, Empress-prophet, sincere and certain about Earth. Verification Chamber: verifiers whose authority cuts across rank. Succession Vault and Lineage Hall: archivists who keep old copies out of habit. Ambassadorial Wing: foreign envoys waiting to be verified.\n\n## HOOKS\n- A rival claimant's agent asks a party to retrieve one old lineage copy.\n\n## REGIONAL MAP PLACEMENT\nThrone Spires lies in Throne Spire Heights, on the map of Tarnax."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/28d87651-a1f2-460e-82c9-036b943cf848.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 9,
+        "max": 50
+      },
+      "VisualTags": {
+        "tags": [
           "shape-shifting palace",
           "green-black towers",
           "royal spires",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 9,
-          "max": 50
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/28d87651-a1f2-460e-82c9-036b943cf848.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Mirror Hall": true,
-          "Verification Chamber": true,
-          "Succession Vault": true,
-          "Green Court": true,
-          "Ambassadorial Wing": true,
-          "Lineage Hall": true
-        }
+        ]
       },
-      "Order": {
-        "order": 125
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Skrull Empire"
+        ]
       }
     }
   }

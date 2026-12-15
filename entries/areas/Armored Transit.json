@@ -3,24 +3,32 @@
     "id": "Armored Transit",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Starforce Command"
+      },
+      "Name": {
+        "name": "Armored Transit"
+      },
+      "Description": {
+        "text": "Hardened movement corridors linking the command to Hala's fleet yards, built so leadership never crosses open ground. Sealed pod cars run on magnetic rails through low, strip-lit tunnels of riveted plate, passing with a rush of air and a rising whine. Junior officers walk the maintenance paths beside the rails, because the pods are reserved for rank."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/4b357969-8a7b-4daf-905b-4607f8a8f026.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Genetic Records",
           "Simulation Deck"
-        ],
-        "description": "Hardened movement corridors linking the command to Hala's fleet yards, built so leadership never crosses open ground. Sealed pod cars run on magnetic rails through low, strip-lit tunnels of riveted plate, passing with a rush of air and a rising whine. Junior officers walk the maintenance paths beside the rails, because the pods are reserved for rank.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/4b357969-8a7b-4daf-905b-4607f8a8f026.png"
-          }
-        },
-        "name": "Armored Transit"
+        ]
       }
     }
   }

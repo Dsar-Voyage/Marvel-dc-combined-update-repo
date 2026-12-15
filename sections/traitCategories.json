@@ -3,7 +3,6 @@
     "id": "Race",
     "components": {
       "TraitCategory": {
-        "name": "Race",
         "traits": [
           "1FXmiHhG",
           "noV3b8X8",
@@ -174,12 +173,17 @@
             ],
             "description": "🛡️ Viltrumites and their hybrids, Flaxans, Geldarians, Unopans and Thraxans from the Invincible side of the galaxy."
           }
-        ],
-        "description": "🧬 What your character is. Pick one. Your race sets your body's baseline — strength, toughness, senses, lifespan and how the world reacts to you. Powers come from Powersets; a race is where you start, not the whole story. The strongest races start strong and pay for it: every superhuman race lists its ⚠️ Cost."
+        ]
       },
       "Template": {},
       "Order": {
         "order": 0
+      },
+      "Name": {
+        "name": "Race"
+      },
+      "Description": {
+        "text": "🧬 What your character is. Pick one. Your race sets your body's baseline — strength, toughness, senses, lifespan and how the world reacts to you. Powers come from Powersets; a race is where you start, not the whole story. The strongest races start strong and pay for it: every superhuman race lists its ⚠️ Cost."
       }
     }
   },
@@ -187,8 +191,6 @@
     "id": "Mutation Type",
     "components": {
       "TraitCategory": {
-        "name": "Mutation Type",
-        "description": "🧬 Only for Mutants; everyone else skips this tab. Pick how your X-gene expressed itself. It adds a small, focused bonus on top of the Mutant race; your actual powers still come from Powersets.",
         "maxSelections": 1,
         "traits": [
           "Mutation: Physical",
@@ -202,6 +204,12 @@
       "Template": {},
       "Order": {
         "order": 1
+      },
+      "Name": {
+        "name": "Mutation Type"
+      },
+      "Description": {
+        "text": "🧬 Only for Mutants; everyone else skips this tab. Pick how your X-gene expressed itself. It adds a small, focused bonus on top of the Mutant race; your actual powers still come from Powersets."
       }
     }
   },
@@ -209,19 +217,23 @@
     "id": "Age",
     "components": {
       "TraitCategory": {
-        "name": "Age",
         "traits": [
           "Teenager",
           "Young Adult",
           "Adult",
           "Elder"
         ],
-        "maxSelections": 1,
-        "description": "⏳ The life stage your character is in. Pick one. Age changes how people treat you — who underestimates you, who defers to you, who wants to protect you — and how your face reads in your portrait. It also sets the highest Power Proficiency you can start with."
+        "maxSelections": 1
       },
       "Template": {},
       "Order": {
         "order": 2
+      },
+      "Name": {
+        "name": "Age"
+      },
+      "Description": {
+        "text": "⏳ The life stage your character is in. Pick one. Age changes how people treat you — who underestimates you, who defers to you, who wants to protect you — and how your face reads in your portrait. It also sets the highest Power Proficiency you can start with."
       }
     }
   },
@@ -229,8 +241,6 @@
     "id": "World Pressure",
     "components": {
       "TraitCategory": {
-        "name": "World Pressure",
-        "description": "🌍 How hard the world pushes on you. Optional: pick one, or skip it and your story start decides. Quiet: crises stay in the news unless you go looking. Living: the world's big events run on their own calendar and reach you if you are where they happen. Action: crises come and find you.",
         "maxSelections": 1,
         "traits": [
           "World Pressure: Quiet",
@@ -241,6 +251,12 @@
       "Template": {},
       "Order": {
         "order": 3
+      },
+      "Name": {
+        "name": "World Pressure"
+      },
+      "Description": {
+        "text": "🌍 How hard the world pushes on you. Optional: pick one, or skip it and your story start decides. Quiet: crises stay in the news unless you go looking. Living: the world's big events run on their own calendar and reach you if you are where they happen. Action: crises come and find you."
       }
     }
   },
@@ -248,8 +264,6 @@
     "id": "Lantern Ring",
     "components": {
       "TraitCategory": {
-        "name": "Lantern Ring",
-        "description": "💍 Only for a Lantern ring bearer; everyone else skips this tab. Pick the light that chose you, and its ring appears in Powersets, where it uses one of your two powerset picks. One ring per bearer.",
         "maxSelections": 1,
         "traits": [
           "Lantern Ring: Green (Will)",
@@ -264,6 +278,12 @@
       "Template": {},
       "Order": {
         "order": 4
+      },
+      "Name": {
+        "name": "Lantern Ring"
+      },
+      "Description": {
+        "text": "💍 Only for a Lantern ring bearer; everyone else skips this tab. Pick the light that chose you, and its ring appears in Powersets, where it uses one of your two powerset picks. One ring per bearer."
       }
     }
   },
@@ -271,7 +291,6 @@
     "id": "Powersets",
     "components": {
       "TraitCategory": {
-        "name": "Powersets",
         "traits": [
           "Gadgeteer",
           "Technopathy",
@@ -504,12 +523,17 @@
               "Custom Powerset"
             ]
           }
-        ],
-        "description": "⚡ What makes your character extraordinary. Pick up to two. Everything here has limits, costs and counters. No powers? Training and Expertise covers people who got here on skill, grit and gear. No attribute can start above 17, so points stacked past that are lost. Against a body that shrugs off fists, blades and bullets, a fighter needs force, energy, magic or a counter (kryptonite, a weakness, a plan). Lantern rings show here once you pick a light in the Lantern Ring tab."
+        ]
       },
       "Template": {},
       "Order": {
         "order": 5
+      },
+      "Name": {
+        "name": "Powersets"
+      },
+      "Description": {
+        "text": "⚡ What makes your character extraordinary. Pick up to two. Everything here has limits, costs and counters. No powers? Training and Expertise covers people who got here on skill, grit and gear. No attribute can start above 17, so points stacked past that are lost. Against a body that shrugs off fists, blades and bullets, a fighter needs force, energy, magic or a counter (kryptonite, a weakness, a plan). Lantern rings show here once you pick a light in the Lantern Ring tab."
       }
     }
   },
@@ -517,7 +541,6 @@
     "id": "Power Proficiency",
     "components": {
       "TraitCategory": {
-        "name": "Power Proficiency",
         "traits": [
           "Power Proficiency — Just Awakened",
           "Power Proficiency — Emerging",
@@ -527,12 +550,17 @@
           "Power Proficiency — Capable",
           "Power Proficiency — Masterful"
         ],
-        "maxSelections": 1,
-        "description": "🎚️ How much control you have over your powers right now, from Just Awakened to Masterful. Pick one. Your Age sets the highest tier you can take: Teenager up to Novice, Young Adult up to Practiced, Adult up to Capable, Elder up to Masterful. It sets your starting power_control and which techniques you can learn from day one."
+        "maxSelections": 1
       },
       "Template": {},
       "Order": {
         "order": 6
+      },
+      "Name": {
+        "name": "Power Proficiency"
+      },
+      "Description": {
+        "text": "🎚️ How much control you have over your powers right now, from Just Awakened to Masterful. Pick one. Your Age sets the highest tier you can take: Teenager up to Novice, Young Adult up to Practiced, Adult up to Capable, Elder up to Masterful. It sets your starting power_control and which techniques you can learn from day one."
       }
     }
   },
@@ -540,7 +568,6 @@
     "id": "Role",
     "components": {
       "TraitCategory": {
-        "name": "Role",
         "traits": [
           "Hero",
           "Anti-Hero",
@@ -549,12 +576,17 @@
           "Civilian",
           "Anomaly"
         ],
-        "maxSelections": 1,
-        "description": "🎭 Where your character stands when the city is watching: Hero, Anti-Hero, Criminal, Super-Villain, Civilian or Anomaly. Pick one. It frames how heroes, villains and institutions read you from the first scene."
+        "maxSelections": 1
       },
       "Template": {},
       "Order": {
         "order": 7
+      },
+      "Name": {
+        "name": "Role"
+      },
+      "Description": {
+        "text": "🎭 Where your character stands when the city is watching: Hero, Anti-Hero, Criminal, Super-Villain, Civilian or Anomaly. Pick one. It frames how heroes, villains and institutions read you from the first scene."
       }
     }
   },
@@ -562,8 +594,6 @@
     "id": "Personality",
     "components": {
       "TraitCategory": {
-        "name": "Personality",
-        "description": "💬 How your character carries themselves: temperament, voice and manner. Optional: pick one. No stats. The narrator writes you this way and people react to it.",
         "maxSelections": 1,
         "traits": [
           "Personality: Charming",
@@ -604,6 +634,12 @@
       "Template": {},
       "Order": {
         "order": 8
+      },
+      "Name": {
+        "name": "Personality"
+      },
+      "Description": {
+        "text": "💬 How your character carries themselves: temperament, voice and manner. Optional: pick one. No stats. The narrator writes you this way and people react to it."
       }
     }
   },
@@ -611,7 +647,6 @@
     "id": "Combat Discipline",
     "components": {
       "TraitCategory": {
-        "name": "Combat Discipline",
         "traits": [
           "The Composite Method",
           "Assassin's Doctrine",
@@ -750,12 +785,17 @@
             ],
             "description": "👑 Methods built by the world's villains and rulers, for characters who fight to command rather than to rescue."
           }
-        ],
-        "description": "🥋 The fighting tradition you trained in, from street brawling and Gotham vigilante methods to Amazon, Kryptonian and Viltrumite war arts. Pick up to two. They shape how you fight, not how strong you are."
+        ]
       },
       "Template": {},
       "Order": {
         "order": 9
+      },
+      "Name": {
+        "name": "Combat Discipline"
+      },
+      "Description": {
+        "text": "🥋 The fighting tradition you trained in, from street brawling and Gotham vigilante methods to Amazon, Kryptonian and Viltrumite war arts. Pick up to two. They shape how you fight, not how strong you are."
       }
     }
   },
@@ -763,7 +803,6 @@
     "id": "Lifestyle",
     "components": {
       "TraitCategory": {
-        "name": "Lifestyle",
         "traits": [
           "Average Civilian",
           "Athletic Routine",
@@ -980,12 +1019,17 @@
             ],
             "description": "🎭 Lives already shaped by the costumed world: double lives, sidekick years, team headquarters, reformed villains, infamous families and the people who work for them."
           }
-        ],
-        "description": "🏠 The life you came from: home, schooling, work, service or the streets, or a life already tangled up with heroes and villains. Pick up to two. They set the everyday skills, contacts and corners of the world your character knows best."
+        ]
       },
       "Template": {},
       "Order": {
         "order": 10
+      },
+      "Name": {
+        "name": "Lifestyle"
+      },
+      "Description": {
+        "text": "🏠 The life you came from: home, schooling, work, service or the streets, or a life already tangled up with heroes and villains. Pick up to two. They set the everyday skills, contacts and corners of the world your character knows best."
       }
     }
   },
@@ -993,7 +1037,6 @@
     "id": "Bad Habits",
     "components": {
       "TraitCategory": {
-        "name": "Bad Habits",
         "traits": [
           "Smoker",
           "Heavy Drinker",
@@ -1134,12 +1177,17 @@
             ],
             "description": "🤪 Pure chaos: side-quest magnetism, mall-ninja gear, edgelord energy, shiny-object syndrome and goblin mode."
           }
-        ],
-        "description": "😈 Optional flaws that make your character feel real — vices, fears, compulsions, egos and a few jokes at your own expense. Pick up to two, or none. They make story, not just penalties."
+        ]
       },
       "Template": {},
       "Order": {
         "order": 11
+      },
+      "Name": {
+        "name": "Bad Habits"
+      },
+      "Description": {
+        "text": "😈 Optional flaws that make your character feel real — vices, fears, compulsions, egos and a few jokes at your own expense. Pick up to two, or none. They make story, not just penalties."
       }
     }
   },
@@ -1147,7 +1195,6 @@
     "id": "Appearance Builder",
     "components": {
       "TraitCategory": {
-        "name": "Appearance Builder",
         "traits": [
           "Portrait Style - Dsar's Original Modern Anime",
           "Portrait Style - DC Animated",
@@ -3512,12 +3559,17 @@
             ],
             "description": "🙂 Your expression, from composed and determined to smirking, stern or smiling. Pick one."
           }
-        ],
-        "description": "🎨 Build your look and your portrait. Start with an Image Style and a Portrait Frame, then add build, skin, hair, eyes, outfit, a scene, a pose and an expression. Each group shows how many picks it suggests. Everything here is visual only."
+        ]
       },
       "Template": {},
       "Order": {
         "order": 12
+      },
+      "Name": {
+        "name": "Appearance Builder"
+      },
+      "Description": {
+        "text": "🎨 Build your look and your portrait. Start with an Image Style and a Portrait Frame, then add build, skin, hair, eyes, outfit, a scene, a pose and an expression. Each group shows how many picks it suggests. Everything here is visual only."
       }
     }
   }

@@ -3,20 +3,53 @@
     "id": "Blackgate Penitentiary",
     "components": {
       "Location": {
-        "x": -6,
-        "y": 6,
-        "name": "Blackgate Penitentiary",
-        "radius": 1,
-        "region": "Gotham Harbor and Blackgate Isle",
-        "factions": [
-          "Black Mask Syndicate",
-          "Penguin Crime Network",
-          "Intergang"
-        ],
-        "basicInfo": "Gotham's primary prison, a brutal island-like complex of concrete, steel, gang influence, corrupt logistics, and endless circulation between incarceration and escape. Blackgate is less theatrical than Arkham and often more dangerous for that reason, built around hardened criminal routine rather than psychiatric instability.\n\n## LAYOUT\nGotham's main prison — a large complex of blocks, yards, and workshops with gang territory mapped onto the architecture. Contraband logistics are sophisticated and known to staff. Circulation between here and the streets is constant.\n\n## WHO IS HERE\nOfficers with varying loyalties, gang structures that mirror Gotham's outside, administrators managing throughput, and a population that is mostly ordinary criminals and occasionally not.\n\n## ACCESS\nLegal and family visits by appointment. Staff access is purchasable in practice. Contraband moves reliably, which means so does information.\n\n## WHAT YOU CAN DO HERE\nReach someone inside without going in. Trace a supply chain both directions. Recruit a released inmate who owes somebody. Discover that a crew outside is being run from a cell. Be processed here and learn how fast standing outside translates.",
+        "entryAreaId": "Blackgate Mess Hall",
+        "parentRegion": "Gotham Harbor and Blackgate Isle"
+      },
+      "Order": {
+        "order": 210
+      },
+      "Transform": {
+        "position": {
+          "x": -6,
+          "y": 6
+        }
+      },
+      "Name": {
+        "name": "Blackgate Penitentiary"
+      },
+      "Description": {
+        "text": "Gotham's primary prison, a brutal island-like complex of concrete, steel, gang influence, corrupt logistics, and endless circulation between incarceration and escape. Blackgate is less theatrical than Arkham and often more dangerous for that reason, built around hardened criminal routine rather than psychiatric instability.\n\n## LAYOUT\nGotham's main prison — a large complex of blocks, yards, and workshops with gang territory mapped onto the architecture. Contraband logistics are sophisticated and known to staff. Circulation between here and the streets is constant.\n\n## WHO IS HERE\nOfficers with varying loyalties, gang structures that mirror Gotham's outside, administrators managing throughput, and a population that is mostly ordinary criminals and occasionally not.\n\n## ACCESS\nLegal and family visits by appointment. Staff access is purchasable in practice. Contraband moves reliably, which means so does information.\n\n## WHAT YOU CAN DO HERE\nReach someone inside without going in. Trace a supply chain both directions. Recruit a released inmate who owes somebody. Discover that a crew outside is being run from a cell. Be processed here and learn how fast standing outside translates."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nBlackgate adapts to corruption instead of collapsing under it. The systems bend just enough to keep criminal networks alive inside. Black Mask's people run the Main Cellblocks and the contraband line; Penguin's run the Work Yard and the kitchen contracts.\n\n## SECRET\nA guard captain in the Administration Block runs a phone and message service out of the Segregation Wing for Black Mask. The clue: inmates in segregation know street news before the guards do.\n\n## PEOPLE\n- Intake Yard and Transfer Dock: officers processing new arrivals and A.R.G.U.S. transfer vans.\n- Blackgate Mess Hall and Work Yard: gang shot-callers, a cook who sells information.\n\n## CUSTODY\nInside reputation is earned here: newcomers are tested, protection offers come fast, and the gangs mirror Gotham's streets. Escape makes the escapee a fugitive with the GCPD and the Bat-family hunting. Legal release runs through plea deals and testimony. A contract deal comes from A.R.G.U.S., with a handler. An outside break is paid for by Penguin or Black Mask and is always collected.\n\n## REGIONAL MAP PLACEMENT\nBlackgate Penitentiary lies in Gotham Harbor and Blackgate Isle, on the map of Greater Gotham.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nBlackgate adapts to corruption instead of collapsing under it. The systems bend just enough to keep criminal networks alive inside. Black Mask's people run the Main Cellblocks and the contraband line; Penguin's run the Work Yard and the kitchen contracts.\n\n## SECRET\nA guard captain in the Administration Block runs a phone and message service out of the Segregation Wing for Black Mask. The clue: inmates in segregation know street news before the guards do.\n\n## PEOPLE\n- Intake Yard and Transfer Dock: officers processing new arrivals and A.R.G.U.S. transfer vans.\n- Blackgate Mess Hall and Work Yard: gang shot-callers, a cook who sells information.\n\n## CUSTODY\nInside reputation is earned here: newcomers are tested, protection offers come fast, and the gangs mirror Gotham's streets. Escape makes the escapee a fugitive with the GCPD and the Bat-family hunting. Legal release runs through plea deals and testimony. A contract deal comes from A.R.G.U.S., with a handler. An outside break is paid for by Penguin or Black Mask and is always collected.\n\n## REGIONAL MAP PLACEMENT\nBlackgate Penitentiary lies in Gotham Harbor and Blackgate Isle, on the map of Greater Gotham."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/44b52571-386a-4d5c-ab58-daef7b95c24e.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 39
+      },
+      "VisualTags": {
+        "tags": [
           "concrete prison walls",
           "watch towers",
           "floodlit yard",
@@ -25,38 +58,17 @@
           "armored gates",
           "industrial mess hall",
           "night security glare"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 39
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/44b52571-386a-4d5c-ab58-daef7b95c24e.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Blackgate Mess Hall": true,
-          "Work Yard": true,
-          "Blackgate Guard Spine": true,
-          "Intake Yard": true,
-          "Transfer Dock": true,
-          "Main Cellblocks": true,
-          "Segregation Wing": true,
-          "Administration Block": true
-        }
+        ]
       },
-      "Order": {
-        "order": 210
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Black Mask Syndicate",
+          "Penguin Crime Network",
+          "Intergang"
+        ]
       }
     }
   }

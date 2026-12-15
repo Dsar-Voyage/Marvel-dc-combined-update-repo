@@ -3,18 +3,53 @@
     "id": "Chandilar",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Chandilar",
-        "radius": 1,
-        "region": "Chandilar Throne City",
-        "factions": [
-          "Shi'ar Empire"
-        ],
-        "basicInfo": "The imperial seat of the Shi'ar, built from court ritual, military grandeur, and the immense scale of dynastic power. Succession here is a live question rather than a settled one, and every ceremonial space doubles as a place where claims are measured. Visitors are ranked on arrival and treated accordingly.\n\n## LAYOUT\nAn aerie of the ascendant open to the sky because rulers are meant to be seen from below, an Imperial Guard muster beneath the banners of the dead, a court of feathers where lineage is argued, and a tribute landing where shortfalls are recorded publicly.\n\n## WHO IS HERE\nShi'ar nobility, Imperial Guard praetors, tribute assessors chosen from worlds that once fell short, and client-world envoys.\n\n## ACCESS\nCeremonial approach along a rising spiral without railings — a deliberate filter, since the flightless arrive visibly afraid.\n\n## WHAT YOU CAN DO HERE\nPetition the throne. Argue lineage in the court of feathers. Deliver or contest tribute. Discover the Guard's loyalty is to the throne rather than its occupant.",
+        "entryAreaId": "Aerie of the Ascendant",
+        "parentRegion": "Chandilar Throne City"
+      },
+      "Order": {
+        "order": 35
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Chandilar"
+      },
+      "Description": {
+        "text": "The imperial seat of the Shi'ar, built from court ritual, military grandeur, and the immense scale of dynastic power. Succession here is a live question rather than a settled one, and every ceremonial space doubles as a place where claims are measured. Visitors are ranked on arrival and treated accordingly.\n\n## LAYOUT\nAn aerie of the ascendant open to the sky because rulers are meant to be seen from below, an Imperial Guard muster beneath the banners of the dead, a court of feathers where lineage is argued, and a tribute landing where shortfalls are recorded publicly.\n\n## WHO IS HERE\nShi'ar nobility, Imperial Guard praetors, tribute assessors chosen from worlds that once fell short, and client-world envoys.\n\n## ACCESS\nCeremonial approach along a rising spiral without railings — a deliberate filter, since the flightless arrive visibly afraid.\n\n## WHAT YOU CAN DO HERE\nPetition the throne. Argue lineage in the court of feathers. Deliver or contest tribute. Discover the Guard's loyalty is to the throne rather than its occupant."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nChandilar is never just a city. It is a public performance of legitimacy under permanent scrutiny, and both claimants are on stage: Lilandra holds the title, and Deathbird has taken the Aerie of the Ascendant as if it were hers.\n\n## SECRET\nLineage documents arguing that Lilandra's coronation was improper are being prepared in the Court of Feathers. The archivist who sealed them also served the sisters' father, and his seal dates do not match the court calendar.\n\n## PEOPLE\nAerie of the Ascendant: Deathbird, black-winged, sharp, gathering nobles. Imperial Guard Muster: Lilandra, Empress, holding her ground among the Guard. Court of Feathers: nobles arguing lineage. Tribute Landing: assessors and client-world envoys.\n\n## HOOKS\n- A protocol error becomes an insult.\n- A clerk needs discreet help with a sealed message.\n- A delegation lies badly, and both sisters notice.\n- A sealed message lands in the party's hands because nobody else can move fast enough.\n\n## REGIONAL MAP PLACEMENT\nChandilar lies in Chandilar Throne City, on the map of Chandilar.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nChandilar is never just a city. It is a public performance of legitimacy under permanent scrutiny, and both claimants are on stage: Lilandra holds the title, and Deathbird has taken the Aerie of the Ascendant as if it were hers.\n\n## SECRET\nLineage documents arguing that Lilandra's coronation was improper are being prepared in the Court of Feathers. The archivist who sealed them also served the sisters' father, and his seal dates do not match the court calendar.\n\n## PEOPLE\nAerie of the Ascendant: Deathbird, black-winged, sharp, gathering nobles. Imperial Guard Muster: Lilandra, Empress, holding her ground among the Guard. Court of Feathers: nobles arguing lineage. Tribute Landing: assessors and client-world envoys.\n\n## HOOKS\n- A protocol error becomes an insult.\n- A clerk needs discreet help with a sealed message.\n- A delegation lies badly, and both sisters notice.\n- A sealed message lands in the party's hands because nobody else can move fast enough.\n\n## REGIONAL MAP PLACEMENT\nChandilar lies in Chandilar Throne City, on the map of Chandilar."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/1df888ad-b624-4379-aad7-c5f22025ba4f.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 7,
+        "max": 44
+      },
+      "VisualTags": {
+        "tags": [
           "imperial capital",
           "feathered motifs",
           "star palaces",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 7,
-          "max": 44
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/1df888ad-b624-4379-aad7-c5f22025ba4f.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Aerie of the Ascendant": true,
-          "Imperial Guard Muster": true,
-          "Court of Feathers": true,
-          "Tribute Landing": true,
-          "Ascension Terrace": true,
-          "Sky Docks": true
-        }
+        ]
       },
-      "Order": {
-        "order": 35
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Shi'ar Empire"
+        ]
       }
     }
   }

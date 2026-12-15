@@ -3,48 +3,61 @@
     "id": "San Andreas Fault Network",
     "components": {
       "Location": {
-        "x": 26.9,
-        "y": -39,
-        "name": "San Andreas Fault Network",
-        "radius": 1,
-        "region": "Southern California Superhuman Coast",
-        "factions": [],
-        "basicInfo": "A subterranean network of lava tunnels and seismic chambers running beneath the Californian fault line, reached through surface breaches that open and close with tectonic movement. Heat rises unevenly, equipment caches left by previous expeditions sit at intervals, and the whole system creaks continuously in a way that residents of the cities above never hear.\n\n## LAYOUT\nLava tunnels and seismic chambers beneath the fault line, reached through surface breaches that open and close with tectonic movement, with equipment caches at intervals and continuous creaking.\n\n## WHO IS HERE\nNobody permanently. Previous expeditions left caches, and some of those caches are maintained by people who have not announced themselves.\n\n## ACCESS\nSurface breaches whose positions change between visits.\n\n## WHAT YOU CAN DO HERE\nMove beneath the city. Find a cache that is being restocked. Trigger or prevent a seismic event. Discover someone has worked out that the right chamber would devastate Los Angeles untraceably.",
+        "entryAreaId": "Lava Tunnels",
+        "parentRegion": "Southern California Superhuman Coast"
+      },
+      "Order": {
+        "order": 227
+      },
+      "Transform": {
+        "position": {
+          "x": 26.9,
+          "y": -39
+        }
+      },
+      "Name": {
+        "name": "San Andreas Fault Network"
+      },
+      "Description": {
+        "text": "A subterranean network of lava tunnels and seismic chambers running beneath the Californian fault line, reached through surface breaches that open and close with tectonic movement. Heat rises unevenly, equipment caches left by previous expeditions sit at intervals, and the whole system creaks continuously in a way that residents of the cities above never hear.\n\n## LAYOUT\nLava tunnels and seismic chambers beneath the fault line, reached through surface breaches that open and close with tectonic movement, with equipment caches at intervals and continuous creaking.\n\n## WHO IS HERE\nNobody permanently. Previous expeditions left caches, and some of those caches are maintained by people who have not announced themselves.\n\n## ACCESS\nSurface breaches whose positions change between visits.\n\n## WHAT YOU CAN DO HERE\nMove beneath the city. Find a cache that is being restocked. Trigger or prevent a seismic event. Discover someone has worked out that the right chamber would devastate Los Angeles untraceably."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "basic",
-        "hiddenInfo": "## SITUATION\nThe network is a live geological threat and an exploitable route at once. Movement can trigger collapse, and the Surface Breach shifts between visits. Heat, bad air and falling rock are constant limits for anyone without protection, and the Lava Tunnels are no free shortcut.\n\n## SECRET\nThe caches are not abandoned. Doc Seismic restocks the Equipment Cache and works in the Seismic Chamber, where he has mapped the stress point that would drop Downtown LA in a quake nobody could attribute. He has a buyer in mind. The clue is fresh batteries and dated food in a cache left by an expedition years ago.\n\n## HOOKS\n- A Caltech survey team loses contact after logging a tremor that came from too shallow a depth.\n\n## REGIONAL MAP PLACEMENT\nSan Andreas Fault Network lies in Southern California Superhuman Coast, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe network is a live geological threat and an exploitable route at once. Movement can trigger collapse, and the Surface Breach shifts between visits. Heat, bad air and falling rock are constant limits for anyone without protection, and the Lava Tunnels are no free shortcut.\n\n## SECRET\nThe caches are not abandoned. Doc Seismic restocks the Equipment Cache and works in the Seismic Chamber, where he has mapped the stress point that would drop Downtown LA in a quake nobody could attribute. He has a buyer in mind. The clue is fresh batteries and dated food in a cache left by an expedition years ago.\n\n## HOOKS\n- A Caltech survey team loses contact after logging a tremor that came from too shallow a depth.\n\n## REGIONAL MAP PLACEMENT\nSan Andreas Fault Network lies in Southern California Superhuman Coast, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/7179f2e0-2750-45ee-a36f-cbcc6689ecaf.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 7,
+        "max": 43
+      },
+      "VisualTags": {
+        "tags": [
           "seismic chamber",
           "lava tunnels",
           "equipment cache",
           "surface breach"
-        ],
-        "npcLevelRange": {
-          "min": 7,
-          "max": 43
-        },
-        "complexityType": "simple",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/7179f2e0-2750-45ee-a36f-cbcc6689ecaf.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Lava Tunnels": true,
-          "Surface Breach": true,
-          "Equipment Cache": true,
-          "Seismic Chamber": true
-        }
+        ]
       },
-      "Order": {
-        "order": 227
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

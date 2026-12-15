@@ -3,50 +3,63 @@
     "id": "New York Riverside Garage",
     "components": {
       "Location": {
-        "x": -25,
-        "y": -20,
-        "name": "New York Riverside Garage",
-        "radius": 1,
-        "region": "Queens Plaza and Long Island City",
-        "factions": [],
-        "basicInfo": "A converted riverside mechanic bay turned into a low-budget team hideout with reinforced shutters, a service lift, and enough cover to keep neighbors from asking useful questions.\n\n## LAYOUT\nA converted mechanic bay with reinforced shutters, a working service lift, and a mezzanine that has become sleeping space. The main floor holds vehicles, gear, and whatever the crew has not put away. Sound carries and the neighbors are close.\n\n## WHO IS HERE\nWhoever is running out of it. Neighbors who have decided not to ask. Occasionally a landlord, a delivery, or someone who followed a member home.\n\n## ACCESS\nWhoever has a key. There is no security beyond the shutters and the assumption that nobody is looking. Its protection is obscurity, and obscurity is fragile.\n\n## WHAT YOU CAN DO HERE\nPlan without being overheard, mostly. Repair vehicles and gear. Hide someone briefly. Discover the location has been compromised. Have an argument that the whole crew hears because there is nowhere private.",
+        "entryAreaId": "Riverside Garage Ready Room",
+        "parentRegion": "Queens Plaza and Long Island City"
+      },
+      "Order": {
+        "order": 226
+      },
+      "Transform": {
+        "position": {
+          "x": -25,
+          "y": -20
+        }
+      },
+      "Name": {
+        "name": "New York Riverside Garage"
+      },
+      "Description": {
+        "text": "A converted riverside mechanic bay turned into a low-budget team hideout with reinforced shutters, a service lift, and enough cover to keep neighbors from asking useful questions.\n\n## LAYOUT\nA converted mechanic bay with reinforced shutters, a working service lift, and a mezzanine that has become sleeping space. The main floor holds vehicles, gear, and whatever the crew has not put away. Sound carries and the neighbors are close.\n\n## WHO IS HERE\nWhoever is running out of it. Neighbors who have decided not to ask. Occasionally a landlord, a delivery, or someone who followed a member home.\n\n## ACCESS\nWhoever has a key. There is no security beyond the shutters and the assumption that nobody is looking. Its protection is obscurity, and obscurity is fragile.\n\n## WHAT YOU CAN DO HERE\nPlan without being overheard, mostly. Repair vehicles and gear. Hide someone briefly. Discover the location has been compromised. Have an argument that the whole crew hears because there is nowhere private."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "This garage is a private base belonging only to a new hero team whose story began here; it is not a public place or a default destination, and no other character's base, home or scene is ever moved here.\n\n## SITUATION\nThe landlord rents it cash-only and thinks the team restores motorcycles. The Riverside Garage Ready Room wall map is the only record of what the team has done, and the Riverside Garage Gear Locker holds whatever they have collected. The Street Exit opens onto a riverside lane where delivery trucks idle at dawn.\n\n## HOOKS\n- A neighbor's kid has started filming the shutters at night.\n- The landlord wants to show the building to a buyer on Saturday.\n\n## REGIONAL MAP PLACEMENT\nNew York Riverside Garage lies in Queens Plaza and Long Island City, on the map of Greater New York.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "This garage is a private base belonging only to a new hero team whose story began here; it is not a public place or a default destination, and no other character's base, home or scene is ever moved here.\n\n## SITUATION\nThe landlord rents it cash-only and thinks the team restores motorcycles. The Riverside Garage Ready Room wall map is the only record of what the team has done, and the Riverside Garage Gear Locker holds whatever they have collected. The Street Exit opens onto a riverside lane where delivery trucks idle at dawn.\n\n## HOOKS\n- A neighbor's kid has started filming the shutters at night.\n- The landlord wants to show the building to a buyer on Saturday.\n\n## REGIONAL MAP PLACEMENT\nNew York Riverside Garage lies in Queens Plaza and Long Island City, on the map of Greater New York."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/f16070cb-303b-40e7-84eb-656d303c08f5.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "garage safehouse",
           "riverside concrete bay",
           "street bikes",
           "tool racks",
           "hidden team base",
           "urban grit"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 40
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/f16070cb-303b-40e7-84eb-656d303c08f5.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Riverside Garage Ready Room": true,
-          "Riverside Garage Gear Locker": true,
-          "Street Exit": true,
-          "Riverside Garage Common Space": true
-        }
+        ]
       },
-      "Order": {
-        "order": 226
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

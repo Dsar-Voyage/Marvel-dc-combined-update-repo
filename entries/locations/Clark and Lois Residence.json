@@ -3,16 +3,53 @@
     "id": "Clark and Lois Residence",
     "components": {
       "Location": {
-        "x": 16,
-        "y": -12,
-        "name": "Clark and Lois Residence",
-        "radius": 2,
-        "region": "Bakerline Residential Heights",
-        "factions": [],
-        "basicInfo": "Clark Kent and Lois Lane's own home, never the player character's home unless their background says so: a comfortable Metropolis apartment they share, high enough to catch city light without feeling isolated from the streets below. Warm wood, practical furniture, crowded bookshelves, reporter notes, family photographs, kitchen clutter, reinforced fixtures, and a discreet rooftop route create a home that is ordinary by deliberate choice rather than lack of extraordinary circumstances.\n\n## LAYOUT\nA comfortable apartment high enough to catch the light — living space, a working desk with two people's research on it, and a window that gets used as a door more often than the door does. Ordinary furniture, ordinary building, ordinary neighbors.\n\n## WHO IS HERE\nTwo working journalists and whoever they have brought home. Neighbors who know them as a couple and nothing else. Occasionally someone arriving who cannot use the lobby.\n\n## ACCESS\nInvitation. The building has a doorman and no unusual security, because unusual security would be the thing people noticed. The window is a route for a very small number of people.\n\n## WHAT YOU CAN DO HERE\nHave a conversation that could not happen anywhere else. Bring a problem to two people who will actually help. Discover something on the desk that connects to your case. Be a guest in a home that is a genuine sanctuary and a genuine vulnerability.\n\n## PRESSURE\nThe apartment is a genuine sanctuary and a genuine vulnerability. Anyone who learns where it is has learned something that cannot be unlearned, and both residents know it.\n\n## ORDINARY LIFE\nTwo journalists' home: a shared desk with competing research on it, too many books, a kitchen used properly, and takeout on deadline nights. Neighbors who know them as a couple and nothing else. Building meetings, laundry, the same coffee shop downstairs. Dinner parties with a small, careful guest list. A character invited here is being told something. The best use of this location is entirely domestic, and it is one of the warmest rooms in the setting.",
+        "entryAreaId": "Front Entry",
+        "parentRegion": "Bakerline Residential Heights"
+      },
+      "Order": {
+        "order": 220
+      },
+      "Transform": {
+        "position": {
+          "x": 16,
+          "y": -12
+        }
+      },
+      "Name": {
+        "name": "Clark and Lois Residence"
+      },
+      "Description": {
+        "text": "Clark Kent and Lois Lane's own home, never the player character's home unless their background says so: a comfortable Metropolis apartment they share, high enough to catch city light without feeling isolated from the streets below. Warm wood, practical furniture, crowded bookshelves, reporter notes, family photographs, kitchen clutter, reinforced fixtures, and a discreet rooftop route create a home that is ordinary by deliberate choice rather than lack of extraordinary circumstances.\n\n## LAYOUT\nA comfortable apartment high enough to catch the light — living space, a working desk with two people's research on it, and a window that gets used as a door more often than the door does. Ordinary furniture, ordinary building, ordinary neighbors.\n\n## WHO IS HERE\nTwo working journalists and whoever they have brought home. Neighbors who know them as a couple and nothing else. Occasionally someone arriving who cannot use the lobby.\n\n## ACCESS\nInvitation. The building has a doorman and no unusual security, because unusual security would be the thing people noticed. The window is a route for a very small number of people.\n\n## WHAT YOU CAN DO HERE\nHave a conversation that could not happen anywhere else. Bring a problem to two people who will actually help. Discover something on the desk that connects to your case. Be a guest in a home that is a genuine sanctuary and a genuine vulnerability.\n\n## PRESSURE\nThe apartment is a genuine sanctuary and a genuine vulnerability. Anyone who learns where it is has learned something that cannot be unlearned, and both residents know it.\n\n## ORDINARY LIFE\nTwo journalists' home: a shared desk with competing research on it, too many books, a kitchen used properly, and takeout on deadline nights. Neighbors who know them as a couple and nothing else. Building meetings, laundry, the same coffee shop downstairs. Dinner parties with a small, careful guest list. A character invited here is being told something. The best use of this location is entirely domestic, and it is one of the warmest rooms in the setting."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThis is the home of Superman (Clark Kent) and Lois Lane. It has no public Superman display; emergency storage and structural reinforcement are hidden in ordinary furniture and walls. Lois Lane's active investigations make it as vulnerable to information theft as to attack.\n\n## SECRET\nThe Home Office holds Lois Lane's notes on LexCorp's cleanup contracts, and the building's maintenance company is a LexCorp subsidiary. The clue: a new \"smoke detector\" in the hall that draws power around the clock.\n\n## HOOKS\n- A neighbor mentions a man from the building company asking which apartment the reporters live in.\n\n## REGIONAL MAP PLACEMENT\nClark and Lois Residence lies in Bakerline Residential Heights, on the map of Greater Metropolis.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThis is the home of Superman (Clark Kent) and Lois Lane. It has no public Superman display; emergency storage and structural reinforcement are hidden in ordinary furniture and walls. Lois Lane's active investigations make it as vulnerable to information theft as to attack.\n\n## SECRET\nThe Home Office holds Lois Lane's notes on LexCorp's cleanup contracts, and the building's maintenance company is a LexCorp subsidiary. The clue: a new \"smoke detector\" in the hall that draws power around the clock.\n\n## HOOKS\n- A neighbor mentions a man from the building company asking which apartment the reporters live in.\n\n## REGIONAL MAP PLACEMENT\nClark and Lois Residence lies in Bakerline Residential Heights, on the map of Greater Metropolis."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/9b23be9f-68f7-4332-b035-d4b2c3006c3b.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 38
+      },
+      "VisualTags": {
+        "tags": [
           "warm Metropolis apartment",
           "city-window light",
           "crowded bookshelves",
@@ -21,36 +58,10 @@
           "practical kitchen",
           "reinforced domestic fixtures",
           "discreet rooftop access"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 38
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/9b23be9f-68f7-4332-b035-d4b2c3006c3b.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Front Entry": true,
-          "Bedroom": true,
-          "Kent Kitchen": true,
-          "Home Office": true,
-          "Kent Living Room": true,
-          "Rooftop Access": true
-        }
+        ]
       },
-      "Order": {
-        "order": 220
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

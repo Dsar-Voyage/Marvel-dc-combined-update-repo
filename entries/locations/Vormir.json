@@ -3,16 +3,53 @@
     "id": "Vormir",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Vormir",
-        "radius": 1,
-        "region": "Vormir Reach",
-        "factions": [],
-        "basicInfo": "A gray world beneath a starless sky, silent in a way that registers as attention rather than absence. Worn cliff paths climb from a landing flat marked by standing stones of unknown origin. The cold does not match the readings. Nothing grows, nothing moves except weather, and the plateau at the summit is visible from the moment of arrival, which gives a visitor the entire climb to reconsider.\n\n## LAYOUT\nArrival stones on a landing flat, a worn pilgrim path climbing, a watcher's hollow where the terms are stated, and a cliff plateau visible from the moment you land.\n\n## WHO IS HERE\nA guide who has been here far too long, will explain accurately, will not persuade, and will not intervene.\n\n## ACCESS\nArrive and climb. Nobody stops you doing anything.\n\n## WHAT YOU CAN DO HERE\nHear the terms. Climb with the whole ascent to reconsider. Pay a price that is exact and honored. Refuse and descend, which is permitted and final.",
+        "entryAreaId": "Pilgrim Path",
+        "parentRegion": "Vormir Reach"
+      },
+      "Order": {
+        "order": 10
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Vormir"
+      },
+      "Description": {
+        "text": "A gray world beneath a starless sky, silent in a way that registers as attention rather than absence. Worn cliff paths climb from a landing flat marked by standing stones of unknown origin. The cold does not match the readings. Nothing grows, nothing moves except weather, and the plateau at the summit is visible from the moment of arrival, which gives a visitor the entire climb to reconsider.\n\n## LAYOUT\nArrival stones on a landing flat, a worn pilgrim path climbing, a watcher's hollow where the terms are stated, and a cliff plateau visible from the moment you land.\n\n## WHO IS HERE\nA guide who has been here far too long, will explain accurately, will not persuade, and will not intervene.\n\n## ACCESS\nArrive and climb. Nobody stops you doing anything.\n\n## WHAT YOU CAN DO HERE\nHear the terms. Climb with the whole ascent to reconsider. Pay a price that is exact and honored. Refuse and descend, which is permitted and final."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nVormir asks for something and does not negotiate. What it asks is specific to the person asking, is stated plainly before it is taken, and is honored exactly. There is no version of the exchange that costs less than it should.\n\nArrival Stones is where a party finds no welcome and no obstruction. Pilgrim Path is the long climb where a group has time to argue. Watcher's Hollow is where the terms are stated. Cliff Plateau is where the price is paid, the only place on the world where anything happens quickly. Nothing here offers rescue or resupply.\n\n## SECRET\nThe guide in the Watcher's Hollow is bound here by an old bargain and remembers every visitor. Thanos climbed once and descended without paying because he brought the wrong price; the guide expects him back. At the Wind Ledge, a failed expedition's log records each member trying to make someone else the price.\n\n## PEOPLE\nWatcher's Hollow: the guide, who explains accurately, will not persuade, and will not intervene. Pilgrim Path and Descent Path: occasional pilgrims, alone or in pairs.\n\n## HOOKS\n- A fresh cairn on the Descent Path carries a note in an Earth language.\n\n## REGIONAL MAP PLACEMENT\nVormir lies in Vormir Reach, on the star map of the Cosmos.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nVormir asks for something and does not negotiate. What it asks is specific to the person asking, is stated plainly before it is taken, and is honored exactly. There is no version of the exchange that costs less than it should.\n\nArrival Stones is where a party finds no welcome and no obstruction. Pilgrim Path is the long climb where a group has time to argue. Watcher's Hollow is where the terms are stated. Cliff Plateau is where the price is paid, the only place on the world where anything happens quickly. Nothing here offers rescue or resupply.\n\n## SECRET\nThe guide in the Watcher's Hollow is bound here by an old bargain and remembers every visitor. Thanos climbed once and descended without paying because he brought the wrong price; the guide expects him back. At the Wind Ledge, a failed expedition's log records each member trying to make someone else the price.\n\n## PEOPLE\nWatcher's Hollow: the guide, who explains accurately, will not persuade, and will not intervene. Pilgrim Path and Descent Path: occasional pilgrims, alone or in pairs.\n\n## HOOKS\n- A fresh cairn on the Descent Path carries a note in an Earth language.\n\n## REGIONAL MAP PLACEMENT\nVormir lies in Vormir Reach, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/48e89ecf-df6f-427b-be9b-723e98d4c4a6.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 70
+      },
+      "VisualTags": {
+        "tags": [
           "barren plateau",
           "single cliff",
           "gray sky",
@@ -21,36 +58,10 @@
           "wide establishing shot",
           "environment focus",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 70
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/48e89ecf-df6f-427b-be9b-723e98d4c4a6.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Pilgrim Path": true,
-          "Cliff Plateau": true,
-          "Arrival Stones": true,
-          "Watcher's Hollow": true,
-          "Wind Ledge": true,
-          "Descent Path": true
-        }
+        ]
       },
-      "Order": {
-        "order": 10
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

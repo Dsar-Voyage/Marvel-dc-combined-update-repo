@@ -3,18 +3,53 @@
     "id": "Red Throne Crater",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Red Throne Crater",
-        "radius": 1,
-        "region": "Red Throne Craters",
-        "factions": [
-          "Red Lantern Corps"
-        ],
-        "basicInfo": "A volcanic command basin of rage rituals, brutal gatherings, and unstable authority at the heart of the Red Lantern world. Ysmault runs on grievance, and grievance does not organize well. Authority here lasts exactly as long as the holder can enforce it in person.\n\n## LAYOUT\nA blood ocean shore where Lanterns are drowned and remade, a rage pulpit conferring real authority on whoever speaks well, an obsidian throne claimable by anyone strong enough, and a pit for those whose rage burned out.\n\n## WHO IS HERE\nNew Lanterns coherent for minutes then not for years, speakers who are frequently interrupted permanently, and the bled ones kept alive because Ysmault has no procedure for release.\n\n## ACCESS\nOpen. Authority here lasts as long as its holder is present.\n\n## WHAT YOU CAN DO HERE\nWitness an induction. Speak at the pulpit and gain authority. Take the throne. Free the bled ones and discover there is nowhere for them to go.",
+        "entryAreaId": "Blood Ocean Shore",
+        "parentRegion": "Red Throne Craters"
+      },
+      "Order": {
+        "order": 175
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Red Throne Crater"
+      },
+      "Description": {
+        "text": "A volcanic command basin of rage rituals, brutal gatherings, and unstable authority at the heart of the Red Lantern world. Ysmault runs on grievance, and grievance does not organize well. Authority here lasts exactly as long as the holder can enforce it in person.\n\n## LAYOUT\nA blood ocean shore where Lanterns are drowned and remade, a rage pulpit conferring real authority on whoever speaks well, an obsidian throne claimable by anyone strong enough, and a pit for those whose rage burned out.\n\n## WHO IS HERE\nNew Lanterns coherent for minutes then not for years, speakers who are frequently interrupted permanently, and the bled ones kept alive because Ysmault has no procedure for release.\n\n## ACCESS\nOpen. Authority here lasts as long as its holder is present.\n\n## WHAT YOU CAN DO HERE\nWitness an induction. Speak at the pulpit and gain authority. Take the throne. Free the bled ones and discover there is nowhere for them to go."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThis is the seat of the Red Lantern Corps. Atrocitus drowns and remakes new Lanterns in the Blood Ocean Shore. Bleez, who has recovered speech, holds the Rage Pulpit more often than anyone else and is drawing crowds, which has never happened before.\n\n## SECRET\nIn the Broken Ring Pit, a ring from a Lantern whose rage burned out has begun to glow again without a bearer. It is looking for someone, and the Lanterns who have noticed are afraid to touch it.\n\n## PEOPLE\n- Blood Ocean Shore: Atrocitus, presiding over inductions.\n- Rage Pulpit: Bleez and her growing audience.\n- Bled Ones Pit: the drained, kept alive with nowhere to go; one of them has started speaking again.\n\n## HOOKS\n- An induction goes wrong and the new Lantern's grievance names someone present.\n- Bleez asks a visitor to speak at the pulpit, because a stranger's grievance would test the crowd.\n\n## REGIONAL MAP PLACEMENT\nRed Throne Crater lies in Red Throne Craters, on the map of Ysmault.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThis is the seat of the Red Lantern Corps. Atrocitus drowns and remakes new Lanterns in the Blood Ocean Shore. Bleez, who has recovered speech, holds the Rage Pulpit more often than anyone else and is drawing crowds, which has never happened before.\n\n## SECRET\nIn the Broken Ring Pit, a ring from a Lantern whose rage burned out has begun to glow again without a bearer. It is looking for someone, and the Lanterns who have noticed are afraid to touch it.\n\n## PEOPLE\n- Blood Ocean Shore: Atrocitus, presiding over inductions.\n- Rage Pulpit: Bleez and her growing audience.\n- Bled Ones Pit: the drained, kept alive with nowhere to go; one of them has started speaking again.\n\n## HOOKS\n- An induction goes wrong and the new Lantern's grievance names someone present.\n- Bleez asks a visitor to speak at the pulpit, because a stranger's grievance would test the crowd.\n\n## REGIONAL MAP PLACEMENT\nRed Throne Crater lies in Red Throne Craters, on the map of Ysmault."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/c7c81a2f-9676-48b5-944a-8175f0f1eeb9.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 10,
+        "max": 55
+      },
+      "VisualTags": {
+        "tags": [
           "blood-red crater",
           "volcanic sky",
           "rage banners",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 10,
-          "max": 55
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/c7c81a2f-9676-48b5-944a-8175f0f1eeb9.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Blood Ocean Shore": true,
-          "Rage Pulpit": true,
-          "Obsidian Throne": true,
-          "Bled Ones Pit": true,
-          "Ash Terraces": true,
-          "Broken Ring Pit": true
-        }
+        ]
       },
-      "Order": {
-        "order": 175
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Red Lantern Corps"
+        ]
       }
     }
   }

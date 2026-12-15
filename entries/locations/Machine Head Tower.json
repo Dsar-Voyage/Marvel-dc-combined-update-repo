@@ -3,19 +3,53 @@
     "id": "Machine Head Tower",
     "components": {
       "Location": {
-        "x": -12,
-        "y": 24,
-        "name": "Machine Head Tower",
-        "radius": 4,
-        "region": "Chicago Loop Core",
-        "factions": [
-          "Maggia",
-          "Intergang"
-        ],
-        "basicInfo": "A black-glass Chicago skyscraper that projects legitimate executive wealth while functioning as the command center of a superhuman criminal empire. A polished lobby, private elevators, layered surveillance, armored offices, hidden transit systems, and a severe penthouse rise above the surrounding business district; after Titan's takeover, the tower remains the clearest symbol of who currently controls the city's organized underworld.\n\n## LAYOUT\nBlack glass, executive floors with genuine corporate function, and upper levels that are the operational center of Chicago's underworld. Sightlines from the top cover most of the city. Security is discreet and extensive.\n\n## WHO IS HERE\nCorporate staff who work for a holding company, security professionals, and Machine Head's own people. Retainers come and go. Everyone above a certain floor understands the actual business.\n\n## ACCESS\nCorporate reception for the legitimate side. Upper floors by invitation, and the invitation is a business decision. Machine Head receives anyone who might be useful and is precise about terms.\n\n## WHAT YOU CAN DO HERE\nTake a retainer. Negotiate with someone who honors agreements exactly as stated. Learn the shape of Chicago's criminal economy in one conversation. Refuse a job and find out that refusal is survivable and expensive.",
+        "entryAreaId": "Street Lobby",
+        "parentRegion": "Chicago Loop Core"
+      },
+      "Order": {
+        "order": 186
+      },
+      "Transform": {
+        "position": {
+          "x": -12,
+          "y": 24
+        }
+      },
+      "Name": {
+        "name": "Machine Head Tower"
+      },
+      "Description": {
+        "text": "A black-glass Chicago skyscraper that projects legitimate executive wealth while functioning as the command center of a superhuman criminal empire. A polished lobby, private elevators, layered surveillance, armored offices, hidden transit systems, and a severe penthouse rise above the surrounding business district; after Titan's takeover, the tower remains the clearest symbol of who currently controls the city's organized underworld.\n\n## LAYOUT\nBlack glass, executive floors with genuine corporate function, and upper levels that are the operational center of Chicago's underworld. Sightlines from the top cover most of the city. Security is discreet and extensive.\n\n## WHO IS HERE\nCorporate staff who work for a holding company, security professionals, and Machine Head's own people. Retainers come and go. Everyone above a certain floor understands the actual business.\n\n## ACCESS\nCorporate reception for the legitimate side. Upper floors by invitation, and the invitation is a business decision. Machine Head receives anyone who might be useful and is precise about terms.\n\n## WHAT YOU CAN DO HERE\nTake a retainer. Negotiate with someone who honors agreements exactly as stated. Learn the shape of Chicago's criminal economy in one conversation. Refuse a job and find out that refusal is survivable and expensive."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe tower was built around Machine Head's predictive systems and Isotope's teleportation routes. Titan controls the operation now, but he works from the South Industrial Reach and needs Machine Head to keep the money and predictions running, so Machine Head still holds the Penthouse Office.\n\n## SECRET\nMachine Head keeps a ledger of every Chicago official he ever paid inside the Security Center's backup servers, as insurance against Titan. The clue: a server room that draws power but appears on no network diagram.\n\n## PEOPLE\n- Penthouse Office: Machine Head, precise about terms.\n- Isotope Transit Chamber: Isotope, who can move anyone anywhere in the city.\n\n## HOOKS\n- In Machine Head Retainer the first job is to deliver a package to Titan without opening it.\n\n## REGIONAL MAP PLACEMENT\nMachine Head Tower lies in Chicago Loop Core, on the map of Greater Chicago.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe tower was built around Machine Head's predictive systems and Isotope's teleportation routes. Titan controls the operation now, but he works from the South Industrial Reach and needs Machine Head to keep the money and predictions running, so Machine Head still holds the Penthouse Office.\n\n## SECRET\nMachine Head keeps a ledger of every Chicago official he ever paid inside the Security Center's backup servers, as insurance against Titan. The clue: a server room that draws power but appears on no network diagram.\n\n## PEOPLE\n- Penthouse Office: Machine Head, precise about terms.\n- Isotope Transit Chamber: Isotope, who can move anyone anywhere in the city.\n\n## HOOKS\n- In Machine Head Retainer the first job is to deliver a package to Titan without opening it.\n\n## REGIONAL MAP PLACEMENT\nMachine Head Tower lies in Chicago Loop Core, on the map of Greater Chicago."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/cf602b81-32af-460d-b0bd-fe26e1d9e682.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 36
+      },
+      "VisualTags": {
+        "tags": [
           "black glass skyscraper",
           "Chicago financial district",
           "armored executive floors",
@@ -24,37 +58,16 @@
           "severe penthouse office",
           "teleportation chamber",
           "rooftop landing zone"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 36
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/cf602b81-32af-460d-b0bd-fe26e1d9e682.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Street Lobby": true,
-          "Security Center": true,
-          "Penthouse Office": true,
-          "Executive Elevators": true,
-          "Rooftop Landing Zone": true,
-          "Isotope Transit Chamber": true,
-          "Criminal Operations Floor": true
-        }
+        ]
       },
-      "Order": {
-        "order": 186
+      "CircleCollider2D": {
+        "radius": 4
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Maggia",
+          "Intergang"
+        ]
       }
     }
   }

@@ -3,16 +3,53 @@
     "id": "Checkmate Bastion",
     "components": {
       "Location": {
-        "x": -34,
-        "y": -36,
-        "name": "Checkmate Bastion",
-        "radius": 1,
-        "region": "Washington and Mid-Atlantic Federal Corridor",
-        "factions": [],
-        "basicInfo": "A deeply compartmentalized intelligence fortress used for strategic planning, covert coordination, and geopolitical games played beneath layers of plausible deniability. The Bastion feels less like a headquarters and more like a machine for turning information into leverage.\n\n## LAYOUT\nA compartmentalized intelligence facility where no section connects directly to another. Planning rooms, secure communications, and analysis floors are reached through controlled transitions. Personnel know their own compartment and nothing adjacent.\n\n## WHO IS HERE\nIntelligence officers operating under designations rather than names, analysts, and a command structure that is deliberately opaque even internally. Field assets are handled remotely and rarely enter.\n\n## ACCESS\nClearance and escort, compartment by compartment. Access to one section confers nothing elsewhere. The building's structure is its primary security.\n\n## WHAT YOU CAN DO HERE\nObtain intelligence nobody else holds. Discover an operation running against an ally. Be recruited. Learn that your own compartment was fed something false to test a leak. Trade information, which is the only real currency here.",
+        "entryAreaId": "Secure Lift",
+        "parentRegion": "Washington and Mid-Atlantic Federal Corridor"
+      },
+      "Order": {
+        "order": 170
+      },
+      "Transform": {
+        "position": {
+          "x": -34,
+          "y": -36
+        }
+      },
+      "Name": {
+        "name": "Checkmate Bastion"
+      },
+      "Description": {
+        "text": "A deeply compartmentalized intelligence fortress used for strategic planning, covert coordination, and geopolitical games played beneath layers of plausible deniability. The Bastion feels less like a headquarters and more like a machine for turning information into leverage.\n\n## LAYOUT\nA compartmentalized intelligence facility where no section connects directly to another. Planning rooms, secure communications, and analysis floors are reached through controlled transitions. Personnel know their own compartment and nothing adjacent.\n\n## WHO IS HERE\nIntelligence officers operating under designations rather than names, analysts, and a command structure that is deliberately opaque even internally. Field assets are handled remotely and rarely enter.\n\n## ACCESS\nClearance and escort, compartment by compartment. Access to one section confers nothing elsewhere. The building's structure is its primary security.\n\n## WHAT YOU CAN DO HERE\nObtain intelligence nobody else holds. Discover an operation running against an ally. Be recruited. Learn that your own compartment was fed something false to test a leak. Trade information, which is the only real currency here."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nCheckmate is an intelligence agency built from compartments named for chess pieces; no officer sees more than one square. It trades information with every agency in the region and trusts none.\n\n## SECRET\nMaxwell Lord holds a compartment off the Black File Vault that reports only to him and feeds false data to test other agencies for leaks. The clue: two agencies acting on the same fake report within a day.\n\n## HOOKS\n- A Checkmate analyst in the Analyst Cells wants to defect with one file.\n\n## REGIONAL MAP PLACEMENT\nCheckmate Bastion lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nCheckmate is an intelligence agency built from compartments named for chess pieces; no officer sees more than one square. It trades information with every agency in the region and trusts none.\n\n## SECRET\nMaxwell Lord holds a compartment off the Black File Vault that reports only to him and feeds false data to test other agencies for leaks. The clue: two agencies acting on the same fake report within a day.\n\n## HOOKS\n- A Checkmate analyst in the Analyst Cells wants to defect with one file.\n\n## REGIONAL MAP PLACEMENT\nCheckmate Bastion lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/993be24a-462f-4dff-917b-8d60e6d98176.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 4,
+        "max": 42
+      },
+      "VisualTags": {
+        "tags": [
           "intelligence fortress",
           "sealed analyst bays",
           "war room screens",
@@ -21,36 +58,10 @@
           "security elevators",
           "minimalist federal architecture",
           "surveillance arrays"
-        ],
-        "npcLevelRange": {
-          "min": 4,
-          "max": 42
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/993be24a-462f-4dff-917b-8d60e6d98176.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Secure Lift": true,
-          "Analyst Cells": true,
-          "War Room Grid": true,
-          "Outer Reception": true,
-          "Black File Vault": true,
-          "Surveillance Deck": true
-        }
+        ]
       },
-      "Order": {
-        "order": 170
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

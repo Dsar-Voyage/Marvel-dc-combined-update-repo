@@ -3,18 +3,53 @@
     "id": "D.E.O. Headquarters",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 10,
-        "name": "D.E.O. Headquarters",
-        "radius": 1,
-        "region": "Washington and Mid-Atlantic Federal Corridor",
-        "factions": [
-          "D.E.O."
-        ],
-        "basicInfo": "A hardened federal complex dedicated to extraterrestrial monitoring, anomalous containment, covert threat assessment, and emergency response planning. It combines the feel of a military research bunker, an intelligence nerve center, and a secrecy-driven command post built on the assumption that humanity is not alone and cannot afford to be unprepared. Armored checkpoints, alien threat displays, sealed labs, and transport courts make its purpose obvious to anyone who gets past the outer gate.\n\n## LAYOUT\nA hardened federal complex organized around monitoring and containment — analysis floors, holding levels, and specialist facilities for the anomalous. Extraterrestrial monitoring runs continuously. The building is windowless below the third floor.\n\n## WHO IS HERE\nFederal agents, xenobiologists, containment specialists, and administrators managing an agency whose remit expands faster than its oversight. Detainees include people who have committed no crime.\n\n## ACCESS\nFederal credentials with escort. Cooperating parties are received formally. Detention here is administrative rather than criminal, which makes it harder to challenge.\n\n## WHAT YOU CAN DO HERE\nAccess extraterrestrial monitoring data. Secure the release of someone held without charge. Register formally and discover what registration means. Find a containment case that predates the agency's public mandate.",
+        "entryAreaId": "Motor Court",
+        "parentRegion": "Washington and Mid-Atlantic Federal Corridor"
+      },
+      "Order": {
+        "order": 192
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 10
+        }
+      },
+      "Name": {
+        "name": "D.E.O. Headquarters"
+      },
+      "Description": {
+        "text": "A hardened federal complex dedicated to extraterrestrial monitoring, anomalous containment, covert threat assessment, and emergency response planning. It combines the feel of a military research bunker, an intelligence nerve center, and a secrecy-driven command post built on the assumption that humanity is not alone and cannot afford to be unprepared. Armored checkpoints, alien threat displays, sealed labs, and transport courts make its purpose obvious to anyone who gets past the outer gate.\n\n## LAYOUT\nA hardened federal complex organized around monitoring and containment — analysis floors, holding levels, and specialist facilities for the anomalous. Extraterrestrial monitoring runs continuously. The building is windowless below the third floor.\n\n## WHO IS HERE\nFederal agents, xenobiologists, containment specialists, and administrators managing an agency whose remit expands faster than its oversight. Detainees include people who have committed no crime.\n\n## ACCESS\nFederal credentials with escort. Cooperating parties are received formally. Detention here is administrative rather than criminal, which makes it harder to challenge.\n\n## WHAT YOU CAN DO HERE\nAccess extraterrestrial monitoring data. Secure the release of someone held without charge. Register formally and discover what registration means. Find a containment case that predates the agency's public mandate."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe D.E.O. learns just enough to act decisively, but rarely enough to know it will not make a hidden crisis worse. Director Bones runs it, Steve Trevor handles field operations, and Sam Lane wants it to become the registry's enforcement arm.\n\n## SECRET\nThe Containment Hall holds aliens detained without charge, including stranded refugees. The clue: the D.E.O. Records Vault lists detainees by species code only, with no names.\n\n## CUSTODY\nDetention here is administrative: no charge, no trial date. Escape makes the escapee a hunted alien threat. Legal release needs a lawyer who can prove personhood. A contract deal makes the detainee a D.E.O. asset. An outside break brings a federal manhunt.\n\n## REGIONAL MAP PLACEMENT\nD.E.O. Headquarters lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe D.E.O. learns just enough to act decisively, but rarely enough to know it will not make a hidden crisis worse. Director Bones runs it, Steve Trevor handles field operations, and Sam Lane wants it to become the registry's enforcement arm.\n\n## SECRET\nThe Containment Hall holds aliens detained without charge, including stranded refugees. The clue: the D.E.O. Records Vault lists detainees by species code only, with no names.\n\n## CUSTODY\nDetention here is administrative: no charge, no trial date. Escape makes the escapee a hunted alien threat. Legal release needs a lawyer who can prove personhood. A contract deal makes the detainee a D.E.O. asset. An outside break brings a federal manhunt.\n\n## REGIONAL MAP PLACEMENT\nD.E.O. Headquarters lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/84bf2d7b-86f4-450b-af45-e7ee2547570f.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 42
+      },
+      "VisualTags": {
+        "tags": [
           "federal bunker",
           "armored checkpoints",
           "alien threat displays",
@@ -23,37 +58,15 @@
           "black transport vehicles",
           "secure archive vault",
           "brutalist command structure"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 42
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/84bf2d7b-86f4-450b-af45-e7ee2547570f.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Motor Court": true,
-          "Science Wing": true,
-          "D.E.O. Records Vault": true,
-          "Operations Core": true,
-          "Containment Hall": true,
-          "D.E.O. Medical Isolation": true,
-          "Front Security Gate": true
-        }
+        ]
       },
-      "Order": {
-        "order": 192
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "D.E.O."
+        ]
       }
     }
   }

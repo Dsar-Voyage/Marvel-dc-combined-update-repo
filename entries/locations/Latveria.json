@@ -3,18 +3,53 @@
     "id": "Latveria",
     "components": {
       "Location": {
-        "x": -17,
-        "y": 27,
-        "name": "Latveria",
-        "radius": 1,
-        "region": "Central European Sovereign Belt",
-        "factions": [
-          "Latverian State"
-        ],
-        "basicInfo": "A fortified state of severe civic order, advanced engineering, public discipline, and national pride shaped around concentrated rule. Public order, municipal services, and advanced fabrication make the country feel competent in ways that complicate any easy outsider reading of tyranny.\n\n## LAYOUT\nA fortified state — Doomstadt center, an old quarter maintained rather than preserved, an industrial ward, a scientific annex, catacomb vaults beneath, and a border bastion. Everything is clean, functional, and monitored.\n\n## WHO IS HERE\nLatverian citizens who are materially better off than the coverage suggests and careful about saying so, officials whose loyalty is not simple fear, and Doombots that are indistinguishable from personnel.\n\n## ACCESS\nLegal entry at the border bastion with documentation. Doom's invitation supersedes everything. Once inside, the player's usual methods are crimes.\n\n## WHAT YOU CAN DO HERE\nConduct diplomacy with a head of state. Use Latverian engineering. Witness something and become a criminal in a sovereign nation. Discover that the country works. Leave while leaving is still simple.",
+        "entryAreaId": "Latveria Old Quarter",
+        "parentRegion": "Central European Sovereign Belt"
+      },
+      "Order": {
+        "order": 27
+      },
+      "Transform": {
+        "position": {
+          "x": -17,
+          "y": 27
+        }
+      },
+      "Name": {
+        "name": "Latveria"
+      },
+      "Description": {
+        "text": "A fortified state of severe civic order, advanced engineering, public discipline, and national pride shaped around concentrated rule. Public order, municipal services, and advanced fabrication make the country feel competent in ways that complicate any easy outsider reading of tyranny.\n\n## LAYOUT\nA fortified state — Doomstadt center, an old quarter maintained rather than preserved, an industrial ward, a scientific annex, catacomb vaults beneath, and a border bastion. Everything is clean, functional, and monitored.\n\n## WHO IS HERE\nLatverian citizens who are materially better off than the coverage suggests and careful about saying so, officials whose loyalty is not simple fear, and Doombots that are indistinguishable from personnel.\n\n## ACCESS\nLegal entry at the border bastion with documentation. Doom's invitation supersedes everything. Once inside, the player's usual methods are crimes.\n\n## WHAT YOU CAN DO HERE\nConduct diplomacy with a head of state. Use Latverian engineering. Witness something and become a criminal in a sovereign nation. Discover that the country works. Leave while leaving is still simple."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nLatveria is safest when you obey its visible structure and most revealing when you watch what citizens avoid saying. Surveillance, patronage, scientific control and real material competence reinforce one another, and dissent is hard to separate from treason. Citizens navigate by tone, timing, and what can be said in which room. Doctor Doom (Victor von Doom) rules from Castle Heights, and his loans and engineers now bind three neighboring states to Latveria.\n\n## SECRET\nWorkers who vanish from rosters are in the Catacomb Vaults, building something under Doomstadt Center with no public budget line. Supply wagons enter the vaults at night with industrial parts but no food deliveries.\n\n## PEOPLE\n- Castle Heights: Doctor Doom, or a Doombot, and his household ministers.\n- Doomstadt Center: officials, citizens, and Doombots indistinguishable from personnel.\n- Scientific Annex: engineers offered advancement with strings attached.\n- Industrial Ward: workers and supervisors who expect gratitude rather than questions.\n- Border Bastion: customs officers with impeccable paperwork.\n- Latveria Old Quarter: a café where people speak carefully.\n\n## HOOKS\n- A worker disappears from a roster.\n- A device works perfectly for the wrong reason.\n- A visitor is offered a position in the Scientific Annex.\n\n## REGIONAL MAP PLACEMENT\nLatveria lies in Central European Sovereign Belt, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nLatveria is safest when you obey its visible structure and most revealing when you watch what citizens avoid saying. Surveillance, patronage, scientific control and real material competence reinforce one another, and dissent is hard to separate from treason. Citizens navigate by tone, timing, and what can be said in which room. Doctor Doom (Victor von Doom) rules from Castle Heights, and his loans and engineers now bind three neighboring states to Latveria.\n\n## SECRET\nWorkers who vanish from rosters are in the Catacomb Vaults, building something under Doomstadt Center with no public budget line. Supply wagons enter the vaults at night with industrial parts but no food deliveries.\n\n## PEOPLE\n- Castle Heights: Doctor Doom, or a Doombot, and his household ministers.\n- Doomstadt Center: officials, citizens, and Doombots indistinguishable from personnel.\n- Scientific Annex: engineers offered advancement with strings attached.\n- Industrial Ward: workers and supervisors who expect gratitude rather than questions.\n- Border Bastion: customs officers with impeccable paperwork.\n- Latveria Old Quarter: a café where people speak carefully.\n\n## HOOKS\n- A worker disappears from a roster.\n- A device works perfectly for the wrong reason.\n- A visitor is offered a position in the Scientific Annex.\n\n## REGIONAL MAP PLACEMENT\nLatveria lies in Central European Sovereign Belt, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/c6898747-1660-49d1-91b3-86d41595c844.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 7,
+        "max": 51
+      },
+      "VisualTags": {
+        "tags": [
           "stone citadel",
           "iron banners",
           "eastern european roofs",
@@ -23,37 +58,15 @@
           "fortified walls",
           "cold civic plazas",
           "gothic-tech architecture"
-        ],
-        "npcLevelRange": {
-          "min": 7,
-          "max": 51
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/c6898747-1660-49d1-91b3-86d41595c844.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Latveria Old Quarter": true,
-          "Border Bastion": true,
-          "Castle Heights": true,
-          "Catacomb Vaults": true,
-          "Industrial Ward": true,
-          "Doomstadt Center": true,
-          "Scientific Annex": true
-        }
+        ]
       },
-      "Order": {
-        "order": 27
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Latverian State"
+        ]
       }
     }
   }

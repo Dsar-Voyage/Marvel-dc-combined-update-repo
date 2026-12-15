@@ -3,18 +3,53 @@
     "id": "Iron Heights Penitentiary",
     "components": {
       "Location": {
-        "x": -21,
-        "y": -21,
-        "name": "Iron Heights Penitentiary",
-        "radius": 1,
-        "region": "Central United States Hero Belt",
-        "factions": [
-          "A.R.G.U.S."
-        ],
-        "basicInfo": "A major metahuman prison complex built for high-security incarceration, specialized restraint, and the constant threat of breakout from inmates ordinary corrections systems were never meant to hold. Iron Heights is industrial, severe, and engineered to suppress both power and hope.\n\n## LAYOUT\nA metahuman prison built around specialized restraint — power-suppression infrastructure integrated into the structure, segregated blocks by capability, and a medical wing that doubles as a research facility.\n\n## WHO IS HERE\nCorrectional officers with metahuman training, medical staff whose practices are ethically contested, administrators managing a facility that is chronically over capacity, and inmates whose containment is engineered individually.\n\n## ACCESS\nFormal process, legal visits, and specialist authorization for the suppression wings. Transfers are logged carefully because the facility's population is politically sensitive.\n\n## WHAT YOU CAN DO HERE\nInterview an inmate whose capability explains a case. Investigate suppression practices that cross a line. Arrange a transfer. Be held here and experience suppression directly. Trigger a breach in a facility that expects one.",
+        "entryAreaId": "Front Processing",
+        "parentRegion": "Central United States Hero Belt"
+      },
+      "Order": {
+        "order": 225
+      },
+      "Transform": {
+        "position": {
+          "x": -21,
+          "y": -21
+        }
+      },
+      "Name": {
+        "name": "Iron Heights Penitentiary"
+      },
+      "Description": {
+        "text": "A major metahuman prison complex built for high-security incarceration, specialized restraint, and the constant threat of breakout from inmates ordinary corrections systems were never meant to hold. Iron Heights is industrial, severe, and engineered to suppress both power and hope.\n\n## LAYOUT\nA metahuman prison built around specialized restraint — power-suppression infrastructure integrated into the structure, segregated blocks by capability, and a medical wing that doubles as a research facility.\n\n## WHO IS HERE\nCorrectional officers with metahuman training, medical staff whose practices are ethically contested, administrators managing a facility that is chronically over capacity, and inmates whose containment is engineered individually.\n\n## ACCESS\nFormal process, legal visits, and specialist authorization for the suppression wings. Transfers are logged carefully because the facility's population is politically sensitive.\n\n## WHAT YOU CAN DO HERE\nInterview an inmate whose capability explains a case. Investigate suppression practices that cross a line. Arrange a transfer. Be held here and experience suppression directly. Trigger a breach in a facility that expects one."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nIron Heights relies on routine. When routine breaks, everything about the prison becomes a force multiplier for chaos. It holds the Flash's Rogues, metahuman gang members from Dakota City and other speedster-region criminals.\n\n## SECRET\nMedical Segregation runs experiments on inmates' powers, and A.R.G.U.S. buys the results. The clue: inmates returned from medical with new needle marks and power suppression that lasts longer than it should.\n\n## CUSTODY\nInmates organize by power and by crew; guards are hard, some cruel, some bought. Power suppression is the main control. Escape needs someone to break the suppression grid and makes the escapee a fugitive with every speedster hunting. Legal release is slow and needs a lawyer willing to fight the state. A contract deal comes from A.R.G.U.S. and comes with a handler. An outside break, usually by the Rogues, creates a debt.\n\n## REGIONAL MAP PLACEMENT\nIron Heights Penitentiary lies in Central United States Hero Belt, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nIron Heights relies on routine. When routine breaks, everything about the prison becomes a force multiplier for chaos. It holds the Flash's Rogues, metahuman gang members from Dakota City and other speedster-region criminals.\n\n## SECRET\nMedical Segregation runs experiments on inmates' powers, and A.R.G.U.S. buys the results. The clue: inmates returned from medical with new needle marks and power suppression that lasts longer than it should.\n\n## CUSTODY\nInmates organize by power and by crew; guards are hard, some cruel, some bought. Power suppression is the main control. Escape needs someone to break the suppression grid and makes the escapee a fugitive with every speedster hunting. Legal release is slow and needs a lawyer willing to fight the state. A contract deal comes from A.R.G.U.S. and comes with a handler. An outside break, usually by the Rogues, creates a debt.\n\n## REGIONAL MAP PLACEMENT\nIron Heights Penitentiary lies in Central United States Hero Belt, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/9400c1ad-d701-429d-8716-165a429bd837.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 4,
+        "max": 42
+      },
+      "VisualTags": {
+        "tags": [
           "metahuman prison",
           "industrial containment",
           "floodlights",
@@ -23,36 +58,15 @@
           "security bridge",
           "suppression hardware",
           "concrete isolation wards"
-        ],
-        "npcLevelRange": {
-          "min": 4,
-          "max": 42
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/9400c1ad-d701-429d-8716-165a429bd837.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Front Processing": true,
-          "Cellblock A": true,
-          "Cellblock B": true,
-          "Control Bridge": true,
-          "Transport Yard": true,
-          "Medical Segregation": true
-        }
+        ]
       },
-      "Order": {
-        "order": 225
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "A.R.G.U.S."
+        ]
       }
     }
   }

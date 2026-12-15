@@ -3,25 +3,33 @@
     "id": "Rail Depot Spine",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "St. Roch"
+      },
+      "Name": {
+        "name": "Rail Depot Spine"
+      },
+      "Description": {
+        "text": "A service corridor of depots, transfer sheds, machine lots and discreet movement for cargo too valuable or dangerous to leave unattended. Sidings run beside long brick sheds and locked containers under floodlights. Couplings bang and diesels idle at all hours. Armed escorts ride with certain crates, and the crews never ask which ones."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/111c4997-2dd2-4ac7-b880-7c571f3396ef.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Excavation Quarter",
           "French Blocks",
           "Cathedral Blocks"
-        ],
-        "description": "A service corridor of depots, transfer sheds, machine lots and discreet movement for cargo too valuable or dangerous to leave unattended. Sidings run beside long brick sheds and locked containers under floodlights. Couplings bang and diesels idle at all hours. Armed escorts ride with certain crates, and the crews never ask which ones.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/111c4997-2dd2-4ac7-b880-7c571f3396ef.png"
-          }
-        },
-        "name": "Rail Depot Spine"
+        ]
       }
     }
   }

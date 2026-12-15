@@ -3,50 +3,63 @@
     "id": "Blüdhaven Blackline Warehouse",
     "components": {
       "Location": {
-        "x": 14,
-        "y": -32,
-        "name": "Blüdhaven Blackline Warehouse",
-        "radius": 1,
-        "region": "Blüdhaven Haven Docks and Shipyards",
-        "factions": [],
-        "basicInfo": "A half-abandoned dock warehouse converted into a rising crew's lair, with cargo space, blind corners, and just enough distance from normal life to make bad plans sound smart.\n\n## LAYOUT\nA dock warehouse with most of its floor still empty, a mezzanine office, and loading doors that face away from the road. Cargo containers provide cover and blind corners. Sound echoes badly, which cuts both ways.\n\n## WHO IS HERE\nA crew establishing itself. Dock workers nearby who notice activity and price their silence. Whoever the crew is currently in business with.\n\n## ACCESS\nControlled by whoever holds it, which changes. The dock's own access rules apply and are enforced by longshoremen rather than police.\n\n## WHAT YOU CAN DO HERE\nStore or move something. Hold a meeting with people you do not trust. Fortify a position that has too many entrances. Lose the warehouse to a better-organized crew and learn what that costs in Blüdhaven.",
+        "entryAreaId": "Blackline Warehouse War Room",
+        "parentRegion": "Blüdhaven Haven Docks and Shipyards"
+      },
+      "Order": {
+        "order": 237
+      },
+      "Transform": {
+        "position": {
+          "x": 14,
+          "y": -32
+        }
+      },
+      "Name": {
+        "name": "Blüdhaven Blackline Warehouse"
+      },
+      "Description": {
+        "text": "A half-abandoned dock warehouse converted into a rising crew's lair, with cargo space, blind corners, and just enough distance from normal life to make bad plans sound smart.\n\n## LAYOUT\nA dock warehouse with most of its floor still empty, a mezzanine office, and loading doors that face away from the road. Cargo containers provide cover and blind corners. Sound echoes badly, which cuts both ways.\n\n## WHO IS HERE\nA crew establishing itself. Dock workers nearby who notice activity and price their silence. Whoever the crew is currently in business with.\n\n## ACCESS\nControlled by whoever holds it, which changes. The dock's own access rules apply and are enforced by longshoremen rather than police.\n\n## WHAT YOU CAN DO HERE\nStore or move something. Hold a meeting with people you do not trust. Fortify a position that has too many entrances. Lose the warehouse to a better-organized crew and learn what that costs in Blüdhaven."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "A safe house on the Blüdhaven waterfront that exists only if a story opens it; it is not a public place or a default destination, and no other character's base, home or scene is ever moved here.\n\n## SITUATION\nLongshoremen on the next pier notice everything that comes through the Loading Gate and price their silence weekly. A bigger crew used this warehouse before and left a locked cage in the Blackline Warehouse Stash Cage area they still want back.\n\n## HOOKS\n- The previous tenants return for the locked cage.\n\n## REGIONAL MAP PLACEMENT\nBlüdhaven Blackline Warehouse lies in Blüdhaven Haven Docks and Shipyards, on the map of Greater Gotham.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "A safe house on the Blüdhaven waterfront that exists only if a story opens it; it is not a public place or a default destination, and no other character's base, home or scene is ever moved here.\n\n## SITUATION\nLongshoremen on the next pier notice everything that comes through the Loading Gate and price their silence weekly. A bigger crew used this warehouse before and left a locked cage in the Blackline Warehouse Stash Cage area they still want back.\n\n## HOOKS\n- The previous tenants return for the locked cage.\n\n## REGIONAL MAP PLACEMENT\nBlüdhaven Blackline Warehouse lies in Blüdhaven Haven Docks and Shipyards, on the map of Greater Gotham."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/cd1800dd-5bc1-4e97-becb-e61f6856449c.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 2,
+        "max": 39
+      },
+      "VisualTags": {
+        "tags": [
           "dock warehouse lair",
           "shipping crates",
           "catwalk shadows",
           "loading gate",
           "contraband stash",
           "industrial hideout"
-        ],
-        "npcLevelRange": {
-          "min": 2,
-          "max": 39
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/cd1800dd-5bc1-4e97-becb-e61f6856449c.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Blackline Warehouse War Room": true,
-          "Blackline Warehouse Stash Cage": true,
-          "Blackline Warehouse Crash Corner": true,
-          "Loading Gate": true
-        }
+        ]
       },
-      "Order": {
-        "order": 237
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

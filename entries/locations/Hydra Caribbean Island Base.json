@@ -3,18 +3,53 @@
     "id": "Hydra Caribbean Island Base",
     "components": {
       "Location": {
-        "x": -27.9,
-        "y": -28.2,
-        "name": "Hydra Caribbean Island Base",
-        "radius": 1,
-        "region": "Caribbean Villain Archipelago",
-        "factions": [
-          "Hydra"
-        ],
-        "basicInfo": "A covert fascist stronghold of bunkers, training yards, clandestine labs, and deeply layered command systems built to survive defeat by planning for the next phase before the current one ends. Hydra Caribbean Island Base is cold, efficient, and ideological down to its concrete.\n\n## LAYOUT\nA layered stronghold of bunkers, training yards, clandestine laboratories, and compartmented command. Built into terrain with redundancy at every level. Nothing here is a single point of failure by design.\n\n## WHO IS HERE\nHydra personnel at every rank, scientists working on programs described in euphemism, and recruits in training who believe in it. Compartmentalization is doctrine.\n\n## ACCESS\nMembership, capture, or breach. There is no diplomatic access. The base's layers mean reaching one section confers nothing about the next.\n\n## WHAT YOU CAN DO HERE\nInfiltrate a compartmented organization. Recover research. Discover a program's actual objective. Find a recruit who has started doubting. Be captured and processed by people who are patient and thorough.",
+        "entryAreaId": "Hydra Island Harbor Gate",
+        "parentRegion": "Caribbean Villain Archipelago"
+      },
+      "Order": {
+        "order": 231
+      },
+      "Transform": {
+        "position": {
+          "x": -27.9,
+          "y": -28.2
+        }
+      },
+      "Name": {
+        "name": "Hydra Caribbean Island Base"
+      },
+      "Description": {
+        "text": "A covert fascist stronghold of bunkers, training yards, clandestine labs, and deeply layered command systems built to survive defeat by planning for the next phase before the current one ends. Hydra Caribbean Island Base is cold, efficient, and ideological down to its concrete.\n\n## LAYOUT\nA layered stronghold of bunkers, training yards, clandestine laboratories, and compartmented command. Built into terrain with redundancy at every level. Nothing here is a single point of failure by design.\n\n## WHO IS HERE\nHydra personnel at every rank, scientists working on programs described in euphemism, and recruits in training who believe in it. Compartmentalization is doctrine.\n\n## ACCESS\nMembership, capture, or breach. There is no diplomatic access. The base's layers mean reaching one section confers nothing about the next.\n\n## WHAT YOU CAN DO HERE\nInfiltrate a compartmented organization. Recover research. Discover a program's actual objective. Find a recruit who has started doubting. Be captured and processed by people who are patient and thorough."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nHydra's strength here is the belief that loss is temporary. The base trains recruits for cells across the Americas and runs programs in the Lab Annex described only by euphemism. Every section is compartmented: the Training Ground staff do not know what the Lab Annex makes, and the Hydra Island Command Bunker answers to Baron Strucker through a relay nobody on the island can trace.\n\n## SECRET\nThe Lab Annex is testing a cybernetic loyalty implant on recruits from the Training Ground. Recruits who wash out are not sent home; their names stay on the Hydra Island Detention Cells roster with no release date.\n\n## PEOPLE\n- Hydra Island Command Bunker: the base commander and signal officers.\n- Training Ground: drill instructors and recruits, some starting to doubt.\n- Hydra Island Harbor Gate: guards and a local boat pilot who runs supplies and hates it.\n\n## CUSTODY\nThe Hydra Island Detention Cells hold captured agents, washed-out recruits and leverage prisoners. Hydra keeps prisoners apart and lets them believe the others talked; guards are true believers, but kitchen and supply staff from nearby islands are bought cheaply. Ways out: escape means beating the bunker locks and the Hydra Island Harbor Gate patrol boats, and makes a fugitive Hydra never stops hunting; legal release does not exist here, though a foreign government can negotiate a prisoner exchange that takes months; a contract deal means agreeing to work for Hydra, with an implant or a handler attached; an outside break needs someone who can hit an island fortress, and that rescuer will want something back.\n\n## HOOKS\n- A recruit at the Training Ground passes a note through the supply boat.\n- A prisoner exchange is being arranged, and one name on the list is wrong.\n\n## REGIONAL MAP PLACEMENT\nHydra Caribbean Island Base lies in Caribbean Villain Archipelago, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nHydra's strength here is the belief that loss is temporary. The base trains recruits for cells across the Americas and runs programs in the Lab Annex described only by euphemism. Every section is compartmented: the Training Ground staff do not know what the Lab Annex makes, and the Hydra Island Command Bunker answers to Baron Strucker through a relay nobody on the island can trace.\n\n## SECRET\nThe Lab Annex is testing a cybernetic loyalty implant on recruits from the Training Ground. Recruits who wash out are not sent home; their names stay on the Hydra Island Detention Cells roster with no release date.\n\n## PEOPLE\n- Hydra Island Command Bunker: the base commander and signal officers.\n- Training Ground: drill instructors and recruits, some starting to doubt.\n- Hydra Island Harbor Gate: guards and a local boat pilot who runs supplies and hates it.\n\n## CUSTODY\nThe Hydra Island Detention Cells hold captured agents, washed-out recruits and leverage prisoners. Hydra keeps prisoners apart and lets them believe the others talked; guards are true believers, but kitchen and supply staff from nearby islands are bought cheaply. Ways out: escape means beating the bunker locks and the Hydra Island Harbor Gate patrol boats, and makes a fugitive Hydra never stops hunting; legal release does not exist here, though a foreign government can negotiate a prisoner exchange that takes months; a contract deal means agreeing to work for Hydra, with an implant or a handler attached; an outside break needs someone who can hit an island fortress, and that rescuer will want something back.\n\n## HOOKS\n- A recruit at the Training Ground passes a note through the supply boat.\n- A prisoner exchange is being arranged, and one name on the list is wrong.\n\n## REGIONAL MAP PLACEMENT\nHydra Caribbean Island Base lies in Caribbean Villain Archipelago, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/65de7c9d-2edb-4a9e-9328-546f6df84022.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 54
+      },
+      "VisualTags": {
+        "tags": [
           "island bunker complex",
           "fascist command architecture",
           "training yards",
@@ -23,36 +58,15 @@
           "militarized harbor",
           "armory block",
           "storm-facing concrete"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 54
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/65de7c9d-2edb-4a9e-9328-546f6df84022.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Hydra Island Harbor Gate": true,
-          "Lab Annex": true,
-          "Armory Block": true,
-          "Hydra Island Command Bunker": true,
-          "Hydra Island Detention Cells": true,
-          "Training Ground": true
-        }
+        ]
       },
-      "Order": {
-        "order": 231
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Hydra"
+        ]
       }
     }
   }

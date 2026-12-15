@@ -3,18 +3,53 @@
     "id": "Department H Headquarters — Ottawa",
     "components": {
       "Location": {
-        "x": 28.9,
-        "y": 31.2,
-        "name": "Department H Headquarters — Ottawa",
-        "radius": 1,
-        "region": "Great Lakes, Ontario, and Rust Belt Corridor",
-        "factions": [
-          "Alpha Flight"
-        ],
-        "basicInfo": "A Canadian federal command and research center built for superhuman matters, national defense, and classified response to extraordinary threats. Department H combines a public bureaucratic shell with a deeper security logic shaped by the knowledge that Canada needs its own strategic answers in a world of unstable powers.\n\n## LAYOUT\nA federal command and research center with operations floors, laboratories, and secure areas. Modest exterior, substantial interior. Everything runs on Canadian federal process, which is slower and better documented than its American equivalents.\n\n## WHO IS HERE\nFederal officials, researchers, Alpha Flight members and support staff, and civil servants who have outlasted several governments and several team rosters.\n\n## ACCESS\nFederal clearance with escort. Cooperation with foreign agencies is possible, documented, and requires a formal request that will be answered.\n\n## WHAT YOU CAN DO HERE\nCoordinate officially and get a real answer. Access Canadian records on superhuman matters. Discover a program that a previous government approved and this one has not reviewed. Be recruited properly, with paperwork.",
+        "entryAreaId": "Department H Medical Bay",
+        "parentRegion": "Great Lakes, Ontario, and Rust Belt Corridor"
+      },
+      "Order": {
+        "order": 246
+      },
+      "Transform": {
+        "position": {
+          "x": 28.9,
+          "y": 31.2
+        }
+      },
+      "Name": {
+        "name": "Department H Headquarters — Ottawa"
+      },
+      "Description": {
+        "text": "A Canadian federal command and research center built for superhuman matters, national defense, and classified response to extraordinary threats. Department H combines a public bureaucratic shell with a deeper security logic shaped by the knowledge that Canada needs its own strategic answers in a world of unstable powers.\n\n## LAYOUT\nA federal command and research center with operations floors, laboratories, and secure areas. Modest exterior, substantial interior. Everything runs on Canadian federal process, which is slower and better documented than its American equivalents.\n\n## WHO IS HERE\nFederal officials, researchers, Alpha Flight members and support staff, and civil servants who have outlasted several governments and several team rosters.\n\n## ACCESS\nFederal clearance with escort. Cooperation with foreign agencies is possible, documented, and requires a formal request that will be answered.\n\n## WHAT YOU CAN DO HERE\nCoordinate officially and get a real answer. Access Canadian records on superhuman matters. Discover a program that a previous government approved and this one has not reviewed. Be recruited properly, with paperwork."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nDepartment H exists because Canada cannot outsource extraordinary defense to foreign heroes or agencies, and that independence comes with secrecy and compromises. Alpha Flight reports here, Heather Hudson most often; the director answers to a minister who changes with elections.\n\n## SECRET\nThe Department H Research Wing has revived a powered-soldier program a previous government shut down. Its test subjects are housed in the Department H Medical Bay under false names, and Alpha Flight has not been briefed. Someone inside is also selling prototypes, which have surfaced in smuggler scrap in Toronto. The clue is a Logistics Yard shipping record for a crate marked \"surplus furniture\" that needed four guards.\n\n## PEOPLE\nCareer civil servants in the Federal Lobby, researchers in the Department H Research Wing, quartermasters in the Armory Lockers, and Alpha Flight members passing through the Department H Training Annex.\n\n## HOOKS\n- A recruit applies through proper channels and is fast-tracked into a program with no name.\n\n## REGIONAL MAP PLACEMENT\nDepartment H Headquarters — Ottawa lies in Great Lakes, Ontario, and Rust Belt Corridor, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nDepartment H exists because Canada cannot outsource extraordinary defense to foreign heroes or agencies, and that independence comes with secrecy and compromises. Alpha Flight reports here, Heather Hudson most often; the director answers to a minister who changes with elections.\n\n## SECRET\nThe Department H Research Wing has revived a powered-soldier program a previous government shut down. Its test subjects are housed in the Department H Medical Bay under false names, and Alpha Flight has not been briefed. Someone inside is also selling prototypes, which have surfaced in smuggler scrap in Toronto. The clue is a Logistics Yard shipping record for a crate marked \"surplus furniture\" that needed four guards.\n\n## PEOPLE\nCareer civil servants in the Federal Lobby, researchers in the Department H Research Wing, quartermasters in the Armory Lockers, and Alpha Flight members passing through the Department H Training Annex.\n\n## HOOKS\n- A recruit applies through proper channels and is fast-tracked into a program with no name.\n\n## REGIONAL MAP PLACEMENT\nDepartment H Headquarters — Ottawa lies in Great Lakes, Ontario, and Rust Belt Corridor, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/6554fc81-13c7-453a-aec8-d5d20e5dd47a.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 41
+      },
+      "VisualTags": {
+        "tags": [
           "federal command center",
           "canadian government complex",
           "operations floor",
@@ -23,37 +58,15 @@
           "armory lockers",
           "vehicle yard",
           "cold modern administration"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 41
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/6554fc81-13c7-453a-aec8-d5d20e5dd47a.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Department H Medical Bay": true,
-          "Federal Lobby": true,
-          "Department H Research Wing": true,
-          "Armory Lockers": true,
-          "Logistics Yard": true,
-          "Department H Training Annex": true,
-          "Department H Operations Floor": true
-        }
+        ]
       },
-      "Order": {
-        "order": 246
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Alpha Flight"
+        ]
       }
     }
   }

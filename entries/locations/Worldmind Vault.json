@@ -3,18 +3,53 @@
     "id": "Worldmind Vault",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Worldmind Vault",
-        "radius": 1,
-        "region": "Worldmind Plateau",
-        "factions": [
-          "Nova Corps"
-        ],
-        "basicInfo": "A secure archive and systems chamber where planetary memory, tactical data, and strategic intelligence are centralized. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Intake Dock, Main Lab, Archive Wing, Containment Shell.\n\n## LAYOUT\nA cognition core housed and maintained by staff who describe the work as care, Nova Force regulation controls, memory stacks holding Xandarian civilization in full, and a sealed interface for direct communion.\n\n## WHO IS HERE\nTechnicians, archivists, and the Worldmind itself, which remembers every conversation it has had.\n\n## ACCESS\nHigh Xandarian authorization. Few request direct communion twice.\n\n## WHAT YOU CAN DO HERE\nQuery the full record of a civilization. Investigate a Nova Force overdraw. Commune directly. Discover the memory stacks include periods Xandar would rather not revisit.",
+        "entryAreaId": "Cognition Core",
+        "parentRegion": "Worldmind Plateau"
+      },
+      "Order": {
+        "order": 149
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Worldmind Vault"
+      },
+      "Description": {
+        "text": "A secure archive and systems chamber where planetary memory, tactical data, and strategic intelligence are centralized. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Intake Dock, Main Lab, Archive Wing, Containment Shell.\n\n## LAYOUT\nA cognition core housed and maintained by staff who describe the work as care, Nova Force regulation controls, memory stacks holding Xandarian civilization in full, and a sealed interface for direct communion.\n\n## WHO IS HERE\nTechnicians, archivists, and the Worldmind itself, which remembers every conversation it has had.\n\n## ACCESS\nHigh Xandarian authorization. Few request direct communion twice.\n\n## WHAT YOU CAN DO HERE\nQuery the full record of a civilization. Investigate a Nova Force overdraw. Commune directly. Discover the memory stacks include periods Xandar would rather not revisit."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Worldmind Vault stores more than information. It stores the assumptions Xandar has about how the universe can still be governed. The Worldmind, a living computer holding Xandarian civilization in full, regulates the Nova Force and has begun refusing requests it judges reckless.\n\n## SECRET\nThe Failsafe Chamber can withdraw the Nova Force from every helmet at once. It needs two Centurion codes; one code on file belongs to a Centurion listed as dead in Nova Command's Casualty Archive, so either the record or the death is false.\n\n## PEOPLE\nCognition Core and Technician Quarters: technicians who describe the work as care. Memory Stacks: archivists. Restricted Interface: the Worldmind itself, courteous and exact, which remembers every conversation it has had.\n\n## HOOKS\n- The Worldmind asks a visitor, not the Corps, to find out whether the dead Centurion is dead.\n\n## REGIONAL MAP PLACEMENT\nWorldmind Vault lies in Worldmind Plateau, on the map of Xandar.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Worldmind Vault stores more than information. It stores the assumptions Xandar has about how the universe can still be governed. The Worldmind, a living computer holding Xandarian civilization in full, regulates the Nova Force and has begun refusing requests it judges reckless.\n\n## SECRET\nThe Failsafe Chamber can withdraw the Nova Force from every helmet at once. It needs two Centurion codes; one code on file belongs to a Centurion listed as dead in Nova Command's Casualty Archive, so either the record or the death is false.\n\n## PEOPLE\nCognition Core and Technician Quarters: technicians who describe the work as care. Memory Stacks: archivists. Restricted Interface: the Worldmind itself, courteous and exact, which remembers every conversation it has had.\n\n## HOOKS\n- The Worldmind asks a visitor, not the Corps, to find out whether the dead Centurion is dead.\n\n## REGIONAL MAP PLACEMENT\nWorldmind Vault lies in Worldmind Plateau, on the map of Xandar."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/4a8e1270-77bc-4b31-a66a-1ac511f2a1af.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 45
+      },
+      "VisualTags": {
+        "tags": [
           "vaulted data core",
           "living interface",
           "memory sphere",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 45
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/4a8e1270-77bc-4b31-a66a-1ac511f2a1af.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Cognition Core": true,
-          "Nova Force Regulation": true,
-          "Memory Stacks": true,
-          "Restricted Interface": true,
-          "Technician Quarters": true,
-          "Failsafe Chamber": true
-        }
+        ]
       },
-      "Order": {
-        "order": 149
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Nova Corps"
+        ]
       }
     }
   }

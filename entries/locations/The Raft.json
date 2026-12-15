@@ -3,19 +3,53 @@
     "id": "The Raft",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 5,
-        "name": "The Raft",
-        "radius": 1,
-        "region": "Upper New York Bay",
-        "factions": [
-          "S.H.I.E.L.D.",
-          "Thunderbolts"
-        ],
-        "basicInfo": "A superhuman prison facility built for high-risk inmates, specialist containment, and emergency lockdown under extreme pressure. The Raft is austere, heavily compartmentalized, and designed around the assumption that any breach could cascade into a city-scale disaster within minutes.\n\n## LAYOUT\nA hardened island facility reached only by air or secured boat. Containment blocks radiate from a central control spine so no cell corridor connects directly to another. Power-suppression is built into the walls rather than the fittings. Every route out passes at least three checkpoints and one of them is always staffed.\n\n## WHO IS HERE\nCorrectional staff on rotation who do not socialize with inmates, specialist containment technicians, a medical unit, and federal liaisons who arrive without notice. Inmates are high-risk by definition and segregated by capability rather than sentence.\n\n## ACCESS\nFormal clearance, escorted transit, and biometric checks. Legal visits are permitted and heavily supervised. There is no informal route in, and the facility's designers assumed anyone attempting one would be extremely capable.\n\n## WHAT YOU CAN DO HERE\nInterview an inmate under supervision. Consult records that exist nowhere else. Deliver or collect a prisoner. Observe a containment procedure that reveals more about the institution than the inmate. Be held here. A breach is a regional emergency and everyone on the island knows their part in it.",
+        "entryAreaId": "Dock Intake",
+        "parentRegion": "Upper New York Bay"
+      },
+      "Order": {
+        "order": 33
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 5
+        }
+      },
+      "Name": {
+        "name": "The Raft"
+      },
+      "Description": {
+        "text": "A superhuman prison facility built for high-risk inmates, specialist containment, and emergency lockdown under extreme pressure. The Raft is austere, heavily compartmentalized, and designed around the assumption that any breach could cascade into a city-scale disaster within minutes.\n\n## LAYOUT\nA hardened island facility reached only by air or secured boat. Containment blocks radiate from a central control spine so no cell corridor connects directly to another. Power-suppression is built into the walls rather than the fittings. Every route out passes at least three checkpoints and one of them is always staffed.\n\n## WHO IS HERE\nCorrectional staff on rotation who do not socialize with inmates, specialist containment technicians, a medical unit, and federal liaisons who arrive without notice. Inmates are high-risk by definition and segregated by capability rather than sentence.\n\n## ACCESS\nFormal clearance, escorted transit, and biometric checks. Legal visits are permitted and heavily supervised. There is no informal route in, and the facility's designers assumed anyone attempting one would be extremely capable.\n\n## WHAT YOU CAN DO HERE\nInterview an inmate under supervision. Consult records that exist nowhere else. Deliver or collect a prisoner. Observe a containment procedure that reveals more about the institution than the inmate. Be held here. A breach is a regional emergency and everyone on the island knows their part in it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Raft is built on the assumption that it will fail eventually; its design is about surviving the first minutes of a breach, not preventing every one. Each cell ring can be flooded with suppression gas from the Control Spine, and the Dock Intake can be sealed with the transfer boat still inside.\n\n## SECRET\nThe Transfer Hangar runs a quiet program: inmates logged as medical transfers are flown out to Thunderbolts operations under Baron Zemo, and some never return. The clue is a manifest marked medical with no matching entry in the Medical Lockdown log.\n\n## CUSTODY\nInmates sort themselves by power class and by who they worked for outside; Sinister Six veterans, Maggia soldiers and independents hold separate tiers of each cell ring and settle grudges in the minutes the suppression field cycles during count. Guards split three ways: career staff who play it straight, a few bought by Kingpin's Network to carry messages and cigarettes, and newer hires who are frightened of their wards. Favors, phone time, medication and news are the currency. A famous name gets tested on the first day; an unknown one gets pressured to join a tier.\nFour ways out, none free. Escape means beating the wall dampeners, the shift schedule and the water, with help inside, and makes the escapee a fugitive with permanent heat. Legal release runs through lawyers, testimony and served time, slowly. A contract release trades freedom for service, usually a Thunderbolts leash under Baron Zemo with a handler and conditions that follow the inmate out. An outside break means someone powerful spent resources on the inmate, and that debt will be called.\n\n## REGIONAL MAP PLACEMENT\nThe Raft lies in Upper New York Bay, on the map of Greater New York.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Raft is built on the assumption that it will fail eventually; its design is about surviving the first minutes of a breach, not preventing every one. Each cell ring can be flooded with suppression gas from the Control Spine, and the Dock Intake can be sealed with the transfer boat still inside.\n\n## SECRET\nThe Transfer Hangar runs a quiet program: inmates logged as medical transfers are flown out to Thunderbolts operations under Baron Zemo, and some never return. The clue is a manifest marked medical with no matching entry in the Medical Lockdown log.\n\n## CUSTODY\nInmates sort themselves by power class and by who they worked for outside; Sinister Six veterans, Maggia soldiers and independents hold separate tiers of each cell ring and settle grudges in the minutes the suppression field cycles during count. Guards split three ways: career staff who play it straight, a few bought by Kingpin's Network to carry messages and cigarettes, and newer hires who are frightened of their wards. Favors, phone time, medication and news are the currency. A famous name gets tested on the first day; an unknown one gets pressured to join a tier.\nFour ways out, none free. Escape means beating the wall dampeners, the shift schedule and the water, with help inside, and makes the escapee a fugitive with permanent heat. Legal release runs through lawyers, testimony and served time, slowly. A contract release trades freedom for service, usually a Thunderbolts leash under Baron Zemo with a handler and conditions that follow the inmate out. An outside break means someone powerful spent resources on the inmate, and that debt will be called.\n\n## REGIONAL MAP PLACEMENT\nThe Raft lies in Upper New York Bay, on the map of Greater New York."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/519e0f7b-6128-470d-9e18-514b04669f54.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "offshore prison",
           "steel cell rings",
           "stormy water",
@@ -24,36 +58,16 @@
           "armed transfer deck",
           "reinforced hangar",
           "gray industrial sea"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 40
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/519e0f7b-6128-470d-9e18-514b04669f54.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Dock Intake": true,
-          "Cell Ring A": true,
-          "Cell Ring B": true,
-          "Control Spine": true,
-          "Transfer Hangar": true,
-          "Medical Lockdown": true
-        }
+        ]
       },
-      "Order": {
-        "order": 33
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "S.H.I.E.L.D.",
+          "Thunderbolts"
+        ]
       }
     }
   }

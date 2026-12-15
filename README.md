@@ -20,11 +20,13 @@ published update lists exactly which sections and entries changed.
 | [`releases/`](releases/) | Per release: `<release>.changes.md` (machine list of changed sections and entries) and `<release>.hashes.json`. |
 | [`MANIFEST.json`](MANIFEST.json) | Current release, layout and file hashes. |
 
-The files use Voyage's current layout, engine v38 (since 2026-12-02): the world keeps every record as an entity in
-`initialGameState.entities`, and each record section here (`npcs`, `locations`, `areas`, `triggerDefinitions`,
-`quests`, `questTriggers`, `narrativeEvents`, `objectives` ...) holds those entities keyed by id. An id is usually the
-record's name; it is an 8-character id where the name collides with another record type. Releases up to 12.01 used
-the older flat layout; they are in this repository's git history.
+The files use Voyage's current layout, engine v39 (39/9, on production since 2026-12-15): the world keeps every
+record as an entity in `initialGameState.entities`, and each record section here (`npcs`, `locations`, `areas`,
+`triggerDefinitions`, `quests`, `questTriggers`, `narrativeEvents`, `objectives` ...) holds those entities keyed by id.
+In v39 many records carry their name and text in shared `Name` and `Description` components next to their own
+(places, regions, lore, skills, factions ...); copy the whole entity. An id is usually the record's name; it is an
+8-character id where the name collides with another record type. Releases 12.03 to 12.14 used engine v38 and releases
+up to 12.01 the older flat layout; they are in this repository's git history.
 
 ## Updating your own save or remix
 

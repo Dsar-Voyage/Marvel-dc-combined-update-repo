@@ -3,25 +3,33 @@
     "id": "Downtown Hub",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Hub City"
+      },
+      "Name": {
+        "name": "Downtown Hub"
+      },
+      "Description": {
+        "text": "Courthouses, office towers, municipal decay and money moving through systems nobody trusts define this grim central district. Soot-dark courthouses stand beside half-empty glass towers under a yellow-grey haze. Bail bondsmen's neon burns all night opposite the courthouse doors. Once the office crowds leave, the wind is the loudest thing."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/0c1ddc1a-eb26-4c3c-96c9-1ff1aaf3ea62.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "The Cauldron",
           "Old Financial Row",
           "South Freight Line"
-        ],
-        "description": "Courthouses, office towers, municipal decay and money moving through systems nobody trusts define this grim central district. Soot-dark courthouses stand beside half-empty glass towers under a yellow-grey haze. Bail bondsmen's neon burns all night opposite the courthouse doors. Once the office crowds leave, the wind is the loudest thing.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/0c1ddc1a-eb26-4c3c-96c9-1ff1aaf3ea62.png"
-          }
-        },
-        "name": "Downtown Hub"
+        ]
       }
     }
   }

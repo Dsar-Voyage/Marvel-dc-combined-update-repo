@@ -3,18 +3,53 @@
     "id": "Hall of Justice",
     "components": {
       "Location": {
-        "x": -34,
-        "y": 8,
-        "name": "Hall of Justice",
-        "radius": 1,
-        "region": "Washington and Mid-Atlantic Federal Corridor",
-        "factions": [
-          "Justice League"
-        ],
-        "basicInfo": "The Justice League's public headquarters in Washington, D.C. (from New York about three hours by train or an hour by jet or plane, never a short ride across a park), a major Earthside coordination center that serves as both public symbol and practical hub for heroic briefings, diplomacy, and rapid response. The building has to handle heroics, diplomacy, public reassurance, and bureaucratic friction in the same day without dropping the mask of competence.\n\n## LAYOUT\nA public-facing coordination center with a grand atrium, exhibition space, and briefing rooms above — plus operational levels the tour does not include. The building is deliberately welcoming and deliberately layered.\n\n## WHO IS HERE\nLeague members rotating through, liaison staff from several agencies, visiting delegations, and members of the public on tours. The public presence is the point rather than a compromise.\n\n## ACCESS\nThe atrium and exhibits are genuinely open. Briefing levels require standing or invitation. Operational access is by membership or formal request, and requests are answered.\n\n## WHAT YOU CAN DO HERE\nMake a formal request for assistance and receive a real answer. Attend a diplomatic reception. Meet a League member in a professional capacity. Use the coordination infrastructure. Be the public the building was designed to reassure.",
+        "entryAreaId": "Embassy Hall",
+        "parentRegion": "Washington and Mid-Atlantic Federal Corridor"
+      },
+      "Order": {
+        "order": 145
+      },
+      "Transform": {
+        "position": {
+          "x": -34,
+          "y": 8
+        }
+      },
+      "Name": {
+        "name": "Hall of Justice"
+      },
+      "Description": {
+        "text": "The Justice League's public headquarters in Washington, D.C. (from New York about three hours by train or an hour by jet or plane, never a short ride across a park), a major Earthside coordination center that serves as both public symbol and practical hub for heroic briefings, diplomacy, and rapid response. The building has to handle heroics, diplomacy, public reassurance, and bureaucratic friction in the same day without dropping the mask of competence.\n\n## LAYOUT\nA public-facing coordination center with a grand atrium, exhibition space, and briefing rooms above — plus operational levels the tour does not include. The building is deliberately welcoming and deliberately layered.\n\n## WHO IS HERE\nLeague members rotating through, liaison staff from several agencies, visiting delegations, and members of the public on tours. The public presence is the point rather than a compromise.\n\n## ACCESS\nThe atrium and exhibits are genuinely open. Briefing levels require standing or invitation. Operational access is by membership or formal request, and requests are answered.\n\n## WHAT YOU CAN DO HERE\nMake a formal request for assistance and receive a real answer. Attend a diplomatic reception. Meet a League member in a professional capacity. Use the coordination infrastructure. Be the public the building was designed to reassure."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Hall is where logistics and theater meet. School tours, embassy visits, emergency launches and evidence handling share one roof, so small administrative failures become political ones. Wonder Woman receives delegations in the Grand Atrium; Martian Manhunter (J'onn J'onzz), Cyborg (Victor Stone) and John Stewart run the Hall of Justice Operations Floor.\n\n## SECRET\nThe Hall of Justice Archive Vault stores evidence from League cases, and one A.R.G.U.S. liaison has been copying it for Amanda Waller. The clue: an evidence box sealed with a different tape than the Hall uses.\n\n## PEOPLE\n- Grand Atrium: Wonder Woman, Booster Gold, Elongated Man, Plastic Man with tour groups.\n- Hall of Justice Training Annex: Firestorm, Metamorpho, Katana. Embassy Hall: Animal Man, Blue Devil.\n\n## HOOKS\n- At the Hall of Justice Open House a visitor recognizes something they should not, a family asks for help, a donor wants a private word, or a false alarm becomes real.\n\n## REGIONAL MAP PLACEMENT\nHall of Justice lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Hall is where logistics and theater meet. School tours, embassy visits, emergency launches and evidence handling share one roof, so small administrative failures become political ones. Wonder Woman receives delegations in the Grand Atrium; Martian Manhunter (J'onn J'onzz), Cyborg (Victor Stone) and John Stewart run the Hall of Justice Operations Floor.\n\n## SECRET\nThe Hall of Justice Archive Vault stores evidence from League cases, and one A.R.G.U.S. liaison has been copying it for Amanda Waller. The clue: an evidence box sealed with a different tape than the Hall uses.\n\n## PEOPLE\n- Grand Atrium: Wonder Woman, Booster Gold, Elongated Man, Plastic Man with tour groups.\n- Hall of Justice Training Annex: Firestorm, Metamorpho, Katana. Embassy Hall: Animal Man, Blue Devil.\n\n## HOOKS\n- At the Hall of Justice Open House a visitor recognizes something they should not, a family asks for help, a donor wants a private word, or a false alarm becomes real.\n\n## REGIONAL MAP PLACEMENT\nHall of Justice lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/20bc619c-51e5-49bc-a237-3f935719a9dc.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 6,
+        "max": 44
+      },
+      "VisualTags": {
+        "tags": [
           "heroic monument",
           "broad marble hall",
           "public atrium",
@@ -23,37 +58,15 @@
           "diplomatic chamber",
           "hero statuary",
           "earthside headquarters"
-        ],
-        "npcLevelRange": {
-          "min": 6,
-          "max": 44
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/20bc619c-51e5-49bc-a237-3f935719a9dc.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Embassy Hall": true,
-          "Grand Atrium": true,
-          "Hall of Justice Archive Vault": true,
-          "Secure Hangar": true,
-          "Hall of Justice Training Annex": true,
-          "Hall of Justice Operations Floor": true,
-          "Medical Response Wing": true
-        }
+        ]
       },
-      "Order": {
-        "order": 145
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Justice League"
+        ]
       }
     }
   }

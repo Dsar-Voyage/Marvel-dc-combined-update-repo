@@ -3,18 +3,53 @@
     "id": "Warhawk Academies",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Warhawk Academies",
-        "radius": 1,
-        "region": "Warhawk Academy Mesa",
-        "factions": [
-          "Thanagarian Empire"
-        ],
-        "basicInfo": "A severe training complex where flight, tactics, discipline, and imperial identity are forged together. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Pilgrim Way, Inner Court, Scriptorium, Silent Terrace.\n\n## LAYOUT\nEnclosed flight cages for aerial training, a doctrine hall teaching Thanagarian theory as settled fact, cadet roosts assigned by public ranking, and a washout yard at ground level.\n\n## WHO IS HERE\nInstructors who do not hold back, cadets watching the rankings, and washouts who remain in service and never leave the ground again.\n\n## ACCESS\nCadet enrollment or military authorization.\n\n## WHAT YOU CAN DO HERE\nTrain in three dimensions against someone better. Argue doctrine in the abstract only. Move roost after a ranking shift. Wash out and discover it is permanent and not framed as punishment.",
+        "entryAreaId": "Flight Cages",
+        "parentRegion": "Warhawk Academy Mesa"
+      },
+      "Order": {
+        "order": 183
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Warhawk Academies"
+      },
+      "Description": {
+        "text": "A severe training complex where flight, tactics, discipline, and imperial identity are forged together. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Pilgrim Way, Inner Court, Scriptorium, Silent Terrace.\n\n## LAYOUT\nEnclosed flight cages for aerial training, a doctrine hall teaching Thanagarian theory as settled fact, cadet roosts assigned by public ranking, and a washout yard at ground level.\n\n## WHO IS HERE\nInstructors who do not hold back, cadets watching the rankings, and washouts who remain in service and never leave the ground again.\n\n## ACCESS\nCadet enrollment or military authorization.\n\n## WHAT YOU CAN DO HERE\nTrain in three dimensions against someone better. Argue doctrine in the abstract only. Move roost after a ranking shift. Wash out and discover it is permanent and not framed as punishment."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe academies train every Thanagarian officer. Rankings are posted publicly after every assessment and cadets move roosts accordingly. Washouts remain in service and never fly again.\n\n## SECRET\nThe Washout Yard has become the downcity's link to the officer class. Washed-out cadets know both worlds and have been passing word between them, including the Assessment Hall's schedule.\n\n## PEOPLE\n- Flight Cages: instructors who do not hold back.\n- Cadet Roosts and Assessment Hall: cadets watching the rankings.\n- Washout Yard and Harness Workshop: washouts working ground duty.\n\n## HOOKS\n- A cadet facing a final assessment asks a visitor for help.\n- A washout offers a route into the Nth Metal Foundries.\n\n## SCHEDULE\nThis location runs a fixed timetable. See the world lore entry \"Warhawk Academies — Weekly Schedule\" for the full weekly structure and apply it consistently: scheduled blocks happen whether or not the player attends, absence is noticed by the people whose job it is to notice, and the administrative consequence arrives later rather than immediately.\n\n## REGIONAL MAP PLACEMENT\nWarhawk Academies lies in Warhawk Academy Mesa, on the map of Thanagar.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe academies train every Thanagarian officer. Rankings are posted publicly after every assessment and cadets move roosts accordingly. Washouts remain in service and never fly again.\n\n## SECRET\nThe Washout Yard has become the downcity's link to the officer class. Washed-out cadets know both worlds and have been passing word between them, including the Assessment Hall's schedule.\n\n## PEOPLE\n- Flight Cages: instructors who do not hold back.\n- Cadet Roosts and Assessment Hall: cadets watching the rankings.\n- Washout Yard and Harness Workshop: washouts working ground duty.\n\n## HOOKS\n- A cadet facing a final assessment asks a visitor for help.\n- A washout offers a route into the Nth Metal Foundries.\n\n## SCHEDULE\nThis location runs a fixed timetable. See the world lore entry \"Warhawk Academies — Weekly Schedule\" for the full weekly structure and apply it consistently: scheduled blocks happen whether or not the player attends, absence is noticed by the people whose job it is to notice, and the administrative consequence arrives later rather than immediately.\n\n## REGIONAL MAP PLACEMENT\nWarhawk Academies lies in Warhawk Academy Mesa, on the map of Thanagar."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/e5ad89c1-99f6-4db6-a39a-82cb2158385f.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 45
+      },
+      "VisualTags": {
+        "tags": [
           "training aerie",
           "military banners",
           "sparring rings",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 45
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/e5ad89c1-99f6-4db6-a39a-82cb2158385f.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Flight Cages": true,
-          "Doctrine Hall": true,
-          "Cadet Roosts": true,
-          "Washout Yard": true,
-          "Harness Workshop": true,
-          "Assessment Hall": true
-        }
+        ]
       },
-      "Order": {
-        "order": 183
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Thanagarian Empire"
+        ]
       }
     }
   }

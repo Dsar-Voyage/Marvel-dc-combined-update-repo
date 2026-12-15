@@ -3,18 +3,53 @@
     "id": "Themyscira",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Themyscira",
-        "radius": 1,
-        "region": "Themyscira — Paradise Island",
-        "factions": [
-          "Themysciran Amazons"
-        ],
-        "basicInfo": "A hidden island realm of white stone cities, red-tiled roofs, sacred groves, clear coves, cliffside roads, bronze monuments, training grounds, temples, vineyards, and fortified harbors under warm Mediterranean light. Amazon civic life, scholarship, ritual, military discipline, and deliberate beauty share the same landscape.\n\n## LAYOUT\nClassical architecture in genuine use rather than ruin, training grounds worn smooth, harbor cliffs, active temples, and a concealing barrier felt rather than seen.\n\n## WHO IS HERE\nAmazon warriors, priestesses, craftspeople, the royal house, and the occasional guest whose presence is being formally debated.\n\n## ACCESS\nAmazon escort, divine act, or genuine accident — and accidents are investigated thoroughly.\n\n## WHAT YOU CAN DO HERE\nPetition the royal house. Train with immortals. Attend a temple that is a working place of worship. Force the isolation argument open again by existing here.\n\n## PRESSURE\nEvery visitor forces the isolation argument open again. Immortality makes grudges unresolvable and decisions permanent, and departure is a political matter rather than a personal one.\n\n## ORDINARY LIFE\nDays are structured and unhurried: training, craft, scholarship, cultivation, and worship, repeated across centuries by choice. Amazons cook together, compete constantly and good-naturedly, swim, argue philosophy, and maintain friendships thousands of years old. Festivals mark the year. There are no children, and the absence shapes how the society thinks about the future without making it grim. A guest can be genuinely happy here, and many have found leaving harder than arriving.",
+        "entryAreaId": "Cliff Watch",
+        "parentRegion": "Themyscira — Paradise Island"
+      },
+      "Order": {
+        "order": 61
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Themyscira"
+      },
+      "Description": {
+        "text": "A hidden island realm of white stone cities, red-tiled roofs, sacred groves, clear coves, cliffside roads, bronze monuments, training grounds, temples, vineyards, and fortified harbors under warm Mediterranean light. Amazon civic life, scholarship, ritual, military discipline, and deliberate beauty share the same landscape.\n\n## LAYOUT\nClassical architecture in genuine use rather than ruin, training grounds worn smooth, harbor cliffs, active temples, and a concealing barrier felt rather than seen.\n\n## WHO IS HERE\nAmazon warriors, priestesses, craftspeople, the royal house, and the occasional guest whose presence is being formally debated.\n\n## ACCESS\nAmazon escort, divine act, or genuine accident — and accidents are investigated thoroughly.\n\n## WHAT YOU CAN DO HERE\nPetition the royal house. Train with immortals. Attend a temple that is a working place of worship. Force the isolation argument open again by existing here.\n\n## PRESSURE\nEvery visitor forces the isolation argument open again. Immortality makes grudges unresolvable and decisions permanent, and departure is a political matter rather than a personal one.\n\n## ORDINARY LIFE\nDays are structured and unhurried: training, craft, scholarship, cultivation, and worship, repeated across centuries by choice. Amazons cook together, compete constantly and good-naturedly, swim, argue philosophy, and maintain friendships thousands of years old. Festivals mark the year. There are no children, and the absence shapes how the society thinks about the future without making it grim. A guest can be genuinely happy here, and many have found leaving harder than arriving."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThemyscira's peace is actively maintained. Ritual, memory, martial culture and divine expectation shape how guests are measured and how disagreement is contained. Guests are read constantly: how they carry power, how they speak of duty, whether they mistake kindness for a lack of standards. Disagreement rarely looks loud, and it is never shallow; right now the Royal Forum is close to a vote on opening the island.\n\n## SECRET\nBeneath the Temple Precinct is the sealed door the island was founded to guard. The watch tablets record fresh scoring on the outer seal from the other side.\n\n## PEOPLE\n- Royal Forum: Hippolyta, her counselors, and the scribes who record every debate.\n- Cliff Watch: Philippus and the sentries of the harbor cliffs.\n- Temple Precinct: Nubia, priestesses, and pilgrims from the island's own villages.\n- Amazon Training Grounds: Artemis of Bana-Mighdall, drill mistresses, and sparring Amazons who compete constantly and cheerfully.\n- Amazon Artisan Terraces and Outer Gardens: smiths, weavers, vintners, and teachers.\n\n## HOOKS\n- A surface crew is shipwrecked at the Harbor of Silence.\n- An Amazon asks a guest to carry a letter to the outside world, against the law.\n\n## REGIONAL MAP PLACEMENT\nThemyscira lies in Themyscira — Paradise Island, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThemyscira's peace is actively maintained. Ritual, memory, martial culture and divine expectation shape how guests are measured and how disagreement is contained. Guests are read constantly: how they carry power, how they speak of duty, whether they mistake kindness for a lack of standards. Disagreement rarely looks loud, and it is never shallow; right now the Royal Forum is close to a vote on opening the island.\n\n## SECRET\nBeneath the Temple Precinct is the sealed door the island was founded to guard. The watch tablets record fresh scoring on the outer seal from the other side.\n\n## PEOPLE\n- Royal Forum: Hippolyta, her counselors, and the scribes who record every debate.\n- Cliff Watch: Philippus and the sentries of the harbor cliffs.\n- Temple Precinct: Nubia, priestesses, and pilgrims from the island's own villages.\n- Amazon Training Grounds: Artemis of Bana-Mighdall, drill mistresses, and sparring Amazons who compete constantly and cheerfully.\n- Amazon Artisan Terraces and Outer Gardens: smiths, weavers, vintners, and teachers.\n\n## HOOKS\n- A surface crew is shipwrecked at the Harbor of Silence.\n- An Amazon asks a guest to carry a letter to the outside world, against the law.\n\n## REGIONAL MAP PLACEMENT\nThemyscira lies in Themyscira — Paradise Island, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/22d76a18-6198-4aeb-bd44-466bb3cf9bc9.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 6,
+        "max": 44
+      },
+      "VisualTags": {
+        "tags": [
           "white marble",
           "bronze armor",
           "sunlit cliffs",
@@ -23,37 +58,15 @@
           "training arenas",
           "azure sea",
           "mythic island fortifications"
-        ],
-        "npcLevelRange": {
-          "min": 6,
-          "max": 44
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/22d76a18-6198-4aeb-bd44-466bb3cf9bc9.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Cliff Watch": true,
-          "Royal Forum": true,
-          "Outer Gardens": true,
-          "Temple Precinct": true,
-          "Amazon Artisan Terraces": true,
-          "Amazon Training Grounds": true,
-          "Harbor of Silence": true
-        }
+        ]
       },
-      "Order": {
-        "order": 61
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Themysciran Amazons"
+        ]
       }
     }
   }

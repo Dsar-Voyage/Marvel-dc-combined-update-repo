@@ -3,24 +3,32 @@
     "id": "Honor Hall",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Imperial Guard Hall"
+      },
+      "Name": {
+        "name": "Honor Hall"
+      },
+      "Description": {
+        "text": "Displays of Imperial Guard members who died in service, arranged so the current roster passes them daily. Life-size statues stand in niches down a long polished gallery, lit by narrow shafts from above, and footsteps ring at every change of watch. Members touch the plinth of their title's last holder as they pass, and those plinths are worn bright."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/1b551b66-015c-4784-892b-e57131d739d8.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Succession Trials",
           "Fallen Standards"
-        ],
-        "description": "Displays of Imperial Guard members who died in service, arranged so the current roster passes them daily. Life-size statues stand in niches down a long polished gallery, lit by narrow shafts from above, and footsteps ring at every change of watch. Members touch the plinth of their title's last holder as they pass, and those plinths are worn bright.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/1b551b66-015c-4784-892b-e57131d739d8.png"
-          }
-        },
-        "name": "Honor Hall"
+        ]
       }
     }
   }

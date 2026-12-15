@@ -3,18 +3,53 @@
     "id": "Helicarrier",
     "components": {
       "Location": {
-        "x": -20,
-        "y": 35,
-        "name": "Helicarrier",
-        "radius": 1,
-        "region": "Washington and Mid-Atlantic Federal Corridor",
-        "factions": [
-          "S.H.I.E.L.D."
-        ],
-        "basicInfo": "A massive airborne command platform serving as a mobile headquarters, surveillance base, launch carrier, and strategic response station for high-level intelligence operations. The Helicarrier is less a vehicle than a flying institution, built to move state power through the sky without asking permission from the terrain below.\n\n## LAYOUT\nA mobile airborne command platform — flight deck, hangar bays, operations center, detention wing, and crew quarters, all arranged around keeping the thing in the air. Position is classified and changes. Everything is louder than personnel admit.\n\n## WHO IS HERE\nS.H.I.E.L.D. crew on long rotations, flight and engineering staff, analysts, and whoever is currently being held or debriefed. Command staff are visible and access is not.\n\n## ACCESS\nBy authorized transport only. There is no walking on. Boarding without clearance means the aircraft is already in serious trouble.\n\n## WHAT YOU CAN DO HERE\nReceive a briefing at the highest available level. Be debriefed under conditions that are technically voluntary. Access global surveillance. Watch a launch. Discover that the platform's position matters to what is being planned.",
+        "entryAreaId": "Flight Deck",
+        "parentRegion": "Washington and Mid-Atlantic Federal Corridor"
+      },
+      "Order": {
+        "order": 75
+      },
+      "Transform": {
+        "position": {
+          "x": -20,
+          "y": 35
+        }
+      },
+      "Name": {
+        "name": "Helicarrier"
+      },
+      "Description": {
+        "text": "A massive airborne command platform serving as a mobile headquarters, surveillance base, launch carrier, and strategic response station for high-level intelligence operations. The Helicarrier is less a vehicle than a flying institution, built to move state power through the sky without asking permission from the terrain below.\n\n## LAYOUT\nA mobile airborne command platform — flight deck, hangar bays, operations center, detention wing, and crew quarters, all arranged around keeping the thing in the air. Position is classified and changes. Everything is louder than personnel admit.\n\n## WHO IS HERE\nS.H.I.E.L.D. crew on long rotations, flight and engineering staff, analysts, and whoever is currently being held or debriefed. Command staff are visible and access is not.\n\n## ACCESS\nBy authorized transport only. There is no walking on. Boarding without clearance means the aircraft is already in serious trouble.\n\n## WHAT YOU CAN DO HERE\nReceive a briefing at the highest available level. Be debriefed under conditions that are technically voluntary. Access global surveillance. Watch a launch. Discover that the platform's position matters to what is being planned."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Helicarrier is S.H.I.E.L.D.'s answer to local accountability: altitude and motion. Nick Fury commands from the Command Bridge, Dum Dum Dugan runs the Helicarrier Security Spine, and Deathlok works in the Helicarrier Engineering Core. Its position decides which country's law applies to its prisoners.\n\n## SECRET\nThe Intelligence Deck holds a copy of the GDA's hero files, taken by a S.H.I.E.L.D. mole inside the Pentagon complex. The clue: a GDA file number on a S.H.I.E.L.D. briefing sheet.\n\n## CUSTODY\nThe Helicarrier Detention Cells hold people S.H.I.E.L.D. has not decided how to classify. Guards are professional and hard to buy; information is the contraband. Escape means jumping from an aircraft with nowhere to land. Legal release depends on which government claims the prisoner and moves slowly. A contract deal makes the prisoner a S.H.I.E.L.D. asset with a handler. An outside break means attacking a flying fortress and earns a permanent enemy.\n\n## REGIONAL MAP PLACEMENT\nHelicarrier lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Helicarrier is S.H.I.E.L.D.'s answer to local accountability: altitude and motion. Nick Fury commands from the Command Bridge, Dum Dum Dugan runs the Helicarrier Security Spine, and Deathlok works in the Helicarrier Engineering Core. Its position decides which country's law applies to its prisoners.\n\n## SECRET\nThe Intelligence Deck holds a copy of the GDA's hero files, taken by a S.H.I.E.L.D. mole inside the Pentagon complex. The clue: a GDA file number on a S.H.I.E.L.D. briefing sheet.\n\n## CUSTODY\nThe Helicarrier Detention Cells hold people S.H.I.E.L.D. has not decided how to classify. Guards are professional and hard to buy; information is the contraband. Escape means jumping from an aircraft with nowhere to land. Legal release depends on which government claims the prisoner and moves slowly. A contract deal makes the prisoner a S.H.I.E.L.D. asset with a handler. An outside break means attacking a flying fortress and earns a permanent enemy.\n\n## REGIONAL MAP PLACEMENT\nHelicarrier lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/b516b29a-4072-4d4d-9854-7611d27ecc94.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 42
+      },
+      "VisualTags": {
+        "tags": [
           "airborne carrier",
           "flight deck",
           "hangar grid",
@@ -23,38 +58,15 @@
           "skyborne fortress",
           "detention cells",
           "surveillance command platform"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 42
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/b516b29a-4072-4d4d-9854-7611d27ecc94.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Flight Deck": true,
-          "Hangar Grid": true,
-          "Helicarrier Medical Bay": true,
-          "Command Bridge": true,
-          "Helicarrier Security Spine": true,
-          "Helicarrier Detention Cells": true,
-          "Helicarrier Engineering Core": true,
-          "Intelligence Deck": true
-        }
+        ]
       },
-      "Order": {
-        "order": 75
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "S.H.I.E.L.D."
+        ]
       }
     }
   }

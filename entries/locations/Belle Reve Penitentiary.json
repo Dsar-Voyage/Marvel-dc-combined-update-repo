@@ -3,19 +3,53 @@
     "id": "Belle Reve Penitentiary",
     "components": {
       "Location": {
-        "x": -17.9,
-        "y": -34.2,
-        "name": "Belle Reve Penitentiary",
-        "radius": 1,
-        "region": "Louisiana Gulf Coast",
-        "factions": [
-          "Suicide Squad",
-          "A.R.G.U.S."
-        ],
-        "basicInfo": "A federal black-site prison complex built for metahuman detention, coercive recruitment, classified transfers, and the legal gray zones nobody wants on camera. Cells, intake wings, black-budget annexes, and transport infrastructure all make the site feel like a state secret pretending to be a prison.\n\n## LAYOUT\nA federal facility in swampland — command ward, detention blocks, medical, and briefing areas for operations that are not acknowledged. The swamp is the perimeter and it works. Everything is documented and most of it is classified.\n\n## WHO IS HERE\nCorrectional and federal staff, medical personnel, Task Force X handlers, and inmates who are prisoners, assets, or both. Amanda Waller's authority here exceeds anything published.\n\n## ACCESS\nFederal authorization. Legal visits are permitted and supervised heavily. There is no informal access and the swamp discourages departure.\n\n## WHAT YOU CAN DO HERE\nBe recruited into an operation you cannot refuse. Interview an inmate the system has classified. Negotiate with Waller, who honors terms exactly as written. Discover a detention with no charge behind it.",
+        "entryAreaId": "Front Intake",
+        "parentRegion": "Louisiana Gulf Coast"
+      },
+      "Order": {
+        "order": 217
+      },
+      "Transform": {
+        "position": {
+          "x": -17.9,
+          "y": -34.2
+        }
+      },
+      "Name": {
+        "name": "Belle Reve Penitentiary"
+      },
+      "Description": {
+        "text": "A federal black-site prison complex built for metahuman detention, coercive recruitment, classified transfers, and the legal gray zones nobody wants on camera. Cells, intake wings, black-budget annexes, and transport infrastructure all make the site feel like a state secret pretending to be a prison.\n\n## LAYOUT\nA federal facility in swampland — command ward, detention blocks, medical, and briefing areas for operations that are not acknowledged. The swamp is the perimeter and it works. Everything is documented and most of it is classified.\n\n## WHO IS HERE\nCorrectional and federal staff, medical personnel, Task Force X handlers, and inmates who are prisoners, assets, or both. Amanda Waller's authority here exceeds anything published.\n\n## ACCESS\nFederal authorization. Legal visits are permitted and supervised heavily. There is no informal access and the swamp discourages departure.\n\n## WHAT YOU CAN DO HERE\nBe recruited into an operation you cannot refuse. Interview an inmate the system has classified. Negotiate with Waller, who honors terms exactly as written. Discover a detention with no charge behind it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nBelle Reve blurs prison, intelligence work and state convenience. Intake logs, transfer orders and off-book annexes matter as much as bars. People disappear into process here: a mislabeled file or an advanced transfer can cause a catastrophe while procedure is followed. Amanda Waller runs it from the Command Ward.\n\n## SECRET\nBelle Reve Medical Isolation holds detainees with no conviction, chosen as future Suicide Squad members. The clue: intake records with blank sentencing fields.\n\n## PEOPLE\n- Command Ward: Amanda Waller.\n- Black Ops Annex: Rick Flag, Deadshot (Floyd Lawton), Bronze Tiger (Ben Turner), Peacemaker (Christopher Smith), Savant.\n- Transfer Yard: Captain Boomerang, Count Vertigo, Vigilante. Metahuman Wing: Killer Frost (Caitlin Snow), King Shark, Plastique.\n- General Cellblocks: Black Spider. Belle Reve Medical Isolation: Thinker.\n\n## CUSTODY\nSquad members rule the yard, guards fear Amanda Waller more than inmates, and favors buy small comforts. Escape means the swamp and an explosive implant. Legal release is almost impossible. A contract deal is the Squad: a bomb in the neck and a mission. An outside break makes an enemy of Amanda Waller.\n\n## REGIONAL MAP PLACEMENT\nBelle Reve Penitentiary lies in Louisiana Gulf Coast, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nBelle Reve blurs prison, intelligence work and state convenience. Intake logs, transfer orders and off-book annexes matter as much as bars. People disappear into process here: a mislabeled file or an advanced transfer can cause a catastrophe while procedure is followed. Amanda Waller runs it from the Command Ward.\n\n## SECRET\nBelle Reve Medical Isolation holds detainees with no conviction, chosen as future Suicide Squad members. The clue: intake records with blank sentencing fields.\n\n## PEOPLE\n- Command Ward: Amanda Waller.\n- Black Ops Annex: Rick Flag, Deadshot (Floyd Lawton), Bronze Tiger (Ben Turner), Peacemaker (Christopher Smith), Savant.\n- Transfer Yard: Captain Boomerang, Count Vertigo, Vigilante. Metahuman Wing: Killer Frost (Caitlin Snow), King Shark, Plastique.\n- General Cellblocks: Black Spider. Belle Reve Medical Isolation: Thinker.\n\n## CUSTODY\nSquad members rule the yard, guards fear Amanda Waller more than inmates, and favors buy small comforts. Escape means the swamp and an explosive implant. Legal release is almost impossible. A contract deal is the Squad: a bomb in the neck and a mission. An outside break makes an enemy of Amanda Waller.\n\n## REGIONAL MAP PLACEMENT\nBelle Reve Penitentiary lies in Louisiana Gulf Coast, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/cf2de8c1-b915-4fb3-9fc9-21006d959385.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 4,
+        "max": 38
+      },
+      "VisualTags": {
+        "tags": [
           "reinforced prison walls",
           "floodlights",
           "armored checkpoints",
@@ -24,37 +58,16 @@
           "watch towers",
           "black-site annex",
           "transport yard"
-        ],
-        "npcLevelRange": {
-          "min": 4,
-          "max": 38
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/cf2de8c1-b915-4fb3-9fc9-21006d959385.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Front Intake": true,
-          "Command Ward": true,
-          "Transfer Yard": true,
-          "Metahuman Wing": true,
-          "Black Ops Annex": true,
-          "Belle Reve Medical Isolation": true,
-          "General Cellblocks": true
-        }
+        ]
       },
-      "Order": {
-        "order": 217
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "A.R.G.U.S.",
+          "Suicide Squad"
+        ]
       }
     }
   }

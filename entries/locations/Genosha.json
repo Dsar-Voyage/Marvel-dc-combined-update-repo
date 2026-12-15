@@ -3,22 +3,53 @@
     "id": "Genosha",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Genosha",
-        "radius": 1,
-        "region": "Genosha Island Nation",
-        "factions": [
-          "X-Men",
-          "Brotherhood of Mutants",
-          "Marauders",
-          "Krakoa Nation",
-          "Mutant Liberation Front"
-        ],
-        "basicInfo": "An island mutant state marked by sovereignty, trauma, reconstruction, and the continuing argument over what mutant nationhood should mean after oppression and catastrophe. Fortified districts, civic art, and rebuilt infrastructure all sit beside scars no one can honestly call historical yet.\n\n## LAYOUT\nPartially rebuilt coastal districts beside ruins left deliberately standing, a memorial ground that is quiet and enormous, and reconstruction yards operating with too few crews.\n\n## WHO IS HERE\nSurvivors running the institutions, returnees arriving with plans, aid workers under conditions, and people who came specifically to be left alone.\n\n## ACCESS\nOpen, with damaged transit infrastructure. Entering the ruins casually is offensive.\n\n## WHAT YOU CAN DO HERE\nWork with survivor leadership as a government. Read the memorial ground. Find records implicating someone still in office abroad. Discover that rebuilding here is a political question, not a logistical one.",
+        "entryAreaId": "Harbor Wall",
+        "parentRegion": "Genosha Island Nation"
+      },
+      "Order": {
+        "order": 15
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Genosha"
+      },
+      "Description": {
+        "text": "An island mutant state marked by sovereignty, trauma, reconstruction, and the continuing argument over what mutant nationhood should mean after oppression and catastrophe. Fortified districts, civic art, and rebuilt infrastructure all sit beside scars no one can honestly call historical yet.\n\n## LAYOUT\nPartially rebuilt coastal districts beside ruins left deliberately standing, a memorial ground that is quiet and enormous, and reconstruction yards operating with too few crews.\n\n## WHO IS HERE\nSurvivors running the institutions, returnees arriving with plans, aid workers under conditions, and people who came specifically to be left alone.\n\n## ACCESS\nOpen, with damaged transit infrastructure. Entering the ruins casually is offensive.\n\n## WHAT YOU CAN DO HERE\nWork with survivor leadership as a government. Read the memorial ground. Find records implicating someone still in office abroad. Discover that rebuilding here is a political question, not a logistical one."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nGenosha is read by everyone differently: homeland, warning, fortress, target, dream. The survivor government runs the institutions, but the island has become a recruiting ground for every mutant cause Krakoa will not host, and its enemies have arrived under diplomatic cover.\n\n## SECRET\nA sentinel factory from the slave era survives under the Old Labor Zone. Nimrod is hidden inside it, and the Reclamation Works grid shows a power load no building accounts for.\n\n## PEOPLE\n- Citadel Hill: Exodus (Brotherhood), and Stryfe of the Mutant Liberation Front.\n- Embassy Quarter: Mystique (Raven Darkholme) and Destiny (Irene Adler) for Krakoa; Doctor Stasis on the aid panel; Tempo.\n- Mutant Commons: survivor families, Blob, Wildside recruiting.\n- Old Labor Zone: Black Tom Cassidy, Toad (Mortimer Toynbee), Sabretooth (Victor Creed), Forearm, Weapon H (Clayton Cortez), and the Marauders Blockbuster and Riptide.\n- Reclamation Works: Apocalypse (En Sabah Nur), Avalanche, John Sublime, Omega Sentinel (Karima Shapandar), Arclight, Reaper, and undermanned rebuilding crews.\n- Harbor Wall: Pyro (St. John Allerdyce), Harpoon, fishermen.\n\n## HOOKS\n- The memorial registry lists a living person as dead.\n- A survivor refuses the aid screening and asks for a witness.\n- An arms seller is offering the same cache to two buyers.\n\n## REGIONAL MAP PLACEMENT\nGenosha lies in Genosha Island Nation, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nGenosha is read by everyone differently: homeland, warning, fortress, target, dream. The survivor government runs the institutions, but the island has become a recruiting ground for every mutant cause Krakoa will not host, and its enemies have arrived under diplomatic cover.\n\n## SECRET\nA sentinel factory from the slave era survives under the Old Labor Zone. Nimrod is hidden inside it, and the Reclamation Works grid shows a power load no building accounts for.\n\n## PEOPLE\n- Citadel Hill: Exodus (Brotherhood), and Stryfe of the Mutant Liberation Front.\n- Embassy Quarter: Mystique (Raven Darkholme) and Destiny (Irene Adler) for Krakoa; Doctor Stasis on the aid panel; Tempo.\n- Mutant Commons: survivor families, Blob, Wildside recruiting.\n- Old Labor Zone: Black Tom Cassidy, Toad (Mortimer Toynbee), Sabretooth (Victor Creed), Forearm, Weapon H (Clayton Cortez), and the Marauders Blockbuster and Riptide.\n- Reclamation Works: Apocalypse (En Sabah Nur), Avalanche, John Sublime, Omega Sentinel (Karima Shapandar), Arclight, Reaper, and undermanned rebuilding crews.\n- Harbor Wall: Pyro (St. John Allerdyce), Harpoon, fishermen.\n\n## HOOKS\n- The memorial registry lists a living person as dead.\n- A survivor refuses the aid screening and asks for a witness.\n- An arms seller is offering the same cache to two buyers.\n\n## REGIONAL MAP PLACEMENT\nGenosha lies in Genosha Island Nation, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/575925fb-4ba6-4027-ad98-ffdd2973c7cf.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 41
+      },
+      "VisualTags": {
+        "tags": [
           "coastal fortifications",
           "rebuilt districts",
           "mutant murals",
@@ -27,39 +58,19 @@
           "state banners",
           "solar infrastructure",
           "memorial plazas"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 41
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/575925fb-4ba6-4027-ad98-ffdd2973c7cf.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Harbor Wall": true,
-          "Citadel Hill": true,
-          "Mutant Commons": true,
-          "Old Labor Zone": true,
-          "Embassy Quarter": true,
-          "Reclamation Works": true,
-          "Old Barracks": true,
-          "MLF Compound": true,
-          "Orchis Field Camp": true
-        }
+        ]
       },
-      "Order": {
-        "order": 15
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "X-Men",
+          "Marauders",
+          "Krakoa Nation",
+          "Brotherhood of Mutants",
+          "Mutant Liberation Front"
+        ]
       }
     }
   }

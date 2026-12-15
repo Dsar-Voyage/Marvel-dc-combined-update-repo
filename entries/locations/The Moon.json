@@ -3,18 +3,53 @@
     "id": "The Moon",
     "components": {
       "Location": {
-        "x": 20.9,
-        "y": 6.8,
-        "name": "The Moon",
-        "radius": 1,
-        "region": "Sol Sector",
-        "factions": [
-          "Inhumans"
-        ],
-        "basicInfo": "Earth's moon is a stark and silent frontier of crater fields, old stone, hidden chambers, and isolated enclaves where the distance from Earth becomes both protection and vulnerability. Though lifeless to most eyes, the Moon holds strategic, political, and symbolic importance for those who need separation from Earth without fully leaving its sphere.\n\n## LAYOUT\nLunar surface installations, low-gravity terrain, and sealed habitats connected by pressurized transit. Sight of Earth from everywhere on the near side. Older structures predate any current occupant.\n\n## WHO IS HERE\nInhuman presence, research staff, and whoever else has established a foothold. Populations are small and aware of each other.\n\n## ACCESS\nSpaceflight or teleportation, plus pressure protection outside habitats.\n\n## WHAT YOU CAN DO HERE\nReach an Inhuman settlement. Investigate structures older than any current claim. Use one-sixth gravity deliberately. Discover a foothold nobody on Earth knows about.",
+        "entryAreaId": "Silent Trench",
+        "parentRegion": "Sol Sector"
+      },
+      "Order": {
+        "order": 31
+      },
+      "Transform": {
+        "position": {
+          "x": 20.9,
+          "y": 6.8
+        }
+      },
+      "Name": {
+        "name": "The Moon"
+      },
+      "Description": {
+        "text": "Earth's moon is a stark and silent frontier of crater fields, old stone, hidden chambers, and isolated enclaves where the distance from Earth becomes both protection and vulnerability. Though lifeless to most eyes, the Moon holds strategic, political, and symbolic importance for those who need separation from Earth without fully leaving its sphere.\n\n## LAYOUT\nLunar surface installations, low-gravity terrain, and sealed habitats connected by pressurized transit. Sight of Earth from everywhere on the near side. Older structures predate any current occupant.\n\n## WHO IS HERE\nInhuman presence, research staff, and whoever else has established a foothold. Populations are small and aware of each other.\n\n## ACCESS\nSpaceflight or teleportation, plus pressure protection outside habitats.\n\n## WHAT YOU CAN DO HERE\nReach an Inhuman settlement. Investigate structures older than any current claim. Use one-sixth gravity deliberately. Discover a foothold nobody on Earth knows about."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Moon gives the Inhumans strategic distance, and that distance hardens their isolation: survival and separation have become the same political instinct. The Attilan Lunar Enclave sits in the Blue Area, where old Kree structures make the air breathable. Black Beetle works from the Observation Scar for the Reach.\n\n## SECRET\nBlack Beetle is building a Reach relay in the Silent Trench to monitor Earth and the Inhuman enclave. The clue: a scarab-shaped device buried in lunar dust with a faint signal.\n\n## PEOPLE\n- Royal Transit Hall: Inhuman guards and court officials.\n- Observation Scar: Black Beetle, posing as a lone alien scientist.\n\n## HOOKS\n- An Inhuman patrol finds the relay and blames Earth.\n\n## REGIONAL MAP PLACEMENT\nThe Moon lies in Sol Sector, on the star map of the Cosmos.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Moon gives the Inhumans strategic distance, and that distance hardens their isolation: survival and separation have become the same political instinct. The Attilan Lunar Enclave sits in the Blue Area, where old Kree structures make the air breathable. Black Beetle works from the Observation Scar for the Reach.\n\n## SECRET\nBlack Beetle is building a Reach relay in the Silent Trench to monitor Earth and the Inhuman enclave. The clue: a scarab-shaped device buried in lunar dust with a faint signal.\n\n## PEOPLE\n- Royal Transit Hall: Inhuman guards and court officials.\n- Observation Scar: Black Beetle, posing as a lone alien scientist.\n\n## HOOKS\n- An Inhuman patrol finds the relay and blames Earth.\n\n## REGIONAL MAP PLACEMENT\nThe Moon lies in Sol Sector, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/a726393d-0889-4f06-bf2c-76c1ec247b75.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 6,
+        "max": 44
+      },
+      "VisualTags": {
+        "tags": [
           "crater fields",
           "gray regolith",
           "earth on horizon",
@@ -27,37 +62,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 6,
-          "max": 44
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/a726393d-0889-4f06-bf2c-76c1ec247b75.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Silent Trench": true,
-          "Blue Area Ridge": true,
-          "Observation Scar": true,
-          "Royal Transit Hall": true,
-          "Crater Landing Zone": true,
-          "Terrigen Vault Annex": true,
-          "Attilan Lunar Enclave": true
-        }
+        ]
       },
-      "Order": {
-        "order": 31
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Inhumans"
+        ]
       }
     }
   }

@@ -3,18 +3,53 @@
     "id": "Hala Prime",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Hala Prime",
-        "radius": 1,
-        "region": "Hala Prime Core",
-        "factions": [
-          "Kree Empire"
-        ],
-        "basicInfo": "The imperial capital of the Kree, built around hierarchy, militarized prestige, and the clean visual language of empire. Rank is visible in architecture, in transit rights, and in skin color, and the city is arranged so no one can forget which tier they belong to.\n\n## LAYOUT\nA submerged approach to the Intelligence chamber, an Accuser tribunal of black stone, blue quarter terraces with clean air and quiet enforcement, and denser pink quarter districts below.\n\n## WHO IS HERE\nPure-blooded Kree above, mixed-blood Kree serving and building below, Accusers, and administrators for whom caste is a legal fact.\n\n## ACCESS\nTransit permission assigned by standing rather than walls. Nothing is fenced because access is controlled by rank.\n\n## WHAT YOU CAN DO HERE\nPetition the Supreme Intelligence and be asked a question instead. Face or observe an Accuser tribunal. Move between quarters and be read instantly. Recruit from a lower quarter where ambition is military or nothing.",
+        "entryAreaId": "Transit Hub",
+        "parentRegion": "Hala Prime Core"
+      },
+      "Order": {
+        "order": 52
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Hala Prime"
+      },
+      "Description": {
+        "text": "The imperial capital of the Kree, built around hierarchy, militarized prestige, and the clean visual language of empire. Rank is visible in architecture, in transit rights, and in skin color, and the city is arranged so no one can forget which tier they belong to.\n\n## LAYOUT\nA submerged approach to the Intelligence chamber, an Accuser tribunal of black stone, blue quarter terraces with clean air and quiet enforcement, and denser pink quarter districts below.\n\n## WHO IS HERE\nPure-blooded Kree above, mixed-blood Kree serving and building below, Accusers, and administrators for whom caste is a legal fact.\n\n## ACCESS\nTransit permission assigned by standing rather than walls. Nothing is fenced because access is controlled by rank.\n\n## WHAT YOU CAN DO HERE\nPetition the Supreme Intelligence and be asked a question instead. Face or observe an Accuser tribunal. Move between quarters and be read instantly. Recruit from a lower quarter where ambition is military or nothing."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nHala Prime assumes the empire is permanent, and every law and building is shaped by that assumption. Beneath it, the Genetic Registry has started scoring citizens and foreigners for hybrid value on the Supreme Intelligence's orders, and the Blue Quarter does not know.\n\n## SECRET\nIn the Transit Hub a Skrull deep-cover operative works as a transit administrator. Her stamps grant one tier more standing than the bearer holds; a player who compares two permits sees it.\n\n## PEOPLE\nAccuser Tribunal: Ronan the Accuser, hearing cases in black stone. Blue Quarter: terrace stewards and enforcers who never raise their voices. Pink Quarter: mixed-blood laborers, recruiters, and a records clerk who has seen the Registry's new column. Intelligence Chamber: interface attendants who speak for the Supreme Intelligence.\n\n## HOOKS\n- An audit of the party's transit papers turns personal when the auditor recognizes a family name.\n- A prisoner convoy arrives damaged, and the survivors say the attack came from a Kree ship.\n- A superior demands proof of loyalty, and the proof involves a Pink Quarter family.\n- A Registry file lands in the party's hands that no foreigner should have seen.\n\n## REGIONAL MAP PLACEMENT\nHala Prime lies in Hala Prime Core, on the map of Hala.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nHala Prime assumes the empire is permanent, and every law and building is shaped by that assumption. Beneath it, the Genetic Registry has started scoring citizens and foreigners for hybrid value on the Supreme Intelligence's orders, and the Blue Quarter does not know.\n\n## SECRET\nIn the Transit Hub a Skrull deep-cover operative works as a transit administrator. Her stamps grant one tier more standing than the bearer holds; a player who compares two permits sees it.\n\n## PEOPLE\nAccuser Tribunal: Ronan the Accuser, hearing cases in black stone. Blue Quarter: terrace stewards and enforcers who never raise their voices. Pink Quarter: mixed-blood laborers, recruiters, and a records clerk who has seen the Registry's new column. Intelligence Chamber: interface attendants who speak for the Supreme Intelligence.\n\n## HOOKS\n- An audit of the party's transit papers turns personal when the auditor recognizes a family name.\n- A prisoner convoy arrives damaged, and the survivors say the attack came from a Kree ship.\n- A superior demands proof of loyalty, and the proof involves a Pink Quarter family.\n- A Registry file lands in the party's hands that no foreigner should have seen.\n\n## REGIONAL MAP PLACEMENT\nHala Prime lies in Hala Prime Core, on the map of Hala."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/7fc38c16-2942-4d63-8aa9-cb0e49d86467.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 9,
+        "max": 50
+      },
+      "VisualTags": {
+        "tags": [
           "imperial capital",
           "blue-white towers",
           "military avenue",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 9,
-          "max": 50
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/7fc38c16-2942-4d63-8aa9-cb0e49d86467.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Transit Hub": true,
-          "Intelligence Chamber": true,
-          "Accuser Tribunal": true,
-          "Blue Quarter": true,
-          "Pink Quarter": true,
-          "Genetic Registry": true
-        }
+        ]
       },
-      "Order": {
-        "order": 52
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Kree Empire"
+        ]
       }
     }
   }

@@ -3,18 +3,53 @@
     "id": "Butcher Pits",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Butcher Pits",
-        "radius": 1,
-        "region": "Butcher Pit Badlands",
-        "factions": [
-          "Red Lantern Corps"
-        ],
-        "basicInfo": "A savage production and punishment zone where weapons, chains, and pain are treated as logistics. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Arrival Yard, Forge Line, Command Platform, Slag Works.\n\n## LAYOUT\nOpen lava trenches used as forge, disposal, and threat without distinction, iron cages beside the working floor, rage anvils shaped by fury rather than technique, and an overlook where the corps gathers to watch.\n\n## WHO IS HERE\nRed Lanterns forging crudely and effectively, whoever is next in the cages, and an audience that is not required and nearly total.\n\n## ACCESS\nArrive and be noticed. The proximity of cages to floor is the design.\n\n## WHAT YOU CAN DO HERE\nHave a weapon made badly and quickly. Free someone from a cage. Fight while the corps watches. Understand that the three functions of the trenches are deliberately not separated.",
+        "entryAreaId": "Lava Trenches",
+        "parentRegion": "Butcher Pit Badlands"
+      },
+      "Order": {
+        "order": 89
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Butcher Pits"
+      },
+      "Description": {
+        "text": "A savage production and punishment zone where weapons, chains, and pain are treated as logistics. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Arrival Yard, Forge Line, Command Platform, Slag Works.\n\n## LAYOUT\nOpen lava trenches used as forge, disposal, and threat without distinction, iron cages beside the working floor, rage anvils shaped by fury rather than technique, and an overlook where the corps gathers to watch.\n\n## WHO IS HERE\nRed Lanterns forging crudely and effectively, whoever is next in the cages, and an audience that is not required and nearly total.\n\n## ACCESS\nArrive and be noticed. The proximity of cages to floor is the design.\n\n## WHAT YOU CAN DO HERE\nHave a weapon made badly and quickly. Free someone from a cage. Fight while the corps watches. Understand that the three functions of the trenches are deliberately not separated."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Pits forge Red Lantern weapons and punish prisoners on the same floor. The corps gathers on the Smoke Plume Overlook to watch whatever is happening. Nobody runs the Pits; whoever is angriest at the moment sets the pace.\n\n## SECRET\nA prisoner in the Iron Cages is a Sinestro Corps courier who knows who has been buying Qwardian weapons under the Red Lanterns' name. He has not been asked, because nobody here asks.\n\n## PEOPLE\n- Rage Anvils: Red Lanterns forging crudely and well.\n- Iron Cages and Waiting Ledge: prisoners and the next in line.\n- Smoke Plume Overlook: a crowd of Red Lanterns.\n\n## HOOKS\n- A target meant for execution starts talking, and what they say makes the crowd turn on someone else.\n- A visitor is offered a fight in the trenches instead of a cage.\n\n## REGIONAL MAP PLACEMENT\nButcher Pits lies in Butcher Pit Badlands, on the map of Ysmault.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Pits forge Red Lantern weapons and punish prisoners on the same floor. The corps gathers on the Smoke Plume Overlook to watch whatever is happening. Nobody runs the Pits; whoever is angriest at the moment sets the pace.\n\n## SECRET\nA prisoner in the Iron Cages is a Sinestro Corps courier who knows who has been buying Qwardian weapons under the Red Lanterns' name. He has not been asked, because nobody here asks.\n\n## PEOPLE\n- Rage Anvils: Red Lanterns forging crudely and well.\n- Iron Cages and Waiting Ledge: prisoners and the next in line.\n- Smoke Plume Overlook: a crowd of Red Lanterns.\n\n## HOOKS\n- A target meant for execution starts talking, and what they say makes the crowd turn on someone else.\n- A visitor is offered a fight in the trenches instead of a cage.\n\n## REGIONAL MAP PLACEMENT\nButcher Pits lies in Butcher Pit Badlands, on the map of Ysmault."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/4da08b55-4481-49e4-a956-e3db96dd4f32.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 9,
+        "max": 49
+      },
+      "VisualTags": {
+        "tags": [
           "chain pits",
           "lava trenches",
           "iron cages",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 9,
-          "max": 49
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/4da08b55-4481-49e4-a956-e3db96dd4f32.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Lava Trenches": true,
-          "Iron Cages": true,
-          "Rage Anvils": true,
-          "Smoke Plume Overlook": true,
-          "Slag Field": true,
-          "Waiting Ledge": true
-        }
+        ]
       },
-      "Order": {
-        "order": 89
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Red Lantern Corps"
+        ]
       }
     }
   }

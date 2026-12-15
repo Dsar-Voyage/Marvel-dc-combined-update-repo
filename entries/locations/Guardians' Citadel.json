@@ -3,18 +3,53 @@
     "id": "Guardians' Citadel",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Guardians' Citadel",
-        "radius": 1,
-        "region": "Guardians' Spires",
-        "factions": [
-          "Green Lantern Corps"
-        ],
-        "basicInfo": "A severe administrative stronghold of judgment, law, and the old authority structures behind sector-wide order. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Outer Stair, Throne Hall, Inner Vault, Sky Terrace.\n\n## LAYOUT\nA council ring above a floor showing every protected sector, a Book of Oa vault amended across millennia without annotation, the Central Battery approach, and controlled entry to the Sciencells.\n\n## WHO IS HERE\nThe Guardians, archivists, and Sciencell staff chosen for steadiness rather than power.\n\n## ACCESS\nSummons, arrest, or Corps standing. The Guardians receive petitions and rarely act on them.\n\n## WHAT YOU CAN DO HERE\nPetition the Guardians. Cite the Book of Oa. Access the Sciencells. Discover what was removed from the Book is not recorded anywhere.",
+        "entryAreaId": "Council Ring",
+        "parentRegion": "Guardians' Spires"
+      },
+      "Order": {
+        "order": 184
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Guardians' Citadel"
+      },
+      "Description": {
+        "text": "A severe administrative stronghold of judgment, law, and the old authority structures behind sector-wide order. Its visible life is shaped by sector law, oath culture, patrol routes, rings or enforcement systems, tribunal habits, and the cost of legitimacy across space, especially around Outer Stair, Throne Hall, Inner Vault, Sky Terrace.\n\n## LAYOUT\nA council ring above a floor showing every protected sector, a Book of Oa vault amended across millennia without annotation, the Central Battery approach, and controlled entry to the Sciencells.\n\n## WHO IS HERE\nThe Guardians, archivists, and Sciencell staff chosen for steadiness rather than power.\n\n## ACCESS\nSummons, arrest, or Corps standing. The Guardians receive petitions and rarely act on them.\n\n## WHAT YOU CAN DO HERE\nPetition the Guardians. Cite the Book of Oa. Access the Sciencells. Discover what was removed from the Book is not recorded anywhere."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Citadel radiates control, and its history is the history of people who believed control alone could save the universe. The Guardians meet in the Council Ring and decide sector policy without minutes. Kyle Rayner has been spending more time here than a field Lantern should, pressing a case the Council has not agreed to hear.\n\n## SECRET\nThe Book of Oa Vault index skips a run of entries where a chapter on Sciencell sentencing was removed. One cell at Sciencell Access holds a prisoner with no case number, and the archivists in the Archive Annex have been told not to look for the chapter.\n\n## PEOPLE\n- Council Ring: the Guardians, and Kyle Rayner waiting to be recognized.\n- Book of Oa Vault and Archive Annex: archivists who cite precedent from memory.\n- Sciencell Access: steady, unexcitable cell staff who log every visit.\n- Hearing Room: petitioners and accused Lanterns.\n\n## HOOKS\n- A Lantern is summoned to the Hearing Room to explain a judgment call in their sector, and the Guardians already have a recording of it.\n- An archivist quietly asks a visitor to read a passage aloud from the Book, because a passage read in the Hearing Room enters the record.\n\n## REGIONAL MAP PLACEMENT\nGuardians' Citadel lies in Guardians' Spires, on the map of Oa.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Citadel radiates control, and its history is the history of people who believed control alone could save the universe. The Guardians meet in the Council Ring and decide sector policy without minutes. Kyle Rayner has been spending more time here than a field Lantern should, pressing a case the Council has not agreed to hear.\n\n## SECRET\nThe Book of Oa Vault index skips a run of entries where a chapter on Sciencell sentencing was removed. One cell at Sciencell Access holds a prisoner with no case number, and the archivists in the Archive Annex have been told not to look for the chapter.\n\n## PEOPLE\n- Council Ring: the Guardians, and Kyle Rayner waiting to be recognized.\n- Book of Oa Vault and Archive Annex: archivists who cite precedent from memory.\n- Sciencell Access: steady, unexcitable cell staff who log every visit.\n- Hearing Room: petitioners and accused Lanterns.\n\n## HOOKS\n- A Lantern is summoned to the Hearing Room to explain a judgment call in their sector, and the Guardians already have a recording of it.\n- An archivist quietly asks a visitor to read a passage aloud from the Book, because a passage read in the Hearing Room enters the record.\n\n## REGIONAL MAP PLACEMENT\nGuardians' Citadel lies in Guardians' Spires, on the map of Oa."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/c6fe8da2-6263-4147-a0f5-af1fcd290923.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 6,
+        "max": 52
+      },
+      "VisualTags": {
+        "tags": [
           "white towers",
           "emerald halls",
           "high council chamber",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 6,
-          "max": 52
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/c6fe8da2-6263-4147-a0f5-af1fcd290923.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Council Ring": true,
-          "Book of Oa Vault": true,
-          "Central Battery Approach": true,
-          "Sciencell Access": true,
-          "Archive Annex": true,
-          "Hearing Room": true
-        }
+        ]
       },
-      "Order": {
-        "order": 184
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Green Lantern Corps"
+        ]
       }
     }
   }

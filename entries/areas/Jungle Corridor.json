@@ -3,25 +3,33 @@
     "id": "Jungle Corridor",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Monster Isle"
+      },
+      "Name": {
+        "name": "Jungle Corridor"
+      },
+      "Description": {
+        "text": "A dense and hostile jungle route of broken pathways, heavy canopy, massive footprints and the constant sense of being observed. The canopy turns the light dim green over footprints wide enough to stand in. Birdsong stops in waves, and branches crack somewhere far off. Machete marks on the trunks show where earlier teams lost the path."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/6d36ebce-e3b7-4754-bcfc-1df64ec25b16.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Shore Batteries",
           "Ruined Lab Ridge",
           "Swamp Basin"
-        ],
-        "description": "A dense and hostile jungle route of broken pathways, heavy canopy, massive footprints and the constant sense of being observed. The canopy turns the light dim green over footprints wide enough to stand in. Birdsong stops in waves, and branches crack somewhere far off. Machete marks on the trunks show where earlier teams lost the path.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/6d36ebce-e3b7-4754-bcfc-1df64ec25b16.png"
-          }
-        },
-        "name": "Jungle Corridor"
+        ]
       }
     }
   }

@@ -3,16 +3,53 @@
     "id": "Occupation Spire",
     "components": {
       "Location": {
-        "x": 19.1,
-        "y": -11,
-        "name": "Occupation Spire",
-        "radius": 1,
-        "region": "Badoon Front",
-        "factions": [],
-        "basicInfo": "A tall command tower used to oversee subjugated territory, relay orders, and project dominion visibly. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Outer Gate, Command Hall, Armory Vault, Lower Works.\n\n## LAYOUT\nSweeping searchlight decks keeping the settlement in permanent partial daylight, interrogation levels, garrison quarters rotated frequently, and grim parapets used for displays visible from the whole settlement.\n\n## WHO IS HERE\nBadoon garrison troops rotated before they see the locals as people, interrogators whose reputation does the work, and administrators processing a population.\n\n## ACCESS\nAssault, infiltration, or being brought in. There is no civil access.\n\n## WHAT YOU CAN DO HERE\nExtract someone from interrogation. Kill the searchlights and give the settlement one night. Recover occupation records. Discover which garrison troops have been here too long.",
+        "entryAreaId": "Searchlight Deck",
+        "parentRegion": "Badoon Front"
+      },
+      "Order": {
+        "order": 159
+      },
+      "Transform": {
+        "position": {
+          "x": 19.1,
+          "y": -11
+        }
+      },
+      "Name": {
+        "name": "Occupation Spire"
+      },
+      "Description": {
+        "text": "A tall command tower used to oversee subjugated territory, relay orders, and project dominion visibly. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Outer Gate, Command Hall, Armory Vault, Lower Works.\n\n## LAYOUT\nSweeping searchlight decks keeping the settlement in permanent partial daylight, interrogation levels, garrison quarters rotated frequently, and grim parapets used for displays visible from the whole settlement.\n\n## WHO IS HERE\nBadoon garrison troops rotated before they see the locals as people, interrogators whose reputation does the work, and administrators processing a population.\n\n## ACCESS\nAssault, infiltration, or being brought in. There is no civil access.\n\n## WHAT YOU CAN DO HERE\nExtract someone from interrogation. Kill the searchlights and give the settlement one night. Recover occupation records. Discover which garrison troops have been here too long."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Badoon command tower keeps the settlement in permanent partial daylight. Administrators process the population by quota, and the garrison is rotated before it learns local faces.\n\n## SECRET\nThe Collaborator Offices hold a running file on a resistance quartermaster who trades convoy schedules for his family's safety. The file is kept in the Supply Elevator office, not upstairs, because the clerks expect a raid.\n\n## PEOPLE\nSearchlight Deck: gun crews and spotters. Interrogation Levels: interrogators whose reputation does most of the work. Collaborator Offices: local collaborators who decide who is spared at each assembly. Garrison Quarters: soldiers counting days to rotation.\n\n## HOOKS\n- A collaborator offers to open the Supply Elevator for one night if her name comes off the resistance's list.\n\n## REGIONAL MAP PLACEMENT\nOccupation Spire lies in Badoon Front, on the star map of the Cosmos.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Badoon command tower keeps the settlement in permanent partial daylight. Administrators process the population by quota, and the garrison is rotated before it learns local faces.\n\n## SECRET\nThe Collaborator Offices hold a running file on a resistance quartermaster who trades convoy schedules for his family's safety. The file is kept in the Supply Elevator office, not upstairs, because the clerks expect a raid.\n\n## PEOPLE\nSearchlight Deck: gun crews and spotters. Interrogation Levels: interrogators whose reputation does most of the work. Collaborator Offices: local collaborators who decide who is spared at each assembly. Garrison Quarters: soldiers counting days to rotation.\n\n## HOOKS\n- A collaborator offers to open the Supply Elevator for one night if her name comes off the resistance's list.\n\n## REGIONAL MAP PLACEMENT\nOccupation Spire lies in Badoon Front, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/48d0579a-ea87-436c-8fcf-edfbcad7ef80.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 7,
+        "max": 43
+      },
+      "VisualTags": {
+        "tags": [
           "occupation tower",
           "searchlights",
           "command antennae",
@@ -22,36 +59,10 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 7,
-          "max": 43
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/48d0579a-ea87-436c-8fcf-edfbcad7ef80.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Searchlight Deck": true,
-          "Interrogation Levels": true,
-          "Garrison Quarters": true,
-          "Grim Parapets": true,
-          "Collaborator Offices": true,
-          "Supply Elevator": true
-        }
+        ]
       },
-      "Order": {
-        "order": 159
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

@@ -3,18 +3,53 @@
     "id": "Slipfall Terminal",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Slipfall Terminal",
-        "radius": 1,
-        "region": "Slipfall Threads",
-        "factions": [
-          "Spider Society"
-        ],
-        "basicInfo": "The Nexus arrival and containment point for unstable breaches, bad landings, emergency catches, and every outsider who drops in at the wrong angle. Its visible life is shaped by strand traffic, anomaly triage, webway repair, identity confusion, mission routing, and the fear that one loose thread becomes many crises, especially around Impact Platform, Fracture Gate, Containment Walk.\n\n## LAYOUT\nA transit anchor at the edge of the inhabited strands, built after what happened before it existed. Departure and arrival platforms face the drop between realities.\n\n## WHO IS HERE\nTerminal staff, departing and arriving members, and the record of what slipfall does to those who fall.\n\n## ACCESS\nSociety authorization. Unassisted transit is not survivable for most.\n\n## WHAT YOU CAN DO HERE\nDepart for another strand. Arrive from one. Fall, which is the hazard the terminal exists to prevent. Learn what happened before the terminal was built.",
+        "entryAreaId": "Fracture Gate",
+        "parentRegion": "Slipfall Threads"
+      },
+      "Order": {
+        "order": 179
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Slipfall Terminal"
+      },
+      "Description": {
+        "text": "The Nexus arrival and containment point for unstable breaches, bad landings, emergency catches, and every outsider who drops in at the wrong angle. Its visible life is shaped by strand traffic, anomaly triage, webway repair, identity confusion, mission routing, and the fear that one loose thread becomes many crises, especially around Impact Platform, Fracture Gate, Containment Walk.\n\n## LAYOUT\nA transit anchor at the edge of the inhabited strands, built after what happened before it existed. Departure and arrival platforms face the drop between realities.\n\n## WHO IS HERE\nTerminal staff, departing and arriving members, and the record of what slipfall does to those who fall.\n\n## ACCESS\nSociety authorization. Unassisted transit is not survivable for most.\n\n## WHAT YOU CAN DO HERE\nDepart for another strand. Arrive from one. Fall, which is the hazard the terminal exists to prevent. Learn what happened before the terminal was built."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe arrival and containment point for unstable breaches. Unassisted transit between strands is not survivable for most, and the terminal exists because of what happened before it did. Breaches have doubled since The Spot started tearing holes through the Fracture Gate.\n\n## SECRET\nThe Spot is not trapped at the Fracture Gate. He comes and goes through his own portals and is learning to reach sealed strands. Black scorch rings on the gate frame mark every spot he opened.\n\n## PEOPLE\nContainment Walk: Kaine (Kaine Parker), guarding arrivals, scarred and blunt. Fracture Gate: The Spot (Jonathan Ohnn), working on the gate when nobody is watching. Impact Platform: catch crews.\n\n## HOOKS\n- A breach drops a stranger on the Impact Platform, and Kaine must decide whether to catch or contain.\n\n## REGIONAL MAP PLACEMENT\nSlipfall Terminal lies in Slipfall Threads, on the map of Web of Life.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe arrival and containment point for unstable breaches. Unassisted transit between strands is not survivable for most, and the terminal exists because of what happened before it did. Breaches have doubled since The Spot started tearing holes through the Fracture Gate.\n\n## SECRET\nThe Spot is not trapped at the Fracture Gate. He comes and goes through his own portals and is learning to reach sealed strands. Black scorch rings on the gate frame mark every spot he opened.\n\n## PEOPLE\nContainment Walk: Kaine (Kaine Parker), guarding arrivals, scarred and blunt. Fracture Gate: The Spot (Jonathan Ohnn), working on the gate when nobody is watching. Impact Platform: catch crews.\n\n## HOOKS\n- A breach drops a stranger on the Impact Platform, and Kaine must decide whether to catch or contain.\n\n## REGIONAL MAP PLACEMENT\nSlipfall Terminal lies in Slipfall Threads, on the map of Web of Life."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/4a1dec59-cb66-4979-b2cb-537842a5aa93.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 6,
+        "max": 46
+      },
+      "VisualTags": {
+        "tags": [
           "warning strobes",
           "fractured portal light",
           "anchor pylons",
@@ -27,33 +62,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 6,
-          "max": 46
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/4a1dec59-cb66-4979-b2cb-537842a5aa93.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Fracture Gate": true,
-          "Impact Platform": true,
-          "Containment Walk": true
-        }
+        ]
       },
-      "Order": {
-        "order": 179
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Spider Society"
+        ]
       }
     }
   }

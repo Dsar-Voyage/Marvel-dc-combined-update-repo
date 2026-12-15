@@ -3,16 +3,53 @@
     "id": "Symkaria",
     "components": {
       "Location": {
-        "x": 26,
-        "y": -32,
-        "name": "Symkaria",
-        "radius": 1,
-        "region": "Central European Sovereign Belt",
-        "factions": [],
-        "basicInfo": "A sovereign eastern European state of coastal wealth, military anxiety, reconstruction politics, and royal symbolism under constant pressure from larger powers. Symkaria is elegant in its better districts and brittle in its outer ones, mixing noble heritage, modern security concerns, and an economy that has had to survive by balancing diplomacy, force, and careful opportunism.\n\n## LAYOUT\nA coastal state with visible wealth, professional military infrastructure, and reconstruction projects in several districts. Soldiering is a family trade and the barracks are integrated into the towns.\n\n## WHO IS HERE\nContract soldiers between deployments, their families, government officials managing an export economy of military service, and foreign clients conducting business discreetly.\n\n## ACCESS\nOpen with documentation. Military facilities gate by contract or clearance. Discretion is a purchasable service and is honored.\n\n## WHAT YOU CAN DO HERE\nHire professional soldiers who will do the job as contracted. Trace a mercenary contract to its client. Use Symkarian discretion. Discover a contract that points back at a state that should not have signed it.",
+        "entryAreaId": "Symkaria Embassy Rise",
+        "parentRegion": "Central European Sovereign Belt"
+      },
+      "Order": {
+        "order": 30
+      },
+      "Transform": {
+        "position": {
+          "x": 26,
+          "y": -32
+        }
+      },
+      "Name": {
+        "name": "Symkaria"
+      },
+      "Description": {
+        "text": "A sovereign eastern European state of coastal wealth, military anxiety, reconstruction politics, and royal symbolism under constant pressure from larger powers. Symkaria is elegant in its better districts and brittle in its outer ones, mixing noble heritage, modern security concerns, and an economy that has had to survive by balancing diplomacy, force, and careful opportunism.\n\n## LAYOUT\nA coastal state with visible wealth, professional military infrastructure, and reconstruction projects in several districts. Soldiering is a family trade and the barracks are integrated into the towns.\n\n## WHO IS HERE\nContract soldiers between deployments, their families, government officials managing an export economy of military service, and foreign clients conducting business discreetly.\n\n## ACCESS\nOpen with documentation. Military facilities gate by contract or clearance. Discretion is a purchasable service and is honored.\n\n## WHAT YOU CAN DO HERE\nHire professional soldiers who will do the job as contracted. Trace a mercenary contract to its client. Use Symkarian discretion. Discover a contract that points back at a state that should not have signed it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nSymkaria survives by balancing diplomacy, force and opportunism. Its leading mercenary families sell professional soldiers abroad, and their contracts are its real foreign policy. Latverian loans fund the reconstruction of the Harbor District and the North Housing Quarter.\n\n## SECRET\nA Symkarian company holds a contract to remove Markovia's king. The escrow sits with a bank on the Old Stone Market, and the company's men have started buying winter gear for mountain work.\n\n## PEOPLE\n- Symkaria Royal Quarter: the royal house and ministers who never ask what the companies are doing.\n- Harbor District and Coastal Battery: contract soldiers between deployments, their families, a harbor bar where jobs are offered.\n- Old Stone Market: bankers who hold escrow and say nothing.\n- Symkaria Embassy Rise: foreign clients conducting business discreetly.\n\n## HOOKS\n- A veteran turns down the Markovian contract and wants someone to know why.\n- A client wants soldiers hired with no questions asked.\n\n## REGIONAL MAP PLACEMENT\nSymkaria lies in Central European Sovereign Belt, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nSymkaria survives by balancing diplomacy, force and opportunism. Its leading mercenary families sell professional soldiers abroad, and their contracts are its real foreign policy. Latverian loans fund the reconstruction of the Harbor District and the North Housing Quarter.\n\n## SECRET\nA Symkarian company holds a contract to remove Markovia's king. The escrow sits with a bank on the Old Stone Market, and the company's men have started buying winter gear for mountain work.\n\n## PEOPLE\n- Symkaria Royal Quarter: the royal house and ministers who never ask what the companies are doing.\n- Harbor District and Coastal Battery: contract soldiers between deployments, their families, a harbor bar where jobs are offered.\n- Old Stone Market: bankers who hold escrow and say nothing.\n- Symkaria Embassy Rise: foreign clients conducting business discreetly.\n\n## HOOKS\n- A veteran turns down the Markovian contract and wants someone to know why.\n- A client wants soldiers hired with no questions asked.\n\n## REGIONAL MAP PLACEMENT\nSymkaria lies in Central European Sovereign Belt, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/122eeac9-44c2-475b-ad01-3d3e5955f763.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 42
+      },
+      "VisualTags": {
+        "tags": [
           "coastal fort walls",
           "royal architecture",
           "eastern european stone streets",
@@ -21,36 +58,10 @@
           "sea batteries",
           "state banners",
           "gray-blue skyline"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 42
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/122eeac9-44c2-475b-ad01-3d3e5955f763.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Symkaria Embassy Rise": true,
-          "Symkaria Royal Quarter": true,
-          "Coastal Battery": true,
-          "Harbor District": true,
-          "Old Stone Market": true,
-          "North Housing Quarter": true
-        }
+        ]
       },
-      "Order": {
-        "order": 30
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

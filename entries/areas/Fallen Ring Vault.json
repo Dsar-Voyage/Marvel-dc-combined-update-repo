@@ -3,24 +3,32 @@
     "id": "Fallen Ring Vault",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Lantern Barracks"
+      },
+      "Name": {
+        "name": "Fallen Ring Vault"
+      },
+      "Description": {
+        "text": "Storage for rings whose bearers died before a successor was chosen. The rings are restless and the vault is not silent. They rest in small open niches along a narrow, dim hall, each lit only by its own faint green glow. A soft, irregular chiming moves from niche to niche as the rings stir. Visitors are few, and most stop at the threshold."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/0549c3b0-ab1e-4c23-af63-18e135dccdb5.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Sector Assignment Board",
           "Recruit Dormitories"
-        ],
-        "description": "Storage for rings whose bearers died before a successor was chosen. The rings are restless and the vault is not silent. They rest in small open niches along a narrow, dim hall, each lit only by its own faint green glow. A soft, irregular chiming moves from niche to niche as the rings stir. Visitors are few, and most stop at the threshold.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/0549c3b0-ab1e-4c23-af63-18e135dccdb5.png"
-          }
-        },
-        "name": "Fallen Ring Vault"
+        ]
       }
     }
   }

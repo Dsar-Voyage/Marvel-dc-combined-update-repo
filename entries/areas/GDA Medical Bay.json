@@ -3,26 +3,34 @@
     "id": "GDA Medical Bay",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "GDA Headquarters — Pentagon Complex"
+      },
+      "Name": {
+        "name": "GDA Medical Bay"
+      },
+      "Description": {
+        "text": "A trauma center built for metahuman-scale injuries. Surgical suites, recovery pods and cybernetic repair stations are staffed by personnel with the highest security clearances. Reinforced beds are bolted down under white surgical lamps, and monitors beep in overlapping rhythms. Staff wear no name badges, only clearance tags."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/80fb6079-ed3a-4ccf-8fcf-7250375b3104.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Command Floor",
           "Containment Level",
           "Field Operations",
           "Teleport Bay"
-        ],
-        "description": "A trauma center built for metahuman-scale injuries. Surgical suites, recovery pods and cybernetic repair stations are staffed by personnel with the highest security clearances. Reinforced beds are bolted down under white surgical lamps, and monitors beep in overlapping rhythms. Staff wear no name badges, only clearance tags.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/80fb6079-ed3a-4ccf-8fcf-7250375b3104.png"
-          }
-        },
-        "name": "GDA Medical Bay"
+        ]
       }
     }
   }

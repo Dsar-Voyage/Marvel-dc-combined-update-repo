@@ -3,26 +3,34 @@
     "id": "Lower Catacombs",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Castle Doom"
+      },
+      "Name": {
+        "name": "Lower Catacombs"
+      },
+      "Description": {
+        "text": "Medieval vaults of rough stone carry modern cables and bare bulbs through a hidden understructure of tunnels, prison cells, old foundations and contingencies built for betrayal and siege. Steel doors are set into arches built for wooden ones. Water drips and machinery rumbles somewhere overhead. A few passages end in walls newer than the stone around them."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/ffb65694-1734-428a-8801-4b9610ea89ce.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Iron Gate Court",
           "War Lab Tower",
           "Private Study",
           "Vault Gallery"
-        ],
-        "description": "Medieval vaults of rough stone carry modern cables and bare bulbs through a hidden understructure of tunnels, prison cells, old foundations and contingencies built for betrayal and siege. Steel doors are set into arches built for wooden ones. Water drips and machinery rumbles somewhere overhead. A few passages end in walls newer than the stone around them.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/ffb65694-1734-428a-8801-4b9610ea89ce.png"
-          }
-        },
-        "name": "Lower Catacombs"
+        ]
       }
     }
   }

@@ -3,18 +3,53 @@
     "id": "ZX1VVwJ-",
     "components": {
       "Location": {
-        "x": 31,
-        "y": 9,
-        "name": "Project Cadmus",
-        "radius": 1,
-        "region": "Washington and Mid-Atlantic Federal Corridor",
-        "factions": [
-          "Project Cadmus"
-        ],
-        "basicInfo": "A secretive superhuman research facility focused on cloning, engineered life, weapons testing, and the institutional urge to make dangerous power controllable. Every corridor feels built by people who believe classification can absolve them of moral scale. Its visible life is shaped by research pressure, grants, patents, safety protocols, prototype instability, containment tags, and proprietary control, especially around Outer Security Gate, Admin Core, Biolab Wing, Cadmus Containment Deck, and 2 other keyed areas.\n\n## LAYOUT\nA secure research facility built downward — administrative levels above, laboratories below, and containment beneath that. Genetic and cloning work occupies most of the capacity. Nothing here is signposted and the layout is compartmentalized by clearance.\n\n## WHO IS HERE\nResearchers who are proud of specific results and vague about the program. Security with containment training. Administrators managing congressional exposure. Subjects who are people, results, or both depending on which office is asked.\n\n## ACCESS\nClearance-gated at every level with escorts throughout. Oversight visits are scheduled and prepared for. There is no informal access and there has never been an accurate inventory shared outside.\n\n## WHAT YOU CAN DO HERE\nFind a program that was formally terminated and continued. Recover a subject. Access genetic records that explain someone's origin. Discover you are in the files. Watch an oversight visit be managed successfully.",
+        "entryAreaId": "Outer Security Gate",
+        "parentRegion": "Washington and Mid-Atlantic Federal Corridor"
+      },
+      "Order": {
+        "order": 134.5
+      },
+      "Transform": {
+        "position": {
+          "x": 31,
+          "y": 9
+        }
+      },
+      "Name": {
+        "name": "Project Cadmus"
+      },
+      "Description": {
+        "text": "A secretive superhuman research facility focused on cloning, engineered life, weapons testing, and the institutional urge to make dangerous power controllable. Every corridor feels built by people who believe classification can absolve them of moral scale. Its visible life is shaped by research pressure, grants, patents, safety protocols, prototype instability, containment tags, and proprietary control, especially around Outer Security Gate, Admin Core, Biolab Wing, Cadmus Containment Deck, and 2 other keyed areas.\n\n## LAYOUT\nA secure research facility built downward — administrative levels above, laboratories below, and containment beneath that. Genetic and cloning work occupies most of the capacity. Nothing here is signposted and the layout is compartmentalized by clearance.\n\n## WHO IS HERE\nResearchers who are proud of specific results and vague about the program. Security with containment training. Administrators managing congressional exposure. Subjects who are people, results, or both depending on which office is asked.\n\n## ACCESS\nClearance-gated at every level with escorts throughout. Oversight visits are scheduled and prepared for. There is no informal access and there has never been an accurate inventory shared outside.\n\n## WHAT YOU CAN DO HERE\nFind a program that was formally terminated and continued. Recover a subject. Access genetic records that explain someone's origin. Discover you are in the files. Watch an oversight visit be managed successfully."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nCadmus runs on compartments: good scientists, frightened technicians, ambitious handlers and numb administrators work in one building without agreeing on what it is for. Its budget hides inside a veterans' health line. Badge checks, cold storage logs and tissue inventories say more than any briefing, and the people here avoid the word \"person.\"\n\n## SECRET\nThe Clone Vault holds a growing Kryptonian clone built from tissue diverted from Metropolis cleanup sites. The clue: a cold storage log listing \"structural residue, Metropolis\" beside a gene sequence.\n\n## PEOPLE\n- Outer Security Gate: Guardian (Jim Harper), who believes he protects the subjects.\n- Cadmus Containment Deck: Dubbilex, a telepathic engineered being who helps escapees when he can; Onslaught, held in a cell that strains the power grid.\n- Clone Vault: Match, Bizarro, Cassandra Nova held as a subject.\n- Biolab Wing: The Brain and Monsieur Mallah, captured and kept working for reduced restraint.\n\n## HOOKS\n- Dubbilex sends a telepathic plea to a visitor about a subject due for termination.\n\n## REGIONAL MAP PLACEMENT\nProject Cadmus lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nCadmus runs on compartments: good scientists, frightened technicians, ambitious handlers and numb administrators work in one building without agreeing on what it is for. Its budget hides inside a veterans' health line. Badge checks, cold storage logs and tissue inventories say more than any briefing, and the people here avoid the word \"person.\"\n\n## SECRET\nThe Clone Vault holds a growing Kryptonian clone built from tissue diverted from Metropolis cleanup sites. The clue: a cold storage log listing \"structural residue, Metropolis\" beside a gene sequence.\n\n## PEOPLE\n- Outer Security Gate: Guardian (Jim Harper), who believes he protects the subjects.\n- Cadmus Containment Deck: Dubbilex, a telepathic engineered being who helps escapees when he can; Onslaught, held in a cell that strains the power grid.\n- Clone Vault: Match, Bizarro, Cassandra Nova held as a subject.\n- Biolab Wing: The Brain and Monsieur Mallah, captured and kept working for reduced restraint.\n\n## HOOKS\n- Dubbilex sends a telepathic plea to a visitor about a subject due for termination.\n\n## REGIONAL MAP PLACEMENT\nProject Cadmus lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/2bf6a888-a37c-4537-8136-29c8dc06b111.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 4,
+        "max": 43
+      },
+      "VisualTags": {
+        "tags": [
           "sterile lab corridors",
           "gene tanks",
           "containment cells",
@@ -23,36 +58,15 @@
           "subterranean transit",
           "growth chambers",
           "cold medical lighting"
-        ],
-        "npcLevelRange": {
-          "min": 4,
-          "max": 43
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/2bf6a888-a37c-4537-8136-29c8dc06b111.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Outer Security Gate": true,
-          "Admin Core": true,
-          "Biolab Wing": true,
-          "Clone Vault": true,
-          "Transit Loop": true,
-          "Cadmus Containment Deck": true
-        }
+        ]
       },
-      "Order": {
-        "order": 134.5
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Project Cadmus"
+        ]
       }
     }
   }

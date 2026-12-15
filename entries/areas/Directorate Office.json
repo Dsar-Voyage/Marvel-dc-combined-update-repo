@@ -3,24 +3,32 @@
     "id": "Directorate Office",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "L.E.G.I.O.N. Citadel"
+      },
+      "Name": {
+        "name": "Directorate Office"
+      },
+      "Description": {
+        "text": "The command suite, run on the principle that order is worth more than consent. It occupies the top of the Citadel behind glass walls, so anyone on the levels below can watch administrators at work under cold white light, and message tones sound in a steady stream. It is not hidden and does not need to be."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/3d3fc906-66e4-4405-9442-ab5d4849d318.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Interrogation Wing",
           "Recruitment Hall"
-        ],
-        "description": "The command suite, run on the principle that order is worth more than consent. It occupies the top of the Citadel behind glass walls, so anyone on the levels below can watch administrators at work under cold white light, and message tones sound in a steady stream. It is not hidden and does not need to be.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/3d3fc906-66e4-4405-9442-ab5d4849d318.png"
-          }
-        },
-        "name": "Directorate Office"
+        ]
       }
     }
   }

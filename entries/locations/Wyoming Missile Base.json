@@ -3,18 +3,53 @@
     "id": "Wyoming Missile Base",
     "components": {
       "Location": {
-        "x": 39.2,
-        "y": 14.2,
-        "name": "Wyoming Missile Base",
-        "radius": 5,
-        "region": "Central United States Hero Belt",
-        "factions": [
-          "Global Defense Agency"
-        ],
-        "basicInfo": "A secret Cold War-era missile installation hidden beneath open Wyoming prairie near a sparse service settlement. Squat concrete buildings, chain-link fencing, radar masts, windswept grass, buried command bunkers, steel blast doors, silo caps, and long maintenance tunnels create a severe landscape where enormous destructive power is concealed beneath apparently empty land.\n\n## LAYOUT\nA Cold War installation beneath open prairie, reached through a service settlement that exists to staff it. Silo structures, control rooms, and living quarters buried deep. Above ground there is almost nothing to see.\n\n## WHO IS HERE\nA small permanent crew, maintenance staff, and federal personnel who rotate. The service settlement is a few buildings and a population who all work here.\n\n## ACCESS\nFederal clearance. The site's isolation is the primary defense and the nearest help is hours away.\n\n## WHAT YOU CAN DO HERE\nAccess strategic infrastructure. Find something stored here that was never on an inventory. Be cut off with no support and a long horizon. Discover the base is still connected to a system nobody has audited.",
+        "entryAreaId": "Silo Access",
+        "parentRegion": "Central United States Hero Belt"
+      },
+      "Order": {
+        "order": 203
+      },
+      "Transform": {
+        "position": {
+          "x": 39.2,
+          "y": 14.2
+        }
+      },
+      "Name": {
+        "name": "Wyoming Missile Base"
+      },
+      "Description": {
+        "text": "A secret Cold War-era missile installation hidden beneath open Wyoming prairie near a sparse service settlement. Squat concrete buildings, chain-link fencing, radar masts, windswept grass, buried command bunkers, steel blast doors, silo caps, and long maintenance tunnels create a severe landscape where enormous destructive power is concealed beneath apparently empty land.\n\n## LAYOUT\nA Cold War installation beneath open prairie, reached through a service settlement that exists to staff it. Silo structures, control rooms, and living quarters buried deep. Above ground there is almost nothing to see.\n\n## WHO IS HERE\nA small permanent crew, maintenance staff, and federal personnel who rotate. The service settlement is a few buildings and a population who all work here.\n\n## ACCESS\nFederal clearance. The site's isolation is the primary defense and the nearest help is hours away.\n\n## WHAT YOU CAN DO HERE\nAccess strategic infrastructure. Find something stored here that was never on an inventory. Be cut off with no support and a long horizon. Discover the base is still connected to a system nobody has audited."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe base still holds active strategic weapons and redundant launch systems under GDA control. Its isolation makes it attractive to the Lizard League, rogue military programs and anyone seeking leverage measured in cities rather than money.\n\n## SECRET\nThe Service Tunnels connect to a second silo that appears on no inventory and holds a GDA countermeasure weapon. The clue: maintenance records listing work in a tunnel that does not exist.\n\n## HOOKS\n- The Missile Base Communications Room loses contact with the GDA for six hours.\n- A maintenance worker sells shift schedules in the service settlement's only bar.\n\n## REGIONAL MAP PLACEMENT\nWyoming Missile Base lies in Central United States Hero Belt, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe base still holds active strategic weapons and redundant launch systems under GDA control. Its isolation makes it attractive to the Lizard League, rogue military programs and anyone seeking leverage measured in cities rather than money.\n\n## SECRET\nThe Service Tunnels connect to a second silo that appears on no inventory and holds a GDA countermeasure weapon. The clue: maintenance records listing work in a tunnel that does not exist.\n\n## HOOKS\n- The Missile Base Communications Room loses contact with the GDA for six hours.\n- A maintenance worker sells shift schedules in the service settlement's only bar.\n\n## REGIONAL MAP PLACEMENT\nWyoming Missile Base lies in Central United States Hero Belt, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/f1dce7ef-9c82-4fd0-ba90-4143b846fcba.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 42
+      },
+      "VisualTags": {
+        "tags": [
           "windswept Wyoming prairie",
           "Cold War missile silos",
           "low concrete bunkers",
@@ -23,37 +58,15 @@
           "steel blast doors",
           "buried command center",
           "empty high-plains horizon"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 42
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/f1dce7ef-9c82-4fd0-ba90-4143b846fcba.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Silo Access": true,
-          "Missile Base Command Bunker": true,
-          "Missile Control": true,
-          "Service Tunnels": true,
-          "Surface Checkpoint": true,
-          "Missile Base Communications Room": true,
-          "Emergency Perimeter": true
-        }
+        ]
       },
-      "Order": {
-        "order": 203
+      "CircleCollider2D": {
+        "radius": 5
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Global Defense Agency"
+        ]
       }
     }
   }

@@ -3,18 +3,53 @@
     "id": "Echo Bastion",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Echo Bastion",
-        "radius": 1,
-        "region": "Echo Bastion Drift",
-        "factions": [
-          "Sons of Zod"
-        ],
-        "basicInfo": "A severe holding structure adrift within the Zone, built around containment, sensory isolation, and perpetual watchfulness. Its visible life is shaped by exile physics, unstable memory, broken routes, stranded prisoners, time distortion, and the problem of identity under isolation, especially around Breach Corridor, Cell Ring, Control Bastion, Null Yard.\n\n## LAYOUT\nA cell ring, a null yard where nothing decays, a breach corridor, and a control bastion holding whatever mechanism the Zone's builders installed.\n\n## WHO IS HERE\nLong-term prisoners organized by faction, and the accumulated grievances of decades with nothing to interrupt them.\n\n## ACCESS\nProjection in. There is no route out from this side.\n\n## WHAT YOU CAN DO HERE\nJoin or refuse a faction. Reach the control bastion. Discover what the breach corridor connects to. Endure, which is the only mechanism the Zone respects.",
+        "entryAreaId": "Cell Ring",
+        "parentRegion": "Echo Bastion Drift"
+      },
+      "Order": {
+        "order": 93
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Echo Bastion"
+      },
+      "Description": {
+        "text": "A severe holding structure adrift within the Zone, built around containment, sensory isolation, and perpetual watchfulness. Its visible life is shaped by exile physics, unstable memory, broken routes, stranded prisoners, time distortion, and the problem of identity under isolation, especially around Breach Corridor, Cell Ring, Control Bastion, Null Yard.\n\n## LAYOUT\nA cell ring, a null yard where nothing decays, a breach corridor, and a control bastion holding whatever mechanism the Zone's builders installed.\n\n## WHO IS HERE\nLong-term prisoners organized by faction, and the accumulated grievances of decades with nothing to interrupt them.\n\n## ACCESS\nProjection in. There is no route out from this side.\n\n## WHAT YOU CAN DO HERE\nJoin or refuse a faction. Reach the control bastion. Discover what the breach corridor connects to. Endure, which is the only mechanism the Zone respects."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Bastion holds the Zone's long-term prisoners and the mechanism the Zone's builders installed. The Sons of Zod control the Control Bastion, where Jax-Ur studies the mechanism and the Breach Corridor that flickers when he works.\n\n## SECRET\nQuex-Ul, in the Cell Ring, has evidence that part of the case against him was falsified by a Kryptonian court officer, the same officer who helped build the projector. He has told nobody because nobody here could act on it.\n\n## PEOPLE\n- Control Bastion: Jax-Ur.\n- Cell Ring: Quex-Ul and long-term prisoners.\n- Faction Commons and Memory Wall: prisoners keeping records of every grievance.\n\n## HOOKS\n- The Breach Corridor opens for a second and a voice from outside comes through.\n- Quex-Ul offers a new arrival the truth about his case in exchange for protection.\n\n## REGIONAL MAP PLACEMENT\nEcho Bastion lies in Echo Bastion Drift, on the map of Phantom Zone.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Bastion holds the Zone's long-term prisoners and the mechanism the Zone's builders installed. The Sons of Zod control the Control Bastion, where Jax-Ur studies the mechanism and the Breach Corridor that flickers when he works.\n\n## SECRET\nQuex-Ul, in the Cell Ring, has evidence that part of the case against him was falsified by a Kryptonian court officer, the same officer who helped build the projector. He has told nobody because nobody here could act on it.\n\n## PEOPLE\n- Control Bastion: Jax-Ur.\n- Cell Ring: Quex-Ul and long-term prisoners.\n- Faction Commons and Memory Wall: prisoners keeping records of every grievance.\n\n## HOOKS\n- The Breach Corridor opens for a second and a voice from outside comes through.\n- Quex-Ul offers a new arrival the truth about his case in exchange for protection.\n\n## REGIONAL MAP PLACEMENT\nEcho Bastion lies in Echo Bastion Drift, on the map of Phantom Zone."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/9d3c23ab-1bb8-47ac-9058-a61487059726.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 7,
+        "max": 44
+      },
+      "VisualTags": {
+        "tags": [
           "zone bastion",
           "spectral walls",
           "cold cells",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 7,
-          "max": 44
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/9d3c23ab-1bb8-47ac-9058-a61487059726.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Cell Ring": true,
-          "Null Yard": true,
-          "Breach Corridor": true,
-          "Control Bastion": true,
-          "Faction Commons": true,
-          "Memory Wall": true
-        }
+        ]
       },
-      "Order": {
-        "order": 93
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Sons of Zod"
+        ]
       }
     }
   }

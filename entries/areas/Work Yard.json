@@ -3,25 +3,33 @@
     "id": "Work Yard",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Blackgate Penitentiary"
+      },
+      "Name": {
+        "name": "Work Yard"
+      },
+      "Description": {
+        "text": "A fenced industrial yard of labor details, equipment cages, and open-air tension beneath armed towers. Inmates in orange work among sheet-metal sheds and pallet stacks, and tool counts are called out at the cage before and after every shift. Floodlights keep the yard white after dark. It floods in heavy rain, and the crews know which corners stay dry."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/c378ed27-386f-472c-b20e-1fb4a885c5e5.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Blackgate Mess Hall",
           "Segregation Wing",
           "Transfer Dock"
-        ],
-        "description": "A fenced industrial yard of labor details, equipment cages, and open-air tension beneath armed towers. Inmates in orange work among sheet-metal sheds and pallet stacks, and tool counts are called out at the cage before and after every shift. Floodlights keep the yard white after dark. It floods in heavy rain, and the crews know which corners stay dry.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c378ed27-386f-472c-b20e-1fb4a885c5e5.png"
-          }
-        },
-        "name": "Work Yard"
+        ]
       }
     }
   }

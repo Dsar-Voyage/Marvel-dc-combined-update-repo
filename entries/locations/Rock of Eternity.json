@@ -3,18 +3,53 @@
     "id": "Rock of Eternity",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Rock of Eternity",
-        "radius": 1,
-        "region": "Rock of Eternity Peak",
-        "factions": [
-          "Justice Society of America"
-        ],
-        "basicInfo": "A mythic nexus of ancient power, divine judgment, magical trial, and sealed cosmic danger connected to Earth through sacred access rather than ordinary geography. The Rock feels vast, solemn, and older than most civilizations, with every hall suggesting that power here was meant to be earned, not merely used.\n\n## LAYOUT\nA mythic nexus outside ordinary space — chambers of judgment, sealed containments, and connections to many places at once. Ancient power is structural rather than stored here.\n\n## WHO IS HERE\nThe wizard's office, whoever currently holds it, and the sealed things the Rock exists to contain. There is no population.\n\n## ACCESS\nBy magical transit or summons. The Rock does not accommodate visitors and is not a destination.\n\n## WHAT YOU CAN DO HERE\nUndergo trial or judgment. Access power with conditions attached. Discover what is sealed here. Be summoned and learn why you specifically.",
+        "entryAreaId": "Trial Gate",
+        "parentRegion": "Rock of Eternity Peak"
+      },
+      "Order": {
+        "order": 161
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Rock of Eternity"
+      },
+      "Description": {
+        "text": "A mythic nexus of ancient power, divine judgment, magical trial, and sealed cosmic danger connected to Earth through sacred access rather than ordinary geography. The Rock feels vast, solemn, and older than most civilizations, with every hall suggesting that power here was meant to be earned, not merely used.\n\n## LAYOUT\nA mythic nexus outside ordinary space — chambers of judgment, sealed containments, and connections to many places at once. Ancient power is structural rather than stored here.\n\n## WHO IS HERE\nThe wizard's office, whoever currently holds it, and the sealed things the Rock exists to contain. There is no population.\n\n## ACCESS\nBy magical transit or summons. The Rock does not accommodate visitors and is not a destination.\n\n## WHAT YOU CAN DO HERE\nUndergo trial or judgment. Access power with conditions attached. Discover what is sealed here. Be summoned and learn why you specifically."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Rock contains power on the assumption that a worthy guardian will always stand watch. The wizard's office holds it; the Justice Society of America keeps watch by old agreement, with Stargirl, Power Girl and Mister Terrific taking turns at the Guardian Steps. One of the Sealed Vaults has cracked.\n\n## SECRET\nThrough the crack, one of the seven bound sins is whispering, and Black Adam in Kahndaq has heard it. The Archive of Names shows a new name burned in beside his.\n\n## PEOPLE\n- Council Hall: the wizard, old and tired.\n- Guardian Steps: whoever from the Justice Society is on watch.\n- Sealed Vaults: the statues of the bound sins, one of them cracked.\n- Trial Gate: the summoned, waiting to learn why.\n\n## HOOKS\n- A lightning bolt brings a stranger here, alone.\n- The Justice Society needs someone to stand one watch.\n\n## REGIONAL MAP PLACEMENT\nRock of Eternity lies in Rock of Eternity Peak, on the map of The Crossroads.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Rock contains power on the assumption that a worthy guardian will always stand watch. The wizard's office holds it; the Justice Society of America keeps watch by old agreement, with Stargirl, Power Girl and Mister Terrific taking turns at the Guardian Steps. One of the Sealed Vaults has cracked.\n\n## SECRET\nThrough the crack, one of the seven bound sins is whispering, and Black Adam in Kahndaq has heard it. The Archive of Names shows a new name burned in beside his.\n\n## PEOPLE\n- Council Hall: the wizard, old and tired.\n- Guardian Steps: whoever from the Justice Society is on watch.\n- Sealed Vaults: the statues of the bound sins, one of them cracked.\n- Trial Gate: the summoned, waiting to learn why.\n\n## HOOKS\n- A lightning bolt brings a stranger here, alone.\n- The Justice Society needs someone to stand one watch.\n\n## REGIONAL MAP PLACEMENT\nRock of Eternity lies in Rock of Eternity Peak, on the map of The Crossroads."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/505902c1-91c4-4569-866c-da4e8ac117b4.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 48
+      },
+      "VisualTags": {
+        "tags": [
           "mythic stone halls",
           "storm-lit causeway",
           "ancient glyphs",
@@ -23,36 +58,15 @@
           "immense stairs",
           "sealed magical vaults",
           "divine citadel"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 48
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/505902c1-91c4-4569-866c-da4e8ac117b4.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Trial Gate": true,
-          "Council Hall": true,
-          "Sealed Vaults": true,
-          "Guardian Steps": true,
-          "Archive of Names": true,
-          "Lightning Causeway": true
-        }
+        ]
       },
-      "Order": {
-        "order": 161
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Justice Society of America"
+        ]
       }
     }
   }

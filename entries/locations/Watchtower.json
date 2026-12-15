@@ -3,18 +3,53 @@
     "id": "Watchtower",
     "components": {
       "Location": {
-        "x": -20.9,
-        "y": 6.8,
-        "name": "Watchtower",
-        "radius": 1,
-        "region": "Sol Sector",
-        "factions": [
-          "Justice League"
-        ],
-        "basicInfo": "An orbital command platform for heroic coordination, rapid deployment, surveillance, medical support, and the politics of centralized response. It is part operations room, part hospital, part embassy, and part argument about whether anyone should centralize this much response power.\n\n## LAYOUT\nA League orbital station with an operations center, monitoring stations, transporter facilities, medical, and residential sections. Earth is visible from most of it, which is deliberate.\n\n## WHO IS HERE\nLeague members on monitor duty, support staff, and visiting members with standing. Monitor duty is genuinely boring and genuinely important.\n\n## ACCESS\nLeague membership or authorized transport. The station has strict access control and a good reason for it.\n\n## WHAT YOU CAN DO HERE\nTake monitor duty and see everything at once. Use transporter access. Consult League records. Be granted provisional access and discover what that does and does not open.",
+        "entryAreaId": "Watchtower Medical Bay",
+        "parentRegion": "Sol Sector"
+      },
+      "Order": {
+        "order": 64
+      },
+      "Transform": {
+        "position": {
+          "x": -20.9,
+          "y": 6.8
+        }
+      },
+      "Name": {
+        "name": "Watchtower"
+      },
+      "Description": {
+        "text": "An orbital command platform for heroic coordination, rapid deployment, surveillance, medical support, and the politics of centralized response. It is part operations room, part hospital, part embassy, and part argument about whether anyone should centralize this much response power.\n\n## LAYOUT\nA League orbital station with an operations center, monitoring stations, transporter facilities, medical, and residential sections. Earth is visible from most of it, which is deliberate.\n\n## WHO IS HERE\nLeague members on monitor duty, support staff, and visiting members with standing. Monitor duty is genuinely boring and genuinely important.\n\n## ACCESS\nLeague membership or authorized transport. The station has strict access control and a good reason for it.\n\n## WHAT YOU CAN DO HERE\nTake monitor duty and see everything at once. Use transporter access. Consult League records. Be granted provisional access and discover what that does and does not open."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Watchtower stays calm because constant invisible labor keeps it that way: maintenance logs, access permissions, alert thresholds and detention rules. On the station, a misplaced clearance or delayed shuttle can have planetary consequences. Red Tornado runs the Observation Ring on monitor duty.\n\nThe Teleport Hub runs the Zeta network: fixed-point teleport relays tied to known, authorized pads on Earth and security-locked destinations, with monitored transit lanes. It is not free teleportation.\n\n## SECRET\nThe Detention Block logs a prisoner transferred to S.W.O.R.D. without League approval. The clue: an unsigned transfer order.\n\n## CUSTODY\nThe Detention Block holds people the League has captured until they can be handed to Earth authorities. Escape means vacuum. Legal release comes through handover to a national court. A contract deal is rare and involves an agency like A.R.G.U.S. An outside break means attacking the League's own station.\n\n## REGIONAL MAP PLACEMENT\nWatchtower lies in Sol Sector, on the star map of the Cosmos.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Watchtower stays calm because constant invisible labor keeps it that way: maintenance logs, access permissions, alert thresholds and detention rules. On the station, a misplaced clearance or delayed shuttle can have planetary consequences. Red Tornado runs the Observation Ring on monitor duty.\n\nThe Teleport Hub runs the Zeta network: fixed-point teleport relays tied to known, authorized pads on Earth and security-locked destinations, with monitored transit lanes. It is not free teleportation.\n\n## SECRET\nThe Detention Block logs a prisoner transferred to S.W.O.R.D. without League approval. The clue: an unsigned transfer order.\n\n## CUSTODY\nThe Detention Block holds people the League has captured until they can be handed to Earth authorities. Escape means vacuum. Legal release comes through handover to a national court. A contract deal is rare and involves an agency like A.R.G.U.S. An outside break means attacking the League's own station.\n\n## REGIONAL MAP PLACEMENT\nWatchtower lies in Sol Sector, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/d9648e0c-527a-4980-8f2d-ea6157adf31d.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 47
+      },
+      "VisualTags": {
+        "tags": [
           "orbital station",
           "earth view",
           "white-metal corridors",
@@ -27,39 +62,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 47
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/d9648e0c-527a-4980-8f2d-ea6157adf31d.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Watchtower Medical Bay": true,
-          "Command Deck": true,
-          "Hangar Spoke": true,
-          "Teleport Hub": true,
-          "Detention Block": true,
-          "Living Quarters": true,
-          "Training Sphere": true,
-          "Watchtower Engineering Core": true,
-          "Observation Ring": true
-        }
+        ]
       },
-      "Order": {
-        "order": 64
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Justice League"
+        ]
       }
     }
   }

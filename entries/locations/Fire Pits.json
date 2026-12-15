@@ -3,18 +3,53 @@
     "id": "Fire Pits",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Fire Pits",
-        "radius": 1,
-        "region": "Fire Pit Basins",
-        "factions": [
-          "Darkseid's Elite"
-        ],
-        "basicInfo": "A vast production and punishment zone of furnaces, slave labor, weapon-making, and endless heat. Its visible life is shaped by obedience, fear, forced labor, divine tyranny, production quotas, punishment rituals, and architecture that teaches submission, especially around Arrival Yard, Forge Line, Command Platform, Slag Works.\n\n## LAYOUT\nChannels of running slag lighting the sky, gantries crossing them without rails, tethered assembly lines, and a discard trench for what fails. The heat reaches the upper city as weather.\n\n## WHO IS HERE\nChained laborers, line foremen, and overseers calling quotas from a platform that never descends. Nobody here is a volunteer.\n\n## ACCESS\nAssigned labor or infiltration. The pits are not secured against entry, only against departure.\n\n## WHAT YOU CAN DO HERE\nSabotage production. Free someone tethered. Use the heat and the slag as a weapon or a hazard. Discover the discard trench keeps no records because Apokolips does not distinguish between failed work and failed workers.",
+        "entryAreaId": "Molten Rivers",
+        "parentRegion": "Fire Pit Basins"
+      },
+      "Order": {
+        "order": 36
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Fire Pits"
+      },
+      "Description": {
+        "text": "A vast production and punishment zone of furnaces, slave labor, weapon-making, and endless heat. Its visible life is shaped by obedience, fear, forced labor, divine tyranny, production quotas, punishment rituals, and architecture that teaches submission, especially around Arrival Yard, Forge Line, Command Platform, Slag Works.\n\n## LAYOUT\nChannels of running slag lighting the sky, gantries crossing them without rails, tethered assembly lines, and a discard trench for what fails. The heat reaches the upper city as weather.\n\n## WHO IS HERE\nChained laborers, line foremen, and overseers calling quotas from a platform that never descends. Nobody here is a volunteer.\n\n## ACCESS\nAssigned labor or infiltration. The pits are not secured against entry, only against departure.\n\n## WHAT YOU CAN DO HERE\nSabotage production. Free someone tethered. Use the heat and the slag as a weapon or a hazard. Discover the discard trench keeps no records because Apokolips does not distinguish between failed work and failed workers."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Pits are efficient because suffering is treated here as another fuel. Laborers are tethered to the Chain Lines and the Quota Gantry calls numbers that rise every week as the Grand Foundry's demand rises.\n\n## SECRET\nWhat goes into the Discard Trench is raked out at night and fed to the Grand Foundry's furnaces. The Slag Rail carts that leave at shift change carry the evidence.\n\n## PEOPLE\n- Quota Gantry: overseers who never descend.\n- Chain Lines: tethered laborers and line foremen.\n- Cooling Sheds: the only place workers can talk without being heard over the noise.\n\n## HOOKS\n- A foreman offers to cut a tether if a visitor sabotages a quota.\n- A worker in the Cooling Sheds knows where the Slag Rail goes.\n\n## REGIONAL MAP PLACEMENT\nFire Pits lies in Fire Pit Basins, on the map of Apokolips.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Pits are efficient because suffering is treated here as another fuel. Laborers are tethered to the Chain Lines and the Quota Gantry calls numbers that rise every week as the Grand Foundry's demand rises.\n\n## SECRET\nWhat goes into the Discard Trench is raked out at night and fed to the Grand Foundry's furnaces. The Slag Rail carts that leave at shift change carry the evidence.\n\n## PEOPLE\n- Quota Gantry: overseers who never descend.\n- Chain Lines: tethered laborers and line foremen.\n- Cooling Sheds: the only place workers can talk without being heard over the noise.\n\n## HOOKS\n- A foreman offers to cut a tether if a visitor sabotages a quota.\n- A worker in the Cooling Sheds knows where the Slag Rail goes.\n\n## REGIONAL MAP PLACEMENT\nFire Pits lies in Fire Pit Basins, on the map of Apokolips."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/be82fd33-f471-4e9f-a76a-0d9d57bf0352.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 9,
+        "max": 51
+      },
+      "VisualTags": {
+        "tags": [
           "fire pits",
           "slag rivers",
           "forge cranes",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 9,
-          "max": 51
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/be82fd33-f471-4e9f-a76a-0d9d57bf0352.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Molten Rivers": true,
-          "Chain Lines": true,
-          "Quota Gantry": true,
-          "Discard Trench": true,
-          "Cooling Sheds": true,
-          "Slag Rail": true
-        }
+        ]
       },
-      "Order": {
-        "order": 36
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Darkseid's Elite"
+        ]
       }
     }
   }

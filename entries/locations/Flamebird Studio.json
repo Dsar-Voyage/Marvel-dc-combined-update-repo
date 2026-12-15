@@ -3,16 +3,53 @@
     "id": "Flamebird Studio",
     "components": {
       "Location": {
-        "x": -38,
-        "y": -20,
-        "name": "Flamebird Studio",
-        "radius": 2,
-        "region": "Suicide Slum and Northshore",
-        "factions": [],
-        "basicInfo": "A compact Metropolis media studio where Jimmy Olsen turns alien evidence, conspiracy research, photography, interviews, and enthusiastic speculation into Flamebird reports. Bright practical lights, camera rigs, editing stations, a crowded evidence wall, shelves of strange souvenirs, sound treatment, and a narrow fire escape give the space equal parts professional ambition and barely contained curiosity.\n\n## LAYOUT\nA compact media studio on an upper floor — editing suites, a small set, print archives, and walls covered in material connected by string that turns out to be correct. Equipment is good and second-hand. The place is cluttered because everything in it is in use.\n\n## WHO IS HERE\nJimmy Olsen and whoever he has pulled in. Freelancers, sources who prefer somewhere that is not the Planet, and occasional visitors who do not want to be seen at a newspaper.\n\n## ACCESS\nBuzzed in. There is no real security and there is a great deal of sensitive material, which is a known problem nobody has solved. Sources arrive unannounced and are usually let in.\n\n## WHAT YOU CAN DO HERE\nVerify alien evidence nobody else will look at. Have a photograph analysed. Get a lead the Planet passed on. Discover the wall of string is tracking you. Use it as a meeting place that is not on anyone's list of places to watch.",
+        "entryAreaId": "Editing Bay",
+        "parentRegion": "Suicide Slum and Northshore"
+      },
+      "Order": {
+        "order": 153
+      },
+      "Transform": {
+        "position": {
+          "x": -38,
+          "y": -20
+        }
+      },
+      "Name": {
+        "name": "Flamebird Studio"
+      },
+      "Description": {
+        "text": "A compact Metropolis media studio where Jimmy Olsen turns alien evidence, conspiracy research, photography, interviews, and enthusiastic speculation into Flamebird reports. Bright practical lights, camera rigs, editing stations, a crowded evidence wall, shelves of strange souvenirs, sound treatment, and a narrow fire escape give the space equal parts professional ambition and barely contained curiosity.\n\n## LAYOUT\nA compact media studio on an upper floor — editing suites, a small set, print archives, and walls covered in material connected by string that turns out to be correct. Equipment is good and second-hand. The place is cluttered because everything in it is in use.\n\n## WHO IS HERE\nJimmy Olsen and whoever he has pulled in. Freelancers, sources who prefer somewhere that is not the Planet, and occasional visitors who do not want to be seen at a newspaper.\n\n## ACCESS\nBuzzed in. There is no real security and there is a great deal of sensitive material, which is a known problem nobody has solved. Sources arrive unannounced and are usually let in.\n\n## WHAT YOU CAN DO HERE\nVerify alien evidence nobody else will look at. Have a photograph analysed. Get a lead the Planet passed on. Discover the wall of string is tracking you. Use it as a meeting place that is not on anyone's list of places to watch."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nJimmy Olsen keeps sensitive alien material offline and physically separate from production systems. The Evidence Wall mixes several correct connections with unfinished theories, so the studio is valuable to investigators and dangerous if raided.\n\n## SECRET\nA thread on the Evidence Wall correctly links the LexCorp cleanup contractor to a Hob's Bay depot. Jimmy Olsen has not noticed it yet; anyone who photographs the wall has.\n\n## HOOKS\n- A source arrives at the Interview Corner with a piece of alien metal and a pursuer.\n- Someone broke in through the Flamebird Studio Fire Escape and took nothing, which means they copied something.\n\n## REGIONAL MAP PLACEMENT\nFlamebird Studio lies in Suicide Slum and Northshore, on the map of Greater Metropolis.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nJimmy Olsen keeps sensitive alien material offline and physically separate from production systems. The Evidence Wall mixes several correct connections with unfinished theories, so the studio is valuable to investigators and dangerous if raided.\n\n## SECRET\nA thread on the Evidence Wall correctly links the LexCorp cleanup contractor to a Hob's Bay depot. Jimmy Olsen has not noticed it yet; anyone who photographs the wall has.\n\n## HOOKS\n- A source arrives at the Interview Corner with a piece of alien metal and a pursuer.\n- Someone broke in through the Flamebird Studio Fire Escape and took nothing, which means they copied something.\n\n## REGIONAL MAP PLACEMENT\nFlamebird Studio lies in Suicide Slum and Northshore, on the map of Greater Metropolis."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/1f3de755-19af-4512-b682-80803c4acf1b.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 37
+      },
+      "VisualTags": {
+        "tags": [
           "independent media studio",
           "camera rigs",
           "bright practical lights",
@@ -21,36 +58,10 @@
           "editing stations",
           "sound-treated interview corner",
           "Metropolis fire escape"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 37
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/1f3de755-19af-4512-b682-80803c4acf1b.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Editing Bay": true,
-          "Flamebird Studio Fire Escape": true,
-          "Evidence Wall": true,
-          "Recording Floor": true,
-          "Equipment Closet": true,
-          "Interview Corner": true
-        }
+        ]
       },
-      "Order": {
-        "order": 153
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

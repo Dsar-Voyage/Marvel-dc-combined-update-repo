@@ -3,25 +3,33 @@
     "id": "Hangar Spine",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Sanctuary II"
+      },
+      "Name": {
+        "name": "Hangar Spine"
+      },
+      "Description": {
+        "text": "A deployment corridor of dropships, troop bays, munitions racks and launch systems built for overwhelming force. It runs the length of the ship, a canyon of launch rails under red warning lights, with munitions stacked to the ceiling. Loading cranes grind along overhead tracks. Most troop bays are dark, and the few crews aboard keep them locked."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/05a7491d-3632-4fce-bd43-f98269050b1c.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Command Dais",
           "War Deck",
           "Prison Hold"
-        ],
-        "description": "A deployment corridor of dropships, troop bays, munitions racks and launch systems built for overwhelming force. It runs the length of the ship, a canyon of launch rails under red warning lights, with munitions stacked to the ceiling. Loading cranes grind along overhead tracks. Most troop bays are dark, and the few crews aboard keep them locked.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/05a7491d-3632-4fce-bd43-f98269050b1c.png"
-          }
-        },
-        "name": "Hangar Spine"
+        ]
       }
     }
   }

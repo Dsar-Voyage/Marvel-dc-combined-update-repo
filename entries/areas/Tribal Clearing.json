@@ -3,25 +3,33 @@
     "id": "Tribal Clearing",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Savage Land"
+      },
+      "Name": {
+        "name": "Tribal Clearing"
+      },
+      "Description": {
+        "text": "An inhabited open space of carved totems, cooking fires, watch posts, and the lived human presence of people adapted to this impossible land. Stilted longhouses with thatched roofs ring the fire pits, and the totems are painted in ochre and black. Horn calls pass between the raised platforms. Visitors are welcome at the fires but wait at the edge until invited."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/093b0226-7770-4819-86f6-9ff18028b887.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Jungle Basin",
           "Steam Marsh",
           "Ancient Ruin Fields"
-        ],
-        "description": "An inhabited open space of carved totems, cooking fires, watch posts, and the lived human presence of people adapted to this impossible land. Stilted longhouses with thatched roofs ring the fire pits, and the totems are painted in ochre and black. Horn calls pass between the raised platforms. Visitors are welcome at the fires but wait at the edge until invited.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/093b0226-7770-4819-86f6-9ff18028b887.png"
-          }
-        },
-        "name": "Tribal Clearing"
+        ]
       }
     }
   }

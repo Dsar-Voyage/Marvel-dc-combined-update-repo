@@ -3,18 +3,53 @@
     "id": "Basilica Prime",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 22,
-        "name": "Basilica Prime",
-        "radius": 1,
-        "region": "Church of Truth Space",
-        "factions": [
-          "Universal Church of Truth"
-        ],
-        "basicInfo": "A fanatical cathedral-world center of conversion, doctrine, and cosmic religious authority on an imperial scale. The Church of Truth does not distinguish between administration and worship, so tax records, military orders, and scripture are kept in the same hand and filed together.\n\n## LAYOUT\nA nave sized for mass conversion with acoustics engineered so a single voice reaches every seat, confessional spires of private cells, a pilgrim reliquary of taken relics, and an inquisitor cloister of severe plainness.\n\n## WHO IS HERE\nClergy-administrators, inquisitors recruited from new converts, pilgrims, and the recently converted whose doubt is recorded rather than punished.\n\n## ACCESS\nOpen to the faithful and to visitors who behave. The cloister requires Church standing.\n\n## WHAT YOU CAN DO HERE\nAttend a conversion and understand the mechanism. Confess something and learn it becomes doctrine. See relics from a world you know. Be assessed by an inquisitor whose zeal is a qualification.",
+        "entryAreaId": "Nave of Conversion",
+        "parentRegion": "Church of Truth Space"
+      },
+      "Order": {
+        "order": 127
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 22
+        }
+      },
+      "Name": {
+        "name": "Basilica Prime"
+      },
+      "Description": {
+        "text": "A fanatical cathedral-world center of conversion, doctrine, and cosmic religious authority on an imperial scale. The Church of Truth does not distinguish between administration and worship, so tax records, military orders, and scripture are kept in the same hand and filed together.\n\n## LAYOUT\nA nave sized for mass conversion with acoustics engineered so a single voice reaches every seat, confessional spires of private cells, a pilgrim reliquary of taken relics, and an inquisitor cloister of severe plainness.\n\n## WHO IS HERE\nClergy-administrators, inquisitors recruited from new converts, pilgrims, and the recently converted whose doubt is recorded rather than punished.\n\n## ACCESS\nOpen to the faithful and to visitors who behave. The cloister requires Church standing.\n\n## WHAT YOU CAN DO HERE\nAttend a conversion and understand the mechanism. Confess something and learn it becomes doctrine. See relics from a world you know. Be assessed by an inquisitor whose zeal is a qualification."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nTax records, military orders, and scripture are kept in the same hand. Magus presides over mass conversions in the Nave of Conversion, and his followers believe him to be truth itself.\n\n## SECRET\nA cell of inquisitors has gone to Knowhere under pilgrim papers to bring Adam Warlock back for absorption. The Inquisitor Cloister roster shows them on retreat.\n\n## PEOPLE\nNave of Conversion: Magus, gold-skinned, patient, and certain of his future. Confessional Spires: confessors and recent converts. Inquisitor Cloister: inquisitors drawn from new converts. Catechism Halls: teachers of the faith.\n\n## HOOKS\n- A party is invited to confess and finds the confession quoted back at them the next day.\n\n## REGIONAL MAP PLACEMENT\nBasilica Prime lies in Church of Truth Space, on the star map of the Cosmos.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nTax records, military orders, and scripture are kept in the same hand. Magus presides over mass conversions in the Nave of Conversion, and his followers believe him to be truth itself.\n\n## SECRET\nA cell of inquisitors has gone to Knowhere under pilgrim papers to bring Adam Warlock back for absorption. The Inquisitor Cloister roster shows them on retreat.\n\n## PEOPLE\nNave of Conversion: Magus, gold-skinned, patient, and certain of his future. Confessional Spires: confessors and recent converts. Inquisitor Cloister: inquisitors drawn from new converts. Catechism Halls: teachers of the faith.\n\n## HOOKS\n- A party is invited to confess and finds the confession quoted back at them the next day.\n\n## REGIONAL MAP PLACEMENT\nBasilica Prime lies in Church of Truth Space, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/a609d8fa-f759-4b4e-a914-aa24f3ff5ff5.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 60
+      },
+      "VisualTags": {
+        "tags": [
           "cathedral megastructure",
           "choir light",
           "holy banners",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 60
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/a609d8fa-f759-4b4e-a914-aa24f3ff5ff5.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Nave of Conversion": true,
-          "Confessional Spires": true,
-          "Pilgrim Reliquary": true,
-          "Inquisitor Cloister": true,
-          "Catechism Halls": true,
-          "Martyr Crypt": true
-        }
+        ]
       },
-      "Order": {
-        "order": 127
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Universal Church of Truth"
+        ]
       }
     }
   }

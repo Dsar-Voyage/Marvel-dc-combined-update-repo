@@ -3,25 +3,33 @@
     "id": "R&D Floors",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Oscorp Tower"
+      },
+      "Name": {
+        "name": "R&D Floors"
+      },
+      "Description": {
+        "text": "A broad experimental corridor of prototype spaces, engineering suites and programs racing far ahead of patient oversight. Brightly lit white corridors with green trim pass glass-walled labs of robot arms and test harnesses, each door marked only with a project number. Machines whir behind the glass. Engineers rarely know what the next lab is building."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/942b0c6a-a317-465d-98ed-56dd5c510c29.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Executive Deck",
           "Biotech Labs",
           "Oscorp Containment Lab"
-        ],
-        "description": "A broad experimental corridor of prototype spaces, engineering suites and programs racing far ahead of patient oversight. Brightly lit white corridors with green trim pass glass-walled labs of robot arms and test harnesses, each door marked only with a project number. Machines whir behind the glass. Engineers rarely know what the next lab is building.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/942b0c6a-a317-465d-98ed-56dd5c510c29.png"
-          }
-        },
-        "name": "R&D Floors"
+        ]
       }
     }
   }

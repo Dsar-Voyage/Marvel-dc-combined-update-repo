@@ -3,27 +3,36 @@
     "id": "Thanagar Sector",
     "components": {
       "Region": {
-        "name": "Thanagar Sector",
-        "realm": "The Cosmos",
-        "x": 4,
-        "y": 6,
-        "basicInfo": "Sharp amber starlight and bronze-tinted nebula wisps fill a heavily fortified sector patrolled by hawk-prowed warships.",
-        "images": {
-          "map": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0200d495-03a3-4b7b-8c15-e90ea7db1764.jpg",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true
+        "parentRealm": "The Cosmos",
+        "gridPosition": {
+          "x": 4,
+          "y": 6
+        }
       },
       "Order": {
         "order": 303
+      },
+      "Name": {
+        "name": "Thanagar Sector"
+      },
+      "Description": {
+        "text": "Sharp amber starlight and bronze-tinted nebula wisps fill a heavily fortified sector patrolled by hawk-prowed warships."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "SceneImages": {
+        "map": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/0200d495-03a3-4b7b-8c15-e90ea7db1764.jpg",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
       }
     }
   }

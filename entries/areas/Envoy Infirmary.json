@@ -3,23 +3,31 @@
     "id": "Envoy Infirmary",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Embassy Halo"
+      },
+      "Name": {
+        "name": "Envoy Infirmary"
+      },
+      "Description": {
+        "text": "A neutral medical facility treating diplomats of any species, staffed by practitioners from unaligned worlds. Each ward can be tuned for gravity, air and light, and monitors chirp softly under warm, dim lamps. Charts carry numbers rather than names. Treatment here is confidential and the confidentiality has held for a very long time."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Sealed Legation",
           "Cultural Annex"
-        ],
-        "description": "A neutral medical facility treating diplomats of any species, staffed by practitioners from unaligned worlds. Each ward can be tuned for gravity, air and light, and monitors chirp softly under warm, dim lamps. Charts carry numbers rather than names. Treatment here is confidential and the confidentiality has held for a very long time.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "name": "Envoy Infirmary"
+        ]
       }
     }
   }

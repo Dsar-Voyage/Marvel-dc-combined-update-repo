@@ -3,18 +3,53 @@
     "id": "The Peak",
     "components": {
       "Location": {
-        "x": 12.9,
-        "y": -17.8,
-        "name": "The Peak",
-        "radius": 1,
-        "region": "Sol Sector",
-        "factions": [
-          "S.W.O.R.D."
-        ],
-        "basicInfo": "A heavily fortified orbital-adjacent command and monitoring station tied to extraterrestrial surveillance, interstellar diplomacy, and Earth-facing cosmic defense. The Peak exists in the narrow band between planetary security and off-world politics, designed to catch threats before they become disasters on the ground.\n\n## LAYOUT\nA S.W.O.R.D. orbital station of monitoring galleries, docking rings, containment sections, and crew quarters. Everything is oriented outward. The station's sensor coverage is its primary function.\n\n## WHO IS HERE\nS.W.O.R.D. analysts, flight crew, containment specialists, and whichever non-terrestrial guests are currently accredited.\n\n## ACCESS\nAuthorised transport and clearance. First-contact protocol governs unexpected arrivals.\n\n## WHAT YOU CAN DO HERE\nAccess extraterrestrial monitoring. Conduct a formal first contact. Be held in containment as a non-terrestrial party. Discover what S.W.O.R.D. has been tracking and not reporting.",
+        "entryAreaId": "Docking Ring",
+        "parentRegion": "Sol Sector"
+      },
+      "Order": {
+        "order": 32
+      },
+      "Transform": {
+        "position": {
+          "x": 12.9,
+          "y": -17.8
+        }
+      },
+      "Name": {
+        "name": "The Peak"
+      },
+      "Description": {
+        "text": "A heavily fortified orbital-adjacent command and monitoring station tied to extraterrestrial surveillance, interstellar diplomacy, and Earth-facing cosmic defense. The Peak exists in the narrow band between planetary security and off-world politics, designed to catch threats before they become disasters on the ground.\n\n## LAYOUT\nA S.W.O.R.D. orbital station of monitoring galleries, docking rings, containment sections, and crew quarters. Everything is oriented outward. The station's sensor coverage is its primary function.\n\n## WHO IS HERE\nS.W.O.R.D. analysts, flight crew, containment specialists, and whichever non-terrestrial guests are currently accredited.\n\n## ACCESS\nAuthorised transport and clearance. First-contact protocol governs unexpected arrivals.\n\n## WHAT YOU CAN DO HERE\nAccess extraterrestrial monitoring. Conduct a formal first contact. Be held in containment as a non-terrestrial party. Discover what S.W.O.R.D. has been tracking and not reporting."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Peak is S.W.O.R.D.'s station, built so Earth can think like a spacefaring power before it is one. Abigail Brand runs it. Its Docking Ring is the hub for Earth's off-world transit network: ships, corridors, jump routes and sanctioned gate traffic to fixed worlds, stations and fleets, with explicit destinations and controlled access.\n\n## SECRET\nS.W.O.R.D. has tracked Reach signals from the Moon for months and shared nothing. The clue: a Reach scarab frequency in Observation Command's logs.\n\n## PEOPLE\n- Diplomatic Bay: Abigail Brand, Phil Coulson, Sharon Carter, Valentina Allegra de Fontaine.\n- Operations Spine: Daisy Johnson, Agent Venom (Flash Thompson). Observation Command: Maria Hill.\n\n## HOOKS\n- A badge stops working, a cargo seal fails, a quarantine notice lands on the wrong person, or a superior wants help before explaining the stakes.\n\n## REGIONAL MAP PLACEMENT\nThe Peak lies in Sol Sector, on the star map of the Cosmos.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Peak is S.W.O.R.D.'s station, built so Earth can think like a spacefaring power before it is one. Abigail Brand runs it. Its Docking Ring is the hub for Earth's off-world transit network: ships, corridors, jump routes and sanctioned gate traffic to fixed worlds, stations and fleets, with explicit destinations and controlled access.\n\n## SECRET\nS.W.O.R.D. has tracked Reach signals from the Moon for months and shared nothing. The clue: a Reach scarab frequency in Observation Command's logs.\n\n## PEOPLE\n- Diplomatic Bay: Abigail Brand, Phil Coulson, Sharon Carter, Valentina Allegra de Fontaine.\n- Operations Spine: Daisy Johnson, Agent Venom (Flash Thompson). Observation Command: Maria Hill.\n\n## HOOKS\n- A badge stops working, a cargo seal fails, a quarantine notice lands on the wrong person, or a superior wants help before explaining the stakes.\n\n## REGIONAL MAP PLACEMENT\nThe Peak lies in Sol Sector, on the star map of the Cosmos."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/687c7692-6ba5-4990-810c-b7390e340135.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 36
+      },
+      "VisualTags": {
+        "tags": [
           "orbital defense station",
           "docking ring",
           "sensor arrays",
@@ -27,36 +62,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 36
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/687c7692-6ba5-4990-810c-b7390e340135.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Docking Ring": true,
-          "Diplomatic Bay": true,
-          "Peak Containment Deck": true,
-          "Operations Spine": true,
-          "Peak Medical Isolation": true,
-          "Observation Command": true
-        }
+        ]
       },
-      "Order": {
-        "order": 32
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "S.W.O.R.D."
+        ]
       }
     }
   }

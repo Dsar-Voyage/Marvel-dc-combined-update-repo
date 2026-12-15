@@ -3,23 +3,31 @@
     "id": "Supply Elevator",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Occupation Spire"
+      },
+      "Name": {
+        "name": "Supply Elevator"
+      },
+      "Description": {
+        "text": "The spire's freight lift, running from the loading dock to the upper levels, monitored and the only route for anything heavy. An open cage rides a shaft of exposed girders, amber lamps flashing and cables whining whenever it moves. Dock crews load it by hand under guard. Its schedule is published and its schedule is a weakness."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Collaborator Offices",
           "Searchlight Deck"
-        ],
-        "description": "The spire's freight lift, running from the loading dock to the upper levels, monitored and the only route for anything heavy. An open cage rides a shaft of exposed girders, amber lamps flashing and cables whining whenever it moves. Dock crews load it by hand under guard. Its schedule is published and its schedule is a weakness.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "name": "Supply Elevator"
+        ]
       }
     }
   }

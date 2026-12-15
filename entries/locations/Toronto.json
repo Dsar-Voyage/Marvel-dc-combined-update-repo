@@ -3,18 +3,53 @@
     "id": "Toronto",
     "components": {
       "Location": {
-        "x": 30,
-        "y": -33,
-        "name": "Toronto",
-        "radius": 1,
-        "region": "Great Lakes, Ontario, and Rust Belt Corridor",
-        "factions": [
-          "Alpha Flight"
-        ],
-        "basicInfo": "A major Canadian metropolis of financial towers, multicultural neighborhoods, waterfront growth, research institutions, and an orderly civic image backed by strong infrastructure and quiet state presence. Toronto feels cleaner and more measured than many superhero cities, but that calm supports sensitive government work, high-end science, and national defense structures that prefer not to be theatrical.\n\n## LAYOUT\nA financial core of towers with multicultural neighborhoods radiating out and a waterfront under continuous development. Transit works. The city is orderly and expensive.\n\n## WHO IS HERE\nFinancial sector workers, a genuinely international population, federal and provincial officials, and Alpha Flight-adjacent personnel who keep a low profile.\n\n## ACCESS\nFully open. Federal facilities gate by clearance. Canadian jurisdiction applies and is enforced politely.\n\n## WHAT YOU CAN DO HERE\nWork a case that crosses the border and discover jurisdiction is a real obstacle. Use financial-sector records. Coordinate with Alpha Flight through proper channels, which works if you use them.",
+        "entryAreaId": "Downtown Core",
+        "parentRegion": "Great Lakes, Ontario, and Rust Belt Corridor"
+      },
+      "Order": {
+        "order": 18
+      },
+      "Transform": {
+        "position": {
+          "x": 30,
+          "y": -33
+        }
+      },
+      "Name": {
+        "name": "Toronto"
+      },
+      "Description": {
+        "text": "A major Canadian metropolis of financial towers, multicultural neighborhoods, waterfront growth, research institutions, and an orderly civic image backed by strong infrastructure and quiet state presence. Toronto feels cleaner and more measured than many superhero cities, but that calm supports sensitive government work, high-end science, and national defense structures that prefer not to be theatrical.\n\n## LAYOUT\nA financial core of towers with multicultural neighborhoods radiating out and a waterfront under continuous development. Transit works. The city is orderly and expensive.\n\n## WHO IS HERE\nFinancial sector workers, a genuinely international population, federal and provincial officials, and Alpha Flight-adjacent personnel who keep a low profile.\n\n## ACCESS\nFully open. Federal facilities gate by clearance. Canadian jurisdiction applies and is enforced politely.\n\n## WHAT YOU CAN DO HERE\nWork a case that crosses the border and discover jurisdiction is a real obstacle. Use financial-sector records. Coordinate with Alpha Flight through proper channels, which works if you use them."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nToronto looks manageable, which makes it ideal for sensitive national work hidden inside ordinary urban competence. Alpha Flight lives and works here quietly: Heather Hudson and Sasquatch (Walter Langkowski) keep offices in the University Belt, Northstar (Jean-Paul Beaubier) runs his business in the Downtown Core, Aurora and Marrina train on the Waterfront Quays, Madison Jeffries and Roger Bochs build in Harbor Industry, and Puck (Eugene Judd) keeps a bar booth in the Old Brick Market.\n\n## SECRET\nSmugglers working for The 100 use a Harbor Industry pier to bring goods in from Detroit. Madison Jeffries has found a Department H prototype in one of their scrap loads, which means someone in Ottawa sold it. The clue is a federal asset tag ground off a casing but still readable under light.\n\n## HOOKS\n- Aurora asks a stranger for help finding her brother, Northstar, who has stopped answering.\n- A border case stalls because nobody can agree whose jurisdiction the lake is.\n\n## REGIONAL MAP PLACEMENT\nToronto lies in Great Lakes, Ontario, and Rust Belt Corridor, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nToronto looks manageable, which makes it ideal for sensitive national work hidden inside ordinary urban competence. Alpha Flight lives and works here quietly: Heather Hudson and Sasquatch (Walter Langkowski) keep offices in the University Belt, Northstar (Jean-Paul Beaubier) runs his business in the Downtown Core, Aurora and Marrina train on the Waterfront Quays, Madison Jeffries and Roger Bochs build in Harbor Industry, and Puck (Eugene Judd) keeps a bar booth in the Old Brick Market.\n\n## SECRET\nSmugglers working for The 100 use a Harbor Industry pier to bring goods in from Detroit. Madison Jeffries has found a Department H prototype in one of their scrap loads, which means someone in Ottawa sold it. The clue is a federal asset tag ground off a casing but still readable under light.\n\n## HOOKS\n- Aurora asks a stranger for help finding her brother, Northstar, who has stopped answering.\n- A border case stalls because nobody can agree whose jurisdiction the lake is.\n\n## REGIONAL MAP PLACEMENT\nToronto lies in Great Lakes, Ontario, and Rust Belt Corridor, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/65e91f02-786d-4eb4-875e-212001e0842f.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "glass skyline",
           "lakefront towers",
           "streetcars",
@@ -23,36 +58,15 @@
           "cold waterfront light",
           "clean civic plazas",
           "canadian federal calm"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 40
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/65e91f02-786d-4eb4-875e-212001e0842f.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Downtown Core": true,
-          "Harbor Industry": true,
-          "University Belt": true,
-          "Old Brick Market": true,
-          "Waterfront Quays": true,
-          "North Residential Grid": true
-        }
+        ]
       },
-      "Order": {
-        "order": 18
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Alpha Flight"
+        ]
       }
     }
   }

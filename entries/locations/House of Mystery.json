@@ -3,18 +3,53 @@
     "id": "House of Mystery",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 22,
-        "name": "House of Mystery",
-        "radius": 1,
-        "region": "Wandering Houses Lane",
-        "factions": [
-          "Justice League Dark"
-        ],
-        "basicInfo": "A wandering occult house of shifting rooms, hidden doors, story-heavy walls, and unstable attachment to ordinary geography. The House of Mystery is less a building than a supernatural environment, drawing in seekers, fugitives, and the unlucky with equal ease. It can feel warm, haunted, intimate, or hostile depending on what the house thinks you brought with you.\n\n## LAYOUT\nA wandering house of shifting rooms, hidden doors, and walls that hold stories. The interior does not correspond to any exterior. It relocates without notice.\n\n## WHO IS HERE\nThe house itself, its caretaker, and whoever it has admitted. Guests are not always aware they are guests.\n\n## ACCESS\nThe house admits who it chooses and finding it is not a matter of navigation. Leaving is a separate question.\n\n## WHAT YOU CAN DO HERE\nShelter somewhere nothing can follow. Find a room that contains what you need. Trade a story, which is the local currency. Discover the house has an intention regarding you.",
+        "entryAreaId": "Parlor",
+        "parentRegion": "Wandering Houses Lane"
+      },
+      "Order": {
+        "order": 156
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 22
+        }
+      },
+      "Name": {
+        "name": "House of Mystery"
+      },
+      "Description": {
+        "text": "A wandering occult house of shifting rooms, hidden doors, story-heavy walls, and unstable attachment to ordinary geography. The House of Mystery is less a building than a supernatural environment, drawing in seekers, fugitives, and the unlucky with equal ease. It can feel warm, haunted, intimate, or hostile depending on what the house thinks you brought with you.\n\n## LAYOUT\nA wandering house of shifting rooms, hidden doors, and walls that hold stories. The interior does not correspond to any exterior. It relocates without notice.\n\n## WHO IS HERE\nThe house itself, its caretaker, and whoever it has admitted. Guests are not always aware they are guests.\n\n## ACCESS\nThe house admits who it chooses and finding it is not a matter of navigation. Leaving is a separate question.\n\n## WHAT YOU CAN DO HERE\nShelter somewhere nothing can follow. Find a room that contains what you need. Trade a story, which is the local currency. Discover the house has an intention regarding you."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe House of Mystery curates its secrets and shows guests only the version of itself it wants them to survive. Since the debt began to be collected, doors open onto rooms that were not there yesterday. The Justice League Dark use the house as a refuge; the Shadowpact keeps a room upstairs.\n\n## SECRET\nThe Basement Threshold opens onto the creditor's domain at midnight. Etrigan guards it and has been offered a deal of his own; his rhymes go clumsy when he lies.\n\n## PEOPLE\n- Parlor: John Constantine, who knows what he signed.\n- Upper Gallery: Deadman (Boston Brand), drifting through walls.\n- Basement Threshold: Etrigan.\n- House of Mystery Kitchen and Library Room: the house's caretaker, who serves tea and takes stories as payment.\n\n## HOOKS\n- Constantine needs a witness for a signature.\n- A room appears that holds exactly what a guest needs, at a price.\n\n## REGIONAL MAP PLACEMENT\nHouse of Mystery lies in Wandering Houses Lane, on the map of The Crossroads.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe House of Mystery curates its secrets and shows guests only the version of itself it wants them to survive. Since the debt began to be collected, doors open onto rooms that were not there yesterday. The Justice League Dark use the house as a refuge; the Shadowpact keeps a room upstairs.\n\n## SECRET\nThe Basement Threshold opens onto the creditor's domain at midnight. Etrigan guards it and has been offered a deal of his own; his rhymes go clumsy when he lies.\n\n## PEOPLE\n- Parlor: John Constantine, who knows what he signed.\n- Upper Gallery: Deadman (Boston Brand), drifting through walls.\n- Basement Threshold: Etrigan.\n- House of Mystery Kitchen and Library Room: the house's caretaker, who serves tea and takes stories as payment.\n\n## HOOKS\n- Constantine needs a witness for a signature.\n- A room appears that holds exactly what a guest needs, at a price.\n\n## REGIONAL MAP PLACEMENT\nHouse of Mystery lies in Wandering Houses Lane, on the map of The Crossroads."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/213d79c7-615d-43b4-a317-4dde17632deb.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 6,
+        "max": 42
+      },
+      "VisualTags": {
+        "tags": [
           "haunted townhouse",
           "shifting rooms",
           "old wallpaper",
@@ -23,37 +58,15 @@
           "firelit parlor",
           "sealed basement",
           "living mystery house"
-        ],
-        "npcLevelRange": {
-          "min": 6,
-          "max": 42
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/213d79c7-615d-43b4-a317-4dde17632deb.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Parlor": true,
-          "House of Mystery Kitchen": true,
-          "House of Mystery Entry Hall": true,
-          "House of Mystery Grand Stair": true,
-          "Library Room": true,
-          "Upper Gallery": true,
-          "Basement Threshold": true
-        }
+        ]
       },
-      "Order": {
-        "order": 156
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Justice League Dark"
+        ]
       }
     }
   }

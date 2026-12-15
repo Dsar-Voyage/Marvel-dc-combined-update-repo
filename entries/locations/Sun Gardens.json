@@ -3,18 +3,53 @@
     "id": "Sun Gardens",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Sun Gardens",
-        "radius": 1,
-        "region": "Sun Garden Valley",
-        "factions": [
-          "Tamaranean Crown"
-        ],
-        "basicInfo": "A lush civic-garden sanctuary where Tamaranean life, healing, and ceremonial joy are cultivated in full light. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Entry Court, Inner Sanctuary, Living Grove, Outer Verge.\n\n## LAYOUT\nSolar terraces under amber light tended communally, warmth pools central to Tamaranean social life, a memory grove planted for the dead of the invasions, and an unwalled open verge overlooking the capital.\n\n## WHO IS HERE\nTamaraneans conducting courtship, argument, and diplomacy interchangeably, families tending the memory grove, and guests being assessed while being embraced.\n\n## ACCESS\nOpen. Tamaran does not fence its sacred spaces.\n\n## WHAT YOU CAN DO HERE\nBe invited to the warmth pools and understand that refusing is a serious statement. Tend the memory grove with a family. Negotiate somewhere with no walls. Absorb sunlight, which is physiology and social occasion at once.",
+        "entryAreaId": "Solar Terraces",
+        "parentRegion": "Sun Garden Valley"
+      },
+      "Order": {
+        "order": 86
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Sun Gardens"
+      },
+      "Description": {
+        "text": "A lush civic-garden sanctuary where Tamaranean life, healing, and ceremonial joy are cultivated in full light. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Entry Court, Inner Sanctuary, Living Grove, Outer Verge.\n\n## LAYOUT\nSolar terraces under amber light tended communally, warmth pools central to Tamaranean social life, a memory grove planted for the dead of the invasions, and an unwalled open verge overlooking the capital.\n\n## WHO IS HERE\nTamaraneans conducting courtship, argument, and diplomacy interchangeably, families tending the memory grove, and guests being assessed while being embraced.\n\n## ACCESS\nOpen. Tamaran does not fence its sacred spaces.\n\n## WHAT YOU CAN DO HERE\nBe invited to the warmth pools and understand that refusing is a serious statement. Tend the memory grove with a family. Negotiate somewhere with no walls. Absorb sunlight, which is physiology and social occasion at once."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe gardens are Tamaran's public heart: where families absorb sunlight together, argue, court and grieve. The court's divisions show here first, because negotiation in the Warmth Pools is more honest than in the palace.\n\n## SECRET\nA family tending a grave in the Memory Grove knows who betrayed Tamaran to the last occupation. The betrayer is still at court, and the family has kept the evidence in the Seed Vault.\n\n## PEOPLE\n- Solar Terraces and Warmth Pools: Tamaraneans of every rank.\n- Memory Grove: families of the invasion dead.\n- Sky Pavilions: diplomats and courtiers.\n\n## HOOKS\n- A hardliner challenges an off-world envoy at the pools.\n- A family asks a visitor to carry evidence to the Crown.\n\n## REGIONAL MAP PLACEMENT\nSun Gardens lies in Sun Garden Valley, on the map of Tamaran.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe gardens are Tamaran's public heart: where families absorb sunlight together, argue, court and grieve. The court's divisions show here first, because negotiation in the Warmth Pools is more honest than in the palace.\n\n## SECRET\nA family tending a grave in the Memory Grove knows who betrayed Tamaran to the last occupation. The betrayer is still at court, and the family has kept the evidence in the Seed Vault.\n\n## PEOPLE\n- Solar Terraces and Warmth Pools: Tamaraneans of every rank.\n- Memory Grove: families of the invasion dead.\n- Sky Pavilions: diplomats and courtiers.\n\n## HOOKS\n- A hardliner challenges an off-world envoy at the pools.\n- A family asks a visitor to carry evidence to the Crown.\n\n## REGIONAL MAP PLACEMENT\nSun Gardens lies in Sun Garden Valley, on the map of Tamaran."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/1f6a4ced-b6f7-40e8-afc8-4cfe02ae6d9e.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 7,
+        "max": 49
+      },
+      "VisualTags": {
+        "tags": [
           "sun gardens",
           "flower terraces",
           "warm light",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 7,
-          "max": 49
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/1f6a4ced-b6f7-40e8-afc8-4cfe02ae6d9e.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Solar Terraces": true,
-          "Warmth Pools": true,
-          "Memory Grove": true,
-          "Open Verge": true,
-          "Sky Pavilions": true,
-          "Seed Vault": true
-        }
+        ]
       },
-      "Order": {
-        "order": 86
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Tamaranean Crown"
+        ]
       }
     }
   }

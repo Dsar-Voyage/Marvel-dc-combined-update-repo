@@ -3,24 +3,32 @@
     "id": "War Briefing Hall",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Starforce Command"
+      },
+      "Name": {
+        "name": "War Briefing Hall"
+      },
+      "Description": {
+        "text": "Strategic planning for Kree military action, where objectives are stated in territory rather than in casualties. Tiered rings descend to a holographic table projecting star systems in blue light, with held sectors shaded solid. Officers stand and speak only when the commander points. The projector crackles between briefings and is never switched off."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/5233572c-9844-4475-aab7-65de94a48576.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Special Operations Bay",
           "Genetic Records"
-        ],
-        "description": "Strategic planning for Kree military action, where objectives are stated in territory rather than in casualties. Tiered rings descend to a holographic table projecting star systems in blue light, with held sectors shaded solid. Officers stand and speak only when the commander points. The projector crackles between briefings and is never switched off.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/5233572c-9844-4475-aab7-65de94a48576.png"
-          }
-        },
-        "name": "War Briefing Hall"
+        ]
       }
     }
   }

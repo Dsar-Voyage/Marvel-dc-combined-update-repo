@@ -3,22 +3,37 @@
     "id": "Gotham City Limits",
     "components": {
       "Location": {
-        "name": "Gotham City Limits",
-        "region": "Gotham and Blüdhaven Metropolitan Region",
-        "complexityType": "simple",
-        "detailType": "detailed",
-        "basicInfo": "The edge of Gotham, on the Earth map: highway exits, commuter rail and bridges. Arriving here from elsewhere on Earth takes you into the city, at its center; leaving Gotham by road, rail or bridge puts you here, outside it.",
-        "hiddenInfo": "## REGIONAL MAP PLACEMENT\nGotham City Limits lies in Gotham and Blüdhaven Metropolitan Region, on the world map of Earth.",
-        "radius": 2,
-        "x": 0,
-        "y": 0,
-        "initialKnown": true,
-        "areas": {
-          "pQVqmwCi": true
-        }
+        "entryAreaId": "pQVqmwCi",
+        "parentRegion": "Gotham and Blüdhaven Metropolitan Region"
       },
       "Order": {
         "order": 253
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Gotham City Limits"
+      },
+      "Description": {
+        "text": "The edge of Gotham, on the Earth map: highway exits, commuter rail and bridges. Arriving here from elsewhere on Earth takes you into the city, at its center; leaving Gotham by road, rail or bridge puts you here, outside it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "## REGIONAL MAP PLACEMENT\nGotham City Limits lies in Gotham and Blüdhaven Metropolitan Region, on the world map of Earth."
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

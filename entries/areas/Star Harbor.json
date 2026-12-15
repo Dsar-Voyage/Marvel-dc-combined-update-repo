@@ -3,25 +3,33 @@
     "id": "Star Harbor",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Star City"
+      },
+      "Name": {
+        "name": "Star Harbor"
+      },
+      "Description": {
+        "text": "The city's sprawling port zone of container yards, ferries, old shipping blocks, and smuggling routes hidden inside legal commerce. Gantry cranes tower over miles of stacked containers beside brick warehouses from the old shipping days. Floodlights turn the yards orange at night, and steel boxes clang at every shift. Dock access runs through the union."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/b9687b54-4c4d-40cd-a39d-f1aee3eecbae.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Downtown Star City",
           "The Glades",
           "Verdant Quarter"
-        ],
-        "description": "The city's sprawling port zone of container yards, ferries, old shipping blocks, and smuggling routes hidden inside legal commerce. Gantry cranes tower over miles of stacked containers beside brick warehouses from the old shipping days. Floodlights turn the yards orange at night, and steel boxes clang at every shift. Dock access runs through the union.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/b9687b54-4c4d-40cd-a39d-f1aee3eecbae.png"
-          }
-        },
-        "name": "Star Harbor"
+        ]
       }
     }
   }

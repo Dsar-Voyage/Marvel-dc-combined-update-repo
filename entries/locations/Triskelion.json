@@ -3,18 +3,53 @@
     "id": "Triskelion",
     "components": {
       "Location": {
-        "x": -10,
-        "y": -5,
-        "name": "Triskelion",
-        "radius": 1,
-        "region": "Hudson Palisades and West Pier",
-        "factions": [
-          "S.H.I.E.L.D."
-        ],
-        "basicInfo": "A massive S.H.I.E.L.D. command complex of intelligence work, advanced logistics, containment planning, and strategic coordination. The Triskelion functions as a bureaucratic fortress, a military-grade response center, and a symbol of how far state power is willing to evolve in a world where threats no longer respect normal jurisdiction.\n\n## LAYOUT\nA fortified command complex on the water, arranged as concentric security zones around an operations core. Intelligence, logistics, containment planning, and briefing spaces are separated by clearance rather than function. Hangar and dock access are on the outer ring.\n\n## WHO IS HERE\nS.H.I.E.L.D. analysts, field agents between deployments, technicians, and command staff. Everyone is compartmentalized and most know less than they assume. Detainees are held in a wing most personnel never see.\n\n## ACCESS\nClearance-gated at every ring, with escorts for anyone below the relevant level. Cooperating heroes are received formally. Nothing here is informal and the badge system is not decorative.\n\n## WHAT YOU CAN DO HERE\nReceive a briefing that is accurate and incomplete. Access intelligence that changes what a mission means. Be debriefed in a way that feels like an interrogation. Discover that a compartment you were cleared into does not connect to the one that matters. Watch an agency decide something above your pay grade.",
+        "entryAreaId": "Triskelion Hangar Deck",
+        "parentRegion": "Hudson Palisades and West Pier"
+      },
+      "Order": {
+        "order": 62
+      },
+      "Transform": {
+        "position": {
+          "x": -10,
+          "y": -5
+        }
+      },
+      "Name": {
+        "name": "Triskelion"
+      },
+      "Description": {
+        "text": "A massive S.H.I.E.L.D. command complex of intelligence work, advanced logistics, containment planning, and strategic coordination. The Triskelion functions as a bureaucratic fortress, a military-grade response center, and a symbol of how far state power is willing to evolve in a world where threats no longer respect normal jurisdiction.\n\n## LAYOUT\nA fortified command complex on the water, arranged as concentric security zones around an operations core. Intelligence, logistics, containment planning, and briefing spaces are separated by clearance rather than function. Hangar and dock access are on the outer ring.\n\n## WHO IS HERE\nS.H.I.E.L.D. analysts, field agents between deployments, technicians, and command staff. Everyone is compartmentalized and most know less than they assume. Detainees are held in a wing most personnel never see.\n\n## ACCESS\nClearance-gated at every ring, with escorts for anyone below the relevant level. Cooperating heroes are received formally. Nothing here is informal and the badge system is not decorative.\n\n## WHAT YOU CAN DO HERE\nReceive a briefing that is accurate and incomplete. Access intelligence that changes what a mission means. Be debriefed in a way that feels like an interrogation. Discover that a compartment you were cleared into does not connect to the one that matters. Watch an agency decide something above your pay grade."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Triskelion concentrates authority, information and force in one place, so any internal compromise is dangerous out of proportion. Nick Fury runs S.H.I.E.L.D. from wherever he happens to be, Maria Hill runs it from Central Operations, and the two do not always tell each other everything.\n\n## SECRET\nA compartment on the Containment Floor holds detainees under a program that predates Hill's command; the Intelligence Ring has no file on it. The clue is a meal count from Triskelion Medical Stabilization that is six trays too high.\n\n## PEOPLE\nMelinda May trains and grades probationary agents in Central Operations and is rarely satisfied. Mockingbird (Bobbi Morse) works the Intelligence Ring and runs the mole hunts nobody else wants. Analysts, field agents between deployments and Triskelion Hangar Deck crews fill the rest.\n\n## HOOKS\n- A probationary agent is handed a case file with three pages removed.\n- A visiting hero in the Diplomatic Suite is asked to sign an accord that is broader than it looks.\n\n## REGIONAL MAP PLACEMENT\nTriskelion lies in Hudson Palisades and West Pier, on the map of Greater New York.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Triskelion concentrates authority, information and force in one place, so any internal compromise is dangerous out of proportion. Nick Fury runs S.H.I.E.L.D. from wherever he happens to be, Maria Hill runs it from Central Operations, and the two do not always tell each other everything.\n\n## SECRET\nA compartment on the Containment Floor holds detainees under a program that predates Hill's command; the Intelligence Ring has no file on it. The clue is a meal count from Triskelion Medical Stabilization that is six trays too high.\n\n## PEOPLE\nMelinda May trains and grades probationary agents in Central Operations and is rarely satisfied. Mockingbird (Bobbi Morse) works the Intelligence Ring and runs the mole hunts nobody else wants. Analysts, field agents between deployments and Triskelion Hangar Deck crews fill the rest.\n\n## HOOKS\n- A probationary agent is handed a case file with three pages removed.\n- A visiting hero in the Diplomatic Suite is asked to sign an accord that is broader than it looks.\n\n## REGIONAL MAP PLACEMENT\nTriskelion lies in Hudson Palisades and West Pier, on the map of Greater New York."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/5c8664ad-2c56-4abc-9691-8d29dcc33e77.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 40
+      },
+      "VisualTags": {
+        "tags": [
           "black-gray command tower",
           "secure operations floor",
           "intelligence hub",
@@ -23,37 +58,15 @@
           "heavily monitored halls",
           "military-grade architecture",
           "strategic command complex"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 40
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/5c8664ad-2c56-4abc-9691-8d29dcc33e77.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Triskelion Hangar Deck": true,
-          "Armory Corridor": true,
-          "Diplomatic Suite": true,
-          "Containment Floor": true,
-          "Intelligence Ring": true,
-          "Central Operations": true,
-          "Triskelion Medical Stabilization": true
-        }
+        ]
       },
-      "Order": {
-        "order": 62
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "S.H.I.E.L.D."
+        ]
       }
     }
   }

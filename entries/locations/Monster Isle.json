@@ -3,20 +3,53 @@
     "id": "Monster Isle",
     "components": {
       "Location": {
-        "x": -0.6,
-        "y": -0.1,
-        "name": "Monster Isle",
-        "radius": 1,
-        "region": "iiATzhCO",
-        "factions": [
-          "A.I.M.",
-          "Hydra",
-          "Frightful Four"
-        ],
-        "basicInfo": "A forbidden island of unstable terrain, weaponized wilderness, hidden facilities, ancient ruins, and the constant possibility that something huge is awake just beyond the tree line. Monster Isle feels less like a place people settled and more like a place they keep trying to control for the wrong reasons. Every structure here looks temporary compared to the land itself.\n\n## LAYOUT\nVolcanic mountains over dense jungle, giant-scale valleys whose proportions do not match the island's footprint, crater lakes, and coastal cliffs marked by what has come ashore.\n\n## WHO IS HERE\nResearch personnel, security contractors, survivors of earlier expeditions, and the fauna.\n\n## ACCESS\nUnregulated by sea or air. Nobody controls arrival and nobody is responsible for departure.\n\n## WHAT YOU CAN DO HERE\nStudy something that should not be able to exist at that size. Avoid rather than fight. Interrupt A.I.M. or Hydra research. Reach the coast before something else does.",
+        "entryAreaId": "Swamp Basin",
+        "parentRegion": "iiATzhCO"
+      },
+      "Order": {
+        "order": 101
+      },
+      "Transform": {
+        "position": {
+          "x": -0.6,
+          "y": -0.1
+        }
+      },
+      "Name": {
+        "name": "Monster Isle"
+      },
+      "Description": {
+        "text": "A forbidden island of unstable terrain, weaponized wilderness, hidden facilities, ancient ruins, and the constant possibility that something huge is awake just beyond the tree line. Monster Isle feels less like a place people settled and more like a place they keep trying to control for the wrong reasons. Every structure here looks temporary compared to the land itself.\n\n## LAYOUT\nVolcanic mountains over dense jungle, giant-scale valleys whose proportions do not match the island's footprint, crater lakes, and coastal cliffs marked by what has come ashore.\n\n## WHO IS HERE\nResearch personnel, security contractors, survivors of earlier expeditions, and the fauna.\n\n## ACCESS\nUnregulated by sea or air. Nobody controls arrival and nobody is responsible for departure.\n\n## WHAT YOU CAN DO HERE\nStudy something that should not be able to exist at that size. Avoid rather than fight. Interrupt A.I.M. or Hydra research. Reach the coast before something else does."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nMonster Isle attracts people who think they can weaponize danger from a safe distance, and the island usually proves them wrong. A.I.M. and Hydra each keep a small research camp. The Frightful Four use the island as a secret hideout, and Doomsday lies dormant under the lava fields of the Volcanic Rise.\n\n## SECRET\nThe Wizard has drilled into the lava crust over Doomsday and planted sensor spikes for a control harness he is building on the Ruined Lab Ridge. The core holes are fresh and the spikes carry his workshop markings.\n\n## PEOPLE\n- Ruined Lab Ridge: Wizard (Bentley Wittman) and his salvaged lab.\n- Volcanic Rise: Thundra on watch, and Doomsday, asleep.\n- Swamp Basin: Abomination (Emil Blonsky), who claims it; Dragon Man, who flies over it.\n- Shore Batteries: Trapster (Peter Petruski) and his traps.\n- Jungle Corridor: nervous A.I.M. and Hydra survey crews on short rotations.\n\n## HOOKS\n- A research boat's crew is stuck in a snare in the Tidal Caves.\n- An A.I.M. researcher's bone sample will not stop changing.\n\n## REGIONAL MAP PLACEMENT\nMonster Isle lies in Monster Isle, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nMonster Isle attracts people who think they can weaponize danger from a safe distance, and the island usually proves them wrong. A.I.M. and Hydra each keep a small research camp. The Frightful Four use the island as a secret hideout, and Doomsday lies dormant under the lava fields of the Volcanic Rise.\n\n## SECRET\nThe Wizard has drilled into the lava crust over Doomsday and planted sensor spikes for a control harness he is building on the Ruined Lab Ridge. The core holes are fresh and the spikes carry his workshop markings.\n\n## PEOPLE\n- Ruined Lab Ridge: Wizard (Bentley Wittman) and his salvaged lab.\n- Volcanic Rise: Thundra on watch, and Doomsday, asleep.\n- Swamp Basin: Abomination (Emil Blonsky), who claims it; Dragon Man, who flies over it.\n- Shore Batteries: Trapster (Peter Petruski) and his traps.\n- Jungle Corridor: nervous A.I.M. and Hydra survey crews on short rotations.\n\n## HOOKS\n- A research boat's crew is stuck in a snare in the Tidal Caves.\n- An A.I.M. researcher's bone sample will not stop changing.\n\n## REGIONAL MAP PLACEMENT\nMonster Isle lies in Monster Isle, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/b8953932-4b39-461b-a931-5b387be686b2.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 6,
+        "max": 50
+      },
+      "VisualTags": {
+        "tags": [
           "jungle coastline",
           "ruined bunkers",
           "volcanic rock",
@@ -25,36 +58,17 @@
           "massive footprints",
           "dense canopy",
           "storm-dark sky"
-        ],
-        "npcLevelRange": {
-          "min": 6,
-          "max": 50
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/b8953932-4b39-461b-a931-5b387be686b2.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Swamp Basin": true,
-          "Volcanic Rise": true,
-          "Jungle Corridor": true,
-          "Shore Batteries": true,
-          "Ruined Lab Ridge": true,
-          "Tidal Caves": true
-        }
+        ]
       },
-      "Order": {
-        "order": 101
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "A.I.M.",
+          "Hydra",
+          "Frightful Four"
+        ]
       }
     }
   }

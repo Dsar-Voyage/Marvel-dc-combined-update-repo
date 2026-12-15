@@ -3,24 +3,32 @@
     "id": "Loyalty Assay",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Imperial Guard Hall"
+      },
+      "Name": {
+        "name": "Loyalty Assay"
+      },
+      "Description": {
+        "text": "Where Guard members' allegiance is periodically tested. The tests are known in advance and are passed anyway, which is the point. The assay room is bare and white, with one seat facing a panel of examiners under a scanning arch. Examiners read the same questions in the same order, in level voices. That order has not changed in living memory."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/b5cbb440-7e76-4982-8d27-af532226e7a0.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Praetor Quarters",
           "Training Amphitheatre"
-        ],
-        "description": "Where Guard members' allegiance is periodically tested. The tests are known in advance and are passed anyway, which is the point. The assay room is bare and white, with one seat facing a panel of examiners under a scanning arch. Examiners read the same questions in the same order, in level voices. That order has not changed in living memory.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/b5cbb440-7e76-4982-8d27-af532226e7a0.png"
-          }
-        },
-        "name": "Loyalty Assay"
+        ]
       }
     }
   }

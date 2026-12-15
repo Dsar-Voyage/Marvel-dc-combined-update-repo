@@ -3,16 +3,53 @@
     "id": "Cale-Anderson Tower",
     "components": {
       "Location": {
-        "x": -34.5,
-        "y": -38.2,
-        "name": "Cale-Anderson Tower",
-        "radius": 4,
-        "region": "Southern California Superhuman Coast",
-        "factions": [],
-        "basicInfo": "A severe Gateway City biotechnology headquarters of pale stone, smoked glass, geometric landscaping, private security, and carefully staged public spaces. Cale-Anderson presents medical innovation and humanitarian research with museum-clean confidence while secure laboratories, media suites, executive floors, and restricted archives allow Veronica Cale to control science, policy, and public perception from the same building.\n\n## LAYOUT\nA severe biotechnology headquarters of pale stone and smoked glass with geometric landscaping and private access. Research levels are secure and extensive. The building presents as corporate and functions as something closer to a laboratory with a boardroom attached.\n\n## WHO IS HERE\nResearchers under strict confidentiality, executives with strong opinions about regulation, private security, and board members whose interests are not all commercial.\n\n## ACCESS\nAppointment for the corporate floors; research access requires employment and clearance. The company is litigious and prepared.\n\n## WHAT YOU CAN DO HERE\nInvestigate biotechnology that is legal and alarming. Recruit a researcher with reservations. Trace funding to an interest that is not commercial. Discover a program whose subjects consented to something they did not understand.",
+        "entryAreaId": "Media Suite",
+        "parentRegion": "Southern California Superhuman Coast"
+      },
+      "Order": {
+        "order": 191
+      },
+      "Transform": {
+        "position": {
+          "x": -34.5,
+          "y": -38.2
+        }
+      },
+      "Name": {
+        "name": "Cale-Anderson Tower"
+      },
+      "Description": {
+        "text": "A severe Gateway City biotechnology headquarters of pale stone, smoked glass, geometric landscaping, private security, and carefully staged public spaces. Cale-Anderson presents medical innovation and humanitarian research with museum-clean confidence while secure laboratories, media suites, executive floors, and restricted archives allow Veronica Cale to control science, policy, and public perception from the same building.\n\n## LAYOUT\nA severe biotechnology headquarters of pale stone and smoked glass with geometric landscaping and private access. Research levels are secure and extensive. The building presents as corporate and functions as something closer to a laboratory with a boardroom attached.\n\n## WHO IS HERE\nResearchers under strict confidentiality, executives with strong opinions about regulation, private security, and board members whose interests are not all commercial.\n\n## ACCESS\nAppointment for the corporate floors; research access requires employment and clearance. The company is litigious and prepared.\n\n## WHAT YOU CAN DO HERE\nInvestigate biotechnology that is legal and alarming. Recruit a researcher with reservations. Trace funding to an interest that is not commercial. Discover a program whose subjects consented to something they did not understand."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nVeronica Cale runs Cale-Anderson from the Executive Boardroom and does her strongest work through law, reputation and science plausible enough that breaking in rarely solves anything. Several programs use humanitarian deployment to collect biological, magical and metahuman data.\n\n## SECRET\nThe Secure Archive holds samples from a humanitarian clinic program that took metahuman blood alongside vaccinations, and a research file on Wonder Woman built from those samples and from a stolen embassy medical record. The clue is a clinic consent form in the Media Suite's press kit that mentions \"secondary research use.\"\n\n## PEOPLE\nResearchers in the Biomedical Labs under strict confidentiality, a media team who rehearse every statement, and board members whose interests are not all commercial.\n\n## HOOKS\n- A clinic nurse wants to know where her patients' samples went.\n\n## REGIONAL MAP PLACEMENT\nCale-Anderson Tower lies in Southern California Superhuman Coast, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nVeronica Cale runs Cale-Anderson from the Executive Boardroom and does her strongest work through law, reputation and science plausible enough that breaking in rarely solves anything. Several programs use humanitarian deployment to collect biological, magical and metahuman data.\n\n## SECRET\nThe Secure Archive holds samples from a humanitarian clinic program that took metahuman blood alongside vaccinations, and a research file on Wonder Woman built from those samples and from a stolen embassy medical record. The clue is a clinic consent form in the Media Suite's press kit that mentions \"secondary research use.\"\n\n## PEOPLE\nResearchers in the Biomedical Labs under strict confidentiality, a media team who rehearse every statement, and board members whose interests are not all commercial.\n\n## HOOKS\n- A clinic nurse wants to know where her patients' samples went.\n\n## REGIONAL MAP PLACEMENT\nCale-Anderson Tower lies in Southern California Superhuman Coast, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/8fb57cab-53ce-4e1b-b636-34303ff6c848.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 38
+      },
+      "VisualTags": {
+        "tags": [
           "pale stone corporate tower",
           "smoked glass facade",
           "Gateway City biotech campus",
@@ -21,36 +58,10 @@
           "secure biomedical labs",
           "executive media suite",
           "controlled rooftop garden"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 38
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/8fb57cab-53ce-4e1b-b636-34303ff6c848.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Media Suite": true,
-          "Public Lobby": true,
-          "Rooftop Garden": true,
-          "Secure Archive": true,
-          "Biomedical Labs": true,
-          "Executive Boardroom": true
-        }
+        ]
       },
-      "Order": {
-        "order": 191
+      "CircleCollider2D": {
+        "radius": 4
       }
     }
   }

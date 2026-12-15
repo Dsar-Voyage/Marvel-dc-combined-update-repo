@@ -3,18 +3,53 @@
     "id": "Daily Planet Building",
     "components": {
       "Location": {
-        "x": 28,
-        "y": 22,
-        "name": "Daily Planet Building",
-        "radius": 1,
-        "region": "New Troy Tomorrow District",
-        "factions": [
-          "Justice League"
-        ],
-        "basicInfo": "An iconic Metropolis newsroom tower whose credibility, reach, and civic mission make it one of the city's most important pieces of public infrastructure. Printing infrastructure, source protection, archives, and newsroom hierarchy give the tower more civic weight than many agencies with guns.\n\n## LAYOUT\nA landmark newsroom tower with an open floor, editorial offices, a photo desk, and an archive that predates the building's last three renovations. The globe on the roof is a functioning landmark and a navigation reference for people who fly.\n\n## WHO IS HERE\nReporters with beats and sources, editors weighing legal exposure, photographers, and a publisher who takes civic responsibility seriously and says so. The Planet's staff genuinely believe the work matters, which shapes what they will and will not run.\n\n## ACCESS\nPublic reception, editorial by appointment or by knowing a reporter. Sources are protected properly here, which is why people come. The archive requires staff sponsorship and is worth the trouble.\n\n## WHAT YOU CAN DO HERE\nBreak a story with enough sourcing that it holds. Protect a source and mean it. Search decades of Metropolis reporting. Discover the Planet is sitting on something for reasons that are principled and wrong. Go on the record and change what a city believes.",
+        "entryAreaId": "Daily Planet Roof Access",
+        "parentRegion": "New Troy Tomorrow District"
+      },
+      "Order": {
+        "order": 206
+      },
+      "Transform": {
+        "position": {
+          "x": 28,
+          "y": 22
+        }
+      },
+      "Name": {
+        "name": "Daily Planet Building"
+      },
+      "Description": {
+        "text": "An iconic Metropolis newsroom tower whose credibility, reach, and civic mission make it one of the city's most important pieces of public infrastructure. Printing infrastructure, source protection, archives, and newsroom hierarchy give the tower more civic weight than many agencies with guns.\n\n## LAYOUT\nA landmark newsroom tower with an open floor, editorial offices, a photo desk, and an archive that predates the building's last three renovations. The globe on the roof is a functioning landmark and a navigation reference for people who fly.\n\n## WHO IS HERE\nReporters with beats and sources, editors weighing legal exposure, photographers, and a publisher who takes civic responsibility seriously and says so. The Planet's staff genuinely believe the work matters, which shapes what they will and will not run.\n\n## ACCESS\nPublic reception, editorial by appointment or by knowing a reporter. Sources are protected properly here, which is why people come. The archive requires staff sponsorship and is worth the trouble.\n\n## WHAT YOU CAN DO HERE\nBreak a story with enough sourcing that it holds. Protect a source and mean it. Search decades of Metropolis reporting. Discover the Planet is sitting on something for reasons that are principled and wrong. Go on the record and change what a city believes."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Planet's value is trust under pressure. Perry White decides what runs; Lois Lane chases the stories nobody else will; Cat Grant runs the Broadcast Annex and the gossip that funds it; Ron Troupe covers city politics. Truth here is produced under deadline, legal threat and fatigue, and it works because ordinary professionals keep refusing easier compromises.\n\n## SECRET\nPerry White is sitting on a fully sourced story about LexCorp's cleanup contracts because LexCorp's lawyers have threatened a suit that would bankrupt the paper. The draft is in his locked drawer in the Editor Offices.\n\n## PEOPLE\n- Daily Planet Newsroom Floor: Lois Lane, Ron Troupe, reporters and copy editors.\n- Editor Offices: Perry White. Broadcast Annex: Cat Grant.\n- Archive Level: an archivist who knows every Metropolis scandal since the forties.\n\n## HOOKS\n- On the Daily Planet City Desk an editor wants copy now, a source retracts, a rival gets there first, or a witness will speak only to the player.\n\n## REGIONAL MAP PLACEMENT\nDaily Planet Building lies in New Troy Tomorrow District, on the map of Greater Metropolis.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Planet's value is trust under pressure. Perry White decides what runs; Lois Lane chases the stories nobody else will; Cat Grant runs the Broadcast Annex and the gossip that funds it; Ron Troupe covers city politics. Truth here is produced under deadline, legal threat and fatigue, and it works because ordinary professionals keep refusing easier compromises.\n\n## SECRET\nPerry White is sitting on a fully sourced story about LexCorp's cleanup contracts because LexCorp's lawyers have threatened a suit that would bankrupt the paper. The draft is in his locked drawer in the Editor Offices.\n\n## PEOPLE\n- Daily Planet Newsroom Floor: Lois Lane, Ron Troupe, reporters and copy editors.\n- Editor Offices: Perry White. Broadcast Annex: Cat Grant.\n- Archive Level: an archivist who knows every Metropolis scandal since the forties.\n\n## HOOKS\n- On the Daily Planet City Desk an editor wants copy now, a source retracts, a rival gets there first, or a witness will speak only to the player.\n\n## REGIONAL MAP PLACEMENT\nDaily Planet Building lies in New Troy Tomorrow District, on the map of Greater Metropolis."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/62bb5387-1b84-4de6-8a31-4f647791db5c.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 1,
+        "max": 23
+      },
+      "VisualTags": {
+        "tags": [
           "art deco newsroom tower",
           "daily planet globe",
           "busy newsroom desks",
@@ -23,37 +58,15 @@
           "glass editor offices",
           "rooftop skyline view",
           "metropolis civic icon"
-        ],
-        "npcLevelRange": {
-          "min": 1,
-          "max": 23
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/62bb5387-1b84-4de6-8a31-4f647791db5c.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Daily Planet Roof Access": true,
-          "Archive Level": true,
-          "Lobby Rotunda": true,
-          "Editor Offices": true,
-          "Daily Planet Newsroom Floor": true,
-          "Broadcast Annex": true,
-          "Press Briefing Hall": true
-        }
+        ]
       },
-      "Order": {
-        "order": 206
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Justice League"
+        ]
       }
     }
   }

@@ -3,23 +3,31 @@
     "id": "Catechism Halls",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Basilica Prime"
+      },
+      "Name": {
+        "name": "Catechism Halls"
+      },
+      "Description": {
+        "text": "Teaching rooms where new converts learn doctrine in groups, seated by how recently they converted. Instructors are converts themselves. Questions are welcomed and recorded. Benches of dark wood face a lectern under painted ceilings, and a scribe at a side desk writes down every question. Chanted recitation carries through the open doors."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Inquisitor Cloister",
           "Martyr Crypt"
-        ],
-        "description": "Teaching rooms where new converts learn doctrine in groups, seated by how recently they converted. Instructors are converts themselves. Questions are welcomed and recorded. Benches of dark wood face a lectern under painted ceilings, and a scribe at a side desk writes down every question. Chanted recitation carries through the open doors.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "name": "Catechism Halls"
+        ]
       }
     }
   }

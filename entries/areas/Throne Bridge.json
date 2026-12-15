@@ -3,25 +3,33 @@
     "id": "Throne Bridge",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Viltrumite Warship Dominion"
+      },
+      "Name": {
+        "name": "Throne Bridge"
+      },
+      "Description": {
+        "text": "The command center where Viltrumite leadership directs operations. Sparse furnishing, a commanding viewscreen and a throne-like command chair that Thragg occupies with absolute authority. The forward screen usually holds Earth turning below. Bare white plating runs to the three-bar insignia set before the chair. Few crew stand watch here, and the drive's low thrum is the only sound."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/d5343539-1a09-4740-bb61-f9aac50a7b96.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "War Chamber",
           "Combat Deck",
           "Detention Hold"
-        ],
-        "description": "The command center where Viltrumite leadership directs operations. Sparse furnishing, a commanding viewscreen and a throne-like command chair that Thragg occupies with absolute authority. The forward screen usually holds Earth turning below. Bare white plating runs to the three-bar insignia set before the chair. Few crew stand watch here, and the drive's low thrum is the only sound.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/d5343539-1a09-4740-bb61-f9aac50a7b96.png"
-          }
-        },
-        "name": "Throne Bridge"
+        ]
       }
     }
   }

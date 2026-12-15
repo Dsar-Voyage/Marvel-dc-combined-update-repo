@@ -3,16 +3,53 @@
     "id": "Roxxon Tokyo Plaza",
     "components": {
       "Location": {
-        "x": -18.9,
-        "y": -25.4,
-        "name": "Roxxon Tokyo Plaza",
-        "radius": 1,
-        "region": "Tokyo Metropolitan Superhuman Zone",
-        "factions": [],
-        "basicInfo": "A towering corporate complex of energy wealth, executive insulation, public messaging, and deeply sanitized exploitation. Roxxon Tokyo Plaza is built to project normalcy and inevitability, the kind of place where large-scale harm is processed into quarterly language before it ever reaches a headline.\n\n## LAYOUT\nA towering corporate complex with executive insulation, public messaging floors, and deep operational levels. Energy sector wealth is visible throughout. Extraterritoriality means police jurisdiction stops at the plaza edge.\n\n## WHO IS HERE\nExecutives, energy researchers, corporate security, public relations staff, and personnel on projects that do not appear in filings.\n\n## ACCESS\nBusiness appointment or employment. The complex is legally insulated from local law enforcement.\n\n## WHAT YOU CAN DO HERE\nInvestigate energy research with real consequences. Use corporate extraterritoriality or run into it. Recruit an employee. Discover what the messaging floors exist to distract from.",
+        "entryAreaId": "Loading Dock",
+        "parentRegion": "Tokyo Metropolitan Superhuman Zone"
+      },
+      "Order": {
+        "order": 188
+      },
+      "Transform": {
+        "position": {
+          "x": -18.9,
+          "y": -25.4
+        }
+      },
+      "Name": {
+        "name": "Roxxon Tokyo Plaza"
+      },
+      "Description": {
+        "text": "A towering corporate complex of energy wealth, executive insulation, public messaging, and deeply sanitized exploitation. Roxxon Tokyo Plaza is built to project normalcy and inevitability, the kind of place where large-scale harm is processed into quarterly language before it ever reaches a headline.\n\n## LAYOUT\nA towering corporate complex with executive insulation, public messaging floors, and deep operational levels. Energy sector wealth is visible throughout. Extraterritoriality means police jurisdiction stops at the plaza edge.\n\n## WHO IS HERE\nExecutives, energy researchers, corporate security, public relations staff, and personnel on projects that do not appear in filings.\n\n## ACCESS\nBusiness appointment or employment. The complex is legally insulated from local law enforcement.\n\n## WHAT YOU CAN DO HERE\nInvestigate energy research with real consequences. Use corporate extraterritoriality or run into it. Recruit an employee. Discover what the messaging floors exist to distract from."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nRoxxon's Tokyo complex sits on extraterritorial ground where police jurisdiction stops at the plaza edge. The executive board sells that shelter to clients who pay well and ask for paperwork-free storage. Its newest client is the Hand, through a research contract for \"regenerative tissue studies\" in the deep operational levels.\n\n## SECRET\nThe Research Contracts Office files list a Tokyo shrine as a vendor of biological samples. The samples come from Hand resurrections, and refrigerated deliveries reach the Loading Dock at night.\n\n## PEOPLE\n- Executive Board Level: directors who speak in quarterly language.\n- Compliance Floor: a junior compliance officer who has read the shrine contract and cannot sleep.\n- Security Suite: private guards with more authority here than police.\n- Roxxon Corporate Lobby: public relations staff and visitors on appointment.\n\n## HOOKS\n- The compliance officer wants to leak the contract to someone outside Japan.\n- A night delivery is short one crate.\n\n## REGIONAL MAP PLACEMENT\nRoxxon Tokyo Plaza lies in Tokyo Metropolitan Superhuman Zone, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nRoxxon's Tokyo complex sits on extraterritorial ground where police jurisdiction stops at the plaza edge. The executive board sells that shelter to clients who pay well and ask for paperwork-free storage. Its newest client is the Hand, through a research contract for \"regenerative tissue studies\" in the deep operational levels.\n\n## SECRET\nThe Research Contracts Office files list a Tokyo shrine as a vendor of biological samples. The samples come from Hand resurrections, and refrigerated deliveries reach the Loading Dock at night.\n\n## PEOPLE\n- Executive Board Level: directors who speak in quarterly language.\n- Compliance Floor: a junior compliance officer who has read the shrine contract and cannot sleep.\n- Security Suite: private guards with more authority here than police.\n- Roxxon Corporate Lobby: public relations staff and visitors on appointment.\n\n## HOOKS\n- The compliance officer wants to leak the contract to someone outside Japan.\n- A night delivery is short one crate.\n\n## REGIONAL MAP PLACEMENT\nRoxxon Tokyo Plaza lies in Tokyo Metropolitan Superhuman Zone, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/c564da9c-2b8f-4846-9b79-0ee8f9f905ba.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 3,
+        "max": 20
+      },
+      "VisualTags": {
+        "tags": [
           "corporate megatower",
           "energy-company branding",
           "executive skyline floor",
@@ -21,36 +58,10 @@
           "legal-compliance offices",
           "polished lobby",
           "cold modern glass"
-        ],
-        "npcLevelRange": {
-          "min": 3,
-          "max": 20
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/c564da9c-2b8f-4846-9b79-0ee8f9f905ba.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Loading Dock": true,
-          "Security Suite": true,
-          "Roxxon Corporate Lobby": true,
-          "Compliance Floor": true,
-          "Executive Board Level": true,
-          "Research Contracts Office": true
-        }
+        ]
       },
-      "Order": {
-        "order": 188
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

@@ -3,18 +3,53 @@
     "id": "Rebel Drift",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Rebel Drift",
-        "radius": 1,
-        "region": "Rebel Drift Wastes",
-        "factions": [
-          "R.E.B.E.L.S."
-        ],
-        "basicInfo": "A shifting freeport and resistance pocket where smugglers, defectors, and anti-imperial operators keep each other armed and informed. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Dock Spine, Trade Row, Back Warrens, Signal Mast.\n\n## LAYOUT\nContraband rows, patched-hull berths where the mechanics are better than Colu's, compartmented cell warrens, and a signal blind that Coluan monitoring cannot resolve.\n\n## WHO IS HERE\nResistance cells organized so no resident knows more than a handful of others, traders in restricted goods, and mechanics who ask nothing.\n\n## ACCESS\nKnowing how to reach it, which is the entire security model. The signal blind is the drift's survival.\n\n## WHAT YOU CAN DO HERE\nRepair a ship cheaply and well. Trade for what Colu restricts. Join a cell and learn only your part. Compromise the signal blind by accident and end the drift.",
+        "entryAreaId": "Contraband Rows",
+        "parentRegion": "Rebel Drift Wastes"
+      },
+      "Order": {
+        "order": 82
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Rebel Drift"
+      },
+      "Description": {
+        "text": "A shifting freeport and resistance pocket where smugglers, defectors, and anti-imperial operators keep each other armed and informed. Its visible life is shaped by imperial law, military logistics, court politics, fleet movement, species hierarchy, and how Earth is measured by larger powers, especially around Dock Spine, Trade Row, Back Warrens, Signal Mast.\n\n## LAYOUT\nContraband rows, patched-hull berths where the mechanics are better than Colu's, compartmented cell warrens, and a signal blind that Coluan monitoring cannot resolve.\n\n## WHO IS HERE\nResistance cells organized so no resident knows more than a handful of others, traders in restricted goods, and mechanics who ask nothing.\n\n## ACCESS\nKnowing how to reach it, which is the entire security model. The signal blind is the drift's survival.\n\n## WHAT YOU CAN DO HERE\nRepair a ship cheaply and well. Trade for what Colu restricts. Join a cell and learn only your part. Compromise the signal blind by accident and end the drift."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe drift is a resistance freeport outside Coluan monitoring. Cells are organized so no resident knows more than a handful of others. Captain Comet leads the resistance from the Cell Warrens.\n\n## SECRET\nThe Signal Blind is failing. A drift mechanic in the Patched Hull Berths has noticed the timing slipping, and the next drift could expose them to Colu.\n\n## PEOPLE\n- Cell Warrens: Captain Comet (Adam Blake) and cell leaders.\n- Contraband Rows and Dead Drop Locker: traders and couriers.\n- Patched Hull Berths: mechanics who ask nothing.\n\n## HOOKS\n- Captain Comet asks a visitor to carry a message to a client world.\n- A mechanic needs a part only Colu sells.\n\n## REGIONAL MAP PLACEMENT\nRebel Drift lies in Rebel Drift Wastes, on the map of Colu.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe drift is a resistance freeport outside Coluan monitoring. Cells are organized so no resident knows more than a handful of others. Captain Comet leads the resistance from the Cell Warrens.\n\n## SECRET\nThe Signal Blind is failing. A drift mechanic in the Patched Hull Berths has noticed the timing slipping, and the next drift could expose them to Colu.\n\n## PEOPLE\n- Cell Warrens: Captain Comet (Adam Blake) and cell leaders.\n- Contraband Rows and Dead Drop Locker: traders and couriers.\n- Patched Hull Berths: mechanics who ask nothing.\n\n## HOOKS\n- Captain Comet asks a visitor to carry a message to a client world.\n- A mechanic needs a part only Colu sells.\n\n## REGIONAL MAP PLACEMENT\nRebel Drift lies in Rebel Drift Wastes, on the map of Colu."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/310cb807-f1b5-4dc7-ac1e-f5756ea3c87e.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 5,
+        "max": 52
+      },
+      "VisualTags": {
+        "tags": [
           "drift station",
           "patched hulls",
           "contraband rows",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 5,
-          "max": 52
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/310cb807-f1b5-4dc7-ac1e-f5756ea3c87e.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Contraband Rows": true,
-          "Patched Hull Berths": true,
-          "Cell Warrens": true,
-          "Signal Blind": true,
-          "Dead Drop Locker": true,
-          "Scrub Room": true
-        }
+        ]
       },
-      "Order": {
-        "order": 82
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "R.E.B.E.L.S."
+        ]
       }
     }
   }

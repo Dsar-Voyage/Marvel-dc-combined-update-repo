@@ -3,18 +3,53 @@
     "id": "Zone Shard Keep",
     "components": {
       "Location": {
-        "x": 0,
-        "y": 0,
-        "name": "Zone Shard Keep",
-        "radius": 1,
-        "region": "Zone Shard Field",
-        "factions": [
-          "Sons of Zod"
-        ],
-        "basicInfo": "A broken defensive structure assembled from salvaged prison matter, occupied by those who refuse to remain passive in exile. Its visible life is shaped by exile physics, unstable memory, broken routes, stranded prisoners, time distortion, and the problem of identity under isolation, especially around Outer Gate, Command Hall, Armory Vault, Lower Works.\n\n## LAYOUT\nSpectral battlements holding because their builders agree they do, an improvised armory assembled from Zone debris, a void watch facing the gray, and a claim hall where precedence is argued.\n\n## WHO IS HERE\nKryptonian prisoners who have had decades to organize, faction leaders whose authority is endurance, and arrivals being processed socially within the hour.\n\n## ACCESS\nArrival by projection. Consensus determines everything else.\n\n## WHAT YOU CAN DO HERE\nClaim standing in the hall. Watch the outside world from the void watch and be unable to affect it. Arm yourself from debris. Start the long work of leaving where everyone can see you doing it.",
+        "entryAreaId": "Spectral Battlements",
+        "parentRegion": "Zone Shard Field"
+      },
+      "Order": {
+        "order": 150
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Zone Shard Keep"
+      },
+      "Description": {
+        "text": "A broken defensive structure assembled from salvaged prison matter, occupied by those who refuse to remain passive in exile. Its visible life is shaped by exile physics, unstable memory, broken routes, stranded prisoners, time distortion, and the problem of identity under isolation, especially around Outer Gate, Command Hall, Armory Vault, Lower Works.\n\n## LAYOUT\nSpectral battlements holding because their builders agree they do, an improvised armory assembled from Zone debris, a void watch facing the gray, and a claim hall where precedence is argued.\n\n## WHO IS HERE\nKryptonian prisoners who have had decades to organize, faction leaders whose authority is endurance, and arrivals being processed socially within the hour.\n\n## ACCESS\nArrival by projection. Consensus determines everything else.\n\n## WHAT YOU CAN DO HERE\nClaim standing in the hall. Watch the outside world from the void watch and be unable to affect it. Arm yourself from debris. Start the long work of leaving where everyone can see you doing it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nThe Keep is the Sons of Zod's fortress, held together by consensus. General Zod commands from the Spectral Battlements, and every new arrival is brought to the Claim Hall within the hour to be offered a place or made an example.\n\n## SECRET\nFrom the Void Watch, the Sons of Zod have been watching one Earth location for years: where the Phantom Zone projector is kept. They know the custodians' routine.\n\n## PEOPLE\n- Spectral Battlements: General Zod, Non, Nam-Ek and Tor-An.\n- Improvised Armory: Faora, Ursa and Kru-El.\n- Claim Hall and Arrival Deck: new arrivals being processed.\n\n## HOOKS\n- General Zod offers a new arrival a place in his army.\n- Faora asks a visitor what they know about the outside world.\n\n## REGIONAL MAP PLACEMENT\nZone Shard Keep lies in Zone Shard Field, on the map of Phantom Zone.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nThe Keep is the Sons of Zod's fortress, held together by consensus. General Zod commands from the Spectral Battlements, and every new arrival is brought to the Claim Hall within the hour to be offered a place or made an example.\n\n## SECRET\nFrom the Void Watch, the Sons of Zod have been watching one Earth location for years: where the Phantom Zone projector is kept. They know the custodians' routine.\n\n## PEOPLE\n- Spectral Battlements: General Zod, Non, Nam-Ek and Tor-An.\n- Improvised Armory: Faora, Ursa and Kru-El.\n- Claim Hall and Arrival Deck: new arrivals being processed.\n\n## HOOKS\n- General Zod offers a new arrival a place in his army.\n- Faora asks a visitor what they know about the outside world.\n\n## REGIONAL MAP PLACEMENT\nZone Shard Keep lies in Zone Shard Field, on the map of Phantom Zone."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/bd06dfac-5d78-4781-8e46-f8e0dda831cd.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 8,
+        "max": 46
+      },
+      "VisualTags": {
+        "tags": [
           "shard fortress",
           "improvised walls",
           "spectral metal",
@@ -24,36 +59,15 @@
           "environment focus",
           "architecture and landscape emphasis",
           "no character portrait"
-        ],
-        "npcLevelRange": {
-          "min": 8,
-          "max": 46
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/bd06dfac-5d78-4781-8e46-f8e0dda831cd.png"
-          }
-        },
-        "initialKnown": false,
-        "areas": {
-          "Spectral Battlements": true,
-          "Improvised Armory": true,
-          "Void Watch": true,
-          "Claim Hall": true,
-          "Consensus Hall": true,
-          "Arrival Deck": true
-        }
+        ]
       },
-      "Order": {
-        "order": 150
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "Sons of Zod"
+        ]
       }
     }
   }

@@ -3,20 +3,36 @@
     "id": "Talescria Orbit",
     "components": {
       "Location": {
-        "name": "Talescria Orbit",
-        "region": "Talescria System",
-        "complexityType": "simple",
-        "detailType": "detailed",
-        "basicInfo": "Clean, geometric transit rings and cooperative defense stations encircle the bright, bustling world of Talescria, serving as the main civic anchor of the Talescria System. Multinational coalition cruisers, cargo haulers and diplomatic couriers move smoothly through shared docking spokes, guarded by vigilant patrol wings and early-warning buoys that watch the surrounding hyperlanes.",
-        "hiddenInfo": "Coalition auditors have frozen clearance on a deep-space freighter dock after discovering military-grade cloaking emitters hidden inside routine agricultural cargo containers.\n\n## REGIONAL MAP PLACEMENT\nTalescria Orbit lies in Talescria System, on the star map of the Cosmos.",
-        "radius": 1,
-        "x": 0,
-        "y": 0,
-        "initialKnown": false,
-        "areas": {}
+        "parentRegion": "Talescria System"
       },
       "Order": {
         "order": 268
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "Talescria Orbit"
+      },
+      "Description": {
+        "text": "Clean, geometric transit rings and cooperative defense stations encircle the bright, bustling world of Talescria, serving as the main civic anchor of the Talescria System. Multinational coalition cruisers, cargo haulers and diplomatic couriers move smoothly through shared docking spokes, guarded by vigilant patrol wings and early-warning buoys that watch the surrounding hyperlanes."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": false
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "Coalition auditors have frozen clearance on a deep-space freighter dock after discovering military-grade cloaking emitters hidden inside routine agricultural cargo containers.\n\n## REGIONAL MAP PLACEMENT\nTalescria Orbit lies in Talescria System, on the star map of the Cosmos."
+      },
+      "CircleCollider2D": {
+        "radius": 1
       }
     }
   }

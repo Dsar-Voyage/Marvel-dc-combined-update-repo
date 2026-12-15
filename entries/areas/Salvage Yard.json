@@ -3,23 +3,31 @@
     "id": "Salvage Yard",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Starjammer Docks"
+      },
+      "Name": {
+        "name": "Salvage Yard"
+      },
+      "Description": {
+        "text": "Where hulls too damaged for the imperial docks are broken or rebuilt, worked by crews who are excellent at making a ship untraceable. Gutted hulls lie open under magnetic cranes, parts heaped by type. Cutting discs shriek, and sparks fall in orange sheets. Transponder plates are pried off first and kept in a locked cage of their own."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Spacer Quarters",
           "Broker Den"
-        ],
-        "description": "Where hulls too damaged for the imperial docks are broken or rebuilt, worked by crews who are excellent at making a ship untraceable. Gutted hulls lie open under magnetic cranes, parts heaped by type. Cutting discs shriek, and sparks fall in orange sheets. Transponder plates are pried off first and kept in a locked cage of their own.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "name": "Salvage Yard"
+        ]
       }
     }
   }

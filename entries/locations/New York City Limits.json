@@ -3,22 +3,37 @@
     "id": "New York City Limits",
     "components": {
       "Location": {
-        "name": "New York City Limits",
-        "region": "New York Metropolitan Hero Corridor",
-        "complexityType": "simple",
-        "detailType": "detailed",
-        "basicInfo": "The edge of New York, on the Earth map: highway exits, commuter rail and bridges. Arriving here from elsewhere on Earth takes you into the city, at its center; leaving New York by road, rail or bridge puts you here, outside it.",
-        "hiddenInfo": "## REGIONAL MAP PLACEMENT\nNew York City Limits lies in New York Metropolitan Hero Corridor, on the world map of Earth.",
-        "radius": 2,
-        "x": 0,
-        "y": 0,
-        "initialKnown": true,
-        "areas": {
-          "9vuqCMYh": true
-        }
+        "entryAreaId": "9vuqCMYh",
+        "parentRegion": "New York Metropolitan Hero Corridor"
       },
       "Order": {
         "order": 252
+      },
+      "Transform": {
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "Name": {
+        "name": "New York City Limits"
+      },
+      "Description": {
+        "text": "The edge of New York, on the Earth map: highway exits, commuter rail and bridges. Arriving here from elsewhere on Earth takes you into the city, at its center; leaving New York by road, rail or bridge puts you here, outside it."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
+        "detailType": "detailed",
+        "complexityType": "simple"
+      },
+      "Secrets": {
+        "text": "## REGIONAL MAP PLACEMENT\nNew York City Limits lies in New York Metropolitan Hero Corridor, on the world map of Earth."
+      },
+      "CircleCollider2D": {
+        "radius": 2
       }
     }
   }

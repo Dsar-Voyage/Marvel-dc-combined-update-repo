@@ -3,25 +3,33 @@
     "id": "Command District",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Qurac"
+      },
+      "Name": {
+        "name": "Command District"
+      },
+      "Description": {
+        "text": "A highly secured government-military zone of planning rooms, armored compounds, signal posts and tightly layered authority. Blast walls and sandstone compounds sit behind repeated checkpoints, with antenna masts crowding the rooftops. Generators drone, and radios crackle at every guard post. Officers ride in armored cars even across the street."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/e1d6ed2e-1b3a-4aa2-8db3-284c20b3f277.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "State Plaza",
           "Foreign Compound Row",
           "Outer Barricades"
-        ],
-        "description": "A highly secured government-military zone of planning rooms, armored compounds, signal posts and tightly layered authority. Blast walls and sandstone compounds sit behind repeated checkpoints, with antenna masts crowding the rooftops. Generators drone, and radios crackle at every guard post. Officers ride in armored cars even across the street.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/e1d6ed2e-1b3a-4aa2-8db3-284c20b3f277.png"
-          }
-        },
-        "name": "Command District"
+        ]
       }
     }
   }

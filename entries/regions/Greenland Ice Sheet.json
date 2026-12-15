@@ -3,27 +3,36 @@
     "id": "Greenland Ice Sheet",
     "components": {
       "Region": {
-        "name": "Greenland Ice Sheet",
-        "basicInfo": "An immense white dome of compressed ice miles thick stretches from horizon to horizon, its crevassed glaciers pouring off Greenland's frozen interior toward the sea under blinding glare and howling katabatic winds.",
-        "realm": "Earth",
-        "x": -3,
-        "y": 5,
-        "images": {
-          "map": {
-            "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/56a14d49-fb7f-4973-8686-daa3ea2524fe.jpg",
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            }
-          }
-        },
-        "initialKnown": true
+        "parentRealm": "Earth",
+        "gridPosition": {
+          "x": -3,
+          "y": 5
+        }
       },
       "Order": {
         "order": 9
+      },
+      "Name": {
+        "name": "Greenland Ice Sheet"
+      },
+      "Description": {
+        "text": "An immense white dome of compressed ice miles thick stretches from horizon to horizon, its crevassed glaciers pouring off Greenland's frozen interior toward the sea under blinding glare and howling katabatic winds."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "SceneImages": {
+        "map": {
+          "imageUrl": "https://images.aidungeon.com/user_content/65802571/images/uploads/56a14d49-fb7f-4973-8686-daa3ea2524fe.jpg",
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          }
+        }
       }
     }
   }

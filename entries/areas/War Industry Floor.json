@@ -3,24 +3,32 @@
     "id": "War Industry Floor",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Nth Metal Foundries"
+      },
+      "Name": {
+        "name": "War Industry Floor"
+      },
+      "Description": {
+        "text": "General weapons production for the Thanagarian military, running at a tempo that assumes an ongoing war. Assembly lines of maces, shock lances and armour plate run under harsh floodlights. Sirens mark the shift changes, and the presses never stop between them. The day's quota goes up each morning and is always higher than the last."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/f7039dad-348f-4fda-a273-eff38d4c44a7.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Wing Fitting Hall",
           "Ore Receiving"
-        ],
-        "description": "General weapons production for the Thanagarian military, running at a tempo that assumes an ongoing war. Assembly lines of maces, shock lances and armour plate run under harsh floodlights. Sirens mark the shift changes, and the presses never stop between them. The day's quota goes up each morning and is always higher than the last.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/f7039dad-348f-4fda-a273-eff38d4c44a7.png"
-          }
-        },
-        "name": "War Industry Floor"
+        ]
       }
     }
   }

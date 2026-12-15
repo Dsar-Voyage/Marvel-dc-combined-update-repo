@@ -3,24 +3,32 @@
     "id": "Armory Corridor",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Triskelion"
+      },
+      "Name": {
+        "name": "Armory Corridor"
+      },
+      "Description": {
+        "text": "A secured logistics and equipment line of weapon stores, field kits, armor systems and mission preparation spaces. Caged issue windows run down one side of a long, bright corridor, each with its own clerk and scanner. Body armor hangs in racks by size, and rifles leave only against a badge and a signature. The clack of counted magazines carries down the line."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/80210900-5a8a-42bd-8e3b-ac95335c103e.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Triskelion Hangar Deck",
           "Diplomatic Suite"
-        ],
-        "description": "A secured logistics and equipment line of weapon stores, field kits, armor systems and mission preparation spaces. Caged issue windows run down one side of a long, bright corridor, each with its own clerk and scanner. Body armor hangs in racks by size, and rifles leave only against a badge and a signature. The clack of counted magazines carries down the line.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/80210900-5a8a-42bd-8e3b-ac95335c103e.png"
-          }
-        },
-        "name": "Armory Corridor"
+        ]
       }
     }
   }

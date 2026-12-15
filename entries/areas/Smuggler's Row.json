@@ -3,25 +3,33 @@
     "id": "Smuggler's Row",
     "components": {
       "Area": {
-        "paths": [
+        "parentLocation": "Madripoor"
+      },
+      "Name": {
+        "name": "Smuggler's Row"
+      },
+      "Description": {
+        "text": "A maze of storage buildings, hidden loading spaces, offshore brokers and temporary safehouses used by every side of the underworld. Corrugated godowns crowd alleys barely wider than a handcart, their roller doors marked in chalk codes only the crews can read. Bare bulbs light the loading bays, and the doors rattle open and shut through the night. Lookouts sit on crates at the alley mouths and watch everyone who comes in. Every alley here has had something moved through it, and someone paid for each one."
+      },
+      "Place": {},
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/area_images/c50c5c66-ca70-4b64-ac48-066368afc997.png"
+        }
+      },
+      "PlacePaths": {
+        "placeIds": [
           "Princess Bar Quarter",
           "Harbor Front",
           "Godown Warehouses"
-        ],
-        "description": "A maze of storage buildings, hidden loading spaces, offshore brokers and temporary safehouses used by every side of the underworld. Corrugated godowns crowd alleys barely wider than a handcart, their roller doors marked in chalk codes only the crews can read. Bare bulbs light the loading bays, and the doors rattle open and shut through the night. Lookouts sit on crates at the alley mouths and watch everyone who comes in. Every alley here has had something moved through it, and someone paid for each one.",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/area_images/c50c5c66-ca70-4b64-ac48-066368afc997.png"
-          }
-        },
-        "name": "Smuggler's Row"
+        ]
       }
     }
   }

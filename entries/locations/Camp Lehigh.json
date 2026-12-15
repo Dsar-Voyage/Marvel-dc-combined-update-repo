@@ -3,19 +3,53 @@
     "id": "Camp Lehigh",
     "components": {
       "Location": {
-        "x": 33,
-        "y": -12,
-        "name": "Camp Lehigh",
-        "radius": 1,
-        "region": "Washington and Mid-Atlantic Federal Corridor",
-        "factions": [
-          "S.H.I.E.L.D.",
-          "Weapon Plus"
-        ],
-        "basicInfo": "A historic military installation tied to wartime research, super-soldier history, buried archives, and the uneasy overlap of patriotism and experimentation. Camp Lehigh looks like a conventional old federal site from the outside, but beneath its parade grounds, depots, and older barracks lies a deeper legacy of covert programs, classified breakthroughs, and the kind of history governments preserve selectively.\n\n## LAYOUT\nA historic military installation with training grounds, period barracks preserved for a reason nobody explains well, and buried archives beneath. Modern facilities sit alongside wartime construction. The old sections are sealed rather than demolished.\n\n## WHO IS HERE\nServing personnel on ordinary rotations, archivists, historians with clearance, and a small permanent staff who know which buildings are not what the plaque says.\n\n## ACCESS\nMilitary credentials or escorted visit. The archives require specific authorization and the request is logged and reviewed by someone senior.\n\n## WHAT YOU CAN DO HERE\nAccess wartime records on super-soldier programs. Find a facility that was decommissioned on paper. Meet someone who was there. Discover the site is still operational in a way the base commander is not cleared for.",
+        "entryAreaId": "Front Gate",
+        "parentRegion": "Washington and Mid-Atlantic Federal Corridor"
+      },
+      "Order": {
+        "order": 68
+      },
+      "Transform": {
+        "position": {
+          "x": 33,
+          "y": -12
+        }
+      },
+      "Name": {
+        "name": "Camp Lehigh"
+      },
+      "Description": {
+        "text": "A historic military installation tied to wartime research, super-soldier history, buried archives, and the uneasy overlap of patriotism and experimentation. Camp Lehigh looks like a conventional old federal site from the outside, but beneath its parade grounds, depots, and older barracks lies a deeper legacy of covert programs, classified breakthroughs, and the kind of history governments preserve selectively.\n\n## LAYOUT\nA historic military installation with training grounds, period barracks preserved for a reason nobody explains well, and buried archives beneath. Modern facilities sit alongside wartime construction. The old sections are sealed rather than demolished.\n\n## WHO IS HERE\nServing personnel on ordinary rotations, archivists, historians with clearance, and a small permanent staff who know which buildings are not what the plaque says.\n\n## ACCESS\nMilitary credentials or escorted visit. The archives require specific authorization and the request is logged and reviewed by someone senior.\n\n## WHAT YOU CAN DO HERE\nAccess wartime records on super-soldier programs. Find a facility that was decommissioned on paper. Meet someone who was there. Discover the site is still operational in a way the base commander is not cleared for."
+      },
+      "Place": {},
+      "Discovery": {
+        "initialKnown": true
+      },
+      "DetailGeneration": {
         "detailType": "detailed",
-        "hiddenInfo": "## SITUATION\nCamp Lehigh's power is memory: national myth and classified truth overlap so tightly that separating them is politically dangerous. The base runs ordinary training, while the Lehigh Research Annex continues super-soldier work that the base commander is not cleared to know.\n\n## SECRET\nWeapon Plus staff use a records-preservation contract to keep working in the Lehigh Research Annex, with serum samples kept in the Archive Bunker. The clue: the bunker's sign-out log shows the same contractor names every week for a program closed in 1945.\n\n## PEOPLE\n- Front Gate and Motor Pool: soldiers on rotation.\n- Archive Bunker: a civilian archivist who has started copying logs.\n\n## HOOKS\n- The archivist asks a visitor to carry a sealed envelope off base.\n\n## REGIONAL MAP PLACEMENT\nCamp Lehigh lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth.",
-        "visualTags": [
+        "complexityType": "complex"
+      },
+      "Secrets": {
+        "text": "## SITUATION\nCamp Lehigh's power is memory: national myth and classified truth overlap so tightly that separating them is politically dangerous. The base runs ordinary training, while the Lehigh Research Annex continues super-soldier work that the base commander is not cleared to know.\n\n## SECRET\nWeapon Plus staff use a records-preservation contract to keep working in the Lehigh Research Annex, with serum samples kept in the Archive Bunker. The clue: the bunker's sign-out log shows the same contractor names every week for a program closed in 1945.\n\n## PEOPLE\n- Front Gate and Motor Pool: soldiers on rotation.\n- Archive Bunker: a civilian archivist who has started copying logs.\n\n## HOOKS\n- The archivist asks a visitor to carry a sealed envelope off base.\n\n## REGIONAL MAP PLACEMENT\nCamp Lehigh lies in Washington and Mid-Atlantic Federal Corridor, on the world map of Earth."
+      },
+      "SceneImages": {
+        "establishingShot": {
+          "crop": {
+            "focus": {
+              "x": 50,
+              "y": 50
+            },
+            "zoom": 100
+          },
+          "imageUrl": "https://latitude-standard-pull-zone-1.b-cdn.net/generated_content/0/images/location_images/a5107bc1-3843-459e-98d1-c45451b66393.png"
+        }
+      },
+      "NPCLevelRange": {
+        "min": 2,
+        "max": 42
+      },
+      "VisualTags": {
+        "tags": [
           "wartime military base",
           "federal fencing",
           "old barracks",
@@ -24,36 +58,16 @@
           "parade field",
           "military vehicles",
           "historic command post"
-        ],
-        "npcLevelRange": {
-          "min": 2,
-          "max": 42
-        },
-        "complexityType": "complex",
-        "images": {
-          "establishingShot": {
-            "crop": {
-              "focus": {
-                "x": 50,
-                "y": 50
-              },
-              "zoom": 100
-            },
-            "imageUrl": "legacy/location_images/a5107bc1-3843-459e-98d1-c45451b66393.png"
-          }
-        },
-        "initialKnown": true,
-        "areas": {
-          "Front Gate": true,
-          "Motor Pool": true,
-          "Barracks Row": true,
-          "Lehigh Parade Ground": true,
-          "Archive Bunker": true,
-          "Lehigh Research Annex": true
-        }
+        ]
       },
-      "Order": {
-        "order": 68
+      "CircleCollider2D": {
+        "radius": 1
+      },
+      "FactionPresence": {
+        "factionIds": [
+          "S.H.I.E.L.D.",
+          "Weapon Plus"
+        ]
       }
     }
   }
