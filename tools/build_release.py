@@ -147,9 +147,12 @@ def sections_of(G):
     for k, v in G.items():
         if k == "entities":
             for eid, e in v.items():
-                types = [t for t in e["components"] if t not in EXTRA_TYPES]
-                if len(types) != 1 or types[0] not in TYPE_SEC:
-                    sys.exit(f"ERROR: entity {eid} has record types {types}; add them to TYPE_SEC")
+                # v39 (39/9): an entity carries its role component plus shared ones (Name, Description, Place,
+                # Discovery, Secrets, VisualTags, Transform ...); the role decides the section
+                types = [t for t in e["components"] if t in TYPE_SEC]
+                if len(types) != 1:
+                    sys.exit(f"ERROR: entity {eid} has role components {types} of {list(e['components'])}; "
+                             "add the role to TYPE_SEC")
                 out.setdefault(TYPE_SEC[types[0]], {})[eid] = e
         elif k == "parties":
             for pk, pv in (v.get("") or {}).items():
@@ -180,7 +183,11 @@ def safe_name(key, used):
 
 def label_of(key, v):
     if isinstance(v, dict) and isinstance(v.get("components"), dict):
-        v = next((c for t, c in v["components"].items() if t not in EXTRA_TYPES), v)
+        nm = (v["components"].get("Name") or {}).get("name")  # v39 shared Name component
+        if isinstance(nm, str) and nm.strip():
+            return nm.strip()
+        v = next((c for t, c in v["components"].items() if t in TYPE_SEC), None) or \
+            next((c for t, c in v["components"].items() if t not in EXTRA_TYPES), v)
     if isinstance(v, dict):
         for f in ("name", "title", "displayName"):
             if isinstance(v.get(f), str) and v[f].strip():
@@ -248,7 +255,13 @@ def main():
                 # release compares content with an older layout's release instead of flagging every record
                 vc = v[key]
                 if isinstance(vc, dict) and isinstance(vc.get("components"), dict):
-                    vc = next((c for t, c in vc["components"].items() if t not in EXTRA_TYPES), vc)
+                    cs = vc["components"]
+                    if any(t in cs for t in ("Name", "Description")):
+                        # v39: the record spans several components; hash them all (Order/Template aside). The first
+                        # v39 release therefore lists every record as changed against a v38 one.
+                        vc = {t: c for t, c in cs.items() if t not in EXTRA_TYPES}
+                    else:
+                        vc = next((c for t, c in cs.items() if t not in EXTRA_TYPES), vc)
                 eh[key]["csha"] = sha(json.dumps(vc, ensure_ascii=False, sort_keys=True))
                 idx.append((label_of(key, v[key]), key, fn))
             hashes["entries"][name] = eh
