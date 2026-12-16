@@ -56,6 +56,6 @@ copy into your own save; leave **meta** sections alone.
 | [tipSettings](sections/tipSettings.json) | settings | Loading tips | 8,795 B |  | no |
 | [traitCategories](sections/traitCategories.json) · [entries](entries/traitCategories/INDEX.md) | content | Trait categories (races, powersets, roles, backgrounds ...) | 130,346 B | 13 | no |
 | [traits](sections/traits.json) · [entries](entries/traits/INDEX.md) | content | Every trait: races, powersets, roles, backgrounds and their narrator rules | 2,157,898 B | 1725 | **yes** |
-| [triggerDefinitions](sections/triggerDefinitions.json) · [entries](entries/triggerDefinitions/INDEX.md) | content | Every trigger: the clock, world arcs, events, travel, combat ... | 1,818,179 B | 1034 | **yes** |
+| [triggerDefinitions](sections/triggerDefinitions.json) · [entries](entries/triggerDefinitions/INDEX.md) | content | Every trigger: the clock, world arcs, events, travel, combat ... | 1,818,827 B | 1034 | **yes** |
 | [worldLore](sections/worldLore.json) · [entries](entries/worldLore/INDEX.md) | content | World lore entries | 791,853 B | 460 | no |
 | [worldVoices](sections/worldVoices.json) · [entries](entries/worldVoices/INDEX.md) | settings | Voice assignments | 272,792 B | 147 | no |

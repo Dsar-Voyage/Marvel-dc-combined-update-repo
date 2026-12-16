@@ -5,7 +5,7 @@ Each published update lists the sections and entries it changed, so you can copy
 
 ---
 
-## 12.15 — Powers With Rules (2026-12-15)
+## 12.15 — Powers With Rules (2026-12-16)
 
 Nine traits now come with real rules: what the power can't do, what it costs, how it grows and how it fails. The world
 is built natively for Voyage's new v39 engine and was re-checked on Voyage update 2.67.3.
@@ -20,9 +20,13 @@ Machine list: [`releases/12.15.changes.md`](releases/12.15.changes.md).
   every time.
 - **Speed Force runs cost stamina** (`traits`: Speed Force): long runs used to be free. Every few minutes at top speed
   now drains stamina, and a run of hours leaves you near empty, starving and shaking until you eat and rest.
+- **Finishing a downed foe hits the right one** (`triggerDefinitions`: Combat: finishing blow): with two look-alike
+  enemies, "I end him." could kill the healthy one and leave the downed one alive, and "I finish the downed assassin."
+  or "I finish him." killed nobody. The kill now goes to the foe the story just put down, never to an ally or companion
+  fighting beside you, and no ally steps in to stop the blow (they can react after it).
 - **NPC intents setting** (`otherSettings`): Voyage 2.67.3 added the `alwaysRunNPCIntents` world setting; this world
   sets it to `false`, so NPCs plan moves only in combat (as before).
-- **Version check** (`triggerDefinitions`): marker `cea8e4` replaces `579dc6`.
+- **Version check** (`triggerDefinitions`): marker `ec6067` replaces `579dc6`.
 
 **Old saves:** paste the changed traits from this release, or start a new game. Traits are picked at character
 creation, so an existing character keeps its old trait text unless you paste the new one. The Save Updater
