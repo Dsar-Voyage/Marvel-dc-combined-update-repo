@@ -5,6 +5,28 @@ Each published update lists the sections and entries it changed, so you can copy
 
 ---
 
+## 12.18 — Clean Kills (2026-12-18)
+
+A hotfix for the finishing blow and quoted speech, plus Voyage's own v39.14 format update.
+Machine list: [`releases/12.18.changes.md`](releases/12.18.changes.md).
+
+**What changed and why**
+- **Talking about killing never kills** (`triggerDefinitions`: Combat: finishing blow, Combat: turning points): a
+  spoken line like "those officers tried to kill us" could make the finishing blow strike the NPC you were talking to.
+  Words inside quotes are now speech, never a strike, and a knocked-out foe is never finished by a quote.
+- **The finishing blow hits the foe you name** (`triggerDefinitions`: Combat: finishing blow): "I finish the downed
+  <name>." and numbered foes like "Kryptonian trooper 2" now reach that exact foe. A label such as "Zod trooper 1" no
+  longer counts as naming General Zod, allies, companions and anyone standing outside the fight are never the target,
+  and a named villain still at full health is attacked normally instead of dying in one blow. A foe killed by a
+  finishing blow stays dead. If the game can't place the name, the narrator plays the kill and no ally steps in.
+- **Quoted talk adds no crime heat** (`triggerDefinitions`: Heat: crime): a line that is only quoted speech no longer
+  raises your crime heat.
+- **Voyage format update** (`compatibilityRevision`, `quests`, `storyStarts`, `npcTypes`, `gameModes`, `locations`):
+  Voyage moved names and descriptions into new fields (v39.14). The text is the same; only the layout changed, plus
+  some list orders the server rewrote.
+
+---
+
 ## 12.15 — Powers With Rules (2026-12-16)
 
 Nine traits now come with real rules: what the power can't do, what it costs, how it grows and how it fails. The world

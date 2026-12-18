@@ -1,4 +1,4 @@
-# triggerDefinitions: 1034 entries (12.15)
+# triggerDefinitions: 1034 entries (12.18)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -1037,4 +1037,4 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Travel: way wayStars [Yellow Ring Bearer] | `Travel: way wayStars [Yellow Ring Bearer]` | [Travel_ way wayStars [Yellow Ring Bearer].json](<Travel_ way wayStars [Yellow Ring Bearer].json>) |
 | Travel: wilderness | `Travel: wilderness` | [Travel_ wilderness.json](<Travel_ wilderness.json>) |
 | Turn: watch | `Turn: watch` | [Turn_ watch.json](<Turn_ watch.json>) |
-| Version check: build 2026-11-16.ec6067 | `-qVsJ85b` | [-qVsJ85b.json](<-qVsJ85b.json>) |
+| Version check: build 2026-11-16.86a4d3 | `-qVsJ85b` | [-qVsJ85b.json](<-qVsJ85b.json>) |

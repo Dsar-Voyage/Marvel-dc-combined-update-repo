@@ -1,4 +1,4 @@
-# traits: 1725 entries (12.15)
+# traits: 1725 entries (12.18)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
