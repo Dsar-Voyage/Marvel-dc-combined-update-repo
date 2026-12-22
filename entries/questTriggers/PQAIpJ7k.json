@@ -3,24 +3,23 @@
     "id": "PQAIpJ7k",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Kryptonian Problem",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The Kryptonian perspective has been heard and absorbed — what Superman and Supergirl know about Brainiac’s methods now shapes the response strategy."
+            "type": "quest-status",
+            "questId": "Kryptonian Problem",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Kryptonian Problem"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 174
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Kryptonian Problem"
       }
     }
   }

@@ -3,24 +3,23 @@
     "id": "q2prVVO5",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/The Other Vultures",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The Doom and Lex sideplots have resolved — either contained, exploited, or simply survived — and the main battlefield is now the only remaining problem."
+            "type": "quest-status",
+            "questId": "The Other Vultures",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "The Other Vultures"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 180
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/The Other Vultures"
       }
     }
   }

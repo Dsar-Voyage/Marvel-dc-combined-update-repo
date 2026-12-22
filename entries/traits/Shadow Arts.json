@@ -3,7 +3,6 @@
     "id": "Shadow Arts",
     "components": {
       "Trait": {
-        "name": "Shadow Arts",
         "skills": [
           {
             "skill": "stealth",
@@ -42,27 +41,35 @@
           }
         ],
         "excludedBy": [],
-        "immunities": [],
         "unlockedBy": [],
-        "description": "🌑 You turn darkness, concealment, and broken lines of sight into ways to move, apply pressure, and take control.",
-        "resistances": [
-          "shadow"
-        ],
         "requirements": [],
-        "startingItems": [
-          {
-            "item": "Smoke Pellet Bandolier",
-            "quantity": 1
-          }
-        ],
-        "vulnerabilities": [
-          "radiant"
-        ],
         "traitNarrativeEffects": "Shadow reads as geography others cannot use — darkness thickening into cover, steps that surface a room away, the cold-water feel of the dark between places. Light is the honest enemy; a floodlit yard is a closed border. Show the toll of the deep dark: cold, whispers, things that notice traffic. Umbral travel with passengers costs more. Night is home turf; dawn is a landlord with opinions."
       },
       "Template": {},
       "Order": {
         "order": 199
+      },
+      "Name": {
+        "name": "Shadow Arts"
+      },
+      "Description": {
+        "text": "🌑 You turn darkness, concealment, and broken lines of sight into ways to move, apply pressure, and take control."
+      },
+      "DamageAffinities": {
+        "resistances": [
+          "shadow"
+        ],
+        "vulnerabilities": [
+          "radiant"
+        ]
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Smoke Pellet Bandolier",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

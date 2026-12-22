@@ -1,0 +1,26 @@
+{
+  "JNVIzJHx": {
+    "id": "JNVIzJHx",
+    "components": {
+      "TriggerDefinition": {
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "action-text",
+            "operator": "regex",
+            "value": "\\b([Ss]en[dt]|[Pp]ortal|[Tt]eleport|[Bb]eam|[Tt]ransport|[Bb]anish|[Ee]vacuate)"
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\nvar act = check({type: 'action-text'}), many = Array.isArray(act) && act.length > 1;\nvar s = Array.isArray(act) ? act.join(' ') : String(act || '');\nvar NOT = \"(?!(?:to|into|in|away|back|home|out|over|across|through|from|near|behind|me|us|myself|ourselves|gun|and|or|up|down|there|here|onto|inside|outside|past|at|on)\\\\b)\";\nvar OBJ = new RegExp(\"\\\\b(?:sen[dt]|sends|sending|portal|teleport|beam|transport|banish|evacuate)\\\\s+\" + NOT + \"\\\\w|\\\\bportals?\\\\s+(?:for|under|beneath|around|behind)\\\\s+(?:the|them|him|her|all|every)\\\\b\", 'i');\nvar SEND = new RegExp(\"\\\\bsen(?:d|t|ds|ding)\\\\s+\" + NOT + \"\\\\w\", 'i');\nvar SELF = /\\b(?:send|teleport|portal|beam|transport|take|bring)\\s+(?:me|us|myself|ourselves)\\b|\\b(?:I|we|I'll|we'll|and|then)\\s+(?:then\\s+|also\\s+|both\\s+|all\\s+)?(?:go|step|walk|follow|head|jump|leave|fly|run|come|travel|join|enter|teleport to|portal to)\\b|\\bwith (?:them|him|her|me|us)\\b/i;\nvar STAY = /\\b(?:stay|remain|wait)(?:ing|s)?\\s+(?:right\\s+)?(?:here|behind|put|where)\\b|\\bexcluding (?:me|myself)\\b|\\bexcept (?:me|myself)\\b|\\bwithout me\\b/i;\nvar self = SELF.test(s);\nif (!((STAY.test(s) && OBJ.test(s) && !(many && self)) || (SEND.test(s) && !self))) { skip = true; return; }\nvar p = String(storage.stS || '').split('|');\nif (!p[0] || /^wilderness$/i.test(p[0])) { skip = true; return; }\nvar lc = String(check({type: 'party-location'}) || ''), ar = String(check({type: 'party-area'}) || ''), rr = String(check({type: 'party-realm'}) || '');\nif (lc !== p[0] || (p[2] && rr !== p[2])) {\nif (p[2] && rr !== p[2]) effects.push({type: 'party-realm', operator: 'set', value: p[2]});\neffects.push({type: 'party-location', operator: 'set', value: p[0]});\n}\nif (p[1] && (lc !== p[0] || ar !== p[1])) effects.push({type: 'party-area', operator: 'set', value: p[1]});\nstorage.stay = storage.stS;\nvar at = (p[1] ? p[1] + ', ' : '') + p[0];\nvar to = lc && lc !== p[0] ? lc : 'the place named';\neffects.push({type: 'story', instruction: 'Narrator only, first rule: the player sends others (or something) away and does NOT go. Any result, travel or arrival line this turn that puts the player or party in ' + to + ' is WRONG: only the ones sent arrive there. The player is at ' + at + ' from the first line to the last. Show the others leave, the far side seen only through the opening for a line at most; then it closes and the scene goes on at ' + at + ' with the player still there. No doorway, light or pull takes the player, and no <arrival> this turn.'});\nlog('sent away: party stays at ' + at + ' (engine had ' + lc + ')');\n})();"
+      },
+      "Name": {
+        "name": "Travel: sent away"
+      },
+      "Template": {},
+      "Order": {
+        "order": 944.5
+      }
+    }
+  }
+}

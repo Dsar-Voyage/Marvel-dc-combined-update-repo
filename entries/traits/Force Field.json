@@ -3,7 +3,6 @@
     "id": "Force Field",
     "components": {
       "Trait": {
-        "name": "Force Field",
         "skills": [
           {
             "skill": "durability",
@@ -38,25 +37,30 @@
           }
         ],
         "excludedBy": [],
-        "immunities": [],
         "unlockedBy": [],
-        "description": "🛡️ You raise energy barriers around yourself or others that hold back physical force, then let the energy those barriers stored loose as concussive bursts. Once the charge is ready, your defense becomes an active weapon.",
-        "resistances": [
-          "bludgeoning",
-          "piercing",
-          "slashing"
-        ],
         "requirements": [],
-        "startingItems": [],
-        "vulnerabilities": [
-          "nullification",
-          "psychic"
-        ],
         "traitNarrativeEffects": "Fields read as geometry made stubborn — shimmering planes, curved shells, the crack of something fast stopping instantly. Concentration is the currency: fields flicker when the wielder is hurt, distracted, or juggling too many shapes. Show strain as visible fractures and shortening radius. Bystanders trust the dome completely, which is its own pressure; enemies probe for gaps, timing, and the moment the wielder blinks."
       },
       "Template": {},
       "Order": {
         "order": 173
+      },
+      "Name": {
+        "name": "Force Field"
+      },
+      "Description": {
+        "text": "🛡️ You raise energy barriers around yourself or others that hold back physical force, then let the energy those barriers stored loose as concussive bursts. Once the charge is ready, your defense becomes an active weapon."
+      },
+      "DamageAffinities": {
+        "resistances": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "vulnerabilities": [
+          "nullification",
+          "psychic"
+        ]
       }
     }
   }

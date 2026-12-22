@@ -1,0 +1,29 @@
+{
+  "Gb21dX6h": {
+    "id": "Gb21dX6h",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Soul Stone trial has resolved as one of: bonded (the Stone is with the player but hungering), refused (the player returned without bonding, no Stone for the arc), or destroyed (Adam Warlock helps the player destroy the Stone at high cost)."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "A Soul for a Soul"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 604
+      }
+    }
+  }
+}

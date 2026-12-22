@@ -3,7 +3,6 @@
     "id": "Arcane Sorcery",
     "components": {
       "Trait": {
-        "name": "Arcane Sorcery",
         "skills": [
           {
             "skill": "sorcery",
@@ -42,15 +41,31 @@
           }
         ],
         "excludedBy": [],
-        "immunities": [],
         "unlockedBy": [],
-        "description": "🪄 Your magic is disciplined, built from symbols, force of will, and structure you have practiced until it holds.",
+        "requirements": [],
+        "traitNarrativeEffects": "Sorcery narrates in structure — incantations with grammar, circles with load limits, power that arrives owing someone. Show cost as the constant: focus, components, years of study spent in seconds, and prices that compound when skipped. Sloppy magic leaks; ambitious magic attracts audit. Counterspells, wards, and cold iron traditions are honest obstacles; the mystic community grades every casting, and something old is always watching the bold ones."
+      },
+      "Template": {},
+      "Order": {
+        "order": 353
+      },
+      "Name": {
+        "name": "Arcane Sorcery"
+      },
+      "Description": {
+        "text": "🪄 Your magic is disciplined, built from symbols, force of will, and structure you have practiced until it holds."
+      },
+      "DamageAffinities": {
         "resistances": [
           "arcane",
           "psychic"
         ],
-        "requirements": [],
-        "startingItems": [
+        "vulnerabilities": [
+          "nullification"
+        ]
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Spellbook Focus",
             "quantity": 1
@@ -59,15 +74,7 @@
             "item": "Ritual Components Pouch",
             "quantity": 1
           }
-        ],
-        "vulnerabilities": [
-          "nullification"
-        ],
-        "traitNarrativeEffects": "Sorcery narrates in structure — incantations with grammar, circles with load limits, power that arrives owing someone. Show cost as the constant: focus, components, years of study spent in seconds, and prices that compound when skipped. Sloppy magic leaks; ambitious magic attracts audit. Counterspells, wards, and cold iron traditions are honest obstacles; the mystic community grades every casting, and something old is always watching the bold ones."
-      },
-      "Template": {},
-      "Order": {
-        "order": 353
+        ]
       }
     }
   }

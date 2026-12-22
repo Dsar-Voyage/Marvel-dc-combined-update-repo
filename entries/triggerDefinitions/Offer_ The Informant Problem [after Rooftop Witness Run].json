@@ -3,7 +3,6 @@
     "id": "Offer: The Informant Problem [after Rooftop Witness Run]",
     "components": {
       "TriggerDefinition": {
-        "name": "Offer: The Informant Problem [after Rooftop Witness Run]",
         "recurring": false,
         "conditions": [
           {
@@ -16,6 +15,12 @@
             "questId": "The Informant Problem",
             "operator": "equals",
             "value": "hidden"
+          },
+          {
+            "type": "read-string",
+            "key": "lanes",
+            "operator": "regex",
+            "value": "\\|(villain)\\|"
           }
         ],
         "effects": [
@@ -33,6 +38,9 @@
       "Template": {},
       "Order": {
         "order": 644
+      },
+      "Name": {
+        "name": "Offer: The Informant Problem [after Rooftop Witness Run]"
       }
     }
   }

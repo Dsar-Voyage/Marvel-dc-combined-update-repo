@@ -3,24 +3,23 @@
     "id": "oN-A7WfL",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Return to a Changed World",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The player has made contact with at least one person or institution from their former life, addressed the immediate identity discrepancy, and chosen a first direction for the life they returned to."
+            "type": "quest-status",
+            "questId": "Return to a Changed World",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Return to a Changed World"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 275
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Return to a Changed World"
       }
     }
   }

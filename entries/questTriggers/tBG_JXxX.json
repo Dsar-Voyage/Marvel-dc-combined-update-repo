@@ -1,0 +1,29 @@
+{
+  "tBG_JXxX": {
+    "id": "tBG_JXxX",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "In the Ravager Market, the player has left the den and the debt is settled by payment, deal, fight or a creditor who gave it up. Not while the standoff is still going."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Settle the Debt"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 779
+      }
+    }
+  }
+}

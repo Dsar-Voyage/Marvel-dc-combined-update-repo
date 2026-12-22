@@ -7,13 +7,17 @@
         "detailType": "detailed",
         "questSource": "The recovered material was never just debris, and it comes alive or destabilizes the moment it returns to Damage Control custody.",
         "mainObjective": "Contain the active hazard at Damage Control Headquarters",
-        "questLocation": "Damage Control Headquarters",
         "questStatement": "Get back to headquarters, contain the release, and decide what should happen to the evidence before someone above your pay grade buries it.",
         "completionCondition": {
           "type": "story",
           "query": "The active hazard at Damage Control Headquarters is contained — neutralized, sealed, or stabilized — and the immediate danger has passed."
         },
-        "status": "hidden"
+        "status": "hidden",
+        "destination": {
+          "kind": "existing",
+          "location": "Damage Control Headquarters"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

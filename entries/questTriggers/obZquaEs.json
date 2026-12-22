@@ -1,0 +1,29 @@
+{
+  "obZquaEs": {
+    "id": "obZquaEs",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has refused, stalled, or accepted Thanos's offer, and the position is locked for the final battle. Not while the conversation is still going or when the player is only weighing an answer."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Thanos Has Five"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 587
+      }
+    }
+  }
+}

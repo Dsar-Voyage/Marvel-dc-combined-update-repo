@@ -1,0 +1,29 @@
+{
+  "OhHm9mqe": {
+    "id": "OhHm9mqe",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Wakanda battle has resolved and the player has either held their assigned line or lost it, with consequences either way."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Wakanda Stands"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 579
+      }
+    }
+  }
+}

@@ -3,7 +3,6 @@
     "id": "Teleportation",
     "components": {
       "Trait": {
-        "name": "Teleportation",
         "skills": [
           {
             "skill": "acrobatics",
@@ -42,20 +41,24 @@
           }
         ],
         "excludedBy": [],
-        "immunities": [],
         "unlockedBy": [],
-        "description": "💫 You disappear from one spot and reappear at another, allowing instant tactical repositioning, grabs that are hard to react to, and travel into spaces no physical route can reach. Unlike Portal Walking, this is instant transit for you alone.",
-        "resistances": [],
         "requirements": [],
-        "startingItems": [],
-        "vulnerabilities": [
-          "nullification"
-        ],
         "traitNarrativeEffects": "Teleportation narrates in absences — the displaced-air sound, the smell of ozone or brimstone, the fight suddenly relocated to its worst possible venue. Line-of-sight, memory, and mass set honest limits; blind jumps are Russian roulette with architecture. Fatigue accumulates per jump, passengers multiply it. Counters are dampeners, anchors, and prediction. Nothing unsettles opponents like an enemy for whom distance is a suggestion."
       },
       "Template": {},
       "Order": {
         "order": 340
+      },
+      "Name": {
+        "name": "Teleportation"
+      },
+      "Description": {
+        "text": "💫 You disappear from one spot and reappear at another, allowing instant tactical repositioning, grabs that are hard to react to, and travel into spaces no physical route can reach. Unlike Portal Walking, this is instant transit for you alone."
+      },
+      "DamageAffinities": {
+        "vulnerabilities": [
+          "nullification"
+        ]
       }
     }
   }

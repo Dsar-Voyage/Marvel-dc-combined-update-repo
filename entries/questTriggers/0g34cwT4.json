@@ -3,24 +3,23 @@
     "id": "0g34cwT4",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Terms of Service",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The contract release is secured and the first task-force assignment attached to it is complete."
+            "type": "quest-status",
+            "questId": "Terms of Service",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Terms of Service"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 154
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Terms of Service"
       }
     }
   }

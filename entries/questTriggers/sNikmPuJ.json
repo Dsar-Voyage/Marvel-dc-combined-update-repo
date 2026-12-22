@@ -1,0 +1,29 @@
+{
+  "sNikmPuJ": {
+    "id": "sNikmPuJ",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player's business in the Underworld has a recorded ruling or answer and the player has paid the return toll and crossed back over the Styx. Not when the business is still in the queue."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Business Below"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 782
+      }
+    }
+  }
+}

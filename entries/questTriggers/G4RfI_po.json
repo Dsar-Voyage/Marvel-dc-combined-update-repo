@@ -1,0 +1,29 @@
+{
+  "G4RfI_po": {
+    "id": "G4RfI_po",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The relay run is over: the bottled zone was recovered, or intelligence on the collection queue extracted, or the window closed with neither."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Recovery Run"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 556
+      }
+    }
+  }
+}

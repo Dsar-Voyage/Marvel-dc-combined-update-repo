@@ -1,0 +1,29 @@
+{
+  "1S7Z9nI2": {
+    "id": "1S7Z9nI2",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The flagged operative’s loyalty is verified or the breach confirmed — quietly, and before the next briefing cycle."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Loyalty Verification"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 650
+      }
+    }
+  }
+}

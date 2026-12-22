@@ -3,7 +3,6 @@
     "id": "Demonic Sorcery",
     "components": {
       "Trait": {
-        "name": "Demonic Sorcery",
         "skills": [
           {
             "skill": "sorcery",
@@ -50,31 +49,39 @@
           }
         ],
         "excludedBy": [],
-        "immunities": [],
         "unlockedBy": [],
-        "description": "😈 Infernal forces run through you, reached by pacts, corruption, hellfire, or rituals that bend dark supernatural power to your command.",
-        "resistances": [
-          "fire",
-          "poison",
-          "disease"
-        ],
         "requirements": [],
-        "startingItems": [
-          {
-            "item": "Ritual Components Pouch",
-            "quantity": 1
-          }
-        ],
-        "vulnerabilities": [
-          "radiant",
-          "divine",
-          "arcane"
-        ],
         "traitNarrativeEffects": "Demonic power narrates in contracts — hellfire that recognizes sinners, names that scorch the tongue, strength borrowed against collateral the lender chose. Every working smells faintly of brimstone and consequence; holy ground, true names, and honest exorcists are load-bearing counters. Show the ledger as character: what was promised, to whom, and when it comes due. The infernal never forgets a balance, and neither do the hunters who track its signatures."
       },
       "Template": {},
       "Order": {
         "order": 450
+      },
+      "Name": {
+        "name": "Demonic Sorcery"
+      },
+      "Description": {
+        "text": "😈 Infernal forces run through you, reached by pacts, corruption, hellfire, or rituals that bend dark supernatural power to your command."
+      },
+      "DamageAffinities": {
+        "resistances": [
+          "fire",
+          "poison",
+          "disease"
+        ],
+        "vulnerabilities": [
+          "radiant",
+          "divine",
+          "arcane"
+        ]
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Ritual Components Pouch",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

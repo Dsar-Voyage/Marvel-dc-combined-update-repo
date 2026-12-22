@@ -3,24 +3,23 @@
     "id": "MOjVROIH",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Flaxan Dimensional Breach",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The dimensional breach has been closed, stabilized, or defended against, and any Flaxan forces that came through have been dealt with."
+            "type": "quest-status",
+            "questId": "Flaxan Dimensional Breach",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Flaxan Dimensional Breach"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 273
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Flaxan Dimensional Breach"
       }
     }
   }

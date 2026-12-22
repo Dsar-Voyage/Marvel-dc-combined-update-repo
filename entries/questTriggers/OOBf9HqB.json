@@ -3,24 +3,23 @@
     "id": "OOBf9HqB",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Audit the False Disposal Order",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The person who issued the false disposal order is identified and the inside job at Damage Control is exposed or confirmed."
+            "type": "quest-status",
+            "questId": "Audit the False Disposal Order",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Audit the False Disposal Order"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 298
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Audit the False Disposal Order"
       }
     }
   }

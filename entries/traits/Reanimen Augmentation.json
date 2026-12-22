@@ -3,7 +3,6 @@
     "id": "Reanimen Augmentation",
     "components": {
       "Trait": {
-        "name": "Reanimen Augmentation",
         "skills": [
           {
             "skill": "engineering",
@@ -50,9 +49,21 @@
           }
         ],
         "excludedBy": [],
-        "immunities": [],
         "unlockedBy": [],
-        "description": "🦾 Invasive cybernetics have permanently rebuilt your body, adding reinforced musculature, pain suppression, combat targeting, and emergency stabilization systems.",
+        "requirements": [],
+        "traitNarrativeEffects": "Reanimen augmentation provides brutal function at the cost of maintenance, visible damage, and vulnerability to system disruption. Pain suppression does not prevent injury. Control programming, commands, or legacy conditioning may create pressure but can never override player agency. Electromagnetic attacks, hacking, internal damage, missing parts, and denied maintenance remain serious counters."
+      },
+      "Template": {},
+      "Order": {
+        "order": 790
+      },
+      "Name": {
+        "name": "Reanimen Augmentation"
+      },
+      "Description": {
+        "text": "🦾 Invasive cybernetics have permanently rebuilt your body, adding reinforced musculature, pain suppression, combat targeting, and emergency stabilization systems."
+      },
+      "DamageAffinities": {
         "resistances": [
           "bludgeoning",
           "piercing",
@@ -60,17 +71,10 @@
           "poison",
           "disease"
         ],
-        "requirements": [],
-        "startingItems": [],
         "vulnerabilities": [
           "emp",
           "lightning"
-        ],
-        "traitNarrativeEffects": "Reanimen augmentation provides brutal function at the cost of maintenance, visible damage, and vulnerability to system disruption. Pain suppression does not prevent injury. Control programming, commands, or legacy conditioning may create pressure but can never override player agency. Electromagnetic attacks, hacking, internal damage, missing parts, and denied maintenance remain serious counters."
-      },
-      "Template": {},
-      "Order": {
-        "order": 790
+        ]
       }
     }
   }

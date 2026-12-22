@@ -3,24 +3,23 @@
     "id": "b5Sv8NxU",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Protect the Rooftop Source",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The source tied to the Spider-Man lead is out of danger and beyond the rivals’ pressure — or the player knows exactly how the protection failed."
+            "type": "quest-status",
+            "questId": "Protect the Rooftop Source",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Protect the Rooftop Source"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 284
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Protect the Rooftop Source"
       }
     }
   }

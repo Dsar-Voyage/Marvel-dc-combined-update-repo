@@ -4,7 +4,7 @@
     "components": {
       "Quest": {
         "conclusive": false,
-        "detailType": "basic",
+        "detailType": "detailed",
         "questSource": "The city the player once read about",
         "mainObjective": "Find a place to sleep and a first ally in a city you only read about",
         "questStatement": "The player is in a city they only read about, with no papers and no way home. First find a place to sleep and one person who will help.",
@@ -14,8 +14,10 @@
           "query": "The displaced player has a place to sleep for the coming nights and one person in the city who has agreed to help them. Not when either is only promised."
         },
         "status": "hidden",
-        "spatialRelationship": "existingLocalArea",
-        "questLocation": ""
+        "destination": {
+          "kind": "tracking"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

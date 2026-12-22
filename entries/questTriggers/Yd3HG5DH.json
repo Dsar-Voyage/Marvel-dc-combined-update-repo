@@ -3,24 +3,23 @@
     "id": "Yd3HG5DH",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Consult Madame Web",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "Madame Web has been consulted in the Vision Chamber and has read the pattern behind the missing tracers; the player leaves knowing what she saw."
+            "type": "quest-status",
+            "questId": "Consult Madame Web",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Consult Madame Web"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 173
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Consult Madame Web"
       }
     }
   }

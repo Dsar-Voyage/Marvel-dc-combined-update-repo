@@ -7,7 +7,6 @@
         "detailType": "detailed",
         "questSource": "The Coalition of Planets is going to war with the Viltrum Empire, and it needs people who can get close to the front.",
         "mainObjective": "See the Coalition's war against Viltrum through to the settlement",
-        "questLocation": "Coalition Command Station",
         "questStatement": "Follow the Viltrumite War from the Coalition's intelligence run to the post-war settlement. If the war reaches Earth, the journal records that too.",
         "questDesignBrief": "Campaign tracker for the Viltrumite War arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the arc's aftermath scene.",
         "completionCondition": {
@@ -22,7 +21,12 @@
           "earth": true,
           "viltrum": true,
           "settlement": true
-        }
+        },
+        "destination": {
+          "kind": "existing",
+          "location": "Coalition Command Station"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

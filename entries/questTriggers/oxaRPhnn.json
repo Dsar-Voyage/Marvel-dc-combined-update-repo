@@ -3,24 +3,23 @@
     "id": "oxaRPhnn",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Find the Missing Courier",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The courier's contact in Hell's Kitchen has been found and what they know about the package has come out."
+            "type": "quest-status",
+            "questId": "Find the Missing Courier",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Find the Missing Courier"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 263
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Find the Missing Courier"
       }
     }
   }

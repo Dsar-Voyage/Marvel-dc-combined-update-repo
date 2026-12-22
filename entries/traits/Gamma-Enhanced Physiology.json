@@ -3,7 +3,6 @@
     "id": "Gamma-Enhanced Physiology",
     "components": {
       "Trait": {
-        "name": "Gamma-Enhanced Physiology",
         "skills": [
           {
             "skill": "athletics",
@@ -52,31 +51,39 @@
         "excludedBy": [
           "Sanguine Sovereignty"
         ],
-        "immunities": [],
         "unlockedBy": [],
-        "description": "☢️ Gamma energy has permanently changed your body, giving you immense strength, durability, faster recovery, and the ability to drive your output higher under stress. This is a stable superhuman physiology, not a temporary transformation.\n\n🚫 Not with Sanguine Sovereignty.",
+        "requirements": [],
+        "traitNarrativeEffects": "Gamma power narrates through escalating force, shockwaves, cratered footing, accelerated healing, and the constant need to manage collateral. Stress can raise output, but it never grants unlimited strength or automatic victory. Repeated overextension creates exhaustion, instability, radiation leakage, and public danger. Specialized radiation control, psychic pressure, nullification, restraint, and environments full of fragile civilians remain meaningful counters.\n\nIf this character also holds Sanguine Sovereignty, the healing closes wounds but never makes new blood, so Sanguine Sovereignty's blood supply stays finite."
+      },
+      "Template": {},
+      "Order": {
+        "order": 915
+      },
+      "Name": {
+        "name": "Gamma-Enhanced Physiology"
+      },
+      "Description": {
+        "text": "☢️ Gamma energy has permanently changed your body, giving you immense strength, durability, faster recovery, and the ability to drive your output higher under stress. This is a stable superhuman physiology, not a temporary transformation.\n\n🚫 Not with Sanguine Sovereignty."
+      },
+      "DamageAffinities": {
         "resistances": [
           "radiation",
           "bludgeoning",
           "poison",
           "disease"
         ],
-        "requirements": [],
-        "startingItems": [
+        "vulnerabilities": [
+          "nullification",
+          "psychic"
+        ]
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "cYa5OM2e",
             "quantity": 1
           }
-        ],
-        "vulnerabilities": [
-          "nullification",
-          "psychic"
-        ],
-        "traitNarrativeEffects": "Gamma power narrates through escalating force, shockwaves, cratered footing, accelerated healing, and the constant need to manage collateral. Stress can raise output, but it never grants unlimited strength or automatic victory. Repeated overextension creates exhaustion, instability, radiation leakage, and public danger. Specialized radiation control, psychic pressure, nullification, restraint, and environments full of fragile civilians remain meaningful counters.\n\nIf this character also holds Sanguine Sovereignty, the healing closes wounds but never makes new blood, so Sanguine Sovereignty's blood supply stays finite."
-      },
-      "Template": {},
-      "Order": {
-        "order": 915
+        ]
       }
     }
   }

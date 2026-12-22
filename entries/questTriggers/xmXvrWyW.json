@@ -3,24 +3,23 @@
     "id": "xmXvrWyW",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Wasteland Convergence",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The player has survived the wasteland, reached the dimensional scar, and escaped or secured a route home."
+            "type": "quest-status",
+            "questId": "Wasteland Convergence",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Wasteland Convergence"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 228
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Wasteland Convergence"
       }
     }
   }

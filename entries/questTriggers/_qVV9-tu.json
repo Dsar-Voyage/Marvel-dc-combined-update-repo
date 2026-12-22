@@ -1,0 +1,29 @@
+{
+  "_qVV9-tu": {
+    "id": "_qVV9-tu",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player's move on the Sentinel network node is over: the node is disrupted, destroyed, or deliberately allowed to operate, and the institutional response has been navigated. Not when the player has not yet reached the node or is still acting on it."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Sentinel Network Node"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 662
+      }
+    }
+  }
+}

@@ -3,24 +3,23 @@
     "id": "RDOTh4pc",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Sequid Containment",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The Sequid has been contained or destroyed, and any hosts it managed to take have been identified and treated."
+            "type": "quest-status",
+            "questId": "Sequid Containment",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Sequid Containment"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 176
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Sequid Containment"
       }
     }
   }

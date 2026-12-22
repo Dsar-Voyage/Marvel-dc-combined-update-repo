@@ -1,0 +1,29 @@
+{
+  "LM55hbJe": {
+    "id": "LM55hbJe",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player's escape from Belle Reve Penitentiary has resolved: they are out of the facility with pursuit behind them, or the attempt failed and its consequences inside Belle Reve have begun."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Long Tunnel"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 589
+      }
+    }
+  }
+}

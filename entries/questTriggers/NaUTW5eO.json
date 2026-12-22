@@ -1,0 +1,29 @@
+{
+  "NaUTW5eO": {
+    "id": "NaUTW5eO",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "At Nanda Parbat, the monks have granted the player leave to stay on the monastery's terms and the player has accepted them, or the player has left of their own will. Not when sanctuary is only requested or the terms are still being explained."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Terms of Sanctuary"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 760
+      }
+    }
+  }
+}

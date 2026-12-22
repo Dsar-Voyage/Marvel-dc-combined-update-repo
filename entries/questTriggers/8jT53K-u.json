@@ -3,24 +3,23 @@
     "id": "8jT53K-u",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Acquire the Serum",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The prototype serum is recovered from the rival extraction team, or lost with its destination known."
+            "type": "quest-status",
+            "questId": "Acquire the Serum",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Acquire the Serum"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 161
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Acquire the Serum"
       }
     }
   }

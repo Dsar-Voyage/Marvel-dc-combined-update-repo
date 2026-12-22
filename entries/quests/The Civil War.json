@@ -7,7 +7,6 @@
         "detailType": "detailed",
         "questSource": "The Superhuman Registration Act has passed, and everyone who wears a mask now has to decide what the law means for them.",
         "mainObjective": "See the Civil War through, from the Act's passage to what it cost",
-        "questLocation": "Washington, D.C.",
         "questStatement": "Follow the Civil War from the day the Act passes to its aftermath. Registration, resistance or neither is the player's choice, and the journal records whichever they make.",
         "questDesignBrief": "Campaign tracker for the Civil War arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the arc's aftermath scene.",
         "completionCondition": {
@@ -24,7 +23,12 @@
           "enforcement": true,
           "climax": true,
           "cost": true
-        }
+        },
+        "destination": {
+          "kind": "existing",
+          "location": "Washington, D.C."
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

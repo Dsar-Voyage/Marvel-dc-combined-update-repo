@@ -1,0 +1,29 @@
+{
+  "RscwsFSF": {
+    "id": "RscwsFSF",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The crew tailing the player through Midtown Manhattan has been broken — beaten, lost, or turned back — and the pursuit is over."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Break the Midtown Tail"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 676
+      }
+    }
+  }
+}

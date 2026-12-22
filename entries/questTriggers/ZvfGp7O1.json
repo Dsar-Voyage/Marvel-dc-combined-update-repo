@@ -3,24 +3,23 @@
     "id": "ZvfGp7O1",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Bifrost Calling",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The player has reached Asgard, met with Heimdall, and understood the nature of the vault problem."
+            "type": "quest-status",
+            "questId": "Bifrost Calling",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Bifrost Calling"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 137
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Bifrost Calling"
       }
     }
   }

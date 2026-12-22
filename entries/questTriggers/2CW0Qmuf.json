@@ -3,24 +3,23 @@
     "id": "2CW0Qmuf",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Old Team New Problem",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The immediate problem is resolved and the player has rejoined, remained independent, reconciled, or broken with the team."
+            "type": "quest-status",
+            "questId": "Old Team New Problem",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Old Team New Problem"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 207
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Old Team New Problem"
       }
     }
   }

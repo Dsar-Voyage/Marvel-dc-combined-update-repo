@@ -3,7 +3,6 @@
     "id": "Green Lantern Bearer",
     "components": {
       "Trait": {
-        "name": "Green Lantern Bearer",
         "skills": [
           {
             "skill": "leadership",
@@ -46,19 +45,35 @@
           }
         ],
         "excludedBy": [],
-        "immunities": [],
         "unlockedBy": [
           "Lantern Ring: Green (Will)"
         ],
-        "description": "💚 You bear a Green Lantern ring powered by willpower, casting projections, shaping constructs, and holding a disciplined defensive focus anchored in emotional control.\n\n💍 Shown once you pick its light in the Lantern Ring tab. One ring per bearer.",
+        "requirements": [],
+        "traitNarrativeEffects": "Travel rule: the ring flies its bearer through vacuum and across space on its own power from the first day, to Oa, the Corps' home or anywhere else, with no clearance, corridor, posting, recall or charge check; a trip between stars takes hours. The ring reads as will made visible — constructs with the texture of conviction, green light that holds exactly as long as focus does, the hum of a charge running down. Imagination is the arsenal and doubt is the counter; fear leaks show as flicker. Show the lantern rituals, the oath as recommitment, and the Corps as jurisdiction, backup, and audit. The ring is a duty that chose them, and everyone watching knows the brand."
+      },
+      "Template": {},
+      "Order": {
+        "order": 743
+      },
+      "Name": {
+        "name": "Green Lantern Bearer"
+      },
+      "Description": {
+        "text": "💚 You bear a Green Lantern ring powered by willpower, casting projections, shaping constructs, and holding a disciplined defensive focus anchored in emotional control.\n\n💍 Shown once you pick its light in the Lantern Ring tab. One ring per bearer."
+      },
+      "DamageAffinities": {
         "resistances": [
           "bludgeoning",
           "piercing",
           "slashing",
           "force"
         ],
-        "requirements": [],
-        "startingItems": [
+        "vulnerabilities": [
+          "nullification"
+        ]
+      },
+      "StartingItems": {
+        "items": [
           {
             "item": "Green Lantern Ring",
             "quantity": 1
@@ -67,15 +82,7 @@
             "item": "Sector Assignment Orders",
             "quantity": 1
           }
-        ],
-        "vulnerabilities": [
-          "nullification"
-        ],
-        "traitNarrativeEffects": "Travel rule: the ring flies its bearer through vacuum and across space on its own power from the first day, to Oa, the Corps' home or anywhere else, with no clearance, corridor, posting, recall or charge check; a trip between stars takes hours. The ring reads as will made visible — constructs with the texture of conviction, green light that holds exactly as long as focus does, the hum of a charge running down. Imagination is the arsenal and doubt is the counter; fear leaks show as flicker. Show the lantern rituals, the oath as recommitment, and the Corps as jurisdiction, backup, and audit. The ring is a duty that chose them, and everyone watching knows the brand."
-      },
-      "Template": {},
-      "Order": {
-        "order": 743
+        ]
       }
     }
   }

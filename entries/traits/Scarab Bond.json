@@ -3,7 +3,6 @@
     "id": "Scarab Bond",
     "components": {
       "Trait": {
-        "name": "Scarab Bond",
         "skills": [
           {
             "skill": "engineering",
@@ -54,30 +53,38 @@
           }
         ],
         "excludedBy": [],
-        "immunities": [],
         "unlockedBy": [],
-        "description": "🪲 A sentient alien scarab is bonded to you for good, producing adaptive armor, propulsion, weapons, shields, analysis, and protection against hostile environments.",
-        "resistances": [
-          "force",
-          "radiation"
-        ],
         "requirements": [],
-        "startingItems": [
-          {
-            "item": "Scarab Carapace",
-            "quantity": 1
-          }
-        ],
-        "vulnerabilities": [
-          "emp",
-          "nullification",
-          "arcane"
-        ],
         "traitNarrativeEffects": "The scarab is a partner and tactical intelligence, not an automatic solution engine. It can advise, warn, and propose lethal options, but it cannot seize player agency. Adaptation requires observation, processing, and available energy. Damage, depletion, hacking, alien countertechnology, magic, and conflicting host priorities can limit the armor. New configurations should emerge from experience rather than appearing as perfect counters on first contact."
       },
       "Template": {},
       "Order": {
         "order": 198
+      },
+      "Name": {
+        "name": "Scarab Bond"
+      },
+      "Description": {
+        "text": "🪲 A sentient alien scarab is bonded to you for good, producing adaptive armor, propulsion, weapons, shields, analysis, and protection against hostile environments."
+      },
+      "DamageAffinities": {
+        "resistances": [
+          "force",
+          "radiation"
+        ],
+        "vulnerabilities": [
+          "emp",
+          "nullification",
+          "arcane"
+        ]
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Scarab Carapace",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

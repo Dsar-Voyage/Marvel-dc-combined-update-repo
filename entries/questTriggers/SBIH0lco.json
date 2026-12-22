@@ -3,24 +3,23 @@
     "id": "SBIH0lco",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Push Apokolips Back",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The remaining Apokolips forces have been driven back through the Boom Tubes with no foothold left behind — or the push failed and the foothold held."
+            "type": "quest-status",
+            "questId": "Push Apokolips Back",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Push Apokolips Back"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 193
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Push Apokolips Back"
       }
     }
   }

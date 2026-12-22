@@ -7,13 +7,17 @@
         "detailType": "detailed",
         "questSource": "The player needs an intelligence asset inside a law enforcement or hero-adjacent organization. The right person exists. Turning that contact into something useful requires a careful approach.",
         "mainObjective": "Establish a working intelligence asset inside the target organization",
-        "questLocation": "New York City",
         "questStatement": "Identify, approach, and begin establishing a working intelligence asset inside the target organization.",
         "completionCondition": {
           "type": "story",
           "query": "The intelligence asset is in place: the contact inside the target organization is turned, tested, and producing."
         },
-        "status": "hidden"
+        "status": "hidden",
+        "destination": {
+          "kind": "existing",
+          "location": "New York City"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

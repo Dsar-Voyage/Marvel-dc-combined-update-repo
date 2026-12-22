@@ -1,0 +1,29 @@
+{
+  "figTcTmD": {
+    "id": "figTcTmD",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Time Stone has been moved, hidden, split, or temporarily entrusted, and the player has accepted whatever responsibility the arrangement requires. Not when the arrangement is only planned or proposed and the Stone has not yet moved."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Eye's Keeper"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 601
+      }
+    }
+  }
+}

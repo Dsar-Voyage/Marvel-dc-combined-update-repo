@@ -3,24 +3,23 @@
     "id": "eLb_uyfH",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Urath Champion Evaluation",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "Allen has formally concluded Urath’s champion evaluation, including any spar, rescue test, substitution, refusal, or procedural dispute."
+            "type": "quest-status",
+            "questId": "Urath Champion Evaluation",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Urath Champion Evaluation"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 277
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Urath Champion Evaluation"
       }
     }
   }

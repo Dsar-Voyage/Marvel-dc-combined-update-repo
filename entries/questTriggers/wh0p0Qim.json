@@ -3,24 +3,23 @@
     "id": "wh0p0Qim",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Secure the Wrong Package",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The package is in the player’s control and they know who is chasing it and roughly why."
+            "type": "quest-status",
+            "questId": "Secure the Wrong Package",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Secure the Wrong Package"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 266
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Secure the Wrong Package"
       }
     }
   }

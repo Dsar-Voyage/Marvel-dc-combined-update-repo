@@ -3,7 +3,6 @@
     "id": "Technopathy",
     "components": {
       "Trait": {
-        "name": "Technopathy",
         "skills": [
           {
             "skill": "hacking",
@@ -42,25 +41,32 @@
           }
         ],
         "excludedBy": [],
-        "immunities": [],
         "unlockedBy": [],
-        "description": "🖥️ You link with machines through direct mental contact, reading their systems, overriding their controls, and talking with electronics as easily as you speak. It is not hacking; it is a conversation.",
-        "resistances": [],
         "requirements": [],
-        "startingItems": [
-          {
-            "item": "Field Engineering Kit",
-            "quantity": 1
-          }
-        ],
-        "vulnerabilities": [
-          "emp"
-        ],
         "traitNarrativeEffects": "Technopathy reads as intimacy with machines — screens flickering acknowledgment, locks sighing open, the half-second head-tilt of someone listening to traffic nobody else hears. Strain shows as sensory overload in dense networks and eerie silence in dead zones. Air-gapped systems, analog hardware, and magic are honest walls. Security agencies treat the power as a weapon of mass access; AIs and smart systems have opinions about being touched."
       },
       "Template": {},
       "Order": {
         "order": 208
+      },
+      "Name": {
+        "name": "Technopathy"
+      },
+      "Description": {
+        "text": "🖥️ You link with machines through direct mental contact, reading their systems, overriding their controls, and talking with electronics as easily as you speak. It is not hacking; it is a conversation."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Field Engineering Kit",
+            "quantity": 1
+          }
+        ]
+      },
+      "DamageAffinities": {
+        "vulnerabilities": [
+          "emp"
+        ]
       }
     }
   }

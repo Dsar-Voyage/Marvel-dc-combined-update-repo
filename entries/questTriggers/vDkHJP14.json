@@ -3,24 +3,23 @@
     "id": "vDkHJP14",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Aftermath of Xandar",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The Xandar aftermath has been worked through, Nova Corps survivors have committed (or refused) to the larger fight, and the player has at least one ongoing relationship that survives the arc."
+            "type": "quest-status",
+            "questId": "Aftermath of Xandar",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Aftermath of Xandar"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 186
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Aftermath of Xandar"
       }
     }
   }

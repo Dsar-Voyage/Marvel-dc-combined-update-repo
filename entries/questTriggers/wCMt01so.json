@@ -1,0 +1,29 @@
+{
+  "wCMt01so": {
+    "id": "wCMt01so",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has committed to the Council or the splinter faction by acting for one side. Not when the player only states an intention, argues a position or plays devil's advocate."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Council Break"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 559
+      }
+    }
+  }
+}

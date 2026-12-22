@@ -3,7 +3,6 @@
     "id": "Healing Factor",
     "components": {
       "Trait": {
-        "name": "Healing Factor",
         "skills": [
           {
             "skill": "survival",
@@ -40,9 +39,21 @@
         "excludedBy": [
           "Sanguine Sovereignty"
         ],
-        "immunities": [],
         "unlockedBy": [],
-        "description": "🩹 You heal unnaturally fast, so attrition, pain, and physical trauma become far less dependable ways to keep you down.\n\n🚫 Not with Sanguine Sovereignty.",
+        "requirements": [],
+        "traitNarrativeEffects": "Healing reads as horror inverted — wounds closing on camera, the wrong kind of calm about damage, pain endured because it is temporary. The body keeps the receipts anyway: hunger, exhaustion, scars of memory if not skin. Show recklessness as the moral cost and interrogation-by-attrition as the tactical one. Decapitation-grade damage, suppression tech, and drowning still matter; enemies who know the file stop trying to kill and start trying to contain.\n\nIf this character also holds Sanguine Sovereignty, the healing closes wounds but never makes new blood, so Sanguine Sovereignty's blood supply stays finite."
+      },
+      "Template": {},
+      "Order": {
+        "order": 380
+      },
+      "Name": {
+        "name": "Healing Factor"
+      },
+      "Description": {
+        "text": "🩹 You heal unnaturally fast, so attrition, pain, and physical trauma become far less dependable ways to keep you down.\n\n🚫 Not with Sanguine Sovereignty."
+      },
+      "DamageAffinities": {
         "resistances": [
           "poison",
           "disease",
@@ -51,16 +62,9 @@
           "piercing",
           "slashing"
         ],
-        "requirements": [],
-        "startingItems": [],
         "vulnerabilities": [
           "fire"
-        ],
-        "traitNarrativeEffects": "Healing reads as horror inverted — wounds closing on camera, the wrong kind of calm about damage, pain endured because it is temporary. The body keeps the receipts anyway: hunger, exhaustion, scars of memory if not skin. Show recklessness as the moral cost and interrogation-by-attrition as the tactical one. Decapitation-grade damage, suppression tech, and drowning still matter; enemies who know the file stop trying to kill and start trying to contain.\n\nIf this character also holds Sanguine Sovereignty, the healing closes wounds but never makes new blood, so Sanguine Sovereignty's blood supply stays finite."
-      },
-      "Template": {},
-      "Order": {
-        "order": 380
+        ]
       }
     }
   }

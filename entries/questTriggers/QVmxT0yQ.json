@@ -3,24 +3,23 @@
     "id": "QVmxT0yQ",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/The Collector's Price",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The negotiation with Tivan at Knowhere Port has concluded — agreed price, forced acquisition, or walk-out — and the Reality Stone's immediate status is settled."
+            "type": "quest-status",
+            "questId": "The Collector's Price",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "The Collector's Price"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 223
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/The Collector's Price"
       }
     }
   }

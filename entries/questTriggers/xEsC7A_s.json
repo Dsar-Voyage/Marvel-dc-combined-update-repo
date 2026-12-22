@@ -1,0 +1,29 @@
+{
+  "xEsC7A_s": {
+    "id": "xEsC7A_s",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has investigated the crash site, determined whether the situation is dangerous, and either resolved it or alerted appropriate responders."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Neighborhood Watch"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 619
+      }
+    }
+  }
+}

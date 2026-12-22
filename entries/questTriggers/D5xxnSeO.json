@@ -3,24 +3,23 @@
     "id": "D5xxnSeO",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Squeeze the Protection Route",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The dispute over the player's Gotham City collection route is ended in their favour, and whoever authorized the rival crew's incursion is identified."
+            "type": "quest-status",
+            "questId": "Squeeze the Protection Route",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Squeeze the Protection Route"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 291
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Squeeze the Protection Route"
       }
     }
   }

@@ -3,24 +3,23 @@
     "id": "BbVvtWmk",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Krakoan Gate Denial",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The gate denial is resolved: the family’s status is settled and the reason the gate refused them has surfaced."
+            "type": "quest-status",
+            "questId": "Krakoan Gate Denial",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Krakoan Gate Denial"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 192
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Krakoan Gate Denial"
       }
     }
   }

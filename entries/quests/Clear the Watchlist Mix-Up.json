@@ -7,13 +7,17 @@
         "detailType": "detailed",
         "questSource": "The team's first good deed created just enough confusion for an established hero network to flag them as possible suspects instead of allies.",
         "mainObjective": "Convince the Hall of Justice liaison that the new team is not the threat",
-        "questLocation": "Hall of Justice",
         "questStatement": "Meet the League-side contact at Hall of Justice, clear your names, and keep the conversation from turning into detention.",
         "completionCondition": {
           "type": "story",
           "query": "The Hall of Justice liaison has made their determination and the team’s watchlist status is settled one way or the other."
         },
-        "status": "hidden"
+        "status": "hidden",
+        "destination": {
+          "kind": "existing",
+          "location": "Hall of Justice"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

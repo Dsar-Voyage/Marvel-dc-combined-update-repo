@@ -3,24 +3,23 @@
     "id": "h-umDWKO",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Orientation Day",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "At Titans Tower, the training day and its debrief are over and the Titans have asked the player back for a second day or told them why not. Not before the debrief."
+            "type": "quest-status",
+            "questId": "Orientation Day",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Orientation Day"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 331
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Orientation Day"
       }
     }
   }

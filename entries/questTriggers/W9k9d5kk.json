@@ -1,0 +1,29 @@
+{
+  "W9k9d5kk": {
+    "id": "W9k9d5kk",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "On Themyscira, the guest rite has been completed and the Amazons have acknowledged the player as a guest in good standing, or as one who gave offense and answered for it. Not while the rite is still under way."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Guest Rite"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 769
+      }
+    }
+  }
+}

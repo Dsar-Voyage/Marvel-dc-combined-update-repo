@@ -3,7 +3,6 @@
     "id": "Tech Jacket Bond",
     "components": {
       "Trait": {
-        "name": "Tech Jacket Bond",
         "skills": [
           {
             "skill": "engineering",
@@ -54,30 +53,38 @@
           }
         ],
         "excludedBy": [],
-        "immunities": [],
         "unlockedBy": [],
-        "description": "🚀 You are permanently bonded to a living Geldarian combat suit that supplies adaptive armor, interstellar propulsion, artillery, tactical support, and self-repair.",
-        "resistances": [
-          "force",
-          "radiation",
-          "cold"
-        ],
         "requirements": [],
-        "startingItems": [
-          {
-            "item": "Tech Jacket",
-            "quantity": 1
-          }
-        ],
-        "vulnerabilities": [
-          "emp",
-          "nullification"
-        ],
         "traitNarrativeEffects": "The Tech Jacket is an advanced living platform, not infinite equipment. Armor integrity, energy reserves, damaged systems, hostile code, and repair time matter. New configurations require analysis or experience. Self-repair occurs after damage and cannot erase the original hit. The jacket is formidable in space and war zones, but it does not automatically exceed charged Kryptonians or veteran Viltrumites in raw physical output."
       },
       "Template": {},
       "Order": {
         "order": 580
+      },
+      "Name": {
+        "name": "Tech Jacket Bond"
+      },
+      "Description": {
+        "text": "🚀 You are permanently bonded to a living Geldarian combat suit that supplies adaptive armor, interstellar propulsion, artillery, tactical support, and self-repair."
+      },
+      "DamageAffinities": {
+        "resistances": [
+          "force",
+          "radiation",
+          "cold"
+        ],
+        "vulnerabilities": [
+          "emp",
+          "nullification"
+        ]
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Tech Jacket",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

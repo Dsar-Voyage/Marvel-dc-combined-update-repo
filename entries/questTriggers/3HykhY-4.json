@@ -1,0 +1,29 @@
+{
+  "3HykhY-4": {
+    "id": "3HykhY-4",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player's first sector assignment from the Lantern Barracks is resolved and the training officer has given a verdict on it. Not while the assignment is still under way."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Sector Duty"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 771
+      }
+    }
+  }
+}

@@ -3,24 +3,23 @@
     "id": "khUxmJYD",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Fund the Crew",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The score is done: the crew has its first real payday in hand, or the job collapsed and everyone knows it."
+            "type": "quest-status",
+            "questId": "Fund the Crew",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Fund the Crew"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 119
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Fund the Crew"
       }
     }
   }

@@ -3,24 +3,23 @@
     "id": "BYq8Y3u4",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Seal the Spot Breach",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The breach at Slipfall Terminal is sealed: the Spot residue widening it has been shut down and the strand is stable."
+            "type": "quest-status",
+            "questId": "Seal the Spot Breach",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Seal the Spot Breach"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 208
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Seal the Spot Breach"
       }
     }
   }

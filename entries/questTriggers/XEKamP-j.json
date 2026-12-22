@@ -3,24 +3,23 @@
     "id": "XEKamP-j",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Cadmus Sample Audit",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The missing Cadmus sample has been tracked to its destination and the authorization that moved it is explained."
+            "type": "quest-status",
+            "questId": "Cadmus Sample Audit",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Cadmus Sample Audit"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 188
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Cadmus Sample Audit"
       }
     }
   }

@@ -3,24 +3,23 @@
     "id": "2y40qPw7",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Bring Back the Front Page",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The decisive Spider-Man story has been delivered to the Daily Bugle and Jameson has rendered his verdict on it."
+            "type": "quest-status",
+            "questId": "Bring Back the Front Page",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Bring Back the Front Page"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 271
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Bring Back the Front Page"
       }
     }
   }

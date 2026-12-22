@@ -1,0 +1,29 @@
+{
+  "QAx6CFNi": {
+    "id": "QAx6CFNi",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has completed a meaningful Coalition assignment and decided whether they serve as operative, ally, resident, or critic."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Coalition Assignment"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 644
+      }
+    }
+  }
+}

@@ -3,24 +3,23 @@
     "id": "rc-BiYau",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Containment Floor Drill",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "At the Triskelion, the containment drill has ended and Melinda May has given the player her assessment of how they handled it. Not while the doors are still sealed."
+            "type": "quest-status",
+            "questId": "Containment Floor Drill",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Containment Floor Drill"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 330
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Containment Floor Drill"
       }
     }
   }

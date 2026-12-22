@@ -3,24 +3,23 @@
     "id": "p-WIo_Hm",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Trace the Silk Signal",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The player has arrived at the Great Loom and the source of the silk signal is identified."
+            "type": "quest-status",
+            "questId": "Trace the Silk Signal",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Trace the Silk Signal"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 227
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Trace the Silk Signal"
       }
     }
   }

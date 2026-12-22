@@ -3,24 +3,23 @@
     "id": "1QOPdUa6",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Vault of the Allfather",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The player has confirmed the Tesseract in the vault is a duplicate, identified Loki as the most likely cause, and obtained a lead on his current location."
+            "type": "quest-status",
+            "questId": "Vault of the Allfather",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Vault of the Allfather"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 239
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Vault of the Allfather"
       }
     }
   }

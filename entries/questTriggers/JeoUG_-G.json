@@ -3,24 +3,23 @@
     "id": "JeoUG_-G",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Reconstruction Convoy",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The convoy into the Unopan Reconstruction District has reached its disposition, the missing shipment is accounted for, and the false passenger record is resolved or deliberately protected."
+            "type": "quest-status",
+            "questId": "Reconstruction Convoy",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Reconstruction Convoy"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 217
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Reconstruction Convoy"
       }
     }
   }

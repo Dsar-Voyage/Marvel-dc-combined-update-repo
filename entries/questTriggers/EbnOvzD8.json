@@ -3,24 +3,23 @@
     "id": "EbnOvzD8",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Choose the Handoff",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The player has decided the package’s fate — returned, exposed, sold, kept, or handed over — and the decision has been carried out."
+            "type": "quest-status",
+            "questId": "Choose the Handoff",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Choose the Handoff"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 172
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Choose the Handoff"
       }
     }
   }

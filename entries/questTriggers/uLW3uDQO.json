@@ -3,24 +3,23 @@
     "id": "uLW3uDQO",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Underground Signal",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The underground resistance signal has been traced to its source in New York City and the person or cell behind it has been found."
+            "type": "quest-status",
+            "questId": "Underground Signal",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Underground Signal"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 184
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Underground Signal"
       }
     }
   }

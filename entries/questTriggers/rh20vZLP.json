@@ -1,0 +1,29 @@
+{
+  "rh20vZLP": {
+    "id": "rh20vZLP",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "In Kahndaq, the player has reached the judgment in Capital Square and taken a side in a case before Black Adam (spoken, delivered a petitioner or evidence, or deliberately held back) and the case has been heard. Not when the player is only on the way to the square or still deciding."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Judgment at Capital Square"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 751
+      }
+    }
+  }
+}

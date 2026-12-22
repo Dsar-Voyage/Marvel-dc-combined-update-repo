@@ -3,24 +3,23 @@
     "id": "S6YM0r2G",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Resolve the Heart Claim",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The Star Sapphire bond crisis is resolved — the claimed bond has been affirmed, redefined, or severed, and the violet ring’s claim has its answer."
+            "type": "quest-status",
+            "questId": "Resolve the Heart Claim",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Resolve the Heart Claim"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 249
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Resolve the Heart Claim"
       }
     }
   }

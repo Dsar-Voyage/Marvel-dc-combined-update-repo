@@ -3,24 +3,23 @@
     "id": "sF90Ropd",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Specimen Archive",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The player is out of the specimen archive carrying intelligence on the collection and its future targets — or escaped at the intelligence’s cost."
+            "type": "quest-status",
+            "questId": "Specimen Archive",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Specimen Archive"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 153
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Specimen Archive"
       }
     }
   }

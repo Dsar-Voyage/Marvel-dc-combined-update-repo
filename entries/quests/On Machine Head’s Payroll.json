@@ -7,13 +7,17 @@
         "detailType": "detailed",
         "questSource": "Machine Head has identified a problem requiring specialized muscle, discretion, or technical ability.",
         "mainObjective": "Finish Machine Head’s first contract",
-        "questLocation": "Machine Head Tower",
         "questStatement": "Complete the retainer job without becoming disposable.",
         "completionCondition": {
           "type": "story",
           "query": "The contract has ended through success, betrayal, renegotiation, escape, or a decisive break with Machine Head."
         },
-        "status": "hidden"
+        "status": "hidden",
+        "destination": {
+          "kind": "existing",
+          "location": "Machine Head Tower"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

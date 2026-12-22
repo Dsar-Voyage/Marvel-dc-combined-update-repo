@@ -3,24 +3,23 @@
     "id": "h5Dc6HQj",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Guardian Candidate Assessment",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The tryout scenario has concluded and the player has received a preliminary evaluation from the Guardians assessment team."
+            "type": "quest-status",
+            "questId": "Guardian Candidate Assessment",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Guardian Candidate Assessment"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 294
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Guardian Candidate Assessment"
       }
     }
   }

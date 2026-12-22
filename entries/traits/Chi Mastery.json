@@ -3,7 +3,6 @@
     "id": "Chi Mastery",
     "components": {
       "Trait": {
-        "name": "Chi Mastery",
         "skills": [
           {
             "skill": "martial_arts",
@@ -46,26 +45,33 @@
           }
         ],
         "excludedBy": [],
-        "immunities": [],
         "unlockedBy": [],
-        "description": "☯️ You forge body, breath, and intent into a single disciplined force, so that every martial action becomes power you control.",
-        "resistances": [
-          "poison",
-          "disease"
-        ],
         "requirements": [],
-        "startingItems": [
-          {
-            "item": "Focus Hand Wraps",
-            "quantity": 1
-          }
-        ],
-        "vulnerabilities": [],
         "traitNarrativeEffects": "Chi reads as stillness before force — breath control, weight that settles, strikes that land deeper than their speed explains. Show the interior discipline: centering under pain, energy moved like held water, glowing focus at the peak. The cost is exactly that discipline; rage, exhaustion, and spiritual imbalance degrade it first. Mystics sense the current; brawlers learn mid-fight that muscle is not the same as mastery."
       },
       "Template": {},
       "Order": {
         "order": 161
+      },
+      "Name": {
+        "name": "Chi Mastery"
+      },
+      "Description": {
+        "text": "☯️ You forge body, breath, and intent into a single disciplined force, so that every martial action becomes power you control."
+      },
+      "DamageAffinities": {
+        "resistances": [
+          "poison",
+          "disease"
+        ]
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Focus Hand Wraps",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

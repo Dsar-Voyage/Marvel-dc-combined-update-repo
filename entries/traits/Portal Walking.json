@@ -3,7 +3,6 @@
     "id": "Portal Walking",
     "components": {
       "Trait": {
-        "name": "Portal Walking",
         "skills": [
           {
             "skill": "acrobatics",
@@ -38,25 +37,32 @@
           }
         ],
         "excludedBy": [],
-        "immunities": [],
         "unlockedBy": [],
-        "description": "🌀 You travel by spatial tears, stepping gates, or dimensional slips, a power path built on mobility and angle control.",
-        "resistances": [],
         "requirements": [],
-        "startingItems": [
-          {
-            "item": "Dimensional Anchor Wristband",
-            "quantity": 1
-          }
-        ],
-        "vulnerabilities": [
-          "nullification"
-        ],
         "traitNarrativeEffects": "Portals read as geography surrendering — a doorway of light where a wall was, air pressure sighing between cities, the stomach-drop of stepping across a continent. Anchors, familiarity, and calm matter: unknown destinations are gambles, and portals opened in panic misplace things. Wards and dampened zones close the map. Show the tactical arithmetic — flanks, escapes, supply lines — and the horror of a portal closing early."
       },
       "Template": {},
       "Order": {
         "order": 399
+      },
+      "Name": {
+        "name": "Portal Walking"
+      },
+      "Description": {
+        "text": "🌀 You travel by spatial tears, stepping gates, or dimensional slips, a power path built on mobility and angle control."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Dimensional Anchor Wristband",
+            "quantity": 1
+          }
+        ]
+      },
+      "DamageAffinities": {
+        "vulnerabilities": [
+          "nullification"
+        ]
       }
     }
   }

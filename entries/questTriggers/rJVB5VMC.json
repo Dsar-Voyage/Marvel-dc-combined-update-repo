@@ -3,24 +3,23 @@
     "id": "rJVB5VMC",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Chase the Midtown Sighting",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The Midtown Spider-Man sighting has been tracked and the player holds usable evidence — photos, footage, or a verified account."
+            "type": "quest-status",
+            "questId": "Chase the Midtown Sighting",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Chase the Midtown Sighting"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 279
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Chase the Midtown Sighting"
       }
     }
   }

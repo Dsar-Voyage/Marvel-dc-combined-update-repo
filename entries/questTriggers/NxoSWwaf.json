@@ -1,0 +1,29 @@
+{
+  "NxoSWwaf": {
+    "id": "NxoSWwaf",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The vault has held or fallen, and the Power Stone is currently in one of: Nova Corps hands, Black Order hands, contested. Not while the assault on the vault is still being fought."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Orb's Vault"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 590
+      }
+    }
+  }
+}

@@ -1,4 +1,4 @@
-# triggerDefinitions: 1034 entries (12.18)
+# triggerDefinitions: 1035 entries (12.22)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -969,6 +969,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Travel: go home [New York City] | `t55dh_OY` | [t55dh_OY.json](<t55dh_OY.json>) |
 | Travel: resolver | `Travel: resolver` | [Travel_ resolver.json](<Travel_ resolver.json>) |
 | Travel: resolver [layers] | `Travel: resolver [layers]` | [Travel_ resolver [layers].json](<Travel_ resolver [layers].json>) |
+| Travel: sent away | `JNVIzJHx` | [JNVIzJHx.json](<JNVIzJHx.json>) |
 | Travel: table | `Travel: table` | [Travel_ table.json](<Travel_ table.json>) |
 | Travel: table [earth] | `Travel: table [earth]` | [Travel_ table [earth].json](<Travel_ table [earth].json>) |
 | Travel: way wayOrbit [Arcane Sorcery] | `Travel: way wayOrbit [Arcane Sorcery]` | [Travel_ way wayOrbit [Arcane Sorcery].json](<Travel_ way wayOrbit [Arcane Sorcery].json>) |
@@ -1037,4 +1038,4 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Travel: way wayStars [Yellow Ring Bearer] | `Travel: way wayStars [Yellow Ring Bearer]` | [Travel_ way wayStars [Yellow Ring Bearer].json](<Travel_ way wayStars [Yellow Ring Bearer].json>) |
 | Travel: wilderness | `Travel: wilderness` | [Travel_ wilderness.json](<Travel_ wilderness.json>) |
 | Turn: watch | `Turn: watch` | [Turn_ watch.json](<Turn_ watch.json>) |
-| Version check: build 2026-11-16.86a4d3 | `-qVsJ85b` | [-qVsJ85b.json](<-qVsJ85b.json>) |
+| Version check: build 2026-11-16.4504ee | `-qVsJ85b` | [-qVsJ85b.json](<-qVsJ85b.json>) |

@@ -1,0 +1,29 @@
+{
+  "i-YH396Q": {
+    "id": "i-YH396Q",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The coordinated operation against the three Sentinel network nodes is over: the network is shut down, partially disrupted, or still operational after the attempt, and the player's coordination determined the outcome. Not when the operation against the nodes is still being planned or under way."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Shut Down the Network"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 664
+      }
+    }
+  }
+}

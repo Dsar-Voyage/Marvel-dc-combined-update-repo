@@ -3,24 +3,23 @@
     "id": "yxNxLrXq",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Profit in Chaos",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The player's Gotham City operation has converted the crisis window into territory, materiel, or organizational gain that is still holding now the crisis has closed."
+            "type": "quest-status",
+            "questId": "Profit in Chaos",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Profit in Chaos"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 142
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Profit in Chaos"
       }
     }
   }

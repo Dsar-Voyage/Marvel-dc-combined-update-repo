@@ -3,24 +3,23 @@
     "id": "-lottqwA",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Machine Head's Auction",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "Machine Head's alien-technology auction in New York City has reached its end and the Viltrumite-origin items have a settled disposition — secured, destroyed, or taken by the player."
+            "type": "quest-status",
+            "questId": "Machine Head's Auction",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Machine Head's Auction"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 236
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Machine Head's Auction"
       }
     }
   }

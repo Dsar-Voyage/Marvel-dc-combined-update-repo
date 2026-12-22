@@ -3,24 +3,23 @@
     "id": "3akSVugB",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Anti-Life Source",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The Anti-Life transmission source is destroyed or silenced and the broadcast’s expanding radius has collapsed."
+            "type": "quest-status",
+            "questId": "Anti-Life Source",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Anti-Life Source"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 149
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Anti-Life Source"
       }
     }
   }

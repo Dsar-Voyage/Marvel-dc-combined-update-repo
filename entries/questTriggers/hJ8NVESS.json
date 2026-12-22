@@ -1,0 +1,29 @@
+{
+  "hJ8NVESS": {
+    "id": "hJ8NVESS",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player's first GDA assignment has concluded and they have reported, concealed, challenged, or justified what happened to the GDA."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "First Day in the GDA"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 646
+      }
+    }
+  }
+}

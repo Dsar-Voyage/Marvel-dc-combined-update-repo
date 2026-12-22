@@ -3,24 +3,23 @@
     "id": "M1lt_m0w",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Build the Network",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The intelligence asset is in place: the contact inside the target organization is turned, tested, and producing."
+            "type": "quest-status",
+            "questId": "Build the Network",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Build the Network"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 162
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Build the Network"
       }
     }
   }

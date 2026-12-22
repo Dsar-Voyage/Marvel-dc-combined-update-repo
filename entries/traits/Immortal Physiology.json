@@ -3,7 +3,6 @@
     "id": "Immortal Physiology",
     "components": {
       "Trait": {
-        "name": "Immortal Physiology",
         "skills": [
           {
             "skill": "durability",
@@ -60,9 +59,21 @@
         "excludedBy": [
           "Sanguine Sovereignty"
         ],
-        "immunities": [],
         "unlockedBy": [],
-        "description": "♾️ Your ageless, superhuman body pairs great strength, durability, and healing with the chance to return after injuries that would otherwise kill you.\n\n🚫 Not with Sanguine Sovereignty.",
+        "requirements": [],
+        "traitNarrativeEffects": "Immortality does not prevent defeat or make death meaningless. Catastrophic damage, decapitation, dismemberment, containment, and destruction of vital tissue can end a scene and delay return. Resurrection requires time, a recoverable body or explicit mechanism, and a meaningful cooldown. Returning does not restore every resource, undo captivity, erase trauma, or cancel the consequences of dying.\n\nIf this character also holds Sanguine Sovereignty, the healing closes wounds but never makes new blood, so Sanguine Sovereignty's blood supply stays finite."
+      },
+      "Template": {},
+      "Order": {
+        "order": 699
+      },
+      "Name": {
+        "name": "Immortal Physiology"
+      },
+      "Description": {
+        "text": "♾️ Your ageless, superhuman body pairs great strength, durability, and healing with the chance to return after injuries that would otherwise kill you.\n\n🚫 Not with Sanguine Sovereignty."
+      },
+      "DamageAffinities": {
         "resistances": [
           "bludgeoning",
           "piercing",
@@ -70,17 +81,10 @@
           "poison",
           "disease"
         ],
-        "requirements": [],
-        "startingItems": [],
         "vulnerabilities": [
           "nullification",
           "divine"
-        ],
-        "traitNarrativeEffects": "Immortality does not prevent defeat or make death meaningless. Catastrophic damage, decapitation, dismemberment, containment, and destruction of vital tissue can end a scene and delay return. Resurrection requires time, a recoverable body or explicit mechanism, and a meaningful cooldown. Returning does not restore every resource, undo captivity, erase trauma, or cancel the consequences of dying.\n\nIf this character also holds Sanguine Sovereignty, the healing closes wounds but never makes new blood, so Sanguine Sovereignty's blood supply stays finite."
-      },
-      "Template": {},
-      "Order": {
-        "order": 699
+        ]
       }
     }
   }

@@ -3,13 +3,18 @@
     "id": "chain/Rooftop Witness Run/The Informant Problem",
     "components": {
       "QuestTrigger": {
-        "name": "chain/Rooftop Witness Run/The Informant Problem",
         "recurring": false,
         "conditions": [
           {
             "type": "quests-completed",
             "operator": "contains",
             "value": "Rooftop Witness Run"
+          },
+          {
+            "type": "read-string",
+            "key": "lanes",
+            "operator": "regex",
+            "value": "\\|(villain)\\|"
           }
         ],
         "effects": [
@@ -23,6 +28,9 @@
       "Template": {},
       "Order": {
         "order": 397
+      },
+      "Name": {
+        "name": "chain/Rooftop Witness Run/The Informant Problem"
       }
     }
   }

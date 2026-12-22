@@ -3,24 +3,23 @@
     "id": "U9eDGi8m",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Emergency Roster Protocol",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The immediate emergency has concluded, the major objectives have clear outcomes, and the players have decided whether the temporary roster continues, changes, or disbands."
+            "type": "quest-status",
+            "questId": "Emergency Roster Protocol",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Emergency Roster Protocol"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 272
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Emergency Roster Protocol"
       }
     }
   }

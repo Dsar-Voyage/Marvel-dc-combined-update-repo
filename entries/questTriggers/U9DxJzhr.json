@@ -3,24 +3,23 @@
     "id": "U9DxJzhr",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Refuse the Syndicate Tax",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The syndicate collection crew in Blüdhaven has been defeated or driven off, and the refusal to pay is now a fact the underworld will hear about."
+            "type": "quest-status",
+            "questId": "Refuse the Syndicate Tax",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Refuse the Syndicate Tax"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 265
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Refuse the Syndicate Tax"
       }
     }
   }

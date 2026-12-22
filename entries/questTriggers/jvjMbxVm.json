@@ -3,24 +3,23 @@
     "id": "jvjMbxVm",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Corsair's Test",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "At Starjammer Docks, the sealed crate has reached the Starjammers' berth, or the player has openly given it up or sold the crew out, and Corsair has given his answer on the applicant. Not when the crate is still on its way or the Guard checkpoint has not been passed."
+            "type": "quest-status",
+            "questId": "Corsair's Test",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Corsair's Test"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 309
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Corsair's Test"
       }
     }
   }

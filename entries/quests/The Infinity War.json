@@ -7,7 +7,6 @@
         "detailType": "detailed",
         "questSource": "The siege on Bleecker Street was the first move, not the last. Thanos is coming for the Infinity Stones, and each one is somewhere a person in the player's position can reach.",
         "mainObjective": "See the Infinity War through, Stone by Stone, to whatever is left standing",
-        "questLocation": "New York City",
         "questStatement": "Follow the Infinity War from the first Stone move to the accounting afterwards. Each Stone is its own fight, and how many of them the player touches is up to them.",
         "questDesignBrief": "Campaign tracker for the Infinity War arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the arc's final accounting.",
         "completionCondition": {
@@ -30,7 +29,12 @@
           "long_road": true,
           "final": true,
           "accounting": true
-        }
+        },
+        "destination": {
+          "kind": "existing",
+          "location": "New York City"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

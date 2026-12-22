@@ -7,7 +7,6 @@
         "detailType": "detailed",
         "questSource": "Something opened briefly over a Detroit street and left evidence behind. Apokolips is testing Earth.",
         "mainObjective": "Hold Earth through the Darkseid invasion",
-        "questLocation": "Detroit",
         "questStatement": "Follow the Darkseid invasion from the first signal to his withdrawal. He does not lose; he calculates, and the player can learn why he stopped.",
         "questDesignBrief": "Campaign tracker for the Darkseid Invasion arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the scene of his withdrawal.",
         "completionCondition": {
@@ -22,7 +21,12 @@
           "broadcast": true,
           "sJTSBW6y": true,
           "withdrawal": true
-        }
+        },
+        "destination": {
+          "kind": "existing",
+          "location": "Detroit"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

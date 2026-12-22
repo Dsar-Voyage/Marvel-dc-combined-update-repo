@@ -3,24 +3,23 @@
     "id": "lz7gYf9W",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Survive the Blood Trial",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The blood trial has ended with the player still alive — broken or unbroken — and the Red Lanterns have rendered their judgment on what survived it."
+            "type": "quest-status",
+            "questId": "Survive the Blood Trial",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Survive the Blood Trial"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 253
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Survive the Blood Trial"
       }
     }
   }

@@ -7,7 +7,6 @@
         "detailType": "detailed",
         "questSource": "Something came through a Krakoan gate that should not have, and the Quiet Council's unity is the first casualty.",
         "mainObjective": "See the Krakoan Schism through to whatever Krakoa becomes",
-        "questLocation": "Krakoa",
         "questStatement": "Follow the Schism from the gate incident to the count afterwards. Whether the player stands with the Quiet Council, the Splinter or neither is their call.",
         "questDesignBrief": "Campaign tracker for the Krakoan Schism arc. The arc's own quests and scenes carry the story; this quest only records which acts are behind the player. Never generate a separate objective, NPC, location or encounter from it, and never complete it except through the arc's final count.",
         "completionCondition": {
@@ -25,7 +24,12 @@
           "break": true,
           "two": true,
           "count": true
-        }
+        },
+        "destination": {
+          "kind": "existing",
+          "location": "Krakoa"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

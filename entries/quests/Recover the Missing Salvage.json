@@ -7,13 +7,17 @@
         "detailType": "detailed",
         "questSource": "Something dangerous vanished between cleanup sites and now Metropolis wants answers before the wrong buyer, lab, or villain finds it first.",
         "mainObjective": "Recover the missing salvage in Metropolis",
-        "questLocation": "Metropolis",
         "questStatement": "Track the missing salvage through Metropolis and recover it before it gets weaponized, sold, or publicly exposed.",
         "completionCondition": {
           "type": "story",
           "query": "The salvage missing from the Metropolis cleanup sites is recovered, or its destination is confirmed and the player knows whose hands it is in."
         },
-        "status": "hidden"
+        "status": "hidden",
+        "destination": {
+          "kind": "existing",
+          "location": "Metropolis"
+        },
+        "tags": []
       },
       "Template": {},
       "Order": {

@@ -1,0 +1,29 @@
+{
+  "NfanKEL1": {
+    "id": "NfanKEL1",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has gathered actionable intelligence on Viltrumite activity in the target sector and delivered it to their commanding authority."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Viltrumite War Reconnaissance"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 741
+      }
+    }
+  }
+}

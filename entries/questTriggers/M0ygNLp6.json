@@ -1,0 +1,29 @@
+{
+  "M0ygNLp6": {
+    "id": "M0ygNLp6",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The package is in the player’s control and they know who is chasing it and roughly why."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Secure the Wrong Package"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 710
+      }
+    }
+  }
+}

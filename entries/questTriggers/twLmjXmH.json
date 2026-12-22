@@ -3,24 +3,23 @@
     "id": "twLmjXmH",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Between the Paddles",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "At Wayne Manor, the player has learned what was in the councilman's envelope and who it was meant for. Not when the player only suspects, or the pickpocket is still being followed."
+            "type": "quest-status",
+            "questId": "Between the Paddles",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Between the Paddles"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 323
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Between the Paddles"
       }
     }
   }

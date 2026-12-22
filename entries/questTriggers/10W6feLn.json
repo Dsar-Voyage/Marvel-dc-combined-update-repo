@@ -3,24 +3,23 @@
     "id": "10W6feLn",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Answer the Red Summons",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The player has reached Red Throne Crater and stood before the source of the Red Lantern summons; what called them has shown itself and the encounter has played out."
+            "type": "quest-status",
+            "questId": "Answer the Red Summons",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Answer the Red Summons"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 231
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Answer the Red Summons"
       }
     }
   }

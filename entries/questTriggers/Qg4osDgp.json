@@ -1,0 +1,29 @@
+{
+  "Qg4osDgp": {
+    "id": "Qg4osDgp",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The investigation into the player's operations in New York City is closed: the case is dead, stalled, or redirected onto someone else, and the investigating party has moved off the player."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Close the Case"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 570
+      }
+    }
+  }
+}

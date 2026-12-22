@@ -3,24 +3,23 @@
     "id": "VNq_FHvW",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/The Kingpin Audit",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The Network’s review is over: the player came through with leverage and access intact, or knows precisely what the audit cost them."
+            "type": "quest-status",
+            "questId": "The Kingpin Audit",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "The Kingpin Audit"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 166
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/The Kingpin Audit"
       }
     }
   }

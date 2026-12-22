@@ -3,7 +3,6 @@
     "id": "Offer: The Informant Problem",
     "components": {
       "TriggerDefinition": {
-        "name": "Offer: The Informant Problem",
         "recurring": false,
         "conditions": [
           {
@@ -27,7 +26,7 @@
             "type": "read-string",
             "key": "lanes",
             "operator": "regex",
-            "value": "\\|(villain|street)\\|"
+            "value": "\\|(villain)\\|"
           }
         ],
         "effects": [
@@ -51,6 +50,9 @@
       "Template": {},
       "Order": {
         "order": 601
+      },
+      "Name": {
+        "name": "Offer: The Informant Problem"
       }
     }
   }

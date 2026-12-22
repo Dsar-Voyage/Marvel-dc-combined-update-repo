@@ -3,24 +3,23 @@
     "id": "8yAKkm_C",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/The Trask Legacy",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The player has assembled a partial picture of the intelligence behind the Extinction Protocol, including its resources, funding and reach."
+            "type": "quest-status",
+            "questId": "The Trask Legacy",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "The Trask Legacy"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 159
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/The Trask Legacy"
       }
     }
   }

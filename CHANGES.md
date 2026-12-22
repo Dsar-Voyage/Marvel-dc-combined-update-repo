@@ -5,6 +5,37 @@ Each published update lists the sections and entries it changed, so you can copy
 
 ---
 
+## 12.22 — Stay Where You Are (2026-12-22)
+
+City strangers keep ordinary levels, sending others away leaves you where you are, and a quest offer goes to the right
+characters. Also moved to Voyage's 39/24 format.
+Machine list: [`releases/12.22.changes.md`](releases/12.22.changes.md), compared with 12.18 converted to 39/24, so
+records that only changed layout are not listed.
+
+**What changed and why**
+- **People the game invents fit the place they are in** (`locations`, `regions`: level ranges): most regions had no
+  range and big cities went up to about 40, so a street vendor could be near your own level. Cities and other everyday
+  places on Earth are now 1-8, guarded places such as prisons and headquarters 3-15, and places full of powered people
+  8-30. Most other worlds go up to 40. This also covers thugs, guards and soldiers the game invents there. Written
+  characters keep their own levels.
+- **Sending others away leaves you where you are** (`triggerDefinitions`: Travel: sent away (new), Travel: resolver,
+  Travel: resolver [layers], Clock: Time Line; `aiInstructions`: generateStory): when you sent people through a portal
+  and stayed behind, the game could move you too. Say that you stay. Copy these five together.
+- **A name you share with a hero means you** (`aiInstructions`: generateStory): a new narrator rule for characters with
+  a name like Danny.
+- **The Informant Problem is offered only to villains** (`triggerDefinitions`: Offer: The Informant Problem, Offer: The
+  Informant Problem [after Rooftop Witness Run]; `questTriggers`: chain/Rooftop Witness Run/The Informant Problem): the
+  quest is about an informant inside your own organization.
+- **Quest progress moved to Voyage's own triggers** (`questTriggers`): on the first save in the 39/24 format Voyage
+  added its own "Quest progress" trigger to 236 quests. Ours for the same quests are switched off, so each quest still
+  has one. **Copy all of them or none:** adding the new ones to a save without the changed ones can advance a quest twice.
+- **Voyage format update** (`compatibilityRevision`, `traits`, `abilities`, `quests`, `triggerDefinitions`,
+  `questTriggers`): 39/14 to 39/24. Names, descriptions, starting items, resistances and quest destinations are stored
+  in new fields; the content is the same.
+- **Version marker** (`triggerDefinitions`: Version check).
+
+---
+
 ## 12.18 — Clean Kills (2026-12-18)
 
 A hotfix for the finishing blow and quoted speech, plus Voyage's own v39.14 format update.

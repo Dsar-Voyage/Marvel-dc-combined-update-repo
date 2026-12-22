@@ -3,24 +3,23 @@
     "id": "1eo_-49V",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/A Pact with the Trickster",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The Space Stone fate has resolved as one of: Loki allied (temporary companion, Tesseract held by alliance), Loki defeated (Tesseract secured, Loki imprisoned or in hiding), or Loki escaped (Tesseract lost, Loki at large with it)."
+            "type": "quest-status",
+            "questId": "A Pact with the Trickster",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "A Pact with the Trickster"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 270
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/A Pact with the Trickster"
       }
     }
   }

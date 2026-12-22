@@ -20,7 +20,7 @@ published update lists exactly which sections and entries changed.
 | [`releases/`](releases/) | Per release: `<release>.changes.md` (machine list of changed sections and entries) and `<release>.hashes.json`. |
 | [`MANIFEST.json`](MANIFEST.json) | Current release, layout and file hashes. |
 
-The files use Voyage's current layout, engine v39 (39/9, on production since 2026-12-15): the world keeps every
+The files use Voyage's current layout, engine v39 (39/24, on production since 2026-12-22): the world keeps every
 record as an entity in `initialGameState.entities`, and each record section here (`npcs`, `locations`, `areas`,
 `triggerDefinitions`, `quests`, `questTriggers`, `narrativeEvents`, `objectives` ...) holds those entities keyed by id.
 In v39 many records carry their name and text in shared `Name` and `Description` components next to their own

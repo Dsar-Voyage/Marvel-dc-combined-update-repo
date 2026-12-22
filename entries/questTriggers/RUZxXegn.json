@@ -3,24 +3,23 @@
     "id": "RUZxXegn",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Hijack the Intergang Prototype",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The Intergang prototype shipment is in the crew’s possession, or the hijack has failed beyond recovery."
+            "type": "quest-status",
+            "questId": "Hijack the Intergang Prototype",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Hijack the Intergang Prototype"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 299
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Hijack the Intergang Prototype"
       }
     }
   }

@@ -3,24 +3,23 @@
     "id": "EpajwnON",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Seize the Research Site",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The research site is retaken and what the competitor was extracting is secured — or gone, with its destination known."
+            "type": "quest-status",
+            "questId": "Seize the Research Site",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Seize the Research Site"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 251
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Seize the Research Site"
       }
     }
   }

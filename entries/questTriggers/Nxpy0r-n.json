@@ -1,0 +1,29 @@
+{
+  "Nxpy0r-n": {
+    "id": "Nxpy0r-n",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "At Wayne Manor, the player has learned what was in the councilman's envelope and who it was meant for. Not when the player only suspects, or the pickpocket is still being followed."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Between the Paddles"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 768
+      }
+    }
+  }
+}

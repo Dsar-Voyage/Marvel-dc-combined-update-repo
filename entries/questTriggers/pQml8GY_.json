@@ -1,0 +1,29 @@
+{
+  "pQml8GY_": {
+    "id": "pQml8GY_",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has verified the mechanism, intended benefit, and projected human cost of Dinosaurus’s plan. Not when Dinosaurus only presents or claims these himself and the player has not checked them."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The Impossible Solution"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 700
+      }
+    }
+  }
+}

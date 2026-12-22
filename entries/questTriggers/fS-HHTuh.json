@@ -1,0 +1,29 @@
+{
+  "fS-HHTuh": {
+    "id": "fS-HHTuh",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "Battle Beast has been defeated, satisfied, or redirected — the immediate rampage has stopped and the player has survived the encounter."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Battle Beast's Challenge"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 703
+      }
+    }
+  }
+}

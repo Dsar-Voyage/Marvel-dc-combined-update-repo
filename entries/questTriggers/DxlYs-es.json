@@ -3,24 +3,23 @@
     "id": "DxlYs-es",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/The Mauler Problem",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The Mauler Twins' project has been stopped, redirected, or completed with consequences — and the player has dealt with the immediate fallout."
+            "type": "quest-status",
+            "questId": "The Mauler Problem",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "The Mauler Problem"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 179
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/The Mauler Problem"
       }
     }
   }

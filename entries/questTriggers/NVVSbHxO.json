@@ -1,0 +1,29 @@
+{
+  "NVVSbHxO": {
+    "id": "NVVSbHxO",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The Legion’s objective is complete on their terms, or failed in a way the Legion has already registered."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "The First Assignment"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 655
+      }
+    }
+  }
+}

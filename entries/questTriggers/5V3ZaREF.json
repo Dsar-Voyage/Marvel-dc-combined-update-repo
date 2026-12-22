@@ -1,0 +1,29 @@
+{
+  "5V3ZaREF": {
+    "id": "5V3ZaREF",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "The player has compiled a status report with assessments of at least three major Earth factions and transmitted it to Coalition command."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Coalition Status Report"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 687
+      }
+    }
+  }
+}

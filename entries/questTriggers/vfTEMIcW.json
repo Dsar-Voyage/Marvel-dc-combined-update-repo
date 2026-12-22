@@ -3,24 +3,23 @@
     "id": "vfTEMIcW",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/A Friend Before Invincible",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The player has learned or been directly shown that Mark Grayson is Invincible and has made a clear first choice about supporting, confronting, joining, or distancing themselves."
+            "type": "quest-status",
+            "questId": "A Friend Before Invincible",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "A Friend Before Invincible"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 278
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/A Friend Before Invincible"
       }
     }
   }

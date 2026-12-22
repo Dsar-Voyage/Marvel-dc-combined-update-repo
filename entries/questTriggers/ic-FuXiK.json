@@ -1,0 +1,29 @@
+{
+  "ic-FuXiK": {
+    "id": "ic-FuXiK",
+    "components": {
+      "QuestTrigger": {
+        "recurring": false,
+        "conditions": [
+          {
+            "type": "story",
+            "query": "At Empire State University, the player has worked the night-hours lab job for at least one full shift and reached the end of the first week of classes, keeping both or deliberately quitting one. Not before the first shift has been worked."
+          }
+        ],
+        "effects": [
+          {
+            "type": "quest-progress",
+            "questId": "Night Hours"
+          }
+        ]
+      },
+      "Name": {
+        "name": "Quest progress"
+      },
+      "Template": {},
+      "Order": {
+        "order": 755
+      }
+    }
+  }
+}

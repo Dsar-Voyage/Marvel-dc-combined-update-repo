@@ -3,24 +3,23 @@
     "id": "wVLifCQx",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Beat the Rival Stringers",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The rival stringers chasing the same Spider-Man lead have been outmaneuvered, and the player controls the lead, the source, or the access they wanted."
+            "type": "quest-status",
+            "questId": "Beat the Rival Stringers",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Beat the Rival Stringers"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 261
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Beat the Rival Stringers"
       }
     }
   }

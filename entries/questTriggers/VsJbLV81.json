@@ -3,24 +3,23 @@
     "id": "VsJbLV81",
     "components": {
       "QuestTrigger": {
-        "name": "__generated_quest_progress__/Battle for Viltrum",
         "recurring": false,
         "conditions": [
           {
-            "type": "story",
-            "query": "The decisive campaign has ended with a clear strategic outcome for Viltrum, the Coalition, and imperial command. Not when only one engagement, objective or sector has been won or lost while the campaign is still being fought, or when the outcome is only predicted."
+            "type": "quest-status",
+            "questId": "Battle for Viltrum",
+            "operator": "equals",
+            "value": "completed"
           }
         ],
-        "effects": [
-          {
-            "type": "quest-progress",
-            "questId": "Battle for Viltrum"
-          }
-        ]
+        "effects": []
       },
       "Template": {},
       "Order": {
         "order": 171
+      },
+      "Name": {
+        "name": "__generated_quest_progress__/Battle for Viltrum"
       }
     }
   }

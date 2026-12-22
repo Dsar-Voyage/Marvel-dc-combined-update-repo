@@ -27,6 +27,7 @@ After a run, write the human "why" for the release in CHANGES.md (the machine li
 releases/<label>.changes.md) and commit everything in one commit.
 """
 import argparse
+import collections
 import hashlib
 import json
 import os
@@ -290,12 +291,17 @@ def main():
             new_e, old_e = hashes["entries"].get(name), prev["entries"].get(name)
             if new_e is not None and old_e is not None:
                 # a record that only changed key (v38 gave it an 8-character id) is "modified", not added + removed
-                old_by_name = {old_e[k]["name"]: k for k in old_e}
-                pair = {k: (k if k in old_e else old_by_name.get(new_e[k]["name"])) for k in new_e}
+                # only a name that is unique on both sides counts (hundreds of quest triggers are "Quest progress")
+                n_old = collections.Counter(x["name"] for x in old_e.values())
+                n_new = collections.Counter(x["name"] for x in new_e.values())
+                old_by_name = {old_e[k]["name"]: k for k in old_e if n_old[old_e[k]["name"]] == 1}
+                pair = {k: (k if k in old_e else old_by_name.get(new_e[k]["name"]) if n_new[new_e[k]["name"]] == 1
+                            else None) for k in new_e}
+                shown = lambda x, k, n: x[k]["name"] if n[x[k]["name"]] == 1 else f'{x[k]["name"]} (`{k}`)'
                 matched = {v for v in pair.values() if v}
-                added = [new_e[k]["name"] for k in new_e if not pair[k]]
-                removed = [old_e[k]["name"] for k in old_e if k not in matched]
-                modified = [new_e[k]["name"] for k in new_e if pair[k] and new_e[k].get("csha", new_e[k]["sha"])
+                added = [shown(new_e, k, n_new) for k in new_e if not pair[k]]
+                removed = [shown(old_e, k, n_old) for k in old_e if k not in matched]
+                modified = [shown(new_e, k, n_new) for k in new_e if pair[k] and new_e[k].get("csha", new_e[k]["sha"])
                             != old_e[pair[k]].get("csha", old_e[pair[k]]["sha"])]
                 changed[name] = {"added": added, "removed": removed, "modified": modified}
             else:
@@ -340,7 +346,7 @@ def main():
         files[rel] = sha(open(os.path.join(ROOT, rel), encoding="utf-8").read())
     manifest = {"world": world.get("title"), "worldId": world.get("shortId"), "release": a.label,
                 "published": a.published, "heroesVersion": G.get("heroesVersion"),
-                "compatibilityRevision": G.get("compatibilityRevision"), "layout": "Voyage engine v38 (initialGameState.entities)" if v38 else "Voyage 2.52 (triggerDefinitions, parties)",
+                "compatibilityRevision": G.get("compatibilityRevision"), "layout": f"Voyage engine v{G.get('heroesVersion')} (initialGameState.entities)" if v38 else "Voyage 2.52 (triggerDefinitions, parties)",
                 "sections": len(S), "files": files}
     json.dump(manifest, open(os.path.join(ROOT, "MANIFEST.json"), "w", encoding="utf-8", newline="\n"),
               ensure_ascii=False, indent=2)

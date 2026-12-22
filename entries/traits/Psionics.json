@@ -3,7 +3,6 @@
     "id": "Psionics",
     "components": {
       "Trait": {
-        "name": "Psionics",
         "skills": [
           {
             "skill": "psionics",
@@ -42,27 +41,35 @@
           }
         ],
         "excludedBy": [],
-        "immunities": [],
         "unlockedBy": [],
-        "description": "🧠 Your mind breaks past ordinary limits into telepathy, raw mental force, and psychic defense, and carries enough telekinetic control to turn aside whatever is already in motion. Raw lifting and holding belong to Telekinesis.",
-        "resistances": [
-          "psychic"
-        ],
         "requirements": [],
-        "startingItems": [
-          {
-            "item": "Psi Amplifier Headset",
-            "quantity": 1
-          }
-        ],
-        "vulnerabilities": [
-          "nullification"
-        ],
         "traitNarrativeEffects": "Psionics reads as trespass done quietly — surface thoughts arriving like overheard radio, objects moving with a glance and a nosebleed, the migraine economy of minds pushed too far. Show ethics as texture: every read is a door tried, every push a signature. Static, discipline, and psychic defenses blunt it; other telepaths feel the touch and remember it. Secrets stop being load-bearing around them, and institutions notice."
       },
       "Template": {},
       "Order": {
         "order": 30
+      },
+      "Name": {
+        "name": "Psionics"
+      },
+      "Description": {
+        "text": "🧠 Your mind breaks past ordinary limits into telepathy, raw mental force, and psychic defense, and carries enough telekinetic control to turn aside whatever is already in motion. Raw lifting and holding belong to Telekinesis."
+      },
+      "DamageAffinities": {
+        "resistances": [
+          "psychic"
+        ],
+        "vulnerabilities": [
+          "nullification"
+        ]
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Psi Amplifier Headset",
+            "quantity": 1
+          }
+        ]
       }
     }
   }

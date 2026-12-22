@@ -3,7 +3,6 @@
     "id": "Empathic Influence",
     "components": {
       "Trait": {
-        "name": "Empathic Influence",
         "skills": [
           {
             "skill": "persuasion",
@@ -50,25 +49,32 @@
           }
         ],
         "excludedBy": [],
-        "immunities": [],
         "unlockedBy": [],
-        "description": "🎭 You sense and steer emotion directly, turning fear, trust, doubt, anger, or devotion into leverage you can actually use.",
-        "resistances": [],
         "requirements": [],
-        "startingItems": [
-          {
-            "item": "Empath Lens",
-            "quantity": 1
-          }
-        ],
-        "vulnerabilities": [
-          "psychic"
-        ],
         "traitNarrativeEffects": "Empathy reads as weather moving through a room — dread arriving unexplained, grief soothed by proximity, a mob’s temperature dropping one degree at a time. Reading is passive and constant; influencing is a hand on the scale with fingerprints. Costs are bleed-through — other people’s feelings wearing the wielder like clothes — and the consent question under every calm. Psychic shields and sociopaths read as silence; crowds are an instrument and a riptide."
       },
       "Template": {},
       "Order": {
         "order": 648
+      },
+      "Name": {
+        "name": "Empathic Influence"
+      },
+      "Description": {
+        "text": "🎭 You sense and steer emotion directly, turning fear, trust, doubt, anger, or devotion into leverage you can actually use."
+      },
+      "StartingItems": {
+        "items": [
+          {
+            "item": "Empath Lens",
+            "quantity": 1
+          }
+        ]
+      },
+      "DamageAffinities": {
+        "vulnerabilities": [
+          "psychic"
+        ]
       }
     }
   }
