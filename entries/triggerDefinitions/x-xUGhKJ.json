@@ -1,0 +1,28 @@
+{
+  "x-xUGhKJ": {
+    "id": "x-xUGhKJ",
+    "components": {
+      "TriggerDefinition": {
+        "recurring": true,
+        "conditions": [
+          {
+            "type": "read-boolean",
+            "key": "fbOn",
+            "operator": "equals",
+            "value": true
+          }
+        ],
+        "effects": [],
+        "script": "(function () {\nvar K = storage.fbK || {}, N = storage.fbN || {}, tk = check({type: 'game-tick'}) || 0, n, open = false, L = [];\nfor (n in K) if (tk - K[n] <= 3) { open = true; if (tk - K[n] >= 1) L.push(n); }\nif (!open) { storage.fbOn = false; return; }\nif (!L.length) return;\nvar H = check({type: 'npc-health', npc: 'anySceneNPC'}) || {}, C = check({type: 'npc-health-percent', npc: 'anySceneNPC'}) || {},\nP = check({type: 'npc-health', npc: 'anyPartyNPC'}) || {}, D = [],\nA = [].concat(check({type: 'action-text'}) || []).join('. ').replace(/\"[^\"]*(\"|$)|\\u201c[^\\u201d]*(\\u201d|$)/g, ' ');\nvar care = /\\b(heal(s|ing)?|reviv\\w*|resurrect\\w*|cpr|resuscitat\\w*|stabili[sz]\\w*|first aid|(bring|brings|bringing) \\w+( \\w+)? back|save (him|her|them)|patch \\w+( \\w+)? up)\\b/i.test(A);\nL.forEach(function (k) {\nif (typeof H[k] !== 'number' || k in P) return;\nif (care || H[k] > 0 && C[k] > 40) { delete K[k]; return; }\nif (H[k] > 0) { effects.push({type: 'npc-health', npc: k, operator: 'set', value: 0}); log('dead again ' + k + ' (was ' + H[k] + ')'); }\nD.push(N[k] || (/^[\\w-]{8}$/.test(k) && /[\\d_-]|.[A-Z]/.test(k) ? 'the foe the player just killed' : k.replace(/ \\([^)]*\\)$/, '')));\n});\nstorage.fbK = K;\nif (D.length) effects.push({type: 'story', instruction: 'Narrator only, first rule: ' + D.join(' and ') + (D.length > 1 ? ' are' : ' is') +\n' DEAD, killed by the player. A \"near death\" or \"dying\" label, or an earlier line that showed them alive, is WRONG: if they were last seen alive, that wound ends them now, in one short line. ' +\n'They never speak, breathe, move, stir or get up, and nobody saves them; the body lies still. Never give their name or their lines to someone else.'});\n})();",
+        "phase": "planning"
+      },
+      "Name": {
+        "name": "Combat: the dead stay dead"
+      },
+      "Template": {},
+      "Order": {
+        "order": 203.625
+      }
+    }
+  }
+}

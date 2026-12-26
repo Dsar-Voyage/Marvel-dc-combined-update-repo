@@ -1,4 +1,4 @@
-# questTriggers: 679 entries (12.22)
+# questTriggers: 676 entries (12.25)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -307,7 +307,6 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | chain/Whispers of the Soul/The Pilgrimage | `chain/Whispers of the Soul/The Pilgrimage` | [chain_Whispers of the Soul_The Pilgrimage.json](<chain_Whispers of the Soul_The Pilgrimage.json>) |
 | chain/Wrong Place Right Time/The Sorcerer's Question | `chain/Wrong Place Right Time/The Sorcerer's Question` | [chain_Wrong Place Right Time_The Sorcerer's Question.json](<chain_Wrong Place Right Time_The Sorcerer's Question.json>) |
 | chain/Xandarian Distress/The Orb's Vault | `chain/Xandarian Distress/The Orb's Vault` | [chain_Xandarian Distress_The Orb's Vault.json](<chain_Xandarian Distress_The Orb's Vault.json>) |
-| First Week with Powers_objective | `First Week with Powers_objective` | [First Week with Powers_objective.json](<First Week with Powers_objective.json>) |
 | hub/The Brainiac Collection/Drone Pattern | `hub/The Brainiac Collection/Drone Pattern` | [hub_The Brainiac Collection_Drone Pattern.json](<hub_The Brainiac Collection_Drone Pattern.json>) |
 | hub/The Darkseid Invasion/escape | `hub/The Darkseid Invasion/escape` | [hub_The Darkseid Invasion_escape.json](<hub_The Darkseid Invasion_escape.json>) |
 | hub/The Dinosaurus Crisis/Judgment of Dinosaurus | `hub/The Dinosaurus Crisis/Judgment of Dinosaurus` | [hub_The Dinosaurus Crisis_Judgment of Dinosaurus.json](<hub_The Dinosaurus Crisis_Judgment of Dinosaurus.json>) |
@@ -334,7 +333,6 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | hub/The Viltrumite War/Break the Supply Line | `hub/The Viltrumite War/Break the Supply Line` | [hub_The Viltrumite War_Break the Supply Line.json](<hub_The Viltrumite War_Break the Supply Line.json>) |
 | hub/The Viltrumite War/Coalition Intelligence Run | `hub/The Viltrumite War/Coalition Intelligence Run` | [hub_The Viltrumite War_Coalition Intelligence Run.json](<hub_The Viltrumite War_Coalition Intelligence Run.json>) |
 | hub/The Viltrumite War/Hold Earth | `hub/The Viltrumite War/Hold Earth` | [hub_The Viltrumite War_Hold Earth.json](<hub_The Viltrumite War_Hold Earth.json>) |
-| No Papers, No Way Home_objective | `No Papers, No Way Home_objective` | [No Papers, No Way Home_objective.json](<No Papers, No Way Home_objective.json>) |
 | Quest progress | `1_nvAe_w` | [1_nvAe_w.json](<1_nvAe_w.json>) |
 | Quest progress | `A15tqkQU` | [A15tqkQU.json](<A15tqkQU.json>) |
 | Quest progress | `NuuTL-K8` | [NuuTL-K8.json](<NuuTL-K8.json>) |
@@ -682,4 +680,3 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Quest progress | `CXszb8XK` | [CXszb8XK.json](<CXszb8XK.json>) |
 | Quest progress | `sNikmPuJ` | [sNikmPuJ.json](<sNikmPuJ.json>) |
 | Quest progress | `YmBX6jYS` | [YmBX6jYS.json](<YmBX6jYS.json>) |
-| The Burner Call_objective | `The Burner Call_objective` | [The Burner Call_objective.json](<The Burner Call_objective.json>) |

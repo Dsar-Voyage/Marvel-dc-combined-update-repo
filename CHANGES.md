@@ -5,6 +5,25 @@ Each published update lists the sections and entries it changed, so you can copy
 
 ---
 
+## 12.25 — Down for Good (2026-12-25)
+
+A foe you finish off stays dead, and talking about past days no longer moves the calendar.
+Machine list: [`releases/12.25.changes.md`](releases/12.25.changes.md), compared with 12.22.
+
+**What changed and why**
+- **Finished foes stay dead** (`triggerDefinitions`: Combat: the dead stay dead (new), Combat: finishing blow, Combat:
+  downed watch, Combat: turning points; `aiInstructions`: generateActionInfo, generateNPCIntents): Voyage could bring
+  a dead character back while the story still treated them as alive. The named foe now dies in the story on the turn of
+  the killing blow and stays dead. An ally or bystander at 0 health is knocked out instead. Copy these six together.
+- **Talking about past days no longer skips time** (`triggerDefinitions`: Clock: Skip): "I spent a week eating wings"
+  jumped the calendar seven days. Requests like "Skip 3 days" and "I spend two days resting" still move time.
+- To repair a save that already jumped, set C Day in the State Editor to the right day (day 1 is November 17). Changing
+  the party's Day won't hold, because the world sets it from C Day.
+- Three switched-off quest triggers with no effects are gone (`questTriggers`); play is the same.
+- The version marker trigger is new for every build; it changes nothing in play.
+
+---
+
 ## 12.22 — Stay Where You Are (2026-12-22)
 
 City strangers keep ordinary levels, sending others away leaves you where you are, and a quest offer goes to the right

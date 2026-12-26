@@ -1,4 +1,4 @@
-# triggerDefinitions: 1035 entries (12.22)
+# triggerDefinitions: 1036 entries (12.25)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 
@@ -73,6 +73,7 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Combat: downed watch | `9xmv8p74` | [9xmv8p74.json](<9xmv8p74.json>) |
 | Combat: fight director | `Combat: fight director` | [Combat_ fight director.json](<Combat_ fight director.json>) |
 | Combat: finishing blow | `cZLNCcsA` | [cZLNCcsA.json](<cZLNCcsA.json>) |
+| Combat: the dead stay dead | `x-xUGhKJ` | [x-xUGhKJ.json](<x-xUGhKJ.json>) |
 | Combat: the downed stay down | `Combat: the downed stay down` | [Combat_ the downed stay down.json](<Combat_ the downed stay down.json>) |
 | Combat: turning points | `Combat: turning points` | [Combat_ turning points.json](<Combat_ turning points.json>) |
 | Credits: low | `Credits: low` | [Credits_ low.json](<Credits_ low.json>) |
@@ -1038,4 +1039,4 @@ Each file holds one entry as `{"key": value}`. Copy the value into the entry wit
 | Travel: way wayStars [Yellow Ring Bearer] | `Travel: way wayStars [Yellow Ring Bearer]` | [Travel_ way wayStars [Yellow Ring Bearer].json](<Travel_ way wayStars [Yellow Ring Bearer].json>) |
 | Travel: wilderness | `Travel: wilderness` | [Travel_ wilderness.json](<Travel_ wilderness.json>) |
 | Turn: watch | `Turn: watch` | [Turn_ watch.json](<Turn_ watch.json>) |
-| Version check: build 2026-11-16.4504ee | `-qVsJ85b` | [-qVsJ85b.json](<-qVsJ85b.json>) |
+| Version check: build 2026-11-16.ab43f7 | `-qVsJ85b` | [-qVsJ85b.json](<-qVsJ85b.json>) |
