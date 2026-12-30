@@ -1,4 +1,4 @@
-# factions: 123 entries (12.25)
+# factions: 123 entries (12.29)
 
 Each file holds one entry as `{"key": value}`. Copy the value into the entry with the same key.
 

@@ -5,6 +5,30 @@ Each published update lists the sections and entries it changed, so you can copy
 
 ---
 
+## 12.29 — Better Gear (2026-12-29)
+
+Crafting is more reliable, and "I finish <name>" is understood as a finishing blow.
+Machine list: [`releases/12.29.changes.md`](releases/12.29.changes.md), compared with 12.25.
+
+**What changed and why**
+- **Crafting and upgrades** (`aiInstructions`: ItemGenerationAndUsage; `itemSettings`: tiers): crafted gear carries a real
+  bonus and is Uncommon or better unless the roll fails, an upgrade raises the number on the same item, a better version
+  should beat the old one, and each finished piece is its own item. Copy both together.
+- **"I finish <name>"** (`triggerDefinitions`: Combat: finishing blow, Combat: turning points): only "finish him" and "finish X
+  off" were understood before. Copy both together.
+- **Registration Act** (`narrativeEvents`: cw_ne_act_passes; `triggerDefinitions`: Arc: open civil_war, Arc: hub civil_war
+  [The Vote], Arc: texts; `quests`: The Vote): if the story still has the Act as a bill, the vote happens in the scene or the story
+  explains how it passed early.
+- **News** (`triggerDefinitions`: Arc: news daily [1] and [2], Arc: news on request [1] and [2]): the subject you ask about
+  comes first.
+- **Quest cards** (`quests`: The Vote, Underground Signal, What It Costs, Five Years Gone, The Long Road, He Will Return): the
+  internal name "tlStoryDay" is gone.
+- The version marker trigger is new for every build; it changes nothing in play.
+
+**Known issue:** now and then the story says an item is finished or upgraded and the inventory doesn't change.
+
+---
+
 ## 12.25 — Down for Good (2026-12-25)
 
 A foe you finish off stays dead, and talking about past days no longer moves the calendar.
